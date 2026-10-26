@@ -5,6 +5,7 @@ import { concluirInedita, registrarRevisao, type ItemFila } from "../db";
 import MaterialDaAula from "./MaterialDaAula";
 import Conexoes from "./Conexoes";
 import QuestoesDaSessao from "./QuestoesDaSessao";
+import MetodoRevisao from "./MetodoRevisao";
 import VideoaulaG7 from "./VideoaulaG7";
 import { lerPreferencia } from "../db";
 import { abrirSite, destino, type IdSite } from "../sites";
@@ -180,6 +181,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
 
         {(item.status === "revisao" || item.fonte === "pdf") && <Conexoes itemId={item.id} materiaId={item.materia_id} onErro={onErro} />}
 
+        {item.status === "revisao" && <MetodoRevisao itemId={item.id} revisoesFeitas={item.n_revisoes ?? 0} />}
         {(item.status === "revisao" || item.fonte === "pdf") && (
           <QuestoesDaSessao itemId={item.id} materiaId={item.materia_id} inedita={item.status === "inedita"} onPendentes={setPendentes} onErro={onErro} />
         )}

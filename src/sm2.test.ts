@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { calcularSm2, dataLocal, urlYoutube } from "./sm2";
+import { METODOS, metodoDaRevisao } from "./metodos";
 
 const novo = { ef: 2.5, repeticoes: 0, intervalo: 0 };
 
@@ -39,5 +40,12 @@ describe("utilitários", () => {
     expect(urlYoutube("https://youtu.be/abc")).toBe("https://youtu.be/abc");
     expect(urlYoutube("abc123")).toBe("https://www.youtube.com/watch?v=abc123");
     expect(urlYoutube("PLxyz")).toBe("https://www.youtube.com/playlist?list=PLxyz");
+  });
+});
+
+describe("rodízio de métodos", () => {
+  it("muda o método a cada revisão da mesma aula", () => {
+    const vistos = [0, 1, 2, 3, 4, 5].map((n) => metodoDaRevisao(n, 7).id);
+    expect(new Set(vistos).size).toBe(METODOS.length);
   });
 });

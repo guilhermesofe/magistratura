@@ -23,6 +23,7 @@ export interface ItemFila {
   link_dizer: string | null;
   link_g7: string | null;
   incidencia: "alta" | "media" | "baixa" | null;
+  n_revisoes: number;
   incidencia_qtd: number | null;
   fonte: Fonte;
   titulo: string;
@@ -118,7 +119,8 @@ export async function salvarMateria(m: Pick<Materia, "nome" | "gatilho_sonoro" |
 const SELECT_ITENS = `
   SELECT i.*, m.nome AS materia, m.gatilho_sonoro, m.gatilho_olfativo, m.link_qconcursos, m.link_dizer,
          s.ef, s.repeticoes, s.intervalo, s.proxima_revisao, s.status,
-         (SELECT COUNT(*) FROM arquivos a WHERE a.item_id = i.id) AS n_arquivos
+         (SELECT COUNT(*) FROM arquivos a WHERE a.item_id = i.id) AS n_arquivos,
+         (SELECT COUNT(*) FROM revisoes_log r WHERE r.item_id = i.id) AS n_revisoes
   FROM itens i
   JOIN materias m ON m.id = i.materia_id
   JOIN sm2_estado s ON s.item_id = i.id`;
@@ -132,6 +134,17 @@ export async function filaDoDia(): Promise<ItemFila[]> {
     `${SELECT_ITENS} WHERE s.proxima_revisao <= $1 ORDER BY s.proxima_revisao, CASE i.incidencia WHEN 'alta' THEN 0 WHEN 'media' THEN 1 ELSE 2 END, m.nome, i.curso, i.aula, i.titulo`,
     [dataLocal()],
   );
+}
+
+/**
+ * Revisão geral: aulas vistas fora do app (sem Data Zero) que ainda não tiveram nenhuma
+ * revisão registrada. Entram antes das aulas novas, mesmo que o SM-2 as tenha agendado adiante.
+ */
+export async function filaRevisaoGeral(): Promise<ItemFila[]> {
+  return (await db()).select(
+    `${SELECT_ITENS} WHERE s.status = 'revisao' AND i.data_zero IS NULL
+       AND NOT EXISTS (SELECT 1 FROM revisoes_log r WHERE r.item_id = i.id)
+     ORDER BY m.nome, i.curso, i.aula`);
 }
 
 export async function contarAgendadas(): Promise<number> {

@@ -10,6 +10,10 @@ export interface ConfigAgenda {
   minutosAula: number;
   minutosRevisao: number;
   minutosQuestoes: number;
+  /** Revisar tudo o que já foi visto antes de começar aulas novas. */
+  revisarAntes: boolean;
+  /** Primeira revisão de uma aula vista há tempo: mais longa. */
+  minutosRevisaoGeral: number;
 }
 
 export const AGENDA_PADRAO: ConfigAgenda = {
@@ -18,6 +22,8 @@ export const AGENDA_PADRAO: ConfigAgenda = {
   minutosAula: 195,
   minutosRevisao: 20,
   minutosQuestoes: 30,
+  revisarAntes: true,
+  minutosRevisaoGeral: 45,
 };
 
 export interface ItemAgenda { id: number; titulo: string; materia: string; curso: string | null; aula: number | null; status: "inedita" | "revisao" }
@@ -58,7 +64,10 @@ export function periodosDoDia(cfg: ConfigAgenda, dia: Date): Periodo[] {
  * Monta os blocos do dia. Períodos que comportam uma aula inteira recebem aula nova
  * (mente descansada); os demais, questões da aula do dia e revisões do SM-2.
  */
-export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[], revisoes: ItemAgenda[]) {
+export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[], revisoes: ItemAgenda[], revisaoGeral: ItemAgenda[] = []) {
+  const ids = new Set(revisoes.map((r) => r.id));
+  const geral = revisaoGeral.filter((r) => !ids.has(r.id));
+  if (cfg.revisarAntes && (geral.length || revisaoGeral.some((r) => ids.has(r.id)))) return montarFaseRevisao(cfg, dia, revisoes, geral);
   const blocos: Bloco[] = [];
   const novas = [...ineditas];
   const pendentes = [...revisoes];
@@ -85,7 +94,46 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
     }
     if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "livre", titulo: pendentes.length || novas.length ? "Questões extras e curiosidades" : "Livre: questões, Vade Mecum ou descanso" });
   }
-  return { blocos, sobraRevisoes: pendentes.length, aulasHoje };
+  return { blocos, sobraRevisoes: pendentes.length, aulasHoje, fase: "aulas" as const, faltaGeral: 0 };
+}
+
+/** Fase de revisão geral: todos os períodos vão para revisões; primeiro as que vencem hoje, depois as gerais. */
+function montarFaseRevisao(cfg: ConfigAgenda, dia: Date, revisoes: ItemAgenda[], geral: ItemAgenda[]) {
+  const blocos: Bloco[] = [];
+  const fila: { item: ItemAgenda; minutos: number; tipo: string }[] = [
+    ...revisoes.map((item) => ({ item, minutos: cfg.minutosRevisao, tipo: "revisão do SM-2" })),
+    ...geral.map((item) => ({ item, minutos: cfg.minutosRevisaoGeral, tipo: "revisão geral" })),
+  ];
+  for (const p of periodosDoDia(cfg, dia)) {
+    let t = min(p.inicio);
+    const fim = min(p.fim);
+    let desde = 0;
+    while (fila.length && fim - t >= fila[0].minutos) {
+      // Pausa de 10 min a cada ~90 min de revisão seguida (ajuda a manter o foco)
+      if (desde >= 90 && fim - t >= fila[0].minutos + 10) {
+        blocos.push({ inicio: hora(t), fim: hora(t + 10), tipo: "pausa", titulo: "Pausa: levantar, água, sem celular" });
+        t += 10; desde = 0;
+      }
+      const { item, minutos, tipo } = fila.shift()!;
+      blocos.push({ inicio: hora(t), fim: hora(t + minutos), tipo: "revisao", titulo: item.titulo, detalhe: `${item.materia}${item.curso ? ` · ${item.curso}` : ""} · ${tipo} + questões`, itemId: item.id });
+      t += minutos; desde += minutos;
+    }
+    if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "livre", titulo: "Questões extras da matéria revisada" });
+  }
+  const faltaGeral = fila.filter((f) => f.tipo === "revisão geral").length;
+  return { blocos, sobraRevisoes: fila.length - faltaGeral, aulasHoje: [] as ItemAgenda[], fase: "revisao" as const, faltaGeral };
+}
+
+/** Dias necessários para zerar a revisão geral, com os horários configurados. */
+export function diasRevisaoGeral(cfg: ConfigAgenda, total: number, hoje = new Date()) {
+  const d = new Date(hoje);
+  let falta = total, dias = 0;
+  while (falta > 0 && dias < 365) {
+    const cabe = periodosDoDia(cfg, d).reduce((n, p) => n + Math.floor((min(p.fim) - min(p.inicio)) / (cfg.minutosRevisaoGeral + 5)), 0);
+    falta -= cabe; dias++;
+    if (falta > 0) d.setDate(d.getDate() + 1);
+  }
+  return { dias, termino: total ? d : null };
 }
 
 /** Quantas aulas novas cabem por semana e em que data terminam as pendentes. */

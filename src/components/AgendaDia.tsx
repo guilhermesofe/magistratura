@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { BookOpen, CalendarClock, Coffee, ListChecks, RotateCcw, Settings2 } from "lucide-react";
 import type { ItemFila } from "../db";
-import { lerPreferencia, salvarPreferencia } from "../db";
-import { AGENDA_PADRAO, montarAgenda, ordenarIneditas, previsao, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
+import { filaRevisaoGeral, lerPreferencia, salvarPreferencia } from "../db";
+import { AGENDA_PADRAO, diasRevisaoGeral, montarAgenda, ordenarIneditas, previsao, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
 
 const CHAVE = "agenda.config";
 const ICONE = { aula: BookOpen, questoes: ListChecks, revisao: RotateCcw, pausa: Coffee, livre: Coffee } as const;
@@ -12,6 +12,8 @@ const COR = { aula: "border-brass", questoes: "border-q4", revisao: "border-ink-
 export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIniciar: (i: ItemFila) => void }) {
   const [cfg, setCfg] = useState<ConfigAgenda>(AGENDA_PADRAO);
   const [editando, setEditando] = useState(false);
+  const [geral, setGeral] = useState<ItemFila[]>([]);
+  useEffect(() => { filaRevisaoGeral().then(setGeral).catch(() => setGeral([])); }, [fila]);
 
   useEffect(() => {
     lerPreferencia(CHAVE).then((v) => { if (v) try { setCfg({ ...AGENDA_PADRAO, ...JSON.parse(v) }); } catch { /* mantém o padrão */ } });
@@ -20,9 +22,12 @@ export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIni
   const ineditas = useMemo(() => ordenarIneditas(fila.filter((i) => i.status === "inedita") as (ItemFila & { status: "inedita" })[]), [fila]);
   const revisoes = fila.filter((i) => i.status === "revisao");
   const hoje = new Date();
-  const { blocos, sobraRevisoes } = montarAgenda(cfg, hoje, ineditas, revisoes);
-  const { porSemana, termino } = previsao(cfg, ineditas.length, hoje);
-  const porId = new Map(fila.map((i) => [i.id, i]));
+  const { blocos, sobraRevisoes, fase } = montarAgenda(cfg, hoje, ineditas, revisoes, geral);
+  const restanteGeral = cfg.revisarAntes ? geral.length : 0;
+  const rg = diasRevisaoGeral(cfg, restanteGeral, hoje);
+  const inicioAulas = rg.termino ? new Date(rg.termino.getFullYear(), rg.termino.getMonth(), rg.termino.getDate() + 1) : hoje;
+  const { porSemana, termino } = previsao(cfg, ineditas.length, inicioAulas);
+  const porId = new Map([...geral, ...fila].map((i) => [i.id, i]));
 
   async function salvar(novo: ConfigAgenda) {
     setCfg(novo);
@@ -40,6 +45,12 @@ export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIni
           <Settings2 size={13} /> Ajustar horários
         </button>
       </div>
+      {fase === "revisao" && (
+        <p className="mb-3 rounded-md border-l-2 border-brass bg-sunken/60 px-3 py-2 text-[13px] text-ink-2">
+          <b>Fase de revisão geral.</b> Antes das aulas novas, você revisa as {restanteGeral} aulas já vistas que ainda não passaram por revisão no app
+          {rg.termino ? <> (cerca de {rg.dias} dias, até {rg.termino.toLocaleDateString("pt-BR")})</> : null}. Cada revisão usa um método diferente e sempre termina com questões.
+        </p>
+      )}
       {editando && <EditorHorarios cfg={cfg} onSalvar={(c) => { salvar(c); setEditando(false); }} />}
 
       <ol className="overflow-hidden rounded-md border border-line bg-surface">
@@ -49,7 +60,7 @@ export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIni
 
       <p className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] text-ink-3">
         <span className="flex items-center gap-1"><CalendarClock size={12} /> {porSemana} aulas novas por semana</span>
-        {termino && <span>{ineditas.length} aulas novas pendentes · término previsto em {termino.toLocaleDateString("pt-BR")}</span>}
+        {termino && <span>{ineditas.length} aulas novas pendentes · {fase === "revisao" ? `começam em ${inicioAulas.toLocaleDateString("pt-BR")} e ` : ""}terminam por volta de {termino.toLocaleDateString("pt-BR")}</span>}
         {sobraRevisoes > 0 && <span className="text-q1">{sobraRevisoes} revisões não couberam hoje: passam para amanhã, no topo da fila</span>}
       </p>
     </section>
@@ -105,6 +116,8 @@ function EditorHorarios({ cfg, onSalvar }: { cfg: ConfigAgenda; onSalvar: (c: Co
       <div className="flex flex-wrap items-center gap-3 text-[12.5px] text-ink-2 sm:col-span-2">
         <label>Duração da aula (min) <input type="number" className={`${campo} w-16`} value={c.minutosAula} onChange={(e) => setC({ ...c, minutosAula: Number(e.target.value) || 195 })} /></label>
         <label>Cada revisão (min) <input type="number" className={`${campo} w-14`} value={c.minutosRevisao} onChange={(e) => setC({ ...c, minutosRevisao: Number(e.target.value) || 20 })} /></label>
+        <label>Revisão geral (min) <input type="number" className={`${campo} w-14`} value={c.minutosRevisaoGeral} onChange={(e) => setC({ ...c, minutosRevisaoGeral: Number(e.target.value) || 45 })} /></label>
+        <label className="flex items-center gap-1"><input type="checkbox" checked={c.revisarAntes} onChange={(e) => setC({ ...c, revisarAntes: e.target.checked })} /> revisar tudo antes das aulas novas</label>
         <label>Questões do dia (min) <input type="number" className={`${campo} w-14`} value={c.minutosQuestoes} onChange={(e) => setC({ ...c, minutosQuestoes: Number(e.target.value) || 30 })} /></label>
         <button onClick={() => onSalvar(c)} className="ml-auto rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink">Salvar</button>
       </div>
