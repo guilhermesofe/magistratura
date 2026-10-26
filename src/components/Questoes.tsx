@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { open } from "@tauri-apps/plugin-dialog";
 import { BookOpen, Check, FileUp, X } from "lucide-react";
 import { importarQuestoes, listarQuestoes, responderQuestao, type Questao } from "../db";
+import BateriaEnam from "./BateriaEnam";
 
 /** Aba de questões comentadas: importar o pacote e resolver por matéria e prova. */
 export default function Questoes({ onErro }: { onErro: (e: string) => void }) {
@@ -57,6 +58,7 @@ export default function Questoes({ onErro }: { onErro: (e: string) => void }) {
         </button>
       </div>
       {aviso && <p className="mt-3 text-[13px] text-brass">{aviso}</p>}
+      {lista.length > 0 && <BateriaEnam lista={lista} onFim={carregar} />}
       {lista.length === 0 ? (
         <p className="mt-10 text-[14px] text-ink-3">Nenhuma questão ainda. Importe o arquivo <b>verlex-questoes.json</b>.</p>
       ) : (

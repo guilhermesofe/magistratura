@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { BookOpen, CalendarClock, Coffee, ListChecks, RotateCcw, Settings2 } from "lucide-react";
 import type { ItemFila } from "../db";
 import { filaRevisaoGeral, lerPreferencia, salvarPreferencia } from "../db";
-import { AGENDA_PADRAO, diasRevisaoGeral, montarAgenda, ordenarIneditas, previsao, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
+import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, montarAgenda, ordenarIneditas, previsao, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
 
 const CHAVE = "agenda.config";
 const ICONE = { aula: BookOpen, questoes: ListChecks, revisao: RotateCcw, pausa: Coffee, livre: Coffee } as const;
@@ -19,14 +19,19 @@ export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIni
     lerPreferencia(CHAVE).then((v) => { if (v) try { setCfg({ ...AGENDA_PADRAO, ...JSON.parse(v) }); } catch { /* mantém o padrão */ } });
   }, []);
 
-  const ineditas = useMemo(() => ordenarIneditas(fila.filter((i) => i.status === "inedita") as (ItemFila & { status: "inedita" })[]), [fila]);
+  const foco = emFocoEnam(cfg, new Date());
+  const ineditas = useMemo(() => ordenarIneditas(fila.filter((i) => i.status === "inedita") as (ItemFila & { status: "inedita" })[], foco), [fila, foco]);
+  // No foco ENAM, a revisão geral começa pelas matérias que caem no ENAM, das de maior peso para as de menor
+  const geralOrdenada = useMemo(() => foco ? [...geral].sort((a, b) => (PESO_ENAM[b.materia] ?? 0) - (PESO_ENAM[a.materia] ?? 0)) : geral, [geral, foco]);
+  const faltam = diasParaEnam(cfg);
   const revisoes = fila.filter((i) => i.status === "revisao");
   const hoje = new Date();
-  const { blocos, sobraRevisoes, fase } = montarAgenda(cfg, hoje, ineditas, revisoes, geral);
+  const { blocos, sobraRevisoes, fase } = montarAgenda(cfg, hoje, ineditas, revisoes, geralOrdenada);
   const restanteGeral = cfg.revisarAntes ? geral.length : 0;
   const rg = diasRevisaoGeral(cfg, restanteGeral, hoje);
   const inicioAulas = rg.termino ? new Date(rg.termino.getFullYear(), rg.termino.getMonth(), rg.termino.getDate() + 1) : hoje;
   const { porSemana, termino } = previsao(cfg, ineditas.length, inicioAulas);
+  const agoraMin = hoje.getHours() * 60 + hoje.getMinutes();
   const porId = new Map([...geral, ...fila].map((i) => [i.id, i]));
 
   async function salvar(novo: ConfigAgenda) {
@@ -45,6 +50,12 @@ export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIni
           <Settings2 size={13} /> Ajustar horários
         </button>
       </div>
+      {foco && faltam !== null && faltam >= 0 && (
+        <p className="mb-3 flex flex-wrap items-baseline gap-x-2 rounded-md border border-brass/50 bg-brass/10 px-3 py-2 text-[13px] text-ink">
+          <b className="font-display text-[18px] text-brass">{faltam === 0 ? "ENAM é hoje" : `Faltam ${faltam} dias para o ENAM`}</b>
+          <span className="text-ink-2">Até {cfg.enamAte!.split("-").reverse().join("/")}, prioridade ao ENAM: bateria de questões FGV toda noite, simulado aos sábados, revisões e aulas das 8 matérias do ENAM primeiro. Treino escrito e oral só aos domingos.</span>
+        </p>
+      )}
       {fase === "revisao" && (
         <p className="mb-3 rounded-md border-l-2 border-brass bg-sunken/60 px-3 py-2 text-[13px] text-ink-2">
           <b>Fase de revisão geral.</b> Antes das aulas novas, você revisa as {restanteGeral} aulas já vistas que ainda não passaram por revisão no app
@@ -54,7 +65,7 @@ export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIni
       {editando && <EditorHorarios cfg={cfg} onSalvar={(c) => { salvar(c); setEditando(false); }} />}
 
       <ol className="overflow-hidden rounded-md border border-line bg-surface">
-        {blocos.map((b, i) => <LinhaBloco key={i} b={b} item={b.itemId ? porId.get(b.itemId) : undefined} onIniciar={onIniciar} />)}
+        {blocos.map((b, i) => <LinhaBloco key={i} b={b} agora={agoraMin} item={b.itemId ? porId.get(b.itemId) : undefined} onIniciar={onIniciar} />)}
         {!blocos.length && <li className="px-4 py-6 text-center text-[13px] text-ink-3">Sem períodos de estudo configurados para hoje.</li>}
       </ol>
 
@@ -67,11 +78,15 @@ export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIni
   );
 }
 
-function LinhaBloco({ b, item, onIniciar }: { b: Bloco; item?: ItemFila; onIniciar: (i: ItemFila) => void }) {
+const paraMin = (h: string) => Number(h.slice(0, 2)) * 60 + Number(h.slice(3, 5));
+
+function LinhaBloco({ b, agora, item, onIniciar }: { b: Bloco; agora: number; item?: ItemFila; onIniciar: (i: ItemFila) => void }) {
   const Icone = ICONE[b.tipo];
+  const passado = paraMin(b.fim) <= agora;
+  const atual = paraMin(b.inicio) <= agora && agora < paraMin(b.fim);
   return (
-    <li className={`flex items-center gap-4 border-l-2 px-4 py-3 [&:not(:first-child)]:border-t [&:not(:first-child)]:border-t-line ${COR[b.tipo]}`}>
-      <span className="num w-[92px] shrink-0 text-[12.5px] text-ink-3">{b.inicio}–{b.fim}</span>
+    <li className={`flex items-center gap-4 border-l-2 px-4 py-3 [&:not(:first-child)]:border-t [&:not(:first-child)]:border-t-line ${COR[b.tipo]} ${passado ? "opacity-45" : ""} ${atual ? "bg-brass/10" : ""}`}>
+      <span className="num w-[92px] shrink-0 text-[12.5px] text-ink-3">{b.inicio}–{b.fim}{atual && <span className="mt-0.5 block text-[10.5px] font-semibold uppercase tracking-wide text-brass">agora</span>}</span>
       <Icone size={15} strokeWidth={1.75} className="shrink-0 text-ink-3" />
       <span className="min-w-0 flex-1">
         <span className="block truncate text-[14px] font-medium">{b.titulo}</span>
@@ -118,6 +133,8 @@ function EditorHorarios({ cfg, onSalvar }: { cfg: ConfigAgenda; onSalvar: (c: Co
         <label>Cada revisão (min) <input type="number" className={`${campo} w-14`} value={c.minutosRevisao} onChange={(e) => setC({ ...c, minutosRevisao: Number(e.target.value) || 20 })} /></label>
         <label>Revisão geral (min) <input type="number" className={`${campo} w-14`} value={c.minutosRevisaoGeral} onChange={(e) => setC({ ...c, minutosRevisaoGeral: Number(e.target.value) || 45 })} /></label>
         <label className="flex items-center gap-1"><input type="checkbox" checked={c.revisarAntes} onChange={(e) => setC({ ...c, revisarAntes: e.target.checked })} /> revisar tudo antes das aulas novas</label>
+        <label>Foco ENAM até <input type="date" className={campo} value={c.enamAte ?? ""} onChange={(e) => setC({ ...c, enamAte: e.target.value || null })} /></label>
+        <label>Bateria ENAM (min) <input type="number" className={`${campo} w-14`} value={c.minutosEnam} onChange={(e) => setC({ ...c, minutosEnam: Number(e.target.value) || 60 })} /></label>
         <label>Treino escrito e oral (min) <input type="number" className={`${campo} w-14`} value={c.minutosTreino} onChange={(e) => setC({ ...c, minutosTreino: Number(e.target.value) || 0 })} /></label>
         <label>Questões do dia (min) <input type="number" className={`${campo} w-14`} value={c.minutosQuestoes} onChange={(e) => setC({ ...c, minutosQuestoes: Number(e.target.value) || 30 })} /></label>
         <button onClick={() => onSalvar(c)} className="ml-auto rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink">Salvar</button>

@@ -16,6 +16,9 @@ export interface ConfigAgenda {
   minutosRevisaoGeral: number;
   /** Simulação diária de prova escrita e oral (no início do primeiro período sem aula nova). */
   minutosTreino: number;
+  /** Até esta data (AAAA-MM-DD), prioridade total ao ENAM; null desliga. */
+  enamAte: string | null;
+  minutosEnam: number;
 }
 
 export const AGENDA_PADRAO: ConfigAgenda = {
@@ -27,7 +30,21 @@ export const AGENDA_PADRAO: ConfigAgenda = {
   revisarAntes: true,
   minutosRevisaoGeral: 45,
   minutosTreino: 45,
+  enamAte: "2026-11-29",
+  minutosEnam: 60,
 };
+
+/** ENAM (FGV): 80 questões em 8 matérias. Processo Penal, Tributário etc. não caem. */
+export const PESO_ENAM: Record<string, number> = {
+  "Direito Constitucional": 16, "Direito Civil": 12, "Direito Processual Civil": 12, "Direito Penal": 12,
+  "Direito Administrativo": 10, "Direito Empresarial": 6, "Direitos Humanos": 6, "Formação Humanística": 6,
+};
+export const emFocoEnam = (cfg: ConfigAgenda, dia: Date) => !!cfg.enamAte && dia <= new Date(cfg.enamAte + "T23:59:59");
+export function diasParaEnam(cfg: ConfigAgenda, hoje = new Date()) {
+  if (!cfg.enamAte) return null;
+  const alvo = new Date(cfg.enamAte + "T00:00:00");
+  return Math.ceil((alvo.getTime() - new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate()).getTime()) / 86_400_000);
+}
 
 export interface ItemAgenda { id: number; titulo: string; materia: string; curso: string | null; aula: number | null; status: "inedita" | "revisao" }
 
@@ -44,7 +61,12 @@ const min = (h: string) => { const [a, b] = h.split(":").map(Number); return a *
 const hora = (m: number) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
 
 /** Ordem das aulas novas: primeiro o que sobrou do Intensivo I, depois as matérias intercaladas. */
-export function ordenarIneditas<T extends ItemAgenda>(itens: T[]): T[] {
+export function ordenarIneditas<T extends ItemAgenda>(itens: T[], focoEnam = false): T[] {
+  if (focoEnam) {
+    const enam = itens.filter((i) => PESO_ENAM[i.materia]);
+    const resto = itens.filter((i) => !PESO_ENAM[i.materia]);
+    return [...ordenarIneditas(enam), ...ordenarIneditas(resto)];
+  }
   const peso = (c: string | null) => (c === "Intensivo I" ? 0 : c === "Intensivo II" ? 1 : 2);
   const ordenados = [...itens].sort((a, b) =>
     peso(a.curso) - peso(b.curso) || a.materia.localeCompare(b.materia) || (a.curso ?? "").localeCompare(b.curso ?? "") || (a.aula ?? 0) - (b.aula ?? 0));
@@ -79,8 +101,12 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
   for (const p of periodosDoDia(cfg, dia)) {
     let t = min(p.inicio);
     const fim = min(p.fim);
-    if (!p.aulaNova && !treinoFeito && cfg.minutosTreino > 0 && fim - t >= cfg.minutosTreino) {
-      blocos.push(blocoTreino(t, cfg)); t += cfg.minutosTreino; treinoFeito = true;
+    if (!p.aulaNova && !treinoFeito && minutosFixos(cfg, dia) > 0 && fim - t >= minutosFixos(cfg, dia)) {
+      blocos.push(...blocosFixos(t, cfg, dia)); t += minutosFixos(cfg, dia); treinoFeito = true;
+    }
+    if (p.aulaNova && emFocoEnam(cfg, dia) && dia.getDay() === 6 && min(p.inicio) >= 12 * 60) {
+      blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Simulado ENAM semanal (40 questões, proporção da prova)", detalhe: "Aba Questões comentadas › Simulado ENAM · depois, corrigir e anotar os erros" });
+      continue;
     }
     if (p.aulaNova && fim - t >= cfg.minutosAula && novas.length) {
       const a = novas.shift()!;
@@ -116,8 +142,12 @@ function montarFaseRevisao(cfg: ConfigAgenda, dia: Date, revisoes: ItemAgenda[],
     let t = min(p.inicio);
     const fim = min(p.fim);
     let desde = 0;
-    if (!p.aulaNova && !treinoFeito && cfg.minutosTreino > 0 && fim - t >= cfg.minutosTreino) {
-      blocos.push(blocoTreino(t, cfg)); t += cfg.minutosTreino; treinoFeito = true;
+    if (p.aulaNova && emFocoEnam(cfg, dia) && dia.getDay() === 6 && min(p.inicio) >= 12 * 60) {
+      blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Simulado ENAM semanal (40 questões, proporção da prova)", detalhe: "Aba Questões comentadas › Simulado ENAM · depois, corrigir e anotar os erros" });
+      continue;
+    }
+    if (!p.aulaNova && !treinoFeito && minutosFixos(cfg, dia) > 0 && fim - t >= minutosFixos(cfg, dia)) {
+      blocos.push(...blocosFixos(t, cfg, dia)); t += minutosFixos(cfg, dia); treinoFeito = true;
     }
     while (fila.length && fim - t >= fila[0].minutos) {
       // Pausa de 10 min a cada ~90 min de revisão seguida (ajuda a manter o foco)
@@ -135,8 +165,16 @@ function montarFaseRevisao(cfg: ConfigAgenda, dia: Date, revisoes: ItemAgenda[],
   return { blocos, sobraRevisoes: fila.length - faltaGeral, aulasHoje: [] as ItemAgenda[], fase: "revisao" as const, faltaGeral };
 }
 
-function blocoTreino(t: number, cfg: ConfigAgenda): Bloco {
-  return { inicio: hora(t), fim: hora(t + cfg.minutosTreino), tipo: "questoes", titulo: "Treino diário: 1 questão discursiva + arguição oral", detalhe: "Aba Treino escrito e oral · critérios do edital" };
+/** Bloco fixo da noite: no foco ENAM, bateria de questões; fora dele, treino escrito e oral. */
+function minutosFixos(cfg: ConfigAgenda, dia: Date) {
+  return emFocoEnam(cfg, dia) ? cfg.minutosEnam + (dia.getDay() === 0 ? cfg.minutosTreino : 0) : cfg.minutosTreino;
+}
+function blocosFixos(t: number, cfg: ConfigAgenda, dia: Date): Bloco[] {
+  if (!emFocoEnam(cfg, dia)) return [{ inicio: hora(t), fim: hora(t + cfg.minutosTreino), tipo: "questoes", titulo: "Treino diário: 1 questão discursiva + arguição oral", detalhe: "Aba Treino escrito e oral · critérios do edital" }];
+  const n = Math.round(cfg.minutosEnam / 3.75);
+  const b: Bloco[] = [{ inicio: hora(t), fim: hora(t + cfg.minutosEnam), tipo: "questoes", titulo: `Bateria ENAM: ${n} questões FGV intercaladas`, detalhe: "Aba Questões comentadas › Bateria ENAM · 3min45 por questão, como na prova" }];
+  if (dia.getDay() === 0 && cfg.minutosTreino) b.push({ inicio: hora(t + cfg.minutosEnam), fim: hora(t + cfg.minutosEnam + cfg.minutosTreino), tipo: "questoes", titulo: "Treino semanal: discursiva + arguição oral", detalhe: "Até o ENAM, só aos domingos" });
+  return b;
 }
 
 /** Dias necessários para zerar a revisão geral, com os horários configurados. */
@@ -144,7 +182,7 @@ export function diasRevisaoGeral(cfg: ConfigAgenda, total: number, hoje = new Da
   const d = new Date(hoje);
   let falta = total, dias = 0;
   while (falta > 0 && dias < 365) {
-    const cabe = periodosDoDia(cfg, d).reduce((n, p, i, ps) => n + Math.floor((min(p.fim) - min(p.inicio) - (!p.aulaNova && ps.findIndex((x) => !x.aulaNova) === i ? cfg.minutosTreino : 0)) / (cfg.minutosRevisaoGeral + 5)), 0);
+    const cabe = periodosDoDia(cfg, d).reduce((n, p, i, ps) => (p.aulaNova && emFocoEnam(cfg, d) && d.getDay() === 6 && min(p.inicio) >= 720) ? n : n + Math.floor((min(p.fim) - min(p.inicio) - (!p.aulaNova && ps.findIndex((x) => !x.aulaNova) === i ? minutosFixos(cfg, d) : 0)) / (cfg.minutosRevisaoGeral + 5)), 0);
     falta -= cabe; dias++;
     if (falta > 0) d.setDate(d.getDate() + 1);
   }
@@ -153,13 +191,14 @@ export function diasRevisaoGeral(cfg: ConfigAgenda, total: number, hoje = new Da
 
 /** Quantas aulas novas cabem por semana e em que data terminam as pendentes. */
 export function previsao(cfg: ConfigAgenda, totalIneditas: number, hoje = new Date()) {
-  const cabe = (ps: Periodo[]) => ps.filter((p) => p.aulaNova && min(p.fim) - min(p.inicio) >= cfg.minutosAula).length;
-  const porSemana = cabe(cfg.util) * 5 + cabe(cfg.fimDeSemana) * 2;
+  const cabe = (ps: Periodo[], dia: Date) => ps.filter((p) => p.aulaNova && !(emFocoEnam(cfg, dia) && dia.getDay() === 6 && min(p.inicio) >= 720) && min(p.fim) - min(p.inicio) >= cfg.minutosAula).length;
+  const segunda = new Date(2030, 0, 7), sabado = new Date(2030, 0, 5); // fora do foco ENAM: ritmo normal
+  const porSemana = cabe(cfg.util, segunda) * 5 + cabe(cfg.fimDeSemana, sabado) * 2;
   if (!porSemana || !totalIneditas) return { porSemana, termino: null as Date | null };
   const d = new Date(hoje);
-  let falta = totalIneditas;
-  while (falta > 0) {
-    falta -= cabe(periodosDoDia(cfg, d));
+  let falta = totalIneditas, guarda = 0;
+  while (falta > 0 && guarda++ < 2000) {
+    falta -= cabe(periodosDoDia(cfg, d), d);
     if (falta > 0) d.setDate(d.getDate() + 1);
   }
   return { porSemana, termino: d };

@@ -1,13 +1,15 @@
 import { describe, expect, it } from "vitest";
 import { AGENDA_PADRAO, montarAgenda, ordenarIneditas, previsao, type ItemAgenda } from "./agenda";
 
+const SEM_ENAM = { ...AGENDA_PADRAO, enamAte: null };
+
 const it_ = (id: number, materia: string, curso: string, aula: number, status: "inedita" | "revisao" = "inedita"): ItemAgenda =>
   ({ id, titulo: `Aula ${String(aula).padStart(2, "0")} · x`, materia, curso, aula, status });
 
 describe("agenda", () => {
   it("dia útil: aula nova de manhã, questões e revisões à noite", () => {
     const seg = new Date(2026, 9, 26); // segunda
-    const { blocos } = montarAgenda(AGENDA_PADRAO, seg, [it_(1, "Direito Civil", "Intensivo I", 25)], [it_(2, "Direito Penal", "Intensivo I", 3, "revisao")]);
+    const { blocos } = montarAgenda(SEM_ENAM, seg, [it_(1, "Direito Civil", "Intensivo I", 25)], [it_(2, "Direito Penal", "Intensivo I", 3, "revisao")]);
     expect(blocos[0]).toMatchObject({ inicio: "09:00", fim: "12:15", tipo: "aula", itemId: 1 });
     expect(blocos.find((b) => b.inicio === "19:00")?.titulo).toMatch(/Treino diário/);
     expect(blocos.find((b) => b.tipo === "questoes" && b.inicio === "19:45")).toBeTruthy();
@@ -20,8 +22,22 @@ describe("agenda", () => {
   });
 
   it("prevê o término das aulas novas", () => {
-    const { porSemana, termino } = previsao(AGENDA_PADRAO, 7, new Date(2026, 9, 26));
+    const { porSemana, termino } = previsao(SEM_ENAM, 7, new Date(2026, 9, 26));
     expect(porSemana).toBe(9); // 5 manhãs + 2 × (manhã e tarde)
     expect(termino?.getDate()).toBe(31); // seg a sex (5) + sábado (2)
+  });
+
+  it("até o ENAM: bateria de questões à noite e simulado no sábado à tarde", () => {
+    const seg = new Date(2026, 9, 26);
+    const { blocos } = montarAgenda(AGENDA_PADRAO, seg, [it_(1, "Direito Civil", "Intensivo I", 25)], []);
+    expect(blocos.find((b) => b.inicio === "19:00")?.titulo).toMatch(/Bateria ENAM: 16 questões/);
+    const sab = new Date(2026, 9, 31);
+    const s2 = montarAgenda(AGENDA_PADRAO, sab, [it_(1, "Direito Civil", "Intensivo I", 25), it_(2, "Direito Penal", "Intensivo I", 23)], []);
+    expect(s2.blocos.find((b) => b.inicio === "14:30")?.titulo).toMatch(/Simulado ENAM/);
+  });
+
+  it("no foco ENAM, aulas de matérias do ENAM vêm antes", () => {
+    const o = ordenarIneditas([it_(1, "Direito Tributário", "Intensivo II", 1), it_(2, "Direito Civil", "Intensivo II", 2)], true);
+    expect(o.map((i) => i.id)).toEqual([2, 1]);
   });
 });
