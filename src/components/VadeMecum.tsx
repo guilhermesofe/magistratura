@@ -1,0 +1,358 @@
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { invoke } from "@tauri-apps/api/core";
+import { BookOpen, ChevronDown, ChevronUp, Download, Eye, EyeOff, Pencil, Plus, RefreshCw, Search, X } from "lucide-react";
+import { CATALOGO, buscarLei, type LeiCatalogo } from "../leis";
+import { RE_NOTA, interpretarLei, type Bloco, type Trecho } from "../lei";
+import { Simbolo } from "./Marca";
+
+const CHAVE_EXTRAS = "vademecum.leis.extras";
+const CHAVE_URLS = "vademecum.leis.urls";
+
+function ler<T>(chave: string, padrao: T): T {
+  try {
+    return JSON.parse(localStorage.getItem(chave) ?? "") as T;
+  } catch {
+    return padrao;
+  }
+}
+function gravar(chave: string, valor: unknown) {
+  try {
+    localStorage.setItem(chave, JSON.stringify(valor));
+  } catch {
+    /* sem armazenamento: as preferências valem só nesta sessão */
+  }
+}
+
+const semAcento = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+/** Vade Mecum em janela própria: catálogo à esquerda, leitura em forma de livro à direita. */
+export default function VadeMecum() {
+  const [extras, setExtras] = useState<LeiCatalogo[]>(() => ler(CHAVE_EXTRAS, []));
+  const [urls, setUrls] = useState<Record<string, string>>(() => ler(CHAVE_URLS, {}));
+  const [filtro, setFiltro] = useState("");
+  const [atual, setAtual] = useState<LeiCatalogo | null>(null);
+  const [incluindo, setIncluindo] = useState(false);
+
+  const catalogo = useMemo(
+    () => [...CATALOGO, ...extras].map((l) => ({ ...l, url: urls[l.id] ?? l.url })),
+    [extras, urls],
+  );
+  const encontradas = buscarLei(catalogo, filtro);
+  const grupos = useMemo(() => {
+    const g = new Map<string, LeiCatalogo[]>();
+    for (const l of encontradas) g.set(l.grupo, [...(g.get(l.grupo) ?? []), l]);
+    return [...g.entries()];
+  }, [encontradas]);
+
+  function corrigirUrl(id: string, url: string) {
+    const novo = { ...urls, [id]: url };
+    setUrls(novo);
+    gravar(CHAVE_URLS, novo);
+    setAtual((a) => (a && a.id === id ? { ...a, url } : a));
+  }
+
+  function incluir(lei: LeiCatalogo) {
+    const novo = [...extras, lei];
+    setExtras(novo);
+    gravar(CHAVE_EXTRAS, novo);
+    setIncluindo(false);
+    setAtual(lei);
+  }
+
+  return (
+    <div className="flex h-screen bg-paper text-ink">
+      <aside className="flex w-80 shrink-0 flex-col border-r border-line bg-surface">
+        <div className="flex items-center gap-2.5 border-b border-line px-5 py-4">
+          <Simbolo size={28} className="text-brass" />
+          <div className="leading-none">
+            <div className="font-display text-[17px] uppercase tracking-[0.22em]">Vade Mecum</div>
+            <div className="mt-1 text-[8.5px] font-semibold uppercase tracking-[0.28em] text-brass">VerLex · Software Jurídico</div>
+          </div>
+        </div>
+        <label className="relative mx-4 mt-4">
+          <Search size={14} className="absolute left-3 top-3 text-ink-3" />
+          <input id="busca-lei" autoFocus value={filtro} onChange={(e) => setFiltro(e.target.value)}
+            placeholder="Encontre a lei: nome, número ou apelido"
+            className="w-full rounded-md border border-line bg-paper py-2.5 pl-9 pr-3 text-[13.5px] outline-none placeholder:text-ink-3 focus:border-brass" />
+        </label>
+        <nav className="mt-3 flex-1 overflow-y-auto px-2 pb-4">
+          {grupos.map(([grupo, leis]) => (
+            <div key={grupo} className="mb-3">
+              <div className="eyebrow px-3 pb-1 pt-2">{grupo}</div>
+              {leis.map((l) => (
+                <button key={l.id} onClick={() => setAtual(l)}
+                  className={`block w-full rounded-md px-3 py-2 text-left transition-colors ${atual?.id === l.id ? "bg-sunken" : "hover:bg-sunken/60"}`}>
+                  <span className={`block text-[13px] font-medium ${atual?.id === l.id ? "text-ink" : "text-ink-2"}`}>{l.sigla}</span>
+                  <span className="block truncate text-[11.5px] text-ink-3">{l.nome}</span>
+                </button>
+              ))}
+            </div>
+          ))}
+          {!encontradas.length && <p className="px-3 py-6 text-[13px] text-ink-3">Nenhuma lei com “{filtro}”. Você pode incluí-la abaixo.</p>}
+        </nav>
+        <div className="border-t border-line p-3">
+          {incluindo ? (
+            <FormularioLei onIncluir={incluir} onCancelar={() => setIncluindo(false)} />
+          ) : (
+            <button onClick={() => setIncluindo(true)}
+              className="flex w-full items-center justify-center gap-1.5 rounded-md border border-line py-2 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
+              <Plus size={14} /> Incluir outra lei do Planalto
+            </button>
+          )}
+        </div>
+      </aside>
+
+      <main className="min-w-0 flex-1">
+        {atual ? <Leitura key={atual.id} lei={atual} onCorrigirUrl={corrigirUrl} /> : <Capa />}
+      </main>
+    </div>
+  );
+}
+
+function Capa() {
+  return (
+    <div className="grid h-full place-items-center p-10 text-center">
+      <div>
+        <Simbolo size={72} className="mx-auto text-brass" />
+        <h1 className="mt-6 font-display text-[40px] font-normal tracking-tight">Vade Mecum</h1>
+        <p className="mx-auto mt-3 max-w-md text-[14.5px] leading-relaxed text-ink-2">
+          Escolha uma lei no índice. Na primeira abertura, o texto compilado é baixado do Planalto e fica guardado neste
+          computador para leitura sem internet.
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function FormularioLei({ onIncluir, onCancelar }: { onIncluir: (l: LeiCatalogo) => void; onCancelar: () => void }) {
+  const [sigla, setSigla] = useState("");
+  const [nome, setNome] = useState("");
+  const [url, setUrl] = useState("");
+  const campo = "w-full rounded-md border border-line bg-paper px-2.5 py-1.5 text-[12.5px] outline-none focus:border-brass";
+  return (
+    <form className="flex flex-col gap-1.5" onSubmit={(e) => {
+      e.preventDefault();
+      if (!sigla || !url.startsWith("https://www.planalto.gov.br/")) return;
+      onIncluir({ id: `extra-${Date.now()}`, sigla, nome: nome || sigla, grupo: "Minhas leis", url });
+    }}>
+      <input id="nova-sigla" className={campo} placeholder="Sigla (ex.: Lei 13.140)" value={sigla} onChange={(e) => setSigla(e.target.value)} />
+      <input id="novo-nome" className={campo} placeholder="Nome (ex.: Lei de Mediação)" value={nome} onChange={(e) => setNome(e.target.value)} />
+      <input id="nova-url" className={campo} placeholder="https://www.planalto.gov.br/ccivil_03/..." value={url} onChange={(e) => setUrl(e.target.value)} />
+      <div className="flex gap-1.5">
+        <button type="submit" className="flex-1 rounded-md bg-brand py-1.5 text-[12px] font-semibold text-brand-ink">Incluir</button>
+        <button type="button" onClick={onCancelar} className="rounded-md border border-line px-3 text-[12px] text-ink-3">Cancelar</button>
+      </div>
+    </form>
+  );
+}
+
+type Estado = { fase: "carregando" } | { fase: "vazio" } | { fase: "erro"; msg: string } | { fase: "pronto"; blocos: Bloco[]; quando: number };
+
+function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id: string, url: string) => void }) {
+  const [estado, setEstado] = useState<Estado>({ fase: "carregando" });
+  const [mostrarRevogados, setMostrarRevogados] = useState(false);
+  const [busca, setBusca] = useState("");
+  const [posicao, setPosicao] = useState(0);
+  const [irPara, setIrPara] = useState("");
+  const [editandoUrl, setEditandoUrl] = useState(false);
+  const corpo = useRef<HTMLDivElement>(null);
+
+  const baixar = useCallback(async () => {
+    setEstado({ fase: "carregando" });
+    try {
+      const html = await invoke<string>("baixar_lei", { id: lei.id, url: lei.url });
+      setEstado({ fase: "pronto", blocos: interpretarLei(html), quando: Date.now() / 1000 });
+    } catch (e) {
+      setEstado({ fase: "erro", msg: String(e) });
+    }
+  }, [lei.id, lei.url]);
+
+  useEffect(() => {
+    invoke<[string, number] | null>("lei_em_cache", { id: lei.id })
+      .then((c) => (c ? setEstado({ fase: "pronto", blocos: interpretarLei(c[0]), quando: c[1] }) : baixar()))
+      .catch((e) => setEstado({ fase: "erro", msg: String(e) }));
+  }, [lei.id, baixar]);
+
+  const termo = semAcento(busca.trim());
+  const achados = useMemo(() => {
+    if (estado.fase !== "pronto" || termo.length < 3) return [];
+    return estado.blocos.flatMap((b) =>
+      b.tipo === "artigo" && b.linhas.some((l) => l.some((t) => (mostrarRevogados || !t.revogado) && semAcento(t.texto).includes(termo))) ? [b.ancora] : [],
+    );
+  }, [estado, termo, mostrarRevogados]);
+
+  useEffect(() => setPosicao(0), [termo]);
+  useEffect(() => {
+    if (achados.length) document.getElementById(achados[posicao])?.scrollIntoView({ block: "start", behavior: "smooth" });
+  }, [achados, posicao]);
+
+  function irParaArtigo(e: React.FormEvent) {
+    e.preventDefault();
+    const n = irPara.trim().replace(/[ºo°.\s]/g, "").toUpperCase();
+    if (!n) return;
+    document.getElementById(`art${n}`)?.scrollIntoView({ block: "start", behavior: "smooth" });
+  }
+
+  const sumario = estado.fase === "pronto" ? estado.blocos.filter((b) => b.tipo === "divisao" && b.nivel <= 3) : [];
+
+  return (
+    <div className="flex h-full flex-col">
+      <header className="border-b border-line bg-paper/95 px-8 py-3.5 backdrop-blur">
+        <div className="flex items-center gap-3">
+          <div className="min-w-0 flex-1">
+            <div className="truncate font-display text-[20px]">{lei.nome}</div>
+            <div className="text-[11.5px] text-ink-3">
+              {estado.fase === "pronto"
+                ? `Texto compilado do Planalto · cópia local de ${new Date(estado.quando * 1000).toLocaleDateString("pt-BR")}`
+                : lei.url}
+            </div>
+          </div>
+          <button onClick={() => setMostrarRevogados((m) => !m)} title="Mostrar ou esconder o texto revogado (riscado)"
+            className="flex items-center gap-1.5 rounded-md border border-line px-2.5 py-1.5 text-[12px] text-ink-2 hover:border-brass">
+            {mostrarRevogados ? <EyeOff size={13} /> : <Eye size={13} />} {mostrarRevogados ? "Esconder revogados" : "Mostrar revogados"}
+          </button>
+          <button onClick={baixar} title="Baixar de novo o texto atualizado"
+            className="flex items-center gap-1.5 rounded-md border border-line px-2.5 py-1.5 text-[12px] text-ink-2 hover:border-brass">
+            <RefreshCw size={13} /> Atualizar do Planalto
+          </button>
+          <button onClick={() => setEditandoUrl((v) => !v)} title="Corrigir o endereço da lei"
+            className="grid h-8 w-8 place-items-center rounded-md border border-line text-ink-3 hover:border-brass hover:text-ink">
+            <Pencil size={13} />
+          </button>
+        </div>
+        {editandoUrl && (
+          <form className="mt-2.5 flex gap-2" onSubmit={(e) => {
+            e.preventDefault();
+            const v = new FormData(e.currentTarget).get("url") as string;
+            if (v.startsWith("https://www.planalto.gov.br/")) { onCorrigirUrl(lei.id, v); setEditandoUrl(false); }
+          }}>
+            <input name="url" id="corrigir-url" defaultValue={lei.url} className="flex-1 rounded-md border border-line bg-surface px-3 py-1.5 text-[12.5px] outline-none focus:border-brass" />
+            <button className="rounded-md bg-brand px-3 text-[12px] font-semibold text-brand-ink">Salvar e baixar</button>
+          </form>
+        )}
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <label className="relative min-w-[260px] flex-1">
+            <Search size={13} className="absolute left-2.5 top-2.5 text-ink-3" />
+            <input id="busca-texto" value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Buscar no texto desta lei (3 letras ou mais)"
+              className="w-full rounded-md border border-line bg-surface py-2 pl-8 pr-8 text-[13px] outline-none focus:border-brass" />
+            {busca && <button onClick={() => setBusca("")} className="absolute right-2 top-2 text-ink-3" aria-label="Limpar busca"><X size={14} /></button>}
+          </label>
+          {termo.length >= 3 && (
+            <span className="flex items-center gap-1 text-[12px] text-ink-3">
+              <span className="num">{achados.length ? `${posicao + 1} de ${achados.length} artigos` : "Nenhum artigo"}</span>
+              <button disabled={!achados.length} onClick={() => setPosicao((p) => (p - 1 + achados.length) % achados.length)} className="grid h-7 w-7 place-items-center rounded-md border border-line disabled:opacity-40" aria-label="Anterior"><ChevronUp size={14} /></button>
+              <button disabled={!achados.length} onClick={() => setPosicao((p) => (p + 1) % achados.length)} className="grid h-7 w-7 place-items-center rounded-md border border-line disabled:opacity-40" aria-label="Próximo"><ChevronDown size={14} /></button>
+            </span>
+          )}
+          <form onSubmit={irParaArtigo} className="flex items-center gap-1.5">
+            <span className="text-[12px] text-ink-3">Ir para o art.</span>
+            <input id="ir-artigo" value={irPara} onChange={(e) => setIrPara(e.target.value)} placeholder="5, 28-A"
+              className="w-20 rounded-md border border-line bg-surface px-2 py-1.5 text-[12.5px] outline-none focus:border-brass" />
+          </form>
+        </div>
+      </header>
+
+      <div className="flex min-h-0 flex-1">
+        {sumario.length > 0 && (
+          <nav className="hidden w-60 shrink-0 overflow-y-auto border-r border-line px-4 py-6 xl:block">
+            <div className="eyebrow mb-2">Sumário</div>
+            {sumario.map((d) => d.tipo === "divisao" && (
+              <button key={d.ancora} onClick={() => document.getElementById(d.ancora)?.scrollIntoView({ block: "start" })}
+                className={`block w-full py-1 text-left text-[12px] leading-snug text-ink-2 hover:text-ink ${d.nivel === 3 ? "pl-3 text-ink-3" : "font-medium"}`}>
+                {d.rotulo}{d.nome ? ` · ${d.nome}` : ""}
+              </button>
+            ))}
+          </nav>
+        )}
+        <div ref={corpo} className="min-w-0 flex-1 overflow-y-auto">
+          {estado.fase === "carregando" && <Aviso icone={<Download size={18} />} texto="Baixando o texto compilado do Planalto…" />}
+          {estado.fase === "erro" && (
+            <Aviso icone={<BookOpen size={18} />} texto={`Não foi possível abrir esta lei: ${estado.msg}. Confira o endereço no lápis acima e tente de novo.`} />
+          )}
+          {estado.fase === "pronto" && (
+            <article className="mx-auto max-w-[760px] px-10 pb-24 pt-10 font-display text-[17.5px] leading-[1.75] text-ink">
+              {estado.blocos.map((b, i) => <BlocoLei key={i} b={b} mostrarRevogados={mostrarRevogados} termo={termo} />)}
+            </article>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Aviso({ icone, texto }: { icone: React.ReactNode; texto: string }) {
+  return <div className="flex items-center justify-center gap-2.5 p-16 text-[14px] text-ink-2"><span className="text-brass">{icone}</span>{texto}</div>;
+}
+
+function BlocoLei({ b, mostrarRevogados, termo }: { b: Bloco; mostrarRevogados: boolean; termo: string }) {
+  if (b.tipo === "divisao") {
+    const grande = b.nivel <= 2;
+    return (
+      <div id={b.ancora} className={`scroll-mt-4 text-center ${grande ? "mb-6 mt-14" : "mb-4 mt-10"}`}>
+        <div className={`font-sans font-semibold uppercase tracking-[0.18em] text-brass ${grande ? "text-[12.5px]" : "text-[11px]"}`}>{b.rotulo}</div>
+        {b.nome && <div className={`mt-1 ${grande ? "text-[22px]" : "text-[18px] italic"}`}>{b.nome}</div>}
+      </div>
+    );
+  }
+  const linhas = b.linhas
+    .map((l) => l.filter((t) => mostrarRevogados || !t.revogado))
+    .filter((l) => l.length);
+  if (!linhas.length) return null;
+  if (b.tipo === "cabecalho") {
+    return <div className="mb-8 text-center text-[15px] text-ink-2">{linhas.map((l, i) => <p key={i} className="mb-1.5">{l.map((t, j) => <TrechoLei key={j} t={t} termo={termo} />)}</p>)}</div>;
+  }
+  return (
+    <section id={b.ancora} className="mb-5 scroll-mt-4" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 140px" }}>
+      {linhas.map((l, i) => (
+        <p key={i} className={i === 0 ? "" : `mt-1.5 ${/^[IVXLC]+\s*[-–]/.test(l[0]?.texto ?? "") ? "pl-6" : /^[a-z]\)/.test(l[0]?.texto ?? "") ? "pl-12" : "pl-0"}`}>
+          {l.map((t, j) => <TrechoLei key={j} t={t} termo={termo} destacarArtigo={i === 0 && j === 0} />)}
+        </p>
+      ))}
+    </section>
+  );
+}
+
+/** Texto com notas de alteração discretas, revogados riscados e o termo buscado marcado. */
+function TrechoLei({ t, termo, destacarArtigo = false }: { t: Trecho; termo: string; destacarArtigo?: boolean }) {
+  const partes: { s: string; nota: boolean }[] = [];
+  let ultimo = 0;
+  for (const m of t.texto.matchAll(RE_NOTA)) {
+    if (m.index! > ultimo) partes.push({ s: t.texto.slice(ultimo, m.index), nota: false });
+    partes.push({ s: m[0], nota: true });
+    ultimo = m.index! + m[0].length;
+  }
+  if (ultimo < t.texto.length) partes.push({ s: t.texto.slice(ultimo), nota: false });
+  return (
+    <span className={t.revogado ? "text-ink-3 line-through decoration-ink-3/60" : ""}>
+      {partes.map((p, i) =>
+        p.nota ? (
+          <span key={i} className="font-sans text-[11.5px] not-italic text-ink-3"> {p.s} </span>
+        ) : (
+          <Fragment key={i}>{marcar(p.s, termo, destacarArtigo && i === 0)}</Fragment>
+        ),
+      )}
+    </span>
+  );
+}
+
+function marcar(s: string, termo: string, destacarArtigo: boolean): React.ReactNode {
+  let conteudo: React.ReactNode = s;
+  if (termo.length >= 3) {
+    const base = semAcento(s);
+    const pedacos: React.ReactNode[] = [];
+    let i = 0;
+    let k = base.indexOf(termo);
+    while (k !== -1) {
+      pedacos.push(s.slice(i, k), <mark key={k} className="rounded-sm bg-brass/25 px-0.5 text-ink">{s.slice(k, k + termo.length)}</mark>);
+      i = k + termo.length;
+      k = base.indexOf(termo, i);
+    }
+    pedacos.push(s.slice(i));
+    conteudo = pedacos;
+  }
+  if (destacarArtigo) {
+    const m = typeof conteudo === "string" ? conteudo.match(/^(Art\.\s*[\d.]+\s*[º°o]?(?:-[A-Z]+)?\.?)/) : null;
+    if (m) return <><strong className="font-semibold">{m[1]}</strong>{(conteudo as string).slice(m[1].length)}</>;
+  }
+  return conteudo;
+}

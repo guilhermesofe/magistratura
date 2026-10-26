@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
-import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, PlusCircle, X } from "lucide-react";
+import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, PlusCircle, Scale, X } from "lucide-react";
+import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import {
   cargaProximosDias, concluidosHoje, contarAgendadas, fazerBackup, filaDoDia, listarMaterias,
@@ -108,6 +109,14 @@ export default function App() {
             </button>
           ))}
         </nav>
+
+        <button
+          onClick={() => invoke("abrir_vade_mecum").catch((e) => setErro(String(e)))}
+          className="mt-5 flex items-center gap-2.5 rounded-lg border border-brass/40 px-2.5 py-2 text-left text-[13.5px] font-medium text-ink-2 transition-colors hover:border-brass hover:text-ink"
+        >
+          <Scale size={16} strokeWidth={1.75} className="text-brass" /> Vade Mecum
+          <span className="ml-auto text-[10.5px] text-ink-3">nova janela</span>
+        </button>
 
         <div className="mt-auto rounded-md border border-line p-3.5">
           <div className="eyebrow">Dados locais</div>

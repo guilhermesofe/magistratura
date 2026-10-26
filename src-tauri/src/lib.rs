@@ -1,5 +1,6 @@
 mod arquivos;
 mod sites;
+mod vade_mecum;
 
 use tauri_plugin_sql::{Migration, MigrationKind};
 
@@ -230,6 +231,9 @@ pub fn run() {
             sites::salvar_credencial,
             sites::apagar_credencial,
             sites::usuario_salvo,
+            vade_mecum::lei_em_cache,
+            vade_mecum::baixar_lei,
+            vade_mecum::abrir_vade_mecum,
         ])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o VerLex");

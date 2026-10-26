@@ -1,0 +1,40 @@
+import { describe, expect, it } from "vitest";
+import { decodificarEntidades, interpretarLei, linhasDoHtml } from "./lei";
+
+const HTML = `<html><head><title>L8429</title></head><body>
+<p align="center"><b>LEI Nº 8.429, DE 2 DE JUNHO DE 1992</b></p>
+<p>Dispõe sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa.</p>
+<p align="center">CAPÍTULO I</p><p align="center">Das Disposições Gerais</p>
+<p><a name="art1"></a>Art. 1&ordm; O sistema de responsabiliza&ccedil;&atilde;o por atos de improbidade tutelar&aacute; a probidade. (Reda&ccedil;&atilde;o dada pela Lei n&ordm; 14.230, de 2021)</p>
+<p><strike>Par&aacute;grafo &uacute;nico. Texto antigo.</strike></p>
+<p>&sect; 1&ordm; Consideram-se atos de improbidade...</p>
+<p>Art. 17-B. O Minist&eacute;rio P&uacute;blico poder&aacute; celebrar acordo.</p>
+<p>Art. 1.022. Teste de numera&ccedil;&atilde;o com ponto.</p>
+</body></html>`;
+
+describe("interpretação de lei do Planalto", () => {
+  it("decodifica entidades nomeadas e numéricas", () => {
+    expect(decodificarEntidades("Art. 5&ordm; &sect; 1&#186; S&atilde;o &#x2013;")).toBe("Art. 5º § 1º São –");
+  });
+
+  it("separa cabeçalho, divisões e artigos", () => {
+    const b = interpretarLei(HTML);
+    expect(b[0].tipo).toBe("cabecalho");
+    const div = b.find((x) => x.tipo === "divisao");
+    expect(div).toMatchObject({ rotulo: "CAPÍTULO I", nome: "Das Disposições Gerais", nivel: 3 });
+    const arts = b.filter((x) => x.tipo === "artigo").map((x) => (x.tipo === "artigo" ? x.numero : ""));
+    expect(arts).toEqual(["1", "17-B", "1022"]);
+  });
+
+  it("marca o texto riscado como revogado e mantém parágrafos no artigo", () => {
+    const art1 = interpretarLei(HTML).find((x) => x.tipo === "artigo" && x.numero === "1");
+    if (art1?.tipo !== "artigo") throw new Error("artigo 1 não encontrado");
+    expect(art1.linhas).toHaveLength(3);
+    expect(art1.linhas[1][0]).toEqual({ texto: "Parágrafo único. Texto antigo.", revogado: true });
+    expect(art1.linhas[2][0].revogado).toBe(false);
+  });
+
+  it("ignora cabeçalho e scripts do HTML", () => {
+    expect(linhasDoHtml("<head><title>x</title></head><script>var a</script><p>Art. 1º Ok.</p>")).toEqual(["Art. 1º Ok."]);
+  });
+});
