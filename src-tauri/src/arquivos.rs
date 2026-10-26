@@ -1,5 +1,5 @@
-//! Biblioteca de PDFs do Verlex: os arquivos importados são copiados para a
-//! pasta de dados do app, para que nunca dependam do local original.
+//! Biblioteca do Verlex: apostilas, slides, contos, músicas e imagens são
+//! copiados para a pasta de dados do app, para que nunca dependam do local original.
 
 use std::fs;
 use std::path::{Path, PathBuf};
@@ -7,6 +7,10 @@ use std::time::{SystemTime, UNIX_EPOCH};
 
 use tauri::{ipc::Response, AppHandle, Manager};
 
+/// Formatos aceitos na biblioteca.
+const EXTENSOES: &[&str] = &["pdf", "docx", "mp3", "m4a", "wav", "ogg", "png", "jpg", "jpeg", "webp", "gif"];
+
+/// A pasta mantém o nome "pdfs" de quando só havia PDFs, para não mover arquivos já guardados.
 fn pasta_pdfs(app: &AppHandle) -> Result<PathBuf, String> {
     let dir = app
         .path()
@@ -20,7 +24,7 @@ fn pasta_pdfs(app: &AppHandle) -> Result<PathBuf, String> {
 /// Aceita só nomes simples gerados pelo próprio app, nunca caminhos.
 fn nome_seguro(nome: &str) -> Result<&str, String> {
     let valido = !nome.is_empty()
-        && nome.ends_with(".pdf")
+        && EXTENSOES.iter().any(|e| nome.ends_with(&format!(".{e}")))
         && nome
             .chars()
             .all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_' || c == '.')
@@ -32,10 +36,16 @@ fn nome_seguro(nome: &str) -> Result<&str, String> {
     }
 }
 
-/// Copia o PDF de `origem` para a biblioteca e devolve o nome interno.
+/// Copia o arquivo de `origem` para a biblioteca e devolve o nome interno.
 #[tauri::command]
 pub fn importar_pdf(app: AppHandle, origem: String) -> Result<String, String> {
     let origem = Path::new(&origem);
+    let extensao = origem
+        .extension()
+        .and_then(|e| e.to_str())
+        .map(str::to_ascii_lowercase)
+        .filter(|e| EXTENSOES.contains(&e.as_str()))
+        .ok_or_else(|| format!("formato não suportado: {}", origem.display()))?;
     let base: String = origem
         .file_stem()
         .and_then(|s| s.to_str())
@@ -48,20 +58,20 @@ pub fn importar_pdf(app: AppHandle, origem: String) -> Result<String, String> {
         .duration_since(UNIX_EPOCH)
         .map_err(|e| e.to_string())?
         .as_nanos();
-    let nome = format!("{carimbo}-{base}.pdf");
+    let nome = format!("{carimbo}-{base}.{extensao}");
     fs::copy(origem, pasta_pdfs(&app)?.join(&nome))
         .map_err(|e| format!("não foi possível copiar {}: {e}", origem.display()))?;
     Ok(nome)
 }
 
-/// Lê o PDF da biblioteca como bytes, para o leitor embutido.
+/// Lê o arquivo da biblioteca como bytes, para o visualizador embutido.
 #[tauri::command]
 pub fn ler_pdf(app: AppHandle, nome: String) -> Result<Response, String> {
     let caminho = pasta_pdfs(&app)?.join(nome_seguro(&nome)?);
     fs::read(caminho).map(Response::new).map_err(|e| e.to_string())
 }
 
-/// Caminho absoluto, para abrir o PDF no leitor padrão do sistema.
+/// Caminho absoluto, para abrir o arquivo no programa padrão do sistema.
 #[tauri::command]
 pub fn caminho_pdf(app: AppHandle, nome: String) -> Result<String, String> {
     let caminho = pasta_pdfs(&app)?.join(nome_seguro(&nome)?);
@@ -77,7 +87,7 @@ pub fn excluir_pdf(app: AppHandle, nome: String) -> Result<(), String> {
     }
 }
 
-/// Cria a pasta de backup em Documentos e copia a biblioteca de PDFs para ela.
+/// Cria a pasta de backup em Documentos e copia a biblioteca para ela.
 /// O banco é gravado na mesma pasta pelo front-end (VACUUM INTO).
 #[tauri::command]
 pub fn preparar_backup(app: AppHandle, pasta: String) -> Result<String, String> {
