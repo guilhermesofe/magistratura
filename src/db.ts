@@ -143,3 +143,26 @@ export async function fazerBackup(): Promise<string> {
   await (await db()).execute("VACUUM INTO $1", [destino]);
   return destino;
 }
+
+/** Itens concluídos hoje: revisões avaliadas + aulas que ganharam Data Zero. */
+export async function concluidosHoje(): Promise<number> {
+  const r = await (await db()).select<{ n: number }[]>(
+    `SELECT (SELECT COUNT(DISTINCT item_id) FROM revisoes_log WHERE date(revisado_em) = $1)
+          + (SELECT COUNT(*) FROM itens WHERE data_zero = $1) AS n`,
+    [dataLocal()],
+  );
+  return r[0]?.n ?? 0;
+}
+
+/** Quantidade de itens que vencem em cada um dos próximos 7 dias. */
+export async function cargaProximosDias(): Promise<{ dia: string; n: number }[]> {
+  const linhas = await (await db()).select<{ dia: string; n: number }[]>(
+    `SELECT proxima_revisao AS dia, COUNT(*) AS n FROM sm2_estado
+     WHERE proxima_revisao > $1 AND proxima_revisao <= $2 GROUP BY proxima_revisao`,
+    [dataLocal(), dataLocal(7)],
+  );
+  return Array.from({ length: 7 }, (_, i) => {
+    const dia = dataLocal(i + 1);
+    return { dia, n: linhas.find((l) => l.dia === dia)?.n ?? 0 };
+  });
+}

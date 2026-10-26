@@ -1,21 +1,37 @@
 import { useState } from "react";
-import { Droplet, Music, Plus, Save } from "lucide-react";
+import { Droplet, Music, Plus } from "lucide-react";
 import { salvarMateria, type Materia } from "../db";
 
-const campo = "w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-blue-500 dark:border-slate-700 dark:bg-slate-900";
+const campo = "w-full rounded-lg border border-transparent bg-transparent px-2.5 py-2 text-[13.5px] text-ink outline-none transition-colors placeholder:text-ink-3 hover:border-line focus:border-brass focus:bg-surface";
 
 export default function Materias({ materias, onSalvo, onErro }: {
   materias: Materia[]; onSalvo: (msg: string) => void; onErro: (e: string) => void;
 }) {
   return (
-    <div className="max-w-3xl">
-      <h2 className="mb-1 font-display text-2xl font-semibold">Matérias & Gatilhos</h2>
-      <p className="mb-5 text-sm text-slate-500">
-        Trilha sonora: cole o link do vídeo ou playlist do YouTube (abre na sua conta Premium). Fragrância: nome exibido no modal obrigatório.
+    <div>
+      <div className="eyebrow">Memória dependente do contexto</div>
+      <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">Matérias e gatilhos</h1>
+      <p className="mb-8 mt-2 max-w-xl text-[14px] leading-relaxed text-ink-2">
+        Cada matéria tem uma trilha e uma fragrância. Cole o link do vídeo ou da playlist do YouTube; ele abre na sua conta Premium.
+        Clique em um campo para editar.
       </p>
-      <div className="flex flex-col gap-3">
-        {materias.map((m) => <Linha key={m.id} inicial={m} onSalvo={onSalvo} onErro={onErro} />)}
-        <Linha key={`nova-${materias.length}`} inicial={{ nome: "", gatilho_sonoro: "", gatilho_olfativo: "" }} onSalvo={onSalvo} onErro={onErro} />
+
+      <div className="overflow-x-auto rounded-xl border border-line bg-surface">
+        <div className="min-w-[640px]">
+          <div className="grid grid-cols-[1fr_1.4fr_1fr_96px] gap-2 border-b border-line px-3 py-2.5">
+            <span className="eyebrow px-2.5">Matéria</span>
+            <span className="eyebrow flex items-center gap-1.5 px-2.5"><Music size={11} /> Trilha sonora</span>
+            <span className="eyebrow flex items-center gap-1.5 px-2.5"><Droplet size={11} /> Fragrância</span>
+            <span />
+          </div>
+          {materias.map((m) => <Linha key={m.id} inicial={m} onSalvo={onSalvo} onErro={onErro} />)}
+          <Linha
+            key={`nova-${materias.length}`}
+            inicial={{ nome: "", gatilho_sonoro: "", gatilho_olfativo: "" }}
+            onSalvo={onSalvo}
+            onErro={onErro}
+          />
+        </div>
       </div>
     </div>
   );
@@ -24,8 +40,10 @@ export default function Materias({ materias, onSalvo, onErro }: {
 function Linha({ inicial, onSalvo, onErro }: {
   inicial: Omit<Materia, "id"> & { id?: number }; onSalvo: (msg: string) => void; onErro: (e: string) => void;
 }) {
-  const [m, setM] = useState({ ...inicial, gatilho_sonoro: inicial.gatilho_sonoro ?? "", gatilho_olfativo: inicial.gatilho_olfativo ?? "" });
+  const base = { ...inicial, gatilho_sonoro: inicial.gatilho_sonoro ?? "", gatilho_olfativo: inicial.gatilho_olfativo ?? "" };
+  const [m, setM] = useState(base);
   const nova = !inicial.id;
+  const alterada = JSON.stringify(m) !== JSON.stringify(base);
 
   async function salvar() {
     if (!m.nome.trim()) return onErro("Informe o nome da matéria.");
@@ -38,21 +56,26 @@ function Linha({ inicial, onSalvo, onErro }: {
   }
 
   return (
-    <div className={`grid gap-2.5 rounded-xl border p-4 sm:grid-cols-[1fr_1.4fr_1fr_auto] ${
-      nova ? "border-dashed border-slate-300 dark:border-slate-700" : "border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900"
-    }`}>
-      <input className={`${campo} font-semibold`} placeholder="Nova matéria" value={m.nome} onChange={(e) => setM({ ...m, nome: e.target.value })} />
-      <label className="relative">
-        <Music size={14} className="absolute left-2.5 top-2.5 text-slate-400" />
-        <input className={`${campo} pl-8`} placeholder="Link/ID do YouTube" value={m.gatilho_sonoro} onChange={(e) => setM({ ...m, gatilho_sonoro: e.target.value })} />
-      </label>
-      <label className="relative">
-        <Droplet size={14} className="absolute left-2.5 top-2.5 text-slate-400" />
-        <input className={`${campo} pl-8`} placeholder="Fragrância" value={m.gatilho_olfativo} onChange={(e) => setM({ ...m, gatilho_olfativo: e.target.value })} />
-      </label>
-      <button onClick={salvar} className="flex items-center justify-center gap-1.5 rounded-lg bg-slate-900 px-3 py-2 text-sm font-semibold text-white dark:bg-white dark:text-slate-900">
-        {nova ? <Plus size={15} /> : <Save size={15} />} {nova ? "Adicionar" : "Salvar"}
-      </button>
+    <div className={`grid grid-cols-[1fr_1.4fr_1fr_96px] items-center gap-2 px-3 py-2 ${nova ? "bg-sunken/40" : "border-b border-line"}`}>
+      <input aria-label="Matéria" className={`${campo} font-medium`} placeholder="Nova matéria…" value={m.nome}
+        onChange={(e) => setM({ ...m, nome: e.target.value })} />
+      <input aria-label="Trilha sonora" className={campo} placeholder="Link do YouTube" value={m.gatilho_sonoro}
+        onChange={(e) => setM({ ...m, gatilho_sonoro: e.target.value })} />
+      <input aria-label="Fragrância" className={`${campo} font-display text-[15px] italic`} placeholder="Fragrância" value={m.gatilho_olfativo}
+        onChange={(e) => setM({ ...m, gatilho_olfativo: e.target.value })} />
+      {nova ? (
+        <button onClick={salvar} className="flex items-center justify-center gap-1 rounded-lg bg-brand py-2 text-[12.5px] font-semibold text-brand-ink hover:opacity-90">
+          <Plus size={14} /> Adicionar
+        </button>
+      ) : (
+        <button
+          onClick={salvar}
+          disabled={!alterada}
+          className="rounded-lg py-2 text-[12.5px] font-semibold text-brass transition-opacity disabled:opacity-0"
+        >
+          Salvar
+        </button>
+      )}
     </div>
   );
 }

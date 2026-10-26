@@ -1,133 +1,196 @@
-import { Clock, Droplet, Music, Play, Sparkles, Target } from "lucide-react";
+import { ArrowRight, Droplet, Music } from "lucide-react";
+import type { Painel } from "../App";
 import type { ItemFila, Materia } from "../db";
 import { FONTES } from "../fontes";
 import { dataLocal } from "../sm2";
 
 interface Props {
-  fila: ItemFila[];
-  agendadas: number;
+  painel: Painel;
   materias: Materia[];
   onIniciar: (item: ItemFila) => void;
 }
 
-export default function MetaDoDia({ fila, agendadas, materias, onIniciar }: Props) {
+function saudacao() {
+  const h = new Date().getHours();
+  return h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite";
+}
+
+export default function MetaDoDia({ painel, materias, onIniciar }: Props) {
+  const { fila, agendadas, concluidos, carga } = painel;
   const ineditas = fila.filter((i) => i.status === "inedita");
   const revisoes = fila.filter((i) => i.status === "revisao");
+  const total = concluidos + fila.length;
 
   return (
-    <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_300px]">
-      <section>
-        <h2 className="flex items-center gap-2 font-display text-2xl font-semibold">
-          <Target size={20} /> Meta do Dia
-        </h2>
-        <p className="mb-5 mt-1 text-sm text-slate-500">
-          {fila.length > 0
-            ? `${fila.length} ${fila.length === 1 ? "item agendado" : "itens agendados"} para hoje.`
-            : "Nada pendente para hoje. Memória consolidada."}
-        </p>
-        <Fila titulo="Fila Inédita" legenda="Conteúdo novo · marca a Data Zero" Icone={Sparkles} itens={ineditas} onIniciar={onIniciar} />
-        <div className="h-6" />
-        <Fila titulo="Fila de Revisões" legenda="Agendadas pelo SM-2 (inclui atrasadas)" Icone={Clock} itens={revisoes} onIniciar={onIniciar} />
+    <div className="flex flex-col gap-10">
+      <section className="flex flex-wrap items-end justify-between gap-8">
+        <div>
+          <div className="eyebrow">Meta do Dia</div>
+          <h1 className="mt-2 font-display text-[40px] font-normal leading-[1.05] tracking-tight [text-wrap:balance]">
+            {saudacao()}, <span className="italic">Doutor.</span>
+          </h1>
+          <p className="mt-2.5 max-w-md text-[14.5px] leading-relaxed text-ink-2">
+            {fila.length === 0
+              ? "Nenhum item pendente. A memória de hoje está consolidada."
+              : `${fila.length} ${fila.length === 1 ? "item aguarda" : "itens aguardam"} você hoje: ${ineditas.length} ${
+                  ineditas.length === 1 ? "aula inédita" : "aulas inéditas"
+                } e ${revisoes.length} ${revisoes.length === 1 ? "revisão" : "revisões"}.`}
+          </p>
+        </div>
+        <Anel feitos={concluidos} total={total} />
       </section>
 
-      <aside className="flex flex-col gap-4">
-        <Painel titulo="Progresso">
-          <div className="grid grid-cols-2 gap-3">
-            <Numero n={fila.length} rotulo="Pendentes hoje" cor="text-blue-600 dark:text-blue-400" />
-            <Numero n={ineditas.length} rotulo="Inéditas" cor="text-emerald-600 dark:text-emerald-400" />
-            <Numero n={revisoes.length} rotulo="Revisões" cor="text-violet-600 dark:text-violet-400" />
-            <Numero n={agendadas} rotulo="Agendadas" cor="text-amber-600 dark:text-amber-400" />
+      <section className="grid grid-cols-2 border-y border-line sm:grid-cols-4">
+        <Cifra n={fila.length} rotulo="Pendentes hoje" />
+        <Cifra n={ineditas.length} rotulo="Inéditas" />
+        <Cifra n={revisoes.length} rotulo="Revisões" />
+        <Cifra n={agendadas} rotulo="Agendadas adiante" />
+      </section>
+
+      <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">
+        <div className="flex flex-col gap-9">
+          <Fila titulo="Fila inédita" legenda="Aulas novas. Concluir registra a Data Zero." itens={ineditas} onIniciar={onIniciar} />
+          <Fila titulo="Fila de revisões" legenda="Agendadas pelo SM-2, inclusive as atrasadas." itens={revisoes} onIniciar={onIniciar} />
+        </div>
+
+        <aside className="flex flex-col gap-9">
+          <Carga carga={carga} />
+          <div>
+            <div className="eyebrow mb-3">Gatilhos de contexto</div>
+            <ul className="divide-y divide-line">
+              {materias.map((m) => (
+                <li key={m.id} className="py-2.5">
+                  <div className="text-[13px] font-medium">{m.nome}</div>
+                  <div className="mt-1 flex items-center gap-1.5 text-[12px] text-ink-3">
+                    <Droplet size={12} strokeWidth={1.75} />
+                    <span className="font-display text-[13px] italic text-ink-2">{m.gatilho_olfativo ?? "sem fragrância"}</span>
+                  </div>
+                  <div className="mt-0.5 flex items-center gap-1.5 text-[12px] text-ink-3">
+                    <Music size={12} strokeWidth={1.75} /> {m.gatilho_sonoro ? "Trilha no YouTube Premium" : "sem trilha"}
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
-        </Painel>
-        <Painel titulo="Gatilhos por matéria">
-          <ul className="flex flex-col gap-3 text-[13px]">
-            {materias.map((m) => (
-              <li key={m.id}>
-                <div className="font-semibold">{m.nome}</div>
-                <div className="flex items-center gap-1.5 text-slate-500">
-                  <Music size={13} /> {m.gatilho_sonoro ? "Trilha no YouTube Premium" : "Sem trilha definida"}
-                </div>
-                <div className="flex items-center gap-1.5 text-slate-500">
-                  <Droplet size={13} /> {m.gatilho_olfativo ?? "Sem fragrância definida"}
-                </div>
-              </li>
-            ))}
-          </ul>
-        </Painel>
-      </aside>
+        </aside>
+      </div>
     </div>
   );
 }
 
-function Fila({ titulo, legenda, Icone, itens, onIniciar }: {
-  titulo: string; legenda: string; Icone: typeof Clock; itens: ItemFila[]; onIniciar: (i: ItemFila) => void;
+/** Anel de progresso do dia, desenhado em escala: arco = feitos / total. */
+function Anel({ feitos, total }: { feitos: number; total: number }) {
+  const r = 34;
+  const c = 2 * Math.PI * r;
+  const p = total === 0 ? 1 : feitos / total;
+  return (
+    <div className="flex items-center gap-4">
+      <svg width="84" height="84" viewBox="0 0 84 84" className="-rotate-90" aria-hidden>
+        <circle cx="42" cy="42" r={r} fill="none" stroke="var(--line)" strokeWidth="4" />
+        <circle
+          cx="42" cy="42" r={r} fill="none" stroke="var(--brass)" strokeWidth="4" strokeLinecap="round"
+          strokeDasharray={c} strokeDashoffset={c * (1 - p)} style={{ transition: "stroke-dashoffset .6s ease" }}
+        />
+      </svg>
+      <div>
+        <div className="num font-display text-[30px] leading-none">
+          {feitos}<span className="text-ink-3">/{total}</span>
+        </div>
+        <div className="mt-1 text-[12px] text-ink-3">concluídos hoje</div>
+      </div>
+    </div>
+  );
+}
+
+function Cifra({ n, rotulo }: { n: number; rotulo: string }) {
+  return (
+    <div className="border-line py-4 pr-4 [&:not(:first-child)]:sm:border-l [&:not(:first-child)]:sm:pl-5">
+      <div className="num font-display text-[28px] leading-none">{n}</div>
+      <div className="mt-1.5 text-[12px] text-ink-3">{rotulo}</div>
+    </div>
+  );
+}
+
+function Fila({ titulo, legenda, itens, onIniciar }: {
+  titulo: string; legenda: string; itens: ItemFila[]; onIniciar: (i: ItemFila) => void;
 }) {
   const hoje = dataLocal();
   return (
-    <div>
-      <div className="mb-2.5 flex flex-wrap items-center gap-2">
-        <Icone size={16} className="text-slate-400" />
-        <h3 className="font-display text-base font-semibold">{titulo}</h3>
-        <span className="rounded-full bg-slate-200 px-2 text-xs font-bold tabular-nums text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-          {itens.length}
-        </span>
-        <span className="ml-auto text-xs text-slate-400">{legenda}</span>
+    <section>
+      <div className="mb-3 flex items-baseline gap-3">
+        <h2 className="font-display text-[22px] font-normal tracking-tight">{titulo}</h2>
+        <span className="num text-[13px] text-ink-3">{itens.length}</span>
       </div>
+      <p className="-mt-2 mb-3 text-[12.5px] text-ink-3">{legenda}</p>
       {itens.length === 0 ? (
-        <div className="rounded-xl border border-dashed border-slate-300 p-4 text-center text-sm text-slate-400 dark:border-slate-700">
-          Fila vazia
+        <div className="rounded-xl border border-dashed border-line px-4 py-6 text-center text-[13px] text-ink-3">
+          Nada nesta fila por hoje.
         </div>
       ) : (
-        <ul className="flex flex-col gap-2.5">
+        <ul className="overflow-hidden rounded-xl border border-line bg-surface">
           {itens.map((i) => {
             const f = FONTES[i.fonte];
             const atrasado = i.proxima_revisao < hoje;
             return (
-              <li key={i.id} className="flex items-center gap-3.5 rounded-xl border border-slate-200 bg-white p-3.5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-                <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-lg ${f.cor}`}>
-                  <f.Icone size={19} />
-                </span>
-                <div className="min-w-0 flex-1">
-                  <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-                    {f.rotulo} <span className="font-normal normal-case tracking-normal text-slate-400">· {i.materia}</span>
-                    {atrasado && <span className="rounded bg-red-100 px-1.5 text-red-700 dark:bg-red-950 dark:text-red-300">atrasado</span>}
-                  </div>
-                  <div className="truncate text-sm font-medium">{i.titulo}</div>
-                  {i.status === "revisao" && (
-                    <div className="text-xs tabular-nums text-slate-400">
-                      EF {i.ef.toFixed(2)} · rep {i.repeticoes} · último intervalo {i.intervalo}d
-                    </div>
-                  )}
-                </div>
+              <li key={i.id} className="border-line [&:not(:first-child)]:border-t">
                 <button
                   onClick={() => onIniciar(i)}
-                  className="flex items-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-2 text-sm font-semibold text-white hover:bg-blue-700"
+                  className="group flex w-full items-center gap-4 px-4 py-3.5 text-left transition-colors hover:bg-sunken/50"
                 >
-                  <Play size={14} fill="currentColor" /> Estudar
+                  <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-lg ${f.fundo} ${f.texto}`}>
+                    <f.Icone size={17} strokeWidth={1.75} />
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-[14px] font-medium">{i.titulo}</span>
+                    <span className="mt-0.5 flex flex-wrap items-center gap-x-2 text-[12px] text-ink-3">
+                      <span className={f.texto}>{f.curto}</span>
+                      <span>·</span>
+                      <span>{i.materia}</span>
+                      {i.status === "revisao" && (
+                        <>
+                          <span>·</span>
+                          <span className="num">EF {i.ef.toFixed(2)} · {i.repeticoes}ª rep.</span>
+                        </>
+                      )}
+                      {atrasado && <span className="rounded bg-q1/10 px-1.5 font-medium text-q1">atrasado</span>}
+                    </span>
+                  </span>
+                  <span className="flex items-center gap-1 text-[12.5px] font-medium text-ink-3 transition-colors group-hover:text-ink">
+                    Estudar <ArrowRight size={14} className="transition-transform group-hover:translate-x-0.5" />
+                  </span>
                 </button>
               </li>
             );
           })}
         </ul>
       )}
-    </div>
+    </section>
   );
 }
 
-function Painel({ titulo, children }: { titulo: string; children: React.ReactNode }) {
-  return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-      <div className="mb-3 text-[11px] font-semibold uppercase tracking-wider text-slate-500">{titulo}</div>
-      {children}
-    </div>
-  );
-}
-
-function Numero({ n, rotulo, cor }: { n: number; rotulo: string; cor: string }) {
+/** Barras verticais em escala comum: altura proporcional ao maior dia da semana. */
+function Carga({ carga }: { carga: { dia: string; n: number }[] }) {
+  const max = Math.max(1, ...carga.map((c) => c.n));
   return (
     <div>
-      <div className={`font-display text-3xl font-semibold tabular-nums leading-none ${cor}`}>{n}</div>
-      <div className="mt-1 text-xs text-slate-500">{rotulo}</div>
+      <div className="eyebrow mb-3">Próximos 7 dias</div>
+      <div className="flex h-24 items-end gap-2">
+        {carga.map((c) => {
+          const d = new Date(`${c.dia}T12:00:00`);
+          return (
+            <div key={c.dia} className="flex flex-1 flex-col items-center gap-1.5">
+              <span className="num text-[10.5px] text-ink-3">{c.n || ""}</span>
+              <div
+                className={`w-full rounded-sm ${c.n ? "bg-brand/80" : "bg-line"}`}
+                style={{ height: `${Math.max(3, (c.n / max) * 56)}px` }}
+              />
+              <span className="text-[10.5px] capitalize text-ink-3">
+                {d.toLocaleDateString("pt-BR", { weekday: "short" }).slice(0, 3)}
+              </span>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 }

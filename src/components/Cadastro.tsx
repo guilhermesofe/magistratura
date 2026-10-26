@@ -4,8 +4,8 @@ import { adicionarItem, type Materia } from "../db";
 import { FONTES } from "../fontes";
 import type { Fonte } from "../sm2";
 
-const campo = "w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 dark:border-slate-700 dark:bg-slate-900";
-const rotulo = "mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-400";
+const campo = "w-full rounded-lg border border-line bg-surface px-3.5 py-2.5 text-[14px] text-ink outline-none transition-colors placeholder:text-ink-3 focus:border-brass";
+const rotulo = "mb-1.5 block text-[12.5px] font-medium text-ink-2";
 
 export default function Cadastro({ materias, onSalvo, onErro }: {
   materias: Materia[]; onSalvo: (msg: string) => void; onErro: (e: string) => void;
@@ -34,10 +34,15 @@ export default function Cadastro({ materias, onSalvo, onErro }: {
   }
 
   return (
-    <form onSubmit={salvar} className="max-w-2xl rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-      <h2 className="mb-4 font-display text-2xl font-semibold">Cadastrar material</h2>
+    <form onSubmit={salvar} className="max-w-2xl">
+      <div className="eyebrow">Cadastrar</div>
+      <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">Novo material de estudo</h1>
+      <p className="mb-8 mt-2 text-[14px] text-ink-2">
+        Aulas em PDF entram na fila inédita. As demais fontes entram direto na fila de revisões de hoje.
+      </p>
 
-      <div className="mb-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+      <div className="eyebrow mb-3">Fonte</div>
+      <div className="mb-8 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
         {(Object.keys(FONTES) as Fonte[]).map((k) => {
           const f = FONTES[k];
           const ativo = fonte === k;
@@ -46,18 +51,19 @@ export default function Cadastro({ materias, onSalvo, onErro }: {
               type="button"
               key={k}
               onClick={() => setFonte(k)}
-              className={`flex flex-col items-center gap-1.5 rounded-xl border p-3 text-xs font-semibold transition ${
-                ativo ? "border-blue-500 ring-2 ring-blue-500/20" : "border-slate-200 dark:border-slate-700"
+              aria-pressed={ativo}
+              className={`flex flex-col items-start gap-3 rounded-xl border bg-surface p-3.5 text-left transition-colors ${
+                ativo ? "border-brass shadow-[0_0_0_3px_color-mix(in_srgb,var(--brass)_15%,transparent)]" : "border-line hover:border-ink-3"
               }`}
             >
-              <span className={`grid h-8 w-8 place-items-center rounded-lg ${f.cor}`}><f.Icone size={17} /></span>
-              {f.rotulo}
+              <span className={`grid h-8 w-8 place-items-center rounded-lg ${f.fundo} ${f.texto}`}><f.Icone size={16} strokeWidth={1.75} /></span>
+              <span className="text-[13px] font-medium leading-tight">{f.rotulo}</span>
             </button>
           );
         })}
       </div>
 
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-5">
         <div>
           <label className={rotulo} htmlFor="materia">Matéria</label>
           <select id="materia" className={campo} value={materiaId} onChange={(e) => setMateriaId(Number(e.target.value) || "")}>
@@ -104,8 +110,8 @@ export default function Cadastro({ materias, onSalvo, onErro }: {
           </>
         )}
 
-        <button type="submit" className="mt-1 flex items-center justify-center gap-2 rounded-xl bg-blue-600 py-3 font-bold text-white hover:bg-blue-700">
-          <Plus size={18} /> Adicionar
+        <button type="submit" className="mt-2 flex items-center justify-center gap-2 self-start rounded-xl bg-brand px-6 py-3 text-[14px] font-semibold text-brand-ink transition-opacity hover:opacity-90">
+          <Plus size={16} /> Adicionar à fila
         </button>
       </div>
     </form>

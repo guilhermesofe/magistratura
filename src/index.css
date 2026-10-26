@@ -1,10 +1,112 @@
 @import "tailwindcss";
 
+/*
+ * Identidade: tinta sobre papel, com um único fio dourado (latão) como detalhe.
+ * Todas as cores são tokens; o modo escuro redefine só os valores.
+ */
 @theme {
-  --font-display: "Fraunces Variable", Georgia, serif;
-  --font-sans: "Inter Variable", system-ui, -apple-system, sans-serif;
+  --font-display: "Newsreader Variable", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-brass: var(--brass);
+
+  --color-teoria: var(--teoria);
+  --color-flash: var(--flash);
+  --color-qc: var(--qc);
+  --color-oral: var(--oral);
+
+  --color-q1: var(--q1);
+  --color-q2: var(--q2);
+  --color-q3: var(--q3);
+  --color-q4: var(--q4);
 }
 
+:root {
+  --paper: #f5f5f2;
+  --surface: #ffffff;
+  --sunken: #eeeee9;
+  --line: #e2e1db;
+  --ink: #171a21;
+  --ink-2: #4c5160;
+  --ink-3: #8a8e99;
+  --brand: #1d2b4f;
+  --brand-ink: #ffffff;
+  --brass: #a8823f;
+
+  --teoria: #3557a6;
+  --flash: #3f7d5c;
+  --qc: #b0731f;
+  --oral: #7a4b8f;
+
+  --q1: #b4433b;
+  --q2: #b5791f;
+  --q3: #3557a6;
+  --q4: #3f7d5c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1115;
+    --surface: #161920;
+    --sunken: #1c2029;
+    --line: #272b35;
+    --ink: #eceae4;
+    --ink-2: #b0b3bc;
+    --ink-3: #6f7480;
+    --brand: #d9c49a;
+    --brand-ink: #14161b;
+    --brass: #c9a463;
+
+    --teoria: #86a3e6;
+    --flash: #7fbf9a;
+    --qc: #e0a85a;
+    --oral: #b996cc;
+
+    --q1: #e2786f;
+    --q2: #e0a85a;
+    --q3: #86a3e6;
+    --q4: #7fbf9a;
+    color-scheme: dark;
+  }
+}
+
+html {
+  font-feature-settings: "ss01", "cv11";
+}
 body {
-  @apply bg-slate-50 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100;
+  @apply bg-paper font-sans text-ink antialiased;
+  font-size: 14.5px;
+}
+.eyebrow {
+  @apply text-[10.5px] font-semibold uppercase tracking-[0.14em] text-ink-3;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
+
+@keyframes respirar {
+  0%, 100% { transform: scale(1); opacity: 0.55; }
+  50% { transform: scale(1.12); opacity: 0.15; }
+}
+@keyframes surgir {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.respirar { animation: respirar 5s ease-in-out infinite; }
+.surgir { animation: surgir 0.35s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .respirar, .surgir { animation: none; }
 }

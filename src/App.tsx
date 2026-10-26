@@ -1,6 +1,9 @@
 import { useCallback, useEffect, useState } from "react";
-import { CalendarDays, DatabaseBackup, Target } from "lucide-react";
-import { contarAgendadas, fazerBackup, filaDoDia, listarMaterias, type ItemFila, type Materia } from "./db";
+import { BookMarked, CircleCheck, DatabaseBackup, LayoutDashboard, PlusCircle, Scale, X } from "lucide-react";
+import {
+  cargaProximosDias, concluidosHoje, contarAgendadas, fazerBackup, filaDoDia, listarMaterias,
+  type ItemFila, type Materia,
+} from "./db";
 import MetaDoDia from "./components/MetaDoDia";
 import ModalOlfativo from "./components/ModalOlfativo";
 import SessaoEstudo from "./components/SessaoEstudo";
@@ -8,16 +11,22 @@ import Cadastro from "./components/Cadastro";
 import Materias from "./components/Materias";
 
 type Aba = "hoje" | "cadastro" | "materias";
-const ABAS: { id: Aba; rotulo: string }[] = [
-  { id: "hoje", rotulo: "Meta do Dia" },
-  { id: "cadastro", rotulo: "Cadastrar" },
-  { id: "materias", rotulo: "Matérias & Gatilhos" },
-];
+const ABAS = [
+  { id: "hoje", rotulo: "Meta do Dia", Icone: LayoutDashboard },
+  { id: "cadastro", rotulo: "Cadastrar", Icone: PlusCircle },
+  { id: "materias", rotulo: "Matérias e gatilhos", Icone: BookMarked },
+] as const;
+
+export interface Painel {
+  fila: ItemFila[];
+  agendadas: number;
+  concluidos: number;
+  carga: { dia: string; n: number }[];
+}
 
 export default function App() {
   const [aba, setAba] = useState<Aba>("hoje");
-  const [fila, setFila] = useState<ItemFila[]>([]);
-  const [agendadas, setAgendadas] = useState(0);
+  const [painel, setPainel] = useState<Painel>({ fila: [], agendadas: 0, concluidos: 0, carga: [] });
   const [materias, setMaterias] = useState<Materia[]>([]);
   const [erro, setErro] = useState<string | null>(null);
   const [aviso, setAviso] = useState<string | null>(null);
@@ -27,9 +36,10 @@ export default function App() {
 
   const recarregar = useCallback(async () => {
     try {
-      const [f, a, m] = await Promise.all([filaDoDia(), contarAgendadas(), listarMaterias()]);
-      setFila(f);
-      setAgendadas(a);
+      const [fila, agendadas, concluidos, carga, m] = await Promise.all([
+        filaDoDia(), contarAgendadas(), concluidosHoje(), cargaProximosDias(), listarMaterias(),
+      ]);
+      setPainel({ fila, agendadas, concluidos, carga });
       setMaterias(m);
       setErro(null);
     } catch (e) {
@@ -58,67 +68,114 @@ export default function App() {
     try {
       setAviso(`Backup salvo em ${await fazerBackup()}`);
     } catch (e) {
-      setErro(`Falha no backup: ${e}`);
+      setErro(`Não foi possível gravar o backup: ${e}`);
     }
   }
 
+  const salvo = (msg: string) => {
+    setAviso(msg);
+    recarregar();
+  };
+
   return (
-    <div className="min-h-screen pb-12">
-      <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-900/90">
-        <div className="mx-auto flex max-w-6xl items-center gap-4 px-6 py-3.5">
-          <div className="grid h-10 w-10 place-items-center rounded-xl bg-blue-600 text-white shadow-sm">
-            <Target size={21} />
-          </div>
-          <div className="min-w-0 flex-1">
-            <h1 className="font-display text-xl font-semibold leading-tight">Orquestração Magistral</h1>
-            <p className="truncate text-[13px] font-medium text-slate-500 dark:text-slate-400">
-              Dr. Guilherme Soares Ferreira · OAB/MG 204.257
-            </p>
-          </div>
-          <span className="hidden items-center gap-1.5 text-sm font-medium text-slate-500 sm:flex">
-            <CalendarDays size={15} />
-            {new Date().toLocaleDateString("pt-BR", { weekday: "short", day: "2-digit", month: "short" })}
+    <div className="flex min-h-screen">
+      <aside className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col border-r border-line bg-surface px-4 py-6 md:flex">
+        <div className="flex items-center gap-2.5 px-2">
+          <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-brand-ink">
+            <Scale size={16} strokeWidth={1.75} />
           </span>
-          <button
-            onClick={backup}
-            className="flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 text-sm font-medium text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
-          >
-            <DatabaseBackup size={15} /> Backup
-          </button>
+          <div className="font-display text-[17px] font-medium leading-[1.1] tracking-tight">
+            Orquestração
+            <br />
+            <span className="italic text-brass">Magistral</span>
+          </div>
         </div>
-        <nav className="mx-auto flex max-w-6xl gap-1 px-6">
-          {ABAS.map((a) => (
+
+        <nav className="mt-9 flex flex-col gap-0.5">
+          {ABAS.map(({ id, rotulo, Icone }) => (
             <button
-              key={a.id}
-              onClick={() => setAba(a.id)}
-              className={`border-b-2 px-3 pb-2.5 text-sm font-semibold transition ${
-                aba === a.id
-                  ? "border-blue-600 text-blue-600 dark:text-blue-400"
-                  : "border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
+              key={id}
+              onClick={() => setAba(id)}
+              className={`flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left text-[13.5px] font-medium transition-colors ${
+                aba === id ? "bg-sunken text-ink" : "text-ink-2 hover:bg-sunken/60 hover:text-ink"
               }`}
             >
-              {a.rotulo}
+              <Icone size={16} strokeWidth={1.75} className={aba === id ? "text-brass" : ""} />
+              {rotulo}
+              {id === "hoje" && painel.fila.length > 0 && (
+                <span className="num ml-auto rounded-full bg-brand px-1.5 text-[11px] font-semibold text-brand-ink">
+                  {painel.fila.length}
+                </span>
+              )}
             </button>
           ))}
         </nav>
-      </header>
 
-      <main className="mx-auto mt-6 max-w-6xl px-6">
-        {erro && (
-          <div className="mb-5 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700 dark:border-red-900 dark:bg-red-950 dark:text-red-300">
-            {erro.includes("plugin") || erro.includes("invoke")
-              ? "O banco local só está disponível no aplicativo. Rode com `npm run tauri dev`."
-              : erro}
+        <div className="mt-auto rounded-xl border border-line p-3.5">
+          <div className="eyebrow">Dados locais</div>
+          <p className="mt-1.5 text-[12px] leading-relaxed text-ink-2">
+            Histórico SM-2 salvo neste computador. Faça um backup semanal.
+          </p>
+          <button
+            onClick={backup}
+            className="mt-3 flex w-full items-center justify-center gap-1.5 rounded-lg border border-line py-1.5 text-[12.5px] font-medium text-ink-2 transition-colors hover:border-brass hover:text-ink"
+          >
+            <DatabaseBackup size={14} strokeWidth={1.75} /> Fazer backup
+          </button>
+        </div>
+      </aside>
+
+      <div className="min-w-0 flex-1">
+        <header className="sticky top-0 z-20 border-b border-line bg-paper/85 backdrop-blur-md">
+          <div className="mx-auto flex max-w-5xl items-center gap-4 px-8 py-4">
+            <div className="min-w-0 flex-1">
+              <div className="text-[13.5px] font-semibold">Dr. Guilherme Soares Ferreira</div>
+              <div className="num text-[12px] tracking-wide text-ink-3">OAB/MG 204.257</div>
+            </div>
+            <div className="hidden text-right sm:block">
+              <div className="text-[13px] font-medium text-ink-2 first-letter:uppercase">
+                {new Date().toLocaleDateString("pt-BR", { weekday: "long" })}
+              </div>
+              <div className="num text-[12px] text-ink-3">
+                {new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" })}
+              </div>
+            </div>
+            <span className="grid h-9 w-9 place-items-center rounded-full border border-brass/40 font-display text-[15px] italic text-brass">
+              GS
+            </span>
           </div>
-        )}
-        {aba === "hoje" && <MetaDoDia fila={fila} agendadas={agendadas} materias={materias} onIniciar={setItem} />}
-        {aba === "cadastro" && (
-          <Cadastro materias={materias} onSalvo={(msg) => { setAviso(msg); recarregar(); }} onErro={setErro} />
-        )}
-        {aba === "materias" && (
-          <Materias materias={materias} onSalvo={(msg) => { setAviso(msg); recarregar(); }} onErro={setErro} />
-        )}
-      </main>
+          {/* Navegação compacta para janelas estreitas */}
+          <nav className="flex gap-1 px-6 pb-2 md:hidden">
+            {ABAS.map(({ id, rotulo }) => (
+              <button
+                key={id}
+                onClick={() => setAba(id)}
+                className={`rounded-md px-2.5 py-1 text-[13px] font-medium ${aba === id ? "bg-sunken text-ink" : "text-ink-3"}`}
+              >
+                {rotulo}
+              </button>
+            ))}
+          </nav>
+        </header>
+
+        <main className="mx-auto max-w-5xl px-8 pb-16 pt-8">
+          {erro && (
+            <div className="mb-6 flex items-start gap-3 rounded-xl border border-q1/30 bg-q1/5 px-4 py-3 text-[13px] text-q1">
+              <span className="flex-1">
+                {erro.includes("plugin") || erro.includes("invoke")
+                  ? "O banco local só está disponível no aplicativo. Rode com `npm run tauri dev`."
+                  : erro}
+              </span>
+              <button onClick={() => setErro(null)} aria-label="Fechar aviso"><X size={15} /></button>
+            </div>
+          )}
+          <div key={aba} className="surgir">
+            {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} />}
+            {aba === "cadastro" && <Cadastro materias={materias} onSalvo={salvo} onErro={setErro} />}
+            {aba === "materias" && <Materias materias={materias} onSalvo={salvo} onErro={setErro} />}
+          </div>
+        </main>
+      </div>
 
       {item && !ambientePronto && (
         <ModalOlfativo item={item} onConfirmar={() => setAmbientePronto(true)} onCancelar={() => encerrar()} />
@@ -126,8 +183,8 @@ export default function App() {
       {item && ambientePronto && <SessaoEstudo item={item} onEncerrar={encerrar} onErro={setErro} />}
 
       {aviso && (
-        <div className="fixed bottom-6 left-1/2 z-50 max-w-[90%] -translate-x-1/2 rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white shadow-xl dark:bg-white dark:text-slate-900">
-          {aviso}
+        <div className="surgir fixed bottom-6 left-1/2 z-50 flex max-w-[90%] -translate-x-1/2 items-center gap-2.5 rounded-full bg-ink py-2.5 pl-3.5 pr-5 text-[13px] font-medium text-paper shadow-lg">
+          <CircleCheck size={16} className="text-brass" /> {aviso}
         </div>
       )}
     </div>

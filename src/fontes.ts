@@ -1,9 +1,10 @@
 import { BookOpen, Layers, ListChecks, Mic, type LucideIcon } from "lucide-react";
 import type { Fonte } from "./sm2";
 
-export const FONTES: Record<Fonte, { rotulo: string; Icone: LucideIcon; cor: string }> = {
-  pdf: { rotulo: "Aula PDF (Teoria)", Icone: BookOpen, cor: "text-blue-600 bg-blue-50 dark:text-blue-400 dark:bg-blue-950" },
-  flashcard: { rotulo: "Flashcard (DoD)", Icone: Layers, cor: "text-emerald-600 bg-emerald-50 dark:text-emerald-400 dark:bg-emerald-950" },
-  qconcursos: { rotulo: "Caderno Qconcursos", Icone: ListChecks, cor: "text-amber-600 bg-amber-50 dark:text-amber-400 dark:bg-amber-950" },
-  oral: { rotulo: "Prova Oral", Icone: Mic, cor: "text-violet-600 bg-violet-50 dark:text-violet-400 dark:bg-violet-950" },
+/** Cada fonte tem uma cor de token; `texto`/`fundo`/`ponto` são classes Tailwind prontas. */
+export const FONTES: Record<Fonte, { rotulo: string; curto: string; Icone: LucideIcon; texto: string; fundo: string; ponto: string }> = {
+  pdf: { rotulo: "Aula em PDF", curto: "Teoria", Icone: BookOpen, texto: "text-teoria", fundo: "bg-teoria/10", ponto: "bg-teoria" },
+  flashcard: { rotulo: "Flashcard · Dizer o Direito", curto: "Flashcard", Icone: Layers, texto: "text-flash", fundo: "bg-flash/10", ponto: "bg-flash" },
+  qconcursos: { rotulo: "Caderno Qconcursos", curto: "Questões", Icone: ListChecks, texto: "text-qc", fundo: "bg-qc/10", ponto: "bg-qc" },
+  oral: { rotulo: "Prova Oral", curto: "Oral", Icone: Mic, texto: "text-oral", fundo: "bg-oral/10", ponto: "bg-oral" },
 };
