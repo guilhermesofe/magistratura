@@ -22,6 +22,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/003_adm_intensivo_i.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 4,
+            description: "direito administrativo intensivo i completo",
+            sql: include_str!("../migrations/004_adm_intensivo_i_completo.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

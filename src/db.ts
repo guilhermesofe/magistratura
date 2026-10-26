@@ -76,10 +76,13 @@ const SELECT_ITENS = `
   JOIN materias m ON m.id = i.materia_id
   JOIN sm2_estado s ON s.item_id = i.id`;
 
-/** Meta do dia: tudo o que vence hoje ou está atrasado. */
+/**
+ * Meta do dia: tudo o que vence hoje ou está atrasado. No mesmo dia, segue a
+ * ordem de matéria e título, para que "Aula 01" venha antes de "Aula 07".
+ */
 export async function filaDoDia(): Promise<ItemFila[]> {
   return (await db()).select(
-    `${SELECT_ITENS} WHERE s.proxima_revisao <= $1 ORDER BY s.proxima_revisao, i.id`,
+    `${SELECT_ITENS} WHERE s.proxima_revisao <= $1 ORDER BY s.proxima_revisao, m.nome, i.titulo`,
     [dataLocal()],
   );
 }

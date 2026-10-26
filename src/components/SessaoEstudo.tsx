@@ -120,7 +120,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
                   aria-label="Caminho do arquivo PDF"
                   value={caminhoPdf}
                   onChange={(e) => setCaminhoPdf(e.target.value)}
-                  placeholder="Vincule o PDF: C:\\Estudos\\Administrativo\\Aula 07.pdf"
+                  placeholder="Vincule o PDF: C:\Estudos\Administrativo\Aula 07.pdf"
                   className="min-w-0 flex-1 rounded-md border border-line bg-surface px-3.5 py-2.5 text-[13.5px] outline-none placeholder:text-ink-3 focus:border-brass"
                 />
                 <button type="submit" className="rounded-md border border-line px-4 text-[13px] font-medium text-ink-2 hover:border-brass hover:text-ink">
