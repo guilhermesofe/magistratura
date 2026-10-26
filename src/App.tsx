@@ -21,7 +21,7 @@ type Aba = "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosid
 const ABAS = [
   { id: "hoje", rotulo: "Meta do Dia", Icone: LayoutDashboard },
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
-  { id: "edital", rotulo: "Edital TJMG", Icone: MapaIcone },
+  { id: "edital", rotulo: "Editais TJMG e TJBA", Icone: MapaIcone },
   { id: "questoes", rotulo: "Questões comentadas", Icone: ListChecks },
   { id: "curiosidades", rotulo: "Curiosidades", Icone: Lightbulb },
   { id: "cadastro", rotulo: "Cadastrar", Icone: PlusCircle },
