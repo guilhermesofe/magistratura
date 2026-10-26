@@ -5,10 +5,10 @@ import type { PDFDocumentProxy } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import { ExternalLink, Minus, Plus, X } from "lucide-react";
 import type { Arquivo } from "../db";
+import { MATERIAL } from "../materiais";
 
 pdfjs.GlobalWorkerOptions.workerSrc = workerUrl;
 
-const ROTULO = { apostila: "Apostila", slide: "Slide", outro: "PDF" } as const;
 const ZOOM = [0.6, 0.8, 1, 1.25, 1.5, 2];
 
 /**
@@ -58,9 +58,9 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
   const escala = ZOOM[nivel];
 
   return createPortal(
-    <div className="fixed inset-0 z-50 flex flex-col bg-sunken" role="dialog" aria-modal="true" aria-label={`${ROTULO[arquivo.tipo]}: ${titulo}`}>
+    <div className="fixed inset-0 z-50 flex flex-col bg-sunken" role="dialog" aria-modal="true" aria-label={`${MATERIAL[arquivo.tipo].rotulo}: ${titulo}`}>
       <div className="flex items-center gap-3 border-b border-line bg-paper px-5 py-3">
-        <span className="eyebrow text-brass">{ROTULO[arquivo.tipo]}</span>
+        <span className="eyebrow text-brass">{MATERIAL[arquivo.tipo].rotulo}</span>
         <span className="min-w-0 flex-1 truncate text-[13.5px] font-medium">{titulo}</span>
         {doc && (
           <span className="num text-[12.5px] text-ink-3">

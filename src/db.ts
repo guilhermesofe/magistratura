@@ -162,16 +162,18 @@ export async function fazerBackup(): Promise<string> {
   return pasta;
 }
 
-/* ---------- Biblioteca de PDFs ---------- */
+/* ---------- Biblioteca (PDFs, contos, músicas, imagens) ---------- */
 
 export async function listarArquivos(itemId: number): Promise<Arquivo[]> {
   return (await db()).select(
-    "SELECT * FROM arquivos WHERE item_id = $1 ORDER BY CASE tipo WHEN 'apostila' THEN 0 WHEN 'slide' THEN 1 ELSE 2 END, id",
+    `SELECT * FROM arquivos WHERE item_id = $1
+     ORDER BY CASE tipo WHEN 'apostila' THEN 0 WHEN 'slide' THEN 1 WHEN 'resumo' THEN 2 WHEN 'mapa_mental' THEN 3
+                        WHEN 'conto' THEN 4 WHEN 'imagem' THEN 5 WHEN 'musica' THEN 6 ELSE 7 END, id`,
     [itemId],
   );
 }
 
-/** Copia o PDF para a biblioteca do app e o liga ao item. */
+/** Copia o arquivo para a biblioteca do app e o liga ao item. */
 export async function anexarArquivo(itemId: number, origem: string, tipo?: TipoArquivo) {
   const nomeOriginal = nomeDoCaminho(origem);
   const arquivo = await invoke<string>("importar_pdf", { origem });
@@ -186,7 +188,7 @@ export async function removerArquivo(a: Arquivo) {
   await invoke("excluir_pdf", { nome: a.arquivo });
 }
 
-export async function lerArquivo(a: Arquivo): Promise<ArrayBuffer> {
+export async function lerArquivo(a: Pick<Arquivo, "arquivo">): Promise<ArrayBuffer> {
   return invoke<ArrayBuffer>("ler_pdf", { nome: a.arquivo });
 }
 
@@ -227,7 +229,7 @@ export interface RelatorioImportacao {
 }
 
 /**
- * Importa vários PDFs de uma vez, ligando cada um à aula do curso pelo número
+ * Importa vários arquivos de uma vez, ligando cada um à aula do curso pelo número
  * no nome do arquivo. Arquivos já importados com o mesmo nome são ignorados.
  */
 export async function importarLote(materiaId: number, curso: string, caminhos: string[]): Promise<RelatorioImportacao> {

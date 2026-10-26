@@ -1,15 +1,14 @@
 import { useCallback, useEffect, useState } from "react";
 import { open } from "@tauri-apps/plugin-dialog";
 import { openPath } from "@tauri-apps/plugin-opener";
-import { BookOpen, FileText, Presentation, Plus, Trash2 } from "lucide-react";
+import { Plus, Trash2 } from "lucide-react";
 import { anexarArquivo, caminhoArquivo, lerArquivo, listarArquivos, removerArquivo, type Arquivo } from "../db";
-import Leitor from "./Leitor";
+import { MATERIAL } from "../materiais";
+import { EXTENSOES } from "../nomes";
+import Visualizador from "./Visualizador";
 
-const ICONE = { apostila: BookOpen, slide: Presentation, outro: FileText } as const;
-const ROTULO = { apostila: "Apostila", slide: "Slide", outro: "PDF" } as const;
-
-/** Apostila, slide e demais PDFs guardados na biblioteca do Verlex para uma aula. */
-export default function PdfsDaAula({ itemId, titulo, onErro, abrirPrimeiro = false }: {
+/** Apostila, slide, contos, músicas e imagens guardados no Verlex para uma aula. */
+export default function MaterialDaAula({ itemId, titulo, onErro, abrirPrimeiro = false }: {
   itemId: number; titulo: string; onErro: (e: string) => void; abrirPrimeiro?: boolean;
 }) {
   const [arquivos, setArquivos] = useState<Arquivo[] | null>(null);
@@ -35,7 +34,7 @@ export default function PdfsDaAula({ itemId, titulo, onErro, abrirPrimeiro = fal
 
   async function adicionar() {
     try {
-      const escolhidos = await open({ multiple: true, filters: [{ name: "PDF", extensions: ["pdf"] }] });
+      const escolhidos = await open({ multiple: true, filters: [{ name: "Material de estudo", extensions: EXTENSOES }] });
       if (!escolhidos) return;
       for (const caminho of escolhidos) await anexarArquivo(itemId, caminho);
       await recarregar();
@@ -62,12 +61,12 @@ export default function PdfsDaAula({ itemId, titulo, onErro, abrirPrimeiro = fal
       <div className="eyebrow mb-3">Material da aula</div>
       <ul className="overflow-hidden rounded-md border border-line bg-surface">
         {arquivos?.map((a) => {
-          const Icone = ICONE[a.tipo];
+          const { rotulo, Icone } = MATERIAL[a.tipo];
           return (
             <li key={a.id} className="flex items-center gap-3 border-b border-line px-4 py-3">
               <span className="grid h-9 w-9 shrink-0 place-items-center rounded-md bg-sunken text-ink-2"><Icone size={17} strokeWidth={1.75} /></span>
               <button onClick={() => setAberto(a)} className="min-w-0 flex-1 text-left">
-                <span className="block text-[14px] font-medium">{ROTULO[a.tipo]}</span>
+                <span className="block text-[14px] font-medium">{rotulo}</span>
                 <span className="block truncate text-[12px] text-ink-3">{a.nome_original}</span>
               </button>
               {confirmar === a.id ? (
@@ -79,7 +78,7 @@ export default function PdfsDaAula({ itemId, titulo, onErro, abrirPrimeiro = fal
               ) : (
                 <>
                   <button onClick={() => setAberto(a)} className="rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink hover:opacity-90">
-                    Ler aqui
+                    {a.tipo === "musica" ? "Ouvir" : "Abrir aqui"}
                   </button>
                   <button onClick={() => abrirFora(a)} className="rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
                     Abrir fora
@@ -93,17 +92,17 @@ export default function PdfsDaAula({ itemId, titulo, onErro, abrirPrimeiro = fal
           );
         })}
         {arquivos?.length === 0 && (
-          <li className="border-b border-line px-4 py-4 text-[13px] text-ink-3">Nenhum PDF guardado para esta aula ainda.</li>
+          <li className="border-b border-line px-4 py-4 text-[13px] text-ink-3">Nenhum material guardado para esta aula ainda.</li>
         )}
         <li>
           <button onClick={adicionar} className="flex w-full items-center gap-2 px-4 py-3 text-[13px] font-medium text-ink-2 hover:bg-sunken/50 hover:text-ink">
-            <Plus size={15} /> Adicionar PDF (apostila, slide ou outro)
+            <Plus size={15} /> Adicionar material (PDF, conto, música, imagem)
           </button>
         </li>
       </ul>
 
       {aberto && (
-        <Leitor arquivo={aberto} titulo={titulo} carregar={carregar} onAbrirFora={() => abrirFora(aberto)} onFechar={() => setAberto(null)} />
+        <Visualizador arquivo={aberto} titulo={titulo} carregar={carregar} onAbrirFora={() => abrirFora(aberto)} onFechar={() => setAberto(null)} />
       )}
     </div>
   );

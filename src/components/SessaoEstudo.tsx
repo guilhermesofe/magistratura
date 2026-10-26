@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { openPath, openUrl } from "@tauri-apps/plugin-opener";
 import { ArrowUpRight, BookOpen, Check, ExternalLink, Flame, Music, X } from "lucide-react";
 import { concluirInedita, registrarRevisao, type ItemFila } from "../db";
-import PdfsDaAula from "./PdfsDaAula";
+import MaterialDaAula from "./MaterialDaAula";
 import { FONTES } from "../fontes";
 import { BOTOES, urlYoutube } from "../sm2";
 
@@ -107,7 +107,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
               <Acao onClick={() => openPath(item.caminho_pdf!).catch((e) => onErro(String(e)))} Icone={BookOpen}
                 titulo="Abrir PDF vinculado" detalhe={item.caminho_pdf} />
             )}
-            <PdfsDaAula itemId={item.id} titulo={item.titulo} onErro={onErro} />
+            <MaterialDaAula itemId={item.id} titulo={item.titulo} onErro={onErro} />
           </div>
         )}
 

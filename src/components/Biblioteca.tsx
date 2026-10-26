@@ -5,6 +5,7 @@ import {
   importarLote, listarAulasDoCurso, listarCursos,
   type AulaDoCurso, type Materia, type RelatorioImportacao,
 } from "../db";
+import { EXTENSOES } from "../nomes";
 
 const campo = "rounded-md border border-line bg-surface px-3 py-2 text-[13.5px] text-ink outline-none focus:border-brass";
 
@@ -47,13 +48,13 @@ export default function Biblioteca({ materias, onErro, onSalvo }: {
   async function importar() {
     if (materiaId === null || !curso) return;
     try {
-      const escolhidos = await open({ multiple: true, filters: [{ name: "PDF", extensions: ["pdf"] }] });
+      const escolhidos = await open({ multiple: true, filters: [{ name: "Material de estudo", extensions: EXTENSOES }] });
       if (!escolhidos?.length) return;
       setImportando(true);
       const r = await importarLote(materiaId, curso, escolhidos);
       setRelatorio(r);
       recarregarAulas();
-      onSalvo(`${r.ligados.length} ${r.ligados.length === 1 ? "PDF guardado" : "PDFs guardados"} no Verlex.`);
+      onSalvo(`${r.ligados.length} ${r.ligados.length === 1 ? "arquivo guardado" : "arquivos guardados"} no Verlex.`);
     } catch (e) {
       onErro(String(e));
     } finally {
@@ -66,11 +67,12 @@ export default function Biblioteca({ materias, onErro, onSalvo }: {
   return (
     <div>
       <div className="eyebrow"><span className="text-brass">§</span> Biblioteca</div>
-      <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">Apostilas e slides</h1>
+      <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">Apostilas, slides e material de apoio</h1>
       <p className="mb-8 mt-2 max-w-xl text-[14px] leading-relaxed text-ink-2">
-        Os PDFs são copiados para dentro do Verlex e abrem no leitor do próprio programa, mesmo sem internet.
+        Os arquivos são copiados para dentro do Verlex e abrem no próprio programa, mesmo sem internet.
         Selecione vários de uma vez: cada <span className="font-medium text-ink">Aula_N.pdf</span> e{" "}
-        <span className="font-medium text-ink">Slide_N.pdf</span> vai para a aula de número N do curso escolhido.
+        <span className="font-medium text-ink">Slide_N.pdf</span> vai para a aula N do curso escolhido. Contos, músicas
+        e mapas mentais sem número no nome são adicionados pela própria aula, em <span className="font-medium text-ink">Material da aula</span>.
       </p>
 
       <div className="mb-6 flex flex-wrap items-end gap-3">
@@ -92,7 +94,7 @@ export default function Biblioteca({ materias, onErro, onSalvo }: {
           disabled={!curso || importando}
           className="flex items-center gap-2 rounded-md bg-brand px-4 py-2.5 text-[13.5px] font-semibold text-brand-ink hover:opacity-90 disabled:opacity-40"
         >
-          <FolderInput size={16} /> {importando ? "Guardando…" : "Importar PDFs"}
+          <FolderInput size={16} /> {importando ? "Guardando…" : "Importar arquivos"}
         </button>
       </div>
 

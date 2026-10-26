@@ -111,3 +111,23 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .respirar, .surgir { animation: none; }
 }
+
+/* Contos e resumos (.docx) convertidos para leitura dentro do app */
+.documento {
+  @apply text-[16px] leading-[1.75] text-ink-2;
+}
+.documento h1,
+.documento h2,
+.documento h3 {
+  @apply mb-4 font-display font-normal text-ink;
+}
+.documento h1 { @apply text-[30px]; }
+.documento h2 { @apply mt-8 text-[22px]; }
+.documento p { @apply mb-4; }
+.documento p:first-child strong:only-child,
+.documento > p:first-child { @apply font-display text-[26px] leading-tight text-ink; }
+.documento ul, .documento ol { @apply mb-4 pl-6; }
+.documento ul { @apply list-disc; }
+.documento ol { @apply list-decimal; }
+.documento strong { @apply text-ink; }
+.documento img { @apply my-4 rounded-sm; }
