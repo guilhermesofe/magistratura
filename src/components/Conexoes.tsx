@@ -1,18 +1,21 @@
 import { useEffect, useState } from "react";
-import { ChevronDown, GitMerge, Languages } from "lucide-react";
-import { glossarioDoItem, paralelosDoItem, type Paralelo, type Verbete } from "../db";
+import { ChevronDown, GitMerge, Languages, Lightbulb } from "lucide-react";
+import { curiosidadesDoItem, glossarioDoItem, paralelosDoItem, type Curiosidade, type Paralelo, type Verbete } from "../db";
+import { CartaoCuriosidade } from "./Curiosidades";
 
 /** Na revisão: paralelos com outras matérias e a origem dos termos da aula. */
-export default function Conexoes({ itemId, onErro }: { itemId: number; onErro: (e: string) => void }) {
+export default function Conexoes({ itemId, materiaId, onErro }: { itemId: number; materiaId: number; onErro: (e: string) => void }) {
   const [paralelos, setParalelos] = useState<Paralelo[]>([]);
   const [verbetes, setVerbetes] = useState<Verbete[]>([]);
+  const [curiosidades, setCuriosidades] = useState<Curiosidade[]>([]);
 
   useEffect(() => {
     paralelosDoItem(itemId).then(setParalelos).catch((e) => onErro(String(e)));
     glossarioDoItem(itemId).then(setVerbetes).catch((e) => onErro(String(e)));
-  }, [itemId, onErro]);
+    curiosidadesDoItem(itemId, materiaId).then(setCuriosidades).catch((e) => onErro(String(e)));
+  }, [itemId, materiaId, onErro]);
 
-  if (!paralelos.length && !verbetes.length) return null;
+  if (!paralelos.length && !verbetes.length && !curiosidades.length) return null;
 
   return (
     <div className="mt-10 flex flex-col gap-8">
@@ -21,6 +24,14 @@ export default function Conexoes({ itemId, onErro }: { itemId: number; onErro: (
           <div className="eyebrow mb-3 flex items-center gap-1.5"><GitMerge size={12} className="text-brass" /> Paralelos com outras matérias</div>
           <div className="flex flex-col gap-3">
             {paralelos.map((p) => <CartaoParalelo key={p.id} p={p} />)}
+          </div>
+        </section>
+      )}
+      {curiosidades.length > 0 && (
+        <section>
+          <div className="eyebrow mb-3 flex items-center gap-1.5"><Lightbulb size={12} className="text-brass" /> Curiosidade jurídica</div>
+          <div className="flex flex-col gap-3">
+            {curiosidades.map((c) => <CartaoCuriosidade key={c.id} c={c} />)}
           </div>
         </section>
       )}

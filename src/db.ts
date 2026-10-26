@@ -373,3 +373,74 @@ export async function glossarioDoItem(itemId: number, limite = 6): Promise<Verbe
 export async function glossarioCompleto(): Promise<Verbete[]> {
   return (await db()).select("SELECT id, termo, origem, sentido FROM glossario ORDER BY termo");
 }
+
+// ---------- Curiosidades jurídicas (pacote local) ----------
+
+export interface Curiosidade {
+  id: number;
+  numero: string;
+  titulo: string;
+  texto: string;
+  referencias: string | null;
+  atualizacao: string | null;
+  materia: string | null;
+}
+
+interface PacoteCuriosidades {
+  tipo: string;
+  fonte: string;
+  itens: {
+    numero: string; titulo: string; texto: string; referencias: string[];
+    atualizacao: string | null; materia: string; aulas: { curso: string; aula: number }[];
+  }[];
+}
+
+/** Importa (ou reimporta) um pacote de curiosidades e liga cada uma à matéria e às aulas. */
+export async function importarCuriosidades(caminho: string): Promise<{ total: number; comAula: number }> {
+  const pacote = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as PacoteCuriosidades;
+  if (pacote.tipo !== "verlex-curiosidades") throw new Error("Este arquivo não é um pacote de curiosidades do VerLex.");
+  const d = await db();
+  const materias = new Map((await listarMaterias()).map((m) => [m.nome, m.id]));
+  let comAula = 0;
+  for (const c of pacote.itens) {
+    const materiaId = materias.get(c.materia) ?? null;
+    await d.execute(
+      `INSERT INTO curiosidades (fonte, numero, titulo, texto, referencias, atualizacao, materia_id)
+       VALUES ($1, $2, $3, $4, $5, $6, $7)
+       ON CONFLICT (fonte, numero) DO UPDATE SET titulo = excluded.titulo, texto = excluded.texto,
+         referencias = excluded.referencias, atualizacao = excluded.atualizacao, materia_id = excluded.materia_id`,
+      [pacote.fonte, c.numero, c.titulo, c.texto, c.referencias.join("\n") || null, c.atualizacao, materiaId],
+    );
+    const [{ id }] = await d.select<{ id: number }[]>("SELECT id FROM curiosidades WHERE fonte = $1 AND numero = $2", [pacote.fonte, c.numero]);
+    await d.execute("DELETE FROM curiosidade_itens WHERE curiosidade_id = $1", [id]);
+    for (const a of c.aulas) {
+      const r = await d.execute(
+        `INSERT OR IGNORE INTO curiosidade_itens (curiosidade_id, item_id)
+         SELECT $1, i.id FROM itens i WHERE i.materia_id = $2 AND i.curso = $3 AND i.aula = $4`,
+        [id, materiaId, a.curso, a.aula],
+      );
+      if (r.rowsAffected) comAula++;
+    }
+  }
+  return { total: pacote.itens.length, comAula };
+}
+
+const SELECT_CURIOSIDADE = `SELECT c.id, c.numero, c.titulo, c.texto, c.referencias, c.atualizacao, m.nome AS materia
+  FROM curiosidades c LEFT JOIN materias m ON m.id = c.materia_id`;
+
+/** As da aula; se a aula não tiver nenhuma, uma da matéria, que muda a cada dia. */
+export async function curiosidadesDoItem(itemId: number, materiaId: number): Promise<Curiosidade[]> {
+  const d = await db();
+  const daAula = await d.select<Curiosidade[]>(
+    `${SELECT_CURIOSIDADE} JOIN curiosidade_itens ci ON ci.curiosidade_id = c.id WHERE ci.item_id = $1 ORDER BY c.id`, [itemId]);
+  if (daAula.length) return daAula;
+  const dia = Math.floor(Date.now() / 86_400_000);
+  return d.select<Curiosidade[]>(
+    `${SELECT_CURIOSIDADE} WHERE c.materia_id = $1 ORDER BY c.id
+     LIMIT 1 OFFSET (($2 + $3) % MAX(1, (SELECT COUNT(*) FROM curiosidades WHERE materia_id = $1)))`,
+    [materiaId, dia, itemId]);
+}
+
+export async function todasCuriosidades(): Promise<Curiosidade[]> {
+  return (await db()).select(`${SELECT_CURIOSIDADE} ORDER BY m.nome, c.id`);
+}

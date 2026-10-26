@@ -151,3 +151,17 @@ mod testes {
         assert_eq!(ano_do_pdf(c), None);
     }
 }
+
+/// Lê um pacote de conteúdo (.json) escolhido pelo usuário no diálogo de arquivos.
+#[tauri::command]
+pub fn ler_pacote(caminho: String) -> Result<String, String> {
+    let c = Path::new(&caminho);
+    if c.extension().and_then(|e| e.to_str()).map(|e| e.eq_ignore_ascii_case("json")) != Some(true) {
+        return Err("Escolha um arquivo .json".into());
+    }
+    let tam = fs::metadata(c).map_err(|e| e.to_string())?.len();
+    if tam > 50 * 1024 * 1024 {
+        return Err("Pacote grande demais".into());
+    }
+    fs::read_to_string(c).map_err(|e| e.to_string())
+}

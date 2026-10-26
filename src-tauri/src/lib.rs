@@ -206,6 +206,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/033_link_g7.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 34,
+            description: "curiosidades juridicas",
+            sql: include_str!("../migrations/034_curiosidades.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
@@ -226,6 +232,7 @@ pub fn run() {
             arquivos::caminho_pdf,
             arquivos::excluir_pdf,
             arquivos::preparar_backup,
+            arquivos::ler_pacote,
             sites::abrir_site,
             sites::endereco_do_site,
             sites::salvar_credencial,

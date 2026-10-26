@@ -176,7 +176,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
           </div>
         )}
 
-        {(item.status === "revisao" || item.fonte === "pdf") && <Conexoes itemId={item.id} onErro={onErro} />}
+        {(item.status === "revisao" || item.fonte === "pdf") && <Conexoes itemId={item.id} materiaId={item.materia_id} onErro={onErro} />}
 
         <div className="mt-14 border-t border-line pt-8">
           {item.status === "inedita" ? (
