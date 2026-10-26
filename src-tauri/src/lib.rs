@@ -180,6 +180,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/029_tributario_intensivo_ii.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 30,
+            description: "defesa do patrimonio publico",
+            sql: include_str!("../migrations/030_defesa_patrimonio_publico.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
