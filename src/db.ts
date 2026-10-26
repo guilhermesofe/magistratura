@@ -1,6 +1,8 @@
 import Database from "@tauri-apps/plugin-sql";
-import { documentDir, join } from "@tauri-apps/api/path";
+import { invoke } from "@tauri-apps/api/core";
+import { join } from "@tauri-apps/api/path";
 import { calcularSm2, dataLocal, type Fonte } from "./sm2";
+import { nomeDoCaminho, numeroPeloNome, tipoPeloNome, type TipoArquivo } from "./nomes";
 
 export interface Materia {
   id: number;
@@ -22,6 +24,9 @@ export interface ItemFila {
   verso: string | null;
   url_caderno: string | null;
   data_zero: string | null;
+  curso: string | null;
+  aula: number | null;
+  n_arquivos: number;
   ef: number;
   repeticoes: number;
   intervalo: number;
@@ -29,11 +34,22 @@ export interface ItemFila {
   status: "inedita" | "revisao";
 }
 
+export type { TipoArquivo };
+
+export interface Arquivo {
+  id: number;
+  item_id: number;
+  tipo: TipoArquivo;
+  nome_original: string;
+  arquivo: string;
+}
+
 export interface NovoItem {
   materia_id: number;
   fonte: Fonte;
   titulo: string;
-  caminho_pdf?: string;
+  curso?: string;
+  aula?: number;
   frente?: string;
   verso?: string;
   url_caderno?: string;
@@ -71,18 +87,19 @@ export async function salvarMateria(m: Omit<Materia, "id"> & { id?: number }) {
 
 const SELECT_ITENS = `
   SELECT i.*, m.nome AS materia, m.gatilho_sonoro, m.gatilho_olfativo,
-         s.ef, s.repeticoes, s.intervalo, s.proxima_revisao, s.status
+         s.ef, s.repeticoes, s.intervalo, s.proxima_revisao, s.status,
+         (SELECT COUNT(*) FROM arquivos a WHERE a.item_id = i.id) AS n_arquivos
   FROM itens i
   JOIN materias m ON m.id = i.materia_id
   JOIN sm2_estado s ON s.item_id = i.id`;
 
 /**
  * Meta do dia: tudo o que vence hoje ou está atrasado. No mesmo dia, segue a
- * ordem de matéria e título, para que "Aula 01" venha antes de "Aula 07".
+ * ordem de matéria, curso e número da aula.
  */
 export async function filaDoDia(): Promise<ItemFila[]> {
   return (await db()).select(
-    `${SELECT_ITENS} WHERE s.proxima_revisao <= $1 ORDER BY s.proxima_revisao, m.nome, i.titulo`,
+    `${SELECT_ITENS} WHERE s.proxima_revisao <= $1 ORDER BY s.proxima_revisao, m.nome, i.curso, i.aula, i.titulo`,
     [dataLocal()],
   );
 }
@@ -102,9 +119,9 @@ export async function contarAgendadas(): Promise<number> {
 export async function adicionarItem(n: NovoItem) {
   const d = await db();
   const r = await d.execute(
-    `INSERT INTO itens (materia_id, fonte, titulo, caminho_pdf, frente, verso, url_caderno)
-     VALUES ($1, $2, $3, $4, $5, $6, $7)`,
-    [n.materia_id, n.fonte, n.titulo.trim(), n.caminho_pdf || null, n.frente || null, n.verso || null, n.url_caderno || null],
+    `INSERT INTO itens (materia_id, fonte, titulo, curso, aula, frente, verso, url_caderno)
+     VALUES ($1, $2, $3, $4, $5, $6, $7, $8)`,
+    [n.materia_id, n.fonte, n.titulo.trim(), n.curso?.trim() || null, n.aula ?? null, n.frente || null, n.verso || null, n.url_caderno || null],
   );
   await d.execute(
     "INSERT INTO sm2_estado (item_id, proxima_revisao, status) VALUES ($1, $2, $3)",
@@ -112,9 +129,6 @@ export async function adicionarItem(n: NovoItem) {
   );
 }
 
-export async function definirCaminhoPdf(itemId: number, caminho: string) {
-  await (await db()).execute("UPDATE itens SET caminho_pdf = $1 WHERE id = $2", [caminho.trim() || null, itemId]);
-}
 
 /** Conclui a aula inédita: registra a Data Zero e agenda a 1ª revisão para amanhã. */
 export async function concluirInedita(itemId: number) {
@@ -141,14 +155,102 @@ export async function registrarRevisao(item: ItemFila, qualidade: number) {
   return novo;
 }
 
-/** Cópia consistente do banco (VACUUM INTO) na pasta Documentos. */
+/** Backup em Documentos: cópia da biblioteca de PDFs + cópia consistente do banco. */
 export async function fazerBackup(): Promise<string> {
-  const destino = await join(
-    await documentDir(),
-    `Verlex-backup-${dataLocal()}-${Date.now()}.db`,
+  const pasta = await invoke<string>("preparar_backup", { pasta: `Verlex-backup-${dataLocal()}-${Date.now()}` });
+  await (await db()).execute("VACUUM INTO $1", [await join(pasta, "verlex.db")]);
+  return pasta;
+}
+
+/* ---------- Biblioteca de PDFs ---------- */
+
+export async function listarArquivos(itemId: number): Promise<Arquivo[]> {
+  return (await db()).select(
+    "SELECT * FROM arquivos WHERE item_id = $1 ORDER BY CASE tipo WHEN 'apostila' THEN 0 WHEN 'slide' THEN 1 ELSE 2 END, id",
+    [itemId],
   );
-  await (await db()).execute("VACUUM INTO $1", [destino]);
-  return destino;
+}
+
+/** Copia o PDF para a biblioteca do app e o liga ao item. */
+export async function anexarArquivo(itemId: number, origem: string, tipo?: TipoArquivo) {
+  const nomeOriginal = nomeDoCaminho(origem);
+  const arquivo = await invoke<string>("importar_pdf", { origem });
+  await (await db()).execute(
+    "INSERT INTO arquivos (item_id, tipo, nome_original, arquivo) VALUES ($1, $2, $3, $4)",
+    [itemId, tipo ?? tipoPeloNome(nomeOriginal), nomeOriginal, arquivo],
+  );
+}
+
+export async function removerArquivo(a: Arquivo) {
+  await (await db()).execute("DELETE FROM arquivos WHERE id = $1", [a.id]);
+  await invoke("excluir_pdf", { nome: a.arquivo });
+}
+
+export async function lerArquivo(a: Arquivo): Promise<ArrayBuffer> {
+  return invoke<ArrayBuffer>("ler_pdf", { nome: a.arquivo });
+}
+
+export async function caminhoArquivo(a: Arquivo): Promise<string> {
+  return invoke<string>("caminho_pdf", { nome: a.arquivo });
+}
+
+export interface AulaDoCurso {
+  id: number;
+  aula: number;
+  titulo: string;
+  apostilas: number;
+  slides: number;
+}
+
+export async function listarCursos(materiaId: number): Promise<string[]> {
+  const r = await (await db()).select<{ curso: string }[]>(
+    "SELECT DISTINCT curso FROM itens WHERE materia_id = $1 AND curso IS NOT NULL ORDER BY curso",
+    [materiaId],
+  );
+  return r.map((x) => x.curso);
+}
+
+export async function listarAulasDoCurso(materiaId: number, curso: string): Promise<AulaDoCurso[]> {
+  return (await db()).select(
+    `SELECT i.id, i.aula, i.titulo,
+            (SELECT COUNT(*) FROM arquivos a WHERE a.item_id = i.id AND a.tipo = 'apostila') AS apostilas,
+            (SELECT COUNT(*) FROM arquivos a WHERE a.item_id = i.id AND a.tipo = 'slide') AS slides
+     FROM itens i WHERE i.materia_id = $1 AND i.curso = $2 AND i.aula IS NOT NULL
+     ORDER BY i.aula`,
+    [materiaId, curso],
+  );
+}
+
+export interface RelatorioImportacao {
+  ligados: { arquivo: string; aula: number; tipo: TipoArquivo }[];
+  ignorados: { arquivo: string; motivo: string }[];
+}
+
+/**
+ * Importa vários PDFs de uma vez, ligando cada um à aula do curso pelo número
+ * no nome do arquivo. Arquivos já importados com o mesmo nome são ignorados.
+ */
+export async function importarLote(materiaId: number, curso: string, caminhos: string[]): Promise<RelatorioImportacao> {
+  const aulas = await listarAulasDoCurso(materiaId, curso);
+  const relatorio: RelatorioImportacao = { ligados: [], ignorados: [] };
+  for (const caminho of caminhos) {
+    const nome = nomeDoCaminho(caminho);
+    const numero = numeroPeloNome(nome);
+    const aula = aulas.find((a) => a.aula === numero);
+    if (!aula) {
+      relatorio.ignorados.push({ arquivo: nome, motivo: numero ? `não há Aula ${numero} neste curso` : "número da aula não encontrado no nome" });
+      continue;
+    }
+    const existentes = await listarArquivos(aula.id);
+    if (existentes.some((e) => e.nome_original === nome)) {
+      relatorio.ignorados.push({ arquivo: nome, motivo: "já estava na biblioteca" });
+      continue;
+    }
+    const tipo = tipoPeloNome(nome);
+    await anexarArquivo(aula.id, caminho, tipo);
+    relatorio.ligados.push({ arquivo: nome, aula: aula.aula, tipo });
+  }
+  return relatorio;
 }
 
 /** Itens concluídos hoje: revisões avaliadas + aulas que ganharam Data Zero. */

@@ -13,7 +13,8 @@ export default function Cadastro({ materias, onSalvo, onErro }: {
   const [fonte, setFonte] = useState<Fonte>("pdf");
   const [materiaId, setMateriaId] = useState<number | "">("");
   const [titulo, setTitulo] = useState("");
-  const [caminho, setCaminho] = useState("");
+  const [curso, setCurso] = useState("");
+  const [aula, setAula] = useState("");
   const [frente, setFrente] = useState("");
   const [verso, setVerso] = useState("");
   const [url, setUrl] = useState("");
@@ -25,8 +26,8 @@ export default function Cadastro({ materias, onSalvo, onErro }: {
     const t = titulo.trim() || frente.trim().slice(0, 120);
     if (!t) return onErro("Preencha o título ou a pergunta.");
     try {
-      await adicionarItem({ materia_id: materiaId, fonte, titulo: t, caminho_pdf: caminho, frente, verso, url_caderno: url });
-      setTitulo(""); setCaminho(""); setFrente(""); setVerso(""); setUrl("");
+      await adicionarItem({ materia_id: materiaId, fonte, titulo: t, curso, aula: aula ? Number(aula) : undefined, frente, verso, url_caderno: url });
+      setTitulo(""); setAula(""); setFrente(""); setVerso(""); setUrl("");
       onSalvo(fonte === "pdf" ? "Aula adicionada à Fila Inédita." : "Item adicionado à Fila de Revisões de hoje.");
     } catch (err) {
       onErro(String(err));
@@ -80,9 +81,16 @@ export default function Cadastro({ materias, onSalvo, onErro }: {
         )}
 
         {fonte === "pdf" && (
-          <div>
-            <label className={rotulo} htmlFor="caminho">Caminho do arquivo PDF</label>
-            <input id="caminho" className={campo} placeholder="C:\Estudos\Civil\Aula 07.pdf" value={caminho} onChange={(e) => setCaminho(e.target.value)} />
+          <div className="grid grid-cols-[1fr_120px] gap-3">
+            <div>
+              <label className={rotulo} htmlFor="curso">Curso (opcional)</label>
+              <input id="curso" className={campo} placeholder="Intensivo III" value={curso} onChange={(e) => setCurso(e.target.value)} />
+            </div>
+            <div>
+              <label className={rotulo} htmlFor="aula">Nº da aula</label>
+              <input id="aula" type="number" min={1} className={campo} value={aula} onChange={(e) => setAula(e.target.value)} />
+            </div>
+            <p className="col-span-2 -mt-1 text-[12px] text-ink-3">Com curso e número, a aba Biblioteca liga a apostila e o slide a esta aula automaticamente.</p>
           </div>
         )}
 

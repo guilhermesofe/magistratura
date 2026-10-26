@@ -1,4 +1,4 @@
-import { ArrowRight, Droplet, Music } from "lucide-react";
+import { ArrowRight, Droplet, Music, Paperclip } from "lucide-react";
 import type { Painel } from "../App";
 import type { ItemFila, Materia } from "../db";
 import { FONTES } from "../fontes";
@@ -145,7 +145,10 @@ function Fila({ titulo, legenda, itens, onIniciar }: {
                     <span className="mt-0.5 flex flex-wrap items-center gap-x-2 text-[12px] text-ink-3">
                       <span className={f.texto}>{f.curto}</span>
                       <span>·</span>
-                      <span>{i.materia}</span>
+                      <span>{i.materia}{i.curso ? ` · ${i.curso}` : ""}</span>
+                      {i.n_arquivos > 0 && (
+                        <span className="num flex items-center gap-0.5"><Paperclip size={11} />{i.n_arquivos}</span>
+                      )}
                       {i.status === "revisao" && (
                         <>
                           <span>·</span>

@@ -1,3 +1,5 @@
+mod arquivos;
+
 use tauri_plugin_sql::{Migration, MigrationKind};
 
 /// Migrações do banco local. Nunca edite uma migração já publicada:
@@ -28,6 +30,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/004_adm_intensivo_i_completo.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 5,
+            description: "biblioteca de pdfs, cursos e intensivo ii",
+            sql: include_str!("../migrations/005_biblioteca_e_cursos.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
@@ -35,11 +43,19 @@ fn migrations() -> Vec<Migration> {
 pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_opener::init())
+        .plugin(tauri_plugin_dialog::init())
         .plugin(
             tauri_plugin_sql::Builder::default()
                 .add_migrations("sqlite:verlex.db", migrations())
                 .build(),
         )
+        .invoke_handler(tauri::generate_handler![
+            arquivos::importar_pdf,
+            arquivos::ler_pdf,
+            arquivos::caminho_pdf,
+            arquivos::excluir_pdf,
+            arquivos::preparar_backup,
+        ])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o Verlex");
 }

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { BookMarked, CircleCheck, DatabaseBackup, LayoutDashboard, PlusCircle, X } from "lucide-react";
+import { BookMarked, CircleCheck, DatabaseBackup, LayoutDashboard, Library, PlusCircle, X } from "lucide-react";
 import { Logotipo } from "./components/Marca";
 import {
   cargaProximosDias, concluidosHoje, contarAgendadas, fazerBackup, filaDoDia, listarMaterias,
@@ -10,10 +10,12 @@ import ModalOlfativo from "./components/ModalOlfativo";
 import SessaoEstudo from "./components/SessaoEstudo";
 import Cadastro from "./components/Cadastro";
 import Materias from "./components/Materias";
+import Biblioteca from "./components/Biblioteca";
 
-type Aba = "hoje" | "cadastro" | "materias";
+type Aba = "hoje" | "biblioteca" | "cadastro" | "materias";
 const ABAS = [
   { id: "hoje", rotulo: "Meta do Dia", Icone: LayoutDashboard },
+  { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
   { id: "cadastro", rotulo: "Cadastrar", Icone: PlusCircle },
   { id: "materias", rotulo: "Matérias e gatilhos", Icone: BookMarked },
 ] as const;
@@ -108,7 +110,7 @@ export default function App() {
         <div className="mt-auto rounded-md border border-line p-3.5">
           <div className="eyebrow">Dados locais</div>
           <p className="mt-1.5 text-[12px] leading-relaxed text-ink-2">
-            Histórico SM-2 salvo neste computador. Faça um backup semanal.
+            Histórico SM-2 e PDFs salvos neste computador. Faça um backup semanal.
           </p>
           <button
             onClick={backup}
@@ -164,6 +166,7 @@ export default function App() {
           )}
           <div key={aba} className="surgir">
             {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} />}
+            {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} />}
             {aba === "cadastro" && <Cadastro materias={materias} onSalvo={salvo} onErro={setErro} />}
             {aba === "materias" && <Materias materias={materias} onSalvo={salvo} onErro={setErro} />}
           </div>
