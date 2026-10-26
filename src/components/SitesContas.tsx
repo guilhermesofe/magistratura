@@ -6,6 +6,9 @@ import { SITES, abrirSite, apagarCredencial, enderecoDoSite, salvarCredencial, u
 const campo = "w-full rounded-md border border-line bg-surface px-3 py-2 text-[13.5px] text-ink outline-none placeholder:text-ink-3 focus:border-brass";
 export const CHAVE_MODELO = (id: IdSite) => `modelo_busca_${id}`;
 
+/** Sites com filtro guardado por matéria (o G7 guarda por aula, na sessão). */
+type SitePorMateria = "qconcursos" | "dizer";
+
 /** Login dos sites, modelo de busca e filtros guardados por matéria. */
 export default function SitesContas({ materias, onSalvo, onErro }: {
   materias: Materia[]; onSalvo: (msg: string) => void; onErro: (e: string) => void;
@@ -108,7 +111,7 @@ function CartaoSite({ id, onSalvo, onErro }: { id: IdSite; onSalvo: (m: string) 
 function LinhaMateria({ materia, onSalvo, onErro }: { materia: Materia; onSalvo: (m: string) => void; onErro: (e: string) => void }) {
   const [links, setLinks] = useState({ qconcursos: materia.link_qconcursos ?? "", dizer: materia.link_dizer ?? "" });
 
-  async function guardarDaJanela(id: IdSite) {
+  async function guardarDaJanela(id: SitePorMateria) {
     try {
       const url = await enderecoDoSite(id);
       if (!url) return onErro(`Abra o ${SITES[id].nome} e monte o filtro antes de guardar.`);
@@ -123,7 +126,7 @@ function LinhaMateria({ materia, onSalvo, onErro }: { materia: Materia; onSalvo:
   return (
     <div className="grid grid-cols-[200px_1fr_1fr] items-start gap-3 border-b border-line px-4 py-3 last:border-0">
       <div className="pt-2 text-[13.5px] font-medium">{materia.nome}</div>
-      {(["qconcursos", "dizer"] as IdSite[]).map((id) => (
+      {(["qconcursos", "dizer"] as SitePorMateria[]).map((id) => (
         <div key={id}>
           <div className="mb-1 flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-ink-3">
             {id === "qconcursos" ? <Search size={11} /> : <Link2 size={11} />} {id === "qconcursos" ? "Filtro de questões" : "Busca de jurisprudência"}
