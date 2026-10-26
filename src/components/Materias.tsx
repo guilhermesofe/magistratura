@@ -38,7 +38,7 @@ export default function Materias({ materias, onSalvo, onErro }: {
 }
 
 function Linha({ inicial, onSalvo, onErro }: {
-  inicial: Omit<Materia, "id"> & { id?: number }; onSalvo: (msg: string) => void; onErro: (e: string) => void;
+  inicial: Pick<Materia, "nome" | "gatilho_sonoro" | "gatilho_olfativo"> & { id?: number }; onSalvo: (msg: string) => void; onErro: (e: string) => void;
 }) {
   const base = { ...inicial, gatilho_sonoro: inicial.gatilho_sonoro ?? "", gatilho_olfativo: inicial.gatilho_olfativo ?? "" };
   const [m, setM] = useState(base);

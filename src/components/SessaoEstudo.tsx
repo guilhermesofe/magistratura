@@ -1,8 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { openPath, openUrl } from "@tauri-apps/plugin-opener";
-import { ArrowUpRight, BookOpen, Check, ExternalLink, Flame, Music, X } from "lucide-react";
+import { ArrowUpRight, BookOpen, Check, ExternalLink, Flame, Gavel, ListChecks, Music, X } from "lucide-react";
 import { concluirInedita, registrarRevisao, type ItemFila } from "../db";
 import MaterialDaAula from "./MaterialDaAula";
+import { lerPreferencia } from "../db";
+import { abrirSite, destino, type IdSite } from "../sites";
+import { CHAVE_MODELO } from "./SitesContas";
 import { FONTES } from "../fontes";
 import { BOTOES, urlYoutube } from "../sm2";
 
@@ -26,6 +29,14 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
   useEffect(() => {
     if (item.fonte === "pdf" && item.gatilho_sonoro) abrirTrilha();
   }, [item.id]);
+
+  async function irPara(site: IdSite) {
+    try {
+      await abrirSite(site, destino(site, item, await lerPreferencia(CHAVE_MODELO(site))));
+    } catch (e) {
+      onErro(String(e));
+    }
+  }
 
   function abrirTrilha() {
     if (item.gatilho_sonoro) openUrl(urlYoutube(item.gatilho_sonoro)).catch((e) => onErro(String(e)));
@@ -74,10 +85,18 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
           <span className={`h-2 w-2 rounded-full ${f.ponto}`} />
           <span className="text-[13px] font-medium">{f.rotulo}</span>
           <span className="text-[13px] text-ink-3">· {item.materia}</span>
+          <button onClick={() => irPara("qconcursos")} title="Questões desta matéria no Qconcursos"
+            className="ml-auto flex items-center gap-1.5 rounded-full border border-line px-3 py-1.5 text-[12.5px] text-ink-2 transition-colors hover:border-brass hover:text-ink">
+            <ListChecks size={13} strokeWidth={1.75} className="text-brass" /> Questões
+          </button>
+          <button onClick={() => irPara("dizer")} title="Jurisprudência no Buscador Dizer o Direito"
+            className="flex items-center gap-1.5 rounded-full border border-line px-3 py-1.5 text-[12.5px] text-ink-2 transition-colors hover:border-brass hover:text-ink">
+            <Gavel size={13} strokeWidth={1.75} className="text-brass" /> Jurisprudência
+          </button>
           {item.gatilho_sonoro && (
             <button
               onClick={abrirTrilha}
-              className="ml-auto flex items-center gap-2 rounded-full border border-line px-3 py-1.5 text-[12.5px] text-ink-2 transition-colors hover:border-brass hover:text-ink"
+              className="flex items-center gap-2 rounded-full border border-line px-3 py-1.5 text-[12.5px] text-ink-2 transition-colors hover:border-brass hover:text-ink"
             >
               <Music size={13} strokeWidth={1.75} className="text-brass" /> Trilha da matéria
               <ExternalLink size={12} className="text-ink-3" />
@@ -85,7 +104,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
           )}
           <button
             onClick={() => onEncerrar()}
-            className={`${item.gatilho_sonoro ? "" : "ml-auto "}grid h-8 w-8 place-items-center rounded-full text-ink-3 transition-colors hover:bg-sunken hover:text-ink`}
+            className={`grid h-8 w-8 place-items-center rounded-full text-ink-3 transition-colors hover:bg-sunken hover:text-ink`}
             aria-label="Sair da sessão"
           >
             <X size={17} />
@@ -119,7 +138,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
               Resolva o caderno e avalie seu desempenho para reagendar o tema.
             </p>
             {item.url_caderno && (
-              <Acao onClick={() => openUrl(item.url_caderno!).catch((e) => onErro(String(e)))} Icone={ExternalLink}
+              <Acao onClick={() => abrirSite("qconcursos", item.url_caderno!).catch((e) => onErro(String(e)))} Icone={ExternalLink}
                 titulo="Abrir no Qconcursos" detalhe={item.url_caderno} />
             )}
           </div>

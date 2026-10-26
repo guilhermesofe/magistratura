@@ -187,6 +187,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/030_defesa_patrimonio_publico.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 31,
+            description: "links dos sites por materia",
+            sql: include_str!("../migrations/031_links_dos_sites.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

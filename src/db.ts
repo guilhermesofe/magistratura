@@ -9,6 +9,8 @@ export interface Materia {
   nome: string;
   gatilho_sonoro: string | null;
   gatilho_olfativo: string | null;
+  link_qconcursos: string | null;
+  link_dizer: string | null;
 }
 
 export interface ItemFila {
@@ -17,6 +19,8 @@ export interface ItemFila {
   materia: string;
   gatilho_sonoro: string | null;
   gatilho_olfativo: string | null;
+  link_qconcursos: string | null;
+  link_dizer: string | null;
   fonte: Fonte;
   titulo: string;
   caminho_pdf: string | null;
@@ -68,7 +72,25 @@ export async function listarMaterias(): Promise<Materia[]> {
   return (await db()).select("SELECT * FROM materias ORDER BY nome");
 }
 
-export async function salvarMateria(m: Omit<Materia, "id"> & { id?: number }) {
+/** Guarda o filtro do Qconcursos ou a busca do Dizer o Direito de uma matéria. */
+export async function salvarLinkMateria(materiaId: number, site: "qconcursos" | "dizer", link: string | null) {
+  const coluna = site === "qconcursos" ? "link_qconcursos" : "link_dizer";
+  await (await db()).execute(`UPDATE materias SET ${coluna} = $1 WHERE id = $2`, [link?.trim() || null, materiaId]);
+}
+
+export async function lerPreferencia(chave: string): Promise<string | null> {
+  const r = await (await db()).select<{ valor: string | null }[]>("SELECT valor FROM preferencias WHERE chave = $1", [chave]);
+  return r[0]?.valor ?? null;
+}
+
+export async function salvarPreferencia(chave: string, valor: string | null) {
+  await (await db()).execute(
+    "INSERT INTO preferencias (chave, valor) VALUES ($1, $2) ON CONFLICT(chave) DO UPDATE SET valor = excluded.valor",
+    [chave, valor?.trim() || null],
+  );
+}
+
+export async function salvarMateria(m: Pick<Materia, "nome" | "gatilho_sonoro" | "gatilho_olfativo"> & { id?: number }) {
   const d = await db();
   const sonoro = m.gatilho_sonoro?.trim() || null;
   const olfativo = m.gatilho_olfativo?.trim() || null;
@@ -86,7 +108,7 @@ export async function salvarMateria(m: Omit<Materia, "id"> & { id?: number }) {
 }
 
 const SELECT_ITENS = `
-  SELECT i.*, m.nome AS materia, m.gatilho_sonoro, m.gatilho_olfativo,
+  SELECT i.*, m.nome AS materia, m.gatilho_sonoro, m.gatilho_olfativo, m.link_qconcursos, m.link_dizer,
          s.ef, s.repeticoes, s.intervalo, s.proxima_revisao, s.status,
          (SELECT COUNT(*) FROM arquivos a WHERE a.item_id = i.id) AS n_arquivos
   FROM itens i
