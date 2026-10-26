@@ -326,6 +326,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/053_direito_economico.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 54,
+            description: "direito economico aula 2",
+            sql: include_str!("../migrations/054_direito_economico_aula2.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
