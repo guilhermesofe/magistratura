@@ -230,6 +230,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/037_trecho_apostila.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 38,
+            description: "teoria geral do direito aula 1",
+            sql: include_str!("../migrations/038_teoria_geral_do_direito.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
