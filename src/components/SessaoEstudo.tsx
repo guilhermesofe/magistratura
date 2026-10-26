@@ -4,6 +4,7 @@ import { ArrowUpRight, BookOpen, Check, ExternalLink, Flame, Gavel, ListChecks, 
 import { concluirInedita, registrarRevisao, type ItemFila } from "../db";
 import MaterialDaAula from "./MaterialDaAula";
 import Conexoes from "./Conexoes";
+import QuestoesDaSessao from "./QuestoesDaSessao";
 import VideoaulaG7 from "./VideoaulaG7";
 import { lerPreferencia } from "../db";
 import { abrirSite, destino, type IdSite } from "../sites";
@@ -26,6 +27,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
   const temVerso = item.fonte === "flashcard" || item.fonte === "oral";
   const [revelado, setRevelado] = useState(!temVerso);
   const salvando = useRef(false);
+  const [pendentes, setPendentes] = useState(0);
 
   // Gatilho sonoro: no estudo teórico, abre a trilha no navegador logado (YouTube Premium)
   useEffect(() => {
@@ -178,7 +180,16 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
 
         {(item.status === "revisao" || item.fonte === "pdf") && <Conexoes itemId={item.id} materiaId={item.materia_id} onErro={onErro} />}
 
+        {(item.status === "revisao" || item.fonte === "pdf") && (
+          <QuestoesDaSessao itemId={item.id} materiaId={item.materia_id} inedita={item.status === "inedita"} onPendentes={setPendentes} onErro={onErro} />
+        )}
+
         <div className="mt-14 border-t border-line pt-8">
+          {pendentes > 0 && (
+            <p className="mb-4 text-center text-[12.5px] text-ink-3">
+              Faltam {pendentes} {pendentes === 1 ? "questão" : "questões"} para responder antes de {item.status === "inedita" ? "concluir" : "avaliar"}.
+            </p>
+          )}
           {item.status === "inedita" ? (
             <button
               onClick={concluir}

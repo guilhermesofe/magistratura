@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { open } from "@tauri-apps/plugin-dialog";
-import { Check, FileUp, X } from "lucide-react";
+import { BookOpen, Check, FileUp, X } from "lucide-react";
 import { importarQuestoes, listarQuestoes, responderQuestao, type Questao } from "../db";
 
 /** Aba de questões comentadas: importar o pacote e resolver por matéria e prova. */
@@ -87,15 +87,15 @@ export default function Questoes({ onErro }: { onErro: (e: string) => void }) {
   );
 }
 
-export function CartaoQuestao({ q, onRespondida }: { q: Questao; onRespondida?: () => void }) {
+export function CartaoQuestao({ q, onRespondida, onResposta }: { q: Questao; onRespondida?: () => void; onResposta?: (certo: boolean) => void }) {
   const [marcada, setMarcada] = useState<string | null>(null);
-  const [ver, setVer] = useState(false);
   const respondeu = marcada !== null;
 
   async function marcar(letra: string) {
     if (respondeu) return;
     setMarcada(letra);
     if (q.gabarito && /^[A-E]$/.test(q.gabarito)) await responderQuestao(q.id, letra, letra === q.gabarito);
+    onResposta?.(letra === q.gabarito);
     onRespondida?.();
   }
 
@@ -128,16 +128,21 @@ export function CartaoQuestao({ q, onRespondida }: { q: Questao; onRespondida?: 
         })}
       </ul>
       {respondeu && (
-        <div className="surgir mt-3">
-          <p className="text-[13px] font-medium">
-            {!q.gabarito ? "Gabarito não identificado: confira no comentário." : marcada === q.gabarito ? "Acertou." : `Gabarito: ${q.gabarito}.`}
+        <div className="surgir mt-4">
+          <p className={`text-[14px] font-semibold ${!q.gabarito ? "text-ink-2" : marcada === q.gabarito ? "text-q4" : "text-q1"}`}>
+            {!q.gabarito ? "Gabarito não identificado: confira no comentário."
+              : marcada === q.gabarito ? `Você acertou: letra ${q.gabarito}.` : `Você errou: marcou ${marcada}, o gabarito é ${q.gabarito}.`}
           </p>
-          <button onClick={() => setVer((v) => !v)} className="mt-1.5 text-[12.5px] font-medium text-brass hover:underline">
-            {ver ? "Esconder comentário" : "Ver comentário"}
-          </button>
-          {ver && (
-            <div className="mt-2 border-l-2 border-brass pl-4 text-[13.5px] leading-relaxed text-ink-2">
+          <div className="mt-3 border-l-2 border-brass pl-4">
+            <div className="eyebrow mb-1.5">Por quê · comentário do livro</div>
+            <div className="text-[13.5px] leading-relaxed text-ink-2">
               {q.comentario.split("\n\n").map((p, i) => <p key={i} className="mb-2">{p}</p>)}
+            </div>
+          </div>
+          {q.trecho_apostila && (
+            <div className="mt-3 rounded-md bg-sunken/60 p-3.5">
+              <div className="eyebrow mb-1.5 flex items-center gap-1.5"><BookOpen size={12} className="text-brass" /> Na sua apostila · {q.apostila_ref}</div>
+              <p className="text-[13.5px] leading-relaxed text-ink-2">{q.trecho_apostila}</p>
             </div>
           )}
         </div>

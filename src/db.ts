@@ -458,6 +458,8 @@ export interface Questao {
   alternativas: Record<string, string>;
   gabarito: string | null;
   comentario: string;
+  trecho_apostila: string | null;
+  apostila_ref: string | null;
   respondidas: number;
   acertos: number;
 }
@@ -467,7 +469,7 @@ interface PacoteQuestoes {
   questoes: {
     id: string; prova: string; numero: number; materia: string; enunciado: string;
     alternativas: Record<string, string>; gabarito: string | null; comentario: string;
-    aulas: { curso: string; aula: number }[];
+    aulas: { curso: string; aula: number }[]; trecho_apostila?: string | null;
   }[];
   incidencia: { materia: string; curso: string; aula: number; questoes: number; tjmg: number; nivel: string }[];
 }
@@ -481,11 +483,13 @@ export async function importarQuestoes(caminho: string): Promise<{ total: number
   for (const q of p.questoes) {
     const materiaId = materias.get(q.materia) ?? null;
     await d.execute(
-      `INSERT INTO questoes (chave, prova, numero, materia_id, enunciado, alternativas, gabarito, comentario)
-       VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
+      `INSERT INTO questoes (chave, prova, numero, materia_id, enunciado, alternativas, gabarito, comentario, trecho_apostila, apostila_ref)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10)
        ON CONFLICT (chave) DO UPDATE SET enunciado = excluded.enunciado, alternativas = excluded.alternativas,
-         gabarito = excluded.gabarito, comentario = excluded.comentario, materia_id = excluded.materia_id`,
-      [q.id, q.prova, q.numero, materiaId, q.enunciado, JSON.stringify(q.alternativas), q.gabarito, q.comentario],
+         gabarito = excluded.gabarito, comentario = excluded.comentario, materia_id = excluded.materia_id,
+         trecho_apostila = excluded.trecho_apostila, apostila_ref = excluded.apostila_ref`,
+      [q.id, q.prova, q.numero, materiaId, q.enunciado, JSON.stringify(q.alternativas), q.gabarito, q.comentario,
+       q.trecho_apostila ?? null, q.aulas[0] ? `${q.materia} · ${q.aulas[0].curso} · Aula ${String(q.aulas[0].aula).padStart(2, "0")}` : null],
     );
     const [{ id }] = await d.select<{ id: number }[]>("SELECT id FROM questoes WHERE chave = $1", [q.id]);
     await d.execute("DELETE FROM questao_itens WHERE questao_id = $1", [id]);
@@ -506,7 +510,7 @@ export async function importarQuestoes(caminho: string): Promise<{ total: number
   return { total: p.questoes.length, comAula };
 }
 
-const SELECT_QUESTAO = `SELECT q.id, q.prova, q.numero, m.nome AS materia, q.enunciado, q.alternativas, q.gabarito, q.comentario,
+const SELECT_QUESTAO = `SELECT q.id, q.prova, q.numero, m.nome AS materia, q.enunciado, q.alternativas, q.gabarito, q.comentario, q.trecho_apostila, q.apostila_ref,
     (SELECT COUNT(*) FROM respostas r WHERE r.questao_id = q.id) AS respondidas,
     (SELECT COUNT(*) FROM respostas r WHERE r.questao_id = q.id AND r.acertou = 1) AS acertos
   FROM questoes q LEFT JOIN materias m ON m.id = q.materia_id`;
@@ -527,4 +531,23 @@ export async function listarQuestoes(): Promise<Questao[]> {
 
 export async function responderQuestao(questaoId: number, marcada: string, acertou: boolean) {
   await (await db()).execute("INSERT INTO respostas (questao_id, marcada, acertou) VALUES ($1, $2, $3)", [questaoId, marcada, acertou ? 1 : 0]);
+}
+
+/**
+ * Questões que a sessão pede: as da aula ainda não respondidas ou erradas na última vez.
+ * Se a aula não tiver questões ligadas, até 3 inéditas da matéria.
+ */
+export async function questoesParaSessao(itemId: number, materiaId: number): Promise<{ lista: Questao[]; daAula: boolean }> {
+  const d = await db();
+  const ultima = `(SELECT r.acertou FROM respostas r WHERE r.questao_id = q.id ORDER BY r.id DESC LIMIT 1)`;
+  const daAula = converter(await d.select<QuestaoBruta[]>(
+    `SELECT * FROM (${SELECT_QUESTAO.replace("FROM questoes q", `, ${ultima} AS ultima FROM questoes q`)}
+       JOIN questao_itens qi ON qi.questao_id = q.id WHERE qi.item_id = $1)
+     WHERE ultima IS NULL OR ultima = 0 ORDER BY ultima DESC, id`, [itemId]));
+  if (daAula.length) return { lista: daAula, daAula: true };
+  const ligadas = (await d.select<{ n: number }[]>("SELECT COUNT(*) AS n FROM questao_itens WHERE item_id = $1", [itemId]))[0].n;
+  if (ligadas) return { lista: [], daAula: true };
+  const daMateria = converter(await d.select<QuestaoBruta[]>(
+    `SELECT * FROM (${SELECT_QUESTAO} WHERE q.materia_id = $1) WHERE respondidas = 0 ORDER BY id LIMIT 3`, [materiaId]));
+  return { lista: daMateria, daAula: false };
 }
