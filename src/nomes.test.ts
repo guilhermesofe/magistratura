@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { formatoPeloNome, nomeDoCaminho, numeroPeloNome, tipoPeloNome } from "./nomes";
+import { anoPeloNome, formatoPeloNome, nomeDoCaminho, numeroPeloNome, separarVersoes, tipoPeloNome } from "./nomes";
 
 describe("leitura do nome dos arquivos", () => {
   it("reconhece o tipo dos PDFs", () => {
@@ -27,5 +27,23 @@ describe("leitura do nome dos arquivos", () => {
   it("pega o nome do arquivo em caminhos Windows e Unix", () => {
     expect(nomeDoCaminho("C:\\Estudos\\Adm\\Aula_2.pdf")).toBe("Aula_2.pdf");
     expect(nomeDoCaminho("/home/g/Adm/Slide_2.pdf")).toBe("Slide_2.pdf");
+  });
+});
+
+describe("versões de apostila", () => {
+  it("lê o ano no nome", () => {
+    expect(anoPeloNome("Aula_8_2025.pdf")).toBe(2025);
+    expect(anoPeloNome("Slide 3 - 2024.pdf")).toBe(2024);
+    expect(anoPeloNome("Aula_8.pdf")).toBe(0);
+  });
+  it("mantém só a versão mais nova de cada aula e tipo", () => {
+    const r = separarVersoes(["C:\\P\\Aula_8.pdf", "C:\\P\\Aula_8_2025.pdf", "C:\\P\\Aula_9.pdf", "C:\\P\\Slide_8.pdf", "conto.docx"]);
+    expect(r.manter.sort()).toEqual(["C:\\P\\Aula_8_2025.pdf", "C:\\P\\Aula_9.pdf", "C:\\P\\Slide_8.pdf", "conto.docx"].sort());
+    expect(r.antigos).toEqual([{ nome: "C:\\P\\Aula_8.pdf", por: "C:\\P\\Aula_8_2025.pdf" }]);
+  });
+  it("usa a data gravada no PDF quando o nome não traz o ano", () => {
+    const r = separarVersoes(["velha/Aula_16.pdf", "nova/Aula_16.pdf"], { "velha/Aula_16.pdf": 2024, "nova/Aula_16.pdf": 2025 });
+    expect(r.manter).toEqual(["nova/Aula_16.pdf"]);
+    expect(r.antigos).toEqual([{ nome: "velha/Aula_16.pdf", por: "nova/Aula_16.pdf" }]);
   });
 });

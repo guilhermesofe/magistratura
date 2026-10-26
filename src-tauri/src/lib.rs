@@ -108,6 +108,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/017_empresarial_i_6_8.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 18,
+            description: "direito penal intensivo i 2025",
+            sql: include_str!("../migrations/018_penal_intensivo_i_2025.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
@@ -124,6 +130,7 @@ pub fn run() {
         .invoke_handler(tauri::generate_handler![
             arquivos::importar_pdf,
             arquivos::ler_pdf,
+            arquivos::ano_do_pdf,
             arquivos::caminho_pdf,
             arquivos::excluir_pdf,
             arquivos::preparar_backup,

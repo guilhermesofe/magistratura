@@ -52,3 +52,39 @@ export const MIME: Record<string, string> = {
   mp3: "audio/mpeg", m4a: "audio/mp4", wav: "audio/wav", ogg: "audio/ogg",
   png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp", gif: "image/gif",
 };
+
+/** Ano no nome do arquivo ("Aula_8_2025.pdf" → 2025); sem ano, 0. */
+export function anoPeloNome(nome: string): number {
+  const m = nome.match(/(?:^|[\s_-])(20\d{2})(?=[\s_.-]|$)/);
+  return m ? Number(m[1]) : 0;
+}
+
+/**
+ * Quando a mesma aula e o mesmo tipo aparecem em mais de uma versão
+ * ("Aula_8.pdf" e "Aula_8_2025.pdf"), fica só a mais recente. O ano vem do
+ * nome ou, quando informado em `anos`, da data gravada no próprio PDF.
+ */
+export function separarVersoes(
+  nomes: string[],
+  anos: Record<string, number> = {},
+): { manter: string[]; antigos: { nome: string; por: string }[] } {
+  const ano = (n: string) => Math.max(anoPeloNome(nomeDoCaminho(n)), anos[n] ?? 0);
+  const grupos = new Map<string, string[]>();
+  const manter: string[] = [];
+  for (const nome of nomes) {
+    const n = numeroPeloNome(nomeDoCaminho(nome));
+    if (n === null) {
+      manter.push(nome);
+      continue;
+    }
+    const chave = `${tipoPeloNome(nomeDoCaminho(nome))}:${n}`;
+    grupos.set(chave, [...(grupos.get(chave) ?? []), nome]);
+  }
+  const antigos: { nome: string; por: string }[] = [];
+  for (const versoes of grupos.values()) {
+    const [nova, ...resto] = [...versoes].sort((a, b) => ano(b) - ano(a));
+    manter.push(nova);
+    for (const velho of resto) antigos.push({ nome: velho, por: nova });
+  }
+  return { manter, antigos };
+}

@@ -64,6 +64,24 @@ pub fn importar_pdf(app: AppHandle, origem: String) -> Result<String, String> {
     Ok(nome)
 }
 
+/// Ano de criação gravado dentro de um PDF (dicionário Info ou metadados XMP).
+/// Serve para escolher a versão mais nova quando há duas apostilas da mesma aula.
+#[tauri::command]
+pub fn ano_do_pdf(caminho: String) -> Option<u32> {
+    if !caminho.to_ascii_lowercase().ends_with(".pdf") {
+        return None;
+    }
+    let bytes = fs::read(&caminho).ok()?;
+    let ano_apos = |marca: &[u8]| -> Option<u32> {
+        let i = bytes.windows(marca.len()).position(|w| w == marca)? + marca.len();
+        let resto = &bytes[i..bytes.len().min(i + 40)];
+        let inicio = resto.iter().position(|b| b.is_ascii_digit())?;
+        let digitos = resto.get(inicio..inicio + 4)?;
+        std::str::from_utf8(digitos).ok()?.parse().ok()
+    };
+    ano_apos(b"/CreationDate").or_else(|| ano_apos(b"<xmp:CreateDate>"))
+}
+
 /// Lê o arquivo da biblioteca como bytes, para o visualizador embutido.
 #[tauri::command]
 pub fn ler_pdf(app: AppHandle, nome: String) -> Result<Response, String> {
@@ -103,4 +121,33 @@ pub fn preparar_backup(app: AppHandle, pasta: String) -> Result<String, String> 
         fs::copy(entrada.path(), destino_pdfs.join(entrada.file_name())).map_err(|e| e.to_string())?;
     }
     Ok(destino.to_string_lossy().into_owned())
+}
+
+#[cfg(test)]
+mod testes {
+    use super::ano_do_pdf;
+
+    fn pdf_temporario(nome: &str, conteudo: &[u8]) -> String {
+        let caminho = std::env::temp_dir().join(nome);
+        std::fs::write(&caminho, conteudo).unwrap();
+        caminho.to_string_lossy().into_owned()
+    }
+
+    #[test]
+    fn le_ano_do_dicionario_info() {
+        let c = pdf_temporario("verlex-info.pdf", b"%PDF-1.7 ... /CreationDate (D:20250412162654+00'00') ...");
+        assert_eq!(ano_do_pdf(c), Some(2025));
+    }
+
+    #[test]
+    fn le_ano_do_xmp() {
+        let c = pdf_temporario("verlex-xmp.pdf", b"%PDF-1.7 <xmp:CreateDate>2024-05-01T10:00:00</xmp:CreateDate>");
+        assert_eq!(ano_do_pdf(c), Some(2024));
+    }
+
+    #[test]
+    fn ignora_arquivos_que_nao_sao_pdf() {
+        let c = pdf_temporario("verlex.mp3", b"/CreationDate (D:2025");
+        assert_eq!(ano_do_pdf(c), None);
+    }
 }

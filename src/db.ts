@@ -2,7 +2,7 @@ import Database from "@tauri-apps/plugin-sql";
 import { invoke } from "@tauri-apps/api/core";
 import { join } from "@tauri-apps/api/path";
 import { calcularSm2, dataLocal, type Fonte } from "./sm2";
-import { nomeDoCaminho, numeroPeloNome, tipoPeloNome, type TipoArquivo } from "./nomes";
+import { nomeDoCaminho, numeroPeloNome, separarVersoes, tipoPeloNome, type TipoArquivo } from "./nomes";
 
 export interface Materia {
   id: number;
@@ -230,12 +230,19 @@ export interface RelatorioImportacao {
 
 /**
  * Importa vários arquivos de uma vez, ligando cada um à aula do curso pelo número
- * no nome do arquivo. Arquivos já importados com o mesmo nome são ignorados.
+ * no nome do arquivo. Arquivos já importados com o mesmo nome são ignorados, e de
+ * duas versões da mesma aula fica só a mais nova (pelo ano no nome ou gravado no PDF).
  */
 export async function importarLote(materiaId: number, curso: string, caminhos: string[]): Promise<RelatorioImportacao> {
   const aulas = await listarAulasDoCurso(materiaId, curso);
-  const relatorio: RelatorioImportacao = { ligados: [], ignorados: [] };
-  for (const caminho of caminhos) {
+  const anos: Record<string, number> = {};
+  for (const c of caminhos) anos[c] = (await invoke<number | null>("ano_do_pdf", { caminho: c })) ?? 0;
+  const { manter, antigos } = separarVersoes(caminhos, anos);
+  const relatorio: RelatorioImportacao = {
+    ligados: [],
+    ignorados: antigos.map((a) => ({ arquivo: nomeDoCaminho(a.nome), motivo: `versão antiga; mantida ${nomeDoCaminho(a.por)}` })),
+  };
+  for (const caminho of manter) {
     const nome = nomeDoCaminho(caminho);
     const numero = numeroPeloNome(nome);
     const aula = aulas.find((a) => a.aula === numero);
