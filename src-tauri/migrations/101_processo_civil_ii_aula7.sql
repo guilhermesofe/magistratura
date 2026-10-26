@@ -1,6 +1,6 @@
 -- Direito Processual Civil · Intensivo II (Fernando Gajardoni): aula 7.
 INSERT INTO itens (materia_id, fonte, titulo, curso, aula)
-SELECT m.id, 'pdf', 'Aula 07 · Execução de título extrajudicial IV: procedimento por quantia, citação, reações do executado e embargos à execução',
+SELECT m.id, 'pdf', 'Aula 07 · Execução por quantia: embargos, exceção de pré-executividade, penhora, expropriação, satisfação e extinção',
        'Intensivo II', 7
 FROM materias m WHERE m.nome = 'Direito Processual Civil';
 
