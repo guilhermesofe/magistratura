@@ -49,9 +49,9 @@ O banco `orquestracao.db` fica na pasta de configuração do app:
 
 | Sistema | Caminho |
 |---|---|
-| Windows | `%APPDATA%\br.adv.guilhermesoares.orquestracao\` |
-| macOS | `~/Library/Application Support/br.adv.guilhermesoares.orquestracao/` |
-| Linux | `~/.config/br.adv.guilhermesoares.orquestracao/` |
+| Windows | `%APPDATA%\br.orquestracaomagistral.app\` |
+| macOS | `~/Library/Application Support/br.orquestracaomagistral.app/` |
+| Linux | `~/.config/br.orquestracaomagistral.app/` |
 
 O botão **Backup** no cabeçalho grava uma cópia consistente (`VACUUM INTO`) na sua pasta **Documentos**. Recomendado: copiar esse arquivo semanalmente para um pendrive ou para a nuvem. Para restaurar, feche o app e substitua o `orquestracao.db` pela cópia.
 
