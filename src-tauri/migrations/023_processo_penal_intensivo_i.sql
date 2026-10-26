@@ -1,5 +1,5 @@
--- Direito Processual Penal · Intensivo I (Renato Brasileiro), versão 2025, aulas 01 a 03.
--- O cabeçalho da apostila 2025 da aula 02 diz "Aula 3"; o conteúdo é a continuação da aula 01.
+-- Direito Processual Penal · Intensivo I (Renato Brasileiro), aulas 01 a 03.
+-- O cabeçalho da apostila nova da aula 02 diz "Aula 3"; o conteúdo é a continuação da aula 01.
 INSERT INTO itens (materia_id, fonte, titulo, curso, aula)
 SELECT m.id, 'pdf', t.titulo, 'Intensivo I', t.aula
 FROM materias m

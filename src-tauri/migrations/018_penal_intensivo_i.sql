@@ -1,5 +1,5 @@
--- Direito Penal · Intensivo I, versão 2025 (Cleber Masson; aulas 21 a 23 com Márcio Friggi).
--- Só a apostila nova: a numeração e os temas seguem a versão 2025.
+-- Direito Penal · Intensivo I (Cleber Masson; aulas 21 a 23 com Márcio Friggi).
+-- Só a apostila nova: a numeração e os temas seguem ela.
 INSERT INTO itens (materia_id, fonte, titulo, curso, aula)
 SELECT m.id, 'pdf', t.titulo, 'Intensivo I', t.aula
 FROM materias m

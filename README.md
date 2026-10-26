@@ -1,4 +1,4 @@
-# Verlex
+# VerLex · Software Jurídico
 
 *Vertex + Lex: o ponto mais alto do estudo jurídico.*
 
@@ -47,7 +47,7 @@ Após o `tauri build`, o instalador fica em `src-tauri/target/release/bundle/`. 
 
 ## Biblioteca de PDFs
 
-Na aba **Biblioteca**, escolha a matéria e o curso e clique em **Importar PDFs**. Selecione vários arquivos de uma vez: cada `Aula_N.pdf` (apostila) e `Slide_N.pdf` (slide) vai para a aula de número N daquele curso. Os PDFs são **copiados** para dentro do Verlex, então continuam disponíveis mesmo que você mova ou apague os originais.
+Na aba **Biblioteca**, escolha a matéria e o curso e clique em **Importar PDFs**. Selecione vários arquivos de uma vez: cada `Aula_N.pdf` (apostila) e `Slide_N.pdf` (slide) vai para a aula de número N daquele curso. Os PDFs são **copiados** para dentro do VerLex, então continuam disponíveis mesmo que você mova ou apague os originais.
 
 Durante a sessão de estudo, a seção **Material da aula** abre a apostila ou o slide no leitor do próprio programa (zoom com Ctrl + / Ctrl −, Esc fecha) ou no leitor do sistema.
 
@@ -61,7 +61,7 @@ O banco `verlex.db` e a pasta `pdfs/` ficam na pasta de configuração do app:
 | macOS | `~/Library/Application Support/br.verlex.app/` |
 | Linux | `~/.config/br.verlex.app/` |
 
-O botão **Fazer backup** cria em **Documentos** uma pasta `Verlex-backup-…` com uma cópia consistente do banco (`VACUUM INTO`) e todos os PDFs. Recomendado: copiar essa pasta semanalmente para um pendrive ou para a nuvem. Para restaurar, feche o app e copie o `verlex.db` e a pasta `pdfs/` do backup para a pasta de dados acima.
+O botão **Fazer backup** cria em **Documentos** uma pasta `VerLex-backup-…` com uma cópia consistente do banco (`VACUUM INTO`) e todos os PDFs. Recomendado: copiar essa pasta semanalmente para um pendrive ou para a nuvem. Para restaurar, feche o app e copie o `verlex.db` e a pasta `pdfs/` do backup para a pasta de dados acima.
 
 ## Estrutura
 

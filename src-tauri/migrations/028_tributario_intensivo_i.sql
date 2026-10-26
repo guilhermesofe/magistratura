@@ -1,4 +1,4 @@
--- Direito Tributário · Intensivo I (Renato de Pretto), versão 2025, aulas 01 a 08,
+-- Direito Tributário · Intensivo I (Renato de Pretto), aulas 01 a 08,
 -- e a aula única sobre a reforma tributária (curso próprio, para revisões independentes).
 INSERT INTO itens (materia_id, fonte, titulo, curso, aula)
 SELECT m.id, 'pdf', t.titulo, t.curso, t.aula

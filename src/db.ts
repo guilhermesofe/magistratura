@@ -179,7 +179,7 @@ export async function registrarRevisao(item: ItemFila, qualidade: number) {
 
 /** Backup em Documentos: cópia da biblioteca de PDFs + cópia consistente do banco. */
 export async function fazerBackup(): Promise<string> {
-  const pasta = await invoke<string>("preparar_backup", { pasta: `Verlex-backup-${dataLocal()}-${Date.now()}` });
+  const pasta = await invoke<string>("preparar_backup", { pasta: `VerLex-backup-${dataLocal()}-${Date.now()}` });
   await (await db()).execute("VACUUM INTO $1", [await join(pasta, "verlex.db")]);
   return pasta;
 }
@@ -305,4 +305,65 @@ export async function cargaProximosDias(): Promise<{ dia: string; n: number }[]>
     const dia = dataLocal(i + 1);
     return { dia, n: linhas.find((l) => l.dia === dia)?.n ?? 0 };
   });
+}
+
+/* ---------- Paralelos entre matérias e glossário ---------- */
+
+export interface AulaLigada {
+  id: number;
+  materia: string;
+  curso: string | null;
+  titulo: string;
+}
+
+export interface Paralelo {
+  id: number;
+  tema: string;
+  comparacao: string;
+  pergunta: string;
+  outras: AulaLigada[];
+}
+
+export async function paralelosDoItem(itemId: number): Promise<Paralelo[]> {
+  const d = await db();
+  const ps = await d.select<Omit<Paralelo, "outras">[]>(
+    `SELECT p.* FROM paralelos p JOIN paralelo_itens x ON x.paralelo_id = p.id WHERE x.item_id = $1 ORDER BY p.id`,
+    [itemId],
+  );
+  const res: Paralelo[] = [];
+  for (const p of ps) {
+    const outras = await d.select<AulaLigada[]>(
+      `SELECT i.id, m.nome AS materia, i.curso, i.titulo FROM paralelo_itens x
+       JOIN itens i ON i.id = x.item_id JOIN materias m ON m.id = i.materia_id
+       WHERE x.paralelo_id = $1 AND x.item_id <> $2 ORDER BY m.nome, i.curso, i.aula`,
+      [p.id, itemId],
+    );
+    res.push({ ...p, outras });
+  }
+  return res;
+}
+
+export interface Verbete {
+  id: number;
+  termo: string;
+  origem: string;
+  sentido: string;
+}
+
+/**
+ * Termos característicos da aula, pelo peso TF-IDF calculado na apostila: termos presentes
+ * em quase todas as aulas ("ação", "pena") nem chegam a ser ligados.
+ */
+export async function glossarioDoItem(itemId: number, limite = 6): Promise<Verbete[]> {
+  return (await db()).select(
+    `SELECT g.id, g.termo, g.origem, g.sentido FROM glossario_itens gi JOIN glossario g ON g.id = gi.termo_id
+     WHERE gi.item_id = $1
+     ORDER BY gi.peso DESC
+     LIMIT $2`,
+    [itemId, limite],
+  );
+}
+
+export async function glossarioCompleto(): Promise<Verbete[]> {
+  return (await db()).select("SELECT id, termo, origem, sentido FROM glossario ORDER BY termo");
 }

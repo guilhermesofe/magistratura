@@ -1,4 +1,4 @@
-//! Biblioteca do Verlex: apostilas, slides, contos, músicas e imagens são
+//! Biblioteca do VerLex: apostilas, slides, contos, músicas e imagens são
 //! copiados para a pasta de dados do app, para que nunca dependam do local original.
 
 use std::fs;

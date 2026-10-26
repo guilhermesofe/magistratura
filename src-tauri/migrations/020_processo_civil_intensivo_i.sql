@@ -1,4 +1,4 @@
--- Direito Processual Civil · Intensivo I (Fernando Gajardoni), versão 2025, aulas 01 a 03.
+-- Direito Processual Civil · Intensivo I (Fernando Gajardoni), aulas 01 a 03.
 INSERT INTO itens (materia_id, fonte, titulo, curso, aula)
 SELECT m.id, 'pdf', t.titulo, 'Intensivo I', t.aula
 FROM materias m

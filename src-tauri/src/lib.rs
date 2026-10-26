@@ -111,8 +111,8 @@ fn migrations() -> Vec<Migration> {
         },
         Migration {
             version: 18,
-            description: "direito penal intensivo i 2025",
-            sql: include_str!("../migrations/018_penal_intensivo_i_2025.sql"),
+            description: "direito penal intensivo i",
+            sql: include_str!("../migrations/018_penal_intensivo_i.sql"),
             kind: MigrationKind::Up,
         },
         Migration {
@@ -123,8 +123,8 @@ fn migrations() -> Vec<Migration> {
         },
         Migration {
             version: 20,
-            description: "direito processual civil intensivo i 2025",
-            sql: include_str!("../migrations/020_processo_civil_intensivo_i_2025.sql"),
+            description: "direito processual civil intensivo i",
+            sql: include_str!("../migrations/020_processo_civil_intensivo_i.sql"),
             kind: MigrationKind::Up,
         },
         Migration {
@@ -141,8 +141,8 @@ fn migrations() -> Vec<Migration> {
         },
         Migration {
             version: 23,
-            description: "direito processual penal intensivo i 2025",
-            sql: include_str!("../migrations/023_processo_penal_intensivo_i_2025.sql"),
+            description: "direito processual penal intensivo i",
+            sql: include_str!("../migrations/023_processo_penal_intensivo_i.sql"),
             kind: MigrationKind::Up,
         },
         Migration {
@@ -171,8 +171,8 @@ fn migrations() -> Vec<Migration> {
         },
         Migration {
             version: 28,
-            description: "direito tributario intensivo i 2025 e reforma",
-            sql: include_str!("../migrations/028_tributario_intensivo_i_2025.sql"),
+            description: "direito tributario intensivo i e reforma",
+            sql: include_str!("../migrations/028_tributario_intensivo_i.sql"),
             kind: MigrationKind::Up,
         },
         Migration {
@@ -191,6 +191,12 @@ fn migrations() -> Vec<Migration> {
             version: 31,
             description: "links dos sites por materia",
             sql: include_str!("../migrations/031_links_dos_sites.sql"),
+            kind: MigrationKind::Up,
+        },
+        Migration {
+            version: 32,
+            description: "paralelos e glossario",
+            sql: include_str!("../migrations/032_paralelos_e_glossario.sql"),
             kind: MigrationKind::Up,
         },
     ]
@@ -220,5 +226,5 @@ pub fn run() {
             sites::usuario_salvo,
         ])
         .run(tauri::generate_context!())
-        .expect("erro ao iniciar o Verlex");
+        .expect("erro ao iniciar o VerLex");
 }

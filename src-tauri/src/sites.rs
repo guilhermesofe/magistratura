@@ -1,4 +1,4 @@
-//! Janelas do Verlex para o Buscador Dizer o Direito e o Qconcursos.
+//! Janelas do VerLex para o Buscador Dizer o Direito e o Qconcursos.
 //!
 //! Cada site abre numa janela própria do app (no Windows, o motor é o Edge/WebView2),
 //! que guarda a sessão como um navegador. A senha fica no cofre do sistema
@@ -8,7 +8,7 @@
 use serde::{Deserialize, Serialize};
 use tauri::{AppHandle, Manager, WebviewUrl, WebviewWindowBuilder};
 
-const SERVICO: &str = "Verlex";
+const SERVICO: &str = "VerLex";
 
 struct Site {
     rotulo: &'static str,
@@ -81,7 +81,7 @@ pub fn abrir_site(app: AppHandle, id: String, url: String) -> Result<(), String>
         return janela.set_focus().map_err(|e| e.to_string());
     }
     let mut construtor = WebviewWindowBuilder::new(&app, s.rotulo, WebviewUrl::External(destino))
-        .title(format!("{} · Verlex", s.titulo))
+        .title(format!("{} · VerLex", s.titulo))
         .inner_size(1280.0, 860.0)
         .min_inner_size(800.0, 600.0);
     if let Some(c) = ler_credencial(&id) {

@@ -1,4 +1,4 @@
--- Disciplinas complementares · Defesa do Patrimônio Público (Landolfo Andrade), versão 2026.
+-- Disciplinas complementares · Defesa do Patrimônio Público (Landolfo Andrade).
 -- Fica em Direito Administrativo, como curso próprio, para herdar o mesmo gatilho olfativo.
 -- A apostila da aula 03 é digitalizada; o título veio do sumário lido por OCR.
 INSERT INTO itens (materia_id, fonte, titulo, curso, aula)

@@ -15,7 +15,7 @@ interface Props {
   onFechar: () => void;
 }
 
-/** Abre qualquer material da biblioteca no próprio Verlex, conforme o formato. */
+/** Abre qualquer material da biblioteca no próprio VerLex, conforme o formato. */
 export default function Visualizador(props: Props) {
   const formato = formatoPeloNome(props.arquivo.arquivo);
   if (formato === "pdf") return <Leitor {...props} />;
@@ -63,7 +63,7 @@ function Moldura({ arquivo, titulo, carregar, onAbrirFora, onFechar, formato }: 
   );
 }
 
-/** Conto ou resumo em .docx, convertido para texto com a tipografia do Verlex. */
+/** Conto ou resumo em .docx, convertido para texto com a tipografia do VerLex. */
 function Documento({ bytes }: { bytes: ArrayBuffer }) {
   const [html, setHtml] = useState<string | null>(null);
   useEffect(() => {

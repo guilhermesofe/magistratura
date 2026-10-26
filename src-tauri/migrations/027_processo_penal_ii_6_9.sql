@@ -1,4 +1,4 @@
--- Direito Processual Penal · Intensivo II (Renato Brasileiro), versão 2026, aulas 06 a 09.
+-- Direito Processual Penal · Intensivo II (Renato Brasileiro), aulas 06 a 09.
 INSERT INTO itens (materia_id, fonte, titulo, curso, aula)
 SELECT m.id, 'pdf', t.titulo, 'Intensivo II', t.aula
 FROM materias m

@@ -1,4 +1,4 @@
--- Direito Processual Civil · Intensivo I, versão 2025, aulas 04 a 18
+-- Direito Processual Civil · Intensivo I, aulas 04 a 18
 -- (Fernando Gajardoni; aula 15 com Marcelo Fortuna).
 INSERT INTO itens (materia_id, fonte, titulo, curso, aula)
 SELECT m.id, 'pdf', t.titulo, 'Intensivo I', t.aula

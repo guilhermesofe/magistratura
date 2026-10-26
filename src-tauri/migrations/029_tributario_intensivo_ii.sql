@@ -1,4 +1,4 @@
--- Direito Tributário · Intensivo II (Renato de Pretto), versão 2026, aulas 01 a 04.
+-- Direito Tributário · Intensivo II (Renato de Pretto), aulas 01 a 04.
 INSERT INTO itens (materia_id, fonte, titulo, curso, aula)
 SELECT m.id, 'pdf', t.titulo, 'Intensivo II', t.aula
 FROM materias m

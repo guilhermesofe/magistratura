@@ -1,5 +1,5 @@
 /**
- * Marca Verlex: um livro se abrindo (Lex), com uma página virando, sobre um V de
+ * Marca VerLex: um livro se abrindo (Lex), com uma página virando, sobre um V de
  * inscrição romana, de haste grossa à esquerda e fina à direita, cujo vértice
  * (Vertex) é o ponto de convergência. A capa do livro forma um "v" que ecoa o de baixo.
  */
@@ -22,8 +22,8 @@ export function Logotipo() {
     <div className="flex items-center gap-3">
       <Simbolo size={38} className="shrink-0 text-brass" />
       <div className="leading-none">
-        <div className="font-display text-[19px] font-medium uppercase tracking-[0.3em]">Verlex</div>
-        <div className="mt-1.5 text-[9.5px] font-semibold uppercase tracking-[0.32em] text-brass">Magistratura</div>
+        <div className="font-display text-[19px] font-medium uppercase tracking-[0.3em]">VerLex</div>
+        <div className="mt-1.5 text-[8.5px] font-semibold uppercase tracking-[0.28em] text-brass">Software Jurídico</div>
       </div>
     </div>
   );

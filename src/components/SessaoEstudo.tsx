@@ -3,6 +3,7 @@ import { openPath, openUrl } from "@tauri-apps/plugin-opener";
 import { ArrowUpRight, BookOpen, Check, ExternalLink, Flame, Gavel, ListChecks, Music, X } from "lucide-react";
 import { concluirInedita, registrarRevisao, type ItemFila } from "../db";
 import MaterialDaAula from "./MaterialDaAula";
+import Conexoes from "./Conexoes";
 import { lerPreferencia } from "../db";
 import { abrirSite, destino, type IdSite } from "../sites";
 import { CHAVE_MODELO } from "./SitesContas";
@@ -172,6 +173,8 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
             )}
           </div>
         )}
+
+        {(item.status === "revisao" || item.fonte === "pdf") && <Conexoes itemId={item.id} onErro={onErro} />}
 
         <div className="mt-14 border-t border-line pt-8">
           {item.status === "inedita" ? (
