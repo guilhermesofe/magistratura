@@ -1,0 +1,103 @@
+// Programação do dia: encaixa aulas novas e revisões nos horários livres do usuário.
+
+/** `aulaNova`: período reservado para aula nova (os demais vão para questões e revisões). */
+export interface Periodo { inicio: string; fim: string; aulaNova: boolean }
+export interface ConfigAgenda {
+  /** Dias úteis (seg–sex): manhã antes do trabalho e noite depois. */
+  util: Periodo[];
+  /** Sábado e domingo. */
+  fimDeSemana: Periodo[];
+  minutosAula: number;
+  minutosRevisao: number;
+  minutosQuestoes: number;
+}
+
+export const AGENDA_PADRAO: ConfigAgenda = {
+  util: [{ inicio: "09:00", fim: "12:30", aulaNova: true }, { inicio: "19:00", fim: "22:30", aulaNova: false }],
+  fimDeSemana: [{ inicio: "09:00", fim: "12:30", aulaNova: true }, { inicio: "14:30", fim: "18:00", aulaNova: true }, { inicio: "19:30", fim: "21:30", aulaNova: false }],
+  minutosAula: 195,
+  minutosRevisao: 20,
+  minutosQuestoes: 30,
+};
+
+export interface ItemAgenda { id: number; titulo: string; materia: string; curso: string | null; aula: number | null; status: "inedita" | "revisao" }
+
+export interface Bloco {
+  inicio: string;
+  fim: string;
+  tipo: "aula" | "questoes" | "revisao" | "pausa" | "livre";
+  titulo: string;
+  detalhe?: string;
+  itemId?: number;
+}
+
+const min = (h: string) => { const [a, b] = h.split(":").map(Number); return a * 60 + b; };
+const hora = (m: number) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+
+/** Ordem das aulas novas: primeiro o que sobrou do Intensivo I, depois as matérias intercaladas. */
+export function ordenarIneditas<T extends ItemAgenda>(itens: T[]): T[] {
+  const peso = (c: string | null) => (c === "Intensivo I" ? 0 : c === "Intensivo II" ? 1 : 2);
+  const ordenados = [...itens].sort((a, b) =>
+    peso(a.curso) - peso(b.curso) || a.materia.localeCompare(b.materia) || (a.curso ?? "").localeCompare(b.curso ?? "") || (a.aula ?? 0) - (b.aula ?? 0));
+  const primeiro = ordenados.filter((i) => peso(i.curso) === 0);
+  // Intercala por matéria: uma aula de cada, girando, para não passar dias seguidos na mesma.
+  const filas = new Map<string, T[]>();
+  for (const i of ordenados.filter((i) => peso(i.curso) > 0)) filas.set(i.materia, [...(filas.get(i.materia) ?? []), i]);
+  const grupos = [...filas.values()].sort((a, b) => b.length - a.length);
+  const resto: T[] = [];
+  while (grupos.some((g) => g.length)) for (const g of grupos) if (g.length) resto.push(g.shift()!);
+  return [...primeiro, ...resto];
+}
+
+export function periodosDoDia(cfg: ConfigAgenda, dia: Date): Periodo[] {
+  const d = dia.getDay();
+  return d === 0 || d === 6 ? cfg.fimDeSemana : cfg.util;
+}
+
+/**
+ * Monta os blocos do dia. Períodos que comportam uma aula inteira recebem aula nova
+ * (mente descansada); os demais, questões da aula do dia e revisões do SM-2.
+ */
+export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[], revisoes: ItemAgenda[]) {
+  const blocos: Bloco[] = [];
+  const novas = [...ineditas];
+  const pendentes = [...revisoes];
+  const aulasHoje: ItemAgenda[] = [];
+  for (const p of periodosDoDia(cfg, dia)) {
+    let t = min(p.inicio);
+    const fim = min(p.fim);
+    if (p.aulaNova && fim - t >= cfg.minutosAula && novas.length) {
+      const a = novas.shift()!;
+      aulasHoje.push(a);
+      blocos.push({ inicio: hora(t), fim: hora(t + cfg.minutosAula), tipo: "aula", titulo: a.titulo, detalhe: `${a.materia}${a.curso ? ` · ${a.curso}` : ""} · videoaula + apostila`, itemId: a.id });
+      t += cfg.minutosAula;
+      if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Fixação: resumo de 5 linhas e técnica de memorização da aula" });
+      continue;
+    }
+    if (aulasHoje.length && fim - t >= cfg.minutosQuestoes) {
+      blocos.push({ inicio: hora(t), fim: hora(t + cfg.minutosQuestoes), tipo: "questoes", titulo: "Questões FGV das aulas de hoje", detalhe: aulasHoje.map((a) => a.titulo.split(" · ")[0] + " " + a.materia.replace("Direito ", "")).join(", ") });
+      t += cfg.minutosQuestoes;
+    }
+    while (pendentes.length && fim - t >= cfg.minutosRevisao) {
+      const r = pendentes.shift()!;
+      blocos.push({ inicio: hora(t), fim: hora(t + cfg.minutosRevisao), tipo: "revisao", titulo: r.titulo, detalhe: `${r.materia}${r.curso ? ` · ${r.curso}` : ""} · revisão + questões`, itemId: r.id });
+      t += cfg.minutosRevisao;
+    }
+    if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "livre", titulo: pendentes.length || novas.length ? "Questões extras e curiosidades" : "Livre: questões, Vade Mecum ou descanso" });
+  }
+  return { blocos, sobraRevisoes: pendentes.length, aulasHoje };
+}
+
+/** Quantas aulas novas cabem por semana e em que data terminam as pendentes. */
+export function previsao(cfg: ConfigAgenda, totalIneditas: number, hoje = new Date()) {
+  const cabe = (ps: Periodo[]) => ps.filter((p) => p.aulaNova && min(p.fim) - min(p.inicio) >= cfg.minutosAula).length;
+  const porSemana = cabe(cfg.util) * 5 + cabe(cfg.fimDeSemana) * 2;
+  if (!porSemana || !totalIneditas) return { porSemana, termino: null as Date | null };
+  const d = new Date(hoje);
+  let falta = totalIneditas;
+  while (falta > 0) {
+    falta -= cabe(periodosDoDia(cfg, d));
+    if (falta > 0) d.setDate(d.getDate() + 1);
+  }
+  return { porSemana, termino: d };
+}

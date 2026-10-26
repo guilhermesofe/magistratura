@@ -2,6 +2,7 @@ import { ArrowRight, Droplet, Music, Paperclip } from "lucide-react";
 import type { Painel } from "../App";
 import type { ItemFila, Materia } from "../db";
 import { FONTES } from "../fontes";
+import AgendaDia from "./AgendaDia";
 import { dataLocal } from "../sm2";
 
 interface Props {
@@ -49,6 +50,7 @@ export default function MetaDoDia({ painel, materias, onIniciar }: Props) {
 
       <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">
         <div className="flex flex-col gap-9">
+          <AgendaDia fila={fila} onIniciar={onIniciar} />
           <Fila titulo="Fila inédita" legenda="Aulas novas. Concluir registra a Data Zero." itens={ineditas} onIniciar={onIniciar} />
           <Fila titulo="Fila de revisões" legenda="Agendadas pelo SM-2, inclusive as atrasadas." itens={revisoes} onIniciar={onIniciar} />
         </div>
