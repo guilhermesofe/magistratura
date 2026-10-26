@@ -686,6 +686,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/113_mnemonicos.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 114,
+            description: "treino escrito e oral e anotacoes",
+            sql: include_str!("../migrations/114_treino_e_anotacoes.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
@@ -710,6 +716,7 @@ pub fn run() {
             arquivos::importar_pacote_biblioteca,
             arquivos::descartar_copia,
             arquivos::pacotes_no_downloads,
+            arquivos::salvar_audio,
             sites::abrir_site,
             sites::endereco_do_site,
             sites::salvar_credencial,

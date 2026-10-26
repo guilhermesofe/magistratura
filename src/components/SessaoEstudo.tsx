@@ -7,6 +7,7 @@ import Conexoes from "./Conexoes";
 import QuestoesDaSessao from "./QuestoesDaSessao";
 import MetodoRevisao from "./MetodoRevisao";
 import MnemonicosDaAula from "./Mnemonicos";
+import Anotacoes from "./Anotacoes";
 import { metodoDaRevisao } from "../metodos";
 import VideoaulaG7 from "./VideoaulaG7";
 import { lerPreferencia } from "../db";
@@ -184,6 +185,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
         {(item.status === "revisao" || item.fonte === "pdf") && <Conexoes itemId={item.id} materiaId={item.materia_id} onErro={onErro} />}
 
         {item.status === "revisao" && <MetodoRevisao itemId={item.id} revisoesFeitas={item.n_revisoes ?? 0} />}
+        <Anotacoes materiaId={item.materia_id} itemId={item.id} titulo="Minhas anotações desta aula e da matéria" onErro={onErro} />
         <MnemonicosDaAula itemId={item.id} daMateria={item.status === "revisao" && metodoDaRevisao(item.n_revisoes ?? 0, item.id).id === "mnemonicos"} onErro={onErro} />
         {(item.status === "revisao" || item.fonte === "pdf") && (
           <QuestoesDaSessao itemId={item.id} materiaId={item.materia_id} inedita={item.status === "inedita"} onPendentes={setPendentes} onErro={onErro} />

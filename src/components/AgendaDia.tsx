@@ -118,6 +118,7 @@ function EditorHorarios({ cfg, onSalvar }: { cfg: ConfigAgenda; onSalvar: (c: Co
         <label>Cada revisão (min) <input type="number" className={`${campo} w-14`} value={c.minutosRevisao} onChange={(e) => setC({ ...c, minutosRevisao: Number(e.target.value) || 20 })} /></label>
         <label>Revisão geral (min) <input type="number" className={`${campo} w-14`} value={c.minutosRevisaoGeral} onChange={(e) => setC({ ...c, minutosRevisaoGeral: Number(e.target.value) || 45 })} /></label>
         <label className="flex items-center gap-1"><input type="checkbox" checked={c.revisarAntes} onChange={(e) => setC({ ...c, revisarAntes: e.target.checked })} /> revisar tudo antes das aulas novas</label>
+        <label>Treino escrito e oral (min) <input type="number" className={`${campo} w-14`} value={c.minutosTreino} onChange={(e) => setC({ ...c, minutosTreino: Number(e.target.value) || 0 })} /></label>
         <label>Questões do dia (min) <input type="number" className={`${campo} w-14`} value={c.minutosQuestoes} onChange={(e) => setC({ ...c, minutosQuestoes: Number(e.target.value) || 30 })} /></label>
         <button onClick={() => onSalvar(c)} className="ml-auto rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink">Salvar</button>
       </div>

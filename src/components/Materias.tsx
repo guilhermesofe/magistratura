@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Anotacoes from "./Anotacoes";
 import { Droplet, Music, Plus } from "lucide-react";
 import { salvarMateria, type Materia } from "../db";
 
@@ -7,6 +8,7 @@ const campo = "w-full rounded-md border border-transparent bg-transparent px-2.5
 export default function Materias({ materias, onSalvo, onErro }: {
   materias: Materia[]; onSalvo: (msg: string) => void; onErro: (e: string) => void;
 }) {
+  const [caderno, setCaderno] = useState<number | null>(materias[0]?.id ?? null);
   return (
     <div>
       <div className="eyebrow"><span className="text-brass">§</span> Memória dependente do contexto</div>
@@ -32,6 +34,16 @@ export default function Materias({ materias, onSalvo, onErro }: {
             onErro={onErro}
           />
         </div>
+      </div>
+
+      <div className="mt-12">
+        <h2 className="font-display text-[22px] font-normal tracking-tight">Caderno da matéria</h2>
+        <p className="mt-1 text-[13px] text-ink-3">Tudo o que você anotar aqui (ou nas aulas) fica guardado e reaparece nas revisões.</p>
+        <select id="caderno-materia" value={caderno ?? ""} onChange={(e) => setCaderno(Number(e.target.value))}
+          className="mt-3 rounded-md border border-line bg-surface px-3 py-2 text-[13.5px] outline-none focus:border-brass">
+          {materias.map((m) => <option key={m.id} value={m.id}>{m.nome}</option>)}
+        </select>
+        {caderno !== null && <Anotacoes key={caderno} materiaId={caderno} itemId={null} titulo="Anotações da matéria (todas as aulas)" onErro={onErro} />}
       </div>
     </div>
   );

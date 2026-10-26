@@ -636,6 +636,9 @@ export async function importarPacotesDoDownloads(): Promise<string | null> {
     } else if (nome.startsWith("verlex-questoes") && nome.endsWith(".json")) {
       const r = await importarQuestoes(c);
       partes.push(`${r.total} questões`);
+    } else if (nome.startsWith("verlex-treino") && nome.endsWith(".json")) {
+      const r = await importarTreino(c);
+      partes.push(`${r.total} perguntas de treino escrito e oral`);
     } else if (nome.startsWith("verlex-curiosidades") && nome.endsWith(".json")) {
       const r = await importarCuriosidades(c);
       partes.push(`${r.total} curiosidades`);
@@ -660,4 +663,105 @@ export async function mnemonicosDoItem(itemId: number, daMateria = false): Promi
 
 export async function todosMnemonicos(): Promise<Mnemonico[]> {
   return (await db()).select("SELECT * FROM mnemonicos ORDER BY materia, curso, aula, id");
+}
+
+// ---------- Anotações ----------
+
+export interface Anotacao { id: number; materia_id: number; item_id: number | null; tipo: "nota" | "mnemonico" | "importante"; texto: string; alterado_em: string; aula: string | null }
+
+/** Notas da aula e, se pedido, as gerais da matéria. */
+export async function listarAnotacoes(materiaId: number, itemId: number | null, incluirGerais = true): Promise<Anotacao[]> {
+  return (await db()).select(
+    `SELECT a.*, i.titulo AS aula FROM anotacoes a LEFT JOIN itens i ON i.id = a.item_id
+     WHERE a.materia_id = $1 AND (($2 IS NULL) OR a.item_id = $2 OR ($3 = 1 AND a.item_id IS NULL))
+     ORDER BY a.tipo = 'importante' DESC, a.alterado_em DESC`, [materiaId, itemId, incluirGerais ? 1 : 0]);
+}
+
+export async function salvarAnotacao(a: { id?: number; materia_id: number; item_id: number | null; tipo: Anotacao["tipo"]; texto: string }) {
+  const d = await db();
+  if (a.id) await d.execute("UPDATE anotacoes SET tipo = $1, texto = $2, alterado_em = datetime('now','localtime') WHERE id = $3", [a.tipo, a.texto, a.id]);
+  else await d.execute("INSERT INTO anotacoes (materia_id, item_id, tipo, texto) VALUES ($1, $2, $3, $4)", [a.materia_id, a.item_id, a.tipo, a.texto]);
+}
+
+export async function excluirAnotacao(id: number) {
+  await (await db()).execute("DELETE FROM anotacoes WHERE id = $1", [id]);
+}
+
+// ---------- Treino de prova escrita e oral ----------
+
+export interface QuestaoTreino {
+  id: number; item_id: number | null; modo: "escrita" | "oral"; enunciado: string; espelho: string | null; pontos: string | null;
+  materia: string; aula_titulo: string; respostas: number; ultima_nota: number | null;
+}
+export interface RespostaTreino { id: number; questao_id: number; data: string; texto: string | null; audio: string | null; nota: number | null; criterios: string | null; segundos: number | null; modo: string; materia: string; enunciado: string }
+
+export async function importarTreino(caminho: string): Promise<{ total: number }> {
+  const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; questoes: { chave: string; materia: string; curso: string; aula: number; modo: string; enunciado: string; espelho: string | null; pontos: string[] }[] };
+  if (p.tipo !== "verlex-treino") throw new Error("Este arquivo não é um pacote de treino do VerLex.");
+  const d = await db();
+  for (const q of p.questoes) {
+    await d.execute(
+      `INSERT INTO treino_questoes (chave, item_id, modo, enunciado, espelho, pontos)
+       VALUES ($1, (SELECT i.id FROM itens i JOIN materias m ON m.id = i.materia_id WHERE m.nome = $2 AND i.curso = $3 AND i.aula = $4), $5, $6, $7, $8)
+       ON CONFLICT (chave) DO UPDATE SET enunciado = excluded.enunciado, espelho = excluded.espelho, pontos = excluded.pontos, item_id = excluded.item_id`,
+      [q.chave, q.materia, q.curso, q.aula, q.modo, q.enunciado, q.espelho, JSON.stringify(q.pontos)]);
+  }
+  return { total: p.questoes.length };
+}
+
+const SELECT_TREINO = `SELECT q.*, m.nome AS materia, i.titulo AS aula_titulo,
+    (SELECT COUNT(*) FROM treino_respostas r WHERE r.questao_id = q.id) AS respostas,
+    (SELECT r.nota FROM treino_respostas r WHERE r.questao_id = q.id ORDER BY r.id DESC LIMIT 1) AS ultima_nota
+  FROM treino_questoes q JOIN itens i ON i.id = q.item_id JOIN materias m ON m.id = i.materia_id
+  JOIN sm2_estado s ON s.item_id = i.id`;
+
+/**
+ * Sorteia o treino de um dia: 1 questão escrita e 1 ponto oral (3 perguntas da mesma aula),
+ * só de aulas já vistas, girando as matérias (a menos treinada recentemente vem primeiro).
+ * O sorteio fica gravado, para o dia não mudar ao reabrir o app.
+ */
+export async function treinoDoDia(data: string): Promise<{ escrita: QuestaoTreino | null; oral: QuestaoTreino[] }> {
+  const chave = `treino.dia.${data}`;
+  const salvo = await lerPreferencia(chave);
+  const d = await db();
+  const porIds = async (ids: number[]) => ids.length
+    ? d.select<QuestaoTreino[]>(`${SELECT_TREINO} WHERE q.id IN (${ids.map(Number).join(",")}) ORDER BY q.id`) : Promise.resolve([]);
+  if (salvo) {
+    const { escrita, oral } = JSON.parse(salvo) as { escrita: number | null; oral: number[] };
+    const [e] = escrita ? await porIds([escrita]) : [null];
+    return { escrita: e ?? null, oral: await porIds(oral) };
+  }
+  const candidatas = await d.select<QuestaoTreino[]>(`${SELECT_TREINO} WHERE s.status = 'revisao'`);
+  const ultimos = await d.select<{ materia: string; modo: string; ultima: string }[]>(
+    `SELECT m.nome AS materia, q.modo, MAX(r.data) AS ultima FROM treino_respostas r JOIN treino_questoes q ON q.id = r.questao_id
+     JOIN itens i ON i.id = q.item_id JOIN materias m ON m.id = i.materia_id GROUP BY m.nome, q.modo`);
+  const ultima = (materia: string, modo: string) => ultimos.find((u) => u.materia === materia && u.modo === modo)?.ultima ?? "";
+  const escolher = (modo: "escrita" | "oral", evitarMateria?: string) => {
+    const lista = candidatas.filter((q) => q.modo === modo && q.materia !== evitarMateria);
+    lista.sort((x, y) => ultima(x.materia, modo).localeCompare(ultima(y.materia, modo)) || x.respostas - y.respostas || Math.random() - 0.5);
+    return lista[0] ?? null;
+  };
+  const escrita = escolher("escrita");
+  const primeira = escolher("oral", escrita?.materia);
+  const oral = primeira
+    ? candidatas.filter((q) => q.modo === "oral" && q.item_id === primeira.item_id).sort((x, y) => x.respostas - y.respostas || Math.random() - 0.5).slice(0, 3)
+    : [];
+  await salvarPreferencia(chave, JSON.stringify({ escrita: escrita?.id ?? null, oral: oral.map((q) => q.id) }));
+  return { escrita: escrita ?? null, oral };
+}
+
+export async function salvarRespostaTreino(r: { questao_id: number; data: string; texto: string | null; audio: string | null; nota: number | null; criterios: Record<string, number>; segundos: number }) {
+  await (await db()).execute(
+    "INSERT INTO treino_respostas (questao_id, data, texto, audio, nota, criterios, segundos) VALUES ($1, $2, $3, $4, $5, $6, $7)",
+    [r.questao_id, r.data, r.texto, r.audio, r.nota, JSON.stringify(r.criterios), r.segundos]);
+}
+
+export async function historicoTreino(limite = 30): Promise<RespostaTreino[]> {
+  return (await db()).select(
+    `SELECT r.*, q.modo, q.enunciado, m.nome AS materia FROM treino_respostas r JOIN treino_questoes q ON q.id = r.questao_id
+     JOIN itens i ON i.id = q.item_id JOIN materias m ON m.id = i.materia_id ORDER BY r.id DESC LIMIT $1`, [limite]);
+}
+
+export async function salvarAudio(bytes: Uint8Array): Promise<string> {
+  return invoke<string>("salvar_audio", bytes);
 }

@@ -14,6 +14,8 @@ export interface ConfigAgenda {
   revisarAntes: boolean;
   /** Primeira revisão de uma aula vista há tempo: mais longa. */
   minutosRevisaoGeral: number;
+  /** Simulação diária de prova escrita e oral (no início do primeiro período sem aula nova). */
+  minutosTreino: number;
 }
 
 export const AGENDA_PADRAO: ConfigAgenda = {
@@ -24,6 +26,7 @@ export const AGENDA_PADRAO: ConfigAgenda = {
   minutosQuestoes: 30,
   revisarAntes: true,
   minutosRevisaoGeral: 45,
+  minutosTreino: 45,
 };
 
 export interface ItemAgenda { id: number; titulo: string; materia: string; curso: string | null; aula: number | null; status: "inedita" | "revisao" }
@@ -72,9 +75,13 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
   const novas = [...ineditas];
   const pendentes = [...revisoes];
   const aulasHoje: ItemAgenda[] = [];
+  let treinoFeito = false;
   for (const p of periodosDoDia(cfg, dia)) {
     let t = min(p.inicio);
     const fim = min(p.fim);
+    if (!p.aulaNova && !treinoFeito && cfg.minutosTreino > 0 && fim - t >= cfg.minutosTreino) {
+      blocos.push(blocoTreino(t, cfg)); t += cfg.minutosTreino; treinoFeito = true;
+    }
     if (p.aulaNova && fim - t >= cfg.minutosAula && novas.length) {
       const a = novas.shift()!;
       aulasHoje.push(a);
@@ -104,10 +111,14 @@ function montarFaseRevisao(cfg: ConfigAgenda, dia: Date, revisoes: ItemAgenda[],
     ...revisoes.map((item) => ({ item, minutos: cfg.minutosRevisao, tipo: "revisão do SM-2" })),
     ...geral.map((item) => ({ item, minutos: cfg.minutosRevisaoGeral, tipo: "revisão geral" })),
   ];
+  let treinoFeito = false;
   for (const p of periodosDoDia(cfg, dia)) {
     let t = min(p.inicio);
     const fim = min(p.fim);
     let desde = 0;
+    if (!p.aulaNova && !treinoFeito && cfg.minutosTreino > 0 && fim - t >= cfg.minutosTreino) {
+      blocos.push(blocoTreino(t, cfg)); t += cfg.minutosTreino; treinoFeito = true;
+    }
     while (fila.length && fim - t >= fila[0].minutos) {
       // Pausa de 10 min a cada ~90 min de revisão seguida (ajuda a manter o foco)
       if (desde >= 90 && fim - t >= fila[0].minutos + 10) {
@@ -124,12 +135,16 @@ function montarFaseRevisao(cfg: ConfigAgenda, dia: Date, revisoes: ItemAgenda[],
   return { blocos, sobraRevisoes: fila.length - faltaGeral, aulasHoje: [] as ItemAgenda[], fase: "revisao" as const, faltaGeral };
 }
 
+function blocoTreino(t: number, cfg: ConfigAgenda): Bloco {
+  return { inicio: hora(t), fim: hora(t + cfg.minutosTreino), tipo: "questoes", titulo: "Treino diário: 1 questão discursiva + arguição oral", detalhe: "Aba Treino escrito e oral · critérios do edital" };
+}
+
 /** Dias necessários para zerar a revisão geral, com os horários configurados. */
 export function diasRevisaoGeral(cfg: ConfigAgenda, total: number, hoje = new Date()) {
   const d = new Date(hoje);
   let falta = total, dias = 0;
   while (falta > 0 && dias < 365) {
-    const cabe = periodosDoDia(cfg, d).reduce((n, p) => n + Math.floor((min(p.fim) - min(p.inicio)) / (cfg.minutosRevisaoGeral + 5)), 0);
+    const cabe = periodosDoDia(cfg, d).reduce((n, p, i, ps) => n + Math.floor((min(p.fim) - min(p.inicio) - (!p.aulaNova && ps.findIndex((x) => !x.aulaNova) === i ? cfg.minutosTreino : 0)) / (cfg.minutosRevisaoGeral + 5)), 0);
     falta -= cabe; dias++;
     if (falta > 0) d.setDate(d.getDate() + 1);
   }

@@ -8,7 +8,7 @@ use std::time::{SystemTime, UNIX_EPOCH};
 use tauri::{ipc::Response, AppHandle, Manager};
 
 /// Formatos aceitos na biblioteca.
-const EXTENSOES: &[&str] = &["pdf", "docx", "mp3", "m4a", "wav", "ogg", "png", "jpg", "jpeg", "webp", "gif"];
+const EXTENSOES: &[&str] = &["pdf", "docx", "mp3", "m4a", "wav", "ogg", "webm", "png", "jpg", "jpeg", "webp", "gif"];
 
 /// A pasta mantém o nome "pdfs" de quando só havia PDFs, para não mover arquivos já guardados.
 fn pasta_pdfs(app: &AppHandle) -> Result<PathBuf, String> {
@@ -236,4 +236,16 @@ pub fn pacotes_no_downloads(app: AppHandle) -> Vec<String> {
         .collect();
     v.sort();
     v
+}
+
+/// Grava a resposta oral (áudio do microfone, recebido como bytes crus) na biblioteca.
+#[tauri::command]
+pub fn salvar_audio(app: AppHandle, request: tauri::ipc::Request<'_>) -> Result<String, String> {
+    let tauri::ipc::InvokeBody::Raw(bytes) = request.body() else {
+        return Err("áudio não recebido".into());
+    };
+    let carimbo = SystemTime::now().duration_since(UNIX_EPOCH).map_err(|e| e.to_string())?.as_nanos();
+    let nome = format!("{carimbo}-oral.webm");
+    fs::write(pasta_pdfs(&app)?.join(&nome), bytes).map_err(|e| e.to_string())?;
+    Ok(nome)
 }

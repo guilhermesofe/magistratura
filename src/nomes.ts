@@ -1,7 +1,7 @@
 export type TipoArquivo = "apostila" | "slide" | "resumo" | "conto" | "musica" | "imagem" | "mapa_mental" | "outro";
 
 /** Formatos aceitos na biblioteca (espelha a lista do back-end em arquivos.rs). */
-export const EXTENSOES = ["pdf", "docx", "mp3", "m4a", "wav", "ogg", "png", "jpg", "jpeg", "webp", "gif"];
+export const EXTENSOES = ["pdf", "docx", "mp3", "m4a", "wav", "ogg", "webm", "png", "jpg", "jpeg", "webp", "gif"];
 
 const AUDIO = ["mp3", "m4a", "wav", "ogg"];
 const IMAGEM = ["png", "jpg", "jpeg", "webp", "gif"];
@@ -49,7 +49,7 @@ export function numeroPeloNome(nome: string): number | null {
 export const nomeDoCaminho = (caminho: string) => caminho.split(/[\\/]/).pop() ?? caminho;
 
 export const MIME: Record<string, string> = {
-  mp3: "audio/mpeg", m4a: "audio/mp4", wav: "audio/wav", ogg: "audio/ogg",
+  mp3: "audio/mpeg", m4a: "audio/mp4", wav: "audio/wav", ogg: "audio/ogg", webm: "audio/webm",
   png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp", gif: "image/gif",
 };
 

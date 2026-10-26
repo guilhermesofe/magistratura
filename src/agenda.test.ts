@@ -9,8 +9,9 @@ describe("agenda", () => {
     const seg = new Date(2026, 9, 26); // segunda
     const { blocos } = montarAgenda(AGENDA_PADRAO, seg, [it_(1, "Direito Civil", "Intensivo I", 25)], [it_(2, "Direito Penal", "Intensivo I", 3, "revisao")]);
     expect(blocos[0]).toMatchObject({ inicio: "09:00", fim: "12:15", tipo: "aula", itemId: 1 });
-    expect(blocos.find((b) => b.tipo === "questoes" && b.inicio === "19:00")).toBeTruthy();
-    expect(blocos.find((b) => b.tipo === "revisao")).toMatchObject({ inicio: "19:30", itemId: 2 });
+    expect(blocos.find((b) => b.inicio === "19:00")?.titulo).toMatch(/Treino diário/);
+    expect(blocos.find((b) => b.tipo === "questoes" && b.inicio === "19:45")).toBeTruthy();
+    expect(blocos.find((b) => b.tipo === "revisao")).toMatchObject({ inicio: "20:15", itemId: 2 });
   });
 
   it("intercala matérias e começa pelo Intensivo I", () => {
