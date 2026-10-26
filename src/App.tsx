@@ -129,8 +129,7 @@ export default function App() {
         <header className="sticky top-0 z-20 border-b border-line bg-paper/85 backdrop-blur-md">
           <div className="mx-auto flex max-w-5xl items-center gap-4 px-8 py-4">
             <div className="min-w-0 flex-1">
-              <div className="text-[13.5px] font-semibold">Dr. Guilherme Soares Ferreira</div>
-              <div className="num text-[12px] tracking-wide text-ink-3">OAB/MG 204.257</div>
+              <div className="text-[13.5px] font-semibold">Doutor Guilherme</div>
             </div>
             <div className="hidden text-right sm:block">
               <div className="text-[13px] font-medium text-ink-2 first-letter:uppercase">
