@@ -551,3 +551,28 @@ export async function questoesParaSessao(itemId: number, materiaId: number): Pro
     `SELECT * FROM (${SELECT_QUESTAO} WHERE q.materia_id = $1) WHERE respondidas = 0 ORDER BY id LIMIT 3`, [materiaId]));
   return { lista: daMateria, daAula: false };
 }
+
+// ---------- Edital (cobertura por bloco) ----------
+
+export interface BlocoEdital {
+  id: number;
+  materia: string;
+  bloco: string;
+  observacao: string | null;
+  aulas: number;
+  vistas: number;
+  rotulos: string | null;
+}
+
+export async function coberturaEdital(edital = "TJMG"): Promise<BlocoEdital[]> {
+  return (await db()).select(
+    `SELECT b.id, b.materia, b.bloco, b.observacao,
+            COUNT(x.item_id) AS aulas,
+            SUM(CASE WHEN s.status = 'revisao' THEN 1 ELSE 0 END) AS vistas,
+            GROUP_CONCAT(i.curso || ' ' || i.aula, ', ') AS rotulos
+     FROM edital_blocos b
+     LEFT JOIN edital_bloco_itens x ON x.bloco_id = b.id
+     LEFT JOIN itens i ON i.id = x.item_id
+     LEFT JOIN sm2_estado s ON s.item_id = i.id
+     WHERE b.edital = $1 GROUP BY b.id ORDER BY b.id`, [edital]);
+}

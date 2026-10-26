@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, PlusCircle, Scale, X } from "lucide-react";
+import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Map as MapaIcone, PlusCircle, Scale, X } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import {
@@ -15,11 +15,13 @@ import Biblioteca from "./components/Biblioteca";
 import SitesContas from "./components/SitesContas";
 import Curiosidades from "./components/Curiosidades";
 import Questoes from "./components/Questoes";
+import Edital from "./components/Edital";
 
-type Aba = "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes";
+type Aba = "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital";
 const ABAS = [
   { id: "hoje", rotulo: "Meta do Dia", Icone: LayoutDashboard },
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
+  { id: "edital", rotulo: "Edital TJMG", Icone: MapaIcone },
   { id: "questoes", rotulo: "Questões comentadas", Icone: ListChecks },
   { id: "curiosidades", rotulo: "Curiosidades", Icone: Lightbulb },
   { id: "cadastro", rotulo: "Cadastrar", Icone: PlusCircle },
@@ -183,6 +185,7 @@ export default function App() {
             {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} />}
             {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} />}
             {aba === "cadastro" && <Cadastro materias={materias} onSalvo={salvo} onErro={setErro} />}
+            {aba === "edital" && <Edital onErro={setErro} />}
             {aba === "questoes" && <Questoes onErro={setErro} />}
             {aba === "curiosidades" && <Curiosidades onErro={setErro} />}
             {aba === "sites" && <SitesContas materias={materias} onSalvo={salvo} onErro={setErro} />}

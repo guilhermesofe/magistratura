@@ -302,6 +302,18 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/049_filosofia_juridica_aula4.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 50,
+            description: "edital tjmg em blocos",
+            sql: include_str!("../migrations/050_edital_tjmg.sql"),
+            kind: MigrationKind::Up,
+        },
+        Migration {
+            version: 51,
+            description: "progresso do intensivo i",
+            sql: include_str!("../migrations/051_progresso_intensivo_i.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
