@@ -4,7 +4,7 @@ import { adicionarItem, type Materia } from "../db";
 import { FONTES } from "../fontes";
 import type { Fonte } from "../sm2";
 
-const campo = "w-full rounded-lg border border-line bg-surface px-3.5 py-2.5 text-[14px] text-ink outline-none transition-colors placeholder:text-ink-3 focus:border-brass";
+const campo = "w-full rounded-md border border-line bg-surface px-3.5 py-2.5 text-[14px] text-ink outline-none transition-colors placeholder:text-ink-3 focus:border-brass";
 const rotulo = "mb-1.5 block text-[12.5px] font-medium text-ink-2";
 
 export default function Cadastro({ materias, onSalvo, onErro }: {
@@ -35,7 +35,7 @@ export default function Cadastro({ materias, onSalvo, onErro }: {
 
   return (
     <form onSubmit={salvar} className="max-w-2xl">
-      <div className="eyebrow">Cadastrar</div>
+      <div className="eyebrow"><span className="text-brass">§</span> Cadastrar</div>
       <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">Novo material de estudo</h1>
       <p className="mb-8 mt-2 text-[14px] text-ink-2">
         Aulas em PDF entram na fila inédita. As demais fontes entram direto na fila de revisões de hoje.
@@ -52,11 +52,11 @@ export default function Cadastro({ materias, onSalvo, onErro }: {
               key={k}
               onClick={() => setFonte(k)}
               aria-pressed={ativo}
-              className={`flex flex-col items-start gap-3 rounded-xl border bg-surface p-3.5 text-left transition-colors ${
+              className={`flex flex-col items-start gap-3 rounded-md border bg-surface p-3.5 text-left transition-colors ${
                 ativo ? "border-brass shadow-[0_0_0_3px_color-mix(in_srgb,var(--brass)_15%,transparent)]" : "border-line hover:border-ink-3"
               }`}
             >
-              <span className={`grid h-8 w-8 place-items-center rounded-lg ${f.fundo} ${f.texto}`}><f.Icone size={16} strokeWidth={1.75} /></span>
+              <span className={`grid h-8 w-8 place-items-center rounded-md ${f.fundo} ${f.texto}`}><f.Icone size={16} strokeWidth={1.75} /></span>
               <span className="text-[13px] font-medium leading-tight">{f.rotulo}</span>
             </button>
           );
@@ -110,7 +110,7 @@ export default function Cadastro({ materias, onSalvo, onErro }: {
           </>
         )}
 
-        <button type="submit" className="mt-2 flex items-center justify-center gap-2 self-start rounded-xl bg-brand px-6 py-3 text-[14px] font-semibold text-brand-ink transition-opacity hover:opacity-90">
+        <button type="submit" className="mt-2 flex items-center justify-center gap-2 self-start rounded-md bg-brand px-6 py-3 text-[14px] font-semibold text-brand-ink transition-opacity hover:opacity-90">
           <Plus size={16} /> Adicionar à fila
         </button>
       </div>

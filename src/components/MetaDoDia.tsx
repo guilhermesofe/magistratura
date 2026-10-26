@@ -25,7 +25,7 @@ export default function MetaDoDia({ painel, materias, onIniciar }: Props) {
     <div className="flex flex-col gap-10">
       <section className="flex flex-wrap items-end justify-between gap-8">
         <div>
-          <div className="eyebrow">Meta do Dia</div>
+          <div className="eyebrow"><span className="text-brass">§</span> Meta do Dia</div>
           <h1 className="mt-2 font-display text-[40px] font-normal leading-[1.05] tracking-tight [text-wrap:balance]">
             {saudacao()}, <span className="italic">Doutor.</span>
           </h1>
@@ -123,11 +123,11 @@ function Fila({ titulo, legenda, itens, onIniciar }: {
       </div>
       <p className="-mt-2 mb-3 text-[12.5px] text-ink-3">{legenda}</p>
       {itens.length === 0 ? (
-        <div className="rounded-xl border border-dashed border-line px-4 py-6 text-center text-[13px] text-ink-3">
+        <div className="rounded-md border border-dashed border-line px-4 py-6 text-center text-[13px] text-ink-3">
           Nada nesta fila por hoje.
         </div>
       ) : (
-        <ul className="overflow-hidden rounded-xl border border-line bg-surface">
+        <ul className="overflow-hidden rounded-md border border-line bg-surface">
           {itens.map((i) => {
             const f = FONTES[i.fonte];
             const atrasado = i.proxima_revisao < hoje;
@@ -137,7 +137,7 @@ function Fila({ titulo, legenda, itens, onIniciar }: {
                   onClick={() => onIniciar(i)}
                   className="group flex w-full items-center gap-4 px-4 py-3.5 text-left transition-colors hover:bg-sunken/50"
                 >
-                  <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-lg ${f.fundo} ${f.texto}`}>
+                  <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-md ${f.fundo} ${f.texto}`}>
                     <f.Icone size={17} strokeWidth={1.75} />
                   </span>
                   <span className="min-w-0 flex-1">

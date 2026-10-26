@@ -139,7 +139,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
             ) : (
               <button
                 onClick={() => setRevelado(true)}
-                className="mt-10 flex w-full items-center justify-center gap-2 rounded-xl border border-dashed border-line py-5 text-[14px] text-ink-2 transition-colors hover:border-brass hover:text-ink"
+                className="mt-10 flex w-full items-center justify-center gap-2 rounded-md border border-dashed border-line py-5 text-[14px] text-ink-2 transition-colors hover:border-brass hover:text-ink"
               >
                 Revelar resposta <Tecla>Espaço</Tecla>
               </button>
@@ -156,7 +156,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
           {item.status === "inedita" ? (
             <button
               onClick={concluir}
-              className="flex w-full items-center justify-center gap-2 rounded-xl bg-brand py-3.5 text-[14px] font-semibold text-brand-ink transition-opacity hover:opacity-90"
+              className="flex w-full items-center justify-center gap-2 rounded-md bg-brand py-3.5 text-[14px] font-semibold text-brand-ink transition-opacity hover:opacity-90"
             >
               <Check size={17} /> Concluir e registrar Data Zero
             </button>
@@ -168,7 +168,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
                   <button
                     key={b.tecla}
                     onClick={() => avaliar(b.qualidade, b.rotulo)}
-                    className={`group flex flex-col items-center gap-2 rounded-xl border border-line bg-surface py-4 transition-colors ${CORES_BOTOES[idx]}`}
+                    className={`group flex flex-col items-center gap-2 rounded-md border border-line bg-surface py-4 transition-colors ${CORES_BOTOES[idx]}`}
                   >
                     <span className="text-[14px] font-semibold">{b.rotulo}</span>
                     <Tecla>{b.tecla}</Tecla>
@@ -198,9 +198,9 @@ function Acao({ onClick, Icone, titulo, detalhe }: {
   return (
     <button
       onClick={onClick}
-      className="group mt-8 flex w-full items-center gap-4 rounded-xl border border-line bg-surface p-4 text-left transition-colors hover:border-brass"
+      className="group mt-8 flex w-full items-center gap-4 rounded-md border border-line bg-surface p-4 text-left transition-colors hover:border-brass"
     >
-      <span className="grid h-10 w-10 place-items-center rounded-lg bg-sunken text-ink-2"><Icone size={18} strokeWidth={1.75} /></span>
+      <span className="grid h-10 w-10 place-items-center rounded-md bg-sunken text-ink-2"><Icone size={18} strokeWidth={1.75} /></span>
       <span className="min-w-0 flex-1">
         <span className="block text-[14px] font-medium">{titulo}</span>
         <span className="block truncate text-[12px] text-ink-3">{detalhe}</span>

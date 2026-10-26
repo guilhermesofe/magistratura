@@ -41,7 +41,7 @@ export interface NovoItem {
 
 let conexao: Promise<Database> | null = null;
 function db() {
-  conexao ??= Database.load("sqlite:orquestracao.db").then(async (d) => {
+  conexao ??= Database.load("sqlite:verlex.db").then(async (d) => {
     await d.execute("PRAGMA foreign_keys = ON");
     return d;
   });
@@ -138,7 +138,7 @@ export async function registrarRevisao(item: ItemFila, qualidade: number) {
 export async function fazerBackup(): Promise<string> {
   const destino = await join(
     await documentDir(),
-    `OrquestracaoMagistral-backup-${dataLocal()}-${Date.now()}.db`,
+    `Verlex-backup-${dataLocal()}-${Date.now()}.db`,
   );
   await (await db()).execute("VACUUM INTO $1", [destino]);
   return destino;

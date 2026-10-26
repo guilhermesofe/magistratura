@@ -1,7 +1,8 @@
 @import "tailwindcss";
 
 /*
- * Identidade: tinta sobre papel, com um único fio dourado (latão) como detalhe.
+ * Identidade Verlex (Vertex + Lex): azul-tribunal e latão, geometria reta,
+ * capitulares de inscrição romana. Um único fio dourado como detalhe.
  * Todas as cores são tokens; o modo escuro redefine só os valores.
  */
 @theme {
@@ -18,6 +19,8 @@
   --color-brand: var(--brand);
   --color-brand-ink: var(--brand-ink);
   --color-brass: var(--brass);
+  --color-selo: var(--selo);
+  --color-selo-ink: var(--selo-ink);
 
   --color-teoria: var(--teoria);
   --color-flash: var(--flash);
@@ -38,9 +41,11 @@
   --ink: #171a21;
   --ink-2: #4c5160;
   --ink-3: #8a8e99;
-  --brand: #1d2b4f;
+  --brand: #1a2440;
   --brand-ink: #ffffff;
   --brass: #a8823f;
+  --selo: #1a2440;
+  --selo-ink: #c9a463;
 
   --teoria: #3557a6;
   --flash: #3f7d5c;

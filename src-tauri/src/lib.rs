@@ -25,9 +25,9 @@ pub fn run() {
         .plugin(tauri_plugin_opener::init())
         .plugin(
             tauri_plugin_sql::Builder::default()
-                .add_migrations("sqlite:orquestracao.db", migrations())
+                .add_migrations("sqlite:verlex.db", migrations())
                 .build(),
         )
         .run(tauri::generate_context!())
-        .expect("erro ao iniciar Orquestração Magistral");
+        .expect("erro ao iniciar o Verlex");
 }

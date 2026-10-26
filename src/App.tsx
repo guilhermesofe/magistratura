@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
-import { BookMarked, CircleCheck, DatabaseBackup, LayoutDashboard, PlusCircle, Scale, X } from "lucide-react";
+import { BookMarked, CircleCheck, DatabaseBackup, LayoutDashboard, PlusCircle, X } from "lucide-react";
+import { Logotipo } from "./components/Marca";
 import {
   cargaProximosDias, concluidosHoje, contarAgendadas, fazerBackup, filaDoDia, listarMaterias,
   type ItemFila, type Materia,
@@ -80,15 +81,8 @@ export default function App() {
   return (
     <div className="flex min-h-screen">
       <aside className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col border-r border-line bg-surface px-4 py-6 md:flex">
-        <div className="flex items-center gap-2.5 px-2">
-          <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-brand-ink">
-            <Scale size={16} strokeWidth={1.75} />
-          </span>
-          <div className="font-display text-[17px] font-medium leading-[1.1] tracking-tight">
-            Orquestração
-            <br />
-            <span className="italic text-brass">Magistral</span>
-          </div>
+        <div className="px-1.5">
+          <Logotipo />
         </div>
 
         <nav className="mt-9 flex flex-col gap-0.5">
@@ -96,7 +90,7 @@ export default function App() {
             <button
               key={id}
               onClick={() => setAba(id)}
-              className={`flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left text-[13.5px] font-medium transition-colors ${
+              className={`flex items-center gap-2.5 rounded-md px-2.5 py-2 text-left text-[13.5px] font-medium transition-colors ${
                 aba === id ? "bg-sunken text-ink" : "text-ink-2 hover:bg-sunken/60 hover:text-ink"
               }`}
             >
@@ -111,14 +105,14 @@ export default function App() {
           ))}
         </nav>
 
-        <div className="mt-auto rounded-xl border border-line p-3.5">
+        <div className="mt-auto rounded-md border border-line p-3.5">
           <div className="eyebrow">Dados locais</div>
           <p className="mt-1.5 text-[12px] leading-relaxed text-ink-2">
             Histórico SM-2 salvo neste computador. Faça um backup semanal.
           </p>
           <button
             onClick={backup}
-            className="mt-3 flex w-full items-center justify-center gap-1.5 rounded-lg border border-line py-1.5 text-[12.5px] font-medium text-ink-2 transition-colors hover:border-brass hover:text-ink"
+            className="mt-3 flex w-full items-center justify-center gap-1.5 rounded-md border border-line py-1.5 text-[12.5px] font-medium text-ink-2 transition-colors hover:border-brass hover:text-ink"
           >
             <DatabaseBackup size={14} strokeWidth={1.75} /> Fazer backup
           </button>
@@ -139,8 +133,8 @@ export default function App() {
                 {new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" })}
               </div>
             </div>
-            <span className="grid h-9 w-9 place-items-center rounded-full border border-brass/40 font-display text-[15px] italic text-brass">
-              GS
+            <span className="grid h-9 w-9 place-items-center rounded-md border border-brass/50 font-display text-[15px] uppercase text-brass">
+              G
             </span>
           </div>
           {/* Navegação compacta para janelas estreitas */}
@@ -159,7 +153,7 @@ export default function App() {
 
         <main className="mx-auto max-w-5xl px-8 pb-16 pt-8">
           {erro && (
-            <div className="mb-6 flex items-start gap-3 rounded-xl border border-q1/30 bg-q1/5 px-4 py-3 text-[13px] text-q1">
+            <div className="mb-6 flex items-start gap-3 rounded-md border border-q1/30 bg-q1/5 px-4 py-3 text-[13px] text-q1">
               <span className="flex-1">
                 {erro.includes("plugin") || erro.includes("invoke")
                   ? "O banco local só está disponível no aplicativo. Rode com `npm run tauri dev`."

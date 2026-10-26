@@ -1,4 +1,6 @@
-# Orquestração Magistral
+# Verlex
+
+*Vertex + Lex: o ponto mais alto do estudo jurídico.*
 
 Gestão de estudos para a Magistratura com repetição espaçada (SM-2) e memória dependente do contexto (gatilhos sonoros e olfativos).
 Roda **100% off-line** no seu computador. O histórico fica num arquivo SQLite local, fora do cache do navegador.
@@ -45,15 +47,15 @@ Após o `tauri build`, o instalador fica em `src-tauri/target/release/bundle/`. 
 
 ## Onde ficam os dados e como fazer backup
 
-O banco `orquestracao.db` fica na pasta de configuração do app:
+O banco `verlex.db` fica na pasta de configuração do app:
 
 | Sistema | Caminho |
 |---|---|
-| Windows | `%APPDATA%\br.orquestracaomagistral.app\` |
-| macOS | `~/Library/Application Support/br.orquestracaomagistral.app/` |
-| Linux | `~/.config/br.orquestracaomagistral.app/` |
+| Windows | `%APPDATA%\br.verlex.app\` |
+| macOS | `~/Library/Application Support/br.verlex.app/` |
+| Linux | `~/.config/br.verlex.app/` |
 
-O botão **Backup** no cabeçalho grava uma cópia consistente (`VACUUM INTO`) na sua pasta **Documentos**. Recomendado: copiar esse arquivo semanalmente para um pendrive ou para a nuvem. Para restaurar, feche o app e substitua o `orquestracao.db` pela cópia.
+O botão **Backup** no cabeçalho grava uma cópia consistente (`VACUUM INTO`) na sua pasta **Documentos**. Recomendado: copiar esse arquivo semanalmente para um pendrive ou para a nuvem. Para restaurar, feche o app e substitua o `verlex.db` pela cópia.
 
 ## Estrutura
 

@@ -7,7 +7,7 @@ export default function ModalOlfativo({ item, onConfirmar, onCancelar }: {
 }) {
   return (
     <div className="fixed inset-0 z-40 grid place-items-center bg-paper/80 p-6 backdrop-blur-xl" role="dialog" aria-modal="true" aria-labelledby="olfato-titulo">
-      <div className="surgir w-full max-w-[420px] rounded-2xl border border-line bg-surface px-9 pb-8 pt-10 text-center shadow-[0_30px_80px_-20px_rgba(0,0,0,0.25)]">
+      <div className="surgir w-full max-w-[420px] rounded-md border border-line bg-surface px-9 pb-8 pt-10 text-center shadow-[0_30px_80px_-20px_rgba(0,0,0,0.25)]">
         <div className="relative mx-auto mb-7 grid h-20 w-20 place-items-center">
           <span className="respirar absolute inset-0 rounded-full border border-brass" />
           <span className="absolute inset-3 rounded-full border border-brass/40" />
@@ -33,7 +33,7 @@ export default function ModalOlfativo({ item, onConfirmar, onCancelar }: {
         <button
           onClick={onConfirmar}
           autoFocus
-          className="mt-7 w-full rounded-xl bg-brand py-3 text-[14px] font-semibold text-brand-ink transition-opacity hover:opacity-90"
+          className="mt-7 w-full rounded-md bg-brand py-3 text-[14px] font-semibold text-brand-ink transition-opacity hover:opacity-90"
         >
           Confirmar e iniciar
         </button>
