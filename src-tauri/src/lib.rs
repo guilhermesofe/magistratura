@@ -1,4 +1,5 @@
 mod arquivos;
+mod sites;
 
 use tauri_plugin_sql::{Migration, MigrationKind};
 
@@ -206,6 +207,11 @@ pub fn run() {
             arquivos::caminho_pdf,
             arquivos::excluir_pdf,
             arquivos::preparar_backup,
+            sites::abrir_site,
+            sites::endereco_do_site,
+            sites::salvar_credencial,
+            sites::apagar_credencial,
+            sites::usuario_salvo,
         ])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o Verlex");
