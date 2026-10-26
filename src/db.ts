@@ -691,20 +691,22 @@ export async function excluirAnotacao(id: number) {
 
 export interface QuestaoTreino {
   id: number; item_id: number | null; modo: "escrita" | "oral"; enunciado: string; espelho: string | null; pontos: string | null;
+  refs: string | null; aprofundamento: string | null; tempo: string | null;
   materia: string; aula_titulo: string; respostas: number; ultima_nota: number | null;
 }
 export interface RespostaTreino { id: number; questao_id: number; data: string; texto: string | null; audio: string | null; nota: number | null; criterios: string | null; segundos: number | null; modo: string; materia: string; enunciado: string }
 
 export async function importarTreino(caminho: string): Promise<{ total: number }> {
-  const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; questoes: { chave: string; materia: string; curso: string; aula: number; modo: string; enunciado: string; espelho: string | null; pontos: string[] }[] };
+  const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; questoes: { chave: string; materia: string; curso: string; aula: number; modo: string; enunciado: string; espelho: string | null; pontos: unknown[]; refs?: string[]; aprofundamento?: unknown[]; tempo?: unknown }[] };
   if (p.tipo !== "verlex-treino") throw new Error("Este arquivo não é um pacote de treino do VerLex.");
   const d = await db();
   for (const q of p.questoes) {
     await d.execute(
-      `INSERT INTO treino_questoes (chave, item_id, modo, enunciado, espelho, pontos)
-       VALUES ($1, (SELECT i.id FROM itens i JOIN materias m ON m.id = i.materia_id WHERE m.nome = $2 AND i.curso = $3 AND i.aula = $4), $5, $6, $7, $8)
-       ON CONFLICT (chave) DO UPDATE SET enunciado = excluded.enunciado, espelho = excluded.espelho, pontos = excluded.pontos, item_id = excluded.item_id`,
-      [q.chave, q.materia, q.curso, q.aula, q.modo, q.enunciado, q.espelho, JSON.stringify(q.pontos)]);
+      `INSERT INTO treino_questoes (chave, item_id, modo, enunciado, espelho, pontos, refs, aprofundamento, tempo)
+       VALUES ($1, (SELECT i.id FROM itens i JOIN materias m ON m.id = i.materia_id WHERE m.nome = $2 AND i.curso = $3 AND i.aula = $4), $5, $6, $7, $8, $9, $10, $11)
+       ON CONFLICT (chave) DO UPDATE SET enunciado = excluded.enunciado, espelho = excluded.espelho, pontos = excluded.pontos, item_id = excluded.item_id,
+         refs = excluded.refs, aprofundamento = excluded.aprofundamento, tempo = excluded.tempo`,
+      [q.chave, q.materia, q.curso, q.aula, q.modo, q.enunciado, q.espelho, JSON.stringify(q.pontos), JSON.stringify(q.refs ?? []), JSON.stringify(q.aprofundamento ?? []), JSON.stringify(q.tempo ?? null)]);
   }
   return { total: p.questoes.length };
 }

@@ -4,7 +4,9 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/copiar-ort.mjs",
     "dev": "vite",
+    "prebuild": "node scripts/copiar-ort.mjs",
     "build": "tsc -b && vite build",
     "test": "vitest run",
     "tauri": "tauri"
@@ -12,6 +14,7 @@
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^5.3.0",
     "@fontsource-variable/newsreader": "^5.3.0",
+    "@huggingface/transformers": "^3.7.6",
     "@tauri-apps/api": "^2.0.0",
     "@tauri-apps/plugin-dialog": "^2.8.3",
     "@tauri-apps/plugin-opener": "^2.0.0",

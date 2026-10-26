@@ -1,25 +1,22 @@
 import { useEffect, useRef, useState } from "react";
-import { Mic, PenLine, Square, Timer } from "lucide-react";
+import { BookOpen, CheckCircle2, CircleDashed, Gavel, Loader2, Mic, PenLine, Square, Timer, XCircle } from "lucide-react";
 import { historicoTreino, salvarAudio, salvarRespostaTreino, treinoDoDia, type QuestaoTreino, type RespostaTreino } from "../db";
+import { avaliar, type Avaliacao, type Espelho, type Ponto } from "../correcao";
+import { transcrever } from "../transcricao";
 import { dataLocal } from "../sm2";
 
 /*
- * Critérios tirados do edital do TJBA (FGV, 2026):
- * escrita (item 12.1.2): conteúdo e desenvolvimento, capacidade de exposição e Língua Portuguesa (desconto de até 10%);
- * oral (item 14.5): domínio do conhecimento, adequação da linguagem, articulação do raciocínio,
- * capacidade de argumentação e uso correto do vernáculo.
+ * Prova escrita e oral no padrão do edital do TJBA (FGV, 2026):
+ * discursiva — 4 questões de 2,5 em 4 horas; avaliação de conteúdo e desenvolvimento, exposição e
+ * Língua Portuguesa (desconto de até 10%). Oral — ponto sorteado 24 h antes, até 15 min por examinador,
+ * nota de 0 a 10 por domínio do conhecimento, linguagem, raciocínio, argumentação e vernáculo.
+ * A correção é feita no próprio computador, contra o espelho tirado da apostila.
  */
-const CRITERIOS_ESCRITA = [
-  { id: "conteudo", rotulo: "Conteúdo e desenvolvimento pertinentes ao tema", max: 2.0 },
-  { id: "exposicao", rotulo: "Capacidade de exposição (organização, clareza, fundamentação)", max: 0.5 },
-];
-const CRITERIOS_ORAL = [
-  { id: "dominio", rotulo: "Domínio do conhecimento jurídico" },
-  { id: "linguagem", rotulo: "Adequação da linguagem" },
-  { id: "raciocinio", rotulo: "Articulação do raciocínio" },
-  { id: "argumentacao", rotulo: "Capacidade de argumentação" },
-  { id: "vernaculo", rotulo: "Uso correto do vernáculo" },
-];
+
+const json = <T,>(s: string | null, padrao: T): T => { try { return s ? (JSON.parse(s) as T) : padrao; } catch { return padrao; } };
+const espelhoDe = (q: QuestaoTreino): Espelho => ({ modo: q.modo, pontos: json<Ponto[]>(q.pontos, []).filter((p) => typeof p === "object"), refs: json<string[]>(q.refs, []), espelho: q.espelho ?? "" });
+const virgula = (n: number, casas = 2) => n.toFixed(casas).replace(".", ",");
+const mmss = (s: number) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
 
 export default function Treino({ onErro }: { onErro: (e: string) => void }) {
   const hoje = dataLocal();
@@ -36,32 +33,35 @@ export default function Treino({ onErro }: { onErro: (e: string) => void }) {
 
   const media = (modo: string) => {
     const n = historico.filter((h) => h.modo === modo && h.nota !== null);
-    return n.length ? (n.reduce((s, h) => s + (h.nota ?? 0), 0) / n.length).toFixed(1) : "–";
+    return n.length ? virgula(n.reduce((s, h) => s + (h.nota ?? 0), 0) / n.length, 1) : "–";
   };
 
   return (
     <div>
-      <div className="eyebrow">Simulação diária · critérios do edital (FGV/TJBA 2026)</div>
+      <div className="eyebrow">Simulação diária · banca no padrão do edital (FGV/TJBA 2026)</div>
       <h1 className="mt-1 font-display text-[30px] font-normal tracking-tight">Treino de prova escrita e oral</h1>
-      <p className="mt-1 max-w-2xl text-[13.5px] text-ink-3">
-        Todo dia: 1 questão discursiva (na prova são 4 em 4 horas, 2,5 pontos cada) e 1 ponto oral com 3 perguntas
-        (na prova, até 15 minutos por examinador, nota de 0 a 10). As perguntas saem só das aulas que você já viu, girando as matérias.
+      <p className="mt-1 max-w-2xl text-[13.5px] leading-relaxed text-ink-3">
+        Uma questão discursiva e um ponto oral com três perguntas, das aulas que você já viu, girando as matérias.
+        A banca do VerLex corrige comparando sua resposta com o espelho da apostila: pontos-chave (aceita sinônimos e
+        outras palavras), fundamento legal, jurisprudência, estrutura, linguagem e tempo, e explica cada erro.
       </p>
-      <p className="mt-2 text-[12.5px] text-ink-3">
-        Médias: escrita {media("escrita")} / 2,5 · oral {media("oral")} / 10 · {historico.length} respostas registradas
-      </p>
+      <div className="mt-3 flex flex-wrap gap-2 text-[12.5px]">
+        <span className="rounded-sm border border-line bg-surface px-2 py-1">Média escrita <b>{media("escrita")}</b> / 2,5</span>
+        <span className="rounded-sm border border-line bg-surface px-2 py-1">Média oral <b>{media("oral")}</b> / 10</span>
+        <span className="rounded-sm border border-line bg-surface px-2 py-1">{historico.length} respostas</span>
+      </div>
 
       {!dia ? null : !dia.escrita && !dia.oral.length ? (
-        <p className="mt-10 text-[14px] text-ink-3">Nenhuma pergunta ainda. Coloque o arquivo <b>verlex-treino.json</b> na pasta Downloads e abra o VerLex de novo.</p>
+        <p className="mt-10 text-[14px] text-ink-3">Nenhuma pergunta ainda. Coloque o arquivo <b>verlex-treino-v2.json</b> na pasta Downloads e abra o VerLex de novo.</p>
       ) : (
-        <div className="mt-8 flex flex-col gap-10">
+        <div className="mt-8 flex flex-col gap-12">
           {dia.escrita && <Escrita q={dia.escrita} hoje={hoje} onFeito={carregar} onErro={onErro} />}
           {dia.oral.length > 0 && <Oral perguntas={dia.oral} hoje={hoje} onFeito={carregar} onErro={onErro} />}
           {amanha.length > 0 && (
             <section className="rounded-md border border-line bg-surface p-4">
               <div className="eyebrow">Ponto sorteado para amanhã</div>
               <p className="mt-1 text-[14px]">{amanha[0].materia} · {amanha[0].aula_titulo}</p>
-              <p className="mt-1 text-[12.5px] text-ink-3">Como na prova (sorteio 24 horas antes da arguição): revise esta aula hoje, só com a lei seca à mão amanhã.</p>
+              <p className="mt-1 text-[12.5px] text-ink-3">Como na prova (sorteio 24 horas antes da arguição): revise esta aula hoje; amanhã, só a lei seca à mão.</p>
             </section>
           )}
           {historico.length > 0 && <Historico lista={historico} />}
@@ -80,73 +80,59 @@ function useCronometro(ativo: boolean) {
   }, [ativo]);
   return s;
 }
-const mmss = (s: number) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+
+/* ---------------- Escrita ---------------- */
 
 function Escrita({ q, hoje, onFeito, onErro }: { q: QuestaoTreino; hoje: string; onFeito: () => void; onErro: (e: string) => void }) {
   const [texto, setTexto] = useState("");
-  const [entregue, setEntregue] = useState(false);
-  const [notas, setNotas] = useState<Record<string, number>>({ conteudo: 0, exposicao: 0, portugues: 0 });
-  const [salvo, setSalvo] = useState(false);
-  const s = useCronometro(texto.length > 0 && !entregue);
+  const [av, setAv] = useState<Avaliacao | null>(null);
+  const s = useCronometro(texto.length > 0 && !av);
   const linhas = Math.ceil(texto.length / 75);
-  const nota = Math.max(0, notas.conteudo + notas.exposicao - notas.portugues);
 
-  async function salvar() {
+  async function entregar() {
+    const a = avaliar(espelhoDe(q), texto, s);
+    setAv(a);
     try {
-      await salvarRespostaTreino({ questao_id: q.id, data: hoje, texto, audio: null, nota, criterios: notas, segundos: s });
-      setSalvo(true);
+      await salvarRespostaTreino({ questao_id: q.id, data: hoje, texto, audio: null, nota: a.nota, criterios: Object.fromEntries(a.criterios.map((c) => [c.rotulo, c.nota])), segundos: s });
       onFeito();
     } catch (e) { onErro(String(e)); }
   }
 
   return (
     <section>
-      <div className="eyebrow mb-2 flex items-center gap-1.5"><PenLine size={12} className="text-brass" /> Questão discursiva do dia · {q.materia}</div>
-      <p className="font-display text-[18px] leading-relaxed">{q.enunciado}</p>
-      <p className="mt-1 text-[12px] text-ink-3">Tempo sugerido: 45 min, até 30 linhas. Pode consultar só a lei seca (Vade Mecum), como na prova.</p>
-      <textarea id="resposta-escrita" value={texto} onChange={(e) => setTexto(e.target.value)} disabled={entregue} rows={14}
-        className="mt-3 w-full rounded-md border border-line bg-surface p-3 font-display text-[16px] leading-relaxed outline-none focus:border-brass"
-        placeholder="Escreva aqui como na folha de respostas: introdução, desenvolvimento com fundamento legal e jurisprudência, conclusão." />
+      <div className="eyebrow mb-2 flex items-center gap-1.5"><PenLine size={12} className="text-brass" /> Questão discursiva do dia · {q.materia} · vale 2,5</div>
+      <p className="font-display text-[19px] leading-relaxed">{q.enunciado}</p>
+      <p className="mt-1.5 text-[12px] text-ink-3">Na prova: cerca de 1 hora por questão, de 20 a 30 linhas, só com legislação sem anotação. Use o Vade Mecum do VerLex.</p>
+      <textarea id="resposta-escrita" value={texto} onChange={(e) => setTexto(e.target.value)} disabled={!!av} rows={16}
+        className="mt-3 w-full rounded-md border border-line bg-surface p-4 font-display text-[16.5px] leading-[1.75] outline-none focus:border-brass"
+        placeholder="Introdução (conceito e enquadramento) → desenvolvimento (requisitos, fundamento legal, posição do STF e do STJ, divergência) → conclusão objetiva." />
       <div className="mt-1.5 flex items-center gap-4 text-[12px] text-ink-3">
         <span className="num flex items-center gap-1"><Timer size={12} /> {mmss(s)}</span>
-        <span className="num">≈ {linhas} linhas</span>
-        {!entregue && <button disabled={!texto.trim()} onClick={() => setEntregue(true)} className="ml-auto rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink disabled:opacity-40">Entregar e corrigir</button>}
+        <span className={`num ${linhas > 30 ? "text-q1" : ""}`}>≈ {linhas} de 30 linhas</span>
+        {!av && <button disabled={texto.trim().length < 40} onClick={entregar} className="ml-auto flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink disabled:opacity-40"><Gavel size={14} /> Entregar à banca</button>}
       </div>
-      {entregue && (
-        <div className="surgir mt-4 grid gap-4 lg:grid-cols-2">
-          <div className="rounded-md bg-sunken/60 p-4">
-            <div className="eyebrow mb-1.5">Espelho · trecho da sua apostila</div>
-            {q.pontos && <p className="mb-2 text-[13px] font-medium">Pontos esperados: {JSON.parse(q.pontos).join("; ")}.</p>}
-            <p className="text-[13px] leading-relaxed text-ink-2">{q.espelho ?? "Sem trecho localizado: confira na apostila da aula."}</p>
-            <p className="mt-2 text-[11.5px] text-ink-3">{q.aula_titulo}</p>
-          </div>
-          <div className="rounded-md border border-line bg-surface p-4">
-            <div className="eyebrow mb-2">Sua correção (questão vale 2,5)</div>
-            {CRITERIOS_ESCRITA.map((c) => (
-              <Faixa key={c.id} rotulo={`${c.rotulo} (0 a ${c.max.toFixed(1).replace(".", ",")})`} max={c.max} passo={0.1} valor={notas[c.id]} onChange={(v) => setNotas({ ...notas, [c.id]: v })} />
-            ))}
-            <Faixa rotulo="Desconto de Língua Portuguesa (até 0,25 = 10%)" max={0.25} passo={0.05} valor={notas.portugues} onChange={(v) => setNotas({ ...notas, portugues: v })} />
-            <p className="mt-2 text-[14px] font-semibold">Nota: {nota.toFixed(2).replace(".", ",")} / 2,5</p>
-            <button onClick={salvar} disabled={salvo} className="mt-2 rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink disabled:opacity-40">{salvo ? "Registrado" : "Registrar nota"}</button>
-          </div>
-        </div>
-      )}
+      {av && <Parecer av={av} q={q} />}
     </section>
   );
 }
 
+/* ---------------- Oral ---------------- */
+
+interface Gravacao { blob: Blob; url: string; segundos: number; texto: string; av?: Avaliacao }
+
 function Oral({ perguntas, hoje, onFeito, onErro }: { perguntas: QuestaoTreino[]; hoje: string; onFeito: () => void; onErro: (e: string) => void }) {
   const [atual, setAtual] = useState(0);
   const [gravando, setGravando] = useState(false);
-  const [audios, setAudios] = useState<Record<number, { url: string; bytes: Uint8Array; segundos: number }>>({});
-  const [transcricao, setTranscricao] = useState<Record<number, string>>({});
-  const [notas, setNotas] = useState<Record<string, number>>(Object.fromEntries(CRITERIOS_ORAL.map((c) => [c.id, 0])));
-  const [salvo, setSalvo] = useState(false);
+  const [g, setG] = useState<Record<number, Gravacao>>({});
+  const [status, setStatus] = useState("");
+  const [registrado, setRegistrado] = useState(false);
   const rec = useRef<MediaRecorder | null>(null);
   const inicio = useRef(0);
-  const total = useCronometro(gravando);
+  const decorrido = useCronometro(gravando);
   const q = perguntas[atual];
-  const nota = Object.values(notas).reduce((a, b) => a + b, 0);
+  const feito = g[q.id];
+  const avaliadas = perguntas.filter((p) => g[p.id]?.av);
+  const notaFinal = avaliadas.length ? avaliadas.reduce((s, p) => s + (g[p.id].av?.nota ?? 0), 0) / avaliadas.length : 0;
 
   async function gravar() {
     try {
@@ -157,8 +143,16 @@ function Oral({ perguntas, hoje, onFeito, onErro }: { perguntas: QuestaoTreino[]
       r.onstop = async () => {
         stream.getTracks().forEach((t) => t.stop());
         const blob = new Blob(partes, { type: "audio/webm" });
-        const bytes = new Uint8Array(await blob.arrayBuffer());
-        setAudios((a) => ({ ...a, [q.id]: { url: URL.createObjectURL(blob), bytes, segundos: Math.round((Date.now() - inicio.current) / 1000) } }));
+        const segundos = Math.round((Date.now() - inicio.current) / 1000);
+        setG((x) => ({ ...x, [q.id]: { blob, url: URL.createObjectURL(blob), segundos, texto: "" } }));
+        try {
+          const texto = await transcrever(blob, setStatus);
+          setG((x) => ({ ...x, [q.id]: { ...x[q.id], texto } }));
+          setStatus("");
+        } catch (e) {
+          setStatus("");
+          onErro(`Transcrição indisponível agora (${e}). Na primeira vez é preciso internet para baixar o modelo; você pode digitar a transcrição.`);
+        }
       };
       inicio.current = Date.now();
       r.start();
@@ -168,92 +162,143 @@ function Oral({ perguntas, hoje, onFeito, onErro }: { perguntas: QuestaoTreino[]
       onErro(`Não foi possível usar o microfone: ${e}`);
     }
   }
-  function parar() {
-    rec.current?.stop();
-    setGravando(false);
+  function parar() { rec.current?.stop(); setGravando(false); }
+
+  function corrigir() {
+    const a = avaliar(espelhoDe(q), feito.texto, feito.segundos);
+    setG((x) => ({ ...x, [q.id]: { ...x[q.id], av: a } }));
   }
 
-  async function salvar() {
+  async function registrar() {
     try {
       for (const p of perguntas) {
-        const a = audios[p.id];
-        const nome = a ? await salvarAudio(a.bytes) : null;
-        await salvarRespostaTreino({ questao_id: p.id, data: hoje, texto: transcricao[p.id] || null, audio: nome, nota, criterios: notas, segundos: a?.segundos ?? 0 });
+        const x = g[p.id];
+        if (!x?.av) continue;
+        const audio = await salvarAudio(new Uint8Array(await x.blob.arrayBuffer()));
+        await salvarRespostaTreino({ questao_id: p.id, data: hoje, texto: x.texto, audio, nota: x.av.nota, criterios: Object.fromEntries(x.av.criterios.map((c) => [c.rotulo, c.nota])), segundos: x.segundos });
       }
-      setSalvo(true);
+      setRegistrado(true);
       onFeito();
     } catch (e) { onErro(String(e)); }
   }
 
-  const respondidas = perguntas.filter((p) => audios[p.id]).length;
   return (
     <section>
-      <div className="eyebrow mb-2 flex items-center gap-1.5"><Mic size={12} className="text-brass" /> Arguição oral do dia · {q.materia}</div>
-      <p className="text-[13px] text-ink-3">Ponto: {q.aula_titulo}. Responda em voz alta, de 3 a 5 minutos por pergunta, como diante da banca.</p>
+      <div className="eyebrow mb-2 flex items-center gap-1.5"><Mic size={12} className="text-brass" /> Arguição oral do dia · {q.materia} · 0 a 10</div>
+      <p className="text-[13px] text-ink-3">Ponto: {q.aula_titulo}. Responda em voz alta, como diante do examinador: de 3 a 5 minutos por pergunta (o examinador tem até 15 minutos para todas).</p>
       <div className="mt-3 flex gap-1.5">
         {perguntas.map((p, i) => (
-          <button key={p.id} onClick={() => !gravando && setAtual(i)} className={`num rounded-sm border px-2 py-1 text-[12px] ${i === atual ? "border-brass text-ink" : audios[p.id] ? "border-q4 text-q4" : "border-line text-ink-3"}`}>Pergunta {i + 1}</button>
+          <button key={p.id} onClick={() => !gravando && setAtual(i)}
+            className={`num rounded-sm border px-2.5 py-1 text-[12px] ${i === atual ? "border-brass bg-brass/10 text-ink" : g[p.id]?.av ? "border-q4 text-q4" : "border-line text-ink-3"}`}>
+            Pergunta {i + 1}{g[p.id]?.av ? ` · ${virgula(g[p.id].av!.nota, 1)}` : ""}
+          </button>
         ))}
       </div>
-      <p className="mt-3 font-display text-[18px] leading-relaxed">{q.enunciado}</p>
-      <div className="mt-3 flex items-center gap-3">
+      <p className="mt-3 font-display text-[19px] leading-relaxed">{q.enunciado}</p>
+      <div className="mt-3 flex flex-wrap items-center gap-3">
         {!gravando ? (
-          <button onClick={gravar} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-2 text-[13px] font-semibold text-brand-ink"><Mic size={14} /> {audios[q.id] ? "Gravar de novo" : "Gravar resposta"}</button>
+          <button onClick={gravar} disabled={!!status} className="flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink disabled:opacity-40"><Mic size={14} /> {feito ? "Gravar de novo" : "Começar a responder"}</button>
         ) : (
-          <button onClick={parar} className="flex items-center gap-1.5 rounded-md bg-q1 px-3 py-2 text-[13px] font-semibold text-white"><Square size={13} /> Parar · {mmss(total)}</button>
+          <button onClick={parar} className="flex items-center gap-1.5 rounded-md bg-q1 px-3.5 py-2 text-[13px] font-semibold text-white">
+            <Square size={13} /> Encerrar resposta · <span className="num">{mmss(decorrido)}</span>
+            {decorrido >= 180 && decorrido <= 300 && <span className="ml-1 rounded-sm bg-white/20 px-1 text-[11px]">tempo ideal</span>}
+            {decorrido > 300 && <span className="ml-1 rounded-sm bg-white/20 px-1 text-[11px]">passou de 5 min</span>}
+          </button>
         )}
-        {audios[q.id] && <audio controls src={audios[q.id].url} className="h-9" />}
+        {feito && <audio controls src={feito.url} className="h-9" />}
+        {status && <span className="flex items-center gap-1.5 text-[12.5px] text-ink-3"><Loader2 size={13} className="animate-spin" /> {status}</span>}
       </div>
-      {audios[q.id] && (
-        <textarea value={transcricao[q.id] ?? ""} onChange={(e) => setTranscricao({ ...transcricao, [q.id]: e.target.value })} rows={3}
-          className="mt-2 w-full rounded-md border border-line bg-surface p-2 text-[13px] outline-none focus:border-brass"
-          placeholder="Opcional: transcrição (no Windows, clique aqui e aperte Windows + H para ditar). Ajuda a comparar com o espelho." />
+      {feito && !status && (
+        <div className="mt-3">
+          <div className="eyebrow mb-1">Transcrição da sua fala (confira e corrija palavras mal entendidas)</div>
+          <textarea value={feito.texto} onChange={(e) => setG((x) => ({ ...x, [q.id]: { ...x[q.id], texto: e.target.value, av: undefined } }))} rows={5}
+            className="w-full rounded-md border border-line bg-surface p-3 text-[14px] leading-relaxed outline-none focus:border-brass" />
+          {!feito.av && <button onClick={corrigir} disabled={feito.texto.trim().length < 20} className="mt-2 flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink disabled:opacity-40"><Gavel size={14} /> Submeter à banca</button>}
+        </div>
       )}
-      {respondidas === perguntas.length && (
-        <div className="surgir mt-4 grid gap-4 lg:grid-cols-2">
-          <div className="rounded-md bg-sunken/60 p-4">
-            <div className="eyebrow mb-1.5">Espelho · trechos da sua apostila</div>
-            {perguntas.map((p, i) => (
-              <div key={p.id} className="mb-3">
-                <p className="text-[12.5px] font-medium">Pergunta {i + 1}</p>
-                <p className="text-[12.5px] leading-relaxed text-ink-2">{p.espelho ?? "Sem trecho localizado: confira na apostila."}</p>
-              </div>
-            ))}
-          </div>
-          <div className="rounded-md border border-line bg-surface p-4">
-            <div className="eyebrow mb-2">Ouça as gravações e dê sua nota (0 a 10)</div>
-            {CRITERIOS_ORAL.map((c) => (
-              <Faixa key={c.id} rotulo={`${c.rotulo} (0 a 2)`} max={2} passo={0.5} valor={notas[c.id]} onChange={(v) => setNotas({ ...notas, [c.id]: v })} />
-            ))}
-            <p className="mt-2 text-[14px] font-semibold">Nota: {nota.toFixed(1).replace(".", ",")} / 10 {nota >= 6 ? "· aprovaria (mínimo 6)" : "· abaixo do mínimo de 6"}</p>
-            <button onClick={salvar} disabled={salvo} className="mt-2 rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink disabled:opacity-40">{salvo ? "Registrado" : "Registrar arguição"}</button>
-          </div>
+      {feito?.av && <Parecer av={feito.av} q={q} />}
+      {avaliadas.length === perguntas.length && (
+        <div className="surgir mt-5 flex flex-wrap items-center gap-4 rounded-md border border-brass/50 bg-brass/10 p-4">
+          <div className="font-display text-[22px]">Nota da arguição: {virgula(notaFinal, 1)} / 10</div>
+          <span className="text-[13px] text-ink-2">{notaFinal >= 6 ? "Aprovaria (mínimo 6,0)." : "Abaixo do mínimo de 6,0: refaça este ponto amanhã."}</span>
+          <button onClick={registrar} disabled={registrado} className="ml-auto rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink disabled:opacity-40">{registrado ? "Registrada no histórico" : "Registrar arguição"}</button>
         </div>
       )}
     </section>
   );
 }
 
-function Faixa({ rotulo, max, passo, valor, onChange }: { rotulo: string; max: number; passo: number; valor: number; onChange: (v: number) => void }) {
+/* ---------------- Parecer da banca ---------------- */
+
+function Parecer({ av, q }: { av: Avaliacao; q: QuestaoTreino }) {
+  const aprof = json<{ fonte: string; texto: string }[]>(q.aprofundamento, []);
+  const pct = av.nota / av.maximo;
   return (
-    <label className="mb-2.5 block text-[12.5px] text-ink-2">
-      <span className="flex justify-between"><span>{rotulo}</span><span className="num font-medium">{valor.toFixed(2).replace(".", ",")}</span></span>
-      <input type="range" min={0} max={max} step={passo} value={valor} onChange={(e) => onChange(Number(e.target.value))} className="w-full accent-[var(--brass)]" />
-    </label>
+    <div className="surgir mt-5 overflow-hidden rounded-md border border-line bg-surface">
+      <div className={`flex flex-wrap items-baseline gap-3 border-b border-line px-5 py-4 ${pct >= 0.7 ? "bg-q4/10" : pct >= 0.5 ? "bg-brass/10" : "bg-q1/10"}`}>
+        <Gavel size={18} className="self-center text-brass" />
+        <span className="font-display text-[26px]">{virgula(av.nota, av.maximo === 10 ? 1 : 2)} <span className="text-[16px] text-ink-3">/ {virgula(av.maximo, av.maximo === 10 ? 0 : 1)}</span></span>
+        <span className="text-[13px] text-ink-2">Parecer da banca</span>
+      </div>
+      <div className="grid gap-6 p-5 lg:grid-cols-[1fr_1fr]">
+        <div>
+          <div className="eyebrow mb-2">Critérios do edital</div>
+          <ul className="flex flex-col gap-2.5">
+            {av.criterios.map((c) => (
+              <li key={c.rotulo}>
+                <div className="flex justify-between text-[13px]"><span>{c.rotulo}</span><span className="num font-semibold">{c.max ? `${virgula(c.nota)} / ${virgula(c.max, 1)}` : virgula(c.nota)}</span></div>
+                {c.max > 0 && <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-sunken"><div className="h-full bg-brass" style={{ width: `${(c.nota / c.max) * 100}%` }} /></div>}
+                <p className="mt-0.5 text-[12px] text-ink-3">{c.comentario}</p>
+              </li>
+            ))}
+          </ul>
+          {av.dicas.length > 0 && (
+            <>
+              <div className="eyebrow mb-1.5 mt-5">O que melhorar</div>
+              <ul className="list-disc pl-5 text-[13.5px] leading-relaxed text-ink-2">{av.dicas.map((d) => <li key={d} className="mb-1">{d}</li>)}</ul>
+            </>
+          )}
+        </div>
+        <div>
+          <div className="eyebrow mb-2">Pontos-chave do espelho</div>
+          <ul className="flex flex-col gap-2 text-[13px] leading-relaxed">
+            {av.atingidos.map((p) => <li key={p.rotulo} className="flex gap-2"><CheckCircle2 size={15} className="mt-0.5 shrink-0 text-q4" /><span>{p.rotulo}</span></li>)}
+            {av.parciais.map(({ ponto, faltou }) => <li key={ponto.rotulo} className="flex gap-2"><CircleDashed size={15} className="mt-0.5 shrink-0 text-brass" /><span>{ponto.rotulo} <span className="text-ink-3">(faltou desenvolver: {faltou.join(", ")})</span></span></li>)}
+            {av.ausentes.map((p) => <li key={p.rotulo} className="flex gap-2"><XCircle size={15} className="mt-0.5 shrink-0 text-q1" /><span>{p.rotulo}</span></li>)}
+          </ul>
+          {(av.refsCitadas.length > 0 || av.refsFaltantes.length > 0) && (
+            <p className="mt-3 text-[12.5px] text-ink-2">
+              <b>Fundamentos:</b> {av.refsCitadas.length ? `citou ${av.refsCitadas.join(", ")}` : "não citou dispositivos"}{av.refsFaltantes.length ? `; faltou ${av.refsFaltantes.join(", ")}` : ""}.
+            </p>
+          )}
+        </div>
+      </div>
+      <details className="border-t border-line px-5 py-3">
+        <summary className="flex cursor-pointer items-center gap-1.5 text-[13px] font-medium"><BookOpen size={13} className="text-brass" /> Espelho completo (apostila) e aprofundamento</summary>
+        <p className="mt-2 text-[13px] leading-relaxed text-ink-2">{q.espelho}</p>
+        {aprof.map((a) => (
+          <div key={a.fonte} className="mt-3 rounded-md bg-sunken/60 p-3">
+            <div className="text-[12px] font-semibold">{a.fonte}</div>
+            <p className="mt-1 text-[12.5px] leading-relaxed text-ink-2">{a.texto}</p>
+          </div>
+        ))}
+        <p className="mt-2 text-[11.5px] text-ink-3">{q.aula_titulo}</p>
+      </details>
+    </div>
   );
 }
 
 function Historico({ lista }: { lista: RespostaTreino[] }) {
   return (
     <section>
-      <div className="eyebrow mb-2">Últimas respostas</div>
+      <div className="eyebrow mb-2">Histórico</div>
       <ul className="overflow-hidden rounded-md border border-line bg-surface text-[13px]">
         {lista.map((h) => (
           <li key={h.id} className="flex items-center gap-3 px-4 py-2 [&:not(:first-child)]:border-t [&:not(:first-child)]:border-line">
             <span className="num w-20 text-ink-3">{h.data.split("-").reverse().join("/")}</span>
             <span className="w-16 text-ink-3">{h.modo === "oral" ? "Oral" : "Escrita"}</span>
             <span className="min-w-0 flex-1 truncate">{h.materia} · {h.enunciado}</span>
-            <span className="num font-medium">{h.nota !== null ? h.nota.toFixed(1).replace(".", ",") : "–"}</span>
+            <span className="num font-medium">{h.nota !== null ? `${virgula(h.nota, 1)} / ${h.modo === "oral" ? "10" : "2,5"}` : "–"}</span>
           </li>
         ))}
       </ul>
