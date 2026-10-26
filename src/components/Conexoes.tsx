@@ -1,21 +1,24 @@
 import { useEffect, useState } from "react";
-import { ChevronDown, GitMerge, Languages, Lightbulb } from "lucide-react";
-import { curiosidadesDoItem, glossarioDoItem, paralelosDoItem, type Curiosidade, type Paralelo, type Verbete } from "../db";
+import { ChevronDown, GitMerge, Languages, Lightbulb, ListChecks } from "lucide-react";
+import { questoesDoItem, type Questao, curiosidadesDoItem, glossarioDoItem, paralelosDoItem, type Curiosidade, type Paralelo, type Verbete } from "../db";
 import { CartaoCuriosidade } from "./Curiosidades";
+import { CartaoQuestao } from "./Questoes";
 
 /** Na revisão: paralelos com outras matérias e a origem dos termos da aula. */
 export default function Conexoes({ itemId, materiaId, onErro }: { itemId: number; materiaId: number; onErro: (e: string) => void }) {
   const [paralelos, setParalelos] = useState<Paralelo[]>([]);
   const [verbetes, setVerbetes] = useState<Verbete[]>([]);
   const [curiosidades, setCuriosidades] = useState<Curiosidade[]>([]);
+  const [questoes, setQuestoes] = useState<Questao[]>([]);
 
   useEffect(() => {
     paralelosDoItem(itemId).then(setParalelos).catch((e) => onErro(String(e)));
     glossarioDoItem(itemId).then(setVerbetes).catch((e) => onErro(String(e)));
+    questoesDoItem(itemId).then(setQuestoes).catch((e) => onErro(String(e)));
     curiosidadesDoItem(itemId, materiaId).then(setCuriosidades).catch((e) => onErro(String(e)));
   }, [itemId, materiaId, onErro]);
 
-  if (!paralelos.length && !verbetes.length && !curiosidades.length) return null;
+  if (!paralelos.length && !verbetes.length && !curiosidades.length && !questoes.length) return null;
 
   return (
     <div className="mt-10 flex flex-col gap-8">
@@ -25,6 +28,15 @@ export default function Conexoes({ itemId, materiaId, onErro }: { itemId: number
           <div className="flex flex-col gap-3">
             {paralelos.map((p) => <CartaoParalelo key={p.id} p={p} />)}
           </div>
+        </section>
+      )}
+      {questoes.length > 0 && (
+        <section>
+          <div className="eyebrow mb-3 flex items-center gap-1.5"><ListChecks size={12} className="text-brass" /> Questões FGV desta aula ({questoes.length})</div>
+          <div className="flex flex-col gap-3">
+            {questoes.slice(0, 3).map((q) => <CartaoQuestao key={q.id} q={q} />)}
+          </div>
+          {questoes.length > 3 && <p className="mt-2 text-[12px] text-ink-3">As outras ficam na aba Questões comentadas; as que você acertar dão lugar às próximas.</p>}
         </section>
       )}
       {curiosidades.length > 0 && (

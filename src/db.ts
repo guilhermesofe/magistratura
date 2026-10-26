@@ -22,6 +22,8 @@ export interface ItemFila {
   link_qconcursos: string | null;
   link_dizer: string | null;
   link_g7: string | null;
+  incidencia: "alta" | "media" | "baixa" | null;
+  incidencia_qtd: number | null;
   fonte: Fonte;
   titulo: string;
   caminho_pdf: string | null;
@@ -127,7 +129,7 @@ const SELECT_ITENS = `
  */
 export async function filaDoDia(): Promise<ItemFila[]> {
   return (await db()).select(
-    `${SELECT_ITENS} WHERE s.proxima_revisao <= $1 ORDER BY s.proxima_revisao, m.nome, i.curso, i.aula, i.titulo`,
+    `${SELECT_ITENS} WHERE s.proxima_revisao <= $1 ORDER BY s.proxima_revisao, CASE i.incidencia WHEN 'alta' THEN 0 WHEN 'media' THEN 1 ELSE 2 END, m.nome, i.curso, i.aula, i.titulo`,
     [dataLocal()],
   );
 }
@@ -443,4 +445,86 @@ export async function curiosidadesDoItem(itemId: number, materiaId: number): Pro
 
 export async function todasCuriosidades(): Promise<Curiosidade[]> {
   return (await db()).select(`${SELECT_CURIOSIDADE} ORDER BY m.nome, c.id`);
+}
+
+// ---------- Questões comentadas e incidência ----------
+
+export interface Questao {
+  id: number;
+  prova: string;
+  numero: number;
+  materia: string | null;
+  enunciado: string;
+  alternativas: Record<string, string>;
+  gabarito: string | null;
+  comentario: string;
+  respondidas: number;
+  acertos: number;
+}
+
+interface PacoteQuestoes {
+  tipo: string;
+  questoes: {
+    id: string; prova: string; numero: number; materia: string; enunciado: string;
+    alternativas: Record<string, string>; gabarito: string | null; comentario: string;
+    aulas: { curso: string; aula: number }[];
+  }[];
+  incidencia: { materia: string; curso: string; aula: number; questoes: number; tjmg: number; nivel: string }[];
+}
+
+export async function importarQuestoes(caminho: string): Promise<{ total: number; comAula: number }> {
+  const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as PacoteQuestoes;
+  if (p.tipo !== "verlex-questoes") throw new Error("Este arquivo não é um pacote de questões do VerLex.");
+  const d = await db();
+  const materias = new Map((await listarMaterias()).map((m) => [m.nome, m.id]));
+  let comAula = 0;
+  for (const q of p.questoes) {
+    const materiaId = materias.get(q.materia) ?? null;
+    await d.execute(
+      `INSERT INTO questoes (chave, prova, numero, materia_id, enunciado, alternativas, gabarito, comentario)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
+       ON CONFLICT (chave) DO UPDATE SET enunciado = excluded.enunciado, alternativas = excluded.alternativas,
+         gabarito = excluded.gabarito, comentario = excluded.comentario, materia_id = excluded.materia_id`,
+      [q.id, q.prova, q.numero, materiaId, q.enunciado, JSON.stringify(q.alternativas), q.gabarito, q.comentario],
+    );
+    const [{ id }] = await d.select<{ id: number }[]>("SELECT id FROM questoes WHERE chave = $1", [q.id]);
+    await d.execute("DELETE FROM questao_itens WHERE questao_id = $1", [id]);
+    for (const a of q.aulas) {
+      const r = await d.execute(
+        `INSERT OR IGNORE INTO questao_itens (questao_id, item_id)
+         SELECT $1, i.id FROM itens i WHERE i.materia_id = $2 AND i.curso = $3 AND i.aula = $4`,
+        [id, materiaId, a.curso, a.aula]);
+      if (r.rowsAffected) comAula++;
+    }
+  }
+  for (const x of p.incidencia) {
+    await d.execute(
+      `UPDATE itens SET incidencia = $1, incidencia_qtd = $2
+       WHERE materia_id = $3 AND curso = $4 AND aula = $5`,
+      [x.nivel, x.questoes, materias.get(x.materia) ?? -1, x.curso, x.aula]);
+  }
+  return { total: p.questoes.length, comAula };
+}
+
+const SELECT_QUESTAO = `SELECT q.id, q.prova, q.numero, m.nome AS materia, q.enunciado, q.alternativas, q.gabarito, q.comentario,
+    (SELECT COUNT(*) FROM respostas r WHERE r.questao_id = q.id) AS respondidas,
+    (SELECT COUNT(*) FROM respostas r WHERE r.questao_id = q.id AND r.acertou = 1) AS acertos
+  FROM questoes q LEFT JOIN materias m ON m.id = q.materia_id`;
+
+type QuestaoBruta = Omit<Questao, "alternativas"> & { alternativas: string };
+const converter = (l: QuestaoBruta[]): Questao[] => l.map((q) => ({ ...q, alternativas: JSON.parse(q.alternativas) }));
+
+/** Questões da aula, primeiro as nunca respondidas ou erradas. */
+export async function questoesDoItem(itemId: number): Promise<Questao[]> {
+  return converter(await (await db()).select<QuestaoBruta[]>(
+    `SELECT * FROM (${SELECT_QUESTAO} JOIN questao_itens qi ON qi.questao_id = q.id WHERE qi.item_id = $1)
+     ORDER BY (respondidas > 0 AND acertos = respondidas), id`, [itemId]));
+}
+
+export async function listarQuestoes(): Promise<Questao[]> {
+  return converter(await (await db()).select<QuestaoBruta[]>(`${SELECT_QUESTAO} ORDER BY m.nome, q.prova, q.numero`));
+}
+
+export async function responderQuestao(questaoId: number, marcada: string, acertou: boolean) {
+  await (await db()).execute("INSERT INTO respostas (questao_id, marcada, acertou) VALUES ($1, $2, $3)", [questaoId, marcada, acertou ? 1 : 0]);
 }

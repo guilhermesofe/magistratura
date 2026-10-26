@@ -155,6 +155,8 @@ function Fila({ titulo, legenda, itens, onIniciar }: {
                           <span className="num">EF {i.ef.toFixed(2)} · {i.repeticoes}ª rep.</span>
                         </>
                       )}
+                      {i.incidencia === "alta" && <span className="rounded bg-brass/15 px-1.5 font-medium text-brass" title={`${i.incidencia_qtd} questões FGV sobre esta aula`}>alta incidência</span>}
+                      {i.incidencia === "baixa" && <span className="text-ink-3/80">baixa incidência</span>}
                       {atrasado && <span className="rounded bg-q1/10 px-1.5 font-medium text-q1">atrasado</span>}
                     </span>
                   </span>

@@ -1,0 +1,147 @@
+import { useEffect, useMemo, useState } from "react";
+import { open } from "@tauri-apps/plugin-dialog";
+import { Check, FileUp, X } from "lucide-react";
+import { importarQuestoes, listarQuestoes, responderQuestao, type Questao } from "../db";
+
+/** Aba de questões comentadas: importar o pacote e resolver por matéria e prova. */
+export default function Questoes({ onErro }: { onErro: (e: string) => void }) {
+  const [lista, setLista] = useState<Questao[]>([]);
+  const [materia, setMateria] = useState("");
+  const [prova, setProva] = useState("");
+  const [so, setSo] = useState<"todas" | "novas" | "erradas">("todas");
+  const [aviso, setAviso] = useState("");
+  const [importando, setImportando] = useState(false);
+
+  const carregar = () => listarQuestoes().then(setLista).catch((e) => onErro(String(e)));
+  useEffect(() => { carregar(); }, []);
+
+  async function importar() {
+    const caminho = await open({ multiple: false, filters: [{ name: "Pacote VerLex", extensions: ["json"] }] });
+    if (typeof caminho !== "string") return;
+    setImportando(true);
+    try {
+      const r = await importarQuestoes(caminho);
+      setAviso(`${r.total} questões importadas; ${r.comAula} ligadas a aulas. A incidência por aula foi atualizada.`);
+      await carregar();
+    } catch (e) {
+      onErro(String(e));
+    } finally {
+      setImportando(false);
+    }
+  }
+
+  const materias = useMemo(() => [...new Set(lista.map((q) => q.materia ?? "Sem matéria"))], [lista]);
+  const provas = useMemo(() => [...new Set(lista.map((q) => q.prova))].sort(), [lista]);
+  const visiveis = lista.filter((q) =>
+    (!materia || (q.materia ?? "Sem matéria") === materia) && (!prova || q.prova === prova) &&
+    (so === "todas" || (so === "novas" ? q.respondidas === 0 : q.respondidas > q.acertos)));
+  const feitas = lista.filter((q) => q.respondidas > 0);
+  const acertos = feitas.filter((q) => q.acertos > 0).length;
+  const sel = "rounded-md border border-line bg-surface px-3 py-2 text-[13.5px] outline-none focus:border-brass";
+
+  return (
+    <div>
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <div className="eyebrow">FGV · TJs, TRF-1 e TST</div>
+          <h1 className="mt-1 font-display text-[30px] font-normal tracking-tight">Questões comentadas</h1>
+          {lista.length > 0 && (
+            <p className="mt-1 text-[13.5px] text-ink-3">
+              {lista.length} questões · {feitas.length} resolvidas{feitas.length ? ` · ${Math.round((acertos / feitas.length) * 100)}% de acerto` : ""}
+            </p>
+          )}
+        </div>
+        <button onClick={importar} disabled={importando}
+          className="flex items-center gap-1.5 rounded-md border border-line px-3 py-2 text-[13px] text-ink-2 hover:border-brass hover:text-ink disabled:opacity-50">
+          <FileUp size={14} /> {importando ? "Importando…" : "Importar pacote (.json)"}
+        </button>
+      </div>
+      {aviso && <p className="mt-3 text-[13px] text-brass">{aviso}</p>}
+      {lista.length === 0 ? (
+        <p className="mt-10 text-[14px] text-ink-3">Nenhuma questão ainda. Importe o arquivo <b>verlex-questoes.json</b>.</p>
+      ) : (
+        <>
+          <div className="mt-6 flex flex-wrap gap-2">
+            <select id="q-materia" value={materia} onChange={(e) => setMateria(e.target.value)} className={sel}>
+              <option value="">Todas as matérias</option>
+              {materias.map((m) => <option key={m}>{m}</option>)}
+            </select>
+            <select id="q-prova" value={prova} onChange={(e) => setProva(e.target.value)} className={sel}>
+              <option value="">Todas as provas</option>
+              {provas.map((p) => <option key={p}>{p}</option>)}
+            </select>
+            <select id="q-so" value={so} onChange={(e) => setSo(e.target.value as typeof so)} className={sel}>
+              <option value="todas">Todas</option>
+              <option value="novas">Não resolvidas</option>
+              <option value="erradas">Que errei</option>
+            </select>
+            <span className="self-center text-[12.5px] text-ink-3">{visiveis.length} questões</span>
+          </div>
+          <div className="mt-5 flex flex-col gap-4">
+            {visiveis.slice(0, 30).map((q) => <CartaoQuestao key={q.id} q={q} onRespondida={carregar} />)}
+            {visiveis.length > 30 && <p className="text-[12.5px] text-ink-3">Mostrando 30 de {visiveis.length}. Use os filtros.</p>}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+export function CartaoQuestao({ q, onRespondida }: { q: Questao; onRespondida?: () => void }) {
+  const [marcada, setMarcada] = useState<string | null>(null);
+  const [ver, setVer] = useState(false);
+  const respondeu = marcada !== null;
+
+  async function marcar(letra: string) {
+    if (respondeu) return;
+    setMarcada(letra);
+    if (q.gabarito && /^[A-E]$/.test(q.gabarito)) await responderQuestao(q.id, letra, letra === q.gabarito);
+    onRespondida?.();
+  }
+
+  return (
+    <article className="rounded-md border border-line bg-surface p-5">
+      <div className="mb-2 flex flex-wrap items-center gap-2 text-[11.5px] text-ink-3">
+        <span className="rounded-sm bg-sunken px-1.5 py-0.5 font-medium">{q.prova} · Questão {q.numero}</span>
+        {q.materia && <span>{q.materia}</span>}
+        {q.respondidas > 0 && <span>· já resolvida {q.respondidas}× ({q.acertos} acerto{q.acertos === 1 ? "" : "s"})</span>}
+      </div>
+      <div className="font-display text-[16.5px] leading-relaxed">
+        {q.enunciado.split("\n").map((p, i) => <p key={i} className="mb-2">{p}</p>)}
+      </div>
+      <ul className="mt-2 flex flex-col gap-1.5">
+        {Object.entries(q.alternativas).map(([letra, texto]) => {
+          const certa = respondeu && letra === q.gabarito;
+          const errada = respondeu && letra === marcada && letra !== q.gabarito;
+          return (
+            <li key={letra}>
+              <button onClick={() => marcar(letra)} disabled={respondeu}
+                className={`flex w-full items-start gap-3 rounded-md border px-3 py-2 text-left text-[14px] leading-snug transition-colors ${
+                  certa ? "border-q4 bg-q4/10" : errada ? "border-q1 bg-q1/10" : "border-line hover:border-brass"}`}>
+                <span className="num mt-px w-4 shrink-0 font-semibold text-ink-3">{letra}</span>
+                <span className="flex-1">{texto}</span>
+                {certa && <Check size={16} className="shrink-0 text-q4" />}
+                {errada && <X size={16} className="shrink-0 text-q1" />}
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+      {respondeu && (
+        <div className="surgir mt-3">
+          <p className="text-[13px] font-medium">
+            {!q.gabarito ? "Gabarito não identificado: confira no comentário." : marcada === q.gabarito ? "Acertou." : `Gabarito: ${q.gabarito}.`}
+          </p>
+          <button onClick={() => setVer((v) => !v)} className="mt-1.5 text-[12.5px] font-medium text-brass hover:underline">
+            {ver ? "Esconder comentário" : "Ver comentário"}
+          </button>
+          {ver && (
+            <div className="mt-2 border-l-2 border-brass pl-4 text-[13.5px] leading-relaxed text-ink-2">
+              {q.comentario.split("\n\n").map((p, i) => <p key={i} className="mb-2">{p}</p>)}
+            </div>
+          )}
+        </div>
+      )}
+    </article>
+  );
+}
