@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { open } from "@tauri-apps/plugin-dialog";
 import { ChevronDown, FileUp, Search } from "lucide-react";
-import { importarCuriosidades, todasCuriosidades, type Curiosidade } from "../db";
+import { importarCuriosidades, todasCuriosidades, todosMnemonicos, type Curiosidade, type Mnemonico } from "../db";
+import { CartaoMnemonico } from "./Mnemonicos";
 
 const semAcento = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
@@ -12,6 +13,8 @@ export default function Curiosidades({ onErro }: { onErro: (e: string) => void }
   const [materia, setMateria] = useState("");
   const [aviso, setAviso] = useState("");
   const [importando, setImportando] = useState(false);
+  const [mnemonicos, setMnemonicos] = useState<Mnemonico[]>([]);
+  useEffect(() => { todosMnemonicos().then(setMnemonicos).catch(() => setMnemonicos([])); }, []);
 
   const carregar = () => todasCuriosidades().then(setLista).catch((e) => onErro(String(e)));
   useEffect(() => { carregar(); }, []);
@@ -51,6 +54,15 @@ export default function Curiosidades({ onErro }: { onErro: (e: string) => void }
         </button>
       </div>
       {aviso && <p className="mt-3 text-[13px] text-brass">{aviso}</p>}
+
+      {mnemonicos.length > 0 && (
+        <details className="mt-6 rounded-md border border-line bg-surface p-4">
+          <summary className="cursor-pointer text-[14px] font-medium">Dicas de memorização ({mnemonicos.length} mnemônicos)</summary>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2">
+            {mnemonicos.filter((m) => !materia || m.materia === materia).map((m) => <CartaoMnemonico key={m.id} m={m} />)}
+          </div>
+        </details>
+      )}
 
       {lista.length === 0 ? (
         <p className="mt-10 text-[14px] text-ink-3">Nenhuma curiosidade ainda. Importe o arquivo <b>verlex-curiosidades.json</b>.</p>

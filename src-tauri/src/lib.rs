@@ -680,6 +680,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/112_reanalise_intensivo_ii.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 113,
+            description: "mnemonicos",
+            sql: include_str!("../migrations/113_mnemonicos.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

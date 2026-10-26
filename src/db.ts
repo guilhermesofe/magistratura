@@ -645,3 +645,19 @@ export async function importarPacotesDoDownloads(): Promise<string | null> {
   }
   return partes.length ? `Importado automaticamente da pasta Downloads: ${partes.join(", ")}.` : null;
 }
+
+// ---------- Mnemônicos ----------
+
+export interface Mnemonico { id: number; materia: string; curso: string | null; aula: number | null; tema: string; sigla: string; significado: string; dispositivo: string | null; origem: "C" | "V" }
+
+/** Os da aula; com `daMateria`, também os gerais da matéria. */
+export async function mnemonicosDoItem(itemId: number, daMateria = false): Promise<Mnemonico[]> {
+  return (await db()).select(
+    `SELECT mn.* FROM mnemonicos mn JOIN itens i ON i.id = $1 JOIN materias m ON m.id = i.materia_id
+     WHERE mn.materia = m.nome AND ((mn.curso = i.curso AND mn.aula = i.aula) OR ($2 = 1 AND mn.aula IS NULL))
+     ORDER BY mn.aula IS NULL, mn.id`, [itemId, daMateria ? 1 : 0]);
+}
+
+export async function todosMnemonicos(): Promise<Mnemonico[]> {
+  return (await db()).select("SELECT * FROM mnemonicos ORDER BY materia, curso, aula, id");
+}
