@@ -242,6 +242,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/039_sociologia_juridica.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 40,
+            description: "sociologia juridica aula 2",
+            sql: include_str!("../migrations/040_sociologia_juridica_aula2.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
