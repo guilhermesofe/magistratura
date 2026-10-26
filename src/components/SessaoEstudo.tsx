@@ -4,6 +4,7 @@ import { ArrowUpRight, BookOpen, Check, ExternalLink, Flame, Gavel, ListChecks, 
 import { concluirInedita, registrarRevisao, type ItemFila } from "../db";
 import MaterialDaAula from "./MaterialDaAula";
 import Conexoes from "./Conexoes";
+import VideoaulaG7 from "./VideoaulaG7";
 import { lerPreferencia } from "../db";
 import { abrirSite, destino, type IdSite } from "../sites";
 import { CHAVE_MODELO } from "./SitesContas";
@@ -127,6 +128,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
               <Acao onClick={() => openPath(item.caminho_pdf!).catch((e) => onErro(String(e)))} Icone={BookOpen}
                 titulo="Abrir PDF vinculado" detalhe={item.caminho_pdf} />
             )}
+            <VideoaulaG7 item={item} onErro={onErro} />
             <MaterialDaAula itemId={item.id} titulo={item.titulo} onErro={onErro} />
           </div>
         )}

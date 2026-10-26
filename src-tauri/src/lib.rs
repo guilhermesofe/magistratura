@@ -199,6 +199,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/032_paralelos_e_glossario.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 33,
+            description: "link da aula no g7",
+            sql: include_str!("../migrations/033_link_g7.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

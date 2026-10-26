@@ -13,12 +13,12 @@ export default function SitesContas({ materias, onSalvo, onErro }: {
   return (
     <div>
       <div className="eyebrow"><span className="text-brass">§</span> Sites e contas</div>
-      <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">Dizer o Direito e Qconcursos</h1>
+      <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">G7 Jurídico, Dizer o Direito e Qconcursos</h1>
       <p className="mb-8 mt-2 max-w-2xl text-[14px] leading-relaxed text-ink-2">
         Os sites abrem em janelas do próprio VerLex e lembram o login como um navegador. A senha fica no cofre do
         Windows e só preenche a tela de entrada; você clica em “Entrar”.
       </p>
-      <div className="mb-10 grid gap-5 lg:grid-cols-2">
+      <div className="mb-10 grid gap-5 lg:grid-cols-2 2xl:grid-cols-3">
         {(Object.keys(SITES) as IdSite[]).map((id) => <CartaoSite key={id} id={id} onSalvo={onSalvo} onErro={onErro} />)}
       </div>
 

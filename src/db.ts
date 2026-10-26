@@ -21,6 +21,7 @@ export interface ItemFila {
   gatilho_olfativo: string | null;
   link_qconcursos: string | null;
   link_dizer: string | null;
+  link_g7: string | null;
   fonte: Fonte;
   titulo: string;
   caminho_pdf: string | null;
@@ -70,6 +71,11 @@ function db() {
 
 export async function listarMaterias(): Promise<Materia[]> {
   return (await db()).select("SELECT * FROM materias ORDER BY nome");
+}
+
+/** Guarda o endereço da videoaula do G7 para esta aula. */
+export async function salvarLinkG7(itemId: number, link: string | null) {
+  await (await db()).execute("UPDATE itens SET link_g7 = $1 WHERE id = $2", [link?.trim() || null, itemId]);
 }
 
 /** Guarda o filtro do Qconcursos ou a busca do Dizer o Direito de uma matéria. */

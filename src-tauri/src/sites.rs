@@ -1,4 +1,4 @@
-//! Janelas do VerLex para o Buscador Dizer o Direito e o Qconcursos.
+//! Janelas do VerLex para o Buscador Dizer o Direito, o Qconcursos e o G7 Jurídico.
 //!
 //! Cada site abre numa janela própria do app (no Windows, o motor é o Edge/WebView2),
 //! que guarda a sessão como um navegador. A senha fica no cofre do sistema
@@ -20,6 +20,7 @@ fn site(id: &str) -> Result<Site, String> {
     match id {
         "dizer" => Ok(Site { rotulo: "site-dizer", titulo: "Buscador Dizer o Direito", dominio: "dizerodireito.com.br" }),
         "qconcursos" => Ok(Site { rotulo: "site-qconcursos", titulo: "Qconcursos", dominio: "qconcursos.com" }),
+        "g7" => Ok(Site { rotulo: "site-g7", titulo: "G7 Jurídico", dominio: "g7juridico.com.br" }),
         _ => Err(format!("site desconhecido: {id}")),
     }
 }
