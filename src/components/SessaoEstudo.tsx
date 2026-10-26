@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { openPath, openUrl } from "@tauri-apps/plugin-opener";
 import { ArrowUpRight, BookOpen, Check, ExternalLink, Flame, Music, X } from "lucide-react";
-import { concluirInedita, registrarRevisao, type ItemFila } from "../db";
+import { concluirInedita, definirCaminhoPdf, registrarRevisao, type ItemFila } from "../db";
 import { FONTES } from "../fontes";
 import { BOTOES, urlYoutube } from "../sm2";
 
@@ -19,6 +19,8 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
   const f = FONTES[item.fonte];
   const temVerso = item.fonte === "flashcard" || item.fonte === "oral";
   const [revelado, setRevelado] = useState(!temVerso);
+  const [caminhoPdf, setCaminhoPdf] = useState(item.caminho_pdf ?? "");
+  const [caminhoSalvo, setCaminhoSalvo] = useState(item.caminho_pdf);
   const salvando = useRef(false);
 
   // Gatilho sonoro: no estudo teórico, abre a trilha no navegador logado (YouTube Premium)
@@ -100,11 +102,31 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
             <p className="mt-4 max-w-lg text-[14.5px] leading-relaxed text-ink-2">
               Leia a aula com a trilha tocando. Ao concluir, a Data Zero é registrada e a primeira revisão fica para amanhã.
             </p>
-            {item.caminho_pdf ? (
-              <Acao onClick={() => openPath(item.caminho_pdf!).catch((e) => onErro(String(e)))} Icone={BookOpen}
-                titulo="Abrir aula em PDF" detalhe={item.caminho_pdf} />
+            {caminhoSalvo ? (
+              <Acao onClick={() => openPath(caminhoSalvo).catch((e) => onErro(String(e)))} Icone={BookOpen}
+                titulo="Abrir aula em PDF" detalhe={caminhoSalvo} />
             ) : (
-              <p className="mt-8 text-[13px] text-ink-3">Nenhum arquivo PDF vinculado a esta aula.</p>
+              <form
+                className="mt-8 flex gap-2"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  definirCaminhoPdf(item.id, caminhoPdf)
+                    .then(() => setCaminhoSalvo(caminhoPdf.trim() || null))
+                    .catch((err) => onErro(String(err)));
+                }}
+              >
+                <input
+                  id="caminho-pdf"
+                  aria-label="Caminho do arquivo PDF"
+                  value={caminhoPdf}
+                  onChange={(e) => setCaminhoPdf(e.target.value)}
+                  placeholder="Vincule o PDF: C:\\Estudos\\Administrativo\\Aula 07.pdf"
+                  className="min-w-0 flex-1 rounded-md border border-line bg-surface px-3.5 py-2.5 text-[13.5px] outline-none placeholder:text-ink-3 focus:border-brass"
+                />
+                <button type="submit" className="rounded-md border border-line px-4 text-[13px] font-medium text-ink-2 hover:border-brass hover:text-ink">
+                  Vincular
+                </button>
+              </form>
             )}
           </div>
         )}

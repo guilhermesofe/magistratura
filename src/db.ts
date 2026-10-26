@@ -109,6 +109,10 @@ export async function adicionarItem(n: NovoItem) {
   );
 }
 
+export async function definirCaminhoPdf(itemId: number, caminho: string) {
+  await (await db()).execute("UPDATE itens SET caminho_pdf = $1 WHERE id = $2", [caminho.trim() || null, itemId]);
+}
+
 /** Conclui a aula inédita: registra a Data Zero e agenda a 1ª revisão para amanhã. */
 export async function concluirInedita(itemId: number) {
   const d = await db();
