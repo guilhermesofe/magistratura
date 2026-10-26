@@ -576,3 +576,59 @@ export async function coberturaEdital(edital = "TJMG"): Promise<BlocoEdital[]> {
      LEFT JOIN sm2_estado s ON s.item_id = i.id
      WHERE b.edital = $1 GROUP BY b.id ORDER BY b.id`, [edital]);
 }
+
+// ---------- Pacotes preparados (biblioteca, questões, curiosidades) ----------
+
+interface EntradaPacote { materia: string; curso: string; aula: number; tipo: string; nome_original: string; arquivo: string }
+
+/** Copia um pacote .zip da biblioteca e liga cada arquivo à sua aula. */
+export async function importarPacoteBiblioteca(caminho: string): Promise<{ ligados: number; repetidos: number; semAula: number }> {
+  const entradas = await invoke<EntradaPacote[]>("importar_pacote_biblioteca", { caminho });
+  const d = await db();
+  let ligados = 0, repetidos = 0, semAula = 0;
+  for (const e of entradas) {
+    const [item] = await d.select<{ id: number }[]>(
+      `SELECT i.id FROM itens i JOIN materias m ON m.id = i.materia_id WHERE m.nome = $1 AND i.curso = $2 AND i.aula = $3`,
+      [e.materia, e.curso, e.aula]);
+    const ja = item && (await d.select<{ n: number }[]>(
+      "SELECT COUNT(*) AS n FROM arquivos WHERE item_id = $1 AND nome_original = $2", [item.id, e.nome_original]))[0].n > 0;
+    if (!item || ja) {
+      await invoke("descartar_copia", { nome: e.arquivo });
+      if (ja) repetidos++; else semAula++;
+      continue;
+    }
+    await d.execute("INSERT INTO arquivos (item_id, tipo, nome_original, arquivo) VALUES ($1, $2, $3, $4)",
+      [item.id, e.tipo, e.nome_original, e.arquivo]);
+    ligados++;
+  }
+  return { ligados, repetidos, semAula };
+}
+
+const CHAVE_IMPORTADOS = "pacotes.importados";
+
+/**
+ * Procura na pasta Downloads os pacotes do VerLex ainda não importados e importa sozinho.
+ * Devolve um resumo para mostrar ao usuário (ou null se não havia nada novo).
+ */
+export async function importarPacotesDoDownloads(): Promise<string | null> {
+  const caminhos = await invoke<string[]>("pacotes_no_downloads");
+  const feitos: string[] = JSON.parse((await lerPreferencia(CHAVE_IMPORTADOS)) ?? "[]");
+  const partes: string[] = [];
+  for (const c of caminhos) {
+    const nome = nomeDoCaminho(c).toLowerCase();
+    if (feitos.includes(nome)) continue;
+    if (nome.startsWith("verlex-biblioteca") && nome.endsWith(".zip")) {
+      const r = await importarPacoteBiblioteca(c);
+      partes.push(`${r.ligados} arquivos na biblioteca`);
+    } else if (nome.startsWith("verlex-questoes") && nome.endsWith(".json")) {
+      const r = await importarQuestoes(c);
+      partes.push(`${r.total} questões`);
+    } else if (nome.startsWith("verlex-curiosidades") && nome.endsWith(".json")) {
+      const r = await importarCuriosidades(c);
+      partes.push(`${r.total} curiosidades`);
+    } else continue;
+    feitos.push(nome);
+    await salvarPreferencia(CHAVE_IMPORTADOS, JSON.stringify(feitos));
+  }
+  return partes.length ? `Importado automaticamente da pasta Downloads: ${partes.join(", ")}.` : null;
+}

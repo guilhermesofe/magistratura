@@ -165,3 +165,75 @@ pub fn ler_pacote(caminho: String) -> Result<String, String> {
     }
     fs::read_to_string(c).map_err(|e| e.to_string())
 }
+
+/// Um arquivo do pacote de biblioteca, já copiado para a pasta do app.
+#[derive(serde::Serialize, serde::Deserialize, Clone)]
+pub struct EntradaPacote {
+    pub materia: String,
+    pub curso: String,
+    pub aula: i64,
+    pub tipo: String,
+    pub nome_original: String,
+    #[serde(default)]
+    pub caminho: String,
+    #[serde(default)]
+    pub arquivo: String,
+}
+
+/// Abre um pacote .zip da biblioteca (com manifest.json), copia os arquivos
+/// para a pasta do app e devolve o que entrou, para o front ligar cada um à aula.
+#[tauri::command]
+pub fn importar_pacote_biblioteca(app: AppHandle, caminho: String) -> Result<Vec<EntradaPacote>, String> {
+    let f = fs::File::open(&caminho).map_err(|e| e.to_string())?;
+    let mut zip = zip::ZipArchive::new(f).map_err(|e| format!("pacote inválido: {e}"))?;
+    let manifesto: Vec<EntradaPacote> = {
+        let mut m = zip.by_name("manifest.json").map_err(|_| "pacote sem manifest.json".to_string())?;
+        let mut s = String::new();
+        std::io::Read::read_to_string(&mut m, &mut s).map_err(|e| e.to_string())?;
+        serde_json::from_str(&s).map_err(|e| e.to_string())?
+    };
+    let pasta = pasta_pdfs(&app)?;
+    let mut saida = Vec::new();
+    for (i, mut e) in manifesto.into_iter().enumerate() {
+        let ext = Path::new(&e.nome_original)
+            .extension()
+            .and_then(|x| x.to_str())
+            .map(str::to_ascii_lowercase)
+            .filter(|x| EXTENSOES.contains(&x.as_str()))
+            .ok_or_else(|| format!("formato não suportado: {}", e.nome_original))?;
+        let carimbo = SystemTime::now().duration_since(UNIX_EPOCH).map_err(|e| e.to_string())?.as_nanos();
+        let nome = format!("{carimbo}{i:04}-pacote.{ext}");
+        let mut origem = zip.by_name(&e.caminho).map_err(|_| format!("arquivo ausente no pacote: {}", e.caminho))?;
+        let mut destino = fs::File::create(pasta.join(&nome)).map_err(|e| e.to_string())?;
+        std::io::copy(&mut origem, &mut destino).map_err(|e| e.to_string())?;
+        e.arquivo = nome;
+        saida.push(e);
+    }
+    Ok(saida)
+}
+
+/// Apaga da biblioteca um arquivo copiado pelo pacote que acabou não sendo ligado a nenhuma aula.
+#[tauri::command]
+pub fn descartar_copia(app: AppHandle, nome: String) -> Result<(), String> {
+    let caminho = pasta_pdfs(&app)?.join(nome_seguro(&nome)?);
+    let _ = fs::remove_file(caminho);
+    Ok(())
+}
+
+/// Pacotes do VerLex que estão na pasta Downloads (biblioteca, questões, curiosidades).
+#[tauri::command]
+pub fn pacotes_no_downloads(app: AppHandle) -> Vec<String> {
+    let Ok(dir) = app.path().download_dir() else { return vec![] };
+    let Ok(lista) = fs::read_dir(dir) else { return vec![] };
+    let mut v: Vec<String> = lista
+        .filter_map(|e| e.ok())
+        .map(|e| e.path())
+        .filter(|p| {
+            let n = p.file_name().and_then(|n| n.to_str()).unwrap_or("").to_ascii_lowercase();
+            n.starts_with("verlex-") && (n.ends_with(".zip") || n.ends_with(".json"))
+        })
+        .map(|p| p.to_string_lossy().into_owned())
+        .collect();
+    v.sort();
+    v
+}

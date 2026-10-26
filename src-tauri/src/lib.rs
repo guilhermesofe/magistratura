@@ -572,6 +572,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/094_direitos_humanos_aulas_1_2.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 95,
+            description: "progresso administrativo 16 e empresarial 8",
+            sql: include_str!("../migrations/095_progresso_adm16_emp8.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
@@ -593,6 +599,9 @@ pub fn run() {
             arquivos::excluir_pdf,
             arquivos::preparar_backup,
             arquivos::ler_pacote,
+            arquivos::importar_pacote_biblioteca,
+            arquivos::descartar_copia,
+            arquivos::pacotes_no_downloads,
             sites::abrir_site,
             sites::endereco_do_site,
             sites::salvar_credencial,
