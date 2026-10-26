@@ -1,6 +1,6 @@
 -- Direito Internacional Público (Paulo Portela): aula 3.
 INSERT INTO itens (materia_id, fonte, titulo, curso, aula)
-SELECT m.id, 'pdf', 'Aula 03 · Tratados: efeitos, elaboração, cláusulas processualísticas, interpretação e nulidade',
+SELECT m.id, 'pdf', 'Aula 03 · Tratados: efeitos, elaboração, interpretação, nulidade, extinção e hierarquia no Brasil',
        'Disciplinas Complementares', 3
 FROM materias m WHERE m.nome = 'Direito Internacional';
 
