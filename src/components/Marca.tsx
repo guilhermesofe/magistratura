@@ -20,9 +20,7 @@ export function Simbolo({ size = 32, className = "" }: { size?: number; classNam
 export function Logotipo() {
   return (
     <div className="flex items-center gap-3">
-      <span className="grid h-10 w-10 place-items-center rounded-md bg-selo text-selo-ink">
-        <Simbolo size={26} />
-      </span>
+      <Simbolo size={38} className="shrink-0 text-brass" />
       <div className="leading-none">
         <div className="font-display text-[19px] font-medium uppercase tracking-[0.3em]">Verlex</div>
         <div className="mt-1.5 text-[9.5px] font-semibold uppercase tracking-[0.32em] text-brass">Magistratura</div>
