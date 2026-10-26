@@ -627,9 +627,11 @@ export async function importarPacotesDoDownloads(): Promise<string | null> {
   const caminhos = await invoke<string[]>("pacotes_no_downloads");
   const feitos: string[] = JSON.parse((await lerPreferencia(CHAVE_IMPORTADOS)) ?? "[]");
   const partes: string[] = [];
+  const falhas: string[] = [];
   for (const c of caminhos) {
     const nome = nomeDoCaminho(c).toLowerCase();
     if (feitos.includes(nome)) continue;
+    try {
     if (nome.startsWith("verlex-biblioteca") && nome.endsWith(".zip")) {
       const r = await importarPacoteBiblioteca(c);
       partes.push(`${r.ligados} arquivos na biblioteca`);
@@ -643,10 +645,18 @@ export async function importarPacotesDoDownloads(): Promise<string | null> {
       const r = await importarCuriosidades(c);
       partes.push(`${r.total} curiosidades`);
     } else continue;
+    } catch (e) {
+      // Um arquivo com defeito (ex.: download incompleto) não impede os demais; tenta de novo na próxima abertura
+      falhas.push(`${nomeDoCaminho(c)} (${String(e).replace(/^Error:\s*/, "")})`);
+      continue;
+    }
     feitos.push(nome);
     await salvarPreferencia(CHAVE_IMPORTADOS, JSON.stringify(feitos));
   }
-  return partes.length ? `Importado automaticamente da pasta Downloads: ${partes.join(", ")}.` : null;
+  const msgs: string[] = [];
+  if (partes.length) msgs.push(`Importado automaticamente da pasta Downloads: ${partes.join(", ")}.`);
+  if (falhas.length) msgs.push(`Não foi possível importar: ${falhas.join("; ")}. Se for download incompleto, baixe o arquivo de novo e reabra o VerLex.`);
+  return msgs.length ? msgs.join(" ") : null;
 }
 
 // ---------- Mnemônicos ----------
