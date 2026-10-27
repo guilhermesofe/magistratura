@@ -716,6 +716,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/118_marcacoes.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 119,
+            description: "anotações dentro dos PDFs",
+            sql: include_str!("../migrations/119_notas_pdf.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

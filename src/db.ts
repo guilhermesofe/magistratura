@@ -841,3 +841,41 @@ export async function padronizarNomesDosArquivos(): Promise<number> {
   }
   return renomeados;
 }
+
+// ---------- Anotações dentro dos PDFs e materiais de apoio para ancorar nas páginas ----------
+
+export interface NotaPdf { id: number; arquivo: string; pagina: number; x: number; y: number; texto: string; alterado_em: string }
+
+export async function listarNotasPdf(arquivo: string): Promise<NotaPdf[]> {
+  return (await db()).select("SELECT * FROM notas_pdf WHERE arquivo = $1 ORDER BY pagina, y", [arquivo]);
+}
+
+export async function salvarNotaPdf(n: { id?: number; arquivo: string; pagina: number; x: number; y: number; texto: string }): Promise<number> {
+  const d = await db();
+  if (n.id) {
+    await d.execute("UPDATE notas_pdf SET texto = $1, alterado_em = datetime('now', 'localtime') WHERE id = $2", [n.texto, n.id]);
+    return n.id;
+  }
+  const r = await d.execute("INSERT INTO notas_pdf (arquivo, pagina, x, y, texto) VALUES ($1, $2, $3, $4, $5)", [n.arquivo, n.pagina, n.x, n.y, n.texto]);
+  return Number(r.lastInsertId);
+}
+
+export async function excluirNotaPdf(id: number) {
+  await (await db()).execute("DELETE FROM notas_pdf WHERE id = $1", [id]);
+}
+
+/** O que pode aparecer ao lado do texto da apostila: curiosidades da aula, mnemônicos e termos do glossário. */
+export interface Extra { tipo: "curiosidade" | "mnemonico" | "termo"; titulo: string; texto: string; chave: string }
+
+export async function extrasDoItem(itemId: number): Promise<Extra[]> {
+  const d = await db();
+  const cur = await d.select<Curiosidade[]>(
+    `${SELECT_CURIOSIDADE} JOIN curiosidade_itens ci ON ci.curiosidade_id = c.id WHERE ci.item_id = $1 ORDER BY c.id`, [itemId]);
+  const mn = await mnemonicosDoItem(itemId, true);
+  const gl = await glossarioDoItem(itemId, 30);
+  return [
+    ...cur.map((c) => ({ tipo: "curiosidade" as const, titulo: c.titulo, texto: c.texto, chave: c.titulo })),
+    ...mn.map((m) => ({ tipo: "mnemonico" as const, titulo: `${m.sigla} · ${m.tema}`, texto: m.significado + (m.dispositivo ? ` (${m.dispositivo})` : ""), chave: `${m.tema} ${m.significado}` })),
+    ...gl.map((g) => ({ tipo: "termo" as const, titulo: g.termo, texto: `${g.sentido}${g.origem ? ` · Origem: ${g.origem}` : ""}`, chave: g.termo })),
+  ];
+}
