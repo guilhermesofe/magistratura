@@ -4,6 +4,8 @@ import { historicoTreino, salvarAudio, salvarRespostaTreino, treinoDoDia, type Q
 import { avaliar, type Avaliacao, type Espelho, type Ponto } from "../correcao";
 import { transcrever } from "../transcricao";
 import { dataLocal } from "../sm2";
+import { linhasFisicas } from "../folha";
+import { lerPreferencia, salvarPreferencia } from "../db";
 
 /*
  * Prova escrita e oral no padrão do edital do TJBA (FGV, 2026):
@@ -87,7 +89,17 @@ function Escrita({ q, hoje, onFeito, onErro }: { q: QuestaoTreino; hoje: string;
   const [texto, setTexto] = useState("");
   const [av, setAv] = useState<Avaliacao | null>(null);
   const s = useCronometro(texto.length > 0 && !av);
-  const linhas = Math.ceil(texto.length / 75);
+  // Folha da prova: a FGV entrega um número fixo de linhas por questão; o edital do TJBA não fixa quantas,
+  // então o padrão é 30 linhas de ~70 caracteres (letra manuscrita) e dá para ajustar.
+  const [folha, setFolha] = useState({ linhas: 30, largura: 70 });
+  useEffect(() => { lerPreferencia("treino.folha").then((v) => v && setFolha(JSON.parse(v))).catch(() => {}); }, []);
+  const mudarFolha = (f: typeof folha) => { setFolha(f); salvarPreferencia("treino.folha", JSON.stringify(f)).catch(() => {}); };
+  const usadas = linhasFisicas(texto, folha.largura).length;
+  const linhas = texto ? usadas : 0;
+  function escrever(novo: string) {
+    // Trava como o papel: não passa da última linha
+    if (linhasFisicas(novo, folha.largura).length <= folha.linhas || novo.length < texto.length) setTexto(novo);
+  }
 
   async function entregar() {
     const a = avaliar(espelhoDe(q), texto, s);
@@ -102,13 +114,27 @@ function Escrita({ q, hoje, onFeito, onErro }: { q: QuestaoTreino; hoje: string;
     <section>
       <div className="eyebrow mb-2 flex items-center gap-1.5"><PenLine size={12} className="text-brass" /> Questão discursiva do dia · {q.materia} · vale 2,5</div>
       <p className="font-display text-[19px] leading-relaxed">{q.enunciado}</p>
-      <p className="mt-1.5 text-[12px] text-ink-3">Na prova: cerca de 1 hora por questão, de 20 a 30 linhas, só com legislação sem anotação. Use o Vade Mecum do VerLex.</p>
-      <textarea id="resposta-escrita" value={texto} onChange={(e) => setTexto(e.target.value)} disabled={!!av} rows={16}
-        className="mt-3 w-full rounded-md border border-line bg-surface p-4 font-display text-[16.5px] leading-[1.75] outline-none focus:border-brass"
-        placeholder="Introdução (conceito e enquadramento) → desenvolvimento (requisitos, fundamento legal, posição do STF e do STJ, divergência) → conclusão objetiva." />
+      <p className="mt-1.5 text-[12px] text-ink-3">Na prova: cerca de 1 hora por questão, só com legislação sem anotação. Use o Vade Mecum do VerLex.</p>
+      <div className="mt-2 flex flex-wrap items-center gap-3 text-[12px] text-ink-3">
+        <span>Folha de resposta:</span>
+        <label>linhas <select value={folha.linhas} onChange={(e) => mudarFolha({ ...folha, linhas: Number(e.target.value) })} className="rounded border border-line bg-surface px-1">{[15, 20, 25, 30, 40, 60].map((n) => <option key={n}>{n}</option>)}</select></label>
+        <label>caracteres por linha <select value={folha.largura} onChange={(e) => mudarFolha({ ...folha, largura: Number(e.target.value) })} className="rounded border border-line bg-surface px-1">{[60, 65, 70, 75, 80].map((n) => <option key={n}>{n}</option>)}</select></label>
+        <span>(o edital do TJBA não fixa; confira no caderno da prova e ajuste)</span>
+      </div>
+      <div className="mt-2 flex overflow-hidden rounded-md border border-line bg-surface">
+        <div className="select-none border-r border-line bg-sunken/60 py-3 pr-2 text-right font-mono text-[11px] leading-[28px] text-ink-3" aria-hidden>
+          {Array.from({ length: folha.linhas }, (_, i) => <div key={i} className="w-7">{i + 1}</div>)}
+        </div>
+        <textarea id="resposta-escrita" value={texto} onChange={(e) => escrever(e.target.value)} disabled={!!av} spellCheck
+          wrap="hard" cols={folha.largura}
+          className="resize-none overflow-hidden bg-transparent px-3 py-3 font-mono text-[14.5px] leading-[28px] outline-none"
+          style={{ width: `calc(${folha.largura}ch + 1.5rem)`, height: folha.linhas * 28 + 24,
+            backgroundImage: "repeating-linear-gradient(to bottom, transparent 0, transparent 27px, var(--line) 27px, var(--line) 28px)", backgroundPosition: "0 12px" }}
+          placeholder="Introdução (conceito e enquadramento) → desenvolvimento (requisitos, fundamento legal, posição do STF e do STJ, divergência) → conclusão objetiva." />
+      </div>
       <div className="mt-1.5 flex items-center gap-4 text-[12px] text-ink-3">
         <span className="num flex items-center gap-1"><Timer size={12} /> {mmss(s)}</span>
-        <span className={`num ${linhas > 30 ? "text-q1" : ""}`}>≈ {linhas} de 30 linhas</span>
+        <span className={`num ${linhas >= folha.linhas ? "font-semibold text-q1" : ""}`}>{linhas} de {folha.linhas} linhas{linhas >= folha.linhas ? " · folha cheia" : ""}</span>
         {!av && <button disabled={texto.trim().length < 40} onClick={entregar} className="ml-auto flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink disabled:opacity-40"><Gavel size={14} /> Entregar à banca</button>}
       </div>
       {av && <Parecer av={av} q={q} />}
