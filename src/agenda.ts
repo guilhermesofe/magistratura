@@ -119,7 +119,7 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
   const blocos: Bloco[] = [];
   const novas = [...ineditas];
   const fila: { item: ItemAgenda; minutos: number; tipo: string }[] = [
-    ...revisoes.map((item) => ({ item, minutos: cfg.minutosRevisao, tipo: "revisão do SM-2" })),
+    ...revisoes.map((item) => ({ item, minutos: cfg.minutosRevisao, tipo: "revisão (FSRS)" })),
     ...geral.map((item) => ({ item, minutos: cfg.minutosRevisaoGeral, tipo: "revisão geral" })),
   ];
   const aulasHoje: ItemAgenda[] = [];

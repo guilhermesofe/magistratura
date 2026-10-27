@@ -39,18 +39,9 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
   const revisoes = priorizarRevisoes(fila.filter((i) => i.status === "revisao"), foco);
   const agoraData = new Date();
   const hoje = amanha ? dataAmanha : agoraData;
-  // Amanhã, a revisão geral continua de onde a de hoje parar
-  const geralDoDia = useMemo(() => {
-    if (!amanha) return geralOrdenada;
-    const hojeMontado = montarAgenda(cfg, agoraData, ordenarIneditas(filaHoje.filter((i) => i.status === "inedita") as (ItemFila & { status: "inedita" })[], foco), filaHoje.filter((i) => i.status === "revisao"), geralOrdenada);
-    const feitosHoje = new Set(hojeMontado.blocos.map((b) => b.itemId));
-    return geralOrdenada.filter((g) => !feitosHoje.has(g.id));
-  }, [amanha, geralOrdenada, filaHoje, cfg, foco]);
-  const ineditasDoDia = useMemo(() => {
-    if (!amanha) return ineditas;
-    const hojeMontado = montarAgenda(cfg, agoraData, ineditas, [], []);
-    return ineditas.filter((i) => !hojeMontado.aulasHoje.some((a) => a.id === i.id));
-  }, [amanha, ineditas, cfg]);
+  // Amanhã: o que não foi concluído hoje continua na frente (a prévia não supõe que hoje será cumprido)
+  const geralDoDia = geralOrdenada;
+  const ineditasDoDia = ineditas;
   const { blocos, sobraRevisoes, fase } = montarAgenda(cfg, hoje, ineditasDoDia, revisoes, geralDoDia);
   const metaIds = blocos.filter((b) => b.itemId).map((b) => b.itemId!).join(",");
   const avisar = useRef(onMeta);
@@ -94,6 +85,7 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
           {rg.termino ? <> (cerca de {rg.dias} dias, até {rg.termino.toLocaleDateString("pt-BR")})</> : null}, intercalando matérias afins (Penal com Processo Penal, Constitucional com Administrativo…). Cada revisão usa um método diferente e sempre termina com questões.
         </p>
       )}
+      {amanha && <p className="mb-3 text-[12.5px] text-ink-3">Prévia considerando que o que está pendente hoje <b>não</b> seja concluído. Ao concluir algo hoje, a programação de amanhã se ajusta e puxa o próximo item.</p>}
       {editando && <EditorHorarios cfg={cfg} onSalvar={(c) => { salvar(c); setEditando(false); }} />}
 
       <ol className="overflow-hidden rounded-md border border-line bg-surface">
