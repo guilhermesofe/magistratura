@@ -1,4 +1,8 @@
-import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { lacunas } from "../lacunas";
+
+/** Modo de estudo ativo: a lei aparece com lacunas no que a FGV costuma trocar. */
+const Ocultar = createContext(false);
 import { invoke } from "@tauri-apps/api/core";
 import { BookOpen, ChevronDown, ChevronUp, Download, Eye, EyeOff, Pencil, Plus, RefreshCw, Search, X } from "lucide-react";
 import { CATALOGO, buscarLei, type LeiCatalogo } from "../leis";
@@ -151,6 +155,8 @@ type Estado = { fase: "carregando" } | { fase: "vazio" } | { fase: "erro"; msg: 
 function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id: string, url: string) => void }) {
   const [estado, setEstado] = useState<Estado>({ fase: "carregando" });
   const [mostrarRevogados, setMostrarRevogados] = useState(false);
+  const [ocultar, setOcultar] = useState(false);
+  const [rodada, setRodada] = useState(0);
   const [busca, setBusca] = useState("");
   const [posicao, setPosicao] = useState(0);
   const [irPara, setIrPara] = useState("");
@@ -244,6 +250,12 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
               <button disabled={!achados.length} onClick={() => setPosicao((p) => (p + 1) % achados.length)} className="grid h-7 w-7 place-items-center rounded-md border border-line disabled:opacity-40" aria-label="Próximo"><ChevronDown size={14} /></button>
             </span>
           )}
+          <button onClick={() => { setOcultar((o) => !o); setRodada((r) => r + 1); }}
+            title="Esconde prazos, quóruns, frações, penas e palavras de exceção. Clique na lacuna para conferir."
+            className={`flex items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-[12.5px] ${ocultar ? "border-brass bg-brass/15 font-semibold text-ink" : "border-line text-ink-2 hover:border-brass"}`}>
+            <EyeOff size={13} /> Ocultação FGV
+          </button>
+          {ocultar && <button onClick={() => setRodada((r) => r + 1)} className="text-[12px] text-ink-3 hover:text-ink">esconder de novo</button>}
           <form onSubmit={irParaArtigo} className="flex items-center gap-1.5">
             <span className="text-[12px] text-ink-3">Ir para o art.</span>
             <input id="ir-artigo" value={irPara} onChange={(e) => setIrPara(e.target.value)} placeholder="5, 28-A"
@@ -270,9 +282,11 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
             <Aviso icone={<BookOpen size={18} />} texto={`Não foi possível abrir esta lei: ${estado.msg}. Confira o endereço no lápis acima e tente de novo.`} />
           )}
           {estado.fase === "pronto" && (
-            <article className="mx-auto max-w-[760px] px-10 pb-24 pt-10 font-display text-[17.5px] leading-[1.75] text-ink">
-              {estado.blocos.map((b, i) => <BlocoLei key={i} b={b} mostrarRevogados={mostrarRevogados} termo={termo} />)}
-            </article>
+            <Ocultar.Provider value={ocultar}>
+              <article key={rodada} className="mx-auto max-w-[760px] px-10 pb-24 pt-10 font-display text-[17.5px] leading-[1.75] text-ink">
+                {estado.blocos.map((b, i) => <BlocoLei key={i} b={b} mostrarRevogados={mostrarRevogados} termo={termo} />)}
+              </article>
+            </Ocultar.Provider>
           )}
         </div>
       </div>
@@ -314,6 +328,7 @@ function BlocoLei({ b, mostrarRevogados, termo }: { b: Bloco; mostrarRevogados: 
 
 /** Texto com notas de alteração discretas, revogados riscados e o termo buscado marcado. */
 function TrechoLei({ t, termo, destacarArtigo = false }: { t: Trecho; termo: string; destacarArtigo?: boolean }) {
+  const ocultar = useContext(Ocultar) && !t.revogado;
   const partes: { s: string; nota: boolean }[] = [];
   let ultimo = 0;
   for (const m of t.texto.matchAll(RE_NOTA)) {
@@ -328,7 +343,7 @@ function TrechoLei({ t, termo, destacarArtigo = false }: { t: Trecho; termo: str
         p.nota ? (
           <span key={i} className="font-sans text-[11.5px] not-italic text-ink-3"> {p.s} </span>
         ) : (
-          <Fragment key={i}>{marcar(p.s, termo, destacarArtigo && i === 0)}</Fragment>
+          <Fragment key={i}>{ocultar ? <ComLacunas s={p.s} /> : marcar(p.s, termo, destacarArtigo && i === 0)}</Fragment>
         ),
       )}
     </span>
@@ -355,4 +370,18 @@ function marcar(s: string, termo: string, destacarArtigo: boolean): React.ReactN
     if (m) return <><strong className="font-semibold">{m[1]}</strong>{(conteudo as string).slice(m[1].length)}</>;
   }
   return conteudo;
+}
+
+function ComLacunas({ s }: { s: string }) {
+  return <>{lacunas(s).map((p, i) => (p.oculto ? <Lacuna key={i} s={p.s} /> : <Fragment key={i}>{p.s}</Fragment>))}</>;
+}
+
+/** Lacuna: mostra só o espaço; um clique revela (evocar antes de conferir). */
+function Lacuna({ s }: { s: string }) {
+  const [visto, setVisto] = useState(false);
+  return visto
+    ? <span className="rounded-sm bg-q4/15 px-0.5 font-medium text-ink">{s}</span>
+    : <button onClick={() => setVisto(true)} title="Clique para revelar"
+        className="mx-0.5 inline-block translate-y-[3px] rounded-sm border-b-2 border-brass bg-brass/15 align-baseline"
+        style={{ width: `${Math.max(2.5, Math.min(14, s.length * 0.55))}em`, height: "1.05em" }} aria-label="Lacuna: clique para revelar" />;
 }
