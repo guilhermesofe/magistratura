@@ -81,7 +81,7 @@ pub async fn baixar_lei(app: AppHandle, id: String, url: String) -> Result<Strin
 
 /// Abre (ou traz à frente) a janela do Vade Mecum.
 #[tauri::command]
-pub fn abrir_vade_mecum(app: AppHandle) -> Result<(), String> {
+pub async fn abrir_vade_mecum(app: AppHandle) -> Result<(), String> {
     if let Some(janela) = app.get_webview_window("vademecum") {
         let _ = janela.unminimize();
         return janela.set_focus().map_err(|e| e.to_string());

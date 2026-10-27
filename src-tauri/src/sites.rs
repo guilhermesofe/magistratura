@@ -70,7 +70,7 @@ fn script_de_login(dominio: &str, c: &Credencial) -> String {
 
 /// Abre (ou reaproveita) a janela do site no endereço indicado.
 #[tauri::command]
-pub fn abrir_site(app: AppHandle, id: String, url: String) -> Result<(), String> {
+pub async fn abrir_site(app: AppHandle, id: String, url: String) -> Result<(), String> {
     let s = site(&id)?;
     let destino: url::Url = url.parse().map_err(|e| format!("endereço inválido: {e}"))?;
     if !destino.host_str().is_some_and(|h| h.ends_with(s.dominio)) {

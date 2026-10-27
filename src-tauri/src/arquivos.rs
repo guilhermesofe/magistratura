@@ -38,7 +38,7 @@ fn nome_seguro(nome: &str) -> Result<&str, String> {
 
 /// Copia o arquivo de `origem` para a biblioteca e devolve o nome interno.
 #[tauri::command]
-pub fn importar_pdf(app: AppHandle, origem: String) -> Result<String, String> {
+pub async fn importar_pdf(app: AppHandle, origem: String) -> Result<String, String> {
     let origem = Path::new(&origem);
     let extensao = origem
         .extension()
@@ -84,7 +84,7 @@ pub fn ano_do_pdf(caminho: String) -> Option<u32> {
 
 /// Lê o arquivo da biblioteca como bytes, para o visualizador embutido.
 #[tauri::command]
-pub fn ler_pdf(app: AppHandle, nome: String) -> Result<Response, String> {
+pub async fn ler_pdf(app: AppHandle, nome: String) -> Result<Response, String> {
     let caminho = pasta_pdfs(&app)?.join(nome_seguro(&nome)?);
     fs::read(caminho).map(Response::new).map_err(|e| e.to_string())
 }
@@ -108,7 +108,7 @@ pub fn excluir_pdf(app: AppHandle, nome: String) -> Result<(), String> {
 /// Cria a pasta de backup em Documentos e copia a biblioteca para ela.
 /// O banco é gravado na mesma pasta pelo front-end (VACUUM INTO).
 #[tauri::command]
-pub fn preparar_backup(app: AppHandle, pasta: String) -> Result<String, String> {
+pub async fn preparar_backup(app: AppHandle, pasta: String) -> Result<String, String> {
     let destino = app
         .path()
         .document_dir()
@@ -154,7 +154,7 @@ mod testes {
 
 /// Lê um pacote de conteúdo (.json) escolhido pelo usuário no diálogo de arquivos.
 #[tauri::command]
-pub fn ler_pacote(caminho: String) -> Result<String, String> {
+pub async fn ler_pacote(caminho: String) -> Result<String, String> {
     let c = Path::new(&caminho);
     if c.extension().and_then(|e| e.to_str()).map(|e| e.eq_ignore_ascii_case("json")) != Some(true) {
         return Err("Escolha um arquivo .json".into());
@@ -183,7 +183,7 @@ pub struct EntradaPacote {
 /// Abre um pacote .zip da biblioteca (com manifest.json), copia os arquivos
 /// para a pasta do app e devolve o que entrou, para o front ligar cada um à aula.
 #[tauri::command]
-pub fn importar_pacote_biblioteca(app: AppHandle, caminho: String) -> Result<Vec<EntradaPacote>, String> {
+pub async fn importar_pacote_biblioteca(app: AppHandle, caminho: String) -> Result<Vec<EntradaPacote>, String> {
     let f = fs::File::open(&caminho).map_err(|e| e.to_string())?;
     let mut zip = zip::ZipArchive::new(f).map_err(|e| format!("pacote inválido: {e}"))?;
     let manifesto: Vec<EntradaPacote> = {
@@ -222,7 +222,7 @@ pub fn descartar_copia(app: AppHandle, nome: String) -> Result<(), String> {
 
 /// Pacotes do VerLex que estão na pasta Downloads (biblioteca, questões, curiosidades).
 #[tauri::command]
-pub fn pacotes_no_downloads(app: AppHandle) -> Vec<String> {
+pub async fn pacotes_no_downloads(app: AppHandle) -> Vec<String> {
     let Ok(dir) = app.path().download_dir() else { return vec![] };
     let Ok(lista) = fs::read_dir(dir) else { return vec![] };
     let mut v: Vec<String> = lista
