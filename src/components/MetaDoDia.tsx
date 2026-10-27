@@ -11,6 +11,7 @@ interface Props {
   materias: Materia[];
   onIniciar: (item: ItemFila) => void;
   onMeta?: (ids: number[]) => void;
+  onAtualizar?: () => void;
 }
 
 function saudacao() {
@@ -18,7 +19,7 @@ function saudacao() {
   return h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite";
 }
 
-export default function MetaDoDia({ painel, materias, onIniciar, onMeta }: Props) {
+export default function MetaDoDia({ painel, materias, onIniciar, onMeta, onAtualizar }: Props) {
   const { fila, agendadas, concluidos, carga } = painel;
   const ineditas = fila.filter((i) => i.status === "inedita");
   const revisoes = fila.filter((i) => i.status === "revisao");
@@ -55,7 +56,7 @@ export default function MetaDoDia({ painel, materias, onIniciar, onMeta }: Props
 
       <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">
         <div className="flex flex-col gap-9">
-          <AgendaDia fila={fila} onIniciar={onIniciar} onMeta={(ids) => { setMetaIds(ids); onMeta?.(ids); }} />
+          <AgendaDia fila={fila} onIniciar={onIniciar} onAtualizar={onAtualizar} onMeta={(ids) => { setMetaIds(ids); onMeta?.(ids); }} />
           <Fila titulo="Todas as aulas novas ainda não assistidas" legenda="Reserva das manhãs: a programação puxa daqui, na ordem. Pode adiantar qualquer uma; concluir registra a Data Zero." itens={ineditas} onIniciar={onIniciar} />
           <Fila titulo="Revisões vencidas (SM-2)" legenda="As que o algoritmo marcou para hoje ou que ficaram atrasadas; elas já entram na programação da noite." itens={revisoes} onIniciar={onIniciar} />
         </div>

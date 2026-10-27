@@ -205,7 +205,7 @@ export default function App() {
             </div>
           )}
           <div key={aba} className="surgir">
-            {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} />}
+            {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} onAtualizar={recarregar} />}
             {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} onIniciar={setItem} />}
             {aba === "cadastro" && <Cadastro materias={materias} onSalvo={salvo} onErro={setErro} />}
             {aba === "treino" && <Treino onErro={setErro} />}

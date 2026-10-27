@@ -54,3 +54,13 @@ describe("aula nova de manhã mesmo com revisão geral pendente", () => {
     expect(o.map((x) => x.materia)).toEqual(["Direito Penal", "Direito Processual Penal", "Direito Civil", "Direito Penal"]);
   });
 });
+
+describe("diluir atraso", () => {
+  it("prioriza ENAM e as mais erradas; espalha o resto em 5 dias", async () => {
+    const { priorizarRevisoes, diluir } = await import("./agenda");
+    const r = (id: number, materia: string, ef: number) => ({ id, titulo: "x", materia, curso: null, aula: 1, status: "revisao" as const, ef, proxima_revisao: "2026-10-20" });
+    const o = priorizarRevisoes([r(1, "Direito Tributário", 1.3), r(2, "Direito Civil", 2.5), r(3, "Direito Constitucional", 2.0)], true);
+    expect(o.map((x) => x.id)).toEqual([3, 2, 1]);
+    expect(diluir([7, 8, 9, 10, 11, 12]).map((x) => x.emDias)).toEqual([1, 2, 3, 4, 5, 1]);
+  });
+});

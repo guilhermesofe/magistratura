@@ -1,15 +1,15 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BookOpen, CalendarClock, Coffee, ListChecks, RotateCcw, Settings2 } from "lucide-react";
 import type { ItemFila } from "../db";
-import { filaDoDia, filaRevisaoGeral, lerPreferencia, salvarPreferencia } from "../db";
-import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, montarAgenda, ordenarIneditas, ordenarRevisaoGeral, previsao, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
+import { filaDoDia, filaRevisaoGeral, lerPreferencia, remarcarRevisoes, salvarPreferencia } from "../db";
+import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, diluir, montarAgenda, ordenarIneditas, ordenarRevisaoGeral, previsao, priorizarRevisoes, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
 
 const CHAVE = "agenda.config";
 const ICONE = { aula: BookOpen, questoes: ListChecks, revisao: RotateCcw, pausa: Coffee, livre: Coffee } as const;
 const COR = { aula: "border-brass", questoes: "border-q4", revisao: "border-ink-3", pausa: "border-line", livre: "border-line" } as const;
 
 /** Programação do dia: horários, aula nova, questões e revisões, com previsão de término. */
-export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta }: { fila: ItemFila[]; onIniciar: (i: ItemFila) => void; onMeta?: (ids: number[]) => void }) {
+export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualizar }: { fila: ItemFila[]; onIniciar: (i: ItemFila) => void; onMeta?: (ids: number[]) => void; onAtualizar?: () => void }) {
   const [amanha, setAmanha] = useState(false);
   const [filaAmanha, setFilaAmanha] = useState<ItemFila[]>([]);
   const dataAmanha = useMemo(() => { const d = new Date(); d.setDate(d.getDate() + 1); return d; }, []);
@@ -35,7 +35,8 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta }: { fila:
     ? [...ordenarRevisaoGeral(geral.filter((g) => PESO_ENAM[g.materia])), ...ordenarRevisaoGeral(geral.filter((g) => !PESO_ENAM[g.materia]))]
     : ordenarRevisaoGeral(geral), [geral, foco]);
   const faltam = diasParaEnam(cfg);
-  const revisoes = fila.filter((i) => i.status === "revisao");
+  // Revisões em ordem de prioridade: se não couberem todas, ficam no dia as que mais importam
+  const revisoes = priorizarRevisoes(fila.filter((i) => i.status === "revisao"), foco);
   const agoraData = new Date();
   const hoje = amanha ? dataAmanha : agoraData;
   // Amanhã, a revisão geral continua de onde a de hoje parar
@@ -103,7 +104,18 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta }: { fila:
       <p className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] text-ink-3">
         <span className="flex items-center gap-1"><CalendarClock size={12} /> {porSemana} aulas novas por semana</span>
         {termino && <span>{ineditas.length} aulas novas pendentes · terminam por volta de {termino.toLocaleDateString("pt-BR")}</span>}
-        {sobraRevisoes > 0 && <span className="text-q1">{sobraRevisoes} revisões não couberam hoje: passam para amanhã, no topo da fila</span>}
+        {sobraRevisoes > 0 && !amanha && (
+          <span className="flex flex-wrap items-center gap-2 text-q1">
+            {sobraRevisoes} revisões não couberam hoje.
+            <button onClick={async () => {
+              const noDia = new Set(blocos.map((b) => b.itemId));
+              const fora = revisoes.filter((r) => !noDia.has(r.id)).map((r) => r.id);
+              await remarcarRevisoes(diluir(fora, 5));
+              onAtualizar?.();
+            }} title="Ficam hoje as do ENAM e as que você mais erra; as demais são espalhadas pelos próximos 5 dias"
+              className="rounded-md border border-q1/50 px-2 py-0.5 font-semibold hover:bg-q1/10">Diluir atraso nos próximos 5 dias</button>
+          </span>
+        )}
       </p>
     </section>
   );

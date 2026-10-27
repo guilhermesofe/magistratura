@@ -885,3 +885,10 @@ export async function extrasDoItem(itemId: number): Promise<Extra[]> {
     ...gl.map((g) => ({ tipo: "termo" as const, titulo: g.termo, texto: `${g.sentido}${g.origem ? ` · Origem: ${g.origem}` : ""}`, chave: g.termo })),
   ];
 }
+
+/** Remarca revisões para daqui a N dias (botão "Diluir atraso"). Não mexe no intervalo nem no fator do SM-2. */
+export async function remarcarRevisoes(lista: { id: number; emDias: number }[]) {
+  const d = await db();
+  for (const r of lista)
+    await d.execute("UPDATE sm2_estado SET proxima_revisao = date('now', 'localtime', '+' || $1 || ' days') WHERE item_id = $2", [r.emDias, r.id]);
+}

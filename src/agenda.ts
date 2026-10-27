@@ -202,3 +202,20 @@ export function previsao(cfg: ConfigAgenda, totalIneditas: number, hoje = new Da
   }
   return { porSemana, termino: d };
 }
+
+/**
+ * Prioridade das revisões quando não cabem todas no dia: primeiro as matérias de maior peso
+ * no ENAM (no foco ENAM), depois as mais difíceis para você (fator de facilidade baixo, isto é,
+ * as que você mais errou) e, por fim, as mais atrasadas.
+ */
+export function priorizarRevisoes<T extends ItemAgenda & { ef?: number; proxima_revisao?: string }>(revs: T[], focoEnam: boolean): T[] {
+  return [...revs].sort((a, b) =>
+    (focoEnam ? (PESO_ENAM[b.materia] ?? 0) - (PESO_ENAM[a.materia] ?? 0) : 0) ||
+    (a.ef ?? 2.5) - (b.ef ?? 2.5) ||
+    (a.proxima_revisao ?? "").localeCompare(b.proxima_revisao ?? ""));
+}
+
+/** Diluição do atraso: espalha as revisões que não couberam hoje pelos próximos `dias` dias, em partes iguais. */
+export function diluir(ids: number[], dias = 5): { id: number; emDias: number }[] {
+  return ids.map((id, k) => ({ id, emDias: 1 + (k % dias) }));
+}
