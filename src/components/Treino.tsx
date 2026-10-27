@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, CheckCircle2, CircleDashed, Gavel, Loader2, Mic, PenLine, Square, Timer, XCircle } from "lucide-react";
+import { ArrowLeft, BookOpen, CheckCircle2, CircleDashed, Gavel, Loader2, Mic, PenLine, Square, Timer, XCircle } from "lucide-react";
 import { historicoTreino, salvarAudio, salvarRespostaTreino, treinoDoDia, type QuestaoTreino, type RespostaTreino } from "../db";
 import { avaliar, type Avaliacao, type Espelho, type Ponto } from "../correcao";
 import { transcrever } from "../transcricao";
@@ -128,6 +128,7 @@ function Oral({ perguntas, hoje, onFeito, onErro }: { perguntas: QuestaoTreino[]
   const [registrado, setRegistrado] = useState(false);
   const rec = useRef<MediaRecorder | null>(null);
   const inicio = useRef(0);
+  const descartar = useRef(false);
   const decorrido = useCronometro(gravando);
   const q = perguntas[atual];
   const feito = g[q.id];
@@ -142,6 +143,7 @@ function Oral({ perguntas, hoje, onFeito, onErro }: { perguntas: QuestaoTreino[]
       r.ondataavailable = (e) => partes.push(e.data);
       r.onstop = async () => {
         stream.getTracks().forEach((t) => t.stop());
+        if (descartar.current) { descartar.current = false; return; }
         const blob = new Blob(partes, { type: "audio/webm" });
         const segundos = Math.round((Date.now() - inicio.current) / 1000);
         setG((x) => ({ ...x, [q.id]: { blob, url: URL.createObjectURL(blob), segundos, texto: "" } }));
@@ -163,6 +165,7 @@ function Oral({ perguntas, hoje, onFeito, onErro }: { perguntas: QuestaoTreino[]
     }
   }
   function parar() { rec.current?.stop(); setGravando(false); }
+  function cancelar() { descartar.current = true; parar(); }
 
   function corrigir() {
     const a = avaliar(espelhoDe(q), feito.texto, feito.segundos);
@@ -203,6 +206,12 @@ function Oral({ perguntas, hoje, onFeito, onErro }: { perguntas: QuestaoTreino[]
             <Square size={13} /> Encerrar resposta · <span className="num">{mmss(decorrido)}</span>
             {decorrido >= 180 && decorrido <= 300 && <span className="ml-1 rounded-sm bg-white/20 px-1 text-[11px]">tempo ideal</span>}
             {decorrido > 300 && <span className="ml-1 rounded-sm bg-white/20 px-1 text-[11px]">passou de 5 min</span>}
+          </button>
+        )}
+        {gravando && (
+          <button onClick={cancelar} title="Para e descarta esta gravação; a pergunta continua sem resposta"
+            className="flex items-center gap-1.5 rounded-md border border-line px-3 py-2 text-[12.5px] text-ink-3 hover:text-ink">
+            <ArrowLeft size={13} /> Voltar sem gravar
           </button>
         )}
         {feito && <audio controls src={feito.url} className="h-9" />}

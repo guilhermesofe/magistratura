@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Target, Timer } from "lucide-react";
+import { ArrowLeft, Target, Timer } from "lucide-react";
 import type { Questao } from "../db";
 import { PESO_ENAM } from "../agenda";
 import { CartaoQuestao } from "./Questoes";
@@ -68,7 +68,8 @@ export default function BateriaEnam({ lista, onFim }: { lista: Questao[]; onFim:
         <span className="num text-[13px]">{feitas}/{bateria.length} · {acertos} acertos{feitas ? ` (${Math.round((acertos / feitas) * 100)}%)` : ""}</span>
         <span className={`num flex items-center gap-1 text-[13px] ${decorrido > limite ? "text-q1" : "text-ink-3"}`}><Timer size={13} /> {mm(decorrido)} de {mm(limite)}</span>
         <span className="text-[12px] text-ink-3">Corte do ENAM: 70% (56 de 80)</span>
-        <button onClick={() => { setBateria(null); onFim(); }} className="ml-auto text-[12.5px] text-ink-3 hover:text-ink">Encerrar</button>
+        <button onClick={() => { setBateria(null); onFim(); }} title="Voltar: as respondidas ficam salvas; as que faltaram voltam nas próximas baterias"
+          className="ml-auto flex items-center gap-1 text-[12.5px] text-ink-3 hover:text-ink"><ArrowLeft size={13} /> Voltar</button>
       </div>
       {feitas === bateria.length && (
         <div className="surgir mt-4 rounded-md border border-line bg-surface p-4">
