@@ -698,6 +698,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/115_treino_espelho.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 116,
+            description: "sem direito do trabalho (só o constitucional)",
+            sql: include_str!("../migrations/116_sem_direito_do_trabalho.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
