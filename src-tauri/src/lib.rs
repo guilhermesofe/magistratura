@@ -748,6 +748,7 @@ pub fn run() {
             arquivos::descartar_copia,
             arquivos::pacotes_no_downloads,
             arquivos::salvar_audio,
+            sites::abrir_como_app,
             sites::abrir_site,
             sites::endereco_do_site,
             sites::salvar_credencial,

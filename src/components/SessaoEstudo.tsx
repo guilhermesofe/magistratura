@@ -1,3 +1,4 @@
+import { invoke } from "@tauri-apps/api/core";
 import { useEffect, useRef, useState } from "react";
 import { openPath, openUrl } from "@tauri-apps/plugin-opener";
 import { ArrowUpRight, BookOpen, Check, ExternalLink, Flame, Gavel, ListChecks, Music, X } from "lucide-react";
@@ -47,7 +48,11 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
   }
 
   function abrirTrilha() {
-    if (item.gatilho_sonoro) openUrl(urlYoutube(item.gatilho_sonoro)).catch((e) => onErro(String(e)));
+    // YouTube Music como aplicativo (janela própria), com o login do Google salvo no Chrome
+    if (item.gatilho_sonoro) {
+      const url = urlYoutube(item.gatilho_sonoro).replace("://www.youtube.com/", "://music.youtube.com/");
+      invoke("abrir_como_app", { url }).catch(() => openUrl(url).catch((e) => onErro(String(e))));
+    }
   }
 
   async function avaliar(qualidade: number, rotulo: string) {

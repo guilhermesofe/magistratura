@@ -47,6 +47,6 @@ export function dataLocal(deslocamentoDias = 0, base = new Date()): string {
 export function urlYoutube(gatilho: string): string {
   const g = gatilho.trim();
   if (/^https?:\/\//i.test(g)) return g;
-  if (g.startsWith("PL")) return `https://www.youtube.com/playlist?list=${g}`;
-  return `https://www.youtube.com/watch?v=${g}`;
+  if (g.startsWith("PL") || g.startsWith("OLAK") || g.startsWith("RD")) return `https://music.youtube.com/playlist?list=${g}`;
+  return `https://music.youtube.com/watch?v=${g}`;
 }

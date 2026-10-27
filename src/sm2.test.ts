@@ -38,8 +38,8 @@ describe("utilitários", () => {
   });
   it("urlYoutube aceita link, ID de vídeo e ID de playlist", () => {
     expect(urlYoutube("https://youtu.be/abc")).toBe("https://youtu.be/abc");
-    expect(urlYoutube("abc123")).toBe("https://www.youtube.com/watch?v=abc123");
-    expect(urlYoutube("PLxyz")).toBe("https://www.youtube.com/playlist?list=PLxyz");
+    expect(urlYoutube("abc123")).toBe("https://music.youtube.com/watch?v=abc123");
+    expect(urlYoutube("PLxyz")).toBe("https://music.youtube.com/playlist?list=PLxyz");
   });
 });
 

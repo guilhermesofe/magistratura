@@ -142,3 +142,35 @@ mod testes {
         assert!(site("google").is_err());
     }
 }
+
+/// Abre o YouTube Music como aplicativo (janela própria, sem barra do navegador), usando o
+/// Chrome ou o Edge do computador: assim vale o login do Google que já está salvo no navegador,
+/// e o Google não bloqueia a entrada como faz com janelas embutidas.
+#[tauri::command]
+pub async fn abrir_como_app(app: AppHandle, url: String) -> Result<(), String> {
+    let destino: url::Url = url.parse().map_err(|e| format!("endereço inválido: {e}"))?;
+    if !destino.host_str().is_some_and(|h| h == "music.youtube.com" || h.ends_with("youtube.com")) {
+        return Err("só o YouTube Music abre como aplicativo".into());
+    }
+    let mut candidatos: Vec<std::path::PathBuf> = Vec::new();
+    for var in ["ProgramFiles", "ProgramFiles(x86)", "LOCALAPPDATA"] {
+        if let Ok(base) = std::env::var(var) {
+            candidatos.push(std::path::Path::new(&base).join(r"Google\Chrome\Application\chrome.exe"));
+        }
+    }
+    for var in ["ProgramFiles(x86)", "ProgramFiles"] {
+        if let Ok(base) = std::env::var(var) {
+            candidatos.push(std::path::Path::new(&base).join(r"Microsoft\Edge\Application\msedge.exe"));
+        }
+    }
+    if let Some(exe) = candidatos.into_iter().find(|p| p.exists()) {
+        return std::process::Command::new(exe)
+            .arg(format!("--app={destino}"))
+            .spawn()
+            .map(|_| ())
+            .map_err(|e| e.to_string());
+    }
+    // Sem Chrome nem Edge: abre no navegador padrão
+    use tauri_plugin_opener::OpenerExt;
+    app.opener().open_url(destino.as_str(), None::<&str>).map_err(|e| e.to_string())
+}
