@@ -3,7 +3,7 @@ import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Librar
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import {
-  cargaProximosDias, concluidosHoje, contarAgendadas, fazerBackup, filaDoDia, importarPacotesDoDownloads, listarMaterias,
+  cargaProximosDias, concluidosHoje, contarAgendadas, fazerBackup, filaDoDia, importarPacotesDoDownloads, listarMaterias, padronizarNomesDosArquivos,
   type ItemFila, type Materia,
 } from "./db";
 import MetaDoDia from "./components/MetaDoDia";
@@ -66,7 +66,9 @@ export default function App() {
     // Pacotes baixados (biblioteca, questões, curiosidades) entram sozinhos ao abrir o app
     importarPacotesDoDownloads()
       .then((msg) => { if (msg) { setAviso(msg); recarregar(); } })
-      .catch((e) => setErro(`Importação automática: ${e}`));
+      .catch((e) => setErro(`Importação automática: ${e}`))
+      // Depois de importar, cada arquivo ganha o nome "Matéria - Curso - Aula NN - Título - Tipo"
+      .finally(() => padronizarNomesDosArquivos().catch(() => {}));
   }, [recarregar]);
 
   useEffect(() => {

@@ -795,3 +795,49 @@ export async function salvarMarcacao(m: Omit<Marcacao, "id">): Promise<number> {
 export async function excluirMarcacao(id: number) {
   await (await db()).execute("DELETE FROM marcacoes WHERE id = $1", [id]);
 }
+
+// ---------- Nomes padronizados dos arquivos da biblioteca ----------
+
+const ROTULO_TIPO: Record<string, string> = {
+  apostila: "Apostila", slide: "Slide", resumo: "Resumo", conto: "Conto", musica: "Musica",
+  imagem: "Ilustracao", mapa_mental: "Mapa mental", outro: "Arquivo",
+};
+const semAcento = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "");
+const slug = (t: string) => semAcento(t).replace(/[^A-Za-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+
+/**
+ * Renomeia os arquivos guardados para "Matéria - Curso - Aula NN - Título - Tipo.ext"
+ * (no disco, sem acentos; na tela, com acentos). Só mexe no que ainda não está no padrão.
+ */
+export async function padronizarNomesDosArquivos(): Promise<number> {
+  const d = await db();
+  const lista = await d.select<{ id: number; tipo: string; arquivo: string; nome_original: string; materia: string; curso: string | null; aula: number | null; titulo: string }[]>(
+    `SELECT a.id, a.tipo, a.arquivo, a.nome_original, m.nome AS materia, i.curso, i.aula, i.titulo
+     FROM arquivos a JOIN itens i ON i.id = a.item_id JOIN materias m ON m.id = i.materia_id ORDER BY a.item_id, a.tipo, a.id`);
+  const usados = new Set(lista.map((a) => a.arquivo));
+  const contagem = new Map<string, number>();
+  let renomeados = 0;
+  for (const a of lista) {
+    const ext = a.arquivo.slice(a.arquivo.lastIndexOf(".")).toLowerCase();
+    const titulo = a.titulo.replace(/^Aula \d+\s*·\s*/, "");
+    const rotulo = ROTULO_TIPO[a.tipo] ?? "Arquivo";
+    const chave = `${a.materia}|${a.curso}|${a.aula}|${a.tipo}`;
+    const n = (contagem.get(chave) ?? 0) + 1;
+    contagem.set(chave, n);
+    const partes = [a.materia.replace(/^Direito /, ""), a.curso ?? "", a.aula != null ? `Aula ${String(a.aula).padStart(2, "0")}` : "", titulo, rotulo + (n > 1 ? ` ${n}` : "")].filter(Boolean);
+    const exibicao = partes.join(" - ") + ext;
+    let fisico = slug(partes.join(" - ")).slice(0, 150) + ext;
+    if (a.arquivo === fisico && a.nome_original === exibicao) continue;
+    if (a.arquivo !== fisico) {
+      if (usados.has(fisico)) fisico = fisico.replace(ext, `_${a.id}${ext}`);
+      if (a.arquivo !== fisico) {
+        try { await invoke("renomear_pdf", { antigo: a.arquivo, novo: fisico }); } catch { continue; }
+        usados.delete(a.arquivo); usados.add(fisico);
+        await d.execute("UPDATE marcacoes SET arquivo = $1 WHERE arquivo = $2", [fisico, a.arquivo]);
+      }
+    }
+    await d.execute("UPDATE arquivos SET arquivo = $1, nome_original = $2 WHERE id = $3", [fisico, exibicao, a.id]);
+    renomeados++;
+  }
+  return renomeados;
+}

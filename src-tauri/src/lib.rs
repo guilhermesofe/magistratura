@@ -734,6 +734,7 @@ pub fn run() {
             arquivos::ler_pdf,
             arquivos::ano_do_pdf,
             arquivos::caminho_pdf,
+            arquivos::renomear_pdf,
             arquivos::excluir_pdf,
             arquivos::preparar_backup,
             arquivos::ler_pacote,

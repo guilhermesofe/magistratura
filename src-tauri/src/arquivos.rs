@@ -96,6 +96,17 @@ pub fn caminho_pdf(app: AppHandle, nome: String) -> Result<String, String> {
     Ok(caminho.to_string_lossy().into_owned())
 }
 
+/// Renomeia um arquivo da biblioteca (os dois nomes passam pela mesma checagem de segurança).
+#[tauri::command]
+pub async fn renomear_pdf(app: AppHandle, antigo: String, novo: String) -> Result<(), String> {
+    let dir = pasta_pdfs(&app)?;
+    let (de, para) = (dir.join(nome_seguro(&antigo)?), dir.join(nome_seguro(&novo)?));
+    if para.exists() {
+        return Err(format!("já existe um arquivo chamado {novo}"));
+    }
+    fs::rename(de, para).map_err(|e| e.to_string())
+}
+
 #[tauri::command]
 pub fn excluir_pdf(app: AppHandle, nome: String) -> Result<(), String> {
     let caminho = pasta_pdfs(&app)?.join(nome_seguro(&nome)?);
