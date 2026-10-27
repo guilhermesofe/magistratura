@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { open } from "@tauri-apps/plugin-dialog";
-import { BookOpen, Check, FolderInput, Presentation } from "lucide-react";
+import { BookOpen, Check, ChevronDown, FolderInput, Presentation } from "lucide-react";
+import MaterialDaAula from "./MaterialDaAula";
 import {
   importarLote, listarAulasDoCurso, listarCursos,
   type AulaDoCurso, type Materia, type RelatorioImportacao,
@@ -19,6 +20,7 @@ export default function Biblioteca({ materias, onErro, onSalvo }: {
   const [aulas, setAulas] = useState<AulaDoCurso[]>([]);
   const [relatorio, setRelatorio] = useState<RelatorioImportacao | null>(null);
   const [importando, setImportando] = useState(false);
+  const [aberta, setAberta] = useState<number | null>(null);
 
   // Começa pela primeira matéria que tem cursos cadastrados
   useEffect(() => {
@@ -120,11 +122,20 @@ export default function Biblioteca({ materias, onErro, onSalvo }: {
           </div>
           <ul className="overflow-hidden rounded-md border border-line bg-surface">
             {aulas.map((a) => (
-              <li key={a.id} className="flex items-center gap-4 border-line px-4 py-3 [&:not(:first-child)]:border-t">
-                <span className="num w-8 font-display text-[18px] text-ink-3">{String(a.aula).padStart(2, "0")}</span>
-                <span className="min-w-0 flex-1 truncate text-[13.5px]">{a.titulo.replace(/^Aula \d+ · /, "")}</span>
-                <Selo ok={a.apostilas > 0} Icone={BookOpen} rotulo="Apostila" />
-                <Selo ok={a.slides > 0} Icone={Presentation} rotulo="Slide" />
+              <li key={a.id} className="border-line [&:not(:first-child)]:border-t">
+                <button onClick={() => setAberta((x) => (x === a.id ? null : a.id))} title="Abrir o material desta aula"
+                  className={`flex w-full items-center gap-4 px-4 py-3 text-left hover:bg-sunken/60 ${aberta === a.id ? "bg-sunken/60" : ""}`}>
+                  <span className="num w-8 font-display text-[18px] text-ink-3">{String(a.aula).padStart(2, "0")}</span>
+                  <span className="min-w-0 flex-1 truncate text-[13.5px]">{a.titulo.replace(/^Aula \d+ · /, "")}</span>
+                  <Selo ok={a.apostilas > 0} Icone={BookOpen} rotulo="Apostila" />
+                  <Selo ok={a.slides > 0} Icone={Presentation} rotulo="Slide" />
+                  <ChevronDown size={15} className={`shrink-0 text-ink-3 transition-transform ${aberta === a.id ? "rotate-180" : ""}`} />
+                </button>
+                {aberta === a.id && (
+                  <div className="border-t border-line px-4 pb-4">
+                    <MaterialDaAula itemId={a.id} titulo={a.titulo} onErro={onErro} />
+                  </div>
+                )}
               </li>
             ))}
           </ul>
