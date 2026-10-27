@@ -34,6 +34,13 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
   const salvando = useRef(false);
   const [pendentes, setPendentes] = useState(0);
 
+  // Enquanto a sessão está aberta, só ela rola (evita duas barras de rolagem)
+  useEffect(() => {
+    const antes = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = "hidden";
+    return () => { document.documentElement.style.overflow = antes; };
+  }, []);
+
   // Gatilho sonoro: no estudo teórico, abre a trilha no navegador logado (YouTube Premium)
   useEffect(() => {
     if (item.fonte === "pdf" && item.gatilho_sonoro) abrirTrilha();

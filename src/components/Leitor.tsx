@@ -125,6 +125,11 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
   }, [arquivo.arquivo, carregar]);
 
   useEffect(() => {
+    const antes = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = "hidden";
+    return () => { document.documentElement.style.overflow = antes; };
+  }, []);
+  useEffect(() => {
     function tecla(ev: KeyboardEvent) {
       if (ev.key === "Escape") onFechar();
       if ((ev.ctrlKey || ev.metaKey) && (ev.key === "=" || ev.key === "+")) { ev.preventDefault(); setNivel((n) => Math.min(ZOOM.length - 1, n + 1)); }

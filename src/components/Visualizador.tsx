@@ -28,6 +28,11 @@ function Moldura({ arquivo, titulo, carregar, onAbrirFora, onFechar, formato }: 
   const { rotulo, Icone } = MATERIAL[arquivo.tipo];
 
   useEffect(() => {
+    const antes = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = "hidden";
+    return () => { document.documentElement.style.overflow = antes; };
+  }, []);
+  useEffect(() => {
     let vivo = true;
     carregar().then((b) => vivo && setBytes(b)).catch((e) => vivo && setErro(String(e)));
     return () => { vivo = false; };
