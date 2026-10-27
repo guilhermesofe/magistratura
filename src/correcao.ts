@@ -61,7 +61,17 @@ function refsDoTexto(t: string) {
   return out;
 }
 
-const MULETAS = /\b(né|tipo assim|aí|daí|tá|então tipo|sei lá|meio que)\b/gi;
+const MULETAS = /(?<![\p{L}])(né|tipo assim|tipo,|aí|daí|tá|então tipo|sei lá|meio que|veja bem|basicamente|enfim|digamos assim|digamos|vamos dizer assim|ok|beleza|e+h+|é{2,}|a+h+n*|ah+|hum+|hã+|ãh+|uhm+|ééé+)(?![\p{L}])/giu;
+
+/** Muletas e hesitações da fala, com a contagem de cada uma (para o histórico de evolução). */
+export function contarMuletas(texto: string): { total: number; por: Record<string, number> } {
+  const por: Record<string, number> = {};
+  for (const m of texto.matchAll(MULETAS)) {
+    const k = m[0].toLowerCase().replace(/(.)\1+/g, "$1$1");
+    por[k] = (por[k] ?? 0) + 1;
+  }
+  return { total: Object.values(por).reduce((a, b) => a + b, 0), por };
+}
 const INFORMAL = /\b(pra|pro|vc|tb|tbm|blz|beleza|cara)\b/gi;
 const CONECTIVOS = /\b(portanto|assim|logo|contudo|todavia|entretanto|ademais|além disso|por outro lado|nesse sentido|dessa forma|em primeiro lugar|por fim|em conclusão|conclui-se|com efeito|isso porque|de acordo com|segundo|nos termos)\b/gi;
 
@@ -92,7 +102,8 @@ export function avaliar(e: Espelho, resposta: string, segundos = 0): Avaliacao {
   const fracRefs = esperadas.length ? refsCitadas.length / esperadas.length : citadas.size ? 1 : 0;
   const conectivos = (resposta.match(CONECTIVOS) ?? []).length;
   const paragrafos = resposta.split(/\n\s*\n|\n/).filter((p) => p.trim().length > 40).length;
-  const muletas = (resposta.match(MULETAS) ?? []).length;
+  const contagem = contarMuletas(resposta);
+  const muletas = contagem.total;
   const informais = (resposta.match(INFORMAL) ?? []).length;
   const frases = resposta.split(/[.!?]+/).filter((f) => f.trim());
   const fraseLonga = frases.filter((f) => (f.match(/\S+/g) ?? []).length > 55).length;
@@ -137,7 +148,7 @@ export function avaliar(e: Espelho, resposta: string, segundos = 0): Avaliacao {
     if (minutos < 2.5) { raciocinio *= 0.75; dicas.push(`Você falou ${minutos.toFixed(1).replace(".", ",")} min. Para uma pergunta da arguição, o ideal é de 3 a 5 minutos: conceito, fundamento legal, requisitos, jurisprudência e conclusão.`); }
     if (minutos > 6) { linguagem -= 0.3; dicas.push(`Você falou ${minutos.toFixed(1).replace(".", ",")} min. Cada examinador tem até 15 minutos para todas as perguntas: seja mais objetivo (3 a 5 min por pergunta).`); }
   }
-  if (muletas) dicas.push(`Muletas de fala (${muletas}×: "né", "aí", "tipo"…). Diante da banca, prefira pausas curtas.`);
+  if (muletas) dicas.push(`Vícios de linguagem: ${muletas} nesta resposta (${Object.entries(contagem.por).sort((a, b) => b[1] - a[1]).map(([k, n]) => `"${k}" ${n}×`).join(", ")}). Diante da banca, troque a hesitação por uma pausa curta e silenciosa.`);
   if (conectivos < 2) dicas.push("Encadeie a fala: \"em primeiro lugar…\", \"nesse sentido…\", \"por fim…\". A banca avalia a articulação do raciocínio.");
   // A forma só vale se houver conteúdo: banca não premia fala bonita e vazia.
   const fatorConteudo = Math.min(1, 0.25 + cobertura) * (palavras < 120 ? 0.6 : 1);

@@ -29,3 +29,16 @@ describe("correção automática", () => {
     expect(ruim.ausentes.length).toBeGreaterThan(0);
   });
 });
+
+describe("vícios de linguagem", async () => {
+  const { contarMuletas } = await import("./correcao");
+  it("conta muletas e hesitações", () => {
+    const r = contarMuletas("Então, né, tipo, a prescrição, ééé, ocorre, né, em cinco anos. Ahn, basicamente isso.");
+    expect(r.total).toBe(6);
+    expect(r.por["né"]).toBe(2);
+  });
+  it("não confunde palavras normais", () => {
+    expect(contarMuletas("O tipo penal exige dolo; a hipótese é de tentativa.").total).toBe(0);
+    expect(contarMuletas("Ainda assim, há prazo.").total).toBe(0);
+  });
+});

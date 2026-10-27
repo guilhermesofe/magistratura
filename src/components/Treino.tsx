@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, BookOpen, CheckCircle2, CircleDashed, Gavel, Loader2, Mic, PenLine, Square, Timer, XCircle } from "lucide-react";
 import { historicoTreino, salvarAudio, salvarRespostaTreino, treinoDoDia, type QuestaoTreino, type RespostaTreino } from "../db";
-import { avaliar, type Avaliacao, type Espelho, type Ponto } from "../correcao";
+import { avaliar, contarMuletas, type Avaliacao, type Espelho, type Ponto } from "../correcao";
 import { transcrever } from "../transcricao";
 import { dataLocal } from "../sm2";
 import { linhasFisicas } from "../folha";
@@ -324,15 +324,35 @@ function Parecer({ av, q }: { av: Avaliacao; q: QuestaoTreino }) {
 }
 
 function Historico({ lista }: { lista: RespostaTreino[] }) {
+  // Evolução dos vícios de linguagem na oral: média por resposta nesta semana x na anterior
+  const dias = (d: string) => Math.floor((Date.now() - new Date(d + "T12:00:00").getTime()) / 86_400_000);
+  const orais = lista.filter((h) => h.modo === "oral" && h.texto);
+  const mediaMuletas = (de: number, ate: number) => {
+    const xs = orais.filter((h) => dias(h.data) >= de && dias(h.data) < ate).map((h) => contarMuletas(h.texto!).total);
+    return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
+  };
+  const esta = mediaMuletas(0, 7), anterior = mediaMuletas(7, 14);
   return (
     <section>
       <div className="eyebrow mb-2">Histórico</div>
+      {esta !== null && (
+        <p className="mb-2 rounded-md border border-line bg-surface px-3 py-2 text-[13px]">
+          Vícios de linguagem na oral, nesta semana: <b>{virgula(esta, 1)}</b> por resposta
+          {anterior !== null && (
+            <span className={esta <= anterior ? "text-q4" : "text-q1"}>
+              {" "}({esta <= anterior ? `${virgula(anterior - esta, 1)} a menos` : `${virgula(esta - anterior, 1)} a mais`} que na semana passada)
+            </span>
+          )}.
+          <span className="ml-1 text-ink-3">A transcrição pode omitir parte das hesitações (“ééé”); conte também ouvindo o áudio.</span>
+        </p>
+      )}
       <ul className="overflow-hidden rounded-md border border-line bg-surface text-[13px]">
         {lista.map((h) => (
           <li key={h.id} className="flex items-center gap-3 px-4 py-2 [&:not(:first-child)]:border-t [&:not(:first-child)]:border-line">
             <span className="num w-20 text-ink-3">{h.data.split("-").reverse().join("/")}</span>
             <span className="w-16 text-ink-3">{h.modo === "oral" ? "Oral" : "Escrita"}</span>
             <span className="min-w-0 flex-1 truncate">{h.materia} · {h.enunciado}</span>
+            {h.modo === "oral" && h.texto && <span className="num text-[12px] text-ink-3">{contarMuletas(h.texto).total} vícios</span>}
             <span className="num font-medium">{h.nota !== null ? `${virgula(h.nota, 1)} / ${h.modo === "oral" ? "10" : "2,5"}` : "–"}</span>
           </li>
         ))}
