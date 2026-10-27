@@ -58,7 +58,7 @@ export default function MetaDoDia({ painel, materias, onIniciar, onMeta, onAtual
         <div className="flex flex-col gap-9">
           <AgendaDia fila={fila} onIniciar={onIniciar} onAtualizar={onAtualizar} onMeta={(ids) => { setMetaIds(ids); onMeta?.(ids); }} />
           <Fila titulo="Todas as aulas novas ainda não assistidas" legenda="Reserva das manhãs: a programação puxa daqui, na ordem. Pode adiantar qualquer uma; concluir registra a Data Zero." itens={ineditas} onIniciar={onIniciar} />
-          <Fila titulo="Revisões vencidas (SM-2)" legenda="As que o algoritmo marcou para hoje ou que ficaram atrasadas; elas já entram na programação da noite." itens={revisoes} onIniciar={onIniciar} />
+          <Fila titulo="Revisões vencidas (FSRS)" legenda="As que o algoritmo marcou para hoje ou que ficaram atrasadas; elas já entram na programação da noite." itens={revisoes} onIniciar={onIniciar} />
         </div>
 
         <aside className="flex flex-col gap-9">

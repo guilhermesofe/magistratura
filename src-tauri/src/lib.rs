@@ -722,6 +722,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/119_notas_pdf.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 120,
+            description: "FSRS",
+            sql: include_str!("../migrations/120_fsrs.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

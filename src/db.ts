@@ -1,5 +1,6 @@
 import Database from "@tauri-apps/plugin-sql";
 import { invoke } from "@tauri-apps/api/core";
+import { proximaFsrs } from "./fsrs";
 import { join } from "@tauri-apps/api/path";
 import { calcularSm2, dataLocal, type Fonte } from "./sm2";
 import { nomeDoCaminho, numeroPeloNome, separarVersoes, tipoPeloNome, type TipoArquivo } from "./nomes";
@@ -24,6 +25,9 @@ export interface ItemFila {
   link_g7: string | null;
   incidencia: "alta" | "media" | "baixa" | null;
   n_revisoes: number;
+  fsrs_s?: number | null;
+  fsrs_d?: number | null;
+  ultima_revisao?: string | null;
   incidencia_qtd: number | null;
   fonte: Fonte;
   titulo: string;
@@ -118,7 +122,7 @@ export async function salvarMateria(m: Pick<Materia, "nome" | "gatilho_sonoro" |
 
 const SELECT_ITENS = `
   SELECT i.*, m.nome AS materia, m.gatilho_sonoro, m.gatilho_olfativo, m.link_qconcursos, m.link_dizer,
-         s.ef, s.repeticoes, s.intervalo, s.proxima_revisao, s.status,
+         s.ef, s.repeticoes, s.intervalo, s.proxima_revisao, s.status, s.fsrs_s, s.fsrs_d, s.ultima_revisao,
          (SELECT COUNT(*) FROM arquivos a WHERE a.item_id = i.id) AS n_arquivos,
          (SELECT COUNT(*) FROM revisoes_log r WHERE r.item_id = i.id) AS n_revisoes
   FROM itens i
@@ -190,12 +194,17 @@ export async function concluirInedita(itemId: number) {
 }
 
 export async function registrarRevisao(item: ItemFila, qualidade: number) {
-  const novo = calcularSm2(item, qualidade, item.fonte);
+  // O FSRS decide o intervalo; o SM-2 continua só para o fator de facilidade (prioridade das mais erradas)
+  const sm2 = calcularSm2(item, qualidade, item.fonte);
+  const desde = item.ultima_revisao ?? item.data_zero;
+  const dias = desde ? Math.round((new Date(dataLocal() + "T12:00:00").getTime() - new Date(desde + "T12:00:00").getTime()) / 86_400_000) : item.intervalo;
+  const f = proximaFsrs({ s: item.fsrs_s ?? null, d: item.fsrs_d ?? null, ultima: item.ultima_revisao ?? null, intervalo: item.intervalo, ef: item.ef, nRevisoes: item.n_revisoes ?? 0 }, qualidade, item.fonte, dias);
+  const novo = { ...sm2, intervalo: f.intervalo };
   const d = await db();
   await d.execute(
-    `UPDATE sm2_estado SET ef = $1, repeticoes = $2, intervalo = $3, proxima_revisao = $4
-     WHERE item_id = $5`,
-    [novo.ef, novo.repeticoes, novo.intervalo, dataLocal(novo.intervalo), item.id],
+    `UPDATE sm2_estado SET ef = $1, repeticoes = $2, intervalo = $3, proxima_revisao = $4, fsrs_s = $5, fsrs_d = $6, ultima_revisao = $7
+     WHERE item_id = $8`,
+    [novo.ef, novo.repeticoes, novo.intervalo, dataLocal(novo.intervalo), f.s, f.d, dataLocal(), item.id],
   );
   await d.execute(
     "INSERT INTO revisoes_log (item_id, qualidade, ef_resultante, intervalo_resultante) VALUES ($1, $2, $3, $4)",
