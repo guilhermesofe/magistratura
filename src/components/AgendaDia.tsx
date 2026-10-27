@@ -1,15 +1,24 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { BookOpen, CalendarClock, Coffee, ListChecks, RotateCcw, Settings2 } from "lucide-react";
 import type { ItemFila } from "../db";
-import { filaRevisaoGeral, lerPreferencia, salvarPreferencia } from "../db";
-import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, montarAgenda, ordenarIneditas, previsao, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
+import { filaDoDia, filaRevisaoGeral, lerPreferencia, salvarPreferencia } from "../db";
+import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, montarAgenda, ordenarIneditas, ordenarRevisaoGeral, previsao, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
 
 const CHAVE = "agenda.config";
 const ICONE = { aula: BookOpen, questoes: ListChecks, revisao: RotateCcw, pausa: Coffee, livre: Coffee } as const;
 const COR = { aula: "border-brass", questoes: "border-q4", revisao: "border-ink-3", pausa: "border-line", livre: "border-line" } as const;
 
 /** Programação do dia: horários, aula nova, questões e revisões, com previsão de término. */
-export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIniciar: (i: ItemFila) => void }) {
+export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta }: { fila: ItemFila[]; onIniciar: (i: ItemFila) => void; onMeta?: (ids: number[]) => void }) {
+  const [amanha, setAmanha] = useState(false);
+  const [filaAmanha, setFilaAmanha] = useState<ItemFila[]>([]);
+  const dataAmanha = useMemo(() => { const d = new Date(); d.setDate(d.getDate() + 1); return d; }, []);
+  useEffect(() => {
+    if (!amanha) return;
+    const iso = `${dataAmanha.getFullYear()}-${String(dataAmanha.getMonth() + 1).padStart(2, "0")}-${String(dataAmanha.getDate()).padStart(2, "0")}`;
+    filaDoDia(iso).then(setFilaAmanha).catch(() => setFilaAmanha([]));
+  }, [amanha, dataAmanha, filaHoje]);
+  const fila = amanha ? filaAmanha : filaHoje;
   const [cfg, setCfg] = useState<ConfigAgenda>(AGENDA_PADRAO);
   const [editando, setEditando] = useState(false);
   const [geral, setGeral] = useState<ItemFila[]>([]);
@@ -21,17 +30,35 @@ export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIni
 
   const foco = emFocoEnam(cfg, new Date());
   const ineditas = useMemo(() => ordenarIneditas(fila.filter((i) => i.status === "inedita") as (ItemFila & { status: "inedita" })[], foco), [fila, foco]);
-  // No foco ENAM, a revisão geral começa pelas matérias que caem no ENAM, das de maior peso para as de menor
-  const geralOrdenada = useMemo(() => foco ? [...geral].sort((a, b) => (PESO_ENAM[b.materia] ?? 0) - (PESO_ENAM[a.materia] ?? 0)) : geral, [geral, foco]);
+  // Revisão geral intercalando matérias afins; no foco ENAM, primeiro as matérias que caem no ENAM
+  const geralOrdenada = useMemo(() => foco
+    ? [...ordenarRevisaoGeral(geral.filter((g) => PESO_ENAM[g.materia])), ...ordenarRevisaoGeral(geral.filter((g) => !PESO_ENAM[g.materia]))]
+    : ordenarRevisaoGeral(geral), [geral, foco]);
   const faltam = diasParaEnam(cfg);
   const revisoes = fila.filter((i) => i.status === "revisao");
-  const hoje = new Date();
-  const { blocos, sobraRevisoes, fase } = montarAgenda(cfg, hoje, ineditas, revisoes, geralOrdenada);
+  const agoraData = new Date();
+  const hoje = amanha ? dataAmanha : agoraData;
+  // Amanhã, a revisão geral continua de onde a de hoje parar
+  const geralDoDia = useMemo(() => {
+    if (!amanha) return geralOrdenada;
+    const hojeMontado = montarAgenda(cfg, agoraData, ordenarIneditas(filaHoje.filter((i) => i.status === "inedita") as (ItemFila & { status: "inedita" })[], foco), filaHoje.filter((i) => i.status === "revisao"), geralOrdenada);
+    const feitosHoje = new Set(hojeMontado.blocos.map((b) => b.itemId));
+    return geralOrdenada.filter((g) => !feitosHoje.has(g.id));
+  }, [amanha, geralOrdenada, filaHoje, cfg, foco]);
+  const ineditasDoDia = useMemo(() => {
+    if (!amanha) return ineditas;
+    const hojeMontado = montarAgenda(cfg, agoraData, ineditas, [], []);
+    return ineditas.filter((i) => !hojeMontado.aulasHoje.some((a) => a.id === i.id));
+  }, [amanha, ineditas, cfg]);
+  const { blocos, sobraRevisoes, fase } = montarAgenda(cfg, hoje, ineditasDoDia, revisoes, geralDoDia);
+  const metaIds = blocos.filter((b) => b.itemId).map((b) => b.itemId!).join(",");
+  const avisar = useRef(onMeta);
+  avisar.current = onMeta;
+  useEffect(() => { if (!amanha) avisar.current?.(metaIds ? metaIds.split(",").map(Number) : []); }, [metaIds, amanha]);
   const restanteGeral = cfg.revisarAntes ? geral.length : 0;
-  const rg = diasRevisaoGeral(cfg, restanteGeral, hoje);
-  const inicioAulas = rg.termino ? new Date(rg.termino.getFullYear(), rg.termino.getMonth(), rg.termino.getDate() + 1) : hoje;
-  const { porSemana, termino } = previsao(cfg, ineditas.length, inicioAulas);
-  const agoraMin = hoje.getHours() * 60 + hoje.getMinutes();
+  const rg = diasRevisaoGeral(cfg, restanteGeral, agoraData);
+  const { porSemana, termino } = previsao(cfg, ineditas.length, agoraData);
+  const agoraMin = amanha ? -1 : agoraData.getHours() * 60 + agoraData.getMinutes();
   const porId = new Map([...geral, ...fila].map((i) => [i.id, i]));
 
   async function salvar(novo: ConfigAgenda) {
@@ -43,8 +70,12 @@ export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIni
     <section>
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
         <div className="flex items-baseline gap-3">
-          <h2 className="font-display text-[22px] font-normal tracking-tight">Programação de hoje</h2>
+          <h2 className="font-display text-[22px] font-normal tracking-tight">Programação {amanha ? "de amanhã" : "de hoje"}</h2>
           <span className="text-[12.5px] text-ink-3">{hoje.toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" })}</span>
+          <span className="ml-1 flex overflow-hidden rounded-md border border-line text-[12px]">
+            <button onClick={() => setAmanha(false)} className={`px-2.5 py-0.5 ${!amanha ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>Hoje</button>
+            <button onClick={() => setAmanha(true)} className={`px-2.5 py-0.5 ${amanha ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>Amanhã</button>
+          </span>
         </div>
         <button onClick={() => setEditando((e) => !e)} className="flex items-center gap-1.5 text-[12.5px] text-ink-3 hover:text-ink">
           <Settings2 size={13} /> Ajustar horários
@@ -58,20 +89,20 @@ export default function AgendaDia({ fila, onIniciar }: { fila: ItemFila[]; onIni
       )}
       {fase === "revisao" && (
         <p className="mb-3 rounded-md border-l-2 border-brass bg-sunken/60 px-3 py-2 text-[13px] text-ink-2">
-          <b>Fase de revisão geral.</b> Antes das aulas novas, você revisa as {restanteGeral} aulas já vistas que ainda não passaram por revisão no app
-          {rg.termino ? <> (cerca de {rg.dias} dias, até {rg.termino.toLocaleDateString("pt-BR")})</> : null}. Cada revisão usa um método diferente e sempre termina com questões.
+          <b>Revisão geral em andamento.</b> De manhã, aula nova; à noite, depois das questões, entram as {restanteGeral} aulas já vistas que ainda não passaram por revisão no app
+          {rg.termino ? <> (cerca de {rg.dias} dias, até {rg.termino.toLocaleDateString("pt-BR")})</> : null}, intercalando matérias afins (Penal com Processo Penal, Constitucional com Administrativo…). Cada revisão usa um método diferente e sempre termina com questões.
         </p>
       )}
       {editando && <EditorHorarios cfg={cfg} onSalvar={(c) => { salvar(c); setEditando(false); }} />}
 
       <ol className="overflow-hidden rounded-md border border-line bg-surface">
-        {blocos.map((b, i) => <LinhaBloco key={i} b={b} agora={agoraMin} item={b.itemId ? porId.get(b.itemId) : undefined} onIniciar={onIniciar} />)}
+        {blocos.map((b, i) => <LinhaBloco key={i} b={b} agora={agoraMin} item={!amanha && b.itemId ? porId.get(b.itemId) : undefined} onIniciar={onIniciar} />)}
         {!blocos.length && <li className="px-4 py-6 text-center text-[13px] text-ink-3">Sem períodos de estudo configurados para hoje.</li>}
       </ol>
 
       <p className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] text-ink-3">
         <span className="flex items-center gap-1"><CalendarClock size={12} /> {porSemana} aulas novas por semana</span>
-        {termino && <span>{ineditas.length} aulas novas pendentes · {fase === "revisao" ? `começam em ${inicioAulas.toLocaleDateString("pt-BR")} e ` : ""}terminam por volta de {termino.toLocaleDateString("pt-BR")}</span>}
+        {termino && <span>{ineditas.length} aulas novas pendentes · terminam por volta de {termino.toLocaleDateString("pt-BR")}</span>}
         {sobraRevisoes > 0 && <span className="text-q1">{sobraRevisoes} revisões não couberam hoje: passam para amanhã, no topo da fila</span>}
       </p>
     </section>
@@ -82,7 +113,7 @@ const paraMin = (h: string) => Number(h.slice(0, 2)) * 60 + Number(h.slice(3, 5)
 
 function LinhaBloco({ b, agora, item, onIniciar }: { b: Bloco; agora: number; item?: ItemFila; onIniciar: (i: ItemFila) => void }) {
   const Icone = ICONE[b.tipo];
-  const passado = paraMin(b.fim) <= agora;
+  const passado = agora >= 0 && paraMin(b.fim) <= agora;
   const atual = paraMin(b.inicio) <= agora && agora < paraMin(b.fim);
   return (
     <li className={`flex items-center gap-4 border-l-2 px-4 py-3 [&:not(:first-child)]:border-t [&:not(:first-child)]:border-t-line ${COR[b.tipo]} ${passado ? "opacity-45" : ""} ${atual ? "bg-brass/10" : ""}`}>

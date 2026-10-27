@@ -3,7 +3,7 @@ import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Librar
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import {
-  cargaProximosDias, concluidosHoje, contarAgendadas, fazerBackup, filaDoDia, importarPacotesDoDownloads, listarMaterias, padronizarNomesDosArquivos,
+  cargaProximosDias, concluidosHoje, contarAgendadas, fazerBackup, filaDoDia, importarPacotesDoDownloads, lerPreferencia, listarMaterias, padronizarNomesDosArquivos, salvarPreferencia,
   type ItemFila, type Materia,
 } from "./db";
 import MetaDoDia from "./components/MetaDoDia";
@@ -46,6 +46,7 @@ export default function App() {
   const [aviso, setAviso] = useState<string | null>(null);
   // Fluxo da sessão: modal olfativo obrigatório → estudo
   const [item, setItem] = useState<ItemFila | null>(null);
+  const [metaHoje, setMetaHoje] = useState<number | null>(null);
   const [ambientePronto, setAmbientePronto] = useState(false);
 
   const recarregar = useCallback(async () => {
@@ -61,6 +62,19 @@ export default function App() {
     }
   }, []);
 
+  // Backup automático: uma vez por semana, ao abrir o app (pasta Documentos)
+  async function backupSemanal() {
+    try {
+      const ultimo = await lerPreferencia("backup.ultimo");
+      if (ultimo && Date.now() - Number(ultimo) < 7 * 86_400_000) return;
+      const pasta = await fazerBackup();
+      await salvarPreferencia("backup.ultimo", String(Date.now()));
+      setAviso(`Backup semanal automático salvo em ${pasta}`);
+    } catch (e) {
+      setErro(`Backup semanal automático não foi feito: ${e}`);
+    }
+  }
+
   useEffect(() => {
     recarregar();
     // Pacotes baixados (biblioteca, questões, curiosidades) entram sozinhos ao abrir o app
@@ -68,7 +82,7 @@ export default function App() {
       .then((msg) => { if (msg) { setAviso(msg); recarregar(); } })
       .catch((e) => setErro(`Importação automática: ${e}`))
       // Depois de importar, cada arquivo ganha o nome "Matéria - Curso - Aula NN - Título - Tipo"
-      .finally(() => padronizarNomesDosArquivos().catch(() => {}));
+      .finally(() => padronizarNomesDosArquivos().catch(() => {}).then(backupSemanal));
   }, [recarregar]);
 
   useEffect(() => {
@@ -87,6 +101,7 @@ export default function App() {
   async function backup() {
     try {
       setAviso(`Backup salvo em ${await fazerBackup()}`);
+      await salvarPreferencia("backup.ultimo", String(Date.now()));
     } catch (e) {
       setErro(`Não foi possível gravar o backup: ${e}`);
     }
@@ -115,9 +130,9 @@ export default function App() {
             >
               <Icone size={16} strokeWidth={1.75} className={aba === id ? "text-brass" : ""} />
               {rotulo}
-              {id === "hoje" && painel.fila.length > 0 && (
+              {id === "hoje" && (metaHoje ?? 0) > 0 && (
                 <span className="num ml-auto rounded-full bg-brand px-1.5 text-[11px] font-semibold text-brand-ink">
-                  {painel.fila.length}
+                  {metaHoje}
                 </span>
               )}
             </button>
@@ -190,8 +205,8 @@ export default function App() {
             </div>
           )}
           <div key={aba} className="surgir">
-            {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} />}
-            {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} />}
+            {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} />}
+            {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} onIniciar={setItem} />}
             {aba === "cadastro" && <Cadastro materias={materias} onSalvo={salvo} onErro={setErro} />}
             {aba === "treino" && <Treino onErro={setErro} />}
             {aba === "edital" && <Edital onErro={setErro} />}

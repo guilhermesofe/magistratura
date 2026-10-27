@@ -85,25 +85,48 @@ export function periodosDoDia(cfg: ConfigAgenda, dia: Date): Periodo[] {
   return d === 0 || d === 6 ? cfg.fimDeSemana : cfg.util;
 }
 
+/** Matérias vizinhas: revisá-las em sequência ajuda a comparar institutos parecidos (intercalação). */
+const VIZINHAS: string[] = [
+  "Direito Penal", "Direito Processual Penal", "Direito Penal Militar", "Direito Processual Penal Militar",
+  "Direito Constitucional", "Direito Administrativo", "Direito Tributário", "Direito Financeiro", "Direito Econômico", "Direito Urbanístico", "Direito Ambiental",
+  "Direito Civil", "Direito Processual Civil", "Direito do Consumidor", "Direito Empresarial", "Direito da Criança e do Adolescente", "Direito Previdenciário",
+  "Direitos Humanos", "Direito Internacional", "Formação Humanística",
+];
+
 /**
- * Monta os blocos do dia. Períodos que comportam uma aula inteira recebem aula nova
- * (mente descansada); os demais, questões da aula do dia e revisões do SM-2.
+ * Ordem da revisão geral: intercala matérias, mas em sequência de matérias afins
+ * (Penal → Processo Penal → …; Constitucional → Administrativo → Tributário…), uma aula de cada por vez.
+ */
+export function ordenarRevisaoGeral<T extends ItemAgenda>(itens: T[]): T[] {
+  const filas = new Map<string, T[]>();
+  for (const i of [...itens].sort((a, b) => (a.curso ?? "").localeCompare(b.curso ?? "") || (a.aula ?? 0) - (b.aula ?? 0)))
+    filas.set(i.materia, [...(filas.get(i.materia) ?? []), i]);
+  const pos = (m: string) => { const k = VIZINHAS.indexOf(m); return k < 0 ? 99 : k; };
+  const ordem = [...filas.keys()].sort((a, b) => pos(a) - pos(b) || a.localeCompare(b));
+  const out: T[] = [];
+  while (out.length < itens.length) for (const m of ordem) { const f = filas.get(m)!; if (f.length) out.push(f.shift()!); }
+  return out;
+}
+
+/**
+ * Monta os blocos do dia. Períodos de manhã (que comportam uma aula inteira) recebem aula nova,
+ * com a mente descansada; à noite: bateria ENAM ou treino, questões da aula do dia,
+ * revisões do SM-2 e, no tempo que sobrar, a revisão geral das aulas vistas antes do app.
  */
 export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[], revisoes: ItemAgenda[], revisaoGeral: ItemAgenda[] = []) {
   const ids = new Set(revisoes.map((r) => r.id));
-  const geral = revisaoGeral.filter((r) => !ids.has(r.id));
-  if (cfg.revisarAntes && (geral.length || revisaoGeral.some((r) => ids.has(r.id)))) return montarFaseRevisao(cfg, dia, revisoes, geral);
+  const geral = cfg.revisarAntes ? revisaoGeral.filter((r) => !ids.has(r.id)) : [];
   const blocos: Bloco[] = [];
   const novas = [...ineditas];
-  const pendentes = [...revisoes];
+  const fila: { item: ItemAgenda; minutos: number; tipo: string }[] = [
+    ...revisoes.map((item) => ({ item, minutos: cfg.minutosRevisao, tipo: "revisão do SM-2" })),
+    ...geral.map((item) => ({ item, minutos: cfg.minutosRevisaoGeral, tipo: "revisão geral" })),
+  ];
   const aulasHoje: ItemAgenda[] = [];
   let treinoFeito = false;
   for (const p of periodosDoDia(cfg, dia)) {
     let t = min(p.inicio);
     const fim = min(p.fim);
-    if (!p.aulaNova && !treinoFeito && minutosFixos(cfg, dia) > 0 && fim - t >= minutosFixos(cfg, dia)) {
-      blocos.push(...blocosFixos(t, cfg, dia)); t += minutosFixos(cfg, dia); treinoFeito = true;
-    }
     if (p.aulaNova && emFocoEnam(cfg, dia) && dia.getDay() === 6 && min(p.inicio) >= 12 * 60) {
       blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Simulado ENAM semanal (40 questões, proporção da prova)", detalhe: "Aba Questões comentadas › Simulado ENAM · depois, corrigir e anotar os erros" });
       continue;
@@ -116,39 +139,14 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
       if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Fixação: resumo de 5 linhas e técnica de memorização da aula" });
       continue;
     }
+    if (!p.aulaNova && !treinoFeito && minutosFixos(cfg, dia) > 0 && fim - t >= minutosFixos(cfg, dia)) {
+      blocos.push(...blocosFixos(t, cfg, dia)); t += minutosFixos(cfg, dia); treinoFeito = true;
+    }
     if (aulasHoje.length && fim - t >= cfg.minutosQuestoes) {
       blocos.push({ inicio: hora(t), fim: hora(t + cfg.minutosQuestoes), tipo: "questoes", titulo: "Questões FGV das aulas de hoje", detalhe: aulasHoje.map((a) => a.titulo.split(" · ")[0] + " " + a.materia.replace("Direito ", "")).join(", ") });
       t += cfg.minutosQuestoes;
     }
-    while (pendentes.length && fim - t >= cfg.minutosRevisao) {
-      const r = pendentes.shift()!;
-      blocos.push({ inicio: hora(t), fim: hora(t + cfg.minutosRevisao), tipo: "revisao", titulo: r.titulo, detalhe: `${r.materia}${r.curso ? ` · ${r.curso}` : ""} · revisão + questões`, itemId: r.id });
-      t += cfg.minutosRevisao;
-    }
-    if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "livre", titulo: pendentes.length || novas.length ? "Questões extras e curiosidades" : "Livre: questões, Vade Mecum ou descanso" });
-  }
-  return { blocos, sobraRevisoes: pendentes.length, aulasHoje, fase: "aulas" as const, faltaGeral: 0 };
-}
-
-/** Fase de revisão geral: todos os períodos vão para revisões; primeiro as que vencem hoje, depois as gerais. */
-function montarFaseRevisao(cfg: ConfigAgenda, dia: Date, revisoes: ItemAgenda[], geral: ItemAgenda[]) {
-  const blocos: Bloco[] = [];
-  const fila: { item: ItemAgenda; minutos: number; tipo: string }[] = [
-    ...revisoes.map((item) => ({ item, minutos: cfg.minutosRevisao, tipo: "revisão do SM-2" })),
-    ...geral.map((item) => ({ item, minutos: cfg.minutosRevisaoGeral, tipo: "revisão geral" })),
-  ];
-  let treinoFeito = false;
-  for (const p of periodosDoDia(cfg, dia)) {
-    let t = min(p.inicio);
-    const fim = min(p.fim);
     let desde = 0;
-    if (p.aulaNova && emFocoEnam(cfg, dia) && dia.getDay() === 6 && min(p.inicio) >= 12 * 60) {
-      blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Simulado ENAM semanal (40 questões, proporção da prova)", detalhe: "Aba Questões comentadas › Simulado ENAM · depois, corrigir e anotar os erros" });
-      continue;
-    }
-    if (!p.aulaNova && !treinoFeito && minutosFixos(cfg, dia) > 0 && fim - t >= minutosFixos(cfg, dia)) {
-      blocos.push(...blocosFixos(t, cfg, dia)); t += minutosFixos(cfg, dia); treinoFeito = true;
-    }
     while (fila.length && fim - t >= fila[0].minutos) {
       // Pausa de 10 min a cada ~90 min de revisão seguida (ajuda a manter o foco)
       if (desde >= 90 && fim - t >= fila[0].minutos + 10) {
@@ -159,10 +157,10 @@ function montarFaseRevisao(cfg: ConfigAgenda, dia: Date, revisoes: ItemAgenda[],
       blocos.push({ inicio: hora(t), fim: hora(t + minutos), tipo: "revisao", titulo: item.titulo, detalhe: `${item.materia}${item.curso ? ` · ${item.curso}` : ""} · ${tipo} + questões`, itemId: item.id });
       t += minutos; desde += minutos;
     }
-    if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "livre", titulo: "Questões extras da matéria revisada" });
+    if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "livre", titulo: fila.length || novas.length ? "Questões extras e curiosidades" : "Livre: questões, Vade Mecum ou descanso" });
   }
   const faltaGeral = fila.filter((f) => f.tipo === "revisão geral").length;
-  return { blocos, sobraRevisoes: fila.length - faltaGeral, aulasHoje: [] as ItemAgenda[], fase: "revisao" as const, faltaGeral };
+  return { blocos, sobraRevisoes: fila.length - faltaGeral, aulasHoje, fase: (geral.length ? "revisao" : "aulas") as "revisao" | "aulas", faltaGeral };
 }
 
 /** Bloco fixo da noite: no foco ENAM, bateria de questões; fora dele, treino escrito e oral. */
@@ -182,7 +180,8 @@ export function diasRevisaoGeral(cfg: ConfigAgenda, total: number, hoje = new Da
   const d = new Date(hoje);
   let falta = total, dias = 0;
   while (falta > 0 && dias < 365) {
-    const cabe = periodosDoDia(cfg, d).reduce((n, p, i, ps) => (p.aulaNova && emFocoEnam(cfg, d) && d.getDay() === 6 && min(p.inicio) >= 720) ? n : n + Math.floor((min(p.fim) - min(p.inicio) - (!p.aulaNova && ps.findIndex((x) => !x.aulaNova) === i ? minutosFixos(cfg, d) : 0)) / (cfg.minutosRevisaoGeral + 5)), 0);
+    // A revisão geral fica nos períodos sem aula nova (noite), depois do bloco fixo e das questões do dia
+    const cabe = periodosDoDia(cfg, d).reduce((n, p, i, ps) => p.aulaNova ? n : n + Math.max(0, Math.floor((min(p.fim) - min(p.inicio) - (ps.findIndex((x) => !x.aulaNova) === i ? minutosFixos(cfg, d) + cfg.minutosQuestoes : 0)) / (cfg.minutosRevisaoGeral + 5))), 0);
     falta -= cabe; dias++;
     if (falta > 0) d.setDate(d.getDate() + 1);
   }

@@ -325,7 +325,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
           onSalvar={async (texto) => { await onNota({ pagina: numero, x: rascunho.x, y: rascunho.y, texto }); setRascunho(null); }}
           onApagar={() => setRascunho(null)} />
       )}
-      {espalhar(ancoras).map((a, k) => <CaixaExtra key={k} ancora={a} />)}
+      {espalhar(ancoras, tamanho ? 74 / tamanho.h : 0.08).map((a, k) => <CaixaExtra key={k} ancora={a} />)}
       {ret && ferramenta.tipo === "marcar" && (
         <div className="pointer-events-none absolute mix-blend-multiply"
           style={{ left: `${ret.x * 100}%`, top: `${ret.y * 100}%`, width: `${ret.w * 100}%`, height: `${ret.h * 100}%`, background: CORES[ferramenta.cor].fundo }} />
@@ -365,10 +365,10 @@ function NotaNaPagina({ nota, novo = false, onSalvar, onApagar }: { nota: NotaPd
 }
 
 /** Caixas muito próximas na mesma página descem um pouco, para não ficarem uma sobre a outra. */
-function espalhar(ancoras: Ancora[]): Ancora[] {
+function espalhar(ancoras: Ancora[], passo: number): Ancora[] {
   let ultimo = -1;
   return [...ancoras].sort((a, b) => a.y - b.y).map((a) => {
-    const y = Math.max(a.y, ultimo + 0.075);
+    const y = Math.max(a.y, ultimo + passo);
     ultimo = y;
     return { ...a, y };
   });
@@ -379,11 +379,13 @@ function CaixaExtra({ ancora }: { ancora: Ancora }) {
   const [aberta, setAberta] = useState(false);
   const e = ESTILO_EXTRA[ancora.extra.tipo];
   return (
-    <div className="absolute left-full z-10 ml-3 hidden w-[270px] lg:block" style={{ top: `${ancora.y * 100}%` }} onPointerDown={(ev) => ev.stopPropagation()}>
-      <button onClick={() => setAberta((a) => !a)} className={`w-full rounded-md border-l-2 px-3 py-2 text-left text-[12.5px] shadow-sm ${e.cor}`}>
+    <div className={`absolute left-full ml-3 hidden w-[270px] lg:block ${aberta ? "z-30" : "z-10"}`} style={{ top: `${ancora.y * 100}%` }} onPointerDown={(ev) => ev.stopPropagation()}>
+      <button onClick={() => setAberta((a) => !a)} className={`block w-full overflow-hidden rounded-md bg-surface text-left text-[12.5px] ${aberta ? "shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]" : "shadow-sm"}`}>
+        <span className={`block border-l-2 px-3 py-2 ${e.cor}`}>
         <span className="flex items-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-wide text-ink-3"><e.Icone size={12} /> {e.rotulo}</span>
         <span className={`mt-0.5 block font-medium text-ink ${aberta ? "" : "line-clamp-2"}`}>{ancora.extra.titulo}</span>
         {aberta && <span className="mt-1.5 block whitespace-pre-wrap leading-relaxed text-ink-2">{ancora.extra.texto.slice(0, 1600)}</span>}
+        </span>
       </button>
     </div>
   );

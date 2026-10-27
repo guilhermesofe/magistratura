@@ -3,16 +3,16 @@ import { open } from "@tauri-apps/plugin-dialog";
 import { BookOpen, Check, ChevronDown, FolderInput, Presentation } from "lucide-react";
 import MaterialDaAula from "./MaterialDaAula";
 import {
-  importarLote, listarAulasDoCurso, listarCursos,
-  type AulaDoCurso, type Materia, type RelatorioImportacao,
+  importarLote, itemFilaPorId, listarAulasDoCurso, listarCursos,
+  type AulaDoCurso, type ItemFila, type Materia, type RelatorioImportacao,
 } from "../db";
 import { EXTENSOES } from "../nomes";
 
 const campo = "rounded-md border border-line bg-surface px-3 py-2 text-[13.5px] text-ink outline-none focus:border-brass";
 
 /** Importa os PDFs de um curso de uma vez e mostra o que cada aula já tem guardado. */
-export default function Biblioteca({ materias, onErro, onSalvo }: {
-  materias: Materia[]; onErro: (e: string) => void; onSalvo: (msg: string) => void;
+export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
+  materias: Materia[]; onErro: (e: string) => void; onSalvo: (msg: string) => void; onIniciar?: (i: ItemFila) => void;
 }) {
   const [materiaId, setMateriaId] = useState<number | null>(null);
   const [cursos, setCursos] = useState<string[]>([]);
@@ -133,6 +133,13 @@ export default function Biblioteca({ materias, onErro, onSalvo }: {
                 </button>
                 {aberta === a.id && (
                   <div className="border-t border-line px-4 pb-4">
+                    {onIniciar && (
+                      <div className="mt-3 flex flex-wrap items-center gap-3 rounded-md bg-sunken/60 px-3 py-2.5 text-[12.5px] text-ink-2">
+                        <span className="flex-1">Estudar este tema agora, fora da programação: mesma preparação de ambiente, material, questões e registro.</span>
+                        <button onClick={async () => { const it = await itemFilaPorId(a.id); if (it) onIniciar(it); }}
+                          className="rounded-md bg-brand px-3 py-1.5 font-semibold text-brand-ink hover:opacity-90">Começar</button>
+                      </div>
+                    )}
                     <MaterialDaAula itemId={a.id} titulo={a.titulo} onErro={onErro} />
                   </div>
                 )}

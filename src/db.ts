@@ -129,11 +129,17 @@ const SELECT_ITENS = `
  * Meta do dia: tudo o que vence hoje ou está atrasado. No mesmo dia, segue a
  * ordem de matéria, curso e número da aula.
  */
-export async function filaDoDia(): Promise<ItemFila[]> {
+export async function filaDoDia(data = dataLocal()): Promise<ItemFila[]> {
   return (await db()).select(
     `${SELECT_ITENS} WHERE s.proxima_revisao <= $1 ORDER BY s.proxima_revisao, CASE i.incidencia WHEN 'alta' THEN 0 WHEN 'media' THEN 1 ELSE 2 END, m.nome, i.curso, i.aula, i.titulo`,
-    [dataLocal()],
+    [data],
   );
+}
+
+/** Uma aula qualquer, para estudá-la fora da programação (pela Biblioteca). */
+export async function itemFilaPorId(id: number): Promise<ItemFila | null> {
+  const r = await (await db()).select<ItemFila[]>(`${SELECT_ITENS} WHERE i.id = $1`, [id]);
+  return r[0] ?? null;
 }
 
 /**

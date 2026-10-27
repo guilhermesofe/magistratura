@@ -41,3 +41,16 @@ describe("agenda", () => {
     expect(o.map((i) => i.id)).toEqual([2, 1]);
   });
 });
+
+describe("aula nova de manhã mesmo com revisão geral pendente", () => {
+  it("manhã com aula nova e noite com revisão geral", async () => {
+    const { montarAgenda, AGENDA_PADRAO, ordenarRevisaoGeral } = await import("./agenda");
+    const cfg = { ...AGENDA_PADRAO, enamAte: null };
+    const g = (id: number, materia: string) => ({ id, titulo: `Aula ${id} · x`, materia, curso: "Intensivo I", aula: id, status: "revisao" as const });
+    const { blocos } = montarAgenda(cfg, new Date(2026, 9, 27), [{ id: 99, titulo: "Aula 04 · y", materia: "Direito Civil", curso: "Intensivo II", aula: 4, status: "inedita" }], [], [g(1, "Direito Penal"), g(2, "Direito Civil")]);
+    expect(blocos[0]).toMatchObject({ tipo: "aula", inicio: "09:00", itemId: 99 });
+    expect(blocos.some((b) => b.tipo === "revisao" && b.itemId === 1)).toBe(true);
+    const o = ordenarRevisaoGeral([g(1, "Direito Civil"), g(2, "Direito Penal"), g(3, "Direito Processual Penal"), g(4, "Direito Penal")]);
+    expect(o.map((x) => x.materia)).toEqual(["Direito Penal", "Direito Processual Penal", "Direito Civil", "Direito Penal"]);
+  });
+});

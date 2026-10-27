@@ -1,4 +1,5 @@
-import { ArrowRight, Droplet, Music, Paperclip } from "lucide-react";
+import { useState } from "react";
+import { ArrowRight, ChevronDown, Droplet, Music, Paperclip } from "lucide-react";
 import type { Painel } from "../App";
 import type { ItemFila, Materia } from "../db";
 import { FONTES } from "../fontes";
@@ -9,6 +10,7 @@ interface Props {
   painel: Painel;
   materias: Materia[];
   onIniciar: (item: ItemFila) => void;
+  onMeta?: (ids: number[]) => void;
 }
 
 function saudacao() {
@@ -16,11 +18,16 @@ function saudacao() {
   return h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite";
 }
 
-export default function MetaDoDia({ painel, materias, onIniciar }: Props) {
+export default function MetaDoDia({ painel, materias, onIniciar, onMeta }: Props) {
   const { fila, agendadas, concluidos, carga } = painel;
   const ineditas = fila.filter((i) => i.status === "inedita");
   const revisoes = fila.filter((i) => i.status === "revisao");
-  const total = concluidos + fila.length;
+  // A meta do dia é o que está na programação de hoje (não a fila inteira de aulas novas)
+  const [metaIds, setMetaIds] = useState<number[]>([]);
+  const porId = new Map(fila.map((i) => [i.id, i]));
+  const aulasHoje = metaIds.filter((id) => porId.get(id)?.status === "inedita").length;
+  const revisoesHoje = metaIds.length - aulasHoje;
+  const total = concluidos + metaIds.length;
 
   return (
     <div className="flex flex-col gap-10">
@@ -31,28 +38,26 @@ export default function MetaDoDia({ painel, materias, onIniciar }: Props) {
             {saudacao()}, <span className="italic">Doutor.</span>
           </h1>
           <p className="mt-2.5 max-w-md text-[14.5px] leading-relaxed text-ink-2">
-            {fila.length === 0
-              ? "Nenhum item pendente. A memória de hoje está consolidada."
-              : `${fila.length} ${fila.length === 1 ? "item aguarda" : "itens aguardam"} você hoje: ${ineditas.length} ${
-                  ineditas.length === 1 ? "aula inédita" : "aulas inéditas"
-                } e ${revisoes.length} ${revisoes.length === 1 ? "revisão" : "revisões"}.`}
+            {metaIds.length === 0
+              ? "Nada pendente na programação de hoje. A memória de hoje está consolidada."
+              : `Na programação de hoje: ${aulasHoje} ${aulasHoje === 1 ? "aula nova" : "aulas novas"} e ${revisoesHoje} ${revisoesHoje === 1 ? "revisão" : "revisões"}.`}
           </p>
         </div>
         <Anel feitos={concluidos} total={total} />
       </section>
 
       <section className="grid grid-cols-2 border-y border-line sm:grid-cols-4">
-        <Cifra n={fila.length} rotulo="Pendentes hoje" />
-        <Cifra n={ineditas.length} rotulo="Inéditas" />
-        <Cifra n={revisoes.length} rotulo="Revisões" />
+        <Cifra n={metaIds.length} rotulo="Na programação de hoje" />
+        <Cifra n={aulasHoje} rotulo="Aulas novas hoje" />
+        <Cifra n={revisoesHoje} rotulo="Revisões hoje" />
         <Cifra n={agendadas} rotulo="Agendadas adiante" />
       </section>
 
       <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">
         <div className="flex flex-col gap-9">
-          <AgendaDia fila={fila} onIniciar={onIniciar} />
-          <Fila titulo="Fila inédita" legenda="Aulas novas. Concluir registra a Data Zero." itens={ineditas} onIniciar={onIniciar} />
-          <Fila titulo="Fila de revisões" legenda="Agendadas pelo SM-2, inclusive as atrasadas." itens={revisoes} onIniciar={onIniciar} />
+          <AgendaDia fila={fila} onIniciar={onIniciar} onMeta={(ids) => { setMetaIds(ids); onMeta?.(ids); }} />
+          <Fila titulo="Todas as aulas novas ainda não assistidas" legenda="Reserva das manhãs: a programação puxa daqui, na ordem. Pode adiantar qualquer uma; concluir registra a Data Zero." itens={ineditas} onIniciar={onIniciar} />
+          <Fila titulo="Revisões vencidas (SM-2)" legenda="As que o algoritmo marcou para hoje ou que ficaram atrasadas; elas já entram na programação da noite." itens={revisoes} onIniciar={onIniciar} />
         </div>
 
         <aside className="flex flex-col gap-9">
@@ -117,14 +122,16 @@ function Fila({ titulo, legenda, itens, onIniciar }: {
   titulo: string; legenda: string; itens: ItemFila[]; onIniciar: (i: ItemFila) => void;
 }) {
   const hoje = dataLocal();
+  const [aberta, setAberta] = useState(false);
   return (
     <section>
-      <div className="mb-3 flex items-baseline gap-3">
-        <h2 className="font-display text-[22px] font-normal tracking-tight">{titulo}</h2>
+      <button onClick={() => setAberta((a) => !a)} className="mb-3 flex w-full items-baseline gap-3 text-left">
+        <h2 className="font-display text-[20px] font-normal tracking-tight">{titulo}</h2>
         <span className="num text-[13px] text-ink-3">{itens.length}</span>
-      </div>
+        <ChevronDown size={15} className={`ml-auto self-center text-ink-3 transition-transform ${aberta ? "rotate-180" : ""}`} />
+      </button>
       <p className="-mt-2 mb-3 text-[12.5px] text-ink-3">{legenda}</p>
-      {itens.length === 0 ? (
+      {!aberta ? null : itens.length === 0 ? (
         <div className="rounded-md border border-dashed border-line px-4 py-6 text-center text-[13px] text-ink-3">
           Nada nesta fila por hoje.
         </div>
