@@ -10,7 +10,7 @@ describe("agenda", () => {
   it("dia útil: aula nova de manhã, questões e revisões à noite", () => {
     const seg = new Date(2026, 9, 26); // segunda
     const { blocos } = montarAgenda(SEM_ENAM, seg, [it_(1, "Direito Civil", "Intensivo I", 25)], [it_(2, "Direito Penal", "Intensivo I", 3, "revisao")]);
-    expect(blocos[0]).toMatchObject({ inicio: "09:00", fim: "12:15", tipo: "aula", itemId: 1 });
+    expect(blocos[0]).toMatchObject({ inicio: "09:00", fim: "12:25", tipo: "aula", itemId: 1 });
     expect(blocos.find((b) => b.inicio === "19:00")?.titulo).toMatch(/Treino diário/);
     expect(blocos.find((b) => b.tipo === "questoes" && b.inicio === "19:45")).toBeTruthy();
     expect(blocos.find((b) => b.tipo === "revisao")).toMatchObject({ inicio: "20:15", itemId: 2 });

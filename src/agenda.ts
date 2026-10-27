@@ -24,7 +24,7 @@ export interface ConfigAgenda {
 export const AGENDA_PADRAO: ConfigAgenda = {
   util: [{ inicio: "09:00", fim: "12:30", aulaNova: true }, { inicio: "19:00", fim: "22:30", aulaNova: false }],
   fimDeSemana: [{ inicio: "09:00", fim: "12:30", aulaNova: true }, { inicio: "14:30", fim: "18:00", aulaNova: true }, { inicio: "19:30", fim: "21:30", aulaNova: false }],
-  minutosAula: 195,
+  minutosAula: 205, // até 6 blocos de 30 min de vídeo + 5 pausas de 5 min (3h25)
   minutosRevisao: 20,
   minutosQuestoes: 30,
   revisarAntes: true,
@@ -111,7 +111,7 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
     if (p.aulaNova && fim - t >= cfg.minutosAula && novas.length) {
       const a = novas.shift()!;
       aulasHoje.push(a);
-      blocos.push({ inicio: hora(t), fim: hora(t + cfg.minutosAula), tipo: "aula", titulo: a.titulo, detalhe: `${a.materia}${a.curso ? ` · ${a.curso}` : ""} · videoaula + apostila`, itemId: a.id });
+      blocos.push({ inicio: hora(t), fim: hora(t + cfg.minutosAula), tipo: "aula", titulo: a.titulo, detalhe: `${a.materia}${a.curso ? ` · ${a.curso}` : ""} · videoaula em blocos de 30 min (5 ou 6), com 5 min de pausa entre eles`, itemId: a.id });
       t += cfg.minutosAula;
       if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Fixação: resumo de 5 linhas e técnica de memorização da aula" });
       continue;
