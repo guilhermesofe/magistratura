@@ -704,6 +704,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/116_sem_direito_do_trabalho.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 117,
+            description: "progresso: PP II 1, Const II 1-2, improbidade 1-3",
+            sql: include_str!("../migrations/117_progresso_ii_improbidade.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
