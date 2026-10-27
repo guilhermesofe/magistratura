@@ -777,3 +777,21 @@ export async function historicoTreino(limite = 30): Promise<RespostaTreino[]> {
 export async function salvarAudio(bytes: Uint8Array): Promise<string> {
   return invoke<string>("salvar_audio", bytes);
 }
+
+// ---------- Marca-texto nos PDFs ----------
+
+export interface Marcacao { id: number; arquivo: string; pagina: number; x: number; y: number; w: number; h: number; cor: string }
+
+export async function listarMarcacoes(arquivo: string): Promise<Marcacao[]> {
+  return (await db()).select("SELECT * FROM marcacoes WHERE arquivo = $1 ORDER BY pagina, y, x", [arquivo]);
+}
+
+export async function salvarMarcacao(m: Omit<Marcacao, "id">): Promise<number> {
+  const r = await (await db()).execute("INSERT INTO marcacoes (arquivo, pagina, x, y, w, h, cor) VALUES ($1, $2, $3, $4, $5, $6, $7)",
+    [m.arquivo, m.pagina, m.x, m.y, m.w, m.h, m.cor]);
+  return Number(r.lastInsertId);
+}
+
+export async function excluirMarcacao(id: number) {
+  await (await db()).execute("DELETE FROM marcacoes WHERE id = $1", [id]);
+}
