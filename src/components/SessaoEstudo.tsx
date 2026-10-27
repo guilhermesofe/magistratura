@@ -111,11 +111,12 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
             </button>
           )}
           <button
-            onClick={() => onEncerrar()}
-            className={`grid h-8 w-8 place-items-center rounded-full text-ink-3 transition-colors hover:bg-sunken hover:text-ink`}
-            aria-label="Sair da sessão"
+            onClick={() => onEncerrar(`Sessão interrompida: ${item.titulo.split(" · ")[0]} de ${item.materia} continua pendente na programação de hoje. Ao começar de novo, ela recomeça do início.`)}
+            className="flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[12.5px] text-ink-3 transition-colors hover:bg-sunken hover:text-ink"
+            aria-label="Voltar sem concluir"
+            title="Voltar sem concluir: a aula continua pendente, sem duplicar"
           >
-            <X size={17} />
+            <X size={15} /> Voltar
           </button>
         </div>
       </div>
