@@ -1,3 +1,4 @@
+import BotaoVadeMecum from "./BotaoVadeMecum";
 import { invoke } from "@tauri-apps/api/core";
 import { useEffect, useRef, useState } from "react";
 import { openPath, openUrl } from "@tauri-apps/plugin-opener";
@@ -122,6 +123,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
               <ExternalLink size={12} className="text-ink-3" />
             </button>
           )}
+          <BotaoVadeMecum />
           <button
             onClick={() => onEncerrar(`Sessão interrompida: ${item.titulo.split(" · ")[0]} de ${item.materia} continua pendente na programação de hoje. Ao começar de novo, ela recomeça do início.`)}
             className="grid h-8 w-8 place-items-center rounded-full text-ink-3 transition-colors hover:bg-sunken hover:text-ink"

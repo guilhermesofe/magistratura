@@ -1,3 +1,4 @@
+import BotaoVadeMecum from "./BotaoVadeMecum";
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { convertToHtml } from "mammoth/mammoth.browser";
@@ -49,6 +50,7 @@ function Moldura({ arquivo, titulo, carregar, onAbrirFora, onFechar, formato }: 
       <div className="flex items-center gap-3 border-b border-line bg-paper px-5 py-3">
         <span className="eyebrow text-brass">{rotulo}</span>
         <span className="min-w-0 flex-1 truncate text-[13.5px] font-medium">{titulo}</span>
+        <BotaoVadeMecum />
         <button onClick={onAbrirFora} className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
           <ExternalLink size={13} /> Abrir fora
         </button>

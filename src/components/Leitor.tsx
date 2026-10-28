@@ -1,3 +1,4 @@
+import BotaoVadeMecum from "./BotaoVadeMecum";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import * as pdfjs from "pdfjs-dist";
@@ -182,6 +183,7 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
             <StickyNote size={13} />
           </button>
         </div>
+        <BotaoVadeMecum />
         <button onClick={onAbrirFora} className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
           <ExternalLink size={13} /> Abrir fora
         </button>

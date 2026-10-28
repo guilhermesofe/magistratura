@@ -1,3 +1,4 @@
+import { abrirVadeMecum } from "./components/BotaoVadeMecum";
 import { useCallback, useEffect, useState } from "react";
 import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Mic, Map as MapaIcone, PlusCircle, Scale, X } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
@@ -74,6 +75,13 @@ export default function App() {
       setErro(`Backup semanal automático não foi feito: ${e}`);
     }
   }
+
+  // F2 abre o Vade Mecum de qualquer tela
+  useEffect(() => {
+    const tecla = (ev: KeyboardEvent) => { if (ev.key === "F2") { ev.preventDefault(); abrirVadeMecum(); } };
+    window.addEventListener("keydown", tecla);
+    return () => window.removeEventListener("keydown", tecla);
+  }, []);
 
   useEffect(() => {
     recarregar();
