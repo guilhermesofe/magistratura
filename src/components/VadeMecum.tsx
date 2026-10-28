@@ -4,7 +4,7 @@ import { lacunas } from "../lacunas";
 /** Modo de estudo ativo: a lei aparece com lacunas no que a FGV costuma trocar. */
 const Ocultar = createContext(false);
 import { invoke } from "@tauri-apps/api/core";
-import { BookOpen, ChevronDown, ChevronUp, Download, Eye, EyeOff, Pencil, Plus, RefreshCw, Search, X } from "lucide-react";
+import { PanelLeftClose, PanelLeftOpen, BookOpen, ChevronDown, ChevronUp, Download, Eye, EyeOff, Pencil, Plus, RefreshCw, Search, X } from "lucide-react";
 import { CATALOGO, buscarLei, type LeiCatalogo } from "../leis";
 import { RE_NOTA, interpretarLei, type Bloco, type Trecho } from "../lei";
 import { Simbolo } from "./Marca";
@@ -63,9 +63,36 @@ export default function VadeMecum() {
     setAtual(lei);
   }
 
+  // Barra lateral: arrastar a borda muda a largura; o botão recolhe/expande. Fica lembrado.
+  const [largura, setLargura] = useState<number>(() => ler("vademecum.largura", 320));
+  const [recolhida, setRecolhida] = useState<boolean>(() => ler("vademecum.recolhida", false));
+  function arrastar(ev: React.PointerEvent) {
+    ev.preventDefault();
+    const mover = (e: PointerEvent) => setLargura(Math.min(560, Math.max(200, e.clientX)));
+    const soltar = (e: PointerEvent) => {
+      window.removeEventListener("pointermove", mover); window.removeEventListener("pointerup", soltar);
+      gravar("vademecum.largura", Math.min(560, Math.max(200, e.clientX)));
+    };
+    window.addEventListener("pointermove", mover); window.addEventListener("pointerup", soltar);
+  }
+  const alternar = () => setRecolhida((r) => { gravar("vademecum.recolhida", !r); return !r; });
+
   return (
     <div className="flex h-screen bg-paper text-ink">
-      <aside className="flex w-80 shrink-0 flex-col border-r border-line bg-surface">
+      {recolhida && (
+        <button onClick={alternar} title="Mostrar a lista de leis" aria-label="Expandir barra lateral"
+          className="flex w-9 shrink-0 flex-col items-center gap-2 border-r border-line bg-surface pt-4 text-ink-3 hover:text-ink">
+          <PanelLeftOpen size={16} />
+          <span className="text-[11px] [writing-mode:vertical-rl]">Leis</span>
+        </button>
+      )}
+      <aside style={{ width: largura }} className={`relative shrink-0 flex-col border-r border-line bg-surface ${recolhida ? "hidden" : "flex"}`}>
+        <div onPointerDown={arrastar} title="Arraste para mudar a largura"
+          className="absolute -right-1 top-0 z-10 h-full w-2 cursor-col-resize hover:bg-brass/30" />
+        <button onClick={alternar} title="Recolher a lista de leis" aria-label="Recolher barra lateral"
+          className="absolute right-2 top-3 grid h-7 w-7 place-items-center rounded-md text-ink-3 hover:bg-sunken hover:text-ink">
+          <PanelLeftClose size={15} />
+        </button>
         <div className="flex items-center gap-2.5 border-b border-line px-5 py-4">
           <Simbolo size={28} className="text-brass" />
           <div className="leading-none">
