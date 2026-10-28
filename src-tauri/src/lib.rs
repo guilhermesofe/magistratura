@@ -728,6 +728,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/120_fsrs.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 121,
+            description: "anotações e marca-texto no Vade Mecum",
+            sql: include_str!("../migrations/121_vade_mecum_anotacoes.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

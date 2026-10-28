@@ -901,3 +901,28 @@ export async function remarcarRevisoes(lista: { id: number; emDias: number }[]) 
   for (const r of lista)
     await d.execute("UPDATE sm2_estado SET proxima_revisao = date('now', 'localtime', '+' || $1 || ' days') WHERE item_id = $2", [r.emDias, r.id]);
 }
+
+// ---------- Vade Mecum: marca-texto e anotações por artigo ----------
+
+export interface VmMarca { id: number; lei: string; ancora: string; trecho: string; cor: string }
+export interface VmNota { id: number; lei: string; ancora: string; texto: string; alterado_em: string }
+
+export async function vmListar(lei: string): Promise<{ marcas: VmMarca[]; notas: VmNota[] }> {
+  const d = await db();
+  return {
+    marcas: await d.select("SELECT * FROM vm_marcas WHERE lei = $1 ORDER BY id", [lei]),
+    notas: await d.select("SELECT * FROM vm_notas WHERE lei = $1 ORDER BY id", [lei]),
+  };
+}
+export async function vmMarcar(m: Omit<VmMarca, "id">): Promise<number> {
+  const r = await (await db()).execute("INSERT INTO vm_marcas (lei, ancora, trecho, cor) VALUES ($1, $2, $3, $4)", [m.lei, m.ancora, m.trecho, m.cor]);
+  return Number(r.lastInsertId);
+}
+export async function vmDesmarcar(id: number) { await (await db()).execute("DELETE FROM vm_marcas WHERE id = $1", [id]); }
+export async function vmSalvarNota(n: { id?: number; lei: string; ancora: string; texto: string }): Promise<number> {
+  const d = await db();
+  if (n.id) { await d.execute("UPDATE vm_notas SET texto = $1, alterado_em = datetime('now', 'localtime') WHERE id = $2", [n.texto, n.id]); return n.id; }
+  const r = await d.execute("INSERT INTO vm_notas (lei, ancora, texto) VALUES ($1, $2, $3)", [n.lei, n.ancora, n.texto]);
+  return Number(r.lastInsertId);
+}
+export async function vmExcluirNota(id: number) { await (await db()).execute("DELETE FROM vm_notas WHERE id = $1", [id]); }

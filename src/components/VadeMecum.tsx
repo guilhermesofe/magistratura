@@ -3,11 +3,24 @@ import { lacunas } from "../lacunas";
 
 /** Modo de estudo ativo: a lei aparece com lacunas no que a FGV costuma trocar. */
 const Ocultar = createContext(false);
+
+/** Marca-texto e anotações da lei aberta; cada artigo lê as suas pela âncora. */
+interface Anot {
+  marcas: VmMarca[]; notas: VmNota[];
+  removerMarca: (id: number) => void;
+  salvarNota: (n: { id?: number; ancora: string; texto: string }) => Promise<void>;
+  excluirNota: (id: number) => void;
+  novaNota: string | null; setNovaNota: (a: string | null) => void;
+}
+const Anotacoes = createContext<Anot | null>(null);
+const Artigo = createContext<string>("");
+const COR_VM: Record<string, string> = { amarelo: "rgba(255,221,0,.45)", verde: "rgba(80,220,100,.40)", rosa: "rgba(255,105,180,.38)", azul: "rgba(80,170,255,.38)" };
 import { invoke } from "@tauri-apps/api/core";
 import { PanelLeftClose, PanelLeftOpen, BookOpen, ChevronDown, ChevronUp, Download, Eye, EyeOff, Pencil, Plus, RefreshCw, Search, X } from "lucide-react";
 import { CATALOGO, buscarLei, type LeiCatalogo } from "../leis";
 import { RE_NOTA, interpretarLei, type Bloco, type Trecho } from "../lei";
 import { Simbolo } from "./Marca";
+import { vmDesmarcar, vmExcluirNota, vmListar, vmMarcar, vmSalvarNota, type VmMarca, type VmNota } from "../db";
 
 const CHAVE_EXTRAS = "vademecum.leis.extras";
 const CHAVE_URLS = "vademecum.leis.urls";
@@ -189,6 +202,38 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
   const [irPara, setIrPara] = useState("");
   const [editandoUrl, setEditandoUrl] = useState(false);
   const corpo = useRef<HTMLDivElement>(null);
+  const [marcas, setMarcas] = useState<VmMarca[]>([]);
+  const [notas, setNotas] = useState<VmNota[]>([]);
+  const [novaNota, setNovaNota] = useState<string | null>(null);
+  const [selecao, setSelecao] = useState<{ x: number; y: number; ancora: string; trecho: string } | null>(null);
+  useEffect(() => { vmListar(lei.id).then((r) => { setMarcas(r.marcas); setNotas(r.notas); }).catch(() => {}); }, [lei.id]);
+  const anot: Anot = {
+    marcas, notas, novaNota, setNovaNota,
+    removerMarca: async (id) => { await vmDesmarcar(id); setMarcas((l) => l.filter((m) => m.id !== id)); },
+    salvarNota: async (n) => {
+      const id = await vmSalvarNota({ ...n, lei: lei.id });
+      const agora = new Date().toISOString().slice(0, 19).replace("T", " ");
+      setNotas((l) => (n.id ? l.map((x) => (x.id === n.id ? { ...x, texto: n.texto, alterado_em: agora } : x)) : [...l, { id, lei: lei.id, ancora: n.ancora, texto: n.texto, alterado_em: agora }]));
+    },
+    excluirNota: async (id) => { await vmExcluirNota(id); setNotas((l) => l.filter((x) => x.id !== id)); },
+  };
+  // Ao selecionar um trecho de um artigo, aparece a barrinha de cores e "Anotar"
+  function aoSelecionar() {
+    const sel = window.getSelection();
+    const trecho = sel?.toString().trim() ?? "";
+    if (!sel || sel.rangeCount === 0 || trecho.length < 2) return setSelecao(null);
+    const no = sel.anchorNode instanceof Element ? sel.anchorNode : sel.anchorNode?.parentElement;
+    const sec = no?.closest("section[id]");
+    if (!sec) return setSelecao(null);
+    const r = sel.getRangeAt(0).getBoundingClientRect();
+    setSelecao({ x: r.left + r.width / 2, y: r.top, ancora: sec.id, trecho: trecho.replace(/\s+/g, " ").slice(0, 600) });
+  }
+  async function marcarSelecao(cor: string) {
+    if (!selecao) return;
+    const id = await vmMarcar({ lei: lei.id, ancora: selecao.ancora, trecho: selecao.trecho, cor });
+    setMarcas((l) => [...l, { id, lei: lei.id, ancora: selecao.ancora, trecho: selecao.trecho, cor }]);
+    window.getSelection()?.removeAllRanges(); setSelecao(null);
+  }
 
   const baixar = useCallback(async () => {
     setEstado({ fase: "carregando" });
@@ -304,16 +349,27 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
           </nav>
         )}
         <div ref={corpo} className="min-w-0 flex-1 overflow-y-auto">
+          {selecao && (
+            <div className="fixed z-50 flex -translate-x-1/2 -translate-y-full items-center gap-1 rounded-md border border-line bg-surface px-1.5 py-1 shadow-lg"
+              style={{ left: selecao.x, top: selecao.y - 6 }} onMouseDown={(e) => e.preventDefault()}>
+              {Object.entries(COR_VM).map(([c, fundo]) => (
+                <button key={c} onClick={() => marcarSelecao(c)} title={`Marcar em ${c}`} className="h-5 w-5 rounded-full border border-line" style={{ background: fundo.replace(/[\d.]+\)$/, "0.9)") }} />
+              ))}
+              <button onClick={() => { setNovaNota(selecao.ancora); setSelecao(null); }} className="ml-1 rounded px-1.5 text-[12px] text-ink-2 hover:bg-sunken">✎ Anotar</button>
+            </div>
+          )}
           {estado.fase === "carregando" && <Aviso icone={<Download size={18} />} texto="Baixando o texto compilado do Planalto…" />}
           {estado.fase === "erro" && (
             <Aviso icone={<BookOpen size={18} />} texto={`Não foi possível abrir esta lei: ${estado.msg}. Confira o endereço no lápis acima e tente de novo.`} />
           )}
           {estado.fase === "pronto" && (
+            <Anotacoes.Provider value={anot}>
             <Ocultar.Provider value={ocultar}>
-              <article key={rodada} className="mx-auto max-w-[760px] px-10 pb-24 pt-10 font-display text-[17.5px] leading-[1.75] text-ink">
+              <article key={rodada} onMouseUp={aoSelecionar} className="mx-auto max-w-[760px] px-10 pb-24 pt-10 font-display text-[17.5px] leading-[1.75] text-ink">
                 {estado.blocos.map((b, i) => <BlocoLei key={i} b={b} mostrarRevogados={mostrarRevogados} termo={termo} />)}
               </article>
             </Ocultar.Provider>
+            </Anotacoes.Provider>
           )}
         </div>
       </div>
@@ -343,19 +399,25 @@ function BlocoLei({ b, mostrarRevogados, termo }: { b: Bloco; mostrarRevogados: 
     return <div className="mb-8 text-center text-[15px] text-ink-2">{linhas.map((l, i) => <p key={i} className="mb-1.5">{l.map((t, j) => <TrechoLei key={j} t={t} termo={termo} />)}</p>)}</div>;
   }
   return (
+    <Artigo.Provider value={b.ancora}>
     <section id={b.ancora} className="mb-5 scroll-mt-4" style={{ contentVisibility: "auto", containIntrinsicSize: "auto 140px" }}>
       {linhas.map((l, i) => (
         <p key={i} className={i === 0 ? "" : `mt-1.5 ${/^[IVXLC]+\s*[-–]/.test(l[0]?.texto ?? "") ? "pl-6" : /^[a-z]\)/.test(l[0]?.texto ?? "") ? "pl-12" : "pl-0"}`}>
           {l.map((t, j) => <TrechoLei key={j} t={t} termo={termo} destacarArtigo={i === 0 && j === 0} />)}
         </p>
       ))}
+      <NotasDoArtigo ancora={b.ancora} />
     </section>
+    </Artigo.Provider>
   );
 }
 
 /** Texto com notas de alteração discretas, revogados riscados e o termo buscado marcado. */
 function TrechoLei({ t, termo, destacarArtigo = false }: { t: Trecho; termo: string; destacarArtigo?: boolean }) {
   const ocultar = useContext(Ocultar) && !t.revogado;
+  const anot = useContext(Anotacoes);
+  const ancora = useContext(Artigo);
+  const doArtigo = anot?.marcas.filter((m) => m.ancora === ancora) ?? [];
   const partes: { s: string; nota: boolean }[] = [];
   let ultimo = 0;
   for (const m of t.texto.matchAll(RE_NOTA)) {
@@ -370,7 +432,7 @@ function TrechoLei({ t, termo, destacarArtigo = false }: { t: Trecho; termo: str
         p.nota ? (
           <span key={i} className="font-sans text-[11.5px] not-italic text-ink-3"> {p.s} </span>
         ) : (
-          <Fragment key={i}>{ocultar ? <ComLacunas s={p.s} /> : marcar(p.s, termo, destacarArtigo && i === 0)}</Fragment>
+          <Fragment key={i}>{ocultar ? <ComLacunas s={p.s} /> : doArtigo.length ? <Realce s={p.s} marcas={doArtigo} onRemover={anot!.removerMarca} /> : marcar(p.s, termo, destacarArtigo && i === 0)}</Fragment>
         ),
       )}
     </span>
@@ -411,4 +473,71 @@ function Lacuna({ s }: { s: string }) {
     : <button onClick={() => setVisto(true)} title="Clique para revelar"
         className="mx-0.5 inline-block translate-y-[3px] rounded-sm border-b-2 border-brass bg-brass/15 align-baseline"
         style={{ width: `${Math.max(2.5, Math.min(14, s.length * 0.55))}em`, height: "1.05em" }} aria-label="Lacuna: clique para revelar" />;
+}
+
+/** Pinta os trechos marcados (pelo texto selecionado). Clique numa marcação para removê-la. */
+function Realce({ s, marcas, onRemover }: { s: string; marcas: VmMarca[]; onRemover: (id: number) => void }) {
+  const faixas: { a: number; b: number; m: VmMarca }[] = [];
+  for (const m of marcas) {
+    for (let k = s.indexOf(m.trecho); k !== -1; k = s.indexOf(m.trecho, k + 1))
+      if (!faixas.some((f) => k < f.b && k + m.trecho.length > f.a)) faixas.push({ a: k, b: k + m.trecho.length, m });
+  }
+  if (!faixas.length) return <>{s}</>;
+  faixas.sort((x, y) => x.a - y.a);
+  const out: React.ReactNode[] = [];
+  let i = 0;
+  for (const f of faixas) {
+    out.push(s.slice(i, f.a));
+    out.push(<mark key={f.a} title="Clique para remover a marcação" onClick={() => onRemover(f.m.id)}
+      className="cursor-pointer rounded-sm px-0.5 text-ink" style={{ background: COR_VM[f.m.cor] }}>{s.slice(f.a, f.b)}</mark>);
+    i = f.b;
+  }
+  out.push(s.slice(i));
+  return <>{out}</>;
+}
+
+/** Anotações do artigo, logo abaixo dele: criar, editar e excluir. */
+function NotasDoArtigo({ ancora }: { ancora: string }) {
+  const anot = useContext(Anotacoes);
+  if (!anot) return null;
+  const minhas = anot.notas.filter((n) => n.ancora === ancora);
+  const criando = anot.novaNota === ancora;
+  if (!minhas.length && !criando) return null;
+  return (
+    <div className="mt-2 flex flex-col gap-2 font-sans">
+      {minhas.map((n) => <NotaVm key={n.id} nota={n} onSalvar={(texto) => anot.salvarNota({ id: n.id, ancora, texto })} onExcluir={() => anot.excluirNota(n.id)} />)}
+      {criando && <NotaVm nota={null} onSalvar={async (texto) => { await anot.salvarNota({ ancora, texto }); anot.setNovaNota(null); }} onExcluir={() => anot.setNovaNota(null)} />}
+    </div>
+  );
+}
+
+function NotaVm({ nota, onSalvar, onExcluir }: { nota: VmNota | null; onSalvar: (t: string) => Promise<void> | void; onExcluir: () => void }) {
+  const [editando, setEditando] = useState(!nota);
+  const [texto, setTexto] = useState(nota?.texto ?? "");
+  const [confirmar, setConfirmar] = useState(false);
+  return (
+    <div className="rounded-md border-l-2 border-brass bg-brass/10 px-3 py-2 text-[13.5px]">
+      {editando ? (
+        <>
+          <textarea autoFocus value={texto} onChange={(e) => setTexto(e.target.value)} rows={3} placeholder="Sua anotação sobre este artigo…"
+            className="w-full resize-y rounded border border-line bg-paper p-2 leading-relaxed outline-none focus:border-brass" />
+          <div className="mt-1.5 flex justify-end gap-2 text-[12px]">
+            <button onClick={() => (nota ? (setTexto(nota.texto), setEditando(false)) : onExcluir())} className="text-ink-3 hover:text-ink">Cancelar</button>
+            <button disabled={!texto.trim()} onClick={async () => { await onSalvar(texto.trim()); setEditando(false); }}
+              className="rounded bg-brand px-2.5 py-1 font-semibold text-brand-ink disabled:opacity-40">Salvar</button>
+          </div>
+        </>
+      ) : (
+        <>
+          <p className="whitespace-pre-wrap leading-relaxed">{nota!.texto}</p>
+          <div className="mt-1 flex items-center gap-3 text-[11.5px] text-ink-3">
+            <span>{nota!.alterado_em.slice(0, 10).split("-").reverse().join("/")}</span>
+            <button onClick={() => setEditando(true)} className="hover:text-ink">Editar</button>
+            {confirmar ? <button onClick={onExcluir} className="text-q1">Confirmar exclusão</button>
+              : <button onClick={() => setConfirmar(true)} className="hover:text-q1">Excluir</button>}
+          </div>
+        </>
+      )}
+    </div>
+  );
 }
