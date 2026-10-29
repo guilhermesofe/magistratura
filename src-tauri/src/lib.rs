@@ -740,6 +740,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/122_sem_questoes_trabalhistas.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 123,
+            description: "flashcards e folha em branco",
+            sql: include_str!("../migrations/123_cartoes_e_folhas.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

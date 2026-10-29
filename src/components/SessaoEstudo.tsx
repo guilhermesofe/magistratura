@@ -8,6 +8,7 @@ import MaterialDaAula from "./MaterialDaAula";
 import Conexoes from "./Conexoes";
 import QuestoesDaSessao from "./QuestoesDaSessao";
 import MetodoRevisao from "./MetodoRevisao";
+import FluxoRevisao from "./FluxoRevisao";
 import MnemonicosDaAula from "./Mnemonicos";
 import Anotacoes from "./Anotacoes";
 import { metodoDaRevisao } from "../metodos";
@@ -153,6 +154,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
               <Acao onClick={() => openPath(item.caminho_pdf!).catch((e) => onErro(String(e)))} Icone={BookOpen}
                 titulo="Abrir PDF vinculado" detalhe={item.caminho_pdf} />
             )}
+            {item.status === "revisao" && <FluxoRevisao />}
             <VideoaulaG7 item={item} onErro={onErro} />
             <MaterialDaAula itemId={item.id} titulo={item.titulo} onErro={onErro} />
           </div>
@@ -203,7 +205,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
 
         {(item.status === "revisao" || item.fonte === "pdf") && <Conexoes itemId={item.id} materiaId={item.materia_id} onErro={onErro} />}
 
-        {item.status === "revisao" && <MetodoRevisao itemId={item.id} revisoesFeitas={item.n_revisoes ?? 0} />}
+        {item.status === "revisao" && <MetodoRevisao itemId={item.id} revisoesFeitas={item.n_revisoes ?? 0} onErro={onErro} />}
         <Anotacoes materiaId={item.materia_id} itemId={item.id} titulo="Minhas anotações desta aula e da matéria" onErro={onErro} />
         <MnemonicosDaAula itemId={item.id} daMateria={item.status === "revisao" && metodoDaRevisao(item.n_revisoes ?? 0, item.id).id === "mnemonicos"} onErro={onErro} />
         {(item.status === "revisao" || item.fonte === "pdf") && (

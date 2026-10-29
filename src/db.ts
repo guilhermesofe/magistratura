@@ -950,3 +950,35 @@ export async function vmSalvarNota(n: { id?: number; lei: string; ancora: string
   return Number(r.lastInsertId);
 }
 export async function vmExcluirNota(id: number) { await (await db()).execute("DELETE FROM vm_notas WHERE id = $1", [id]); }
+
+// ---------- Métodos de revisão: flashcards e folha em branco ----------
+
+export interface Cartao { id: number; item_id: number; frente: string; verso: string; acertos: number; erros: number; ultima: string | null }
+export interface Folha { id: number; item_id: number; lembrado: string; faltou: string; criado_em: string }
+
+/** Cartões da aula: primeiro os que você mais erra e os nunca treinados. */
+export async function cartoesDoItem(itemId: number): Promise<Cartao[]> {
+  return (await db()).select(
+    "SELECT * FROM cartoes WHERE item_id = $1 ORDER BY (erros - acertos) DESC, ultima IS NOT NULL, ultima, id", [itemId]);
+}
+export async function salvarCartao(c: { id?: number; item_id: number; frente: string; verso: string }): Promise<number> {
+  const d = await db();
+  if (c.id) { await d.execute("UPDATE cartoes SET frente = $1, verso = $2 WHERE id = $3", [c.frente, c.verso, c.id]); return c.id; }
+  const r = await d.execute("INSERT INTO cartoes (item_id, frente, verso) VALUES ($1, $2, $3)", [c.item_id, c.frente, c.verso]);
+  return Number(r.lastInsertId);
+}
+export async function excluirCartao(id: number) { await (await db()).execute("DELETE FROM cartoes WHERE id = $1", [id]); }
+export async function responderCartao(id: number, acertou: boolean) {
+  await (await db()).execute(
+    `UPDATE cartoes SET ${acertou ? "acertos = acertos + 1" : "erros = erros + 1"}, ultima = datetime('now','localtime') WHERE id = $1`, [id]);
+}
+
+export async function folhasDoItem(itemId: number): Promise<Folha[]> {
+  return (await db()).select("SELECT * FROM folhas WHERE item_id = $1 ORDER BY id DESC", [itemId]);
+}
+export async function salvarFolha(f: { id?: number; item_id: number; lembrado: string; faltou: string }): Promise<number> {
+  const d = await db();
+  if (f.id) { await d.execute("UPDATE folhas SET lembrado = $1, faltou = $2 WHERE id = $3", [f.lembrado, f.faltou, f.id]); return f.id; }
+  const r = await d.execute("INSERT INTO folhas (item_id, lembrado, faltou) VALUES ($1, $2, $3)", [f.item_id, f.lembrado, f.faltou]);
+  return Number(r.lastInsertId);
+}
