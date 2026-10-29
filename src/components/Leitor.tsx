@@ -1,10 +1,10 @@
-import BotaoVadeMecum from "./BotaoVadeMecum";
+import { BotoesPaineis, Quadro, alternar, grade, type IdPainel } from "./TelaDividida";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import * as pdfjs from "pdfjs-dist";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
-import { BookA, Eraser, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
+import { BookA, Eraser, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { excluirMarcacao, excluirNotaPdf, extrasDoItem, listarMarcacoes, listarNotasPdf, salvarMarcacao, salvarNotaPdf } from "../db";
 import { ancorar, type Ancora, type PaginaTexto } from "../ancoras";
@@ -21,7 +21,9 @@ const CORES: Record<string, { nome: string; fundo: string }> = {
   rosa: { nome: "Rosa", fundo: "rgba(255, 105, 180, 0.36)" },
   azul: { nome: "Azul", fundo: "rgba(80, 170, 255, 0.36)" },
 };
-type Ferramenta = { tipo: "nenhuma" } | { tipo: "marcar"; cor: string } | { tipo: "apagar" } | { tipo: "nota" };
+type Ferramenta = { tipo: "nenhuma" } | { tipo: "marcar"; cor: string } | { tipo: "apagar" } | { tipo: "nota" } | { tipo: "seta" };
+/** Setas ficam na tabela de marcações com cor "seta": (x, y) é a ponta de saída e (w, h) o deslocamento até a ponta da flecha. */
+const SETA = "seta";
 
 const ESTILO_EXTRA = {
   curiosidade: { rotulo: "Curiosidade", Icone: Lightbulb, cor: "border-brass bg-brass/10" },
@@ -48,6 +50,9 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
   const rolagem = useRef<HTMLDivElement>(null);
   const [marcas, setMarcas] = useState<Marcacao[]>([]);
   const [ferramenta, setFerramenta] = useState<Ferramenta>({ tipo: "nenhuma" });
+  // Tela dividida: Vade Mecum, G7, Dizer o Direito e Qconcursos ao lado da apostila (até 4 quadros)
+  const [paineis, setPaineis] = useState<IdPainel[]>([]);
+  const alternarPainel = (p: IdPainel) => setPaineis((l) => alternar(l, p));
 
   // Marcações salvas deste arquivo (reaparecem toda vez que ele for aberto)
   useEffect(() => {
@@ -104,6 +109,8 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
     return () => { vivo = false; };
   }, [doc, arquivo.item_id]);
 
+  const paginaAtual = useRef(1);
+  paginaAtual.current = pagina;
   const paginasMarcadas = [...new Set([...marcas.map((m) => m.pagina), ...notas.map((n) => n.pagina)])].sort((a, b) => a - b);
   function irPara(n: number) {
     rolagem.current?.querySelector(`[data-pagina="${n}"]`)?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -133,6 +140,13 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
   useEffect(() => {
     function tecla(ev: KeyboardEvent) {
       if (ev.key === "Escape") onFechar();
+      if (ev.key === "F2") { ev.preventDefault(); alternarPainel("vademecum"); }
+      // Setas ← → trocam de página (fora de campos de texto)
+      const alvo = ev.target as HTMLElement;
+      if (!/INPUT|TEXTAREA/.test(alvo.tagName) && !alvo.isContentEditable && !alvo.closest?.("[data-quadro]") && (ev.key === "ArrowRight" || ev.key === "ArrowLeft")) {
+        ev.preventDefault();
+        irPara(paginaAtual.current + (ev.key === "ArrowRight" ? 1 : -1));
+      }
       if ((ev.ctrlKey || ev.metaKey) && (ev.key === "=" || ev.key === "+")) { ev.preventDefault(); setNivel((n) => Math.min(ZOOM.length - 1, n + 1)); }
       if ((ev.ctrlKey || ev.metaKey) && ev.key === "-") { ev.preventDefault(); setNivel((n) => Math.max(0, n - 1)); }
     }
@@ -143,8 +157,8 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
   const escala = ZOOM[nivel];
 
   return createPortal(
-    <div className="fixed inset-0 z-50 flex flex-col bg-sunken" role="dialog" aria-modal="true" aria-label={`${MATERIAL[arquivo.tipo].rotulo}: ${titulo}`}>
-      <div className="flex items-center gap-3 border-b border-line bg-paper px-5 py-3">
+    <div data-leitor className="fixed inset-0 z-50 flex flex-col bg-sunken" role="dialog" aria-modal="true" aria-label={`${MATERIAL[arquivo.tipo].rotulo}: ${titulo}`}>
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line bg-paper px-5 py-3">
         <span className="eyebrow text-brass">{MATERIAL[arquivo.tipo].rotulo}</span>
         <span className="min-w-0 flex-1 truncate text-[13.5px] font-medium">{titulo}</span>
         {doc && (
@@ -177,13 +191,18 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
             className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "apagar" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
             <Eraser size={13} />
           </button>
+          <button onClick={() => setFerramenta(ferramenta.tipo === "seta" ? { tipo: "nenhuma" } : { tipo: "seta" })}
+            aria-label="Desenhar seta" title="Seta: arraste do ponto de saída até onde a flecha deve apontar"
+            className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "seta" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
+            <MoveUpRight size={13} />
+          </button>
           <button onClick={() => setFerramenta(ferramenta.tipo === "nota" ? { tipo: "nenhuma" } : { tipo: "nota" })}
             aria-label="Anotar na página" title="Anotação: clique no ponto da página onde quer escrever"
             className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "nota" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
             <StickyNote size={13} />
           </button>
         </div>
-        <BotaoVadeMecum />
+        <BotoesPaineis abertos={paineis} onAlternar={alternarPainel} />
         <button onClick={onAbrirFora} className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
           <ExternalLink size={13} /> Abrir fora
         </button>
@@ -192,6 +211,8 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
         </button>
       </div>
 
+      <div className="grid min-h-0 flex-1 gap-px bg-line" style={grade(paineis.length + 1)}>
+      <div className="flex min-h-0 min-w-0 flex-col bg-sunken" style={paineis.length === 2 ? { gridRow: "1 / span 2" } : undefined}>
       {paginasMarcadas.length > 0 && (
         <div className="flex flex-wrap items-center gap-1.5 border-b border-line bg-paper px-5 py-1.5 text-[12px] text-ink-3">
           <span>Marcações e anotações nas páginas:</span>
@@ -217,6 +238,9 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
             ))}
           </div>
         )}
+      </div>
+      </div>
+      {paineis.map((p) => <Quadro key={p} id={p} itemId={arquivo.item_id} onFechar={() => alternarPainel(p)} />)}
       </div>
     </div>,
     document.body,
@@ -304,24 +328,28 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
     <div
       ref={caixa}
       data-pagina={numero}
-      className={`relative max-w-full bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] ${ferramenta.tipo === "marcar" ? "cursor-text select-none" : ferramenta.tipo === "nota" ? "cursor-copy" : ""}`}
+      className={`relative max-w-full bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] ${ferramenta.tipo === "marcar" || ferramenta.tipo === "seta" ? "cursor-crosshair select-none" : ferramenta.tipo === "nota" ? "cursor-copy" : ""}`}
       onPointerDown={(ev) => {
         if (ferramenta.tipo === "nota" && ev.target === ev.currentTarget || (ferramenta.tipo === "nota" && (ev.target as HTMLElement).tagName === "CANVAS")) {
           const p = relativo(ev); setRascunho({ x: p.x, y: p.y }); return;
         }
-        if (ferramenta.tipo !== "marcar") return;
+        if (ferramenta.tipo !== "marcar" && ferramenta.tipo !== "seta") return;
         ev.currentTarget.setPointerCapture(ev.pointerId);
         const p = relativo(ev); setArraste({ x0: p.x, y0: p.y, x1: p.x, y1: p.y });
       }}
       onPointerMove={(ev) => { if (arraste) { const p = relativo(ev); setArraste({ ...arraste, x1: p.x, y1: p.y }); } }}
       onPointerUp={() => {
         if (ret && ferramenta.tipo === "marcar" && ret.w > 0.005 && ret.h > 0.004) onMarcar({ pagina: numero, ...ret, cor: ferramenta.cor });
+        if (arraste && ferramenta.tipo === "seta" && Math.hypot(arraste.x1 - arraste.x0, arraste.y1 - arraste.y0) > 0.015)
+          onMarcar({ pagina: numero, x: arraste.x0, y: arraste.y0, w: arraste.x1 - arraste.x0, h: arraste.y1 - arraste.y0, cor: SETA });
         setArraste(null);
       }}
       style={tamanho ? { width: tamanho.w, aspectRatio: `${tamanho.w} / ${tamanho.h}` } : { width: 600, height: 800 }}
     >
       {perto && <canvas ref={tela} className="block h-full w-full" />}
-      {marcas.map((m) => (
+      <Setas setas={[...marcas.filter((m) => m.cor === SETA), ...(arraste && ferramenta.tipo === "seta" ? [{ id: -1, arquivo: "", pagina: numero, x: arraste.x0, y: arraste.y0, w: arraste.x1 - arraste.x0, h: arraste.y1 - arraste.y0, cor: SETA }] : [])]}
+        apagando={ferramenta.tipo === "apagar"} onApagar={onApagar} />
+      {marcas.filter((m) => m.cor !== SETA).map((m) => (
         <div key={m.id} onClick={() => ferramenta.tipo === "apagar" && onApagar(m.id)}
           className={`absolute rounded-[2px] mix-blend-multiply ${ferramenta.tipo === "apagar" ? "cursor-pointer hover:outline hover:outline-2 hover:outline-q1" : "pointer-events-none"}`}
           style={{ left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100}%`, height: `${m.h * 100}%`, background: CORES[m.cor]?.fundo }} />
@@ -338,6 +366,27 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
           style={{ left: `${ret.x * 100}%`, top: `${ret.y * 100}%`, width: `${ret.w * 100}%`, height: `${ret.h * 100}%`, background: CORES[ferramenta.cor].fundo }} />
       )}
     </div>
+  );
+}
+
+/** Setas desenhadas sobre a página (em %, acompanham o zoom). Com a borracha, clique numa seta para apagar. */
+function Setas({ setas, apagando, onApagar }: { setas: Marcacao[]; apagando: boolean; onApagar: (id: number) => void }) {
+  if (!setas.length) return null;
+  const pct = (v: number) => `${v * 100}%`;
+  return (
+    <svg className="pointer-events-none absolute inset-0 h-full w-full overflow-visible">
+      <defs>
+        <marker id="ponta-seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#c0392b" />
+        </marker>
+      </defs>
+      {setas.map((m) => (
+        <line key={m.id} x1={pct(m.x)} y1={pct(m.y)} x2={pct(m.x + m.w)} y2={pct(m.y + m.h)}
+          stroke="#c0392b" strokeWidth={3} strokeLinecap="round" markerEnd="url(#ponta-seta)" opacity={m.id < 0 ? 0.6 : 0.9}
+          className={apagando && m.id > 0 ? "pointer-events-auto cursor-pointer hover:opacity-50" : ""}
+          onClick={() => apagando && m.id > 0 && onApagar(m.id)} />
+      ))}
+    </svg>
   );
 }
 

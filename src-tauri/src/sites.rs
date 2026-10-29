@@ -6,7 +6,7 @@
 //! nada é enviado ou clicado sozinho.
 
 use serde::{Deserialize, Serialize};
-use tauri::{AppHandle, Manager, WebviewUrl, WebviewWindowBuilder};
+use tauri::{AppHandle, LogicalPosition, LogicalSize, Manager, WebviewUrl, WebviewWindowBuilder};
 
 const SERVICO: &str = "VerLex";
 
@@ -89,6 +89,40 @@ pub async fn abrir_site(app: AppHandle, id: String, url: String) -> Result<(), S
         construtor = construtor.initialization_script(&script_de_login(s.dominio, &c));
     }
     construtor.build().map(|_| ()).map_err(|e| e.to_string())
+}
+
+/// Site dentro da janela principal, num quadro ao lado da apostila (tela dividida).
+/// Cria o painel na primeira vez; depois só muda o tamanho e a posição (em pixels lógicos).
+#[tauri::command]
+pub async fn painel_site(app: AppHandle, id: String, url: String, x: f64, y: f64, largura: f64, altura: f64) -> Result<(), String> {
+    let s = site(&id)?;
+    let rotulo = format!("painel-{id}");
+    let posicao = LogicalPosition::new(x, y);
+    let tamanho = LogicalSize::new(largura.max(50.0), altura.max(50.0));
+    if let Some(painel) = app.get_webview(&rotulo) {
+        painel.set_position(posicao).map_err(|e| e.to_string())?;
+        return painel.set_size(tamanho).map_err(|e| e.to_string());
+    }
+    let destino: url::Url = url.parse().map_err(|e| format!("endereço inválido: {e}"))?;
+    if !destino.host_str().is_some_and(|h| h.ends_with(s.dominio)) {
+        return Err(format!("o endereço precisa ser do {}", s.titulo));
+    }
+    let janela = app.get_window("main").ok_or("janela principal não encontrada")?;
+    let mut construtor = tauri::webview::WebviewBuilder::new(&rotulo, WebviewUrl::External(destino));
+    if let Some(c) = ler_credencial(&id) {
+        construtor = construtor.initialization_script(&script_de_login(s.dominio, &c));
+    }
+    janela.add_child(construtor, posicao, tamanho).map(|_| ()).map_err(|e| e.to_string())
+}
+
+/// Fecha o quadro do site (ao tirá-lo da tela dividida ou fechar a apostila).
+#[tauri::command]
+pub fn fechar_painel_site(app: AppHandle, id: String) -> Result<(), String> {
+    site(&id)?;
+    match app.get_webview(&format!("painel-{id}")) {
+        Some(painel) => painel.close().map_err(|e| e.to_string()),
+        None => Ok(()),
+    }
 }
 
 /// Endereço que está aberto na janela do site, para guardar um filtro montado à mão.

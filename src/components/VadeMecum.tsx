@@ -43,7 +43,7 @@ function gravar(chave: string, valor: unknown) {
 const semAcento = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 /** Vade Mecum em janela própria: catálogo à esquerda, leitura em forma de livro à direita. */
-export default function VadeMecum() {
+export default function VadeMecum({ embutido = false }: { embutido?: boolean } = {}) {
   const [extras, setExtras] = useState<LeiCatalogo[]>(() => ler(CHAVE_EXTRAS, []));
   const [urls, setUrls] = useState<Record<string, string>>(() => ler(CHAVE_URLS, {}));
   const [filtro, setFiltro] = useState("");
@@ -91,7 +91,7 @@ export default function VadeMecum() {
   const alternar = () => setRecolhida((r) => { gravar("vademecum.recolhida", !r); return !r; });
 
   return (
-    <div className="flex h-screen bg-paper text-ink">
+    <div className={`flex ${embutido ? "h-full" : "h-screen"} bg-paper text-ink`}>
       {recolhida && (
         <button onClick={alternar} title="Mostrar a lista de leis" aria-label="Expandir barra lateral"
           className="flex w-9 shrink-0 flex-col items-center gap-2 border-r border-line bg-surface pt-4 text-ink-3 hover:text-ink">
@@ -115,7 +115,7 @@ export default function VadeMecum() {
         </div>
         <label className="relative mx-4 mt-4">
           <Search size={14} className="absolute left-3 top-3 text-ink-3" />
-          <input id="busca-lei" autoFocus value={filtro} onChange={(e) => setFiltro(e.target.value)}
+          <input id="busca-lei" autoFocus={!embutido} value={filtro} onChange={(e) => setFiltro(e.target.value)}
             placeholder="Encontre a lei: nome, número ou apelido"
             className="w-full rounded-md border border-line bg-paper py-2.5 pl-9 pr-3 text-[13.5px] outline-none placeholder:text-ink-3 focus:border-brass" />
         </label>

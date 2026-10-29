@@ -81,7 +81,7 @@ export default function App() {
 
   // F2 abre o Vade Mecum de qualquer tela
   useEffect(() => {
-    const tecla = (ev: KeyboardEvent) => { if (ev.key === "F2") { ev.preventDefault(); abrirVadeMecum(); } };
+    const tecla = (ev: KeyboardEvent) => { if (ev.key === "F2" && !document.querySelector("[data-leitor]")) { ev.preventDefault(); abrirVadeMecum(); } };
     window.addEventListener("keydown", tecla);
     return () => window.removeEventListener("keydown", tecla);
   }, []);

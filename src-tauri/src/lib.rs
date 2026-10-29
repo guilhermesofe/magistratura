@@ -768,6 +768,8 @@ pub fn run() {
             arquivos::salvar_audio,
             sites::abrir_como_app,
             sites::abrir_site,
+            sites::painel_site,
+            sites::fechar_painel_site,
             sites::endereco_do_site,
             sites::salvar_credencial,
             sites::apagar_credencial,
