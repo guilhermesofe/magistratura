@@ -33,6 +33,8 @@ export function linhasDoHtml(html: string): string[] {
   let s = html
     .replace(/<(head|script|style)[\s\S]*?<\/\1>/gi, " ")
     .replace(/<!--[\s\S]*?-->/g, " ")
+    // Quebras do código-fonte não são quebras do texto: o Planalto corta parágrafos no meio
+    .replace(/\s+/g, " ")
     .replace(/<(strike|s|del)\b[^>]*>/gi, INICIO_REV)
     .replace(/<\/(strike|s|del)>/gi, FIM_REV)
     .replace(/<br\s*\/?>/gi, "\n")

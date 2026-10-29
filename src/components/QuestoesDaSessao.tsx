@@ -25,7 +25,7 @@ export default function QuestoesDaSessao({ itemId, materiaId, inedita, onPendent
   if (!lista.length) {
     return (
       <section className="mt-10 flex items-center gap-2 rounded-md border border-line bg-surface px-4 py-3 text-[13px] text-ink-2">
-        <CircleCheck size={16} className="text-q4" /> Nenhuma questão pendente nesta aula: as que você já fez estão certas.
+        <CircleCheck size={16} className="text-q4" /> {daAula ? "Nenhuma questão pendente nesta aula: as que você já fez estão certas." : "Ainda não há questões cadastradas sobre o tema desta aula."}
       </section>
     );
   }
@@ -44,8 +44,8 @@ export default function QuestoesDaSessao({ itemId, materiaId, inedita, onPendent
       </div>
       <p className="mt-1 text-[12.5px] text-ink-3">
         {daAula
-          ? "Questões FGV sobre o conteúdo desta aula. Nas revisões voltam as que você errar."
-          : "Esta aula ainda não tem questões ligadas; estas são da mesma matéria."}
+          ? "Questões de juiz de direito sobre o conteúdo desta aula. Nas revisões voltam as que você errar."
+          : "Esta aula ainda não tem questões ligadas; estas são da matéria e tratam do tema da aula."}
       </p>
       <ol className="mt-3 flex flex-wrap gap-1.5">
         {lista.map((q, i) => (

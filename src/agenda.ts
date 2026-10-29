@@ -8,7 +8,10 @@ export interface ConfigAgenda {
   /** Sábado e domingo. */
   fimDeSemana: Periodo[];
   minutosAula: number;
+  /** Cada revisão: 30 min relendo a apostila + 20 min no método do dia. */
   minutosRevisao: number;
+  /** Intervalo entre uma revisão e a seguinte. */
+  pausaEntreRevisoes: number;
   minutosQuestoes: number;
   /** Revisar tudo o que já foi visto antes de começar aulas novas. */
   revisarAntes: boolean;
@@ -25,10 +28,11 @@ export const AGENDA_PADRAO: ConfigAgenda = {
   util: [{ inicio: "09:00", fim: "12:30", aulaNova: true }, { inicio: "19:00", fim: "22:30", aulaNova: false }],
   fimDeSemana: [{ inicio: "09:00", fim: "12:30", aulaNova: true }, { inicio: "14:30", fim: "18:00", aulaNova: true }, { inicio: "19:30", fim: "21:30", aulaNova: false }],
   minutosAula: 205, // até 6 blocos de 30 min de vídeo + 5 pausas de 5 min (3h25)
-  minutosRevisao: 20,
+  minutosRevisao: 50,
+  pausaEntreRevisoes: 10,
   minutosQuestoes: 30,
   revisarAntes: true,
-  minutosRevisaoGeral: 45,
+  minutosRevisaoGeral: 50,
   minutosTreino: 45,
   enamAte: "2026-11-29",
   minutosEnam: 60,
@@ -143,19 +147,21 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
       blocos.push(...blocosFixos(t, cfg, dia)); t += minutosFixos(cfg, dia); treinoFeito = true;
     }
     if (aulasHoje.length && fim - t >= cfg.minutosQuestoes) {
-      blocos.push({ inicio: hora(t), fim: hora(t + cfg.minutosQuestoes), tipo: "questoes", titulo: "Questões FGV das aulas de hoje", detalhe: aulasHoje.map((a) => a.titulo.split(" · ")[0] + " " + a.materia.replace("Direito ", "")).join(", ") });
+      blocos.push({ inicio: hora(t), fim: hora(t + cfg.minutosQuestoes), tipo: "questoes", titulo: "Questões de juiz de direito das aulas de hoje", detalhe: aulasHoje.map((a) => a.titulo.split(" · ")[0] + " " + a.materia.replace("Direito ", "")).join(", ") });
       t += cfg.minutosQuestoes;
     }
-    let desde = 0;
-    while (fila.length && fim - t >= fila[0].minutos) {
-      // Pausa de 10 min a cada ~90 min de revisão seguida (ajuda a manter o foco)
-      if (desde >= 90 && fim - t >= fila[0].minutos + 10) {
-        blocos.push({ inicio: hora(t), fim: hora(t + 10), tipo: "pausa", titulo: "Pausa: levantar, água, sem celular" });
-        t += 10; desde = 0;
+    let seguidas = 0;
+    const pausa = cfg.pausaEntreRevisoes ?? 10;
+    while (fila.length && fim - t >= fila[0].minutos + (seguidas ? pausa : 0)) {
+      // Intervalo entre uma revisão e outra (ajuda a manter o foco e a separar os temas)
+      if (seguidas && pausa) {
+        blocos.push({ inicio: hora(t), fim: hora(t + pausa), tipo: "pausa", titulo: "Intervalo: levantar, água, sem celular" });
+        t += pausa;
       }
       const { item, minutos, tipo } = fila.shift()!;
-      blocos.push({ inicio: hora(t), fim: hora(t + minutos), tipo: "revisao", titulo: item.titulo, detalhe: `${item.materia}${item.curso ? ` · ${item.curso}` : ""} · ${tipo} + questões`, itemId: item.id });
-      t += minutos; desde += minutos;
+      const apostila = Math.min(30, minutos);
+      blocos.push({ inicio: hora(t), fim: hora(t + minutos), tipo: "revisao", titulo: item.titulo, detalhe: `${item.materia}${item.curso ? ` · ${item.curso}` : ""} · ${tipo}: ${apostila} min relendo a apostila + ${minutos - apostila} min no método do dia`, itemId: item.id });
+      t += minutos; seguidas++;
     }
     if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "livre", titulo: fila.length || novas.length ? "Questões extras e curiosidades" : "Livre: questões, Vade Mecum ou descanso" });
   }
@@ -181,7 +187,7 @@ export function diasRevisaoGeral(cfg: ConfigAgenda, total: number, hoje = new Da
   let falta = total, dias = 0;
   while (falta > 0 && dias < 365) {
     // A revisão geral fica nos períodos sem aula nova (noite), depois do bloco fixo e das questões do dia
-    const cabe = periodosDoDia(cfg, d).reduce((n, p, i, ps) => p.aulaNova ? n : n + Math.max(0, Math.floor((min(p.fim) - min(p.inicio) - (ps.findIndex((x) => !x.aulaNova) === i ? minutosFixos(cfg, d) + cfg.minutosQuestoes : 0)) / (cfg.minutosRevisaoGeral + 5))), 0);
+    const cabe = periodosDoDia(cfg, d).reduce((n, p, i, ps) => p.aulaNova ? n : n + Math.max(0, Math.floor((min(p.fim) - min(p.inicio) - (ps.findIndex((x) => !x.aulaNova) === i ? minutosFixos(cfg, d) + cfg.minutosQuestoes : 0)) / (cfg.minutosRevisaoGeral + (cfg.pausaEntreRevisoes ?? 10)))), 0);
     falta -= cabe; dias++;
     if (falta > 0) d.setDate(d.getDate() + 1);
   }

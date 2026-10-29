@@ -37,4 +37,10 @@ describe("interpretação de lei do Planalto", () => {
   it("ignora cabeçalho e scripts do HTML", () => {
     expect(linhasDoHtml("<head><title>x</title></head><script>var a</script><p>Art. 1º Ok.</p>")).toEqual(["Art. 1º Ok."]);
   });
+  it("junta parágrafo quebrado no código-fonte (Art. 3º do CC)", () => {
+    const html = `<p>Art. 3<sup>o</sup>\r\n  S&atilde;o absolutamente\r\nincapazes de exercer os atos (Reda&ccedil;&atilde;o\r\ndada pela Lei n&ordm; 13.146, de\r\n2015)</p>`;
+    expect(linhasDoHtml(html)).toEqual(["Art. 3o São absolutamente incapazes de exercer os atos (Redação dada pela Lei nº 13.146, de 2015)"]);
+    const [b] = interpretarLei(html);
+    expect(b).toMatchObject({ tipo: "artigo", numero: "3" });
+  });
 });

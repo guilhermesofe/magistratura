@@ -1,3 +1,4 @@
+import { filtrarPorTema } from "./tema";
 import Database from "@tauri-apps/plugin-sql";
 import { invoke } from "@tauri-apps/api/core";
 import { proximaFsrs } from "./fsrs";
@@ -458,17 +459,17 @@ export async function importarCuriosidades(caminho: string): Promise<{ total: nu
 const SELECT_CURIOSIDADE = `SELECT c.id, c.numero, c.titulo, c.texto, c.referencias, c.atualizacao, m.nome AS materia
   FROM curiosidades c LEFT JOIN materias m ON m.id = c.materia_id`;
 
-/** As da aula; se a aula não tiver nenhuma, uma da matéria, que muda a cada dia. */
-export async function curiosidadesDoItem(itemId: number, materiaId: number): Promise<Curiosidade[]> {
+/**
+ * Curiosidades que falam do conteúdo da aula: as ligadas a ela e as da matéria, filtradas pelas
+ * palavras do título da aula. Se nenhuma tratar do tema, nenhuma aparece (melhor que uma solta).
+ */
+export async function curiosidadesDoItem(itemId: number, materiaId: number, limite = 3): Promise<Curiosidade[]> {
   const d = await db();
-  const daAula = await d.select<Curiosidade[]>(
-    `${SELECT_CURIOSIDADE} JOIN curiosidade_itens ci ON ci.curiosidade_id = c.id WHERE ci.item_id = $1 ORDER BY c.id`, [itemId]);
-  if (daAula.length) return daAula;
-  const dia = Math.floor(Date.now() / 86_400_000);
-  return d.select<Curiosidade[]>(
-    `${SELECT_CURIOSIDADE} WHERE c.materia_id = $1 ORDER BY c.id
-     LIMIT 1 OFFSET (($2 + $3) % MAX(1, (SELECT COUNT(*) FROM curiosidades WHERE materia_id = $1)))`,
-    [materiaId, dia, itemId]);
+  const [aula] = await d.select<{ titulo: string }[]>("SELECT titulo FROM itens WHERE id = $1", [itemId]);
+  const candidatas = await d.select<Curiosidade[]>(
+    `${SELECT_CURIOSIDADE} WHERE c.materia_id = $1
+        OR c.id IN (SELECT curiosidade_id FROM curiosidade_itens WHERE item_id = $2) ORDER BY c.id`, [materiaId, itemId]);
+  return filtrarPorTema(candidatas, aula?.titulo ?? "", (c) => `${c.titulo} ${c.titulo} ${c.texto}`, limite);
 }
 
 export async function todasCuriosidades(): Promise<Curiosidade[]> {
@@ -502,6 +503,12 @@ interface PacoteQuestoes {
   incidencia: { materia: string; curso: string; aula: number; questoes: number; tjmg: number; nivel: string }[];
 }
 
+/** Provas e matérias da Justiça do Trabalho (TRT, TST): fora do foco de juiz de direito. */
+export const RE_TRABALHISTA = /\b(TRT|TST)\b|Trabalh/i;
+export const eTrabalhista = (prova: string, materia: string | null) => RE_TRABALHISTA.test(prova) || RE_TRABALHISTA.test(materia ?? "");
+const SEM_TRABALHISTA = `q.prova NOT LIKE '%TRT%' AND q.prova NOT LIKE '%TST%' AND q.prova NOT LIKE '%Trabalh%'
+  AND COALESCE(m.nome, '') NOT LIKE '%Trabalh%'`;
+
 export async function importarQuestoes(caminho: string): Promise<{ total: number; comAula: number }> {
   const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as PacoteQuestoes;
   if (p.tipo !== "verlex-questoes") throw new Error("Este arquivo não é um pacote de questões do VerLex.");
@@ -509,6 +516,7 @@ export async function importarQuestoes(caminho: string): Promise<{ total: number
   const materias = new Map((await listarMaterias()).map((m) => [m.nome, m.id]));
   let comAula = 0;
   for (const q of p.questoes) {
+    if (eTrabalhista(q.prova, q.materia)) continue;
     const materiaId = materias.get(q.materia) ?? null;
     await d.execute(
       `INSERT INTO questoes (chave, prova, numero, materia_id, enunciado, alternativas, gabarito, comentario, trecho_apostila, apostila_ref)
@@ -554,7 +562,7 @@ export async function questoesDoItem(itemId: number): Promise<Questao[]> {
 }
 
 export async function listarQuestoes(): Promise<Questao[]> {
-  return converter(await (await db()).select<QuestaoBruta[]>(`${SELECT_QUESTAO} ORDER BY m.nome, q.prova, q.numero`));
+  return converter(await (await db()).select<QuestaoBruta[]>(`${SELECT_QUESTAO} WHERE ${SEM_TRABALHISTA} ORDER BY m.nome, q.prova, q.numero`));
 }
 
 export async function responderQuestao(questaoId: number, marcada: string, acertou: boolean) {
@@ -575,9 +583,25 @@ export async function questoesParaSessao(itemId: number, materiaId: number): Pro
   if (daAula.length) return { lista: daAula, daAula: true };
   const ligadas = (await d.select<{ n: number }[]>("SELECT COUNT(*) AS n FROM questao_itens WHERE item_id = $1", [itemId]))[0].n;
   if (ligadas) return { lista: [], daAula: true };
+  // Sem questões ligadas: as da matéria que tratam do tema da aula (pelas palavras do título)
+  const [aula] = await d.select<{ titulo: string }[]>("SELECT titulo FROM itens WHERE id = $1", [itemId]);
   const daMateria = converter(await d.select<QuestaoBruta[]>(
-    `SELECT * FROM (${SELECT_QUESTAO} WHERE q.materia_id = $1) WHERE respondidas = 0 ORDER BY id LIMIT 3`, [materiaId]));
-  return { lista: daMateria, daAula: false };
+    `SELECT * FROM (${SELECT_QUESTAO} WHERE q.materia_id = $1 AND ${SEM_TRABALHISTA}) WHERE respondidas = 0 ORDER BY id`, [materiaId]));
+  const doTema = filtrarPorTema(daMateria, aula?.titulo ?? "", (q) => `${q.enunciado} ${Object.values(q.alternativas).join(" ")} ${q.comentario}`, 5);
+  return { lista: doTema, daAula: false };
+}
+
+/** Questões das aulas assistidas hoje (botão "Ir" da programação). */
+export async function questoesDasAulas(itemIds: number[]): Promise<{ aula: string; lista: Questao[]; daAula: boolean }[]> {
+  const d = await db();
+  const out = [];
+  for (const id of itemIds) {
+    const [i] = await d.select<{ titulo: string; materia_id: number; materia: string }[]>(
+      "SELECT i.titulo, i.materia_id, m.nome AS materia FROM itens i JOIN materias m ON m.id = i.materia_id WHERE i.id = $1", [id]);
+    if (!i) continue;
+    out.push({ aula: `${i.titulo} · ${i.materia}`, ...(await questoesParaSessao(id, i.materia_id)) });
+  }
+  return out;
 }
 
 // ---------- Edital (cobertura por bloco) ----------
@@ -884,8 +908,8 @@ export interface Extra { tipo: "curiosidade" | "mnemonico" | "termo"; titulo: st
 
 export async function extrasDoItem(itemId: number): Promise<Extra[]> {
   const d = await db();
-  const cur = await d.select<Curiosidade[]>(
-    `${SELECT_CURIOSIDADE} JOIN curiosidade_itens ci ON ci.curiosidade_id = c.id WHERE ci.item_id = $1 ORDER BY c.id`, [itemId]);
+  const [aula] = await d.select<{ materia_id: number }[]>("SELECT materia_id FROM itens WHERE id = $1", [itemId]);
+  const cur = aula ? await curiosidadesDoItem(itemId, aula.materia_id, 6) : [];
   const mn = await mnemonicosDoItem(itemId, true);
   const gl = await glossarioDoItem(itemId, 30);
   return [

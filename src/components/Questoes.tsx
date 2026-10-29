@@ -1,11 +1,17 @@
 import { useEffect, useMemo, useState } from "react";
 import { open } from "@tauri-apps/plugin-dialog";
 import { BookOpen, Check, FileUp, X } from "lucide-react";
-import { importarQuestoes, listarQuestoes, responderQuestao, type Questao } from "../db";
+import { importarQuestoes, listarQuestoes, questoesDasAulas, responderQuestao, type Questao } from "../db";
+import type { PedidoQuestoes } from "./AgendaDia";
 import BateriaEnam from "./BateriaEnam";
 
 /** Aba de questões comentadas: importar o pacote e resolver por matéria e prova. */
-export default function Questoes({ onErro }: { onErro: (e: string) => void }) {
+export default function Questoes({ onErro, pedido }: { onErro: (e: string) => void; pedido?: PedidoQuestoes | null }) {
+  const [dasAulas, setDasAulas] = useState<{ aula: string; lista: Questao[]; daAula: boolean }[] | null>(null);
+  useEffect(() => {
+    if (pedido?.tipo !== "aulas") return setDasAulas(null);
+    questoesDasAulas(pedido.itemIds).then(setDasAulas).catch((e) => onErro(String(e)));
+  }, [pedido]);
   const [lista, setLista] = useState<Questao[]>([]);
   const [materia, setMateria] = useState("");
   const [prova, setProva] = useState("");
@@ -44,7 +50,7 @@ export default function Questoes({ onErro }: { onErro: (e: string) => void }) {
     <div>
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <div className="eyebrow">FGV · TJs, TRF-1 e TST</div>
+          <div className="eyebrow">Juiz de Direito · TJs (FGV, Vunesp, Cebraspe e outras)</div>
           <h1 className="mt-1 font-display text-[30px] font-normal tracking-tight">Questões comentadas</h1>
           {lista.length > 0 && (
             <p className="mt-1 text-[13.5px] text-ink-3">
@@ -58,7 +64,23 @@ export default function Questoes({ onErro }: { onErro: (e: string) => void }) {
         </button>
       </div>
       {aviso && <p className="mt-3 text-[13px] text-brass">{aviso}</p>}
-      {lista.length > 0 && <BateriaEnam lista={lista} onFim={carregar} />}
+      {dasAulas && (
+        <section className="mt-6">
+          <h2 className="font-display text-[22px] font-normal tracking-tight">Questões das aulas de hoje</h2>
+          {!dasAulas.length && <p className="mt-2 text-[13px] text-ink-3">Nenhuma aula nova na programação de hoje.</p>}
+          {dasAulas.map((a) => (
+            <div key={a.aula} className="mt-5">
+              <div className="eyebrow mb-1">{a.aula}</div>
+              <p className="mb-3 text-[12.5px] text-ink-3">
+                {a.lista.length ? (a.daAula ? "Questões ligadas a esta aula (inéditas ou que você errou)." : "Questões da matéria sobre o tema desta aula.")
+                  : "Nenhuma questão pendente sobre o tema desta aula."}
+              </p>
+              <div className="flex flex-col gap-4">{a.lista.map((q) => <CartaoQuestao key={q.id} q={q} />)}</div>
+            </div>
+          ))}
+        </section>
+      )}
+      {lista.length > 0 && <BateriaEnam lista={lista} onFim={carregar} iniciarCom={pedido?.tipo === "bateria" ? pedido.n : undefined} />}
       {lista.length === 0 ? (
         <p className="mt-10 text-[14px] text-ink-3">Nenhuma questão ainda. Importe o arquivo <b>verlex-questoes.json</b>.</p>
       ) : (

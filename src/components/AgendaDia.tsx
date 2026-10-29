@@ -1,15 +1,25 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { BookOpen, CalendarClock, Coffee, ListChecks, RotateCcw, Settings2 } from "lucide-react";
+import { ArrowRight, BookOpen, CalendarClock, Check, Coffee, ListChecks, RotateCcw, Settings2 } from "lucide-react";
 import type { ItemFila } from "../db";
-import { filaDoDia, filaRevisaoGeral, lerPreferencia, remarcarRevisoes, salvarPreferencia } from "../db";
+import { concluirInedita, filaDoDia, filaRevisaoGeral, lerPreferencia, registrarRevisao, remarcarRevisoes, salvarPreferencia } from "../db";
+import { BOTOES, dataLocal } from "../sm2";
+import { metodoDaRevisao } from "../metodos";
 import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, diluir, montarAgenda, ordenarIneditas, ordenarRevisaoGeral, previsao, priorizarRevisoes, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
 
 const CHAVE = "agenda.config";
+/** Versão da configuração: na 2, revisões de 50 min (30 de apostila + 20 de método) com 10 min entre elas. */
+const VERSAO = 2;
+
+/** Para onde levam os botões dos blocos de questões. */
+export type PedidoQuestoes = { tipo: "bateria"; n: number } | { tipo: "aulas"; itemIds: number[] };
 const ICONE = { aula: BookOpen, questoes: ListChecks, revisao: RotateCcw, pausa: Coffee, livre: Coffee } as const;
 const COR = { aula: "border-brass", questoes: "border-q4", revisao: "border-ink-3", pausa: "border-line", livre: "border-line" } as const;
 
 /** Programação do dia: horários, aula nova, questões e revisões, com previsão de término. */
-export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualizar }: { fila: ItemFila[]; onIniciar: (i: ItemFila) => void; onMeta?: (ids: number[]) => void; onAtualizar?: () => void }) {
+export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualizar, onQuestoes, onAviso }: {
+  fila: ItemFila[]; onIniciar: (i: ItemFila) => void; onMeta?: (ids: number[]) => void; onAtualizar?: () => void;
+  onQuestoes?: (p: PedidoQuestoes) => void; onAviso?: (msg: string) => void;
+}) {
   const [amanha, setAmanha] = useState(false);
   const [filaAmanha, setFilaAmanha] = useState<ItemFila[]>([]);
   const dataAmanha = useMemo(() => { const d = new Date(); d.setDate(d.getDate() + 1); return d; }, []);
@@ -25,8 +35,41 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
   useEffect(() => { filaRevisaoGeral().then(setGeral).catch(() => setGeral([])); }, [fila]);
 
   useEffect(() => {
-    lerPreferencia(CHAVE).then((v) => { if (v) try { setCfg({ ...AGENDA_PADRAO, ...JSON.parse(v) }); } catch { /* mantém o padrão */ } });
+    lerPreferencia(CHAVE).then((v) => {
+      if (!v) return;
+      try {
+        const salvo = JSON.parse(v);
+        if ((salvo.versao ?? 1) < VERSAO) {
+          Object.assign(salvo, { minutosRevisao: 50, minutosRevisaoGeral: 50, pausaEntreRevisoes: 10, versao: VERSAO });
+          salvarPreferencia(CHAVE, JSON.stringify(salvo)).catch(() => {});
+        }
+        setCfg({ ...AGENDA_PADRAO, ...salvo });
+      } catch { /* mantém o padrão */ }
+    });
   }, []);
+  // Blocos sem aula ligada (questões, treino, bateria) marcados como feitos hoje
+  const chaveFeitos = `agenda.feitos.${dataLocal()}`;
+  const [feitos, setFeitos] = useState<string[]>([]);
+  useEffect(() => { lerPreferencia(chaveFeitos).then((v) => setFeitos(v ? JSON.parse(v) : [])).catch(() => {}); }, [chaveFeitos]);
+  async function alternarFeito(chave: string) {
+    const novo = feitos.includes(chave) ? feitos.filter((f) => f !== chave) : [...feitos, chave];
+    setFeitos(novo);
+    await salvarPreferencia(chaveFeitos, JSON.stringify(novo));
+  }
+  async function concluirItem(item: ItemFila, qualidade?: number) {
+    try {
+      if (item.status === "inedita") {
+        await concluirInedita(item.id);
+        onAviso?.(`Aula concluída · Data Zero registrada. 1ª revisão amanhã.`);
+      } else {
+        const r = await registrarRevisao(item, qualidade ?? 4);
+        onAviso?.(`Revisão feita · próxima em ${r.intervalo} ${r.intervalo === 1 ? "dia" : "dias"}.`);
+      }
+      onAtualizar?.();
+    } catch (e) {
+      onAviso?.(`Não foi possível marcar como feita: ${e}`);
+    }
+  }
 
   const foco = emFocoEnam(cfg, new Date());
   const ineditas = useMemo(() => ordenarIneditas(fila.filter((i) => i.status === "inedita") as (ItemFila & { status: "inedita" })[], foco), [fila, foco]);
@@ -55,7 +98,7 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
 
   async function salvar(novo: ConfigAgenda) {
     setCfg(novo);
-    await salvarPreferencia(CHAVE, JSON.stringify(novo));
+    await salvarPreferencia(CHAVE, JSON.stringify({ ...novo, versao: VERSAO }));
   }
 
   return (
@@ -89,7 +132,16 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
       {editando && <EditorHorarios cfg={cfg} onSalvar={(c) => { salvar(c); setEditando(false); }} />}
 
       <ol className="overflow-hidden rounded-md border border-line bg-surface">
-        {blocos.map((b, i) => <LinhaBloco key={i} b={b} agora={agoraMin} item={!amanha && b.itemId ? porId.get(b.itemId) : undefined} onIniciar={onIniciar} />)}
+        {blocos.map((b, i) => {
+          const chave = `${b.tipo}|${b.titulo}`;
+          const item = !amanha && b.itemId ? porId.get(b.itemId) : undefined;
+          const irQuestoes = amanha || b.tipo !== "questoes" || !onQuestoes ? undefined
+            : /Bateria|Simulado/.test(b.titulo) ? () => onQuestoes({ tipo: "bateria", n: /Simulado/.test(b.titulo) ? 40 : Number(b.titulo.match(/(\d+) quest/)?.[1] ?? 16) })
+            : /aulas de hoje/.test(b.titulo) ? () => onQuestoes({ tipo: "aulas", itemIds: blocos.filter((x) => x.tipo === "aula" && x.itemId).map((x) => x.itemId!) })
+            : undefined;
+          return <LinhaBloco key={i} b={b} agora={agoraMin} item={item} onIniciar={onIniciar} onIrQuestoes={irQuestoes}
+            feito={feitos.includes(chave)} onFeito={amanha || b.tipo === "pausa" || b.tipo === "livre" ? undefined : item ? (q) => concluirItem(item, q) : () => alternarFeito(chave)} />;
+        })}
         {!blocos.length && <li className="px-4 py-6 text-center text-[13px] text-ink-3">Sem períodos de estudo configurados para hoje.</li>}
       </ol>
 
@@ -115,23 +167,44 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
 
 const paraMin = (h: string) => Number(h.slice(0, 2)) * 60 + Number(h.slice(3, 5));
 
-function LinhaBloco({ b, agora, item, onIniciar }: { b: Bloco; agora: number; item?: ItemFila; onIniciar: (i: ItemFila) => void }) {
+function LinhaBloco({ b, agora, item, onIniciar, onIrQuestoes, feito, onFeito }: {
+  b: Bloco; agora: number; item?: ItemFila; onIniciar: (i: ItemFila) => void;
+  onIrQuestoes?: () => void; feito: boolean; onFeito?: (qualidade?: number) => void;
+}) {
   const Icone = ICONE[b.tipo];
+  const [avaliando, setAvaliando] = useState(false);
   const passado = agora >= 0 && paraMin(b.fim) <= agora;
   const atual = paraMin(b.inicio) <= agora && agora < paraMin(b.fim);
+  const metodo = b.tipo === "revisao" && item ? metodoDaRevisao(item.n_revisoes ?? 0, item.id) : null;
+  const botao = "shrink-0 rounded-md border border-line px-2.5 py-1 text-[12px] font-medium text-ink-2 hover:border-brass hover:text-ink";
   return (
-    <li className={`flex items-center gap-4 border-l-2 px-4 py-3 [&:not(:first-child)]:border-t [&:not(:first-child)]:border-t-line ${COR[b.tipo]} ${passado ? "opacity-45" : ""} ${atual ? "bg-brass/10" : ""}`}>
+    <li className={`flex items-center gap-4 border-l-2 px-4 py-3 [&:not(:first-child)]:border-t [&:not(:first-child)]:border-t-line ${COR[b.tipo]} ${passado || feito ? "opacity-45" : ""} ${atual ? "bg-brass/10" : ""}`}>
       <span className="num w-[92px] shrink-0 text-[12.5px] text-ink-3">{b.inicio}–{b.fim}{atual && <span className="mt-0.5 block text-[10.5px] font-semibold uppercase tracking-wide text-brass">agora</span>}</span>
       <Icone size={15} strokeWidth={1.75} className="shrink-0 text-ink-3" />
       <span className="min-w-0 flex-1">
-        <span className="block truncate text-[14px] font-medium">{b.titulo}</span>
+        <span className={`block truncate text-[14px] font-medium ${feito ? "line-through" : ""}`}>{b.titulo}</span>
         {b.detalhe && <span className="block truncate text-[12px] text-ink-3">{b.detalhe}</span>}
+        {metodo && <span className="block truncate text-[12px] text-brass">Método do dia: {metodo.nome}</span>}
       </span>
-      {item && (
-        <button onClick={() => onIniciar(item)} className="shrink-0 rounded-md border border-line px-2.5 py-1 text-[12px] font-medium text-ink-2 hover:border-brass hover:text-ink">
-          Começar
-        </button>
+      {onIrQuestoes && !feito && (
+        <button onClick={onIrQuestoes} className={`${botao} flex items-center gap-1`}>Ir <ArrowRight size={12} /></button>
       )}
+      {item && !avaliando && <button onClick={() => onIniciar(item)} className={botao}>Começar</button>}
+      {onFeito && (item?.status === "revisao" ? (
+        avaliando ? (
+          <span className="flex shrink-0 items-center gap-1">
+            {BOTOES.map((x) => (
+              <button key={x.tecla} onClick={() => { setAvaliando(false); onFeito(x.qualidade); }} className={botao}>{x.rotulo}</button>
+            ))}
+            <button onClick={() => setAvaliando(false)} className="px-1 text-[12px] text-ink-3 hover:text-ink">×</button>
+          </span>
+        ) : (
+          <button onClick={() => setAvaliando(true)} title="Marcar a revisão como feita e dizer como foi" className={`${botao} flex items-center gap-1`}><Check size={12} /> Feita</button>
+        )
+      ) : (
+        <button onClick={() => onFeito()} title={feito ? "Desmarcar" : "Marcar como feito"}
+          className={`${botao} flex items-center gap-1 ${feito ? "border-q4 text-q4" : ""}`}><Check size={12} /> {feito ? "Feito" : item ? "Concluir" : "Feito"}</button>
+      ))}
     </li>
   );
 }
@@ -165,8 +238,9 @@ function EditorHorarios({ cfg, onSalvar }: { cfg: ConfigAgenda; onSalvar: (c: Co
       {lista("fimDeSemana", "Sábado e domingo")}
       <div className="flex flex-wrap items-center gap-3 text-[12.5px] text-ink-2 sm:col-span-2">
         <label>Duração da aula (min) <input type="number" className={`${campo} w-16`} value={c.minutosAula} onChange={(e) => setC({ ...c, minutosAula: Number(e.target.value) || 205 })} /></label>
-        <label>Cada revisão (min) <input type="number" className={`${campo} w-14`} value={c.minutosRevisao} onChange={(e) => setC({ ...c, minutosRevisao: Number(e.target.value) || 20 })} /></label>
-        <label>Revisão geral (min) <input type="number" className={`${campo} w-14`} value={c.minutosRevisaoGeral} onChange={(e) => setC({ ...c, minutosRevisaoGeral: Number(e.target.value) || 45 })} /></label>
+        <label>Cada revisão (min) <input type="number" className={`${campo} w-14`} value={c.minutosRevisao} onChange={(e) => setC({ ...c, minutosRevisao: Number(e.target.value) || 50 })} /></label>
+        <label>Intervalo entre revisões (min) <input type="number" className={`${campo} w-14`} value={c.pausaEntreRevisoes} onChange={(e) => setC({ ...c, pausaEntreRevisoes: Number(e.target.value) || 0 })} /></label>
+        <label>Revisão geral (min) <input type="number" className={`${campo} w-14`} value={c.minutosRevisaoGeral} onChange={(e) => setC({ ...c, minutosRevisaoGeral: Number(e.target.value) || 50 })} /></label>
         <label className="flex items-center gap-1"><input type="checkbox" checked={c.revisarAntes} onChange={(e) => setC({ ...c, revisarAntes: e.target.checked })} /> revisar tudo antes das aulas novas</label>
         <label>Foco ENAM até <input type="date" className={campo} value={c.enamAte ?? ""} onChange={(e) => setC({ ...c, enamAte: e.target.value || null })} /></label>
         <label>Bateria ENAM (min) <input type="number" className={`${campo} w-14`} value={c.minutosEnam} onChange={(e) => setC({ ...c, minutosEnam: Number(e.target.value) || 60 })} /></label>

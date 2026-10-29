@@ -42,11 +42,6 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
     return () => { document.documentElement.style.overflow = antes; };
   }, []);
 
-  // Gatilho sonoro: no estudo teórico, abre a trilha no navegador logado (YouTube Premium)
-  useEffect(() => {
-    if (item.fonte === "pdf" && item.gatilho_sonoro) abrirTrilha();
-  }, [item.id]);
-
   async function irPara(site: IdSite) {
     try {
       await abrirSite(site, destino(site, item, await lerPreferencia(CHAVE_MODELO(site))));
@@ -145,6 +140,15 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
                 ? "Leia a aula com a trilha tocando. Ao concluir, a Data Zero é registrada e a primeira revisão fica para amanhã."
                 : "Releia os pontos centrais e avalie o quanto você lembrou antes de abrir o material."}
             </p>
+            {item.gatilho_sonoro && (
+              <p className="mt-3 flex items-center gap-2 text-[13px] text-ink-3">
+                <Music size={13} className="text-brass" /> Sugestão de trilha:
+                <button onClick={abrirTrilha} className="font-medium text-ink-2 underline decoration-brass/50 underline-offset-2 hover:text-ink">
+                  {nomeDaTrilha(item.gatilho_sonoro, item.materia)}
+                </button>
+                <span className="text-[12px]">(abre só se você clicar)</span>
+              </p>
+            )}
             {item.caminho_pdf && (
               <Acao onClick={() => openPath(item.caminho_pdf!).catch((e) => onErro(String(e)))} Icone={BookOpen}
                 titulo="Abrir PDF vinculado" detalhe={item.caminho_pdf} />
@@ -267,4 +271,9 @@ function Acao({ onClick, Icone, titulo, detalhe }: {
       <ArrowUpRight size={16} className="text-ink-3 transition-colors group-hover:text-brass" />
     </button>
   );
+}
+
+/** Nome legível da trilha: o texto cadastrado, ou "Trilha de Direito Civil" quando é só um link. */
+function nomeDaTrilha(gatilho: string, materia: string) {
+  return /^https?:\/\/|^[\w-]{11,}$/.test(gatilho.trim()) ? `Trilha de ${materia}` : gatilho.trim();
 }

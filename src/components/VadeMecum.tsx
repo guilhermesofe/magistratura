@@ -479,8 +479,8 @@ function Lacuna({ s }: { s: string }) {
 function Realce({ s, marcas, onRemover }: { s: string; marcas: VmMarca[]; onRemover: (id: number) => void }) {
   const faixas: { a: number; b: number; m: VmMarca }[] = [];
   for (const m of marcas) {
-    for (let k = s.indexOf(m.trecho); k !== -1; k = s.indexOf(m.trecho, k + 1))
-      if (!faixas.some((f) => k < f.b && k + m.trecho.length > f.a)) faixas.push({ a: k, b: k + m.trecho.length, m });
+    for (const [a, b] of faixasDaMarca(s, m.trecho))
+      if (!faixas.some((f) => a < f.b && b > f.a)) faixas.push({ a, b, m });
   }
   if (!faixas.length) return <>{s}</>;
   faixas.sort((x, y) => x.a - y.a);
@@ -494,6 +494,25 @@ function Realce({ s, marcas, onRemover }: { s: string; marcas: VmMarca[]; onRemo
   }
   out.push(s.slice(i));
   return <>{out}</>;
+}
+
+/**
+ * Onde o trecho marcado cai neste pedaço de texto. A seleção pode atravessar linhas, incisos e
+ * notas do Planalto, então vale também o pedaço inteiro dentro dela, o começo ou o fim.
+ */
+export function faixasDaMarca(s: string, trechoBruto: string): [number, number][] {
+  const t = trechoBruto.replace(/\s+/g, " ").trim();
+  if (t.length < 2) return [];
+  const out: [number, number][] = [];
+  for (let k = s.indexOf(t); k !== -1; k = s.indexOf(t, k + t.length)) out.push([k, k + t.length]);
+  if (out.length) return out;
+  const nucleo = s.trim();
+  if (nucleo.length >= 2 && t.includes(nucleo)) { const k = s.indexOf(nucleo); return [[k, k + nucleo.length]]; }
+  // fim deste pedaço = começo da seleção
+  for (let n = Math.min(s.length, t.length - 1); n >= 3; n--) if (s.endsWith(t.slice(0, n))) return [[s.length - n, s.length]];
+  // começo deste pedaço = fim da seleção
+  for (let n = Math.min(s.length, t.length - 1); n >= 3; n--) if (s.startsWith(t.slice(t.length - n))) return [[0, n]];
+  return [];
 }
 
 /** Anotações do artigo, logo abaixo dele: criar, editar e excluir. */
