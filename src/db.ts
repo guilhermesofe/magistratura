@@ -982,3 +982,15 @@ export async function salvarFolha(f: { id?: number; item_id: number; lembrado: s
   const r = await d.execute("INSERT INTO folhas (item_id, lembrado, faltou) VALUES ($1, $2, $3)", [f.item_id, f.lembrado, f.faltou]);
   return Number(r.lastInsertId);
 }
+
+/** Mapa mental ou quadro comparativo da aula, guardados como JSON. */
+export async function lerDocMetodo<T>(tabela: "mapas" | "quadros", itemId: number): Promise<T | null> {
+  const r = await (await db()).select<{ dados: string }[]>(`SELECT dados FROM ${tabela} WHERE item_id = $1`, [itemId]);
+  return r[0] ? (JSON.parse(r[0].dados) as T) : null;
+}
+export async function salvarDocMetodo(tabela: "mapas" | "quadros", itemId: number, dados: unknown) {
+  await (await db()).execute(
+    `INSERT INTO ${tabela} (item_id, dados) VALUES ($1, $2)
+     ON CONFLICT (item_id) DO UPDATE SET dados = excluded.dados, alterado_em = datetime('now','localtime')`,
+    [itemId, JSON.stringify(dados)]);
+}

@@ -746,6 +746,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/123_cartoes_e_folhas.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 124,
+            description: "mapa mental e quadro comparativo",
+            sql: include_str!("../migrations/124_mapas_e_quadros.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

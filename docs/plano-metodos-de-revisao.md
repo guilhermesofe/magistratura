@@ -29,7 +29,7 @@ Tudo o que for produzido (mapa, cartões, áudio, folha) fica salvo na aula e re
 
 ## Ordem de entrega (proposta)
 1. **Fase 1 (feita em 29/10/2026):** fluxo cronometrado 30 + 20 que só avisa, troca manual do método, Flashcards e Folha em branco.
-2. **Fase 2:** Mapa mental e quadro comparativo.
+2. **Fase 2 (feita em 29/10/2026):** Mapa mental e quadro comparativo.
 3. **Fase 3:** Repetição em áudio e Feynman (gravador).
 4. **Fase 4:** Mnemônicos e ajustes no rodízio (os métodos que você mais erra aparecem mais).
 

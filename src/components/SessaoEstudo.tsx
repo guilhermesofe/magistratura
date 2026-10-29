@@ -205,7 +205,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
 
         {(item.status === "revisao" || item.fonte === "pdf") && <Conexoes itemId={item.id} materiaId={item.materia_id} onErro={onErro} />}
 
-        {item.status === "revisao" && <MetodoRevisao itemId={item.id} revisoesFeitas={item.n_revisoes ?? 0} onErro={onErro} />}
+        {item.status === "revisao" && <MetodoRevisao itemId={item.id} titulo={item.titulo} revisoesFeitas={item.n_revisoes ?? 0} onErro={onErro} />}
         <Anotacoes materiaId={item.materia_id} itemId={item.id} titulo="Minhas anotações desta aula e da matéria" onErro={onErro} />
         <MnemonicosDaAula itemId={item.id} daMateria={item.status === "revisao" && metodoDaRevisao(item.n_revisoes ?? 0, item.id).id === "mnemonicos"} onErro={onErro} />
         {(item.status === "revisao" || item.fonte === "pdf") && (

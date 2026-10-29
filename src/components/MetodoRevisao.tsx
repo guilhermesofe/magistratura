@@ -3,15 +3,19 @@ import { Brain } from "lucide-react";
 import { METODOS, metodoDaRevisao } from "../metodos";
 import Flashcards from "./Flashcards";
 import FolhaEmBranco from "./FolhaEmBranco";
+import MapaMental from "./MapaMental";
+import QuadroComparativo from "./QuadroComparativo";
+import { temaDaAula } from "../sites";
 
 /**
  * Método desta revisão: vem do rodízio (muda a cada revisão), mas dá para trocar na hora.
- * Flashcards e folha em branco são feitos aqui mesmo; os demais ainda mostram o roteiro.
+ * Flashcards, folha em branco, mapa mental e quadro comparativo são feitos aqui mesmo; os demais ainda mostram o roteiro.
  */
-export default function MetodoRevisao({ itemId, revisoesFeitas, onErro }: { itemId: number; revisoesFeitas: number; onErro: (e: string) => void }) {
+export default function MetodoRevisao({ itemId, titulo, revisoesFeitas, onErro }: { itemId: number; titulo: string; revisoesFeitas: number; onErro: (e: string) => void }) {
   const sugerido = metodoDaRevisao(revisoesFeitas, itemId);
   const [id, setId] = useState(sugerido.id);
   const m = METODOS.find((x) => x.id === id) ?? sugerido;
+  const [aba, setAba] = useState<"mapa" | "quadro">("mapa");
   return (
     <section id="metodo-do-dia" className="mt-10 scroll-mt-20 rounded-md border border-brass/40 bg-surface p-5">
       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -25,6 +29,16 @@ export default function MetodoRevisao({ itemId, revisoesFeitas, onErro }: { item
       <p className="text-[13px] text-ink-3">{m.resumo}</p>
       {m.id === "flashcards" ? <Flashcards itemId={itemId} onErro={onErro} />
         : m.id === "folha-em-branco" ? <FolhaEmBranco itemId={itemId} onErro={onErro} />
+        : m.id === "mapa" ? (
+          <>
+            <span className="mt-3 inline-flex overflow-hidden rounded-md border border-line text-[12.5px]">
+              {(["mapa", "quadro"] as const).map((a) => (
+                <button key={a} onClick={() => setAba(a)} className={`px-3 py-1 ${aba === a ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>{a === "mapa" ? "Mapa mental" : "Quadro comparativo"}</button>
+              ))}
+            </span>
+            {aba === "mapa" ? <MapaMental itemId={itemId} tema={temaDaAula(titulo)} onErro={onErro} /> : <QuadroComparativo itemId={itemId} onErro={onErro} />}
+          </>
+        )
         : (
           <ol className="mt-3 list-decimal pl-5 text-[14px] leading-relaxed text-ink-2">
             {m.passos.map((p) => <li key={p} className="mb-1">{p}</li>)}
