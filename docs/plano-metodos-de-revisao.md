@@ -22,7 +22,7 @@ Tudo o que for produzido (mapa, cartões, áudio, folha) fica salvo na aula e re
 | Flashcards | Editor de cartões da aula (frente/verso) e sessão de perguntas com virar cartão. Cada cartão tem o próprio agendamento. Sugestões de perguntas a partir dos negritos e títulos da apostila. |
 | Folha em branco | Folha cronometrada (10 min) sem a apostila; depois a apostila abre ao lado e você completa em outra cor. O que ficou na outra cor vira flashcard com 1 clique. |
 | Mapa mental | Editor de mapa: tema no centro, galhos arrastáveis, cores, ligações e notas. Tem também um quadro comparativo editável (ex.: prescrição × decadência). Exporta em PNG. |
-| Repetição em áudio | Gravador do resumo falado da aula. Depois toca em loop, com pausas para você responder em voz alta antes de ouvir. Opção de leitura em voz sintetizada dos seus cartões e marcações. |
+| Repetição em áudio | 1) Você **escreve** de 5 a 10 frases-chave da aula (o programa não deixa avançar sem elas). 2) **Lê em voz alta** cada frase e grava. 3) Na revisão seguinte, o áudio toca só o começo da frase e pausa: você completa em voz alta antes de ouvir o resto. |
 | Feynman / prova oral | Pergunta da banca na tela, gravação de 5 min, checklist dos tópicos que deviam aparecer e regravação só dos pontos fracos (aproveita o gravador do Treino). |
 | Mnemônicos | Criador de sigla/frase/imagem para listas e prazos da aula; teste "complete a lista" nas revisões seguintes. |
 | Bateria intercalada | Já existe: questões da aula misturadas com as de outra matéria. |
@@ -33,7 +33,8 @@ Tudo o que for produzido (mapa, cartões, áudio, folha) fica salvo na aula e re
 3. **Fase 3:** Repetição em áudio e Feynman (gravador).
 4. **Fase 4:** Mnemônicos e ajustes no rodízio (os métodos que você mais erra aparecem mais).
 
-## Decisões para você
-- O rodízio continua automático, ou você escolhe o método na hora?
-- Na repetição em áudio: só a sua voz, ou também voz sintetizada?
-- O cronômetro troca de etapa sozinho, ou só avisa?
+## Decisões tomadas (29/10/2026)
+- Método do dia: rodízio automático, com troca manual se quiser.
+- Áudio: sem voz sintetizada; o programa obriga a escrever e ler em voz alta (efeito de produção + geração + recuperação).
+- Cronômetro: só avisa ao fim dos 30 min; você troca de etapa quando quiser.
+- Questões: importador das provas e gabaritos oficiais dos TJs (2018+), com comentários escritos à parte.
