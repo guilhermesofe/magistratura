@@ -38,3 +38,6 @@ Tudo o que for produzido (mapa, cartões, áudio, folha) fica salvo na aula e re
 - Áudio: sem voz sintetizada; o programa obriga a escrever e ler em voz alta (efeito de produção + geração + recuperação).
 - Cronômetro: só avisa ao fim dos 30 min; você troca de etapa quando quiser.
 - Questões: importador das provas e gabaritos oficiais dos TJs (2018+), com comentários escritos à parte.
+  - Usar sempre o **gabarito definitivo** (pós-recursos), não o preliminar.
+  - Questão **anulada**: não entra nas baterias nem conta acerto/erro; fica guardada com a marca "Anulada" e o motivo, se a banca publicar.
+  - Questão com **gabarito alterado** após recurso: entra com a letra definitiva e o aviso "gabarito alterado de X para Y" (costuma ser ponto polêmico, bom para revisar).
