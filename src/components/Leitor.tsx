@@ -4,7 +4,7 @@ import { createPortal } from "react-dom";
 import * as pdfjs from "pdfjs-dist";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
-import { BookA, Eraser, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
+import { BookA, Eraser, PanelRightClose, PanelRightOpen, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { excluirMarcacao, excluirNotaPdf, extrasDoItem, listarMarcacoes, listarNotasPdf, salvarMarcacao, salvarNotaPdf } from "../db";
 import { ancorar, type Ancora, type PaginaTexto } from "../ancoras";
@@ -46,6 +46,11 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
   const [doc, setDoc] = useState<PDFDocumentProxy | null>(null);
   const [erro, setErro] = useState<string | null>(null);
   const [nivel, setNivel] = useState(2);
+  // Termos e curiosidades ao lado da página: em cartões ou recolhidos em ícones (preferência lembrada)
+  const [recolhidos, setRecolhidos] = useState(() => { try { return localStorage.getItem("leitor.extras") === "recolhidos"; } catch { return false; } });
+  function alternarExtras() {
+    setRecolhidos((r) => { try { localStorage.setItem("leitor.extras", r ? "abertos" : "recolhidos"); } catch { /* sem armazenamento */ } return !r; });
+  }
   const [pagina, setPagina] = useState(1);
   const rolagem = useRef<HTMLDivElement>(null);
   const [marcas, setMarcas] = useState<Marcacao[]>([]);
@@ -202,6 +207,12 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
             <StickyNote size={13} />
           </button>
         </div>
+        {ancoras.length > 0 && (
+          <button onClick={alternarExtras} title={recolhidos ? "Mostrar termos e curiosidades em cartões" : "Recolher termos e curiosidades em ícones"}
+            className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
+            {recolhidos ? <PanelRightOpen size={13} /> : <PanelRightClose size={13} />} Termos
+          </button>
+        )}
         <BotoesPaineis abertos={paineis} onAlternar={alternarPainel} />
         <button onClick={onAbrirFora} className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
           <ExternalLink size={13} /> Abrir fora
@@ -229,12 +240,12 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
-          <div className={`flex flex-col items-center gap-4 px-4 py-6 ${ancoras.length || notas.length ? "lg:pr-[300px]" : ""}`}>
+          <div className={`flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${ancoras.length ? (recolhidos ? "lg:pr-[52px]" : "lg:pr-[300px]") : ""}`}>
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
                 notas={notas.filter((n) => n.pagina === i + 1)} onNota={gravarNota} onApagarNota={apagarNota}
-                ancoras={ancoras.filter((a) => a.pagina === i + 1)} />
+                ancoras={ancoras.filter((a) => a.pagina === i + 1)} recolhidos={recolhidos} />
             ))}
           </div>
         )}
@@ -247,7 +258,7 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
   );
 }
 
-function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, ancoras }: {
+function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, ancoras, recolhidos }: {
   doc: PDFDocumentProxy;
   numero: number;
   escala: number;
@@ -261,6 +272,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
   onNota: (n: { id?: number; pagina: number; x: number; y: number; texto: string }) => Promise<void>;
   onApagarNota: (id: number) => void;
   ancoras: Ancora[];
+  recolhidos: boolean;
 }) {
   const [rascunho, setRascunho] = useState<{ x: number; y: number } | null>(null);
   const [arraste, setArraste] = useState<{ x0: number; y0: number; x1: number; y1: number } | null>(null);
@@ -328,7 +340,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
     <div
       ref={caixa}
       data-pagina={numero}
-      className={`relative max-w-full bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] ${ferramenta.tipo === "marcar" || ferramenta.tipo === "seta" ? "cursor-crosshair select-none" : ferramenta.tipo === "nota" ? "cursor-copy" : ""}`}
+      className={`relative shrink-0 bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] ${ferramenta.tipo === "marcar" || ferramenta.tipo === "seta" ? "cursor-crosshair select-none" : ferramenta.tipo === "nota" ? "cursor-copy" : ""}`}
       onPointerDown={(ev) => {
         if (ferramenta.tipo === "nota" && ev.target === ev.currentTarget || (ferramenta.tipo === "nota" && (ev.target as HTMLElement).tagName === "CANVAS")) {
           const p = relativo(ev); setRascunho({ x: p.x, y: p.y }); return;
@@ -360,7 +372,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
           onSalvar={async (texto) => { await onNota({ pagina: numero, x: rascunho.x, y: rascunho.y, texto }); setRascunho(null); }}
           onApagar={() => setRascunho(null)} />
       )}
-      {espalhar(ancoras, tamanho ? 74 / tamanho.h : 0.08).map((a, k) => <CaixaExtra key={k} ancora={a} />)}
+      {espalhar(ancoras, tamanho ? 74 / tamanho.h : 0.08).map((a, k) => <CaixaExtra key={k} ancora={a} recolhida={recolhidos} />)}
       {ret && ferramenta.tipo === "marcar" && (
         <div className="pointer-events-none absolute mix-blend-multiply"
           style={{ left: `${ret.x * 100}%`, top: `${ret.y * 100}%`, width: `${ret.w * 100}%`, height: `${ret.h * 100}%`, background: CORES[ferramenta.cor].fundo }} />
@@ -431,9 +443,27 @@ function espalhar(ancoras: Ancora[], passo: number): Ancora[] {
 }
 
 /** Caixa de curiosidade, mnemônico ou termo ao lado do trecho da página que fala dele. */
-function CaixaExtra({ ancora }: { ancora: Ancora }) {
+function CaixaExtra({ ancora, recolhida }: { ancora: Ancora; recolhida: boolean }) {
   const [aberta, setAberta] = useState(false);
   const e = ESTILO_EXTRA[ancora.extra.tipo];
+  // Recolhida: só o ícone ao lado da página; o clique abre o cartão por cima, sem ocupar espaço fixo
+  if (recolhida) return (
+    <div className={`absolute left-full ml-2 hidden lg:block ${aberta ? "z-30" : "z-10"}`} style={{ top: `${ancora.y * 100}%` }} onPointerDown={(ev) => ev.stopPropagation()}>
+      <button onClick={() => setAberta((a) => !a)} title={`${e.rotulo}: ${ancora.extra.titulo}`} aria-label={`${e.rotulo}: ${ancora.extra.titulo}`}
+        className={`grid h-7 w-7 place-items-center rounded-md border-l-2 bg-surface text-ink-3 shadow-sm hover:text-ink ${e.cor}`}>
+        <e.Icone size={13} />
+      </button>
+      {aberta && (
+        <button onClick={() => setAberta(false)} className="absolute right-0 top-8 block w-[270px] overflow-hidden rounded-md bg-surface text-left text-[12.5px] shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]">
+          <span className={`block border-l-2 px-3 py-2 ${e.cor}`}>
+            <span className="flex items-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-wide text-ink-3"><e.Icone size={12} /> {e.rotulo}</span>
+            <span className="mt-0.5 block font-medium text-ink">{ancora.extra.titulo}</span>
+            <span className="mt-1.5 block whitespace-pre-wrap leading-relaxed text-ink-2">{ancora.extra.texto.slice(0, 1600)}</span>
+          </span>
+        </button>
+      )}
+    </div>
+  );
   return (
     <div className={`absolute left-full ml-3 hidden w-[270px] lg:block ${aberta ? "z-30" : "z-10"}`} style={{ top: `${ancora.y * 100}%` }} onPointerDown={(ev) => ev.stopPropagation()}>
       <button onClick={() => setAberta((a) => !a)} className={`block w-full overflow-hidden rounded-md bg-surface text-left text-[12.5px] ${aberta ? "shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]" : "shadow-sm"}`}>
