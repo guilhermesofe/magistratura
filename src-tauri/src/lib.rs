@@ -764,6 +764,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/126_audio_e_feynman.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 127,
+            description: "mnemônicos próprios",
+            sql: include_str!("../migrations/127_meus_mnemonicos.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

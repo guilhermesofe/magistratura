@@ -6,12 +6,13 @@ import FolhaEmBranco from "./FolhaEmBranco";
 import MapaMental from "./MapaMental";
 import RepeticaoAudio from "./RepeticaoAudio";
 import Feynman from "./Feynman";
+import CriadorMnemonicos from "./CriadorMnemonicos";
 import QuadroComparativo from "./QuadroComparativo";
 import { temaDaAula } from "../sites";
 
 /**
  * Método desta revisão: vem do rodízio (muda a cada revisão), mas dá para trocar na hora.
- * Flashcards, folha em branco, mapa mental, quadro comparativo, repetição em áudio e Feynman são feitos aqui mesmo; os demais ainda mostram o roteiro.
+ * Flashcards, folha em branco, mapa mental, quadro comparativo, repetição em áudio, Feynman e mnemônicos são feitos aqui mesmo; a bateria intercalada mostra o roteiro.
  */
 export default function MetodoRevisao({ itemId, titulo, revisoesFeitas, onErro }: { itemId: number; titulo: string; revisoesFeitas: number; onErro: (e: string) => void }) {
   const sugerido = metodoDaRevisao(revisoesFeitas, itemId);
@@ -31,6 +32,7 @@ export default function MetodoRevisao({ itemId, titulo, revisoesFeitas, onErro }
       <p className="text-[13px] text-ink-3">{m.resumo}</p>
       {m.id === "flashcards" ? <Flashcards itemId={itemId} onErro={onErro} />
         : m.id === "folha-em-branco" ? <FolhaEmBranco itemId={itemId} onErro={onErro} />
+        : m.id === "mnemonicos" ? <CriadorMnemonicos itemId={itemId} onErro={onErro} />
         : m.id === "audio" ? <RepeticaoAudio itemId={itemId} onErro={onErro} />
         : m.id === "feynman" ? <Feynman itemId={itemId} tema={temaDaAula(titulo)} onErro={onErro} />
         : m.id === "mapa" ? (

@@ -1045,3 +1045,26 @@ export async function salvarFeynman(f: { id?: number; item_id: number; pergunta:
   return Number((await d.execute("INSERT INTO feynman (item_id, pergunta, audio, segundos, topicos) VALUES ($1, $2, $3, $4, $5)",
     [f.item_id, f.pergunta, f.audio, f.segundos, JSON.stringify(f.topicos)])).lastInsertId);
 }
+
+// ---------- Fase 4: mnemônicos próprios ----------
+
+export interface MeuMnemonico { id: number; item_id: number; tema: string; itens: string[]; tecnica: "sigla" | "frase" | "imagem"; criacao: string; dispositivo: string | null; acertos: number; erros: number }
+
+export async function meusMnemonicos(itemId: number): Promise<MeuMnemonico[]> {
+  const r = await (await db()).select<(Omit<MeuMnemonico, "itens"> & { itens: string })[]>(
+    "SELECT * FROM meus_mnemonicos WHERE item_id = $1 ORDER BY (erros - acertos) DESC, id", [itemId]);
+  return r.map((x) => ({ ...x, itens: JSON.parse(x.itens) }));
+}
+export async function salvarMeuMnemonico(m: Omit<MeuMnemonico, "id" | "acertos" | "erros"> & { id?: number }): Promise<number> {
+  const d = await db();
+  const v = [m.tema, JSON.stringify(m.itens), m.tecnica, m.criacao, m.dispositivo];
+  if (m.id) {
+    await d.execute("UPDATE meus_mnemonicos SET tema = $1, itens = $2, tecnica = $3, criacao = $4, dispositivo = $5 WHERE id = $6", [...v, m.id]);
+    return m.id;
+  }
+  return Number((await d.execute("INSERT INTO meus_mnemonicos (tema, itens, tecnica, criacao, dispositivo, item_id) VALUES ($1, $2, $3, $4, $5, $6)", [...v, m.item_id])).lastInsertId);
+}
+export async function excluirMeuMnemonico(id: number) { await (await db()).execute("DELETE FROM meus_mnemonicos WHERE id = $1", [id]); }
+export async function responderMeuMnemonico(id: number, acertou: boolean) {
+  await (await db()).execute(`UPDATE meus_mnemonicos SET ${acertou ? "acertos = acertos + 1" : "erros = erros + 1"} WHERE id = $1`, [id]);
+}
