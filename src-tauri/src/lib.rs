@@ -758,6 +758,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/125_questoes_oficiais.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 126,
+            description: "repetição em áudio e Feynman",
+            sql: include_str!("../migrations/126_audio_e_feynman.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

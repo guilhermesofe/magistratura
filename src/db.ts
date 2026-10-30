@@ -1009,3 +1009,39 @@ export async function salvarDocMetodo(tabela: "mapas" | "quadros", itemId: numbe
      ON CONFLICT (item_id) DO UPDATE SET dados = excluded.dados, alterado_em = datetime('now','localtime')`,
     [itemId, JSON.stringify(dados)]);
 }
+
+// ---------- Fase 3: repetição em áudio e Feynman ----------
+
+export interface Frase { id: number; item_id: number; texto: string; audio: string | null; segundos: number | null; acertos: number; erros: number }
+export interface SessaoFeynman { id: number; item_id: number; pergunta: string; audio: string | null; segundos: number | null; topicos: { texto: string; ok: boolean }[]; criado_em: string }
+
+export async function frasesDoItem(itemId: number): Promise<Frase[]> {
+  return (await db()).select("SELECT * FROM frases WHERE item_id = $1 ORDER BY id", [itemId]);
+}
+export async function salvarFrase(f: { id?: number; item_id: number; texto: string }): Promise<number> {
+  const d = await db();
+  // texto novo invalida a gravação antiga
+  if (f.id) { await d.execute("UPDATE frases SET texto = $1, audio = NULL, segundos = NULL WHERE id = $2", [f.texto, f.id]); return f.id; }
+  return Number((await d.execute("INSERT INTO frases (item_id, texto) VALUES ($1, $2)", [f.item_id, f.texto])).lastInsertId);
+}
+export async function gravarFrase(id: number, audio: string, segundos: number) {
+  await (await db()).execute("UPDATE frases SET audio = $1, segundos = $2 WHERE id = $3", [audio, segundos, id]);
+}
+export async function excluirFrase(id: number) { await (await db()).execute("DELETE FROM frases WHERE id = $1", [id]); }
+export async function responderFrase(id: number, acertou: boolean) {
+  await (await db()).execute(`UPDATE frases SET ${acertou ? "acertos = acertos + 1" : "erros = erros + 1"} WHERE id = $1`, [id]);
+}
+
+export async function sessoesFeynman(itemId: number): Promise<SessaoFeynman[]> {
+  const r = await (await db()).select<(Omit<SessaoFeynman, "topicos"> & { topicos: string })[]>("SELECT * FROM feynman WHERE item_id = $1 ORDER BY id DESC", [itemId]);
+  return r.map((x) => ({ ...x, topicos: JSON.parse(x.topicos) }));
+}
+export async function salvarFeynman(f: { id?: number; item_id: number; pergunta: string; audio: string | null; segundos: number | null; topicos: { texto: string; ok: boolean }[] }): Promise<number> {
+  const d = await db();
+  if (f.id) {
+    await d.execute("UPDATE feynman SET pergunta = $1, audio = $2, segundos = $3, topicos = $4 WHERE id = $5", [f.pergunta, f.audio, f.segundos, JSON.stringify(f.topicos), f.id]);
+    return f.id;
+  }
+  return Number((await d.execute("INSERT INTO feynman (item_id, pergunta, audio, segundos, topicos) VALUES ($1, $2, $3, $4, $5)",
+    [f.item_id, f.pergunta, f.audio, f.segundos, JSON.stringify(f.topicos)])).lastInsertId);
+}

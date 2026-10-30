@@ -40,6 +40,15 @@ export const METODOS: Metodo[] = [
     ],
   },
   {
+    id: "audio", nome: "Repetição em áudio (escrever e ler em voz alta)",
+    resumo: "Escrever as frases-chave, lê-las em voz alta e depois completá-las de memória.",
+    passos: [
+      "Escreva de 5 a 10 frases-chave da aula, com suas palavras.",
+      "Leia cada uma em voz alta e grave.",
+      "Na revisão seguinte, ouça o começo, complete em voz alta e confira o resto.",
+    ],
+  },
+  {
     id: "mapa", nome: "Mapa mental e quadro comparativo",
     resumo: "Regra no centro, exceções nos galhos; institutos parecidos lado a lado.",
     passos: [

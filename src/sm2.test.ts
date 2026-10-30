@@ -45,7 +45,7 @@ describe("utilitários", () => {
 
 describe("rodízio de métodos", () => {
   it("muda o método a cada revisão da mesma aula", () => {
-    const vistos = [0, 1, 2, 3, 4, 5].map((n) => metodoDaRevisao(n, 7).id);
+    const vistos = METODOS.map((_, n) => metodoDaRevisao(n, 7).id);
     expect(new Set(vistos).size).toBe(METODOS.length);
   });
 });
