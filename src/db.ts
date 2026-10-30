@@ -491,6 +491,13 @@ export interface Questao {
   apostila_ref: string | null;
   respondidas: number;
   acertos: number;
+  /** Anulada pela banca: fica guardada, mas fora das baterias e sem contar acerto ou erro. */
+  anulada?: number;
+  /** Letra do gabarito preliminar, quando o definitivo mudou após recurso. */
+  gabarito_preliminar?: string | null;
+  tema?: string | null;
+  banca?: string | null;
+  ano?: number | null;
 }
 
 interface PacoteQuestoes {
@@ -499,6 +506,7 @@ interface PacoteQuestoes {
     id: string; prova: string; numero: number; materia: string; enunciado: string;
     alternativas: Record<string, string>; gabarito: string | null; comentario: string;
     aulas: { curso: string; aula: number }[]; trecho_apostila?: string | null;
+    anulada?: boolean; gabarito_preliminar?: string | null; tema?: string | null; banca?: string | null; ano?: number | null;
   }[];
   incidencia: { materia: string; curso: string; aula: number; questoes: number; tjmg: number; nivel: string }[];
 }
@@ -519,13 +527,19 @@ export async function importarQuestoes(caminho: string): Promise<{ total: number
     if (eTrabalhista(q.prova, q.materia)) continue;
     const materiaId = materias.get(q.materia) ?? null;
     await d.execute(
-      `INSERT INTO questoes (chave, prova, numero, materia_id, enunciado, alternativas, gabarito, comentario, trecho_apostila, apostila_ref)
-       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10)
+      `INSERT INTO questoes (chave, prova, numero, materia_id, enunciado, alternativas, gabarito, comentario, trecho_apostila, apostila_ref,
+         anulada, gabarito_preliminar, tema, banca, ano)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15)
        ON CONFLICT (chave) DO UPDATE SET enunciado = excluded.enunciado, alternativas = excluded.alternativas,
-         gabarito = excluded.gabarito, comentario = excluded.comentario, materia_id = excluded.materia_id,
-         trecho_apostila = excluded.trecho_apostila, apostila_ref = excluded.apostila_ref`,
-      [q.id, q.prova, q.numero, materiaId, q.enunciado, JSON.stringify(q.alternativas), q.gabarito, q.comentario,
-       q.trecho_apostila ?? null, q.aulas[0] ? `${q.materia} · ${q.aulas[0].curso} · Aula ${String(q.aulas[0].aula).padStart(2, "0")}` : null],
+         gabarito = excluded.gabarito, materia_id = excluded.materia_id,
+         -- comentário já escrito não é apagado por um pacote que vem sem comentário
+         comentario = CASE WHEN excluded.comentario <> '' THEN excluded.comentario ELSE questoes.comentario END,
+         trecho_apostila = excluded.trecho_apostila, apostila_ref = excluded.apostila_ref,
+         anulada = excluded.anulada, gabarito_preliminar = excluded.gabarito_preliminar, tema = excluded.tema,
+         banca = excluded.banca, ano = excluded.ano`,
+      [q.id, q.prova, q.numero, materiaId, q.enunciado, JSON.stringify(q.alternativas), q.anulada ? null : q.gabarito, q.comentario ?? "",
+       q.trecho_apostila ?? null, q.aulas[0] ? `${q.materia} · ${q.aulas[0].curso} · Aula ${String(q.aulas[0].aula).padStart(2, "0")}` : null,
+       q.anulada ? 1 : 0, q.gabarito_preliminar ?? null, q.tema ?? null, q.banca ?? null, q.ano ?? null],
     );
     const [{ id }] = await d.select<{ id: number }[]>("SELECT id FROM questoes WHERE chave = $1", [q.id]);
     await d.execute("DELETE FROM questao_itens WHERE questao_id = $1", [id]);
@@ -547,6 +561,7 @@ export async function importarQuestoes(caminho: string): Promise<{ total: number
 }
 
 const SELECT_QUESTAO = `SELECT q.id, q.prova, q.numero, m.nome AS materia, q.enunciado, q.alternativas, q.gabarito, q.comentario, q.trecho_apostila, q.apostila_ref,
+    q.anulada, q.gabarito_preliminar, q.tema, q.banca, q.ano,
     (SELECT COUNT(*) FROM respostas r WHERE r.questao_id = q.id) AS respondidas,
     (SELECT COUNT(*) FROM respostas r WHERE r.questao_id = q.id AND r.acertou = 1) AS acertos
   FROM questoes q LEFT JOIN materias m ON m.id = q.materia_id`;
@@ -587,7 +602,7 @@ export async function questoesParaSessao(itemId: number, materiaId: number): Pro
   const [aula] = await d.select<{ titulo: string }[]>("SELECT titulo FROM itens WHERE id = $1", [itemId]);
   const daMateria = converter(await d.select<QuestaoBruta[]>(
     `SELECT * FROM (${SELECT_QUESTAO} WHERE q.materia_id = $1 AND ${SEM_TRABALHISTA}) WHERE respondidas = 0 ORDER BY id`, [materiaId]));
-  const doTema = filtrarPorTema(daMateria, aula?.titulo ?? "", (q) => `${q.enunciado} ${Object.values(q.alternativas).join(" ")} ${q.comentario}`, 5);
+  const doTema = filtrarPorTema(daMateria.filter((q) => !q.anulada), aula?.titulo ?? "", (q) => `${q.tema ?? ""} ${q.tema ?? ""} ${q.enunciado} ${Object.values(q.alternativas).join(" ")} ${q.comentario}`, 5);
   return { lista: doTema, daAula: false };
 }
 

@@ -752,6 +752,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/124_mapas_e_quadros.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 125,
+            description: "questões de provas oficiais",
+            sql: include_str!("../migrations/125_questoes_oficiais.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

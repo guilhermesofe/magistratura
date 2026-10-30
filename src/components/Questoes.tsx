@@ -16,6 +16,7 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
   const [materia, setMateria] = useState("");
   const [prova, setProva] = useState("");
   const [so, setSo] = useState<"todas" | "novas" | "erradas">("todas");
+  const [tema, setTema] = useState("");
   const [aviso, setAviso] = useState("");
   const [importando, setImportando] = useState(false);
 
@@ -39,8 +40,9 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
 
   const materias = useMemo(() => [...new Set(lista.map((q) => q.materia ?? "Sem matéria"))], [lista]);
   const provas = useMemo(() => [...new Set(lista.map((q) => q.prova))].sort(), [lista]);
+  const temas = useMemo(() => [...new Set(lista.filter((q) => !materia || q.materia === materia).map((q) => q.tema).filter(Boolean) as string[])].sort(), [lista, materia]);
   const visiveis = lista.filter((q) =>
-    (!materia || (q.materia ?? "Sem matéria") === materia) && (!prova || q.prova === prova) &&
+    (!materia || (q.materia ?? "Sem matéria") === materia) && (!prova || q.prova === prova) && (!tema || q.tema === tema) &&
     (so === "todas" || (so === "novas" ? q.respondidas === 0 : q.respondidas > q.acertos)));
   const feitas = lista.filter((q) => q.respondidas > 0);
   const acertos = feitas.filter((q) => q.acertos > 0).length;
@@ -86,10 +88,16 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
       ) : (
         <>
           <div className="mt-6 flex flex-wrap gap-2">
-            <select id="q-materia" value={materia} onChange={(e) => setMateria(e.target.value)} className={sel}>
+            <select id="q-materia" value={materia} onChange={(e) => { setMateria(e.target.value); setTema(""); }} className={sel}>
               <option value="">Todas as matérias</option>
               {materias.map((m) => <option key={m}>{m}</option>)}
             </select>
+            {temas.length > 0 && (
+              <select id="q-tema" value={tema} onChange={(e) => setTema(e.target.value)} className={sel}>
+                <option value="">Todos os temas</option>
+                {temas.map((t) => <option key={t}>{t}</option>)}
+              </select>
+            )}
             <select id="q-prova" value={prova} onChange={(e) => setProva(e.target.value)} className={sel}>
               <option value="">Todas as provas</option>
               {provas.map((p) => <option key={p}>{p}</option>)}
@@ -117,6 +125,8 @@ export function CartaoQuestao({ q, onRespondida, onResposta }: { q: Questao; onR
 
   async function marcar(letra: string) {
     if (respondeu) return;
+    // anulada: mostra o comentário, mas não registra acerto nem erro
+    if (q.anulada) { setMarcada(letra); return; }
     setMarcada(letra);
     if (q.gabarito && /^[A-E]$/.test(q.gabarito)) await responderQuestao(q.id, letra, letra === q.gabarito);
     onResposta?.(letra === q.gabarito);
@@ -128,7 +138,10 @@ export function CartaoQuestao({ q, onRespondida, onResposta }: { q: Questao; onR
       <div className="mb-2 flex flex-wrap items-center gap-2 text-[11.5px] text-ink-3">
         <span className="rounded-sm bg-sunken px-1.5 py-0.5 font-medium">{q.prova} · Questão {q.numero}</span>
         {q.materia && <span>{q.materia}</span>}
+        {q.tema && <span className="rounded-sm border border-line px-1.5 py-0.5">{q.tema}</span>}
         {q.respondidas > 0 && <span>· já resolvida {q.respondidas}× ({q.acertos} acerto{q.acertos === 1 ? "" : "s"})</span>}
+        {!!q.anulada && <span className="rounded-sm bg-q1/15 px-1.5 py-0.5 font-semibold text-q1">Anulada pela banca</span>}
+        {q.gabarito_preliminar && <span className="rounded-sm bg-brass/20 px-1.5 py-0.5 font-semibold text-ink">Gabarito alterado após recurso: de {q.gabarito_preliminar} para {q.gabarito}</span>}
       </div>
       <div className="font-display text-[16.5px] leading-relaxed">
         {q.enunciado.split("\n").map((p, i) => <p key={i} className="mb-2">{p}</p>)}
@@ -154,15 +167,20 @@ export function CartaoQuestao({ q, onRespondida, onResposta }: { q: Questao; onR
       {respondeu && (
         <div className="surgir mt-4">
           <p className={`text-[14px] font-semibold ${!q.gabarito ? "text-ink-2" : marcada === q.gabarito ? "text-q4" : "text-q1"}`}>
-            {!q.gabarito ? "Gabarito não identificado: confira no comentário."
+            {q.anulada ? "Questão anulada pela banca: não conta acerto nem erro."
+              : !q.gabarito ? "Gabarito não identificado: confira no comentário."
               : marcada === q.gabarito ? `Você acertou: letra ${q.gabarito}.` : `Você errou: marcou ${marcada}, o gabarito é ${q.gabarito}.`}
           </p>
-          <div className="mt-3 border-l-2 border-brass pl-4">
-            <div className="eyebrow mb-1.5">Por quê · comentário do livro</div>
-            <div className="text-[13.5px] leading-relaxed text-ink-2">
-              {q.comentario.split("\n\n").map((p, i) => <p key={i} className="mb-2">{p}</p>)}
+          {q.comentario ? (
+            <div className="mt-3 border-l-2 border-brass pl-4">
+              <div className="eyebrow mb-1.5">Por quê · comentário</div>
+              <div className="text-[13.5px] leading-relaxed text-ink-2">
+                {q.comentario.split("\n\n").map((p, i) => <p key={i} className="mb-2">{p}</p>)}
+              </div>
             </div>
-          </div>
+          ) : (
+            <p className="mt-2 text-[12px] text-ink-3">Gabarito oficial definitivo{q.banca ? ` da ${q.banca}` : ""}. Comentário ainda não escrito: confira o porquê na lei seca ou na apostila.</p>
+          )}
           {q.trecho_apostila && (
             <div className="mt-3 rounded-md bg-sunken/60 p-3.5">
               <div className="eyebrow mb-1.5 flex items-center gap-1.5"><BookOpen size={12} className="text-brass" /> Na sua apostila · {q.apostila_ref}</div>
