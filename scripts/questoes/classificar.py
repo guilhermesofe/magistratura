@@ -84,8 +84,10 @@ def pontos(texto: str, materia: str) -> float:
 
 def classificar_prova(questoes: list[dict], sequencia: list[str]) -> list[str]:
     """Matéria de cada questão: maior soma de pontos com a ordem do caderno preservada (não volta atrás)."""
-    if not sequencia:
-        sequencia = list(CHAVES)
+    texto0 = [q["enunciado"] + " " + " ".join(q["alternativas"].values()) for q in questoes]
+    if len(sequencia) < 3:
+        # caderno sem a lista de matérias: cada questão pela maior pontuação
+        return [max(CHAVES, key=lambda m: pontos(t, m)) for t in texto0]
     n, k = len(questoes), len(sequencia)
     texto = [q["enunciado"] + " " + " ".join(q["alternativas"].values()) for q in questoes]
     p = [[pontos(t, m) for m in sequencia] for t in texto]

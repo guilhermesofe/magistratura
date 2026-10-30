@@ -21,7 +21,7 @@ def texto_em_colunas(pdf: Path) -> str:
     partes = []
     for pg in pymupdf.open(str(pdf)):
         w, h = pg.rect.width, pg.rect.height
-        blocos = [b for b in pg.get_text("blocks") if b[6] == 0 and b[1] > h * 0.065 and b[3] < h * 0.94]
+        blocos = [b for b in pg.get_text("blocks") if b[6] == 0 and b[3] > h * 0.06 and b[1] < h * 0.94 and not re.match(r"\s*(\d{6}_\d+N\d+|CEBRASPE –)", b[4])]
         blocos.sort(key=lambda b: (0 if b[0] < w / 2 - 10 else 1, b[1]))
         partes += [b[4] for b in blocos]
     return "\n".join(partes)
@@ -86,11 +86,12 @@ def com_textos_de_apoio(qs: list[dict]) -> list[dict]:
     """Texto de apoio ("Texto 1 …") impresso depois da (E) de uma questão vai para as questões
     seguintes que o citam (ou, se nenhuma cita, para a seguinte)."""
     for k, q in enumerate(qs):
-        m = RE_APOIO.search(q["alternativas"]["E"])
+        ultima = max(q["alternativas"])
+        m = RE_APOIO.search(q["alternativas"][ultima])
         if not m:
             continue
         apoio = m.group(1).strip()
-        q["alternativas"]["E"] = q["alternativas"]["E"][: m.start()].strip()
+        q["alternativas"][ultima] = q["alternativas"][ultima][: m.start()].strip()
         rotulo = re.match(r"(?i)texto\s+\d+", apoio)
         citam = [x for x in qs[k + 1:k + 8] if rotulo and rotulo.group(0).lower() in x["enunciado"].lower()]
         for x in citam or qs[k + 1:k + 2]:

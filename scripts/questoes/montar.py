@@ -55,11 +55,49 @@ def sequencia_de_materias(pdf: Path) -> list[str]:
     return seq
 
 
-def montar(pasta: Path) -> dict:
-    saida = []
-    resumo = []
+# Cebraspe: (rótulo, ano, prova, gabarito definitivo, justificativas de recursos)
+CEBRASPE = {
+    "TJ_BA_18_JUIZ": ("TJBA 2019 · Juiz", 2019, "MATRIZ_428_TJBA001_PAG_19.PDF", "GAB_DEFINITIVO_MATRIZ_428_TJ_BA001.PDF", "TJ_BA_18_JUSTIFICATIVAS_ALTERAO_E_MANUTENO_DE_GAB.PDF"),
+    "TJ_CE_18_JUIZ": ("TJCE 2018 · Juiz", 2018, "389_TJCE001.PDF", "GAB_DEFINITIVO_389_TJCE001.PDF", "TJ_CE_18_JUIZ_JUSTIFICATIVAS_DE_ALTERA____ES_DE_GABARITO.PDF"),
+    "TJ_PA_19_JUIZ": ("TJPA 2019 · Juiz", 2019, "MATRIZ_510_TJPA001_PAG_17.PDF", "GAB_DEFINITIVO_MATRIZ_510_TJPA001_PAG_17.PDF", "TJ_PA_JUIZ_JUSTIFICATIVAS_DE_ALTERAES_DE_GABARITO.PDF"),
+    "TJ_PR_18_JUIZ": ("TJPR 2019 · Juiz", 2019, "MATRIZ_445_TJPR001_PAG_14.PDF", "GAB_DEFINITIVO_MATRIZ_445_TJPR001.PDF", "TJ_PR_18_JUSTIFICATIVAS_DE_ALTERAO_DE_GABARITO.PDF"),
+    "TJ_SC_19_JUIZ": ("TJSC 2019 · Juiz", 2019, "MATRIZ_450_TJSC001_PAG_20.PDF", "GAB_DEFINITIVO_MATRIZ_450_TJSC001_PAG_20.PDF", "TJ_SC_19_JUSTIFICATIVAS_DE_ALTERAO_DE_GABARITO_V_2.PDF"),
+    "TJDFT_22_JUIZ": ("TJDFT 2023 · Juiz", 2023, "790_TJDFT_001_01.PDF", "GAB_DEFINITIVO_790_TJDFT_001_01.PDF", "TJDFT_JUIZ_22_JUSTIFICATIVAS_DE_MANUTENO_E_ALTERAO_DE_GABARITO.PDF"),
+    "TJ_MA_22_JUIZ": ("TJMA 2023 · Juiz", 2023, "694_TJMA_001_01.PDF", "GAB_DEFINITIVO_694_TJMA_001_01.PDF", "JUSTIFICATIVAS_ALTERAO_MANUTENO_VF.PDF"),
+}
+
+
+SEQ_CNJ = ["Direito Civil", "Direito Processual Civil", "Direito do Consumidor", "Direito da Criança e do Adolescente",
+           "Direito Penal", "Direito Processual Penal", "Direito Constitucional", "Direito Eleitoral",
+           "Direito Empresarial", "Direito Tributário", "Direito Ambiental", "Direito Administrativo",
+           "Formação Humanística", "Direitos Humanos"]
+
+
+def registro(banca, chave, rotulo, ano, q, materia, definitivo, preliminar, comentario=""):
+    anulada = definitivo == "*"
+    alterada = bool(preliminar and definitivo and not anulada and preliminar not in ("*", definitivo))
+    texto = q["enunciado"] + " " + " ".join(q["alternativas"].values())
+    return {
+        "id": f"{banca.lower()}-{chave.lower()}-{q['numero']:03d}",
+        "prova": rotulo, "banca": banca, "ano": ano, "numero": q["numero"],
+        "materia": materia, "tema": tema(texto, materia),
+        "enunciado": q["enunciado"], "alternativas": q["alternativas"],
+        "gabarito": None if anulada or not definitivo else definitivo,
+        "anulada": anulada, "gabarito_preliminar": preliminar if alterada else None,
+        "comentario": comentario, "aulas": [],
+    }
+
+
+def montar(pasta_fgv: Path, pasta_cebraspe: Path | None = None) -> dict:
+    saida, resumo = [], []
+
+    def fechar(rotulo, regs):
+        saida.extend(regs)
+        resumo.append(f"{rotulo}: {len(regs)} questões, {sum(r['anulada'] for r in regs)} anuladas, "
+                      f"{sum(bool(r['gabarito_preliminar']) for r in regs)} com gabarito alterado, {sum(bool(r['comentario']) for r in regs)} com justificativa da banca")
+
     for chave, (rotulo, ano, prova, gdef, gpre) in CONCURSOS.items():
-        dir_ = pasta / ("enam" if chave.startswith("enam") else chave)
+        dir_ = pasta_fgv / ("enam" if chave.startswith("enam") else chave)
         pdf = dir_ / prova
         if not pdf.exists() or not (dir_ / gdef).exists():
             resumo.append(f"{rotulo}: sem prova ou sem gabarito definitivo — fora")
@@ -70,40 +108,35 @@ def montar(pasta: Path) -> dict:
         if len(g) < len(qs) * 0.9:
             resumo.append(f"{rotulo}: gabarito definitivo ilegível — fora")
             continue
-        seq = sequencia_de_materias(pdf)
-        mats = classificar_prova(qs, seq)
-        anuladas = alteradas = 0
-        for q, m in zip(qs, mats):
-            letra = g.get(q["numero"])
-            anulada = letra == "*"
-            pre = gp.get(q["numero"])
-            alterada = bool(pre and letra and not anulada and pre != "*" and pre != letra)
-            anuladas += anulada
-            alteradas += alterada
-            texto = q["enunciado"] + " " + " ".join(q["alternativas"].values())
-            saida.append({
-                "id": f"fgv-{chave}-{q['numero']:03d}",
-                "prova": rotulo,
-                "banca": "FGV",
-                "ano": ano,
-                "numero": q["numero"],
-                "materia": m,
-                "tema": tema(texto, m),
-                "enunciado": q["enunciado"],
-                "alternativas": q["alternativas"],
-                "gabarito": None if anulada or not letra else letra,
-                "anulada": anulada,
-                "gabarito_preliminar": pre if alterada else None,
-                "comentario": "",
-                "aulas": [],
-            })
-        resumo.append(f"{rotulo}: {len(qs)} questões, {anuladas} anuladas, {alteradas} com gabarito alterado")
-    return {"tipo": "verlex-questoes", "fonte": "Provas e gabaritos definitivos oficiais da FGV (conhecimento.fgv.br)",
+        mats = classificar_prova(qs, sequencia_de_materias(pdf))
+        fechar(rotulo, [registro("FGV", chave, rotulo, ano, q, m, g.get(q["numero"]), gp.get(q["numero"])) for q, m in zip(qs, mats)])
+
+    if pasta_cebraspe:
+        import ler_cebraspe as cb
+        for chave, (rotulo, ano, prova, gdef, just) in CEBRASPE.items():
+            dir_ = pasta_cebraspe / chave
+            if not (dir_ / prova).exists() or not (dir_ / gdef).exists():
+                resumo.append(f"{rotulo}: sem prova ou sem gabarito definitivo — fora")
+                continue
+            qs = cb.questoes(dir_ / prova)
+            g = cb.gabarito(dir_ / gdef)
+            j = cb.justificativas(dir_ / just) if (dir_ / just).exists() else {}
+            # o caderno do Cebraspe não lista as matérias: vale a ordem dos blocos da Resolução CNJ 75/2009
+            mats = classificar_prova(qs, sequencia_de_materias(dir_ / prova) or SEQ_CNJ)
+            regs = []
+            for q, m in zip(qs, mats):
+                info = j.get(q["numero"], {})
+                coment = f"Justificativa da banca ({info['situacao']}): {info['texto']}" if info.get("texto") else ""
+                regs.append(registro("Cebraspe", chave, rotulo, ano, q, m, g.get(q["numero"]), info.get("preliminar"), coment))
+            fechar(rotulo, regs)
+
+    return {"tipo": "verlex-questoes", "fonte": "Provas e gabaritos definitivos oficiais (FGV e Cebraspe)",
             "questoes": saida, "incidencia": [], "resumo": resumo}
 
 
 if __name__ == "__main__":
-    pacote = montar(Path(sys.argv[1]))
-    Path(sys.argv[2]).write_text(json.dumps(pacote, ensure_ascii=False), encoding="utf-8")
+    # montar.py PASTA_FGV [PASTA_CEBRASPE] SAIDA.json
+    pacote = montar(Path(sys.argv[1]), Path(sys.argv[2]) if len(sys.argv) > 3 else None)
+    Path(sys.argv[-1]).write_text(json.dumps(pacote, ensure_ascii=False), encoding="utf-8")
     print("\n".join(pacote["resumo"]))
     print(len(pacote["questoes"]), "questões")
