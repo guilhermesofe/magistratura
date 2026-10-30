@@ -12,3 +12,4 @@ python3 montar.py PASTA_FGV PASTA_CEBRASPE ../../pacotes/verlex-questoes-juiz.js
 - `ler_fgv.py`: lê o caderno tipo 1 (duas colunas) e os quadros de gabarito; textos de apoio ("Texto 1") vão para as questões que os citam.
 - `classificar.py`: matéria pela ordem dos blocos do caderno + palavras-chave; tema específico por padrões.
 - `montar.py`: lista dos concursos (prova, gabarito definitivo e preliminar). Anulada = `anulada: true` sem gabarito; definitivo diferente do preliminar = `gabarito_preliminar`.
+- `comentar.py`: aplica os comentários próprios de `comentarios/<matéria>.json` (`{id: texto}`) às questões sem justificativa da banca; `montar.py` já chama no fim. Para só atualizar o pacote: `python3 comentar.py ../../pacotes/verlex-questoes-juiz.json`.
