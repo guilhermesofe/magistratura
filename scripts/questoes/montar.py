@@ -63,6 +63,8 @@ CEBRASPE = {
     "TJ_PR_18_JUIZ": ("TJPR 2019 · Juiz", 2019, "MATRIZ_445_TJPR001_PAG_14.PDF", "GAB_DEFINITIVO_MATRIZ_445_TJPR001.PDF", "TJ_PR_18_JUSTIFICATIVAS_DE_ALTERAO_DE_GABARITO.PDF"),
     "TJ_SC_19_JUIZ": ("TJSC 2019 · Juiz", 2019, "MATRIZ_450_TJSC001_PAG_20.PDF", "GAB_DEFINITIVO_MATRIZ_450_TJSC001_PAG_20.PDF", "TJ_SC_19_JUSTIFICATIVAS_DE_ALTERAO_DE_GABARITO_V_2.PDF"),
     "TJDFT_22_JUIZ": ("TJDFT 2023 · Juiz", 2023, "790_TJDFT_001_01.PDF", "GAB_DEFINITIVO_790_TJDFT_001_01.PDF", "TJDFT_JUIZ_22_JUSTIFICATIVAS_DE_MANUTENO_E_ALTERAO_DE_GABARITO.PDF"),
+    "TJ_PR_16_JUIZ": ("TJPR 2017 · Juiz", 2017, "301_TJPR_001_01.pdf", "Gab_Definitivo_301_TJPR_001_01.PDF", "TJ_PR_16_JUIZ_JUSTIFICATIVAS_REFERENTE___S_QUEST__ES_ANULADAS_DA_PROVA_OBJETIVA_SELETIVA.PDF"),
+    "TRF5_17_JUIZ": ("TRF5 2017 · Juiz Federal", 2017, "350_TRF5_001_01.pdf", "Gab_Definitivo_350_TRF5_001_01.pdf", "TRF5_17_JUIZ_JUSTIFICATIVAS_DE_ALTERA____ES_DE_GABARITO.PDF"),
     "TJ_MA_22_JUIZ": ("TJMA 2023 · Juiz", 2023, "694_TJMA_001_01.PDF", "GAB_DEFINITIVO_694_TJMA_001_01.PDF", "JUSTIFICATIVAS_ALTERAO_MANUTENO_VF.PDF"),
 }
 
@@ -71,6 +73,12 @@ SEQ_CNJ = ["Direito Civil", "Direito Processual Civil", "Direito do Consumidor",
            "Direito Penal", "Direito Processual Penal", "Direito Constitucional", "Direito Eleitoral",
            "Direito Empresarial", "Direito Tributário", "Direito Ambiental", "Direito Administrativo",
            "Formação Humanística", "Direitos Humanos"]
+
+
+# Juiz federal (Resolução CNJ 75/2009): Bloco I, II e III da Justiça Federal
+SEQ_TRF = ["Direito Constitucional", "Direito Previdenciário", "Direito Penal", "Direito Processual Penal", "Direito do Consumidor",
+           "Direito Civil", "Direito Processual Civil", "Direito Empresarial", "Direito Tributário",
+           "Direito Administrativo", "Direito Ambiental", "Direito Internacional", "Formação Humanística", "Direitos Humanos"]
 
 
 def registro(banca, chave, rotulo, ano, q, materia, definitivo, preliminar, comentario=""):
@@ -122,7 +130,7 @@ def montar(pasta_fgv: Path, pasta_cebraspe: Path | None = None) -> dict:
             g = cb.gabarito(dir_ / gdef)
             j = cb.justificativas(dir_ / just) if (dir_ / just).exists() else {}
             # o caderno do Cebraspe não lista as matérias: vale a ordem dos blocos da Resolução CNJ 75/2009
-            mats = classificar_prova(qs, sequencia_de_materias(dir_ / prova) or SEQ_CNJ)
+            mats = classificar_prova(qs, sequencia_de_materias(dir_ / prova) or (SEQ_TRF if chave.startswith("TRF") else SEQ_CNJ))
             regs = []
             for q, m in zip(qs, mats):
                 info = j.get(q["numero"], {})
