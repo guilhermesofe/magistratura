@@ -30,6 +30,9 @@ export function decodificarEntidades(s: string): string {
 
 /** HTML → linhas de texto, marcando o que estava riscado (revogado). */
 export function linhasDoHtml(html: string): string[] {
+  // páginas com menu e rodapé do site (ex.: ALMG): só o conteúdo principal
+  const principal = html.match(/<main[\s>][\s\S]*<\/main>/i);
+  if (principal) html = principal[0];
   let s = html
     .replace(/<(head|script|style)[\s\S]*?<\/\1>/gi, " ")
     .replace(/<!--[\s\S]*?-->/g, " ")
@@ -76,7 +79,10 @@ export function numeroDoArtigo(bruto: string, sufixo?: string): string {
 }
 
 export function interpretarLei(html: string): Bloco[] {
-  const linhas = linhasDoHtml(html);
+  let linhas = linhasDoHtml(html);
+  // Constituições: o texto começa no preâmbulo; antes dele só há menus e botões do site
+  const preambulo = linhas.findIndex((l) => /^PREÂMBULO$/i.test(l.replace(/[\u0001\u0002]/g, "").trim()));
+  if (preambulo > 0 && preambulo < 300 && !linhas.slice(0, preambulo).some((l) => /^Art\.\s*\d/.test(l))) linhas = linhas.slice(preambulo);
   const blocos: Bloco[] = [];
   const estado = { dentro: false };
   let cabecalho: Trecho[][] = [];
@@ -103,6 +109,8 @@ export function interpretarLei(html: string): Bloco[] {
       artigo = null;
       continue;
     }
+    // nota da divisão ("(Seção acrescentada pela EC 40…)") antes do nome: o nome ainda vem
+    if (divisaoPendente && !divisaoPendente.nome && /^\(.*\)\.?$/.test(limpa)) continue;
     // o nome da divisão costuma vir na linha seguinte ("DOS DIREITOS FUNDAMENTAIS")
     if (divisaoPendente && !divisaoPendente.nome && !art && limpa.length < 160) {
       divisaoPendente.nome = limpa;

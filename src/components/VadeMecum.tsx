@@ -255,11 +255,29 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
       } else {
         html = await invoke<string>("baixar_lei", { id: lei.id, url: lei.url });
       }
-      setEstado({ fase: "pronto", blocos: interpretarLei(html), quando: Date.now() / 1000 });
+      const blocos = interpretarLei(html);
+      if (!blocos.some((b) => b.tipo === "artigo") && (await usarCopiaDoVerLex())) return;
+      setEstado({ fase: "pronto", blocos, quando: Date.now() / 1000 });
     } catch (e) {
-      setEstado({ fase: "erro", msg: String(e) });
+      if (!(await usarCopiaDoVerLex())) setEstado({ fase: "erro", msg: String(e) });
     }
   }, [lei.id, lei.url]);
+
+  /** Site oficial fora do ar ou que monta o texto só no navegador: usa a cópia que vem com o VerLex, se houver. */
+  async function usarCopiaDoVerLex(): Promise<boolean> {
+    try {
+      const r = await fetch(`/leis/${lei.id}.html`);
+      if (!r.ok) return false;
+      const html = await r.text();
+      const blocos = interpretarLei(html);
+      if (!blocos.some((b) => b.tipo === "artigo")) return false;
+      await invoke("guardar_lei", { id: lei.id, html });
+      setEstado({ fase: "pronto", blocos, quando: Date.now() / 1000 });
+      return true;
+    } catch {
+      return false;
+    }
+  }
 
   useEffect(() => {
     invoke<[string, number] | null>("lei_em_cache", { id: lei.id })

@@ -43,4 +43,13 @@ describe("interpretação de lei do Planalto", () => {
     const [b] = interpretarLei(html);
     expect(b).toMatchObject({ tipo: "artigo", numero: "3" });
   });
+  it("página da ALMG: só o conteúdo principal, a partir do preâmbulo, e nota antes do nome da seção", () => {
+    const html = `<nav>Deputados</nav><main><p>Compartilhar</p><p>PREÂMBULO</p><p>Nós, representantes do povo…</p>
+      <p>Subseção III</p><p>(Subseção acrescentada pela EC nº 40.)</p><p>Dos Servidores Policiais Civis</p><p>Art. 39 - Texto.</p></main><footer>Ouvidoria</footer>`;
+    const b = interpretarLei(html);
+    expect(b[0]).toMatchObject({ tipo: "cabecalho" });
+    expect(JSON.stringify(b)).not.toContain("Compartilhar");
+    expect(b.find((x) => x.tipo === "divisao")).toMatchObject({ rotulo: "Subseção III", nome: "Dos Servidores Policiais Civis" });
+    expect(b.find((x) => x.tipo === "artigo")).toMatchObject({ numero: "39" });
+  });
 });
