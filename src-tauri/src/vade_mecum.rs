@@ -8,7 +8,8 @@ use std::time::Duration;
 use tauri::{AppHandle, Manager, WebviewUrl, WebviewWindowBuilder};
 
 /// Só baixa de fontes oficiais de legislação.
-const ORIGENS: &[&str] = &["https://www.planalto.gov.br/", "https://planalto.gov.br/", "https://legislacao.presidencia.gov.br/"];
+/// Sites oficiais aceitos: Planalto (leis federais), ALMG (Constituição mineira) e LegislaBahia (Constituição baiana).
+const ORIGENS: &[&str] = &["https://www.planalto.gov.br/", "https://planalto.gov.br/", "https://legislacao.presidencia.gov.br/", "https://www.almg.gov.br/", "https://www.legislabahia.ba.gov.br/"];
 
 fn pasta_leis(app: &AppHandle) -> Result<PathBuf, String> {
     let dir = app.path().app_config_dir().map_err(|e| e.to_string())?.join("leis");
@@ -57,7 +58,7 @@ pub fn lei_em_cache(app: AppHandle, id: String) -> Result<Option<(String, u64)>,
 #[tauri::command]
 pub async fn baixar_lei(app: AppHandle, id: String, url: String) -> Result<String, String> {
     if !ORIGENS.iter().any(|o| url.starts_with(o)) {
-        return Err("o Vade Mecum só baixa leis do site oficial do Planalto".into());
+        return Err("o Vade Mecum só baixa leis dos sites oficiais (Planalto, ALMG e LegislaBahia)".into());
     }
     let caminho = arquivo_da_lei(&app, &id)?;
     let html = tauri::async_runtime::spawn_blocking(move || -> Result<String, String> {

@@ -40,6 +40,10 @@ function gravar(chave: string, valor: unknown) {
   }
 }
 
+/** Sites oficiais de onde o Vade Mecum baixa: Planalto, ALMG (Constituição mineira) e LegislaBahia (baiana). */
+const SITE_OFICIAL = /^https:\/\/(www\.)?(planalto\.gov\.br|almg\.gov\.br|legislabahia\.ba\.gov\.br)\//;
+const fonte = (url: string) => (url.includes("almg.gov.br") ? "ALMG" : url.includes("legislabahia") ? "LegislaBahia" : "Planalto");
+
 const semAcento = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 /** Vade Mecum em janela própria: catálogo à esquerda, leitura em forma de livro à direita. */
@@ -140,7 +144,7 @@ export default function VadeMecum({ embutido = false }: { embutido?: boolean } =
           ) : (
             <button onClick={() => setIncluindo(true)}
               className="flex w-full items-center justify-center gap-1.5 rounded-md border border-line py-2 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
-              <Plus size={14} /> Incluir outra lei do Planalto
+              <Plus size={14} /> Incluir outra lei (site oficial)
             </button>
           )}
         </div>
@@ -160,7 +164,7 @@ function Capa() {
         <Simbolo size={72} className="mx-auto text-brass" />
         <h1 className="mt-6 font-display text-[40px] font-normal tracking-tight">Vade Mecum</h1>
         <p className="mx-auto mt-3 max-w-md text-[14.5px] leading-relaxed text-ink-2">
-          Escolha uma lei no índice. Na primeira abertura, o texto compilado é baixado do Planalto e fica guardado neste
+          Escolha uma lei no índice. Na primeira abertura, o texto compilado é baixado do site oficial (Planalto, ALMG ou LegislaBahia) e fica guardado neste
           computador para leitura sem internet.
         </p>
       </div>
@@ -176,12 +180,12 @@ function FormularioLei({ onIncluir, onCancelar }: { onIncluir: (l: LeiCatalogo) 
   return (
     <form className="flex flex-col gap-1.5" onSubmit={(e) => {
       e.preventDefault();
-      if (!sigla || !url.startsWith("https://www.planalto.gov.br/")) return;
+      if (!sigla || !SITE_OFICIAL.test(url)) return;
       onIncluir({ id: `extra-${Date.now()}`, sigla, nome: nome || sigla, grupo: "Minhas leis", url });
     }}>
       <input id="nova-sigla" className={campo} placeholder="Sigla (ex.: Lei 13.140)" value={sigla} onChange={(e) => setSigla(e.target.value)} />
       <input id="novo-nome" className={campo} placeholder="Nome (ex.: Lei de Mediação)" value={nome} onChange={(e) => setNome(e.target.value)} />
-      <input id="nova-url" className={campo} placeholder="https://www.planalto.gov.br/ccivil_03/..." value={url} onChange={(e) => setUrl(e.target.value)} />
+      <input id="nova-url" className={campo} placeholder="https://www.planalto.gov.br/ccivil_03/... " value={url} onChange={(e) => setUrl(e.target.value)} />
       <div className="flex gap-1.5">
         <button type="submit" className="flex-1 rounded-md bg-brand py-1.5 text-[12px] font-semibold text-brand-ink">Incluir</button>
         <button type="button" onClick={onCancelar} className="rounded-md border border-line px-3 text-[12px] text-ink-3">Cancelar</button>
@@ -285,7 +289,7 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
             <div className="truncate font-display text-[20px]">{lei.nome}</div>
             <div className="text-[11.5px] text-ink-3">
               {estado.fase === "pronto"
-                ? `Texto compilado do Planalto · cópia local de ${new Date(estado.quando * 1000).toLocaleDateString("pt-BR")}`
+                ? `Texto compilado do ${fonte(lei.url)} · cópia local de ${new Date(estado.quando * 1000).toLocaleDateString("pt-BR")}`
                 : lei.url}
             </div>
           </div>
@@ -295,7 +299,7 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
           </button>
           <button onClick={baixar} title="Baixar de novo o texto atualizado"
             className="flex items-center gap-1.5 rounded-md border border-line px-2.5 py-1.5 text-[12px] text-ink-2 hover:border-brass">
-            <RefreshCw size={13} /> Atualizar do Planalto
+            <RefreshCw size={13} /> Atualizar do {fonte(lei.url)}
           </button>
           <button onClick={() => setEditandoUrl((v) => !v)} title="Corrigir o endereço da lei"
             className="grid h-8 w-8 place-items-center rounded-md border border-line text-ink-3 hover:border-brass hover:text-ink">
@@ -306,7 +310,7 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
           <form className="mt-2.5 flex gap-2" onSubmit={(e) => {
             e.preventDefault();
             const v = new FormData(e.currentTarget).get("url") as string;
-            if (v.startsWith("https://www.planalto.gov.br/")) { onCorrigirUrl(lei.id, v); setEditandoUrl(false); }
+            if (SITE_OFICIAL.test(v)) { onCorrigirUrl(lei.id, v); setEditandoUrl(false); }
           }}>
             <input name="url" id="corrigir-url" defaultValue={lei.url} className="flex-1 rounded-md border border-line bg-surface px-3 py-1.5 text-[12.5px] outline-none focus:border-brass" />
             <button className="rounded-md bg-brand px-3 text-[12px] font-semibold text-brand-ink">Salvar e baixar</button>
@@ -362,7 +366,7 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
               <button onClick={() => { setNovaNota(selecao.ancora); setSelecao(null); }} className="ml-1 rounded px-1.5 text-[12px] text-ink-2 hover:bg-sunken">✎ Anotar</button>
             </div>
           )}
-          {estado.fase === "carregando" && <Aviso icone={<Download size={18} />} texto="Baixando o texto compilado do Planalto…" />}
+          {estado.fase === "carregando" && <Aviso icone={<Download size={18} />} texto={`Baixando o texto compilado do ${fonte(lei.url)}…`} />}
           {estado.fase === "erro" && (
             <Aviso icone={<BookOpen size={18} />} texto={`Não foi possível abrir esta lei: ${estado.msg}. Confira o endereço no lápis acima e tente de novo.`} />
           )}
