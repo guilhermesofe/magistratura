@@ -90,6 +90,12 @@ export function interpretarLei(html: string): Bloco[] {
     const div = limpa.match(RE_DIVISAO);
     const art = limpa.match(RE_ARTIGO);
 
+    if (/^ATO DAS DISPOSI[ÇC][ÕO]ES CONSTITUCIONAIS TRANSIT[ÓO]RIAS$/i.test(limpa)) {
+      blocos.push({ tipo: "divisao", nivel: 1, rotulo: "ADCT", nome: "Ato das Disposições Constitucionais Transitórias", ancora: `d${blocos.length}` });
+      artigo = null;
+      divisaoPendente = null;
+      continue;
+    }
     if (div && limpa.length < 160) {
       const nivel = NIVEL[semAcento(div[1])] ?? 4;
       divisaoPendente = { tipo: "divisao", nivel, rotulo: `${div[1]} ${div[2]}`, nome: div[3] ?? "", ancora: `d${blocos.length}` };
@@ -132,14 +138,20 @@ const RE_INICIO_PARAGRAFO = /^(Art\.\s*\d|§\s*\d|Parágrafo único|[IVXLC]+\s*[
  * números de página repetidos e devolve um HTML simples que `interpretarLei` entende.
  */
 export function htmlDeLinhasPdf(paginas: string[][]): string {
+  // páginas de sumário (linhas terminadas em "........ 13") ficam de fora
+  paginas = paginas.filter((p) => p.filter((l) => /\.{5,}\s*\d+\s*$/.test(l)).length < Math.max(3, p.length * 0.25));
   // linhas que se repetem no topo/rodapé de muitas páginas são cabeçalho ou rodapé
   const conta = new Map<string, number>();
   for (const p of paginas) for (const l of new Set([...p.slice(0, 3), ...p.slice(-3)])) conta.set(l, (conta.get(l) ?? 0) + 1);
   const repetida = (l: string) => paginas.length > 3 && (conta.get(l) ?? 0) > paginas.length / 3;
   const pars: string[] = [];
+  // depois do texto consolidado vêm as emendas na íntegra, a redação original e o índice: ficam de fora
+  const FIM = /^(EMENDA (À CONSTITUIÇÃO|CONSTITUCIONAL|Nº) |REDAÇÃO ORIGINAL DOS DISPOSITIVOS|ÍNDICE REMISSIVO$)/;
+  paginas:
   for (const p of paginas) {
     for (const bruta of p) {
       const l = bruta.replace(/\s+/g, " ").trim();
+      if (FIM.test(l) && pars.some((x) => x.startsWith("Art."))) break paginas;
       if (!l || /^\d{1,4}$/.test(l) || repetida(bruta)) continue;
       const anterior = pars[pars.length - 1];
       const divisao = anterior !== undefined && /^(T[ÍI]TULO|CAP[ÍI]TULO|SE[ÇC][ÃA]O|SUBSE[ÇC][ÃA]O|LIVRO|PARTE)\s+\S+$/.test(anterior);
