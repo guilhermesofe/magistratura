@@ -16,7 +16,7 @@ const P = "https://www.planalto.gov.br/ccivil_03/";
 export const CATALOGO: LeiCatalogo[] = [
   { id: "cf", sigla: "CF", nome: "Constituição Federal de 1988 (com ADCT)", grupo: "Constituição", url: `${P}constituicao/constituicao.htm`, apelidos: ["constituição", "carta magna", "adct"] },
   { id: "ce-mg", sigla: "CE/MG", nome: "Constituição do Estado de Minas Gerais de 1989 (com ADCT)", grupo: "Constituição", url: "https://www.almg.gov.br/atividade-parlamentar/leis/legislacao-mineira/lei/texto/?tipo=CON&num=1989&ano=1989&comp=&cons=1", apelidos: ["minas gerais", "constituição mineira", "constituição estadual", "cemg", "tjmg"] },
-  { id: "ce-ba", sigla: "CE/BA", nome: "Constituição do Estado da Bahia de 1989 (com ADCT)", grupo: "Constituição", url: "https://www.legislabahia.ba.gov.br/documentos/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989", apelidos: ["bahia", "constituição baiana", "constituição estadual", "ceba", "tjba"] },
+  { id: "ce-ba", sigla: "CE/BA", nome: "Constituição do Estado da Bahia de 1989 (até a EC 36)", grupo: "Constituição", url: "https://www.al.ba.gov.br/fserver/:imagensAlbanet:upload:Constituicao_EGBA_EC-36.pdf", apelidos: ["bahia", "constituição baiana", "constituição estadual", "ceba", "tjba"] },
 
   { id: "cc", sigla: "CC", nome: "Código Civil · Lei 10.406/2002", grupo: "Códigos", url: `${P}leis/2002/l10406compilada.htm`, apelidos: ["código civil", "10406"] },
   { id: "cpc", sigla: "CPC", nome: "Código de Processo Civil · Lei 13.105/2015", grupo: "Códigos", url: `${P}_ato2015-2018/2015/lei/l13105.htm`, apelidos: ["processo civil", "13105"] },

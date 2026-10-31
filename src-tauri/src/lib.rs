@@ -806,6 +806,8 @@ pub fn run() {
             sites::usuario_salvo,
             vade_mecum::lei_em_cache,
             vade_mecum::baixar_lei,
+            vade_mecum::baixar_pdf_lei,
+            vade_mecum::guardar_lei,
             vade_mecum::abrir_vade_mecum,
         ])
         .run(tauri::generate_context!())

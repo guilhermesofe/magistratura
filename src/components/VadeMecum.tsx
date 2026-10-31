@@ -41,8 +41,8 @@ function gravar(chave: string, valor: unknown) {
 }
 
 /** Sites oficiais de onde o Vade Mecum baixa: Planalto, ALMG (Constituição mineira) e LegislaBahia (baiana). */
-const SITE_OFICIAL = /^https:\/\/(www\.)?(planalto\.gov\.br|almg\.gov\.br|legislabahia\.ba\.gov\.br)\//;
-const fonte = (url: string) => (url.includes("almg.gov.br") ? "ALMG" : url.includes("legislabahia") ? "LegislaBahia" : "Planalto");
+const SITE_OFICIAL = /^https:\/\/(www\.)?(planalto\.gov\.br|almg\.gov\.br|legislabahia\.ba\.gov\.br|al\.ba\.gov\.br)\//;
+const fonte = (url: string) => (url.includes("almg.gov.br") ? "ALMG" : url.includes("legislabahia") ? "LegislaBahia" : url.includes("al.ba.gov.br") ? "ALBA" : "Planalto");
 
 const semAcento = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
@@ -246,7 +246,15 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
   const baixar = useCallback(async () => {
     setEstado({ fase: "carregando" });
     try {
-      const html = await invoke<string>("baixar_lei", { id: lei.id, url: lei.url });
+      let html: string;
+      if (/\.pdf($|\?)/i.test(lei.url)) {
+        // lei publicada só em PDF (ex.: Constituição da Bahia na ALBA): extrai o texto aqui e guarda a cópia
+        const { htmlDoPdf } = await import("../leiPdf");
+        html = await htmlDoPdf(await invoke<ArrayBuffer>("baixar_pdf_lei", { url: lei.url }));
+        await invoke("guardar_lei", { id: lei.id, html });
+      } else {
+        html = await invoke<string>("baixar_lei", { id: lei.id, url: lei.url });
+      }
       setEstado({ fase: "pronto", blocos: interpretarLei(html), quando: Date.now() / 1000 });
     } catch (e) {
       setEstado({ fase: "erro", msg: String(e) });

@@ -8,8 +8,8 @@ use std::time::Duration;
 use tauri::{AppHandle, Manager, WebviewUrl, WebviewWindowBuilder};
 
 /// Só baixa de fontes oficiais de legislação.
-/// Sites oficiais aceitos: Planalto (leis federais), ALMG (Constituição mineira) e LegislaBahia (Constituição baiana).
-const ORIGENS: &[&str] = &["https://www.planalto.gov.br/", "https://planalto.gov.br/", "https://legislacao.presidencia.gov.br/", "https://www.almg.gov.br/", "https://www.legislabahia.ba.gov.br/"];
+/// Sites oficiais aceitos: Planalto (leis federais), ALMG (Constituição mineira) e LegislaBahia/ALBA (Constituição baiana).
+const ORIGENS: &[&str] = &["https://www.planalto.gov.br/", "https://planalto.gov.br/", "https://legislacao.presidencia.gov.br/", "https://www.almg.gov.br/", "https://www.legislabahia.ba.gov.br/", "https://www.al.ba.gov.br/"];
 
 fn pasta_leis(app: &AppHandle) -> Result<PathBuf, String> {
     let dir = app.path().app_config_dir().map_err(|e| e.to_string())?.join("leis");
@@ -54,11 +54,41 @@ pub fn lei_em_cache(app: AppHandle, id: String) -> Result<Option<(String, u64)>,
     Ok(Some((html, quando)))
 }
 
+fn baixar_bytes(url: &str) -> Result<Vec<u8>, String> {
+    let cliente = reqwest::blocking::Client::builder()
+        .timeout(Duration::from_secs(90))
+        .user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) VerLex/0.1")
+        .build()
+        .map_err(|e| e.to_string())?;
+    let resposta = cliente.get(url).send().map_err(|e| format!("não foi possível acessar o site oficial: {e}"))?;
+    if !resposta.status().is_success() {
+        return Err(format!("o site respondeu {} para {url}", resposta.status()));
+    }
+    resposta.bytes().map(|b| b.to_vec()).map_err(|e| e.to_string())
+}
+
+/// Lei publicada só em PDF (ex.: Constituição da Bahia na ALBA): devolve os bytes; o texto é
+/// extraído na janela e guardado com `guardar_lei`.
+#[tauri::command]
+pub async fn baixar_pdf_lei(url: String) -> Result<tauri::ipc::Response, String> {
+    if !ORIGENS.iter().any(|o| url.starts_with(o)) {
+        return Err("o Vade Mecum só baixa leis dos sites oficiais".into());
+    }
+    let bytes = tauri::async_runtime::spawn_blocking(move || baixar_bytes(&url)).await.map_err(|e| e.to_string())??;
+    Ok(tauri::ipc::Response::new(bytes))
+}
+
+/// Guarda a cópia local de uma lei montada na janela (texto extraído de PDF).
+#[tauri::command]
+pub fn guardar_lei(app: AppHandle, id: String, html: String) -> Result<(), String> {
+    fs::write(arquivo_da_lei(&app, &id)?, html).map_err(|e| e.to_string())
+}
+
 /// Baixa a lei do Planalto, guarda a cópia local e devolve o HTML já decodificado.
 #[tauri::command]
 pub async fn baixar_lei(app: AppHandle, id: String, url: String) -> Result<String, String> {
     if !ORIGENS.iter().any(|o| url.starts_with(o)) {
-        return Err("o Vade Mecum só baixa leis dos sites oficiais (Planalto, ALMG e LegislaBahia)".into());
+        return Err("o Vade Mecum só baixa leis dos sites oficiais (Planalto, ALMG, LegislaBahia e ALBA)".into());
     }
     let caminho = arquivo_da_lei(&app, &id)?;
     let html = tauri::async_runtime::spawn_blocking(move || -> Result<String, String> {

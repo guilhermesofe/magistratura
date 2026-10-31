@@ -66,7 +66,8 @@ function trechos(linha: string, estado: { dentro: boolean }): Trecho[] {
 
 const RE_DIVISAO = /^(PARTE|LIVRO|T[ÍI]TULO|CAP[ÍI]TULO|SE[ÇC][ÃA]O|SUBSE[ÇC][ÃA]O|Se[çc][ãa]o|Subse[çc][ãa]o)\s+([IVXLCDM]+|[ÚU]NIC[AO]|\d+)\b\.?\s*(.*)$/;
 const NIVEL: Record<string, number> = { PARTE: 1, LIVRO: 1, TITULO: 2, CAPITULO: 3, SECAO: 4, SUBSECAO: 5 };
-const RE_ARTIGO = /^Art\.\s*(\d[\d.]*)\s*[º°o]?\s*(-\s*[A-Z]+)?\.?/;
+// sufixo colado ao número (28-A, 17-B); "Art. 1º - O Estado" (estilo das Constituições estaduais) não é sufixo
+const RE_ARTIGO = /^Art\.\s*(\d[\d.]*)\s*[º°o]?(-[A-Z]{1,3}(?![a-zà-ú]))?\.?/;
 
 const semAcento = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase();
 
@@ -122,3 +123,31 @@ export function interpretarLei(html: string): Bloco[] {
 
 /** Nota de alteração do Planalto, como "(Redação dada pela Lei nº 13.964, de 2019)". */
 export const RE_NOTA = /\((?:Reda[çc][ãa]o dada|Inclu[íi]d[oa]|Revogad[oa]|Vide|Vig[êe]ncia|Regulamento|Renumerad[oa]|Acrescid[oa]|Promulga|Produ[çc][ãa]o de efeito|Vetad[oa])[^)]*\)/gi;
+
+const RE_INICIO_PARAGRAFO = /^(Art\.\s*\d|§\s*\d|Parágrafo único|[IVXLC]+\s*[-–—.]\s|[a-z]\)\s|\d+\)\s|(PARTE|LIVRO|T[ÍI]TULO|CAP[ÍI]TULO|SE[ÇC][ÃA]O|SUBSE[ÇC][ÃA]O)\s+([IVXLCDM]+|[ÚU]NIC[AO]|\d+)\b|PREÂMBULO|ATO DAS DISPOSIÇÕES)/;
+
+/**
+ * Lei publicada em PDF: as linhas vêm quebradas pela largura da página. Junta as linhas do mesmo
+ * parágrafo (novo parágrafo só em artigo, parágrafo, inciso, alínea, título…), tira cabeçalhos e
+ * números de página repetidos e devolve um HTML simples que `interpretarLei` entende.
+ */
+export function htmlDeLinhasPdf(paginas: string[][]): string {
+  // linhas que se repetem no topo/rodapé de muitas páginas são cabeçalho ou rodapé
+  const conta = new Map<string, number>();
+  for (const p of paginas) for (const l of new Set([...p.slice(0, 3), ...p.slice(-3)])) conta.set(l, (conta.get(l) ?? 0) + 1);
+  const repetida = (l: string) => paginas.length > 3 && (conta.get(l) ?? 0) > paginas.length / 3;
+  const pars: string[] = [];
+  for (const p of paginas) {
+    for (const bruta of p) {
+      const l = bruta.replace(/\s+/g, " ").trim();
+      if (!l || /^\d{1,4}$/.test(l) || repetida(bruta)) continue;
+      const anterior = pars[pars.length - 1];
+      const divisao = anterior !== undefined && /^(T[ÍI]TULO|CAP[ÍI]TULO|SE[ÇC][ÃA]O|SUBSE[ÇC][ÃA]O|LIVRO|PARTE)\s+\S+$/.test(anterior);
+      if (!anterior || RE_INICIO_PARAGRAFO.test(l) || divisao || /[.:;]$/.test(anterior) && /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ(]/.test(l) && l === l.toUpperCase())
+        pars.push(l);
+      else pars[pars.length - 1] = anterior.endsWith("-") ? anterior.slice(0, -1) + l : `${anterior} ${l}`;
+    }
+  }
+  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  return `<html><body>${pars.map((x) => `<p>${esc(x)}</p>`).join("\n")}</body></html>`;
+}
