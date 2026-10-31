@@ -230,8 +230,12 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
   }
   async function marcarSelecao(cor: string) {
     if (!selecao) return;
-    const id = await vmMarcar({ lei: lei.id, ancora: selecao.ancora, trecho: selecao.trecho, cor });
-    setMarcas((l) => [...l, { id, lei: lei.id, ancora: selecao.ancora, trecho: selecao.trecho, cor }]);
+    try {
+      const id = await vmMarcar({ lei: lei.id, ancora: selecao.ancora, trecho: selecao.trecho, cor });
+      setMarcas((l) => [...l, { id, lei: lei.id, ancora: selecao.ancora, trecho: selecao.trecho, cor }]);
+    } catch (e) {
+      window.alert(`Não foi possível salvar a marcação: ${e}`);
+    }
     window.getSelection()?.removeAllRanges(); setSelecao(null);
   }
 
@@ -432,7 +436,9 @@ function TrechoLei({ t, termo, destacarArtigo = false }: { t: Trecho; termo: str
         p.nota ? (
           <span key={i} className="font-sans text-[11.5px] not-italic text-ink-3"> {p.s} </span>
         ) : (
-          <Fragment key={i}>{ocultar ? <ComLacunas s={p.s} /> : doArtigo.length ? <Realce s={p.s} marcas={doArtigo} onRemover={anot!.removerMarca} /> : marcar(p.s, termo, destacarArtigo && i === 0)}</Fragment>
+          <Fragment key={i}>{doArtigo.length
+            ? <Realce s={p.s} marcas={doArtigo} onRemover={anot!.removerMarca} simples={(x) => (ocultar ? <ComLacunas s={x} /> : x)} />
+            : ocultar ? <ComLacunas s={p.s} /> : marcar(p.s, termo, destacarArtigo && i === 0)}</Fragment>
         ),
       )}
     </span>
@@ -476,23 +482,23 @@ function Lacuna({ s }: { s: string }) {
 }
 
 /** Pinta os trechos marcados (pelo texto selecionado). Clique numa marcação para removê-la. */
-function Realce({ s, marcas, onRemover }: { s: string; marcas: VmMarca[]; onRemover: (id: number) => void }) {
+function Realce({ s, marcas, onRemover, simples = (x) => x }: { s: string; marcas: VmMarca[]; onRemover: (id: number) => void; simples?: (x: string) => React.ReactNode }) {
   const faixas: { a: number; b: number; m: VmMarca }[] = [];
   for (const m of marcas) {
     for (const [a, b] of faixasDaMarca(s, m.trecho))
       if (!faixas.some((f) => a < f.b && b > f.a)) faixas.push({ a, b, m });
   }
-  if (!faixas.length) return <>{s}</>;
+  if (!faixas.length) return <>{simples(s)}</>;
   faixas.sort((x, y) => x.a - y.a);
   const out: React.ReactNode[] = [];
   let i = 0;
   for (const f of faixas) {
-    out.push(s.slice(i, f.a));
+    out.push(<Fragment key={`t${i}`}>{simples(s.slice(i, f.a))}</Fragment>);
     out.push(<mark key={f.a} title="Clique para remover a marcação" onClick={() => onRemover(f.m.id)}
       className="cursor-pointer rounded-sm px-0.5 text-ink" style={{ background: COR_VM[f.m.cor] }}>{s.slice(f.a, f.b)}</mark>);
     i = f.b;
   }
-  out.push(s.slice(i));
+  out.push(<Fragment key="fim">{simples(s.slice(i))}</Fragment>);
   return <>{out}</>;
 }
 
