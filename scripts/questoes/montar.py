@@ -145,6 +145,8 @@ def montar(pasta_fgv: Path, pasta_cebraspe: Path | None = None) -> dict:
 if __name__ == "__main__":
     # montar.py PASTA_FGV [PASTA_CEBRASPE] SAIDA.json
     pacote = montar(Path(sys.argv[1]), Path(sys.argv[2]) if len(sys.argv) > 3 else None)
+    import comentar
+    print(comentar.aplicar(pacote), "comentários VerLex aplicados")
     Path(sys.argv[-1]).write_text(json.dumps(pacote, ensure_ascii=False), encoding="utf-8")
     print("\n".join(pacote["resumo"]))
     print(len(pacote["questoes"]), "questões")
