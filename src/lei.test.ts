@@ -53,3 +53,15 @@ describe("interpretação de lei do Planalto", () => {
     expect(b.find((x) => x.tipo === "artigo")).toMatchObject({ numero: "39" });
   });
 });
+
+describe("acentos trocados (UTF-8 lido como Windows-1252)", () => {
+  it("conserta o texto da ALMG e não mexe no que já está certo", async () => {
+    const { consertarAcentos } = await import("./lei");
+    const certo = "Art. 1º – O Estado de Minas Gerais integra, com autonomia político-administrativa, a República; Constituição; não; Preâmbulo “aspas”";
+    const bytes = new TextEncoder().encode(certo);
+    const errado = new TextDecoder("windows-1252").decode(bytes);
+    expect(errado).toContain("Ã");
+    expect(consertarAcentos(errado)).toBe(certo);
+    expect(consertarAcentos(certo)).toBe(certo);
+  });
+});

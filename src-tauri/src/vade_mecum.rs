@@ -26,12 +26,9 @@ fn arquivo_da_lei(app: &AppHandle, id: &str) -> Result<PathBuf, String> {
 
 /// O Planalto publica em Windows-1252 na maior parte das páginas; algumas vêm em UTF-8.
 pub fn decodificar(bytes: &[u8]) -> String {
-    let cabeca = String::from_utf8_lossy(&bytes[..bytes.len().min(2048)]).to_ascii_lowercase();
-    let utf8_declarado = cabeca.contains("charset=utf-8") || cabeca.contains("charset=\"utf-8\"");
-    if utf8_declarado {
-        if let Ok(t) = std::str::from_utf8(bytes) {
-            return t.to_string();
-        }
+    // texto com acentos em Windows-1252 quase nunca é UTF-8 válido; a ALMG manda UTF-8 sem declarar no começo da página
+    if let Ok(t) = std::str::from_utf8(bytes) {
+        return t.to_string();
     }
     let (texto, _, _) = encoding_rs::WINDOWS_1252.decode(bytes);
     texto.into_owned()

@@ -78,8 +78,28 @@ export function numeroDoArtigo(bruto: string, sufixo?: string): string {
   return bruto.replace(/\./g, "") + (sufixo ? "-" + sufixo.replace(/[\s-]/g, "") : "");
 }
 
+/** Bytes 0x80–0x9F do Windows-1252, para desfazer UTF-8 lido como Windows-1252. */
+const CP1252 = "€\u0081‚ƒ„…†‡ˆ‰Š‹Œ\u008DŽ\u008F\u0090‘’“”•–—˜™š›œ\u009DžŸ";
+
+/**
+ * Página em UTF-8 lida como Windows-1252 ("ConstituiÃ§Ã£o"): reconstrói os bytes e lê de novo.
+ * Conserta as cópias já guardadas assim, sem precisar baixar a lei outra vez.
+ */
+export function consertarAcentos(texto: string): string {
+  if ((texto.match(/Ã[\u0080-\u00BF€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ]/g) ?? []).length < 5) return texto;
+  const bytes: number[] = [];
+  for (const ch of texto) {
+    const c = ch.codePointAt(0)!;
+    const i = CP1252.indexOf(ch);
+    if (i >= 0) bytes.push(0x80 + i);
+    else if (c < 256) bytes.push(c);
+    else return texto; // caractere que não cabe em Windows-1252: o texto não é desse tipo
+  }
+  return new TextDecoder("utf-8").decode(new Uint8Array(bytes));
+}
+
 export function interpretarLei(html: string): Bloco[] {
-  let linhas = linhasDoHtml(html);
+  let linhas = linhasDoHtml(consertarAcentos(html));
   // Constituições: o texto começa no preâmbulo; antes dele só há menus e botões do site
   const preambulo = linhas.findIndex((l) => /^PREÂMBULO$/i.test(l.replace(/[\u0001\u0002]/g, "").trim()));
   if (preambulo > 0 && preambulo < 300 && !linhas.slice(0, preambulo).some((l) => /^Art\.\s*\d/.test(l))) linhas = linhas.slice(preambulo);
