@@ -784,6 +784,7 @@ const SELECT_TREINO = `SELECT q.*, m.nome AS materia, i.titulo AS aula_titulo,
 /**
  * Sorteia o treino de um dia: 1 questão escrita e 1 ponto oral (3 perguntas da mesma aula),
  * só de aulas já vistas, girando as matérias (a menos treinada recentemente vem primeiro).
+ * O ponto oral sai, de preferência, de uma aula revisada na véspera.
  * O sorteio fica gravado, para o dia não mudar ao reabrir o app.
  */
 export async function treinoDoDia(data: string): Promise<{ escrita: QuestaoTreino | null; oral: QuestaoTreino[] }> {
@@ -802,8 +803,14 @@ export async function treinoDoDia(data: string): Promise<{ escrita: QuestaoTrein
     `SELECT m.nome AS materia, q.modo, MAX(r.data) AS ultima FROM treino_respostas r JOIN treino_questoes q ON q.id = r.questao_id
      JOIN itens i ON i.id = q.item_id JOIN materias m ON m.id = i.materia_id GROUP BY m.nome, q.modo`);
   const ultima = (materia: string, modo: string) => ultimos.find((u) => u.materia === materia && u.modo === modo)?.ultima ?? "";
+  // O ponto oral vem de uma aula revisada no dia anterior, para a arguição reforçar o que acabou de ser estudado
+  const ontem = new Set((await d.select<{ item_id: number }[]>(
+    "SELECT DISTINCT item_id FROM revisoes_log WHERE date(revisado_em) = date($1, '-1 day')", [data])).map((r) => r.item_id));
   const escolher = (modo: "escrita" | "oral", evitarMateria?: string) => {
-    const lista = candidatas.filter((q) => q.modo === modo && q.materia !== evitarMateria);
+    const daVez = candidatas.filter((q) => q.modo === modo && (modo !== "oral" || (q.item_id !== null && ontem.has(q.item_id))));
+    const base = modo === "oral" && daVez.length ? daVez : candidatas.filter((q) => q.modo === modo);
+    const outras = base.filter((q) => q.materia !== evitarMateria);
+    const lista = outras.length ? outras : base;
     lista.sort((x, y) => ultima(x.materia, modo).localeCompare(ultima(y.materia, modo)) || x.respostas - y.respostas || Math.random() - 0.5);
     return lista[0] ?? null;
   };
@@ -1067,4 +1074,30 @@ export async function salvarMeuMnemonico(m: Omit<MeuMnemonico, "id" | "acertos" 
 export async function excluirMeuMnemonico(id: number) { await (await db()).execute("DELETE FROM meus_mnemonicos WHERE id = $1", [id]); }
 export async function responderMeuMnemonico(id: number, acertou: boolean) {
   await (await db()).execute(`UPDATE meus_mnemonicos SET ${acertou ? "acertos = acertos + 1" : "erros = erros + 1"} WHERE id = $1`, [id]);
+}
+
+// ---------- Citações entre apostilas ----------
+
+/** PDF da biblioteca com o nome da aula, para escolher qual apostila abrir ou citar. */
+export interface PdfDaBiblioteca extends Arquivo { materia: string; curso: string | null; aula: number | null; titulo: string }
+
+export async function listarPdfsDaBiblioteca(): Promise<PdfDaBiblioteca[]> {
+  return (await db()).select(
+    `SELECT a.*, m.nome AS materia, i.curso, i.aula, i.titulo FROM arquivos a
+     JOIN itens i ON i.id = a.item_id JOIN materias m ON m.id = i.materia_id
+     WHERE lower(a.arquivo) LIKE '%.pdf' ORDER BY m.nome, i.curso, i.aula, a.tipo, a.id`);
+}
+
+/** Anotações de outras apostilas que citam esta (o vínculo de volta). */
+export async function citacoesDe(arquivoId: number): Promise<(NotaPdf & { arquivo_id: number })[]> {
+  return (await db()).select(
+    `SELECT n.*, a.id AS arquivo_id FROM notas_pdf n JOIN arquivos a ON a.arquivo = n.arquivo
+     WHERE n.texto LIKE $1 AND a.id <> $2 ORDER BY a.id, n.pagina`, [`%[[apostila:${arquivoId}#%`, arquivoId]);
+}
+
+export async function pdfPorId(id: number): Promise<PdfDaBiblioteca | null> {
+  const [a] = await (await db()).select<PdfDaBiblioteca[]>(
+    `SELECT a.*, m.nome AS materia, i.curso, i.aula, i.titulo FROM arquivos a
+     JOIN itens i ON i.id = a.item_id JOIN materias m ON m.id = i.materia_id WHERE a.id = $1`, [id]);
+  return a ?? null;
 }

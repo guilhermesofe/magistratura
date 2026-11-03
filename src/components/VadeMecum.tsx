@@ -281,7 +281,12 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
 
   useEffect(() => {
     invoke<[string, number] | null>("lei_em_cache", { id: lei.id })
-      .then((c) => (c ? setEstado({ fase: "pronto", blocos: interpretarLei(c[0]), quando: c[1] }) : baixar()))
+      .then((c) => {
+        const blocos = c ? interpretarLei(c[0]) : [];
+        // cópia guardada sem nenhum artigo (página do site salva sem o texto da lei) não serve: baixa de novo
+        if (c && blocos.some((b) => b.tipo === "artigo")) setEstado({ fase: "pronto", blocos, quando: c[1] });
+        else baixar();
+      })
       .catch((e) => setEstado({ fase: "erro", msg: String(e) }));
   }, [lei.id, baixar]);
 
@@ -306,6 +311,22 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
   }
 
   const sumario = estado.fase === "pronto" ? estado.blocos.filter((b) => b.tipo === "divisao" && b.nivel <= 3) : [];
+  // Sumário da lei: arrastar a borda muda a largura; o botão recolhe. Fica lembrado.
+  const [larguraSum, setLarguraSum] = useState<number>(() => ler("vademecum.sumario.largura", 240));
+  const [sumRecolhido, setSumRecolhido] = useState<boolean>(() => ler("vademecum.sumario.recolhido", false));
+  const navSum = useRef<HTMLElement>(null);
+  function arrastarSumario(ev: React.PointerEvent) {
+    ev.preventDefault();
+    const inicio = navSum.current?.getBoundingClientRect().left ?? 0;
+    const medir = (e: PointerEvent) => Math.min(480, Math.max(140, e.clientX - inicio));
+    const mover = (e: PointerEvent) => setLarguraSum(medir(e));
+    const soltar = (e: PointerEvent) => {
+      window.removeEventListener("pointermove", mover); window.removeEventListener("pointerup", soltar);
+      gravar("vademecum.sumario.largura", medir(e));
+    };
+    window.addEventListener("pointermove", mover); window.addEventListener("pointerup", soltar);
+  }
+  const alternarSumario = () => setSumRecolhido((r) => { gravar("vademecum.sumario.recolhido", !r); return !r; });
 
   return (
     <div className="flex h-full flex-col">
@@ -371,9 +392,22 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
       </header>
 
       <div className="flex min-h-0 flex-1">
-        {sumario.length > 0 && (
-          <nav className="hidden w-60 shrink-0 overflow-y-auto border-r border-line px-4 py-6 xl:block">
-            <div className="eyebrow mb-2">Sumário</div>
+        {sumario.length > 0 && sumRecolhido && (
+          <button onClick={alternarSumario} title="Mostrar o sumário" aria-label="Expandir sumário"
+            className="flex w-8 shrink-0 flex-col items-center gap-2 border-r border-line pt-4 text-ink-3 hover:text-ink">
+            <PanelLeftOpen size={15} />
+            <span className="text-[11px] [writing-mode:vertical-rl]">Sumário</span>
+          </button>
+        )}
+        {sumario.length > 0 && !sumRecolhido && (
+          <nav ref={navSum} style={{ width: larguraSum }} className="relative shrink-0 overflow-y-auto border-r border-line px-4 py-6">
+            <div onPointerDown={arrastarSumario} title="Arraste para mudar a largura"
+              className="absolute right-0 top-0 z-10 h-full w-1.5 cursor-col-resize hover:bg-brass/30" />
+            <div className="mb-2 flex items-center">
+              <span className="eyebrow flex-1">Sumário</span>
+              <button onClick={alternarSumario} title="Recolher o sumário" aria-label="Recolher sumário"
+                className="grid h-6 w-6 place-items-center rounded text-ink-3 hover:bg-sunken hover:text-ink"><PanelLeftClose size={14} /></button>
+            </div>
             {sumario.map((d) => d.tipo === "divisao" && (
               <button key={d.ancora} onClick={() => document.getElementById(d.ancora)?.scrollIntoView({ block: "start" })}
                 className={`block w-full py-1 text-left text-[12px] leading-snug text-ink-2 hover:text-ink ${d.nivel === 3 ? "pl-3 text-ink-3" : "font-medium"}`}>
