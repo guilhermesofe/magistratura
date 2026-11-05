@@ -1,6 +1,6 @@
 import { abrirVadeMecum } from "./components/BotaoVadeMecum";
 import { useCallback, useEffect, useState } from "react";
-import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Mic, Map as MapaIcone, PlusCircle, Scale, X } from "lucide-react";
+import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Mic, Target, Map as MapaIcone, PlusCircle, Scale, X } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import {
@@ -18,11 +18,13 @@ import Curiosidades from "./components/Curiosidades";
 import Questoes from "./components/Questoes";
 import Edital from "./components/Edital";
 import Treino from "./components/Treino";
+import DesafioDoDia from "./components/DesafioDoDia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
-type Aba = "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital" | "treino";
+type Aba = "desafio" | "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital" | "treino";
 const ABAS = [
-  { id: "hoje", rotulo: "Meta do Dia", Icone: LayoutDashboard },
+  { id: "desafio", rotulo: "Meta do Dia", Icone: Target },
+  { id: "hoje", rotulo: "Programação", Icone: LayoutDashboard },
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
   { id: "treino", rotulo: "Treino escrito e oral", Icone: Mic },
   { id: "edital", rotulo: "Editais TJMG e TJBA", Icone: MapaIcone },
@@ -218,6 +220,7 @@ export default function App() {
           <div key={aba} className="surgir">
             {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} onAtualizar={recarregar}
               onQuestoes={(p) => { setPedidoQuestoes(p); setAba("questoes"); }} onAviso={setAviso} />}
+            {aba === "desafio" && <DesafioDoDia onErro={setErro} />}
             {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} onIniciar={setItem} />}
             {aba === "cadastro" && <Cadastro materias={materias} onSalvo={salvo} onErro={setErro} />}
             {aba === "treino" && <Treino onErro={setErro} />}
