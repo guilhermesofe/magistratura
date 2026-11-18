@@ -32,7 +32,8 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
   const [cfg, setCfg] = useState<ConfigAgenda>(AGENDA_PADRAO);
   const [editando, setEditando] = useState(false);
   const [geral, setGeral] = useState<ItemFila[]>([]);
-  useEffect(() => { filaRevisaoGeral().then(setGeral).catch(() => setGeral([])); }, [fila]);
+  const [geralCarregada, setGeralCarregada] = useState(false);
+  useEffect(() => { filaRevisaoGeral().then((g) => { setGeral(g); setGeralCarregada(true); }).catch(() => setGeral([])); }, [fila]);
 
   useEffect(() => {
     lerPreferencia(CHAVE).then((v) => {
@@ -45,8 +46,25 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
         }
         setCfg({ ...AGENDA_PADRAO, ...salvo });
       } catch { /* mantém o padrão */ }
-    });
+    }).then(async () => {
+      // Passado o ENAM, entra sozinho o cronograma combinado para depois da prova
+      const depois = await lerPreferencia("agenda.config.depois");
+      const hojeIso = dataLocal();
+      if (depois && hojeIso > "2026-11-29") {
+        await salvarPreferencia(CHAVE, depois);
+        await salvarPreferencia("agenda.config.depois", null);
+        setCfg({ ...AGENDA_PADRAO, ...JSON.parse(depois) });
+      }
+    }).catch(() => {});
   }, []);
+  // Zerada a revisão geral, a manhã dos dias úteis volta a ter aula nova (combinado no cronograma)
+  useEffect(() => {
+    const c = cfg as ConfigAgenda & { aulaAoZerar?: boolean };
+    if (!c.aulaAoZerar || !geralCarregada || geral.length > 0) return;
+    const novo = { ...c, aulaAoZerar: false, util: c.util.map((p, i) => (i === 0 ? { ...p, aulaNova: true } : p)) };
+    setCfg(novo);
+    salvarPreferencia(CHAVE, JSON.stringify(novo)).catch(() => {});
+  }, [cfg, geral, geralCarregada]);
   // Blocos sem aula ligada (questões, treino, bateria) marcados como feitos hoje
   const chaveFeitos = `agenda.feitos.${dataLocal()}`;
   const [feitos, setFeitos] = useState<string[]>([]);

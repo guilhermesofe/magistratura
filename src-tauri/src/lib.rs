@@ -770,6 +770,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/127_meus_mnemonicos.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 128,
+            description: "cronograma das férias até o ENAM e do pós-ENAM",
+            sql: include_str!("../migrations/128_cronograma_ferias_enam.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
