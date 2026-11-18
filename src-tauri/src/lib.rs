@@ -788,6 +788,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/130_escada_de_carga.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 131,
+            description: "aula nova em blocos de 30 min",
+            sql: include_str!("../migrations/131_aula_em_blocos.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

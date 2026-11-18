@@ -29,6 +29,10 @@ export interface ConfigAgenda {
   degrau?: number;
   degrauDesde?: string;
   avisoEscada?: string;
+  /** Aula nova em blocos de vídeo (ex.: 5 de 30 min): o tempo de aula nova do dia é preenchido bloco a bloco,
+   *  e a aula pode continuar no dia seguinte. Sem isto, uma aula inteira por período. */
+  blocosPorAula?: number;
+  minutosBloco?: number;
 }
 
 export const AGENDA_PADRAO: ConfigAgenda = {
@@ -57,7 +61,7 @@ export function diasParaEnam(cfg: ConfigAgenda, hoje = new Date()) {
   return Math.ceil((alvo.getTime() - new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate()).getTime()) / 86_400_000);
 }
 
-export interface ItemAgenda { id: number; titulo: string; materia: string; curso: string | null; aula: number | null; status: "inedita" | "revisao" }
+export interface ItemAgenda { id: number; titulo: string; materia: string; curso: string | null; aula: number | null; status: "inedita" | "revisao"; blocosVistos?: number }
 
 export interface Bloco {
   inicio: string;
@@ -66,6 +70,8 @@ export interface Bloco {
   titulo: string;
   detalhe?: string;
   itemId?: number;
+  /** Aula nova em blocos: número do bloco (1 a blocosPorAula). */
+  bloco?: number;
 }
 
 const min = (h: string) => { const [a, b] = h.split(":").map(Number); return a * 60 + b; };
@@ -130,7 +136,7 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
   const ids = new Set(revisoes.map((r) => r.id));
   const geral = cfg.revisarAntes ? revisaoGeral.filter((r) => !ids.has(r.id)) : [];
   const blocos: Bloco[] = [];
-  const novas = [...ineditas];
+  const novas = ineditas.map((i) => ({ ...i }));
   const fila: { item: ItemAgenda; minutos: number; tipo: string }[] = [
     ...revisoes.map((item) => ({ item, minutos: cfg.minutosRevisao, tipo: "revisão (FSRS)" })),
     ...geral.map((item) => ({ item, minutos: cfg.minutosRevisaoGeral, tipo: "revisão geral" })),
@@ -142,6 +148,25 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
     const fim = min(p.fim);
     if (p.aulaNova && emFocoEnam(cfg, dia) && dia.getDay() === 6 && min(p.inicio) >= 12 * 60) {
       blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Simulado ENAM semanal (40 questões, proporção da prova)", detalhe: "Aba Questões comentadas › Simulado ENAM · depois, corrigir e anotar os erros" });
+      continue;
+    }
+    if (p.aulaNova && cfg.blocosPorAula && novas.length) {
+      // Bloco a bloco: cada bloco de vídeo + 5 min de pausa; ao fim da aula, 10 min de fixação
+      const passo = (cfg.minutosBloco ?? 30) + 5;
+      while (novas.length && fim - t >= passo) {
+        const a = novas[0];
+        if (!aulasHoje.includes(a)) aulasHoje.push(a);
+        const k = (a.blocosVistos ?? 0) + 1;
+        blocos.push({ inicio: hora(t), fim: hora(t + passo - 5), tipo: "aula", titulo: a.titulo, bloco: k,
+          detalhe: `Bloco ${k} de ${cfg.blocosPorAula} · ${a.materia}${a.curso ? ` · ${a.curso}` : ""} · vídeo com a doutrina ao lado`, itemId: a.id });
+        t += passo;
+        a.blocosVistos = k;
+        if (k >= cfg.blocosPorAula) {
+          novas.shift();
+          if (fim - t >= 10) { blocos.push({ inicio: hora(t), fim: hora(t + 10), tipo: "questoes", titulo: "Fixação: resumo de 5 linhas da aula", detalhe: a.titulo }); t += 10; }
+        }
+      }
+      if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Fixação: resumo de 5 linhas e técnica de memorização" });
       continue;
     }
     if (p.aulaNova && fim - t >= cfg.minutosAula && novas.length) {

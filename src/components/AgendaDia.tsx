@@ -99,6 +99,20 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
     setFeitos(novo);
     await salvarPreferencia(chaveFeitos, JSON.stringify(novo));
   }
+  // Blocos de aula nova assistidos (total por aula); os de hoje também ficam em `feitos`
+  const [blocosVistos, setBlocosVistos] = useState<Record<number, number>>({});
+  useEffect(() => { lerPreferencia("aula.blocos").then((v) => v && setBlocosVistos(JSON.parse(v))).catch(() => {}); }, []);
+  async function marcarBloco(item: ItemFila, k: number) {
+    const chave = `bloco|${item.id}|${k}`;
+    const desfazer = feitos.includes(chave);
+    const total = Math.max(0, (blocosVistos[item.id] ?? 0) + (desfazer ? -1 : 1));
+    const mapa = { ...blocosVistos, [item.id]: total };
+    setBlocosVistos(mapa);
+    await salvarPreferencia("aula.blocos", JSON.stringify(mapa));
+    await alternarFeito(chave);
+    if (!desfazer && total >= (cfg.blocosPorAula ?? 5)) await concluirItem(item);
+    else if (!desfazer) onAviso?.(`Bloco ${k} de ${cfg.blocosPorAula ?? 5} assistido.`);
+  }
   async function concluirItem(item: ItemFila, qualidade?: number) {
     try {
       if (item.status === "inedita") {
@@ -115,7 +129,10 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
   }
 
   const foco = emFocoEnam(cfg, new Date());
-  const ineditas = useMemo(() => ordenarIneditas(fila.filter((i) => i.status === "inedita") as (ItemFila & { status: "inedita" })[], foco), [fila, foco]);
+  // A programação de hoje parte dos blocos vistos até ontem (os de hoje aparecem riscados no lugar deles)
+  const ineditas = useMemo(() => ordenarIneditas(fila.filter((i) => i.status === "inedita") as (ItemFila & { status: "inedita" })[], foco)
+    .map((i) => ({ ...i, blocosVistos: Math.max(0, (blocosVistos[i.id] ?? 0) - (amanha ? 0 : feitos.filter((f) => f.startsWith(`bloco|${i.id}|`)).length)) })),
+  [fila, foco, blocosVistos, feitos, amanha]);
   // Revisão geral intercalando matérias afins; no foco ENAM, primeiro as matérias que caem no ENAM
   const geralOrdenada = useMemo(() => foco
     ? [...ordenarRevisaoGeral(geral.filter((g) => PESO_ENAM[g.materia] && temaQuenteEnam(g))), ...ordenarRevisaoGeral(geral.filter((g) => PESO_ENAM[g.materia] && !temaQuenteEnam(g))), ...ordenarRevisaoGeral(geral.filter((g) => !PESO_ENAM[g.materia]))]
@@ -188,14 +205,14 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
 
       <ol className="overflow-hidden rounded-md border border-line bg-surface">
         {blocos.map((b, i) => {
-          const chave = `${b.tipo}|${b.titulo}`;
+          const chave = b.bloco ? `bloco|${b.itemId}|${b.bloco}` : `${b.tipo}|${b.titulo}`;
           const item = !amanha && b.itemId ? porId.get(b.itemId) : undefined;
           const irQuestoes = amanha || b.tipo !== "questoes" || !onQuestoes ? undefined
             : /Bateria|Simulado/.test(b.titulo) ? () => onQuestoes({ tipo: "bateria", n: /Simulado/.test(b.titulo) ? 40 : Number(b.titulo.match(/(\d+) quest/)?.[1] ?? 16) })
             : /aulas de hoje/.test(b.titulo) ? () => onQuestoes({ tipo: "aulas", itemIds: blocos.filter((x) => x.tipo === "aula" && x.itemId).map((x) => x.itemId!) })
             : undefined;
           return <LinhaBloco key={i} b={b} agora={agoraMin} item={item} onIniciar={onIniciar} onIrQuestoes={irQuestoes}
-            feito={feitos.includes(chave)} onFeito={amanha || b.tipo === "pausa" || b.tipo === "livre" ? undefined : item ? (q) => concluirItem(item, q) : () => alternarFeito(chave)} />;
+            feito={feitos.includes(chave)} onFeito={amanha || b.tipo === "pausa" || b.tipo === "livre" ? undefined : item && b.bloco ? () => marcarBloco(item, b.bloco!) : item ? (q) => concluirItem(item, q) : () => alternarFeito(chave)} />;
         })}
         {!blocos.length && <li className="px-4 py-6 text-center text-[13px] text-ink-3">{cfg.folgas?.includes(`${hoje.getFullYear()}-${String(hoje.getMonth() + 1).padStart(2, "0")}-${String(hoje.getDate()).padStart(2, "0")}`) ? "Dia de descanso. Nada de estudo hoje: o que vencer passa para amanhã." : "Sem períodos de estudo configurados para hoje."}</li>}
       </ol>
@@ -258,7 +275,7 @@ function LinhaBloco({ b, agora, item, onIniciar, onIrQuestoes, feito, onFeito }:
         )
       ) : (
         <button onClick={() => onFeito()} title={feito ? "Desmarcar" : "Marcar como feito"}
-          className={`${botao} flex items-center gap-1 ${feito ? "border-q4 text-q4" : ""}`}><Check size={12} /> {feito ? "Feito" : item ? "Concluir" : "Feito"}</button>
+          className={`${botao} flex items-center gap-1 ${feito ? "border-q4 text-q4" : ""}`}><Check size={12} /> {feito ? (b.bloco ? "Assistido" : "Feito") : b.bloco ? "Assistido" : item ? "Concluir" : "Feito"}</button>
       ))}
     </li>
   );

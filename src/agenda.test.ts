@@ -64,3 +64,15 @@ describe("diluir atraso", () => {
     expect(diluir([7, 8, 9, 10, 11, 12]).map((x) => x.emDias)).toEqual([1, 2, 3, 4, 5, 1]);
   });
 });
+
+describe("aula nova em blocos", () => {
+  it("preenche a manhã bloco a bloco e continua a aula no dia seguinte", async () => {
+    const { montarAgenda, AGENDA_PADRAO } = await import("./agenda");
+    const cfg = { ...AGENDA_PADRAO, enamAte: null, revisarAntes: false, blocosPorAula: 5, minutosBloco: 30,
+      util: [{ inicio: "08:30", fim: "12:30", aulaNova: true }] };
+    const a = (id: number, vistos = 0) => ({ id, titulo: `Aula ${id} · x`, materia: "Direito Civil", curso: "Intensivo II", aula: id, status: "inedita" as const, blocosVistos: vistos });
+    const { blocos } = montarAgenda(cfg, new Date(2026, 11, 2), [a(1, 3), a(2)], []);
+    const aulas = blocos.filter((b) => b.tipo === "aula");
+    expect(aulas.map((b) => `${b.itemId}:${b.bloco}`)).toEqual(["1:4", "1:5", "2:1", "2:2", "2:3", "2:4"]);
+  });
+});
