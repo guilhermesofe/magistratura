@@ -245,6 +245,9 @@ function LinhaBloco({ b, agora, item, onIniciar, onIrQuestoes, feito, onFeito }:
 }) {
   const Icone = ICONE[b.tipo];
   const [avaliando, setAvaliando] = useState(false);
+  const [confirmando, setConfirmando] = useState(false);
+  // O pedido de confirmação some sozinho se não for usado
+  useEffect(() => { if (!confirmando) return; const t = setTimeout(() => setConfirmando(false), 6000); return () => clearTimeout(t); }, [confirmando]);
   const passado = agora >= 0 && paraMin(b.fim) <= agora;
   const atual = paraMin(b.inicio) <= agora && agora < paraMin(b.fim);
   const metodo = b.tipo === "revisao" && item ? metodoDaRevisao(item.n_revisoes ?? 0, item.id) : null;
@@ -274,8 +277,15 @@ function LinhaBloco({ b, agora, item, onIniciar, onIrQuestoes, feito, onFeito }:
           <button onClick={() => setAvaliando(true)} title="Marcar a revisão como feita e dizer como foi" className={`${botao} flex items-center gap-1`}><Check size={12} /> Feita</button>
         )
       ) : (
-        <button onClick={() => onFeito()} title={feito ? "Desmarcar" : "Marcar como feito"}
+        confirmando ? (
+          <span className="flex shrink-0 items-center gap-1">
+            <button onClick={() => { setConfirmando(false); onFeito(); }} className={`${botao} border-q4 text-q4`}>Confirmar</button>
+            <button onClick={() => setConfirmando(false)} className="px-1 text-[12px] text-ink-3 hover:text-ink">Cancelar</button>
+          </span>
+        ) : (
+        <button onClick={() => (item && !b.bloco && !feito ? setConfirmando(true) : onFeito())} title={feito ? "Desmarcar" : "Marcar como feito"}
           className={`${botao} flex items-center gap-1 ${feito ? "border-q4 text-q4" : ""}`}><Check size={12} /> {feito ? (b.bloco ? "Assistido" : "Feito") : b.bloco ? "Assistido" : item ? "Concluir" : "Feito"}</button>
+        )
       ))}
     </li>
   );

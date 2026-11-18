@@ -34,6 +34,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
   const temVerso = item.fonte === "flashcard" || item.fonte === "oral";
   const [revelado, setRevelado] = useState(!temVerso);
   const salvando = useRef(false);
+  const [confirmarConclusao, setConfirmarConclusao] = useState(false);
   const [pendentes, setPendentes] = useState(0);
 
   // Enquanto a sessão está aberta, só ela rola (evita duas barras de rolagem)
@@ -219,12 +220,22 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
             </p>
           )}
           {item.status === "inedita" ? (
+            confirmarConclusao ? (
+              <div className="flex gap-2">
+                <button onClick={() => { setConfirmarConclusao(false); concluir(); }}
+                  className="flex flex-1 items-center justify-center gap-2 rounded-md bg-brand py-3.5 text-[14px] font-semibold text-brand-ink hover:opacity-90">
+                  <Check size={17} /> Sim, concluir a aula
+                </button>
+                <button onClick={() => setConfirmarConclusao(false)} className="rounded-md border border-line px-4 text-[13.5px] text-ink-2 hover:text-ink">Ainda não</button>
+              </div>
+            ) : (
             <button
-              onClick={concluir}
+              onClick={() => setConfirmarConclusao(true)}
               className="flex w-full items-center justify-center gap-2 rounded-md bg-brand py-3.5 text-[14px] font-semibold text-brand-ink transition-opacity hover:opacity-90"
             >
               <Check size={17} /> Concluir e registrar Data Zero
             </button>
+            )
           ) : (
             <div className={revelado ? "" : "pointer-events-none opacity-35"}>
               <div className="eyebrow mb-4 text-center">Como foi sua evocação?</div>
