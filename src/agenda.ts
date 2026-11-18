@@ -221,6 +221,7 @@ export function previsao(cfg: ConfigAgenda, totalIneditas: number, hoje = new Da
 export function priorizarRevisoes<T extends ItemAgenda & { ef?: number; proxima_revisao?: string }>(revs: T[], focoEnam: boolean): T[] {
   return [...revs].sort((a, b) =>
     (focoEnam ? (PESO_ENAM[b.materia] ?? 0) - (PESO_ENAM[a.materia] ?? 0) : 0) ||
+    (focoEnam ? Number(temaQuenteEnam(b)) - Number(temaQuenteEnam(a)) : 0) ||
     (a.ef ?? 2.5) - (b.ef ?? 2.5) ||
     (a.proxima_revisao ?? "").localeCompare(b.proxima_revisao ?? ""));
 }
@@ -228,4 +229,25 @@ export function priorizarRevisoes<T extends ItemAgenda & { ef?: number; proxima_
 /** Diluição do atraso: espalha as revisões que não couberam hoje pelos próximos `dias` dias, em partes iguais. */
 export function diluir(ids: number[], dias = 5): { id: number; emDias: number }[] {
   return ids.map((id, k) => ({ id, emDias: 1 + (k % dias) }));
+}
+
+/**
+ * Temas que mais caem no ENAM (levantamentos públicos de cursinhos sobre as provas de 2024 a 2026).
+ * No foco ENAM, as aulas cujo título fala desses temas vão para o começo da fila.
+ */
+export const TEMAS_ENAM: Record<string, RegExp> = {
+  "Direito Constitucional": /controle|constitucionalidade|direitos fundamentais|direitos individuais|organiza[cç][aã]o do estado|federa|reforma|cl[aá]usulas? p[eé]treas|poder constituinte|princ[ií]pios fundamentais/i,
+  "Direito Processual Civil": /procedimento comum|sujeitos|partes|litiscons|interven[cç][aã]o de terceiros|juiz|recursos?|apela|agravo|admissibilidade|tutela provis|precedente|coisa julgada|compet[eê]ncia|execu[cç][aã]o/i,
+  "Direito Civil": /responsabilidade civil|contratos?|obriga[cç]/i,
+  "Direito Penal": /dosimetria|aplica[cç][aã]o da pena|penas?\b|administra[cç][aã]o p[uú]blica|lei penal no tempo|execu[cç][aã]o penal/i,
+  "Direito Administrativo": /improbidade|licita|contratos administrativos|responsabilidade civil do estado|responsabilidade do estado|interven[cç][aã]o do estado|propriedade|tombamento|desapropria|atos? administrativ/i,
+  "Direitos Humanos": /interamericano|conven[cç][aã]o americana|corte idh|sistema global|onu|convencionalidade|tratados/i,
+  "Formação Humanística": /antidiscrimina|sociologia|[eé]tica|estatuto da magistratura|loman|administra[cç][aã]o judici|an[aá]lise econ[oô]mica|pragmatismo|digital/i,
+  "Direito Empresarial": /sociedades?|fal[eê]ncia|recupera[cç][aã]o|t[ií]tulos de cr[eé]dito/i,
+};
+export const temaQuenteEnam = (i: { materia: string; titulo: string }) => !!TEMAS_ENAM[i.materia]?.test(i.titulo);
+
+/** Ordem do foco ENAM: matérias de maior peso, e dentro delas primeiro os temas que mais caem. */
+export function ordenarFocoEnam<T extends { materia: string; titulo: string }>(itens: T[]): T[] {
+  return [...itens].sort((a, b) => (PESO_ENAM[b.materia] ?? 0) - (PESO_ENAM[a.materia] ?? 0) || Number(temaQuenteEnam(b)) - Number(temaQuenteEnam(a)));
 }

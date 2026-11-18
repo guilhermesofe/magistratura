@@ -4,7 +4,7 @@ import type { ItemFila } from "../db";
 import { concluirInedita, filaDoDia, filaRevisaoGeral, lerPreferencia, registrarRevisao, remarcarRevisoes, salvarPreferencia } from "../db";
 import { BOTOES, dataLocal } from "../sm2";
 import { metodoDaRevisao } from "../metodos";
-import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, diluir, montarAgenda, ordenarIneditas, ordenarRevisaoGeral, previsao, priorizarRevisoes, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
+import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, diluir, temaQuenteEnam, montarAgenda, ordenarIneditas, ordenarRevisaoGeral, previsao, priorizarRevisoes, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
 
 const CHAVE = "agenda.config";
 /** Versão da configuração: na 2, revisões de 50 min (30 de apostila + 20 de método) com 10 min entre elas. */
@@ -93,7 +93,7 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
   const ineditas = useMemo(() => ordenarIneditas(fila.filter((i) => i.status === "inedita") as (ItemFila & { status: "inedita" })[], foco), [fila, foco]);
   // Revisão geral intercalando matérias afins; no foco ENAM, primeiro as matérias que caem no ENAM
   const geralOrdenada = useMemo(() => foco
-    ? [...ordenarRevisaoGeral(geral.filter((g) => PESO_ENAM[g.materia])), ...ordenarRevisaoGeral(geral.filter((g) => !PESO_ENAM[g.materia]))]
+    ? [...ordenarRevisaoGeral(geral.filter((g) => PESO_ENAM[g.materia] && temaQuenteEnam(g))), ...ordenarRevisaoGeral(geral.filter((g) => PESO_ENAM[g.materia] && !temaQuenteEnam(g))), ...ordenarRevisaoGeral(geral.filter((g) => !PESO_ENAM[g.materia]))]
     : ordenarRevisaoGeral(geral), [geral, foco]);
   const faltam = diasParaEnam(cfg);
   // Revisões em ordem de prioridade: se não couberem todas, ficam no dia as que mais importam
