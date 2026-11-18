@@ -776,6 +776,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/128_cronograma_ferias_enam.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 129,
+            description: "folga em 30/11",
+            sql: include_str!("../migrations/129_folga_30_11.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

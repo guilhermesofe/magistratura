@@ -160,7 +160,7 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
           return <LinhaBloco key={i} b={b} agora={agoraMin} item={item} onIniciar={onIniciar} onIrQuestoes={irQuestoes}
             feito={feitos.includes(chave)} onFeito={amanha || b.tipo === "pausa" || b.tipo === "livre" ? undefined : item ? (q) => concluirItem(item, q) : () => alternarFeito(chave)} />;
         })}
-        {!blocos.length && <li className="px-4 py-6 text-center text-[13px] text-ink-3">Sem períodos de estudo configurados para hoje.</li>}
+        {!blocos.length && <li className="px-4 py-6 text-center text-[13px] text-ink-3">{cfg.folgas?.includes(`${hoje.getFullYear()}-${String(hoje.getMonth() + 1).padStart(2, "0")}-${String(hoje.getDate()).padStart(2, "0")}`) ? "Dia de descanso. Nada de estudo hoje: o que vencer passa para amanhã." : "Sem períodos de estudo configurados para hoje."}</li>}
       </ol>
 
       <p className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] text-ink-3">

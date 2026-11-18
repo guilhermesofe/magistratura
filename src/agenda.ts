@@ -22,6 +22,8 @@ export interface ConfigAgenda {
   /** Até esta data (AAAA-MM-DD), prioridade total ao ENAM; null desliga. */
   enamAte: string | null;
   minutosEnam: number;
+  /** Dias de descanso (AAAA-MM-DD), sem nenhum bloco. */
+  folgas?: string[];
 }
 
 export const AGENDA_PADRAO: ConfigAgenda = {
@@ -85,6 +87,8 @@ export function ordenarIneditas<T extends ItemAgenda>(itens: T[], focoEnam = fal
 }
 
 export function periodosDoDia(cfg: ConfigAgenda, dia: Date): Periodo[] {
+  const iso = `${dia.getFullYear()}-${String(dia.getMonth() + 1).padStart(2, "0")}-${String(dia.getDate()).padStart(2, "0")}`;
+  if (cfg.folgas?.includes(iso)) return []; // dia de descanso: sem programação
   const d = dia.getDay();
   return d === 0 || d === 6 ? cfg.fimDeSemana : cfg.util;
 }
