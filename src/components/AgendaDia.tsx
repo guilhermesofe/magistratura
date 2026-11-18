@@ -41,7 +41,7 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
       try {
         const salvo = JSON.parse(v);
         if ((salvo.versao ?? 1) < VERSAO) {
-          Object.assign(salvo, { minutosRevisao: 50, minutosRevisaoGeral: 50, pausaEntreRevisoes: 10, versao: VERSAO });
+          Object.assign(salvo, { minutosRevisao: 50, minutosRevisaoGeral: 30, pausaEntreRevisoes: 10, versao: VERSAO });
           salvarPreferencia(CHAVE, JSON.stringify(salvo)).catch(() => {});
         }
         setCfg({ ...AGENDA_PADRAO, ...salvo });

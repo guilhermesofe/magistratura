@@ -43,7 +43,7 @@ export const AGENDA_PADRAO: ConfigAgenda = {
   pausaEntreRevisoes: 10,
   minutosQuestoes: 30,
   revisarAntes: true,
-  minutosRevisaoGeral: 50,
+  minutosRevisaoGeral: 30,
   minutosTreino: 45,
   enamAte: "2026-11-29",
   minutosEnam: 60,
@@ -139,7 +139,7 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
   const novas = ineditas.map((i) => ({ ...i }));
   const fila: { item: ItemAgenda; minutos: number; tipo: string }[] = [
     ...revisoes.map((item) => ({ item, minutos: cfg.minutosRevisao, tipo: "revisão (FSRS)" })),
-    ...geral.map((item) => ({ item, minutos: cfg.minutosRevisaoGeral, tipo: "revisão geral" })),
+    ...geral.map((item) => ({ item, minutos: cfg.minutosRevisaoGeral, tipo: "revisão geral: 5 min lembrar sem olhar, 10 conferir o que faltou, 15 de questões" })),
   ];
   const aulasHoje: ItemAgenda[] = [];
   let treinoFeito = false;
@@ -199,7 +199,7 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
     }
     if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "livre", titulo: fila.length || novas.length ? "Questões extras e curiosidades" : "Livre: questões, Vade Mecum ou descanso" });
   }
-  const faltaGeral = fila.filter((f) => f.tipo === "revisão geral").length;
+  const faltaGeral = fila.filter((f) => f.tipo.startsWith("revisão geral")).length;
   return { blocos, sobraRevisoes: fila.length - faltaGeral, aulasHoje, fase: (geral.length ? "revisao" : "aulas") as "revisao" | "aulas", faltaGeral };
 }
 
