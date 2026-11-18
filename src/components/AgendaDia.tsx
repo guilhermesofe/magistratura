@@ -76,7 +76,7 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
         degrau: proximo, degrauDesde: hojeIso,
         avisoEscada: sobe ? `Subiu um degrau: você cumpriu ${pct}% nas últimas duas semanas. Novos horários a partir de hoje.`
           : c.degrau! >= c.escada!.length - 1 ? `Você está no teto da escada (${pct}% cumpridos). Mantenha o ritmo.`
-          : `Ficou no mesmo degrau: cumpriu ${pct}% nas últimas duas semanas (precisa de 80%). Nova avaliação em 14 dias.` };
+          : `Seguimos no mesmo ritmo por mais duas semanas, para firmar o hábito.` };
       setCfg(novo);
       salvarPreferencia(CHAVE, JSON.stringify(novo)).catch(() => {});
     }).catch(() => {});
@@ -145,8 +145,20 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
   // Amanhã: o que não foi concluído hoje continua na frente (a prévia não supõe que hoje será cumprido)
   const geralDoDia = geralOrdenada;
   const ineditasDoDia = ineditas;
-  const { blocos, sobraRevisoes, fase } = montarAgenda(cfg, hoje, ineditasDoDia, revisoes, geralDoDia);
+  const { blocos, fase } = montarAgenda(cfg, hoje, ineditasDoDia, revisoes, geralDoDia);
   const metaIds = blocos.filter((b) => b.itemId).map((b) => b.itemId!).join(",");
+  // O que não cabe hoje é redistribuído em silêncio pelos próximos dias (sem avisos de atraso)
+  const foraHoje = amanha ? "" : revisoes.filter((r) => !blocos.some((b) => b.itemId === r.id)).map((r) => r.id).join(",");
+  useEffect(() => {
+    if (!foraHoje) return;
+    const chave = `agenda.diluido.${dataLocal()}`;
+    lerPreferencia(chave).then(async (v) => {
+      if (v) return;
+      await remarcarRevisoes(diluir(foraHoje.split(",").map(Number), 5));
+      await salvarPreferencia(chave, "1");
+      onAtualizar?.();
+    }).catch(() => {});
+  }, [foraHoje]);
   // Anota quantos itens estavam programados hoje (base do cumprimento da escada); guarda o maior do dia
   useEffect(() => {
     if (amanha || !metaIds) return;
@@ -220,18 +232,6 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
       <p className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] text-ink-3">
         <span className="flex items-center gap-1"><CalendarClock size={12} /> {porSemana} aulas novas por semana</span>
         {termino && <span>{ineditas.length} aulas novas pendentes · terminam por volta de {termino.toLocaleDateString("pt-BR")}</span>}
-        {sobraRevisoes > 0 && !amanha && (
-          <span className="flex flex-wrap items-center gap-2 text-q1">
-            {sobraRevisoes} revisões não couberam hoje.
-            <button onClick={async () => {
-              const noDia = new Set(blocos.map((b) => b.itemId));
-              const fora = revisoes.filter((r) => !noDia.has(r.id)).map((r) => r.id);
-              await remarcarRevisoes(diluir(fora, 5));
-              onAtualizar?.();
-            }} title="Ficam hoje as do ENAM e as que você mais erra; as demais são espalhadas pelos próximos 5 dias"
-              className="rounded-md border border-q1/50 px-2 py-0.5 font-semibold hover:bg-q1/10">Diluir atraso nos próximos 5 dias</button>
-          </span>
-        )}
       </p>
     </section>
   );

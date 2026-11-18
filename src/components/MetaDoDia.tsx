@@ -4,7 +4,6 @@ import type { Painel } from "../App";
 import type { ItemFila, Materia } from "../db";
 import { FONTES } from "../fontes";
 import AgendaDia, { type PedidoQuestoes } from "./AgendaDia";
-import { dataLocal } from "../sm2";
 
 interface Props {
   painel: Painel;
@@ -60,7 +59,7 @@ export default function MetaDoDia({ painel, materias, onIniciar, onMeta, onAtual
         <div className="flex flex-col gap-9">
           <AgendaDia fila={fila} onIniciar={onIniciar} onAtualizar={onAtualizar} onQuestoes={onQuestoes} onAviso={onAviso} onMeta={(ids) => { setMetaIds(ids); onMeta?.(ids); }} />
           <Fila titulo="Todas as aulas novas ainda não assistidas" legenda="Reserva das manhãs: a programação puxa daqui, na ordem. Pode adiantar qualquer uma; concluir registra a Data Zero." itens={ineditas} onIniciar={onIniciar} />
-          <Fila titulo="Revisões vencidas (FSRS)" legenda="As que o algoritmo marcou para hoje ou que ficaram atrasadas; elas já entram na programação da noite." itens={revisoes} onIniciar={onIniciar} />
+          <Fila titulo="Revisões de hoje" legenda="Já entram na programação da noite." itens={revisoes} onIniciar={onIniciar} />
         </div>
 
         <aside className="flex flex-col gap-9">
@@ -124,7 +123,6 @@ function Cifra({ n, rotulo }: { n: number; rotulo: string }) {
 function Fila({ titulo, legenda, itens, onIniciar }: {
   titulo: string; legenda: string; itens: ItemFila[]; onIniciar: (i: ItemFila) => void;
 }) {
-  const hoje = dataLocal();
   const [aberta, setAberta] = useState(false);
   return (
     <section>
@@ -142,7 +140,6 @@ function Fila({ titulo, legenda, itens, onIniciar }: {
         <ul className="overflow-hidden rounded-md border border-line bg-surface">
           {itens.map((i) => {
             const f = FONTES[i.fonte];
-            const atrasado = i.proxima_revisao < hoje;
             return (
               <li key={i.id} className="border-line [&:not(:first-child)]:border-t">
                 <button
@@ -169,7 +166,7 @@ function Fila({ titulo, legenda, itens, onIniciar }: {
                       )}
                       {i.incidencia === "alta" && <span className="rounded bg-brass/15 px-1.5 font-medium text-brass" title={`${i.incidencia_qtd} questões FGV sobre esta aula`}>alta incidência</span>}
                       {i.incidencia === "baixa" && <span className="text-ink-3/80">baixa incidência</span>}
-                      {atrasado && <span className="rounded bg-q1/10 px-1.5 font-medium text-q1">atrasado</span>}
+                      
                     </span>
                   </span>
                   <span className="flex items-center gap-1 text-[12.5px] font-medium text-ink-3 transition-colors group-hover:text-ink">
