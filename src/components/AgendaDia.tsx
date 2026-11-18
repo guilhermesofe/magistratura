@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, BookOpen, CalendarClock, Check, Coffee, ListChecks, RotateCcw, Settings2 } from "lucide-react";
 import type { ItemFila } from "../db";
-import { concluirInedita, filaDoDia, filaRevisaoGeral, lerPreferencia, registrarRevisao, remarcarRevisoes, salvarPreferencia } from "../db";
+import { concluirInedita, cumprimento, filaDoDia, filaRevisaoGeral, lerPreferencia, registrarRevisao, remarcarRevisoes, salvarPreferencia } from "../db";
 import { BOTOES, dataLocal } from "../sm2";
 import { metodoDaRevisao } from "../metodos";
 import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, diluir, temaQuenteEnam, montarAgenda, ordenarIneditas, ordenarRevisaoGeral, previsao, priorizarRevisoes, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
@@ -57,6 +57,31 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
       }
     }).catch(() => {});
   }, []);
+  // Escada de carga: a cada 14 dias, sobe um degrau se cumpriu ≥ 80%; senão, repete o degrau
+  useEffect(() => {
+    const c = cfg;
+    if (!c.escada || c.degrau == null || !c.degrauDesde) return;
+    const desde = new Date(c.degrauDesde + "T12:00:00");
+    const dias = Math.floor((Date.now() - desde.getTime()) / 86_400_000);
+    if (dias < 14) return;
+    const hojeIso = dataLocal();
+    cumprimento(c.degrauDesde, hojeIso).then((taxa) => {
+      const pct = taxa == null ? 0 : Math.round(taxa * 100);
+      const sobe = taxa != null && taxa >= 0.8 && c.degrau! < c.escada!.length - 1;
+      const proximo = sobe ? c.degrau! + 1 : c.degrau!;
+      const d = c.escada![proximo];
+      // Mantém a marcação de aula nova da manhã como estava
+      const aulaManha = c.util[0]?.aulaNova ?? true;
+      const novo: ConfigAgenda = { ...c, util: d.util.map((p, i) => (i === 0 ? { ...p, aulaNova: aulaManha } : p)), fimDeSemana: d.fimDeSemana,
+        degrau: proximo, degrauDesde: hojeIso,
+        avisoEscada: sobe ? `Subiu um degrau: você cumpriu ${pct}% nas últimas duas semanas. Novos horários a partir de hoje.`
+          : c.degrau! >= c.escada!.length - 1 ? `Você está no teto da escada (${pct}% cumpridos). Mantenha o ritmo.`
+          : `Ficou no mesmo degrau: cumpriu ${pct}% nas últimas duas semanas (precisa de 80%). Nova avaliação em 14 dias.` };
+      setCfg(novo);
+      salvarPreferencia(CHAVE, JSON.stringify(novo)).catch(() => {});
+    }).catch(() => {});
+  }, [cfg]);
+
   // Zerada a revisão geral, a manhã dos dias úteis volta a ter aula nova (combinado no cronograma)
   useEffect(() => {
     const c = cfg as ConfigAgenda & { aulaAoZerar?: boolean };
@@ -105,6 +130,12 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
   const ineditasDoDia = ineditas;
   const { blocos, sobraRevisoes, fase } = montarAgenda(cfg, hoje, ineditasDoDia, revisoes, geralDoDia);
   const metaIds = blocos.filter((b) => b.itemId).map((b) => b.itemId!).join(",");
+  // Anota quantos itens estavam programados hoje (base do cumprimento da escada); guarda o maior do dia
+  useEffect(() => {
+    if (amanha || !metaIds) return;
+    const n = metaIds.split(",").length, chave = `agenda.meta.${dataLocal()}`;
+    lerPreferencia(chave).then((v) => { if (n > Number(v ?? 0)) salvarPreferencia(chave, String(n)); }).catch(() => {});
+  }, [metaIds, amanha]);
   const avisar = useRef(onMeta);
   avisar.current = onMeta;
   useEffect(() => { if (!amanha) avisar.current?.(metaIds ? metaIds.split(",").map(Number) : []); }, [metaIds, amanha]);
@@ -147,6 +178,12 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
         </p>
       )}
       {amanha && <p className="mb-3 text-[12.5px] text-ink-3">Prévia considerando que o que está pendente hoje <b>não</b> seja concluído. Ao concluir algo hoje, a programação de amanhã se ajusta e puxa o próximo item.</p>}
+      {cfg.avisoEscada && !amanha && (
+        <p className="mb-3 flex items-start gap-2 rounded-md border border-brass/50 bg-brass/10 px-3 py-2 text-[13px]">
+          <span className="flex-1"><b>Escada de carga.</b> {cfg.avisoEscada}</span>
+          <button onClick={() => salvar({ ...cfg, avisoEscada: undefined })} className="text-ink-3 hover:text-ink" aria-label="Fechar aviso">✕</button>
+        </p>
+      )}
       {editando && <EditorHorarios cfg={cfg} onSalvar={(c) => { salvar(c); setEditando(false); }} />}
 
       <ol className="overflow-hidden rounded-md border border-line bg-surface">

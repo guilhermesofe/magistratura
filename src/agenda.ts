@@ -24,6 +24,11 @@ export interface ConfigAgenda {
   minutosEnam: number;
   /** Dias de descanso (AAAA-MM-DD), sem nenhum bloco. */
   folgas?: string[];
+  /** Escada de carga: horários que sobem a cada 14 dias se a programação for cumprida (≥ 80%). */
+  escada?: { util: Periodo[]; fimDeSemana: Periodo[] }[];
+  degrau?: number;
+  degrauDesde?: string;
+  avisoEscada?: string;
 }
 
 export const AGENDA_PADRAO: ConfigAgenda = {

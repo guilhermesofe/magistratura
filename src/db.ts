@@ -1101,3 +1101,16 @@ export async function pdfPorId(id: number): Promise<PdfDaBiblioteca | null> {
      JOIN itens i ON i.id = a.item_id JOIN materias m ON m.id = i.materia_id WHERE a.id = $1`, [id]);
   return a ?? null;
 }
+
+/** Cumprimento da programação entre duas datas: itens concluídos ÷ itens programados (anotados dia a dia). */
+export async function cumprimento(de: string, ate: string): Promise<number | null> {
+  const d = await db();
+  const metas = await d.select<{ chave: string; valor: string }[]>(
+    "SELECT chave, valor FROM preferencias WHERE chave >= $1 AND chave < $2 AND chave LIKE 'agenda.meta.%'", [`agenda.meta.${de}`, `agenda.meta.${ate}`]);
+  const programado = metas.reduce((s, m) => s + Number(m.valor || 0), 0);
+  if (!programado) return null;
+  const [r] = await d.select<{ n: number }[]>(
+    `SELECT (SELECT COUNT(*) FROM revisoes_log WHERE date(revisado_em) >= $1 AND date(revisado_em) < $2)
+          + (SELECT COUNT(*) FROM itens WHERE data_zero >= $1 AND data_zero < $2) AS n`, [de, ate]);
+  return Math.min(1, (r?.n ?? 0) / programado);
+}
