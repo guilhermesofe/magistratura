@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, BookOpen, CalendarClock, Check, Coffee, ListChecks, RotateCcw, Settings2 } from "lucide-react";
 import type { ItemFila } from "../db";
-import { concluirInedita, cumprimento, filaDoDia, filaRevisaoGeral, lerPreferencia, registrarRevisao, remarcarRevisoes, salvarPreferencia } from "../db";
+import { concluirInedita, cumprimento, filaDoDia, filaRevisaoGeral, lerPreferencia, pularParaOProximoCiclo, registrarRevisao, salvarPreferencia } from "../db";
 import { BOTOES, dataLocal } from "../sm2";
 import { metodoDaRevisao } from "../metodos";
-import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, diluir, temaQuenteEnam, montarAgenda, ordenarIneditas, ordenarRevisaoGeral, previsao, priorizarRevisoes, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
+import { AGENDA_PADRAO, PESO_ENAM, diasParaEnam, emFocoEnam, diasRevisaoGeral, temaQuenteEnam, montarAgenda, ordenarIneditas, ordenarRevisaoGeral, previsao, priorizarRevisoes, type Bloco, type ConfigAgenda, type Periodo } from "../agenda";
 
 const CHAVE = "agenda.config";
 /** Versão da configuração: na 2, revisões de 50 min (30 de apostila + 20 de método) com 10 min entre elas. */
@@ -147,14 +147,14 @@ export default function AgendaDia({ fila: filaHoje, onIniciar, onMeta, onAtualiz
   const ineditasDoDia = ineditas;
   const { blocos, fase } = montarAgenda(cfg, hoje, ineditasDoDia, revisoes, geralDoDia);
   const metaIds = blocos.filter((b) => b.itemId).map((b) => b.itemId!).join(",");
-  // O que não cabe hoje é redistribuído em silêncio pelos próximos dias (sem avisos de atraso)
+  // O que não cabe hoje segue o próprio ciclo, sem se somar aos próximos dias (nada acumula)
   const foraHoje = amanha ? "" : revisoes.filter((r) => !blocos.some((b) => b.itemId === r.id)).map((r) => r.id).join(",");
   useEffect(() => {
     if (!foraHoje) return;
     const chave = `agenda.diluido.${dataLocal()}`;
     lerPreferencia(chave).then(async (v) => {
       if (v) return;
-      await remarcarRevisoes(diluir(foraHoje.split(",").map(Number), 5));
+      await pularParaOProximoCiclo(foraHoje.split(",").map(Number));
       await salvarPreferencia(chave, "1");
       onAtualizar?.();
     }).catch(() => {});

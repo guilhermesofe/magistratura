@@ -1,4 +1,5 @@
 import { nomeCurto, type Decisao } from "./juris";
+import { proximaSemAcumular } from "./agenda";
 import { filtrarPorTema } from "./tema";
 import Database from "@tauri-apps/plugin-sql";
 import { invoke } from "@tauri-apps/api/core";
@@ -136,10 +137,33 @@ const SELECT_ITENS = `
  * ordem de matéria, curso e número da aula.
  */
 export async function filaDoDia(data = dataLocal()): Promise<ItemFila[]> {
+  await virarODia();
+  // Revisões: só as do próprio dia (nada vem acumulado de dias anteriores); aulas novas seguem a fila normal
   return (await db()).select(
-    `${SELECT_ITENS} WHERE s.proxima_revisao <= $1 ORDER BY s.proxima_revisao, CASE i.incidencia WHEN 'alta' THEN 0 WHEN 'media' THEN 1 ELSE 2 END, m.nome, i.curso, i.aula, i.titulo`,
+    `${SELECT_ITENS} WHERE (s.status = 'revisao' AND s.proxima_revisao = $1) OR (s.status <> 'revisao' AND s.proxima_revisao <= $1) ORDER BY s.proxima_revisao, CASE i.incidencia WHEN 'alta' THEN 0 WHEN 'media' THEN 1 ELSE 2 END, m.nome, i.curso, i.aula, i.titulo`,
     [data],
   );
+}
+
+/**
+ * Virada do dia: revisões que ficaram para trás seguem o próprio ciclo para depois de hoje,
+ * sem se somar à programação de amanhã (regra: não acumular nada de um dia para o outro).
+ */
+export async function virarODia(hoje = dataLocal()) {
+  const d = await db();
+  const atrasadas = await d.select<{ item_id: number; proxima_revisao: string; intervalo: number }[]>(
+    "SELECT item_id, proxima_revisao, intervalo FROM sm2_estado WHERE status = 'revisao' AND proxima_revisao < $1", [hoje]);
+  for (const a of atrasadas)
+    await d.execute("UPDATE sm2_estado SET proxima_revisao = $1 WHERE item_id = $2", [proximaSemAcumular(a.proxima_revisao, a.intervalo, hoje), a.item_id]);
+}
+
+/** O que não coube hoje vai para a próxima volta do ciclo de cada revisão (não para amanhã). */
+export async function pularParaOProximoCiclo(ids: number[]) {
+  const d = await db(), hoje = dataLocal();
+  for (const id of ids) {
+    const [s] = await d.select<{ intervalo: number }[]>("SELECT intervalo FROM sm2_estado WHERE item_id = $1", [id]);
+    if (s) await d.execute("UPDATE sm2_estado SET proxima_revisao = $1 WHERE item_id = $2", [proximaSemAcumular(hoje, s.intervalo, hoje), id]);
+  }
 }
 
 /** Uma aula qualquer, para estudá-la fora da programação (pela Biblioteca). */

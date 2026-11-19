@@ -76,3 +76,13 @@ describe("aula nova em blocos", () => {
     expect(aulas.map((b) => `${b.itemId}:${b.bloco}`)).toEqual(["1:4", "1:5", "2:1", "2:2", "2:3", "2:4"]);
   });
 });
+
+describe("sem acúmulo de um dia para o outro", () => {
+  it("revisão atrasada segue o próprio ciclo até depois de hoje", async () => {
+    const { proximaSemAcumular } = await import("./agenda");
+    expect(proximaSemAcumular("2026-11-10", 7, "2026-11-19")).toBe("2026-11-24");
+    expect(proximaSemAcumular("2026-11-18", 1, "2026-11-19")).toBe("2026-11-20");
+    expect(proximaSemAcumular("2026-11-19", 30, "2026-11-19")).toBe("2026-12-19");
+    expect(proximaSemAcumular("2026-11-18", 0, "2026-11-19")).toBe("2026-11-20");
+  });
+});

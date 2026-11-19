@@ -256,6 +256,18 @@ export function priorizarRevisoes<T extends ItemAgenda & { ef?: number; proxima_
     (a.proxima_revisao ?? "").localeCompare(b.proxima_revisao ?? ""));
 }
 
+/**
+ * Sem acúmulo: revisão que ficou para trás não cai em cima do dia seguinte. Ela segue o próprio ciclo
+ * (a data marcada + o intervalo, quantas vezes for preciso) até a primeira data depois de hoje.
+ * Datas no formato AAAA-MM-DD.
+ */
+export function proximaSemAcumular(proxima: string, intervalo: number, hoje: string): string {
+  const passo = Math.max(1, Math.round(intervalo || 1));
+  const d = new Date(`${proxima}T12:00:00`), limite = new Date(`${hoje}T12:00:00`);
+  while (d <= limite) d.setDate(d.getDate() + passo);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
 /** Diluição do atraso: espalha as revisões que não couberam hoje pelos próximos `dias` dias, em partes iguais. */
 export function diluir(ids: number[], dias = 5): { id: number; emDias: number }[] {
   return ids.map((id, k) => ({ id, emDias: 1 + (k % dias) }));
