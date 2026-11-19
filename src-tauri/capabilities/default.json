@@ -2,7 +2,7 @@
   "$schema": "../gen/schemas/desktop-schema.json",
   "identifier": "default",
   "description": "Permissões da janela principal",
-  "windows": ["main", "vademecum"],
+  "windows": ["main", "vademecum", "mapajuris"],
   "permissions": [
     "core:default",
     "sql:default",

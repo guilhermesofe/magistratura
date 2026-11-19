@@ -8,6 +8,7 @@ import {
   type ItemFila, type Materia,
 } from "./db";
 import MetaDoDia from "./components/MetaDoDia";
+import TempoDeTela from "./components/TempoDeTela";
 import ModalOlfativo from "./components/ModalOlfativo";
 import SessaoEstudo from "./components/SessaoEstudo";
 import Cadastro from "./components/Cadastro";
@@ -240,6 +241,7 @@ export default function App() {
         <ModalOlfativo item={item} onConfirmar={() => setAmbientePronto(true)} onCancelar={() => encerrar()} />
       )}
       {item && ambientePronto && <SessaoEstudo item={item} onEncerrar={encerrar} onErro={setErro} />}
+      <TempoDeTela />
 
       {aviso && (
         <div className="surgir fixed bottom-6 left-1/2 z-50 flex max-w-[90%] -translate-x-1/2 items-center gap-2.5 rounded-full bg-ink py-2.5 pl-3.5 pr-5 text-[13px] font-medium text-paper shadow-lg">

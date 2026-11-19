@@ -72,6 +72,25 @@ def citadas(texto: str, tribunal: str) -> set[str]:
 if __name__ == "__main__":
     decisoes = json.load(open(sys.argv[1], encoding="utf-8")) + json.load(open(sys.argv[2], encoding="utf-8"))
     chaves = {d["chave"] for d in decisoes}
+    # Curadoria (conferida no Buscador Dizer o Direito, sem copiar textos): situação, superação, assunto e ligações.
+    import os
+    cur_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "curadoria.json")
+    if os.path.exists(cur_path):
+        cur = json.load(open(cur_path, encoding="utf-8"))
+        aplicadas = 0
+        for d in decisoes:
+            c = cur.get(d["chave"])
+            if not c:
+                continue
+            aplicadas += 1
+            for campo in ("situacao", "nota", "assunto"):
+                if c.get(campo):
+                    d[campo] = c[campo]
+            for campo in ("superada_por", "relacionadas", "semelhantes"):
+                for k in c.get(campo, []):
+                    if k in chaves and k != d["chave"] and k not in d.setdefault(campo, []):
+                        d[campo].append(k)
+        print(aplicadas, "decisões ajustadas pela curadoria")
     ligacoes = 0
     for d in decisoes:
         for c in citadas(f"{d['enunciado']} {d.get('nota') or ''}", d["tribunal"]) - {d["chave"]}:

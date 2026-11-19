@@ -845,6 +845,7 @@ pub fn run() {
             vade_mecum::baixar_pdf_lei,
             vade_mecum::guardar_lei,
             vade_mecum::abrir_vade_mecum,
+            vade_mecum::abrir_mapa_juris,
         ])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o VerLex");

@@ -3,7 +3,11 @@ import ForceGraph3D, { type ForceGraph3DInstance } from "3d-force-graph";
 import * as THREE from "three";
 import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
 import { open } from "@tauri-apps/plugin-dialog";
-import { ExternalLink, FileUp, Link2, Pencil, Plus, Scale, Search, Trash2, X } from "lucide-react";
+import { AppWindow, ExternalLink, FileUp, Link2, Maximize2, Minimize2, Pencil, Plus, Scale, Search, Trash2, X } from "lucide-react";
+import { invoke } from "@tauri-apps/api/core";
+import { createPortal } from "react-dom";
+
+export const abrirMapaJuris = () => invoke("abrir_mapa_juris").catch(() => {});
 import {
   apostilasDaJuris, comentariosJuris, desvincularJuris, excluirComentarioJuris, salvarComentarioJuris, excluirJuris, importarJuris, lerArquivo, listarJuris, listarMaterias, pdfPorId, questoesDaJuris,
   salvarJuris, todasApostilasDaJuris, vincularJuris, vinculosJuris,
@@ -39,7 +43,15 @@ const VAZIA: Omit<Decisao, "id" | "chave"> = {
  * diferentes se ligam, e as decisões se ligam por superação, por citação e às apostilas onde aparecem.
  * Clicar num nó abre os seus filhos; tudo offline, a partir do catálogo guardado no VerLex.
  */
-export default function GrafoJuris() {
+/** janela: ocupa a janela própria inteira; onFechar: aberto por cima de outra tela (ex.: durante a aula), já em tela cheia. */
+export default function GrafoJuris({ janela = false, onFechar }: { janela?: boolean; onFechar?: () => void } = {}) {
+  const [cheia, setCheia] = useState(!!onFechar);
+  useEffect(() => {
+    if (!cheia) return;
+    const tecla = (e: KeyboardEvent) => { if (e.key === "Escape") { if (onFechar) onFechar(); else setCheia(false); } };
+    window.addEventListener("keydown", tecla);
+    return () => window.removeEventListener("keydown", tecla);
+  }, [cheia, onFechar]);
   const [decisoes, setDecisoes] = useState<Decisao[]>([]);
   const [vinculos, setVinculos] = useState<VinculoJuris[]>([]);
   const [nasApostilas, setNasApostilas] = useState<{ juris_id: number; arquivo_id: number; pagina: number }[]>([]);
@@ -208,8 +220,8 @@ export default function GrafoJuris() {
   const total = decisoes.length, nSup = decisoes.filter((d) => superada(d.situacao)).length;
   const legenda = [...new Set(decisoes.map((d) => d.materia))].sort((a, b) => a.localeCompare(b, "pt-BR"));
 
-  return (
-    <div className="flex h-[calc(100vh-150px)] min-h-[520px] flex-col gap-3">
+  const tela = (
+    <div className={janela ? "flex h-screen flex-col gap-3 bg-paper p-3" : cheia ? "fixed inset-0 z-50 flex flex-col gap-3 bg-paper p-4" : "flex h-[calc(100vh-150px)] min-h-[520px] flex-col gap-3"}>
       <div className="flex flex-wrap items-center gap-2">
         <label className="relative min-w-[260px] flex-1">
           <Search size={14} className="absolute left-3 top-2.5 text-ink-3" />
@@ -226,6 +238,17 @@ export default function GrafoJuris() {
         <button onClick={() => setAbertos(new Set(["nucleo"]))} className="rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass">Recolher tudo</button>
         <button onClick={() => setEditando({ ...VAZIA })} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink"><Plus size={13} /> Nova decisão</button>
         <button onClick={importar} title="Importar um pacote verlex-juris*.json" className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass"><FileUp size={13} /> Importar pacote</button>
+        {!janela && !onFechar && (
+          <button onClick={() => setCheia((v) => !v)} title={cheia ? "Sair da tela cheia (Esc)" : "Tela cheia"}
+            className="grid h-8 w-8 place-items-center rounded-md border border-line text-ink-2 hover:border-brass">{cheia ? <Minimize2 size={14} /> : <Maximize2 size={14} />}</button>
+        )}
+        {!janela && (
+          <button onClick={() => { abrirMapaJuris(); onFechar?.(); }} title="Abrir o mapa numa janela separada"
+            className="grid h-8 w-8 place-items-center rounded-md border border-line text-ink-2 hover:border-brass"><AppWindow size={14} /></button>
+        )}
+        {onFechar && (
+          <button onClick={onFechar} title="Fechar o mapa (Esc)" className="grid h-8 w-8 place-items-center rounded-md border border-line text-ink-2 hover:border-brass"><X size={14} /></button>
+        )}
       </div>
       {aviso && <div className="flex items-center gap-2 rounded-md border border-line bg-surface px-3 py-2 text-[12.5px]">{aviso}<button onClick={() => setAviso(null)} className="ml-auto text-ink-3"><X size={13} /></button></div>}
 
@@ -267,6 +290,8 @@ export default function GrafoJuris() {
       {leitor && <Visualizador arquivo={leitor.arquivo} titulo={leitor.titulo} carregar={() => lerArquivo(leitor.arquivo)} onAbrirFora={() => {}} onFechar={() => setLeitor(null)} />}
     </div>
   );
+  // Em tela cheia, sai do fluxo da página (ancestrais com transform prenderiam o "fixed")
+  return cheia && !janela ? createPortal(tela, document.body) : tela;
 }
 
 function rotuloHtml(n: NoG): string {

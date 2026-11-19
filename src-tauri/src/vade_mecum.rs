@@ -123,6 +123,22 @@ pub async fn abrir_vade_mecum(app: AppHandle) -> Result<(), String> {
         .map_err(|e| e.to_string())
 }
 
+/// Abre (ou traz à frente) o mapa da jurisprudência numa janela própria.
+#[tauri::command]
+pub async fn abrir_mapa_juris(app: AppHandle) -> Result<(), String> {
+    if let Some(janela) = app.get_webview_window("mapajuris") {
+        let _ = janela.unminimize();
+        return janela.set_focus().map_err(|e| e.to_string());
+    }
+    WebviewWindowBuilder::new(&app, "mapajuris", WebviewUrl::App("index.html#mapajuris".into()))
+        .title("Mapa da jurisprudência · VerLex")
+        .inner_size(1280.0, 860.0)
+        .min_inner_size(760.0, 560.0)
+        .build()
+        .map(|_| ())
+        .map_err(|e| e.to_string())
+}
+
 #[cfg(test)]
 mod testes {
     use super::decodificar;

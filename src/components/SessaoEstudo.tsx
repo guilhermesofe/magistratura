@@ -1,8 +1,9 @@
 import BotaoVadeMecum from "./BotaoVadeMecum";
+import GrafoJuris from "./GrafoJuris";
 import { invoke } from "@tauri-apps/api/core";
 import { useEffect, useRef, useState } from "react";
 import { openPath, openUrl } from "@tauri-apps/plugin-opener";
-import { ArrowUpRight, BookOpen, Check, ExternalLink, Flame, Gavel, ListChecks, Music, X } from "lucide-react";
+import { ArrowUpRight, BookOpen, Network, Check, ExternalLink, Flame, Gavel, ListChecks, Music, X } from "lucide-react";
 import { concluirInedita, registrarRevisao, type ItemFila } from "../db";
 import MaterialDaAula from "./MaterialDaAula";
 import Conexoes from "./Conexoes";
@@ -34,6 +35,7 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
   const temVerso = item.fonte === "flashcard" || item.fonte === "oral";
   const [revelado, setRevelado] = useState(!temVerso);
   const salvando = useRef(false);
+  const [mapa, setMapa] = useState(false);
   const [confirmarConclusao, setConfirmarConclusao] = useState(false);
   const [pendentes, setPendentes] = useState(0);
 
@@ -121,6 +123,11 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
             </button>
           )}
           <BotaoVadeMecum />
+          <button onClick={() => setMapa(true)} title="Mapa da jurisprudência (tela cheia; dá para passar a uma janela separada)"
+            className="flex items-center gap-1.5 rounded-md border border-line px-2.5 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
+            <Network size={13} /> Jurisprudência
+          </button>
+          {mapa && <GrafoJuris onFechar={() => setMapa(false)} />}
           <button
             onClick={() => onEncerrar(`Sessão interrompida: ${item.titulo.split(" · ")[0]} de ${item.materia} continua pendente na programação de hoje. Ao começar de novo, ela recomeça do início.`)}
             className="grid h-8 w-8 place-items-center rounded-full text-ink-3 transition-colors hover:bg-sunken hover:text-ink"
