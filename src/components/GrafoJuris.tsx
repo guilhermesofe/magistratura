@@ -243,6 +243,8 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
       if (quadro++ % 5) return;
       const cam = g.camera().position, R = raio.current;
       const f = foco.current;
+      // foco da câmera: o que está perto do centro da visão fica nítido; o que está longe dele, mais apagado
+      const alvo = (g.controls() as { target: THREE.Vector3 }).target, distCam = cam.distanceTo(alvo);
       const { nodes, links } = g.graphData() as { nodes: (NoG & { __threeObj?: THREE.Object3D; x?: number; y?: number; z?: number })[]; links: (ArestaG & { __lineObj?: THREE.Object3D; __arrowObj?: THREE.Object3D })[] };
       const visivel = new Set<NoG>();
       const candidatos: { n: NoG & { __threeObj?: THREE.Object3D }; d: number }[] = [];
@@ -252,7 +254,10 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
         const verAte = n.tipo === "materia" ? Infinity : n.tipo === "assunto" ? R * 2.4 : R * 0.7;
         const emFoco = !!f && f.has(n);
         o.visible = d < verAte || emFoco;
-        esmaecer(o, !!f && !emFoco);
+        const doCentro = pos.set(n.x, n.y!, n.z!).distanceTo(alvo);
+        const nitidez = f ? (emFoco ? 1 : 0.12) : n.tipo === "materia" ? Math.max(0.55, 1 - Math.max(0, doCentro - distCam * 0.5) / (distCam * 0.9))
+          : Math.max(0.22, 1 - Math.max(0, doCentro - distCam * 0.3) / (distCam * 0.6));
+        esmaecer(o, nitidez);
         o.scale.setScalar(emFoco && n.tipo !== "materia" ? 1.7 : 1);
         if (o.visible) visivel.add(n);
         if (o.userData.rotulo) (o.userData.rotulo as THREE.Sprite).visible = false;
@@ -279,10 +284,10 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
         }
         // ligações entre assuntos (mesmo nome ou pontes) só quando a câmera está na região; de longe ficam só as pontes entre matérias
         if (ver && (l.tipo === "assunto" || (l.tipo === "ponte" && a.tipo === "assunto")) && a.x != null)
-          ver = Math.min(cam.distanceTo(pos.set(a.x, a.y!, a.z!)), cam.distanceTo(pos.set(b.x!, b.y!, b.z!))) < R * 0.9;
+          ver = Math.max(cam.distanceTo(pos.set(a.x, a.y!, a.z!)), cam.distanceTo(pos.set(b.x!, b.y!, b.z!))) < R * 0.9;
         if (ver && l.tipo !== "hierarquia" && l.tipo !== "ponte" && l.tipo !== "assunto" && a.x != null) {
           // vínculos entre decisões só bem de perto, para não virar um novelo
-          ver = Math.min(cam.distanceTo(pos.set(a.x, a.y!, a.z!)), cam.distanceTo(pos.set(b.x!, b.y!, b.z!))) < R * 0.22;
+          ver = Math.max(cam.distanceTo(pos.set(a.x, a.y!, a.z!)), cam.distanceTo(pos.set(b.x!, b.y!, b.z!))) < R * 0.3;
         }
         if (l.__lineObj) l.__lineObj.visible = ver;
         if (l.__arrowObj) l.__arrowObj.visible = ver;
@@ -327,7 +332,20 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
   /** Botões + e −: aproxima ou afasta, mantendo o ponto que está no centro. */
   function zoom(fator: number) {
     const g = grafo.current; if (!g) return;
-    const alvo = (g.controls() as { target: THREE.Vector3 }).target, cam = g.camera().position;
+    const cam = g.camera().position;
+    let alvo = (g.controls() as { target: THREE.Vector3 }).target.clone();
+    if (fator < 1) {
+      // aproximando: o foco desliza aos poucos para a matéria ou o assunto mais perto do centro da tela
+      const frente = alvo.clone().sub(cam).normalize(), p = new THREE.Vector3();
+      let melhor: { v: THREE.Vector3; ang: number } | null = null;
+      for (const n of g.graphData().nodes as NoG[]) {
+        if ((n.tipo !== "materia" && n.tipo !== "assunto") || n.x == null) continue;
+        p.set(n.x, n.y!, n.z!);
+        const ang = 1 - frente.dot(p.clone().sub(cam).normalize());
+        if (ang < 0.03 && (!melhor || ang < melhor.ang)) melhor = { v: p.clone(), ang };
+      }
+      if (melhor) alvo = alvo.lerp(melhor.v, 0.45);
+    }
     const novo = alvo.clone().add(cam.clone().sub(alvo).multiplyScalar(fator));
     g.cameraPosition({ x: novo.x, y: novo.y, z: novo.z }, { x: alvo.x, y: alvo.y, z: alvo.z }, 600);
   }
@@ -543,18 +561,19 @@ function objeto(n: NoG): THREE.Object3D {
   return grupo;
 }
 
-/** Esmaece (ou devolve) um nó: guarda a opacidade original de cada material. */
-function esmaecer(o: THREE.Object3D, apagado: boolean) {
-  if (o.userData.apagado === apagado) return;
-  o.userData.apagado = apagado;
+/** Nitidez de um nó (1 = normal; menos = mais apagado). Guarda a opacidade original de cada material. */
+function esmaecer(o: THREE.Object3D, nitidez: number) {
+  const k = Math.round(nitidez * 20) / 20; // em degraus, para não mexer nos materiais a cada quadro
+  if (o.userData.nitidez === k) return;
+  o.userData.nitidez = k;
   o.traverse((x) => {
     const m = (x as THREE.Mesh).material as THREE.Material & { opacity: number } | undefined;
     if (!m || x === o.userData.rotulo) return;
     if (m.userData.opacidade === undefined) m.userData.opacidade = m.opacity;
-    m.transparent = true;
-    m.opacity = apagado ? m.userData.opacidade * 0.12 : m.userData.opacidade;
+    m.transparent = k < 1 || m.userData.opacidade < 1;
+    m.opacity = m.userData.opacidade * k;
   });
-  if (o.userData.rotulo) ((o.userData.rotulo as THREE.Sprite).material as THREE.SpriteMaterial).opacity = apagado ? 0.25 : 1;
+  if (o.userData.rotulo) ((o.userData.rotulo as THREE.Sprite).material as THREE.SpriteMaterial).opacity = Math.max(0.25, k);
 }
 
 /** Rótulo de texto sempre de frente para a câmera e do mesmo tamanho na tela, perto ou longe. */
