@@ -1132,7 +1132,7 @@ export async function cumprimento(de: string, ate: string): Promise<number | nul
 
 interface PacoteJuris {
   tipo: "verlex-juris";
-  decisoes: (Omit<Decisao, "id"> & { superada_por?: string[]; relacionadas?: string[] })[];
+  decisoes: (Omit<Decisao, "id"> & { superada_por?: string[]; relacionadas?: string[]; semelhantes?: string[] })[];
 }
 
 /** Importa (ou atualiza) o catálogo de súmulas, temas e teses; os vínculos entram depois de todas as decisões. */
@@ -1151,7 +1151,7 @@ export async function importarJuris(caminho: string): Promise<{ total: number; s
        j.nota ?? null, j.efeito ?? null, j.julgado_em ?? null, j.url ?? null]);
   }
   for (const j of p.decisoes) {
-    for (const [lista, tipo] of [[j.superada_por, "superada_por"], [j.relacionadas, "relacionada"]] as const)
+    for (const [lista, tipo] of [[j.superada_por, "superada_por"], [j.relacionadas, "relacionada"], [j.semelhantes, "semelhante"]] as const)
       for (const outra of lista ?? [])
         await d.execute(
           `INSERT OR IGNORE INTO juris_vinculos (de, para, tipo)
@@ -1168,7 +1168,7 @@ export async function jurisDaMateria(materia: string): Promise<Decisao[]> {
   return (await db()).select("SELECT * FROM juris WHERE materia = $1", [materia]);
 }
 
-export interface VinculoJuris { de: number; para: number; tipo: "superada_por" | "relacionada" }
+export interface VinculoJuris { de: number; para: number; tipo: "superada_por" | "relacionada" | "semelhante" }
 export async function vinculosJuris(): Promise<VinculoJuris[]> {
   return (await db()).select("SELECT * FROM juris_vinculos");
 }

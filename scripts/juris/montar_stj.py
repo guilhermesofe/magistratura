@@ -34,6 +34,15 @@ def titulo(s: str) -> str:
     return s
 
 
+def ligacoes(r: dict) -> list[str]:
+    """O próprio STJ aponta o tema do STF sobre a mesma questão e a súmula originada do tema."""
+    texto = " ".join(str(r.get(c) or "") for c in ("Repercussão Geral", "Informações Complementares", "Anotações NUGEPNAC", "Delimitação do Julgado"))
+    out = [f"stf-tema_rg-{n}" for n in re.findall(r"Tema (\d+)/STF", texto)]
+    out += [f"stj-sumula-{n}" for n in re.findall(r"Súmula (\d+)/STJ", texto)]
+    out += [f"stj-repetitivo-{n}" for n in re.findall(r"Tema (?:Repetitivo )?(\d+)/STJ", texto) if n != r["numero"]]
+    return list(dict.fromkeys(out))
+
+
 def sumulas(docs: list[dict]) -> list[dict]:
     out = []
     for s in docs:
@@ -96,7 +105,7 @@ def repetitivos(docs: list[dict]) -> list[dict]:
             "processo": r.get("processo"), "materia": mat, "assunto": assunto(mat, f"{' '.join(sub)} {' '.join(sub)} {contexto}"),
             "enunciado": f"{questao}\nTese: {tese}" if tese else f"Questão afetada: {questao}",
             "situacao": sit, "nota": nota, "efeito": "precedente qualificado (vinculante, CPC art. 927, III)",
-            "julgado_em": r.get("julgado_em"), "url": URL_REP.format(r["numero"]), "superada_por": [], "relacionadas": [],
+            "julgado_em": r.get("julgado_em"), "url": URL_REP.format(r["numero"]), "superada_por": [], "relacionadas": ligacoes(r),
         })
     return out
 

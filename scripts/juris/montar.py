@@ -4,8 +4,53 @@
 Uso: python3 montar.py saida_stf.json saida_stj.json ../../pacotes/verlex-juris.json
 """
 import json
+import math
 import re
 import sys
+import unicodedata
+from collections import Counter, defaultdict
+
+VAZIAS = set("""para pelo pela pelos pelas como sobre entre quando desde ainda mesmo deve devem pode podem sera serao seja sejam
+este esta estes estas esse essa esses essas aquele aquela qual quais cujo cuja outro outra outros outras todo toda todos
+todas mais menos muito muita ante apos tese tema questao definir acerca possibilidade necessidade hipotese termos forma
+caso casos art arts artigo artigos inciso lei leis federal codigo nos nas dos das que nao sem com por ser ter""".split())
+
+
+def termos(texto: str) -> Counter:
+    t = unicodedata.normalize("NFD", texto).encode("ascii", "ignore").decode().lower()
+    return Counter(w[:7] for w in re.findall(r"[a-z]{4,}", t) if w not in VAZIAS)
+
+
+def semelhantes(decisoes: list[dict], minimo: float = 0.5, por_decisao: int = 2) -> int:
+    """STF × STJ sobre o mesmo ponto: similaridade de cosseno (TF-IDF) entre teses de tribunais diferentes."""
+    vet = [termos(f"{d['assunto']} {d['enunciado']}") for d in decisoes]
+    df = Counter(t for v in vet for t in v)
+    n = len(decisoes)
+    pesos = []
+    for v in vet:
+        w = {t: (1 + math.log(c)) * math.log(n / df[t]) for t, c in v.items() if df[t] < n * 0.08}
+        norma = math.sqrt(sum(x * x for x in w.values())) or 1
+        pesos.append({t: x / norma for t, x in w.items()})
+    indice = defaultdict(list)
+    for i, w in enumerate(pesos):
+        for t, x in w.items():
+            indice[t].append((i, x))
+    total = 0
+    for i, w in enumerate(pesos):
+        if decisoes[i]["tribunal"] != "STJ":
+            continue
+        soma = defaultdict(float)
+        for t, x in w.items():
+            for j, y in indice[t]:
+                if decisoes[j]["tribunal"] == "STF":
+                    soma[j] += x * y
+        for j, sim in sorted(soma.items(), key=lambda z: -z[1])[:por_decisao]:
+            if sim >= minimo:
+                a, b = decisoes[i], decisoes[j]
+                if b["chave"] not in a["relacionadas"] and b["chave"] not in a.setdefault("semelhantes", []):
+                    a["semelhantes"].append(b["chave"])
+                    total += 1
+    return total
 
 
 def citadas(texto: str, tribunal: str) -> set[str]:
@@ -34,6 +79,8 @@ if __name__ == "__main__":
                 d["relacionadas"].append(c)
                 ligacoes += 1
         d["superada_por"] = [c for c in d["superada_por"] if c in chaves]
+        d["relacionadas"] = [c for c in dict.fromkeys(d["relacionadas"]) if c in chaves and c != d["chave"]]
+    print(semelhantes(decisoes), "pares STF × STJ sobre o mesmo ponto")
     pacote = {"tipo": "verlex-juris", "fonte": "STF (busca pública de jurisprudência) e STJ (SCON e temas repetitivos)", "decisoes": decisoes}
     json.dump(pacote, open(sys.argv[3], "w", encoding="utf-8"), ensure_ascii=False)
     print(len(decisoes), "decisões;", ligacoes, "ligações por citação")

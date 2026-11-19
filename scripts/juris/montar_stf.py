@@ -117,7 +117,9 @@ def teses(docs: list[dict]) -> list[dict]:
         for n in re.findall(r"cancelamento do Tema (\d+)", obs):
             CANCELADOS[n] = f"Tema cancelado ({processo}): {obs[max(0, obs.find('cancelamento do Tema') - 160):obs.find('cancelamento do Tema') + 40]}…"
         sit = "superada" if re.search(r"\b(tese superada|superad[ao] (a|o) tese|cancelad[ao] (a|o) tema)\b", plano(tese)) else "vigente"
+        citados = re.findall(r"\b(RE|ARE|ADI|ADC|ADO|ADPF)\s+(\d+)", f"{obs} {t.get('documental_indexacao_texto') or ''}")
         reg = {
+            "_citados": sorted({f"{c} {n}" for c, n in citados}),
             "chave": chave, "tribunal": "STF", "tipo": tipo, "numero": numero, "processo": processo, "materia": mat,
             "assunto": assunto(mat, contexto), "enunciado": enunciado, "situacao": sit, "nota": None, "efeito": efeito,
             "julgado_em": t.get("julgamento_data"), "url": PAGINA.format(t["id"]), "superada_por": [], "relacionadas": [],
@@ -129,6 +131,13 @@ def teses(docs: list[dict]) -> list[dict]:
     for n, nota in CANCELADOS.items():
         if f"stf-tema_rg-{n}" in por_chave:
             por_chave[f"stf-tema_rg-{n}"].update(situacao="cancelada", nota=nota)
+    # Teses que citam o processo-paradigma de outra tese ficam ligadas
+    por_processo = {re.sub(r"\s+", " ", (d["processo"] or "")).strip(): k for k, d in por_chave.items() if d["processo"]}
+    for k, d in por_chave.items():
+        for c in d.pop("_citados"):
+            outra = por_processo.get(c)
+            if outra and outra != k and outra not in d["relacionadas"]:
+                d["relacionadas"].append(outra)
     for chave, (sit, nota, por) in SUPERADAS.items():
         if chave in por_chave:
             por_chave[chave].update(situacao=sit, nota=nota, superada_por=por)

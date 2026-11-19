@@ -15,17 +15,18 @@ import InfoInstrumento from "./InfoInstrumento";
 
 /** Cor de cada matéria (as demais recebem uma cor da paleta extra, na ordem). */
 const COR_MATERIA: Record<string, string> = {
-  "Direito Constitucional": "#e4572e", "Direito Administrativo": "#f3a712", "Direito Civil": "#29a36a", "Direito Processual Civil": "#1f8a8a",
-  "Direito Penal": "#c0392b", "Direito Processual Penal": "#8e44ad", "Direito Tributário": "#2e86de", "Direito Empresarial": "#7d5fff",
-  "Direito do Consumidor": "#16a085", "Direito Ambiental": "#6ab04c", "Direito Eleitoral": "#e17055", "Direito da Criança e do Adolescente": "#fd79a8",
-  "Direito Previdenciário": "#b8860b", "Direito Internacional": "#00a8ff", "Direitos Humanos": "#e84393", "Formação Humanística": "#a29bfe",
+  // tons de pedra preciosa, com luminosidade parecida: nenhuma matéria "apaga" a outra no fundo escuro
+  "Direito Constitucional": "#ff6b6b", "Direito Administrativo": "#ffb547", "Direito Civil": "#4ade80", "Direito Processual Civil": "#2dd4bf",
+  "Direito Penal": "#f43f5e", "Direito Processual Penal": "#a78bfa", "Direito Tributário": "#60a5fa", "Direito Empresarial": "#818cf8",
+  "Direito do Consumidor": "#22d3ee", "Direito Ambiental": "#a3e635", "Direito Eleitoral": "#fb923c", "Direito da Criança e do Adolescente": "#f472b6",
+  "Direito Previdenciário": "#facc15", "Direito Internacional": "#e879f9", "Direitos Humanos": "#fda4af", "Formação Humanística": "#c4b5fd",
 };
-const EXTRA = ["#ff7f50", "#20b2aa", "#9acd32", "#ba55d3", "#4682b4", "#d2691e", "#3cb371", "#db7093"];
-const COR_SUPERADA = "#5b5b5b";
+const EXTRA = ["#fca5a5", "#5eead4", "#bef264", "#d8b4fe", "#7dd3fc", "#fdba74", "#86efac", "#f9a8d4"];
+const COR_SUPERADA = "#6b7280";
 
 type TipoNo = "nucleo" | "materia" | "assunto" | "decisao" | "apostila";
 interface NoG { id: string; tipo: TipoNo; rotulo: string; cor: string; tamanho: number; decisao?: Decisao; materia?: string; tribunal?: Tribunal; arquivoId?: number; pagina?: number; filhos: number }
-interface ArestaG { source: string; target: string; tipo: "hierarquia" | "superada_por" | "relacionada" | "apostila" | "assunto" }
+interface ArestaG { source: string; target: string; tipo: "hierarquia" | "superada_por" | "relacionada" | "semelhante" | "apostila" | "assunto" }
 
 const VAZIA: Omit<Decisao, "id" | "chave"> = {
   tribunal: "STF", tipo: "sumula", numero: "", processo: null, materia: "Direito Constitucional", assunto: "", enunciado: "",
@@ -131,8 +132,8 @@ export default function GrafoJuris() {
       .nodeVal((n) => (n as NoG).tamanho)
       .nodeLabel((n) => rotuloHtml(n as NoG))
       .nodeThreeObject((n) => objeto(n as NoG))
-      .linkColor((l) => ({ hierarquia: "rgba(160,180,220,0.22)", superada_por: "#ff5c5c", relacionada: "#f3c969", apostila: "#f5f0e1", assunto: "rgba(120,200,255,0.55)" })[(l as ArestaG).tipo])
-      .linkWidth((l) => ({ hierarquia: 0.4, superada_por: 1.6, relacionada: 1, apostila: 0.8, assunto: 0.7 })[(l as ArestaG).tipo])
+      .linkColor((l) => ({ hierarquia: "rgba(160,180,220,0.22)", superada_por: "#ff5c5c", relacionada: "#f3c969", semelhante: "#c792ff", apostila: "#f5f0e1", assunto: "rgba(120,200,255,0.55)" })[(l as ArestaG).tipo])
+      .linkWidth((l) => ({ hierarquia: 0.4, superada_por: 1.6, relacionada: 1, semelhante: 1.4, apostila: 0.8, assunto: 0.7 })[(l as ArestaG).tipo])
       .linkOpacity(0.6)
       .cooldownTime(6000)
       .linkCurvature((l) => ((l as ArestaG).tipo === "hierarquia" ? 0 : 0.25))
@@ -141,7 +142,7 @@ export default function GrafoJuris() {
       .linkDirectionalParticles((l) => ((l as ArestaG).tipo === "hierarquia" ? 0 : 2))
       .linkDirectionalParticleWidth(1.6)
       .linkDirectionalParticleSpeed(0.006)
-      .linkDirectionalParticleColor((l) => ({ hierarquia: "#fff", superada_por: "#ff8080", relacionada: "#ffe08a", apostila: "#fff6dc", assunto: "#9fdcff" })[(l as ArestaG).tipo])
+      .linkDirectionalParticleColor((l) => ({ hierarquia: "#fff", superada_por: "#ff8080", relacionada: "#ffe08a", semelhante: "#dcbcff", apostila: "#fff6dc", assunto: "#9fdcff" })[(l as ArestaG).tipo])
       .onNodeClick((n) => clique.current(n as NoG))
       // Enquadra tudo quando o desenho assenta (só depois de uma mudança no que aparece)
       .onEngineStop(() => { if (enquadrar.current) { enquadrar.current = false; g.zoomToFit(900, 90); } });
@@ -242,6 +243,7 @@ export default function GrafoJuris() {
           <div className="mt-1 flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full" style={{ background: COR_SUPERADA }} />Superada ou cancelada</div>
           <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#ff5c5c]" />Superada por (seta)</div>
           <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#f3c969]" />Relacionada (uma cita a outra)</div>
+          <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#c792ff]" />Mesmo ponto no STF e no STJ</div>
           <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#78c8ff]" />Mesmo assunto em outra matéria</div>
           <div className="mt-1 flex items-center gap-1.5"><span className="text-[#f5d76e]">◆</span>STF <span className="ml-2">●</span>STJ</div>
           <div className="mt-1 text-[#9aa4b2]">Clique para abrir · arraste para girar · role para aproximar</div>
@@ -411,6 +413,7 @@ function Painel({ no, porId, vinculos, decisoes, onFechar, onIr, onEditar, onAbr
           <div className="flex flex-wrap gap-1.5">
             {sai.filter((v) => v.tipo === "superada_por").map((v) => <span key={`s${v.para}`} className="inline-flex items-center gap-1 text-[#ffb3b3]">Superada por {chip(v.para, v.tipo, v.de, v.para)}</span>)}
             {entra.filter((v) => v.tipo === "superada_por").map((v) => <span key={`e${v.de}`} className="inline-flex items-center gap-1 text-[#a8e6b8]">Superou {chip(v.de, v.tipo, v.de, v.para)}</span>)}
+            {[...sai, ...entra].filter((v) => v.tipo === "semelhante").map((v) => <span key={`m${v.de}-${v.para}`} className="inline-flex items-center gap-1 text-[#dcbcff]">Mesmo ponto: {chip(v.de === d.id ? v.para : v.de, v.tipo, v.de, v.para)}</span>)}
             {[...sai, ...entra].filter((v) => v.tipo === "relacionada").map((v) => chip(v.de === d.id ? v.para : v.de, v.tipo, v.de, v.para))}
             {!sai.length && !entra.length && <span className="text-[#9aa4b2]">Nenhum.</span>}
           </div>

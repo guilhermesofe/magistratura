@@ -21,7 +21,7 @@ CREATE INDEX juris_materia ON juris (materia, assunto);
 CREATE TABLE juris_vinculos (
   de INTEGER NOT NULL REFERENCES juris(id) ON DELETE CASCADE,
   para INTEGER NOT NULL REFERENCES juris(id) ON DELETE CASCADE,
-  tipo TEXT NOT NULL CHECK (tipo IN ('superada_por', 'relacionada')),
+  tipo TEXT NOT NULL CHECK (tipo IN ('superada_por', 'relacionada', 'semelhante')),  -- semelhante: STF × STJ sobre o mesmo ponto
   PRIMARY KEY (de, para, tipo)
 );
 
