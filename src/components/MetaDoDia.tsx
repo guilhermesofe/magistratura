@@ -4,6 +4,7 @@ import type { Painel } from "../App";
 import type { ItemFila, Materia } from "../db";
 import { FONTES } from "../fontes";
 import AgendaDia, { type PedidoQuestoes } from "./AgendaDia";
+import TrilhaDoDia from "./TrilhaDoDia";
 
 interface Props {
   painel: Painel;
@@ -30,6 +31,8 @@ export default function MetaDoDia({ painel, materias, onIniciar, onMeta, onAtual
   const aulasHoje = metaIds.filter((id) => porId.get(id)?.status === "inedita").length;
   const revisoesHoje = metaIds.length - aulasHoje;
   const total = concluidos + metaIds.length;
+  const [trilha, setTrilha] = useState(false);
+  const [verHorarios, setVerHorarios] = useState(false);
 
   return (
     <div className="flex flex-col gap-10">
@@ -57,7 +60,13 @@ export default function MetaDoDia({ painel, materias, onIniciar, onMeta, onAtual
 
       <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">
         <div className="flex flex-col gap-9">
-          <AgendaDia fila={fila} onIniciar={onIniciar} onAtualizar={onAtualizar} onQuestoes={onQuestoes} onAviso={onAviso} onMeta={(ids) => { setMetaIds(ids); onMeta?.(ids); }} />
+          <button onClick={() => setTrilha(true)} className="rounded-xl bg-ink px-6 py-4 text-left text-paper shadow transition hover:opacity-90">
+            <div className="font-display text-[22px]">Iniciar o dia</div>
+            <div className="text-[13px] opacity-80">Trilha de fases: aquecimento, aula, revisão em jogos, jurisprudência, questões, arena, oral e escrita</div>
+          </button>
+          {trilha && <TrilhaDoDia fila={fila} materias={materias} onIniciar={onIniciar} onErro={(e) => onAviso?.(e)} onFechar={() => setTrilha(false)} />}
+          <button onClick={() => setVerHorarios(!verHorarios)} className="self-start text-[12px] text-ink-3 underline">{verHorarios ? "Ocultar" : "Ver"} a programação por horários</button>
+          <div className={verHorarios ? "" : "hidden"}><AgendaDia fila={fila} onIniciar={onIniciar} onAtualizar={onAtualizar} onQuestoes={onQuestoes} onAviso={onAviso} onMeta={(ids) => { setMetaIds(ids); onMeta?.(ids); }} /></div>
           <Fila titulo="Todas as aulas novas ainda não assistidas" legenda="Reserva das manhãs: a programação puxa daqui, na ordem. Pode adiantar qualquer uma; concluir registra a Data Zero." itens={ineditas} onIniciar={onIniciar} />
           <Fila titulo="Revisões de hoje" legenda="Já entram na programação da noite." itens={revisoes} onIniciar={onIniciar} />
         </div>
