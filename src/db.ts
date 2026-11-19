@@ -945,8 +945,9 @@ export async function extrasDoItem(itemId: number): Promise<Extra[]> {
   const gl = await glossarioDoItem(itemId, 30);
   const materia = aula ? (await d.select<{ nome: string }[]>("SELECT nome FROM materias WHERE id = $1", [aula.materia_id]))[0]?.nome : null;
   const js = materia ? await jurisDaMateria(materia) : [];
+  const meus = await comentariosDasJuris(js.map((j) => j.id)).catch(() => new Map<number, string[]>());
   return [
-    ...js.map((j) => ({ tipo: "jurisprudencia" as const, titulo: `${nomeCurto(j)} · ${j.assunto}`, texto: j.enunciado + (j.nota ? `\n\n${j.nota}` : ""), chave: `${j.assunto} ${j.enunciado}`, decisao: j })),
+    ...js.map((j) => ({ tipo: "jurisprudencia" as const, titulo: `${nomeCurto(j)} · ${j.assunto}`, texto: j.enunciado + (j.nota ? `\n\n${j.nota}` : "") + (j.mnemonico ? `\n\nMnemônico: ${j.mnemonico}` : "") + (meus.get(j.id) ?? []).map((c) => `\n\nMeu comentário: ${c}`).join(""), chave: `${j.assunto} ${j.enunciado}`, decisao: j })),
     ...cur.map((c) => ({ tipo: "curiosidade" as const, titulo: c.titulo, texto: c.texto, chave: c.titulo })),
     ...mn.map((m) => ({ tipo: "mnemonico" as const, titulo: `${m.sigla} · ${m.tema}`, texto: m.significado + (m.dispositivo ? ` (${m.dispositivo})` : ""), chave: `${m.tema} ${m.significado}` })),
     ...gl.map((g) => ({ tipo: "termo" as const, titulo: g.termo, texto: `${g.sentido}${g.origem ? ` · Origem: ${g.origem}` : ""}`, chave: g.termo })),
@@ -1247,6 +1248,31 @@ export async function responderTreinoJuris(id: number, acertou: boolean, caixaAt
      ON CONFLICT (juris_id) DO UPDATE SET caixa = excluded.caixa, proxima = excluded.proxima,
        acertos = juris_treino.acertos + excluded.acertos, erros = juris_treino.erros + excluded.erros`,
     [id, caixa, intervalos[caixa], acertou ? 1 : 0, acertou ? 0 : 1]);
+}
+
+export interface ComentarioJuris { id: number; juris_id: number; texto: string; criado_em: string; alterado_em: string }
+
+export async function comentariosJuris(jurisId: number): Promise<ComentarioJuris[]> {
+  return (await db()).select("SELECT * FROM juris_comentarios WHERE juris_id = $1 ORDER BY id", [jurisId]);
+}
+
+/** Comentários de várias decisões de uma vez (para mostrar junto da decisão na apostila). */
+export async function comentariosDasJuris(ids: number[]): Promise<Map<number, string[]>> {
+  const m = new Map<number, string[]>();
+  if (!ids.length) return m;
+  const l = await (await db()).select<ComentarioJuris[]>(`SELECT * FROM juris_comentarios WHERE juris_id IN (${ids.map(Number).join(",")}) ORDER BY id`);
+  for (const c of l) m.set(c.juris_id, [...(m.get(c.juris_id) ?? []), c.texto]);
+  return m;
+}
+
+export async function salvarComentarioJuris(c: { id?: number; juris_id: number; texto: string }) {
+  const d = await db();
+  if (c.id) await d.execute("UPDATE juris_comentarios SET texto = $1, alterado_em = datetime('now', 'localtime') WHERE id = $2", [c.texto, c.id]);
+  else await d.execute("INSERT INTO juris_comentarios (juris_id, texto) VALUES ($1, $2)", [c.juris_id, c.texto]);
+}
+
+export async function excluirComentarioJuris(id: number) {
+  await (await db()).execute("DELETE FROM juris_comentarios WHERE id = $1", [id]);
 }
 
 export async function todasApostilasDaJuris(): Promise<{ juris_id: number; arquivo_id: number; pagina: number }[]> {

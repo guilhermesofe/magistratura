@@ -7,6 +7,7 @@ import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRightClose, PanelRightOpen, Search, Tags, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
+import InfoInstrumento from "./InfoInstrumento";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
 import { ancorar, type Ancora, type PaginaTexto } from "../ancoras";
@@ -641,7 +642,7 @@ function CaixaExtra({ ancora, recolhida }: { ancora: Ancora; recolhida: boolean 
       {aberta && (
         <button onClick={() => setAberta(false)} className="absolute right-0 top-8 block w-[270px] overflow-hidden rounded-md bg-surface text-left text-[12.5px] shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]">
           <span className={`block border-l-2 px-3 py-2 ${e.cor}`}>
-            <span className="flex items-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-wide text-ink-3"><e.Icone size={12} /> {e.rotulo}</span>
+            <span className="flex items-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-wide text-ink-3"><e.Icone size={12} /> {e.rotulo}{ancora.extra.decisao && <span className="ml-auto"><InfoInstrumento decisao={ancora.extra.decisao} /></span>}</span>
             <span className="mt-0.5 block font-medium text-ink">{ancora.extra.titulo}</span>
             <span className="mt-1.5 block whitespace-pre-wrap leading-relaxed text-ink-2">{ancora.extra.texto.slice(0, 1600)}</span>
           </span>
@@ -653,7 +654,7 @@ function CaixaExtra({ ancora, recolhida }: { ancora: Ancora; recolhida: boolean 
     <div className={`absolute left-full ml-3 hidden w-[270px] lg:block ${aberta ? "z-30" : "z-10"}`} style={{ top: `${ancora.y * 100}%` }} onPointerDown={(ev) => ev.stopPropagation()}>
       <button onClick={() => setAberta((a) => !a)} className={`block w-full overflow-hidden rounded-md bg-surface text-left text-[12.5px] ${aberta ? "shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]" : "shadow-sm"}`}>
         <span className={`block border-l-2 px-3 py-2 ${e.cor}`}>
-        <span className="flex items-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-wide text-ink-3"><e.Icone size={12} /> {e.rotulo}</span>
+        <span className="flex items-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-wide text-ink-3"><e.Icone size={12} /> {e.rotulo}{ancora.extra.decisao && <span className="ml-auto"><InfoInstrumento decisao={ancora.extra.decisao} /></span>}</span>
         <span className={`mt-0.5 block font-medium text-ink ${aberta ? "" : "line-clamp-2"}`}>{ancora.extra.titulo}</span>
         {aberta && <span className="mt-1.5 block whitespace-pre-wrap leading-relaxed text-ink-2">{ancora.extra.texto.slice(0, 1600)}</span>}
         </span>

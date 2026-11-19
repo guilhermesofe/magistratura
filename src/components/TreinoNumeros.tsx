@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Check, RotateCcw, X } from "lucide-react";
+import InfoInstrumento from "./InfoInstrumento";
 import { jurisParaTreinar, responderTreinoJuris, salvarMnemonicoJuris } from "../db";
 import { INTERVALO_CAIXA, codigoFonetico, esconderNumero, nomeCurto, superada, type Decisao } from "../juris";
 
@@ -69,7 +70,7 @@ export default function TreinoNumeros({ materias }: { materias: string[] }) {
 
       {c && (
         <div className="space-y-4 rounded-lg border border-line bg-surface p-5">
-          <div className="text-[11.5px] uppercase tracking-wide text-ink-3">{c.tribunal} · {c.materia} · {c.assunto}{superada(c.situacao) ? " · SUPERADA" : ""}</div>
+          <div className="flex items-center gap-2 text-[11.5px] uppercase tracking-wide text-ink-3">{c.tribunal} · {c.materia} · {c.assunto}{superada(c.situacao) ? " · SUPERADA" : ""}<InfoInstrumento decisao={c} lado="direita" /></div>
           {modo === "tese" ? (
             <>
               <p className="whitespace-pre-wrap text-[15px] leading-relaxed">{esconderNumero(c.enunciado, c.numero)}</p>

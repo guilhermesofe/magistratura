@@ -33,6 +33,16 @@ CREATE TABLE juris_apostilas (
   PRIMARY KEY (juris_id, arquivo_id)
 );
 
+-- Comentários do estudante em cada decisão (editáveis e excluíveis)
+CREATE TABLE juris_comentarios (
+  id INTEGER PRIMARY KEY,
+  juris_id INTEGER NOT NULL REFERENCES juris(id) ON DELETE CASCADE,
+  texto TEXT NOT NULL,
+  criado_em TEXT NOT NULL DEFAULT (datetime('now', 'localtime')),
+  alterado_em TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
+);
+CREATE INDEX juris_comentarios_juris ON juris_comentarios (juris_id);
+
 -- Para decorar o número: o mnemônico do próprio estudante e o treino em caixas (Leitner)
 ALTER TABLE juris ADD COLUMN mnemonico TEXT;
 CREATE TABLE juris_treino (

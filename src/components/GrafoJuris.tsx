@@ -1,15 +1,17 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import ForceGraph3D, { type ForceGraph3DInstance } from "3d-force-graph";
 import * as THREE from "three";
+import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
 import { open } from "@tauri-apps/plugin-dialog";
 import { ExternalLink, FileUp, Link2, Pencil, Plus, Scale, Search, Trash2, X } from "lucide-react";
 import {
-  apostilasDaJuris, desvincularJuris, excluirJuris, importarJuris, lerArquivo, listarJuris, listarMaterias, pdfPorId, questoesDaJuris,
+  apostilasDaJuris, comentariosJuris, desvincularJuris, excluirComentarioJuris, salvarComentarioJuris, excluirJuris, importarJuris, lerArquivo, listarJuris, listarMaterias, pdfPorId, questoesDaJuris,
   salvarJuris, todasApostilasDaJuris, vincularJuris, vinculosJuris,
-  type ApostilaDaJuris, type Arquivo, type VinculoJuris,
+  type ApostilaDaJuris, type Arquivo, type ComentarioJuris, type VinculoJuris,
 } from "../db";
 import { ROTULO_SITUACAO, ROTULO_TIPO, nomeCurto, superada, type Decisao, type Situacao, type TipoJuris, type Tribunal } from "../juris";
 import Visualizador from "./Visualizador";
+import InfoInstrumento from "./InfoInstrumento";
 
 /** Cor de cada matéria (as demais recebem uma cor da paleta extra, na ordem). */
 const COR_MATERIA: Record<string, string> = {
@@ -21,9 +23,9 @@ const COR_MATERIA: Record<string, string> = {
 const EXTRA = ["#ff7f50", "#20b2aa", "#9acd32", "#ba55d3", "#4682b4", "#d2691e", "#3cb371", "#db7093"];
 const COR_SUPERADA = "#5b5b5b";
 
-type TipoNo = "tribunal" | "materia" | "assunto" | "decisao" | "apostila";
+type TipoNo = "nucleo" | "materia" | "assunto" | "decisao" | "apostila";
 interface NoG { id: string; tipo: TipoNo; rotulo: string; cor: string; tamanho: number; decisao?: Decisao; materia?: string; tribunal?: Tribunal; arquivoId?: number; pagina?: number; filhos: number }
-interface ArestaG { source: string; target: string; tipo: "hierarquia" | "superada_por" | "relacionada" | "apostila" }
+interface ArestaG { source: string; target: string; tipo: "hierarquia" | "superada_por" | "relacionada" | "apostila" | "assunto" }
 
 const VAZIA: Omit<Decisao, "id" | "chave"> = {
   tribunal: "STF", tipo: "sumula", numero: "", processo: null, materia: "Direito Constitucional", assunto: "", enunciado: "",
@@ -31,8 +33,9 @@ const VAZIA: Omit<Decisao, "id" | "chave"> = {
 };
 
 /**
- * Grafo de conhecimento 3D da jurisprudência do STF e do STJ: tribunal → matéria → assunto → decisões,
- * com as ligações de superação e de relação entre decisões e as apostilas onde cada uma aparece.
+ * Grafo de conhecimento 3D da jurisprudência do STF e do STJ, ligada por matéria e assunto:
+ * núcleo → matérias → assuntos → decisões dos dois tribunais juntas; assuntos de mesmo nome em matérias
+ * diferentes se ligam, e as decisões se ligam por superação, por citação e às apostilas onde aparecem.
  * Clicar num nó abre os seus filhos; tudo offline, a partir do catálogo guardado no VerLex.
  */
 export default function GrafoJuris() {
@@ -41,7 +44,7 @@ export default function GrafoJuris() {
   const [nasApostilas, setNasApostilas] = useState<{ juris_id: number; arquivo_id: number; pagina: number }[]>([]);
   const [titulos, setTitulos] = useState<Record<number, string>>({});
   const [materias, setMaterias] = useState<string[]>([]);
-  const [abertos, setAbertos] = useState<Set<string>>(() => new Set(["t:STF", "t:STJ"]));
+  const [abertos, setAbertos] = useState<Set<string>>(() => new Set(["nucleo"]));
   const [tribunais, setTribunais] = useState<Record<Tribunal, boolean>>({ STF: true, STJ: true });
   const [soSuperadas, setSoSuperadas] = useState(false);
   const [mostrarApostilas, setMostrarApostilas] = useState(false);
@@ -73,8 +76,11 @@ export default function GrafoJuris() {
   const achadas = useMemo(() => {
     const t = busca.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
     if (t.length < 2) return null;
-    return new Set(decisoes.filter((d) => `${nomeCurto(d)} ${d.processo ?? ""} ${d.assunto} ${d.enunciado}`
-      .normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().includes(t)).map((d) => d.id));
+    const palavra = new RegExp(`(^|[^a-z0-9])${t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\\\./g, "\\.?")}${t.length >= 5 ? "" : "($|[^a-z0-9])"}`); // palavra curta ("júri") precisa ser inteira; longa vale como começo
+    return new Set(decisoes.filter((d) => {
+      const texto = `${nomeCurto(d)} ${d.processo ?? ""} ${d.assunto} ${d.enunciado}`.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+      return palavra.test(texto) || palavra.test(texto.replace(/(\d)\.(\d)/g, "$1$2")); // "1068" acha "Tema 1.068"
+    }).map((d) => d.id));
   }, [busca, decisoes]);
 
   // Monta o que está visível: os nós abertos mostram os filhos
@@ -83,21 +89,23 @@ export default function GrafoJuris() {
     const arestas: ArestaG[] = [];
     const visiveis = decisoes.filter((d) => tribunais[d.tribunal] && (!soSuperadas || superada(d.situacao)) && (!achadas || achadas.has(d.id)));
     const contar = new Map<string, number>();
-    for (const d of visiveis) {
-      for (const k of [`t:${d.tribunal}`, `m:${d.tribunal}/${d.materia}`, `a:${d.tribunal}/${d.materia}/${d.assunto}`]) contar.set(k, (contar.get(k) ?? 0) + 1);
-    }
+    for (const d of visiveis) for (const k of ["nucleo", `m:${d.materia}`, `a:${d.materia}/${d.assunto}`]) contar.set(k, (contar.get(k) ?? 0) + 1);
     const aberto = (k: string) => abertos.has(k) || !!achadas;
+    if (visiveis.length) nos.set("nucleo", { id: "nucleo", tipo: "nucleo", rotulo: "STF · STJ", cor: "#f5d76e", tamanho: 40, filhos: contar.get("nucleo")! });
     for (const d of visiveis) {
-      const kt = `t:${d.tribunal}`, km = `m:${d.tribunal}/${d.materia}`, ka = `a:${d.tribunal}/${d.materia}/${d.assunto}`, kd = `d:${d.id}`;
-      if (!nos.has(kt)) nos.set(kt, { id: kt, tipo: "tribunal", rotulo: d.tribunal, cor: d.tribunal === "STF" ? "#d4af37" : "#c9d1d9", tamanho: 26, tribunal: d.tribunal, filhos: contar.get(kt)! });
-      if (!aberto(kt)) continue;
-      if (!nos.has(km)) { nos.set(km, { id: km, tipo: "materia", rotulo: d.materia, cor: corDe(d.materia), tamanho: 12, materia: d.materia, tribunal: d.tribunal, filhos: contar.get(km)! }); arestas.push({ source: kt, target: km, tipo: "hierarquia" }); }
+      const km = `m:${d.materia}`, ka = `a:${d.materia}/${d.assunto}`, kd = `d:${d.id}`;
+      if (!aberto("nucleo")) break;
+      if (!nos.has(km)) { nos.set(km, { id: km, tipo: "materia", rotulo: d.materia.replace(/^Direito (d[aeo]s? )?/, ""), cor: corDe(d.materia), tamanho: 16, materia: d.materia, filhos: contar.get(km)! }); arestas.push({ source: "nucleo", target: km, tipo: "hierarquia" }); }
       if (!aberto(km)) continue;
-      if (!nos.has(ka)) { nos.set(ka, { id: ka, tipo: "assunto", rotulo: d.assunto, cor: corDe(d.materia), tamanho: 5, materia: d.materia, tribunal: d.tribunal, filhos: contar.get(ka)! }); arestas.push({ source: km, target: ka, tipo: "hierarquia" }); }
+      if (!nos.has(ka)) { nos.set(ka, { id: ka, tipo: "assunto", rotulo: d.assunto, cor: corDe(d.materia), tamanho: 6, materia: d.materia, filhos: contar.get(ka)! }); arestas.push({ source: km, target: ka, tipo: "hierarquia" }); }
       if (!aberto(ka)) continue;
       nos.set(kd, { id: kd, tipo: "decisao", rotulo: nomeCurto(d), cor: superada(d.situacao) ? COR_SUPERADA : corDe(d.materia), tamanho: d.tipo === "sumula_vinculante" || d.tipo === "controle_concentrado" ? 3 : 2, decisao: d, materia: d.materia, tribunal: d.tribunal, filhos: 0 });
       arestas.push({ source: ka, target: kd, tipo: "hierarquia" });
     }
+    // Assuntos de mesmo nome em matérias diferentes (ex.: Competência no Processo Civil e no Processo Penal)
+    const porNome = new Map<string, string[]>();
+    for (const n of nos.values()) if (n.tipo === "assunto" && n.rotulo !== "Outros temas") porNome.set(n.rotulo, [...(porNome.get(n.rotulo) ?? []), n.id]);
+    for (const ids of porNome.values()) for (let i = 1; i < ids.length; i++) arestas.push({ source: ids[0], target: ids[i], tipo: "assunto" });
     for (const v of vinculos) if (nos.has(`d:${v.de}`) && nos.has(`d:${v.para}`)) arestas.push({ source: `d:${v.de}`, target: `d:${v.para}`, tipo: v.tipo });
     if (mostrarApostilas)
       for (const a of nasApostilas) {
@@ -113,38 +121,70 @@ export default function GrafoJuris() {
   const caixa = useRef<HTMLDivElement>(null);
   const grafo = useRef<ForceGraph3DInstance | null>(null);
   const clique = useRef<(n: NoG) => void>(() => {});
+  const enquadrar = useRef(true);
   useEffect(() => {
     if (!caixa.current) return;
     const g = new ForceGraph3D(caixa.current, { controlType: "orbit" })
-      .backgroundColor("#0f1115")
+      .backgroundColor("#03050b")
+      .showNavInfo(false)
       .nodeId("id")
       .nodeVal((n) => (n as NoG).tamanho)
-      .nodeColor((n) => (n as NoG).cor)
-      .nodeOpacity(0.92)
       .nodeLabel((n) => rotuloHtml(n as NoG))
-      .nodeThreeObjectExtend(true)
-      .nodeThreeObject((n) => texto(n as NoG))
-      .linkColor((l) => ({ hierarquia: "rgba(255,255,255,0.18)", superada_por: "#ff5c5c", relacionada: "#f3c969", apostila: "#f5f0e1" })[(l as ArestaG).tipo])
-      .linkWidth((l) => ((l as ArestaG).tipo === "hierarquia" ? 0 : 1.2))
+      .nodeThreeObject((n) => objeto(n as NoG))
+      .linkColor((l) => ({ hierarquia: "rgba(160,180,220,0.22)", superada_por: "#ff5c5c", relacionada: "#f3c969", apostila: "#f5f0e1", assunto: "rgba(120,200,255,0.55)" })[(l as ArestaG).tipo])
+      .linkWidth((l) => ({ hierarquia: 0.4, superada_por: 1.6, relacionada: 1, apostila: 0.8, assunto: 0.7 })[(l as ArestaG).tipo])
+      .linkOpacity(0.6)
+      .cooldownTime(6000)
+      .linkCurvature((l) => ((l as ArestaG).tipo === "hierarquia" ? 0 : 0.25))
       .linkDirectionalArrowLength((l) => ((l as ArestaG).tipo === "superada_por" ? 5 : 0))
       .linkDirectionalArrowRelPos(1)
-      .linkDirectionalParticles((l) => ((l as ArestaG).tipo === "superada_por" ? 2 : 0))
-      .onNodeClick((n) => clique.current(n as NoG));
+      .linkDirectionalParticles((l) => ((l as ArestaG).tipo === "hierarquia" ? 0 : 2))
+      .linkDirectionalParticleWidth(1.6)
+      .linkDirectionalParticleSpeed(0.006)
+      .linkDirectionalParticleColor((l) => ({ hierarquia: "#fff", superada_por: "#ff8080", relacionada: "#ffe08a", apostila: "#fff6dc", assunto: "#9fdcff" })[(l as ArestaG).tipo])
+      .onNodeClick((n) => clique.current(n as NoG))
+      // Enquadra tudo quando o desenho assenta (só depois de uma mudança no que aparece)
+      .onEngineStop(() => { if (enquadrar.current) { enquadrar.current = false; g.zoomToFit(900, 90); } });
+    // Brilho (bloom), céu estrelado e giro lento enquanto ninguém mexe
+    const bloom = new UnrealBloomPass(new THREE.Vector2(caixa.current.clientWidth, caixa.current.clientHeight), 0.7, 0.45, 0.32);
+    g.postProcessingComposer().addPass(bloom);
+    g.scene().add(estrelas());
+    g.scene().add(new THREE.AmbientLight(0xbfc8ff, 0.9));
+    const controles = g.controls() as { autoRotate: boolean; autoRotateSpeed: number; addEventListener: (e: string, f: () => void) => void };
+    controles.autoRotate = true;
+    controles.autoRotateSpeed = 0.35;
+    let parado: number | undefined;
+    controles.addEventListener("start", () => { controles.autoRotate = false; window.clearTimeout(parado); });
+    controles.addEventListener("end", () => { parado = window.setTimeout(() => { controles.autoRotate = true; }, 12000); });
+    g.d3Force("charge")?.strength(-160);
+    // distâncias por nível: matérias bem afastadas do núcleo, assuntos ao redor da matéria, decisões coladas ao assunto
+    g.d3Force("link")?.distance((l: { tipo: ArestaG["tipo"]; source: NoG | string }) =>
+      l.tipo !== "hierarquia" ? 140 : (typeof l.source === "object" ? l.source.tipo : "") === "nucleo" ? 170 : (typeof l.source === "object" ? l.source.tipo : "") === "materia" ? 70 : 28);
     grafo.current = g;
-    const ajustar = new ResizeObserver(() => caixa.current && g.width(caixa.current.clientWidth).height(caixa.current.clientHeight));
+    const ajustar = new ResizeObserver(() => {
+      if (!caixa.current) return;
+      g.width(caixa.current.clientWidth).height(caixa.current.clientHeight);
+      bloom.setSize(caixa.current.clientWidth, caixa.current.clientHeight);
+    });
     ajustar.observe(caixa.current);
     return () => { ajustar.disconnect(); g._destructor(); };
   }, []);
-  useEffect(() => { grafo.current?.graphData(dados as never); }, [dados]);
+  useEffect(() => {
+    enquadrar.current = !sel || sel.tipo === "nucleo";
+    grafo.current?.graphData(dados as never);
+    // enquadra de novo quando o desenho já se espalhou (o fim da simulação pode demorar)
+    const t = window.setTimeout(() => { if (enquadrar.current) grafo.current?.zoomToFit(900, 90); }, 2600);
+    return () => window.clearTimeout(t);
+  }, [dados]);
 
   clique.current = (n) => {
     setSel(n);
     if (n.tipo === "apostila" && n.arquivoId) { abrirApostila(n.arquivoId); return; }
-    if (n.tipo !== "decisao") setAbertos((a) => { const b = new Set(a); if (b.has(n.id)) b.delete(n.id); else b.add(n.id); return b; });
+    if (n.tipo !== "decisao" && n.tipo !== "apostila") setAbertos((a) => { const b = new Set(a); if (b.has(n.id)) b.delete(n.id); else b.add(n.id); return b; });
     // Aproxima a câmera do nó clicado
     const g = grafo.current; const p = n as NoG & { x?: number; y?: number; z?: number };
     if (g && p.x != null) {
-      const dist = n.tipo === "decisao" ? 60 : 160, r = 1 + dist / Math.hypot(p.x, p.y!, p.z!);
+      const dist = n.tipo === "decisao" ? 70 : n.tipo === "nucleo" ? 420 : 200, r = 1 + dist / Math.max(1, Math.hypot(p.x, p.y!, p.z!));
       g.cameraPosition({ x: p.x * r, y: p.y! * r, z: p.z! * r }, { x: p.x, y: p.y!, z: p.z! }, 900);
     }
   };
@@ -182,30 +222,33 @@ export default function GrafoJuris() {
         <button onClick={() => setSoSuperadas((v) => !v)} className={`rounded-md border px-3 py-1.5 text-[12.5px] ${soSuperadas ? "border-q1 bg-q1/15 text-ink" : "border-line text-ink-2"}`}>Só superadas</button>
         <button onClick={() => setMostrarApostilas((v) => !v)} title="Liga cada decisão às apostilas onde ela aparece"
           className={`rounded-md border px-3 py-1.5 text-[12.5px] ${mostrarApostilas ? "border-brass bg-brass/15 text-ink" : "border-line text-ink-2"}`}>Apostilas</button>
-        <button onClick={() => setAbertos(new Set(["t:STF", "t:STJ"]))} className="rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass">Recolher tudo</button>
+        <button onClick={() => setAbertos(new Set(["nucleo"]))} className="rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass">Recolher tudo</button>
         <button onClick={() => setEditando({ ...VAZIA })} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink"><Plus size={13} /> Nova decisão</button>
         <button onClick={importar} title="Importar um pacote verlex-juris*.json" className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass"><FileUp size={13} /> Importar pacote</button>
       </div>
       {aviso && <div className="flex items-center gap-2 rounded-md border border-line bg-surface px-3 py-2 text-[12.5px]">{aviso}<button onClick={() => setAviso(null)} className="ml-auto text-ink-3"><X size={13} /></button></div>}
 
-      <div className="relative min-h-0 flex-1 overflow-hidden rounded-lg border border-line">
+      <div className="relative min-h-0 flex-1 overflow-hidden rounded-xl border border-line bg-[#03050b] shadow-[inset_0_0_120px_rgba(40,60,120,0.35)]">
         <div ref={caixa} className="absolute inset-0" />
         {!total && (
           <div className="pointer-events-none absolute inset-0 grid place-items-center p-8 text-center text-[13.5px] text-[#c9d1d9]">
             <div><Scale size={28} className="mx-auto mb-3 text-[#d4af37]" />O catálogo ainda está vazio. Importe um pacote <b>verlex-juris.json</b> (ou deixe-o na pasta Downloads) ou cadastre uma decisão em <b>Nova decisão</b>.</div>
           </div>
         )}
-        <div className="pointer-events-none absolute left-3 top-3 max-h-[70%] overflow-hidden rounded-md bg-black/45 px-3 py-2 text-[11.5px] leading-relaxed text-[#e6e6e6]">
-          <div className="mb-1 font-semibold">{total.toLocaleString("pt-BR")} decisões · {nSup} superadas/canceladas</div>
+        <div className="pointer-events-none absolute left-3 top-3 max-h-[calc(100%-24px)] overflow-hidden rounded-xl border border-white/10 bg-[#070a12]/70 px-4 py-3 text-[11.5px] leading-relaxed text-[#e6e6e6] shadow-2xl backdrop-blur-md">
+          <div className="font-display text-[15px] tracking-wide text-[#f5d76e]">Mapa da jurisprudência</div>
+          <div className="mb-2 text-[#9aa4b2]">{total.toLocaleString("pt-BR")} decisões · {nSup} superadas/canceladas</div>
           {legenda.map((m) => <div key={m} className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full" style={{ background: corDe(m) }} />{m}</div>)}
           <div className="mt-1 flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full" style={{ background: COR_SUPERADA }} />Superada ou cancelada</div>
           <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#ff5c5c]" />Superada por (seta)</div>
-          <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#f3c969]" />Relacionada</div>
+          <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#f3c969]" />Relacionada (uma cita a outra)</div>
+          <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#78c8ff]" />Mesmo assunto em outra matéria</div>
+          <div className="mt-1 flex items-center gap-1.5"><span className="text-[#f5d76e]">◆</span>STF <span className="ml-2">●</span>STJ</div>
           <div className="mt-1 text-[#9aa4b2]">Clique para abrir · arraste para girar · role para aproximar</div>
         </div>
         {sel && (
           <Painel no={sel} porId={porId} vinculos={vinculos} decisoes={decisoes} onFechar={() => setSel(null)}
-            onIr={(id) => { const d = porId.get(id); if (!d) return; setAbertos((a) => new Set([...a, `t:${d.tribunal}`, `m:${d.tribunal}/${d.materia}`, `a:${d.tribunal}/${d.materia}/${d.assunto}`])); setSel({ id: `d:${d.id}`, tipo: "decisao", rotulo: nomeCurto(d), cor: corDe(d.materia), tamanho: 2, decisao: d, filhos: 0 }); }}
+            onIr={(id) => { const d = porId.get(id); if (!d) return; setAbertos((a) => new Set([...a, "nucleo", `m:${d.materia}`, `a:${d.materia}/${d.assunto}`])); setSel({ id: `d:${d.id}`, tipo: "decisao", rotulo: nomeCurto(d), cor: corDe(d.materia), tamanho: 2, decisao: d, filhos: 0 }); }}
             onEditar={(d) => setEditando(d)} onAbrirApostila={abrirApostila}
             onMudou={recarregar} />
         )}
@@ -235,23 +278,67 @@ function rotuloHtml(n: NoG): string {
   return `<div style="font:12px system-ui;background:#111;color:#eee;padding:6px 9px;border-radius:6px">${esc(n.rotulo)}${n.filhos ? ` · ${n.filhos}` : ""}</div>`;
 }
 
-/** Rótulo de texto que acompanha o nó (tribunal, matéria, assunto e apostila), sempre de frente para a câmera. */
+/** Céu estrelado ao fundo (pontos espalhados numa esfera grande). */
+function estrelas(): THREE.Points {
+  const n = 2600, pos = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    const r = 2600 + Math.random() * 2400, t = Math.random() * Math.PI * 2, f = Math.acos(2 * Math.random() - 1);
+    pos.set([r * Math.sin(f) * Math.cos(t), r * Math.sin(f) * Math.sin(t), r * Math.cos(f)], i * 3);
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  return new THREE.Points(geo, new THREE.PointsMaterial({ color: 0x9fb4ff, size: 3, sizeAttenuation: true, transparent: true, opacity: 0.7 }));
+}
+
+const GEOMETRIA = {
+  esfera: new THREE.SphereGeometry(1, 32, 24),
+  stf: new THREE.OctahedronGeometry(1.25, 0),
+  halo: new THREE.SphereGeometry(1.6, 24, 16),
+};
+
+/** O nó em 3D: núcleo dourado, matérias e assuntos como esferas luminosas; decisões do STF em losango e do STJ em esfera. */
+function objeto(n: NoG): THREE.Object3D {
+  const grupo = new THREE.Group();
+  const raio = Math.cbrt(n.tamanho) * 4;
+  const cor = new THREE.Color(n.cor);
+  const ehSup = n.decisao && superada(n.decisao.situacao);
+  const geo = n.tipo === "decisao" && n.tribunal === "STF" ? GEOMETRIA.stf : GEOMETRIA.esfera;
+  const corpo = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({
+    color: cor, emissive: cor, emissiveIntensity: n.tipo === "nucleo" ? 0.9 : n.tipo === "decisao" ? 0.45 : 0.4,
+    roughness: 0.35, metalness: 0.25, wireframe: !!ehSup, transparent: true, opacity: ehSup ? 0.7 : 0.95,
+  }));
+  corpo.scale.setScalar(raio);
+  grupo.add(corpo);
+  if (n.tipo !== "decisao") {
+    const halo = new THREE.Mesh(GEOMETRIA.halo, new THREE.MeshBasicMaterial({ color: cor, transparent: true, opacity: n.tipo === "nucleo" ? 0.18 : 0.1, depthWrite: false }));
+    halo.scale.setScalar(raio);
+    grupo.add(halo);
+  }
+  const rotulo = texto(n);
+  rotulo.position.y = raio + (n.tipo === "decisao" ? 2.5 : 5);
+  grupo.add(rotulo);
+  return grupo;
+}
+
+/** Rótulo de texto que acompanha o nó, sempre de frente para a câmera. */
 function texto(n: NoG): THREE.Object3D {
   // a decisão mostra o número em destaque (ajuda a fixar número ↔ lugar ↔ cor)
-  const tam = n.tipo === "tribunal" ? 44 : n.tipo === "materia" ? 30 : n.tipo === "decisao" ? 26 : 22;
+  const tam = n.tipo === "nucleo" ? 48 : n.tipo === "materia" ? 34 : n.tipo === "decisao" ? 26 : 24;
   const tela = document.createElement("canvas");
   const ctx = tela.getContext("2d")!;
   const rotulo = n.rotulo.length > 46 ? `${n.rotulo.slice(0, 45)}…` : n.rotulo;
   ctx.font = `600 ${tam}px system-ui, sans-serif`;
-  tela.width = Math.ceil(ctx.measureText(rotulo).width) + 16; tela.height = tam + 14;
+  tela.width = Math.ceil(ctx.measureText(rotulo).width) + 28; tela.height = tam + 22;
   ctx.font = `600 ${tam}px system-ui, sans-serif`;
-  ctx.fillStyle = n.tipo === "apostila" ? "#f5f0e1" : n.tipo === "tribunal" ? "#ffffff" : n.cor;
+  // fundo escuro arredondado: o texto fica legível por cima do brilho
+  ctx.fillStyle = "rgba(4,7,14,0.72)";
+  ctx.beginPath(); ctx.roundRect(0, 0, tela.width, tela.height, tela.height / 2); ctx.fill();
+  ctx.fillStyle = n.tipo === "apostila" ? "#f5f0e1" : n.tipo === "nucleo" ? "#f5d76e" : n.tipo === "decisao" ? "#f2f4f8" : n.cor;
   ctx.textBaseline = "middle";
-  ctx.fillText(rotulo, 8, tela.height / 2);
+  ctx.fillText(rotulo, 14, tela.height / 2 + 1);
   const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(tela), depthWrite: false, transparent: true }));
-  const escala = n.tipo === "tribunal" ? 0.32 : n.tipo === "materia" ? 0.24 : n.tipo === "decisao" ? 0.12 : 0.16;
+  const escala = n.tipo === "nucleo" ? 0.3 : n.tipo === "materia" ? 0.22 : n.tipo === "decisao" ? 0.11 : 0.15;
   sprite.scale.set(tela.width * escala, tela.height * escala, 1);
-  sprite.position.y = n.tipo === "tribunal" ? 16 : n.tipo === "materia" ? 11 : n.tipo === "decisao" ? 4 : 6;
   return sprite;
 }
 
@@ -293,10 +380,13 @@ function Painel({ no, porId, vinculos, decisoes, onFechar, onIr, onEditar, onAbr
     );
   };
   return (
-    <div className="absolute bottom-3 right-3 top-3 flex w-[380px] flex-col overflow-hidden rounded-md bg-[#15181e]/95 text-[12.5px] text-[#e6e6e6] shadow-2xl">
+    <div className="absolute bottom-3 right-3 top-3 flex w-[400px] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#0a0d15]/85 text-[12.5px] text-[#e6e6e6] shadow-[0_20px_80px_rgba(0,0,0,0.6)] backdrop-blur-md">
       <div className="flex items-start gap-2 border-b border-white/10 p-3" style={{ borderLeft: `4px solid ${no.cor}` }}>
         <div className="min-w-0 flex-1">
-          <div className="text-[11px] uppercase tracking-wide text-[#9aa4b2]">{d.tribunal} · {ROTULO_TIPO[d.tipo]}{d.efeito ? ` · ${d.efeito}` : ""}</div>
+          <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wide text-[#9aa4b2]">
+            <span>{d.tribunal} · {ROTULO_TIPO[d.tipo]}{d.efeito ? ` · ${d.efeito}` : ""}</span>
+            <InfoInstrumento decisao={d} escuro lado="direita" />
+          </div>
           <div className="text-[15px] font-semibold">{nomeCurto(d)}{d.processo && d.tipo !== "controle_concentrado" ? <span className="font-normal text-[#9aa4b2]"> · {d.processo}</span> : null}</div>
           <div className="text-[#9aa4b2]">{d.materia} · {d.assunto}</div>
         </div>
@@ -343,6 +433,8 @@ function Painel({ no, porId, vinculos, decisoes, onFechar, onIr, onEditar, onAbr
           )}
         </div>
 
+        <Comentarios jurisId={d.id} />
+
         <div>
           <div className="mb-1 text-[11px] uppercase tracking-wide text-[#9aa4b2]">Nas apostilas</div>
           {apostilas.length ? apostilas.map((a) => (
@@ -359,6 +451,42 @@ function Painel({ no, porId, vinculos, decisoes, onFechar, onIr, onEditar, onAbr
             : <button onClick={() => setConfirmar(true)} className="inline-flex items-center gap-1 text-[#9aa4b2] hover:text-[#ff6b6b]"><Trash2 size={12} /> Excluir</button>}
         </div>
       </div>
+    </div>
+  );
+}
+
+/** Seus comentários sobre a decisão: incluir, editar e excluir (aparecem também na apostila). */
+function Comentarios({ jurisId }: { jurisId: number }) {
+  const [lista, setLista] = useState<ComentarioJuris[]>([]);
+  const [novo, setNovo] = useState("");
+  const [editando, setEditando] = useState<{ id: number; texto: string } | null>(null);
+  const carregar = useCallback(() => comentariosJuris(jurisId).then(setLista).catch(() => setLista([])), [jurisId]);
+  useEffect(() => { carregar(); }, [carregar]);
+  const caixa = "w-full rounded border border-white/20 bg-black/30 px-2 py-1.5 text-[12.5px] outline-none focus:border-[#d4af37]";
+  return (
+    <div>
+      <div className="mb-1 text-[11px] uppercase tracking-wide text-[#9aa4b2]">Meus comentários</div>
+      {lista.map((c) => editando?.id === c.id ? (
+        <div key={c.id} className="mb-2">
+          <textarea autoFocus rows={3} value={editando.texto} onChange={(e) => setEditando({ id: c.id, texto: e.target.value })} className={caixa} />
+          <div className="mt-1 flex gap-3 text-[11.5px]">
+            <button disabled={!editando.texto.trim()} onClick={async () => { await salvarComentarioJuris({ id: c.id, juris_id: jurisId, texto: editando.texto.trim() }); setEditando(null); carregar(); }} className="text-[#f3d77a] disabled:opacity-40">Salvar</button>
+            <button onClick={() => setEditando(null)} className="text-[#9aa4b2]">Cancelar</button>
+          </div>
+        </div>
+      ) : (
+        <div key={c.id} className="group mb-2 rounded border-l-2 border-[#d4af37]/60 bg-white/5 px-2 py-1.5">
+          <p className="whitespace-pre-wrap">{c.texto}</p>
+          <div className="mt-0.5 flex gap-3 text-[11px] text-[#9aa4b2]">
+            <span>{c.alterado_em.slice(0, 10).split("-").reverse().join("/")}</span>
+            <button onClick={() => setEditando({ id: c.id, texto: c.texto })} className="hover:text-white">Editar</button>
+            <button onClick={async () => { await excluirComentarioJuris(c.id); carregar(); }} className="hover:text-[#ff6b6b]">Excluir</button>
+          </div>
+        </div>
+      ))}
+      <textarea rows={2} value={novo} onChange={(e) => setNovo(e.target.value)} placeholder="Escreva um comentário: como cai em prova, exceções, ligação com outra matéria…" className={caixa} />
+      <button disabled={!novo.trim()} onClick={async () => { await salvarComentarioJuris({ juris_id: jurisId, texto: novo.trim() }); setNovo(""); carregar(); }}
+        className="mt-1 rounded bg-[#d4af37] px-2.5 py-1 text-[12px] font-semibold text-[#111] disabled:opacity-40">Adicionar comentário</button>
     </div>
   );
 }
