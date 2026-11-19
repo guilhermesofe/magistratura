@@ -1,3 +1,4 @@
+import InventarioMateriais from "./InventarioMateriais";
 import { useCallback, useEffect, useState } from "react";
 import { open } from "@tauri-apps/plugin-dialog";
 import { BookOpen, Check, ChevronDown, FolderInput, Presentation } from "lucide-react";
@@ -21,6 +22,7 @@ export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
   const [relatorio, setRelatorio] = useState<RelatorioImportacao | null>(null);
   const [importando, setImportando] = useState(false);
   const [aberta, setAberta] = useState<number | null>(null);
+  const [inventario, setInventario] = useState(false);
 
   // Começa pela primeira matéria que tem cursos cadastrados
   useEffect(() => {
@@ -70,6 +72,11 @@ export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
     <div>
       <div className="eyebrow"><span className="text-brass">§</span> Biblioteca</div>
       <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">Apostilas, slides e material de apoio</h1>
+      <button onClick={() => setInventario((v) => !v)} className="mt-3 rounded-md border border-brass/60 bg-brass/10 px-3 py-1.5 text-[13px] text-ink hover:bg-brass/20">
+        {inventario ? "Voltar à biblioteca" : "Conferir materiais: o que falta de apostila e slide em cada curso"}
+      </button>
+      {inventario && <div className="mt-4"><InventarioMateriais onErro={onErro} /></div>}
+      {!inventario && <>
       <p className="mb-8 mt-2 max-w-xl text-[14px] leading-relaxed text-ink-2">
         Os arquivos são copiados para dentro do VerLex e abrem no próprio programa, mesmo sem internet.
         Selecione vários de uma vez: cada <span className="font-medium text-ink">Aula_N.pdf</span> e{" "}
@@ -148,6 +155,7 @@ export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
           </ul>
         </>
       )}
+      </>}
     </div>
   );
 }

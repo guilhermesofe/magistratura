@@ -307,6 +307,18 @@ export async function listarAulasDoCurso(materiaId: number, curso: string): Prom
   );
 }
 
+/** Inventário dos materiais: por curso e matéria, quantas apostilas e slides cada aula tem. */
+export interface LinhaInventario { curso: string; materia: string; aula: number; titulo: string; apostilas: number; slides: number }
+export async function inventarioMateriais(): Promise<LinhaInventario[]> {
+  return (await db()).select(
+    `SELECT i.curso, m.nome AS materia, i.aula, i.titulo,
+            (SELECT COUNT(*) FROM arquivos a WHERE a.item_id = i.id AND a.tipo = 'apostila') AS apostilas,
+            (SELECT COUNT(*) FROM arquivos a WHERE a.item_id = i.id AND a.tipo = 'slide') AS slides
+     FROM itens i JOIN materias m ON m.id = i.materia_id
+     WHERE i.curso IS NOT NULL AND i.aula IS NOT NULL
+     ORDER BY i.curso, m.nome, i.aula`);
+}
+
 export interface RelatorioImportacao {
   ligados: { arquivo: string; aula: number; tipo: TipoArquivo }[];
   ignorados: { arquivo: string; motivo: string }[];
