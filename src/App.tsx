@@ -19,9 +19,10 @@ import Questoes from "./components/Questoes";
 import Edital from "./components/Edital";
 import Treino from "./components/Treino";
 import DesafioDoDia from "./components/DesafioDoDia";
+import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
-type Aba = "desafio" | "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital" | "treino";
+type Aba = "desafio" | "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital" | "treino" | "jurisprudencia";
 const ABAS = [
   { id: "desafio", rotulo: "Meta do Dia", Icone: Target },
   { id: "hoje", rotulo: "Programação", Icone: LayoutDashboard },
@@ -29,6 +30,7 @@ const ABAS = [
   { id: "treino", rotulo: "Treino escrito e oral", Icone: Mic },
   { id: "edital", rotulo: "Editais TJMG e TJBA", Icone: MapaIcone },
   { id: "questoes", rotulo: "Questões comentadas", Icone: ListChecks },
+  { id: "jurisprudencia", rotulo: "Jurisprudência STF/STJ", Icone: Scale },
   { id: "curiosidades", rotulo: "Curiosidades", Icone: Lightbulb },
   { id: "cadastro", rotulo: "Cadastrar", Icone: PlusCircle },
   { id: "materias", rotulo: "Matérias e gatilhos", Icone: BookMarked },
@@ -226,6 +228,7 @@ export default function App() {
             {aba === "treino" && <Treino onErro={setErro} />}
             {aba === "edital" && <Edital onErro={setErro} />}
             {aba === "questoes" && <Questoes onErro={setErro} pedido={pedidoQuestoes} />}
+            {aba === "jurisprudencia" && <Jurisprudencia />}
             {aba === "curiosidades" && <Curiosidades onErro={setErro} />}
             {aba === "sites" && <SitesContas materias={materias} onSalvo={salvo} onErro={setErro} />}
             {aba === "materias" && <Materias materias={materias} onSalvo={salvo} onErro={setErro} />}

@@ -4,9 +4,10 @@ import { createPortal } from "react-dom";
 import * as pdfjs from "pdfjs-dist";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
-import { ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRightClose, PanelRightOpen, Search, Tags, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
+import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRightClose, PanelRightOpen, Search, Tags, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
-import { citacoesDe, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
+import { citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
+import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
 import { ancorar, type Ancora, type PaginaTexto } from "../ancoras";
 import { MATERIAL } from "../materiais";
@@ -51,7 +52,17 @@ const ESTILO_EXTRA = {
   curiosidade: { rotulo: "Curiosidade", Icone: Lightbulb, cor: "border-brass bg-brass/10" },
   mnemonico: { rotulo: "Mnemônico", Icone: Sparkles, cor: "border-q4 bg-q4/10" },
   termo: { rotulo: "Termo", Icone: BookA, cor: "border-ink-3 bg-sunken" },
+  jurisprudencia: { rotulo: "Jurisprudência", Icone: Scale, cor: "border-q4 bg-q4/10" },
 } as const;
+
+/** Estilo da caixa; decisão superada ou cancelada fica em vermelho, com o aviso no rótulo. */
+function estiloDe(extra: Ancora["extra"]) {
+  const e = ESTILO_EXTRA[extra.tipo];
+  const d = extra.decisao;
+  if (!d) return e;
+  const rotulo = `${d.tribunal} · ${ROTULO_TIPO[d.tipo]}${superada(d.situacao) ? ` · ${ROTULO_SITUACAO[d.situacao].toUpperCase()}` : ""}`;
+  return { ...e, rotulo, cor: superada(d.situacao) ? "border-q1 bg-q1/10" : e.cor };
+}
 
 /**
  * Leitor embutido: renderiza cada página só quando ela entra na tela.
@@ -186,7 +197,11 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, onAbrirFora, onFe
         const linhas = [...porY.entries()].sort((a, b) => b[0] - a[0]).map(([y, t]) => ({ y: Math.min(0.97, Math.max(0, 1 - y / altura - 0.012)), texto: t.join(" ") }));
         paginas.push({ pagina: n, linhas });
       }
-      if (vivo) setAncoras(ancorar(paginas, extras));
+      if (!vivo) return;
+      const achadas = ancorar(paginas, extras);
+      setAncoras(achadas);
+      // Guarda onde cada decisão aparece, para o grafo de jurisprudência levar até esta página
+      registrarJurisNaApostila(arquivo.id, achadas.flatMap((a) => (a.extra.decisao ? [{ jurisId: a.extra.decisao.id, pagina: a.pagina }] : []))).catch(() => {});
     })().catch(() => {});
     return () => { vivo = false; };
   }, [doc, arquivo.item_id]);
@@ -615,7 +630,7 @@ function espalhar(ancoras: Ancora[], passo: number): Ancora[] {
 /** Caixa de curiosidade, mnemônico ou termo ao lado do trecho da página que fala dele. */
 function CaixaExtra({ ancora, recolhida }: { ancora: Ancora; recolhida: boolean }) {
   const [aberta, setAberta] = useState(false);
-  const e = ESTILO_EXTRA[ancora.extra.tipo];
+  const e = estiloDe(ancora.extra);
   // Recolhida: só o ícone ao lado da página; o clique abre o cartão por cima, sem ocupar espaço fixo
   if (recolhida) return (
     <div className={`absolute left-full ml-2 hidden lg:block ${aberta ? "z-30" : "z-10"}`} style={{ top: `${ancora.y * 100}%` }} onPointerDown={(ev) => ev.stopPropagation()}>

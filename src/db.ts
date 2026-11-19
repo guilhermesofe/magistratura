@@ -1,3 +1,4 @@
+import { nomeCurto, type Decisao } from "./juris";
 import { filtrarPorTema } from "./tema";
 import Database from "@tauri-apps/plugin-sql";
 import { invoke } from "@tauri-apps/api/core";
@@ -695,6 +696,9 @@ export async function importarPacotesDoDownloads(): Promise<string | null> {
     } else if (nome.startsWith("verlex-treino") && nome.endsWith(".json")) {
       const r = await importarTreino(c);
       partes.push(`${r.total} perguntas de treino escrito e oral`);
+    } else if (nome.startsWith("verlex-juris") && nome.endsWith(".json")) {
+      const r = await importarJuris(c);
+      partes.push(`${r.total} decisões do STF e do STJ (${r.superadas} superadas ou canceladas)`);
     } else if (nome.startsWith("verlex-curiosidades") && nome.endsWith(".json")) {
       const r = await importarCuriosidades(c);
       partes.push(`${r.total} curiosidades`);
@@ -926,7 +930,12 @@ export async function excluirNotaPdf(id: number) {
 }
 
 /** O que pode aparecer ao lado do texto da apostila: curiosidades da aula, mnemônicos e termos do glossário. */
-export interface Extra { tipo: "curiosidade" | "mnemonico" | "termo"; titulo: string; texto: string; chave: string }
+export interface Extra {
+  tipo: "curiosidade" | "mnemonico" | "termo" | "jurisprudencia";
+  titulo: string; texto: string; chave: string;
+  /** Só na jurisprudência: a decisão, para achar a citação exata e avisar se está superada */
+  decisao?: Decisao;
+}
 
 export async function extrasDoItem(itemId: number): Promise<Extra[]> {
   const d = await db();
@@ -934,7 +943,10 @@ export async function extrasDoItem(itemId: number): Promise<Extra[]> {
   const cur = aula ? await curiosidadesDoItem(itemId, aula.materia_id, 6) : [];
   const mn = await mnemonicosDoItem(itemId, true);
   const gl = await glossarioDoItem(itemId, 30);
+  const materia = aula ? (await d.select<{ nome: string }[]>("SELECT nome FROM materias WHERE id = $1", [aula.materia_id]))[0]?.nome : null;
+  const js = materia ? await jurisDaMateria(materia) : [];
   return [
+    ...js.map((j) => ({ tipo: "jurisprudencia" as const, titulo: `${nomeCurto(j)} · ${j.assunto}`, texto: j.enunciado + (j.nota ? `\n\n${j.nota}` : ""), chave: `${j.assunto} ${j.enunciado}`, decisao: j })),
     ...cur.map((c) => ({ tipo: "curiosidade" as const, titulo: c.titulo, texto: c.texto, chave: c.titulo })),
     ...mn.map((m) => ({ tipo: "mnemonico" as const, titulo: `${m.sigla} · ${m.tema}`, texto: m.significado + (m.dispositivo ? ` (${m.dispositivo})` : ""), chave: `${m.tema} ${m.significado}` })),
     ...gl.map((g) => ({ tipo: "termo" as const, titulo: g.termo, texto: `${g.sentido}${g.origem ? ` · Origem: ${g.origem}` : ""}`, chave: g.termo })),
@@ -1113,4 +1125,130 @@ export async function cumprimento(de: string, ate: string): Promise<number | nul
     `SELECT (SELECT COUNT(*) FROM revisoes_log WHERE date(revisado_em) >= $1 AND date(revisado_em) < $2)
           + (SELECT COUNT(*) FROM itens WHERE data_zero >= $1 AND data_zero < $2) AS n`, [de, ate]);
   return Math.min(1, (r?.n ?? 0) / programado);
+}
+
+// ---------- Jurisprudência do STF e do STJ ----------
+
+interface PacoteJuris {
+  tipo: "verlex-juris";
+  decisoes: (Omit<Decisao, "id"> & { superada_por?: string[]; relacionadas?: string[] })[];
+}
+
+/** Importa (ou atualiza) o catálogo de súmulas, temas e teses; os vínculos entram depois de todas as decisões. */
+export async function importarJuris(caminho: string): Promise<{ total: number; superadas: number }> {
+  const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as PacoteJuris;
+  if (p.tipo !== "verlex-juris") throw new Error("Este arquivo não é um pacote de jurisprudência do VerLex.");
+  const d = await db();
+  for (const j of p.decisoes) {
+    await d.execute(
+      `INSERT INTO juris (chave, tribunal, tipo, numero, processo, materia, assunto, enunciado, situacao, nota, efeito, julgado_em, url)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13)
+       ON CONFLICT (chave) DO UPDATE SET tribunal = excluded.tribunal, tipo = excluded.tipo, numero = excluded.numero,
+         processo = excluded.processo, materia = excluded.materia, assunto = excluded.assunto, enunciado = excluded.enunciado,
+         situacao = excluded.situacao, nota = excluded.nota, efeito = excluded.efeito, julgado_em = excluded.julgado_em, url = excluded.url`,
+      [j.chave, j.tribunal, j.tipo, j.numero, j.processo ?? null, j.materia, j.assunto, j.enunciado, j.situacao ?? "vigente",
+       j.nota ?? null, j.efeito ?? null, j.julgado_em ?? null, j.url ?? null]);
+  }
+  for (const j of p.decisoes) {
+    for (const [lista, tipo] of [[j.superada_por, "superada_por"], [j.relacionadas, "relacionada"]] as const)
+      for (const outra of lista ?? [])
+        await d.execute(
+          `INSERT OR IGNORE INTO juris_vinculos (de, para, tipo)
+           SELECT a.id, b.id, $3 FROM juris a, juris b WHERE a.chave = $1 AND b.chave = $2`, [j.chave, outra, tipo]);
+  }
+  return { total: p.decisoes.length, superadas: p.decisoes.filter((j) => j.situacao === "superada" || j.situacao === "cancelada").length };
+}
+
+export async function listarJuris(): Promise<Decisao[]> {
+  return (await db()).select("SELECT * FROM juris ORDER BY tribunal, materia, assunto, id");
+}
+
+export async function jurisDaMateria(materia: string): Promise<Decisao[]> {
+  return (await db()).select("SELECT * FROM juris WHERE materia = $1", [materia]);
+}
+
+export interface VinculoJuris { de: number; para: number; tipo: "superada_por" | "relacionada" }
+export async function vinculosJuris(): Promise<VinculoJuris[]> {
+  return (await db()).select("SELECT * FROM juris_vinculos");
+}
+
+/** A decisão foi achada nesta apostila: guarda a página, para o mapa levar até ela. */
+export async function registrarJurisNaApostila(arquivoId: number, achadas: { jurisId: number; pagina: number }[]) {
+  const d = await db();
+  for (const a of achadas)
+    await d.execute("INSERT OR REPLACE INTO juris_apostilas (juris_id, arquivo_id, pagina) VALUES ($1, $2, $3)", [a.jurisId, arquivoId, a.pagina]);
+}
+
+export interface ApostilaDaJuris { arquivo_id: number; pagina: number; titulo: string }
+export async function apostilasDaJuris(jurisId: number): Promise<ApostilaDaJuris[]> {
+  return (await db()).select(
+    `SELECT ja.arquivo_id, ja.pagina, m.nome || ' · ' || COALESCE(i.curso || ' · ', '') || COALESCE('Aula ' || i.aula || ' · ', '') || i.titulo AS titulo
+     FROM juris_apostilas ja JOIN arquivos a ON a.id = ja.arquivo_id JOIN itens i ON i.id = a.item_id JOIN materias m ON m.id = i.materia_id
+     WHERE ja.juris_id = $1 ORDER BY titulo`, [jurisId]);
+}
+
+/** Questões oficiais cujo comentário cita a decisão, para treinar o entendimento. */
+export async function questoesDaJuris(termos: string[]): Promise<{ id: number; prova: string; numero: number }[]> {
+  if (!termos.length) return [];
+  const cond = termos.map((_, i) => `comentario LIKE $${i + 1}`).join(" OR ");
+  return (await db()).select(`SELECT id, prova, numero FROM questoes WHERE ${cond} ORDER BY prova, numero LIMIT 30`, termos.map((t) => `%${t}%`));
+}
+
+/** Inclui ou edita uma decisão pelo próprio VerLex (a chave é montada do tribunal, tipo e número). */
+export async function salvarJuris(j: Omit<Decisao, "id" | "chave"> & { id?: number }): Promise<number> {
+  const d = await db();
+  const chave = `${j.tribunal}-${j.tipo}-${j.numero}`.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const valores = [j.tribunal, j.tipo, j.numero.trim(), j.processo || null, j.materia, j.assunto.trim() || "Geral", j.enunciado.trim(),
+    j.situacao, j.nota || null, j.efeito || null, j.julgado_em || null, j.url || null];
+  if (j.id) {
+    await d.execute(
+      `UPDATE juris SET tribunal = $1, tipo = $2, numero = $3, processo = $4, materia = $5, assunto = $6, enunciado = $7,
+         situacao = $8, nota = $9, efeito = $10, julgado_em = $11, url = $12 WHERE id = $13`, [...valores, j.id]);
+    return j.id;
+  }
+  const r = await d.execute(
+    `INSERT INTO juris (tribunal, tipo, numero, processo, materia, assunto, enunciado, situacao, nota, efeito, julgado_em, url, chave)
+     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13)`, [...valores, chave]);
+  return Number(r.lastInsertId);
+}
+
+export async function excluirJuris(id: number) {
+  await (await db()).execute("DELETE FROM juris WHERE id = $1", [id]);
+}
+
+export async function vincularJuris(de: number, para: number, tipo: VinculoJuris["tipo"]) {
+  await (await db()).execute("INSERT OR IGNORE INTO juris_vinculos (de, para, tipo) VALUES ($1, $2, $3)", [de, para, tipo]);
+}
+
+export async function desvincularJuris(de: number, para: number, tipo: VinculoJuris["tipo"]) {
+  await (await db()).execute("DELETE FROM juris_vinculos WHERE de = $1 AND para = $2 AND tipo = $3", [de, para, tipo]);
+}
+
+export async function salvarMnemonicoJuris(id: number, mnemonico: string) {
+  await (await db()).execute("UPDATE juris SET mnemonico = $1 WHERE id = $2", [mnemonico.trim() || null, id]);
+}
+
+/** Decisões a treinar hoje (vencidas ou nunca treinadas), dentro do filtro escolhido. */
+export async function jurisParaTreinar(filtro: { materia?: string; tribunal?: string }, limite = 20): Promise<(Decisao & { mnemonico: string | null; caixa: number })[]> {
+  const cond: string[] = ["j.numero GLOB '*[0-9]*'"], args: unknown[] = [];
+  if (filtro.materia) { args.push(filtro.materia); cond.push(`j.materia = $${args.length}`); }
+  if (filtro.tribunal) { args.push(filtro.tribunal); cond.push(`j.tribunal = $${args.length}`); }
+  args.push(limite);
+  return (await db()).select(
+    `SELECT j.*, COALESCE(t.caixa, 0) AS caixa FROM juris j LEFT JOIN juris_treino t ON t.juris_id = j.id
+     WHERE ${cond.join(" AND ")} AND (t.proxima IS NULL OR t.proxima <= date('now', 'localtime'))
+     ORDER BY t.proxima IS NOT NULL DESC, t.proxima, RANDOM() LIMIT $${args.length}`, args);
+}
+
+export async function responderTreinoJuris(id: number, acertou: boolean, caixaAtual: number, intervalos: number[]) {
+  const caixa = acertou ? Math.min(intervalos.length - 1, caixaAtual + 1) : 0;
+  await (await db()).execute(
+    `INSERT INTO juris_treino (juris_id, caixa, proxima, acertos, erros) VALUES ($1, $2, date('now', 'localtime', '+' || $3 || ' days'), $4, $5)
+     ON CONFLICT (juris_id) DO UPDATE SET caixa = excluded.caixa, proxima = excluded.proxima,
+       acertos = juris_treino.acertos + excluded.acertos, erros = juris_treino.erros + excluded.erros`,
+    [id, caixa, intervalos[caixa], acertou ? 1 : 0, acertou ? 0 : 1]);
+}
+
+export async function todasApostilasDaJuris(): Promise<{ juris_id: number; arquivo_id: number; pagina: number }[]> {
+  return (await db()).select("SELECT * FROM juris_apostilas");
 }

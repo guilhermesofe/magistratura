@@ -1,0 +1,404 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import ForceGraph3D, { type ForceGraph3DInstance } from "3d-force-graph";
+import * as THREE from "three";
+import { open } from "@tauri-apps/plugin-dialog";
+import { ExternalLink, FileUp, Link2, Pencil, Plus, Scale, Search, Trash2, X } from "lucide-react";
+import {
+  apostilasDaJuris, desvincularJuris, excluirJuris, importarJuris, lerArquivo, listarJuris, listarMaterias, pdfPorId, questoesDaJuris,
+  salvarJuris, todasApostilasDaJuris, vincularJuris, vinculosJuris,
+  type ApostilaDaJuris, type Arquivo, type VinculoJuris,
+} from "../db";
+import { ROTULO_SITUACAO, ROTULO_TIPO, nomeCurto, superada, type Decisao, type Situacao, type TipoJuris, type Tribunal } from "../juris";
+import Visualizador from "./Visualizador";
+
+/** Cor de cada matéria (as demais recebem uma cor da paleta extra, na ordem). */
+const COR_MATERIA: Record<string, string> = {
+  "Direito Constitucional": "#e4572e", "Direito Administrativo": "#f3a712", "Direito Civil": "#29a36a", "Direito Processual Civil": "#1f8a8a",
+  "Direito Penal": "#c0392b", "Direito Processual Penal": "#8e44ad", "Direito Tributário": "#2e86de", "Direito Empresarial": "#7d5fff",
+  "Direito do Consumidor": "#16a085", "Direito Ambiental": "#6ab04c", "Direito Eleitoral": "#e17055", "Direito da Criança e do Adolescente": "#fd79a8",
+  "Direito Previdenciário": "#b8860b", "Direito Internacional": "#00a8ff", "Direitos Humanos": "#e84393", "Formação Humanística": "#a29bfe",
+};
+const EXTRA = ["#ff7f50", "#20b2aa", "#9acd32", "#ba55d3", "#4682b4", "#d2691e", "#3cb371", "#db7093"];
+const COR_SUPERADA = "#5b5b5b";
+
+type TipoNo = "tribunal" | "materia" | "assunto" | "decisao" | "apostila";
+interface NoG { id: string; tipo: TipoNo; rotulo: string; cor: string; tamanho: number; decisao?: Decisao; materia?: string; tribunal?: Tribunal; arquivoId?: number; pagina?: number; filhos: number }
+interface ArestaG { source: string; target: string; tipo: "hierarquia" | "superada_por" | "relacionada" | "apostila" }
+
+const VAZIA: Omit<Decisao, "id" | "chave"> = {
+  tribunal: "STF", tipo: "sumula", numero: "", processo: null, materia: "Direito Constitucional", assunto: "", enunciado: "",
+  situacao: "vigente", nota: null, efeito: null, julgado_em: null, url: null,
+};
+
+/**
+ * Grafo de conhecimento 3D da jurisprudência do STF e do STJ: tribunal → matéria → assunto → decisões,
+ * com as ligações de superação e de relação entre decisões e as apostilas onde cada uma aparece.
+ * Clicar num nó abre os seus filhos; tudo offline, a partir do catálogo guardado no VerLex.
+ */
+export default function GrafoJuris() {
+  const [decisoes, setDecisoes] = useState<Decisao[]>([]);
+  const [vinculos, setVinculos] = useState<VinculoJuris[]>([]);
+  const [nasApostilas, setNasApostilas] = useState<{ juris_id: number; arquivo_id: number; pagina: number }[]>([]);
+  const [titulos, setTitulos] = useState<Record<number, string>>({});
+  const [materias, setMaterias] = useState<string[]>([]);
+  const [abertos, setAbertos] = useState<Set<string>>(() => new Set(["t:STF", "t:STJ"]));
+  const [tribunais, setTribunais] = useState<Record<Tribunal, boolean>>({ STF: true, STJ: true });
+  const [soSuperadas, setSoSuperadas] = useState(false);
+  const [mostrarApostilas, setMostrarApostilas] = useState(false);
+  const [busca, setBusca] = useState("");
+  const [sel, setSel] = useState<NoG | null>(null);
+  const [editando, setEditando] = useState<(Omit<Decisao, "id" | "chave"> & { id?: number }) | null>(null);
+  const [aviso, setAviso] = useState<string | null>(null);
+  const [leitor, setLeitor] = useState<{ arquivo: Arquivo; titulo: string } | null>(null);
+
+  const recarregar = useCallback(async () => {
+    const [d, v, a, m] = await Promise.all([listarJuris(), vinculosJuris(), todasApostilasDaJuris(), listarMaterias()]);
+    setDecisoes(d); setVinculos(v); setNasApostilas(a); setMaterias(m.map((x) => x.nome));
+    const t: Record<number, string> = {};
+    for (const id of new Set(a.map((x) => x.arquivo_id))) {
+      const p = await pdfPorId(id);
+      if (p) t[id] = [p.materia, p.aula != null ? `Aula ${p.aula}` : null, p.titulo].filter(Boolean).join(" · ");
+    }
+    setTitulos(t);
+  }, []);
+  useEffect(() => { recarregar().catch((e) => setAviso(String(e))); }, [recarregar]);
+
+  const corDe = useMemo(() => {
+    const extras = new Map<string, string>();
+    return (materia: string) => COR_MATERIA[materia] ?? extras.get(materia) ?? (extras.set(materia, EXTRA[extras.size % EXTRA.length]), extras.get(materia)!);
+  }, []);
+  const porId = useMemo(() => new Map(decisoes.map((d) => [d.id, d])), [decisoes]);
+
+  // Busca: abre o caminho das decisões encontradas
+  const achadas = useMemo(() => {
+    const t = busca.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+    if (t.length < 2) return null;
+    return new Set(decisoes.filter((d) => `${nomeCurto(d)} ${d.processo ?? ""} ${d.assunto} ${d.enunciado}`
+      .normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().includes(t)).map((d) => d.id));
+  }, [busca, decisoes]);
+
+  // Monta o que está visível: os nós abertos mostram os filhos
+  const dados = useMemo(() => {
+    const nos = new Map<string, NoG>();
+    const arestas: ArestaG[] = [];
+    const visiveis = decisoes.filter((d) => tribunais[d.tribunal] && (!soSuperadas || superada(d.situacao)) && (!achadas || achadas.has(d.id)));
+    const contar = new Map<string, number>();
+    for (const d of visiveis) {
+      for (const k of [`t:${d.tribunal}`, `m:${d.tribunal}/${d.materia}`, `a:${d.tribunal}/${d.materia}/${d.assunto}`]) contar.set(k, (contar.get(k) ?? 0) + 1);
+    }
+    const aberto = (k: string) => abertos.has(k) || !!achadas;
+    for (const d of visiveis) {
+      const kt = `t:${d.tribunal}`, km = `m:${d.tribunal}/${d.materia}`, ka = `a:${d.tribunal}/${d.materia}/${d.assunto}`, kd = `d:${d.id}`;
+      if (!nos.has(kt)) nos.set(kt, { id: kt, tipo: "tribunal", rotulo: d.tribunal, cor: d.tribunal === "STF" ? "#d4af37" : "#c9d1d9", tamanho: 26, tribunal: d.tribunal, filhos: contar.get(kt)! });
+      if (!aberto(kt)) continue;
+      if (!nos.has(km)) { nos.set(km, { id: km, tipo: "materia", rotulo: d.materia, cor: corDe(d.materia), tamanho: 12, materia: d.materia, tribunal: d.tribunal, filhos: contar.get(km)! }); arestas.push({ source: kt, target: km, tipo: "hierarquia" }); }
+      if (!aberto(km)) continue;
+      if (!nos.has(ka)) { nos.set(ka, { id: ka, tipo: "assunto", rotulo: d.assunto, cor: corDe(d.materia), tamanho: 5, materia: d.materia, tribunal: d.tribunal, filhos: contar.get(ka)! }); arestas.push({ source: km, target: ka, tipo: "hierarquia" }); }
+      if (!aberto(ka)) continue;
+      nos.set(kd, { id: kd, tipo: "decisao", rotulo: nomeCurto(d), cor: superada(d.situacao) ? COR_SUPERADA : corDe(d.materia), tamanho: d.tipo === "sumula_vinculante" || d.tipo === "controle_concentrado" ? 3 : 2, decisao: d, materia: d.materia, tribunal: d.tribunal, filhos: 0 });
+      arestas.push({ source: ka, target: kd, tipo: "hierarquia" });
+    }
+    for (const v of vinculos) if (nos.has(`d:${v.de}`) && nos.has(`d:${v.para}`)) arestas.push({ source: `d:${v.de}`, target: `d:${v.para}`, tipo: v.tipo });
+    if (mostrarApostilas)
+      for (const a of nasApostilas) {
+        if (!nos.has(`d:${a.juris_id}`)) continue;
+        const ka = `p:${a.arquivo_id}`;
+        if (!nos.has(ka)) nos.set(ka, { id: ka, tipo: "apostila", rotulo: titulos[a.arquivo_id] ?? "Apostila", cor: "#f5f0e1", tamanho: 4, arquivoId: a.arquivo_id, pagina: a.pagina, filhos: 0 });
+        arestas.push({ source: `d:${a.juris_id}`, target: ka, tipo: "apostila" });
+      }
+    return { nodes: [...nos.values()], links: arestas };
+  }, [decisoes, vinculos, nasApostilas, titulos, abertos, tribunais, soSuperadas, achadas, mostrarApostilas, corDe]);
+
+  // O grafo em si (WebGL): criado uma vez, alimentado a cada mudança
+  const caixa = useRef<HTMLDivElement>(null);
+  const grafo = useRef<ForceGraph3DInstance | null>(null);
+  const clique = useRef<(n: NoG) => void>(() => {});
+  useEffect(() => {
+    if (!caixa.current) return;
+    const g = new ForceGraph3D(caixa.current, { controlType: "orbit" })
+      .backgroundColor("#0f1115")
+      .nodeId("id")
+      .nodeVal((n) => (n as NoG).tamanho)
+      .nodeColor((n) => (n as NoG).cor)
+      .nodeOpacity(0.92)
+      .nodeLabel((n) => rotuloHtml(n as NoG))
+      .nodeThreeObjectExtend(true)
+      .nodeThreeObject((n) => texto(n as NoG))
+      .linkColor((l) => ({ hierarquia: "rgba(255,255,255,0.18)", superada_por: "#ff5c5c", relacionada: "#f3c969", apostila: "#f5f0e1" })[(l as ArestaG).tipo])
+      .linkWidth((l) => ((l as ArestaG).tipo === "hierarquia" ? 0 : 1.2))
+      .linkDirectionalArrowLength((l) => ((l as ArestaG).tipo === "superada_por" ? 5 : 0))
+      .linkDirectionalArrowRelPos(1)
+      .linkDirectionalParticles((l) => ((l as ArestaG).tipo === "superada_por" ? 2 : 0))
+      .onNodeClick((n) => clique.current(n as NoG));
+    grafo.current = g;
+    const ajustar = new ResizeObserver(() => caixa.current && g.width(caixa.current.clientWidth).height(caixa.current.clientHeight));
+    ajustar.observe(caixa.current);
+    return () => { ajustar.disconnect(); g._destructor(); };
+  }, []);
+  useEffect(() => { grafo.current?.graphData(dados as never); }, [dados]);
+
+  clique.current = (n) => {
+    setSel(n);
+    if (n.tipo === "apostila" && n.arquivoId) { abrirApostila(n.arquivoId); return; }
+    if (n.tipo !== "decisao") setAbertos((a) => { const b = new Set(a); if (b.has(n.id)) b.delete(n.id); else b.add(n.id); return b; });
+    // Aproxima a câmera do nó clicado
+    const g = grafo.current; const p = n as NoG & { x?: number; y?: number; z?: number };
+    if (g && p.x != null) {
+      const dist = n.tipo === "decisao" ? 60 : 160, r = 1 + dist / Math.hypot(p.x, p.y!, p.z!);
+      g.cameraPosition({ x: p.x * r, y: p.y! * r, z: p.z! * r }, { x: p.x, y: p.y!, z: p.z! }, 900);
+    }
+  };
+
+  async function abrirApostila(arquivoId: number) {
+    const a = await pdfPorId(arquivoId);
+    if (a) setLeitor({ arquivo: a, titulo: [a.materia, a.aula != null ? `Aula ${a.aula}` : null, a.titulo].filter(Boolean).join(" · ") });
+  }
+
+  async function importar() {
+    const c = await open({ multiple: false, filters: [{ name: "Pacote de jurisprudência do VerLex", extensions: ["json"] }] });
+    if (!c) return;
+    try {
+      const r = await importarJuris(c as string);
+      setAviso(`${r.total} decisões importadas (${r.superadas} superadas ou canceladas).`);
+      await recarregar();
+    } catch (e) { setAviso(String(e)); }
+  }
+
+  const total = decisoes.length, nSup = decisoes.filter((d) => superada(d.situacao)).length;
+  const legenda = [...new Set(decisoes.map((d) => d.materia))].sort((a, b) => a.localeCompare(b, "pt-BR"));
+
+  return (
+    <div className="flex h-[calc(100vh-150px)] min-h-[520px] flex-col gap-3">
+      <div className="flex flex-wrap items-center gap-2">
+        <label className="relative min-w-[260px] flex-1">
+          <Search size={14} className="absolute left-3 top-2.5 text-ink-3" />
+          <input value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Buscar: SV 14, Tema 1.068, ADI 2.553, assunto ou palavra da tese"
+            className="w-full rounded-md border border-line bg-surface py-2 pl-9 pr-3 text-[13px] outline-none focus:border-brass" />
+        </label>
+        {(["STF", "STJ"] as const).map((t) => (
+          <button key={t} onClick={() => setTribunais((x) => ({ ...x, [t]: !x[t] }))}
+            className={`rounded-md border px-3 py-1.5 text-[12.5px] ${tribunais[t] ? "border-brass bg-brass/15 text-ink" : "border-line text-ink-3"}`}>{t}</button>
+        ))}
+        <button onClick={() => setSoSuperadas((v) => !v)} className={`rounded-md border px-3 py-1.5 text-[12.5px] ${soSuperadas ? "border-q1 bg-q1/15 text-ink" : "border-line text-ink-2"}`}>Só superadas</button>
+        <button onClick={() => setMostrarApostilas((v) => !v)} title="Liga cada decisão às apostilas onde ela aparece"
+          className={`rounded-md border px-3 py-1.5 text-[12.5px] ${mostrarApostilas ? "border-brass bg-brass/15 text-ink" : "border-line text-ink-2"}`}>Apostilas</button>
+        <button onClick={() => setAbertos(new Set(["t:STF", "t:STJ"]))} className="rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass">Recolher tudo</button>
+        <button onClick={() => setEditando({ ...VAZIA })} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink"><Plus size={13} /> Nova decisão</button>
+        <button onClick={importar} title="Importar um pacote verlex-juris*.json" className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass"><FileUp size={13} /> Importar pacote</button>
+      </div>
+      {aviso && <div className="flex items-center gap-2 rounded-md border border-line bg-surface px-3 py-2 text-[12.5px]">{aviso}<button onClick={() => setAviso(null)} className="ml-auto text-ink-3"><X size={13} /></button></div>}
+
+      <div className="relative min-h-0 flex-1 overflow-hidden rounded-lg border border-line">
+        <div ref={caixa} className="absolute inset-0" />
+        {!total && (
+          <div className="pointer-events-none absolute inset-0 grid place-items-center p-8 text-center text-[13.5px] text-[#c9d1d9]">
+            <div><Scale size={28} className="mx-auto mb-3 text-[#d4af37]" />O catálogo ainda está vazio. Importe um pacote <b>verlex-juris.json</b> (ou deixe-o na pasta Downloads) ou cadastre uma decisão em <b>Nova decisão</b>.</div>
+          </div>
+        )}
+        <div className="pointer-events-none absolute left-3 top-3 max-h-[70%] overflow-hidden rounded-md bg-black/45 px-3 py-2 text-[11.5px] leading-relaxed text-[#e6e6e6]">
+          <div className="mb-1 font-semibold">{total.toLocaleString("pt-BR")} decisões · {nSup} superadas/canceladas</div>
+          {legenda.map((m) => <div key={m} className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full" style={{ background: corDe(m) }} />{m}</div>)}
+          <div className="mt-1 flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full" style={{ background: COR_SUPERADA }} />Superada ou cancelada</div>
+          <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#ff5c5c]" />Superada por (seta)</div>
+          <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#f3c969]" />Relacionada</div>
+          <div className="mt-1 text-[#9aa4b2]">Clique para abrir · arraste para girar · role para aproximar</div>
+        </div>
+        {sel && (
+          <Painel no={sel} porId={porId} vinculos={vinculos} decisoes={decisoes} onFechar={() => setSel(null)}
+            onIr={(id) => { const d = porId.get(id); if (!d) return; setAbertos((a) => new Set([...a, `t:${d.tribunal}`, `m:${d.tribunal}/${d.materia}`, `a:${d.tribunal}/${d.materia}/${d.assunto}`])); setSel({ id: `d:${d.id}`, tipo: "decisao", rotulo: nomeCurto(d), cor: corDe(d.materia), tamanho: 2, decisao: d, filhos: 0 }); }}
+            onEditar={(d) => setEditando(d)} onAbrirApostila={abrirApostila}
+            onMudou={recarregar} />
+        )}
+      </div>
+
+      {editando && (
+        <Formulario valor={editando} materias={[...new Set([...materias, ...legenda])]} assuntos={[...new Set(decisoes.map((d) => d.assunto))]}
+          onCancelar={() => setEditando(null)}
+          onSalvar={async (v) => {
+            try { await salvarJuris(v); setEditando(null); await recarregar(); setAviso(v.id ? "Decisão atualizada." : "Decisão incluída no catálogo."); }
+            catch (e) { setAviso(String(e).includes("UNIQUE") ? "Já existe essa decisão no catálogo (mesmo tribunal, tipo e número)." : String(e)); }
+          }} />
+      )}
+      {leitor && <Visualizador arquivo={leitor.arquivo} titulo={leitor.titulo} carregar={() => lerArquivo(leitor.arquivo)} onAbrirFora={() => {}} onFechar={() => setLeitor(null)} />}
+    </div>
+  );
+}
+
+function rotuloHtml(n: NoG): string {
+  const esc = (s: string) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]!);
+  if (n.decisao) {
+    const d = n.decisao;
+    return `<div style="max-width:340px;font:12px system-ui;background:#111;color:#eee;padding:8px 10px;border-radius:6px;border-left:3px solid ${n.cor}">
+      <b>${esc(nomeCurto(d))}</b>${superada(d.situacao) ? ` <span style="color:#ff6b6b">· ${ROTULO_SITUACAO[d.situacao].toUpperCase()}</span>` : ""}<br/>
+      <span style="color:#aaa">${esc(d.assunto)}</span><br/>${esc(d.enunciado.slice(0, 260))}${d.enunciado.length > 260 ? "…" : ""}</div>`;
+  }
+  return `<div style="font:12px system-ui;background:#111;color:#eee;padding:6px 9px;border-radius:6px">${esc(n.rotulo)}${n.filhos ? ` · ${n.filhos}` : ""}</div>`;
+}
+
+/** Rótulo de texto que acompanha o nó (tribunal, matéria, assunto e apostila), sempre de frente para a câmera. */
+function texto(n: NoG): THREE.Object3D {
+  // a decisão mostra o número em destaque (ajuda a fixar número ↔ lugar ↔ cor)
+  const tam = n.tipo === "tribunal" ? 44 : n.tipo === "materia" ? 30 : n.tipo === "decisao" ? 26 : 22;
+  const tela = document.createElement("canvas");
+  const ctx = tela.getContext("2d")!;
+  const rotulo = n.rotulo.length > 46 ? `${n.rotulo.slice(0, 45)}…` : n.rotulo;
+  ctx.font = `600 ${tam}px system-ui, sans-serif`;
+  tela.width = Math.ceil(ctx.measureText(rotulo).width) + 16; tela.height = tam + 14;
+  ctx.font = `600 ${tam}px system-ui, sans-serif`;
+  ctx.fillStyle = n.tipo === "apostila" ? "#f5f0e1" : n.tipo === "tribunal" ? "#ffffff" : n.cor;
+  ctx.textBaseline = "middle";
+  ctx.fillText(rotulo, 8, tela.height / 2);
+  const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(tela), depthWrite: false, transparent: true }));
+  const escala = n.tipo === "tribunal" ? 0.32 : n.tipo === "materia" ? 0.24 : n.tipo === "decisao" ? 0.12 : 0.16;
+  sprite.scale.set(tela.width * escala, tela.height * escala, 1);
+  sprite.position.y = n.tipo === "tribunal" ? 16 : n.tipo === "materia" ? 11 : n.tipo === "decisao" ? 4 : 6;
+  return sprite;
+}
+
+/** Painel do nó escolhido: o texto da decisão, a situação, os vínculos, onde aparece nas apostilas e nas questões. */
+function Painel({ no, porId, vinculos, decisoes, onFechar, onIr, onEditar, onAbrirApostila, onMudou }: {
+  no: NoG; porId: Map<number, Decisao>; vinculos: VinculoJuris[]; decisoes: Decisao[];
+  onFechar: () => void; onIr: (id: number) => void; onEditar: (d: Decisao) => void; onAbrirApostila: (id: number) => void; onMudou: () => Promise<void>;
+}) {
+  const d = no.decisao;
+  const [apostilas, setApostilas] = useState<ApostilaDaJuris[]>([]);
+  const [questoes, setQuestoes] = useState<{ id: number; prova: string; numero: number }[]>([]);
+  const [ligando, setLigando] = useState<null | VinculoJuris["tipo"]>(null);
+  const [alvo, setAlvo] = useState("");
+  const [confirmar, setConfirmar] = useState(false);
+  useEffect(() => {
+    if (!d) return;
+    apostilasDaJuris(d.id).then(setApostilas).catch(() => setApostilas([]));
+    const n = Number(d.numero).toLocaleString("pt-BR");
+    const termos = d.tipo === "sumula_vinculante" ? [`SV ${d.numero}`, `Súmula Vinculante ${d.numero}`]
+      : d.tipo === "sumula" ? [`Súm. ${d.numero}/${d.tribunal}`, `Súmula ${d.numero}/${d.tribunal}`, `Súmula ${d.numero} do ${d.tribunal}`]
+      : d.tipo === "tema_rg" || d.tipo === "repetitivo" ? [`Tema ${n} `, `Tema ${n} –`, `Tema ${n})`, `Tema ${n},`] : d.processo ? [d.processo] : [];
+    questoesDaJuris(termos).then(setQuestoes).catch(() => setQuestoes([]));
+  }, [d?.id]);
+  if (!d) return (
+    <div className="absolute right-3 top-3 w-[300px] rounded-md bg-black/60 p-3 text-[12.5px] text-[#e6e6e6]">
+      <div className="flex items-start gap-2"><b className="flex-1">{no.rotulo}</b><button onClick={onFechar}><X size={14} /></button></div>
+      <div className="mt-1 text-[#9aa4b2]">{no.filhos} decisões · clique de novo para {no.tipo === "apostila" ? "abrir" : "recolher"}</div>
+    </div>
+  );
+  const sai = vinculos.filter((v) => v.de === d.id), entra = vinculos.filter((v) => v.para === d.id);
+  const candidatos = alvo.trim().length >= 2 ? decisoes.filter((x) => x.id !== d.id && nomeCurto(x).toLowerCase().includes(alvo.trim().toLowerCase())).slice(0, 8) : [];
+  const chip = (id: number, tipo: VinculoJuris["tipo"], de: number, para: number) => {
+    const x = porId.get(id); if (!x) return null;
+    return (
+      <span key={`${tipo}${de}-${para}`} className="inline-flex items-center gap-1 rounded border border-white/20 px-1.5 py-0.5">
+        <button onClick={() => onIr(id)} className="hover:underline">{nomeCurto(x)}</button>
+        <button title="Desfazer o vínculo" onClick={async () => { await desvincularJuris(de, para, tipo); await onMudou(); }} className="text-[#9aa4b2] hover:text-white"><X size={11} /></button>
+      </span>
+    );
+  };
+  return (
+    <div className="absolute bottom-3 right-3 top-3 flex w-[380px] flex-col overflow-hidden rounded-md bg-[#15181e]/95 text-[12.5px] text-[#e6e6e6] shadow-2xl">
+      <div className="flex items-start gap-2 border-b border-white/10 p-3" style={{ borderLeft: `4px solid ${no.cor}` }}>
+        <div className="min-w-0 flex-1">
+          <div className="text-[11px] uppercase tracking-wide text-[#9aa4b2]">{d.tribunal} · {ROTULO_TIPO[d.tipo]}{d.efeito ? ` · ${d.efeito}` : ""}</div>
+          <div className="text-[15px] font-semibold">{nomeCurto(d)}{d.processo && d.tipo !== "controle_concentrado" ? <span className="font-normal text-[#9aa4b2]"> · {d.processo}</span> : null}</div>
+          <div className="text-[#9aa4b2]">{d.materia} · {d.assunto}</div>
+        </div>
+        <button onClick={() => onEditar(d)} title="Editar" className="text-[#9aa4b2] hover:text-white"><Pencil size={14} /></button>
+        <button onClick={onFechar} aria-label="Fechar" className="text-[#9aa4b2] hover:text-white"><X size={15} /></button>
+      </div>
+      <div className="min-h-0 flex-1 space-y-3 overflow-y-auto p-3">
+        {superada(d.situacao) && (
+          <div className="rounded border border-[#ff6b6b]/60 bg-[#ff6b6b]/10 px-2 py-1.5 text-[#ffb3b3]">
+            <b>{ROTULO_SITUACAO[d.situacao].toUpperCase()}</b>{d.nota ? ` · ${d.nota}` : ""}
+          </div>
+        )}
+        {!superada(d.situacao) && d.situacao !== "vigente" && <div className="text-[#f3c969]">{ROTULO_SITUACAO[d.situacao]}{d.nota ? ` · ${d.nota}` : ""}</div>}
+        <p className={`whitespace-pre-wrap leading-relaxed ${superada(d.situacao) ? "text-[#b8b8b8] line-through decoration-[#ff6b6b]/60" : ""}`}>{d.enunciado}</p>
+        {d.situacao === "vigente" && d.nota && <p className="text-[#9aa4b2]">{d.nota}</p>}
+        {d.mnemonico && <div className="rounded border border-[#d4af37]/40 bg-[#d4af37]/10 px-2 py-1 text-[#f3e3a8]">Mnemônico: {d.mnemonico}</div>}
+        {d.julgado_em && <div className="text-[#9aa4b2]">Julgado em {d.julgado_em.split("-").reverse().join("/")}</div>}
+        {d.url && <a href={d.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-[#8ab4ff] hover:underline"><ExternalLink size={12} /> Ver no site do tribunal</a>}
+
+        <div>
+          <div className="mb-1 text-[11px] uppercase tracking-wide text-[#9aa4b2]">Vínculos</div>
+          <div className="flex flex-wrap gap-1.5">
+            {sai.filter((v) => v.tipo === "superada_por").map((v) => <span key={`s${v.para}`} className="inline-flex items-center gap-1 text-[#ffb3b3]">Superada por {chip(v.para, v.tipo, v.de, v.para)}</span>)}
+            {entra.filter((v) => v.tipo === "superada_por").map((v) => <span key={`e${v.de}`} className="inline-flex items-center gap-1 text-[#a8e6b8]">Superou {chip(v.de, v.tipo, v.de, v.para)}</span>)}
+            {[...sai, ...entra].filter((v) => v.tipo === "relacionada").map((v) => chip(v.de === d.id ? v.para : v.de, v.tipo, v.de, v.para))}
+            {!sai.length && !entra.length && <span className="text-[#9aa4b2]">Nenhum.</span>}
+          </div>
+          <div className="mt-1.5 flex gap-2 text-[11.5px]">
+            <button onClick={() => setLigando("superada_por")} className="inline-flex items-center gap-1 text-[#9aa4b2] hover:text-white"><Link2 size={11} /> Superada por…</button>
+            <button onClick={() => setLigando("relacionada")} className="inline-flex items-center gap-1 text-[#9aa4b2] hover:text-white"><Link2 size={11} /> Relacionar com…</button>
+          </div>
+          {ligando && (
+            <div className="mt-1.5">
+              <input autoFocus value={alvo} onChange={(e) => setAlvo(e.target.value)} placeholder="Ex.: Tema 1.068, SV 26, Súmula 377"
+                className="w-full rounded border border-white/20 bg-black/30 px-2 py-1 outline-none focus:border-[#d4af37]" />
+              {candidatos.map((x) => (
+                <button key={x.id} onClick={async () => {
+                  await vincularJuris(d.id, x.id, ligando);
+                  if (ligando === "superada_por" && d.situacao === "vigente") await salvarJuris({ ...d, situacao: "superada", nota: d.nota || `Superada: ${nomeCurto(x)}` });
+                  setLigando(null); setAlvo(""); await onMudou();
+                }} className="block w-full truncate rounded px-2 py-1 text-left hover:bg-white/10">{nomeCurto(x)} · {x.assunto}</button>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <div>
+          <div className="mb-1 text-[11px] uppercase tracking-wide text-[#9aa4b2]">Nas apostilas</div>
+          {apostilas.length ? apostilas.map((a) => (
+            <button key={a.arquivo_id} onClick={() => onAbrirApostila(a.arquivo_id)} className="block w-full truncate rounded px-1 py-0.5 text-left hover:bg-white/10">{a.titulo} · p. {a.pagina}</button>
+          )) : <span className="text-[#9aa4b2]">Aparece aqui depois que a apostila da matéria for aberta e a decisão for achada nela.</span>}
+        </div>
+        <div>
+          <div className="mb-1 text-[11px] uppercase tracking-wide text-[#9aa4b2]">Questões que citam</div>
+          {questoes.length ? <div className="text-[#cfd6df]">{questoes.map((q) => `${q.prova} · q. ${q.numero}`).join(" | ")}</div> : <span className="text-[#9aa4b2]">Nenhuma questão comentada cita esta decisão ainda.</span>}
+        </div>
+        <div className="pt-2">
+          {confirmar
+            ? <button onClick={async () => { await excluirJuris(d.id); onFechar(); await onMudou(); }} className="text-[#ff6b6b]">Confirmar exclusão do catálogo</button>
+            : <button onClick={() => setConfirmar(true)} className="inline-flex items-center gap-1 text-[#9aa4b2] hover:text-[#ff6b6b]"><Trash2 size={12} /> Excluir</button>}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/** Inclusão e edição de decisão pelo próprio programa. */
+function Formulario({ valor, materias, assuntos, onSalvar, onCancelar }: {
+  valor: Omit<Decisao, "id" | "chave"> & { id?: number }; materias: string[]; assuntos: string[];
+  onSalvar: (v: Omit<Decisao, "id" | "chave"> & { id?: number }) => void; onCancelar: () => void;
+}) {
+  const [v, setV] = useState(valor);
+  const campo = "w-full rounded border border-line bg-paper px-2 py-1.5 text-[13px] outline-none focus:border-brass";
+  const set = <K extends keyof typeof v>(k: K, x: (typeof v)[K]) => setV((o) => ({ ...o, [k]: x }));
+  const pronto = v.numero.trim() && v.enunciado.trim() && v.materia.trim();
+  return (
+    <div className="fixed inset-0 z-50 grid place-items-center bg-black/40 p-4" onClick={onCancelar}>
+      <form onClick={(e) => e.stopPropagation()} onSubmit={(e) => { e.preventDefault(); if (pronto) onSalvar(v); }}
+        className="surgir grid max-h-[90vh] w-full max-w-[640px] grid-cols-2 gap-3 overflow-y-auto rounded-lg border border-line bg-surface p-5 text-[12.5px]">
+        <div className="col-span-2 text-[15px] font-semibold">{v.id ? "Editar decisão" : "Nova decisão"}</div>
+        <label>Tribunal<select className={campo} value={v.tribunal} onChange={(e) => set("tribunal", e.target.value as Tribunal)}><option>STF</option><option>STJ</option></select></label>
+        <label>Tipo<select className={campo} value={v.tipo} onChange={(e) => set("tipo", e.target.value as TipoJuris)}>
+          {Object.entries(ROTULO_TIPO).map(([k, r]) => <option key={k} value={k}>{r}</option>)}</select></label>
+        <label>Número (ou ADI 2553, ADPF 54…)<input className={campo} value={v.numero} onChange={(e) => set("numero", e.target.value)} /></label>
+        <label>Processo paradigma<input className={campo} value={v.processo ?? ""} onChange={(e) => set("processo", e.target.value)} placeholder="RE 1.235.340" /></label>
+        <label>Matéria<input className={campo} list="jg-materias" value={v.materia} onChange={(e) => set("materia", e.target.value)} /></label>
+        <label>Assunto<input className={campo} list="jg-assuntos" value={v.assunto} onChange={(e) => set("assunto", e.target.value)} /></label>
+        <datalist id="jg-materias">{materias.map((m) => <option key={m} value={m} />)}</datalist>
+        <datalist id="jg-assuntos">{assuntos.map((m) => <option key={m} value={m} />)}</datalist>
+        <label className="col-span-2">Enunciado ou tese<textarea rows={5} className={campo} value={v.enunciado} onChange={(e) => set("enunciado", e.target.value)} /></label>
+        <label>Situação<select className={campo} value={v.situacao} onChange={(e) => set("situacao", e.target.value as Situacao)}>
+          {Object.entries(ROTULO_SITUACAO).map(([k, r]) => <option key={k} value={k}>{r}</option>)}</select></label>
+        <label>Efeito<input className={campo} list="jg-efeitos" value={v.efeito ?? ""} onChange={(e) => set("efeito", e.target.value)} /></label>
+        <datalist id="jg-efeitos"><option value="vinculante" /><option value="erga omnes e vinculante" /><option value="precedente qualificado" /><option value="persuasivo" /></datalist>
+        <label className="col-span-2">Observação (ex.: superada pelo Tema 1.068; revisada pela SV 26)<input className={campo} value={v.nota ?? ""} onChange={(e) => set("nota", e.target.value)} /></label>
+        <label>Julgado em<input type="date" className={campo} value={v.julgado_em ?? ""} onChange={(e) => set("julgado_em", e.target.value)} /></label>
+        <label>Endereço no site do tribunal<input className={campo} value={v.url ?? ""} onChange={(e) => set("url", e.target.value)} /></label>
+        <div className="col-span-2 flex justify-end gap-2 pt-1">
+          <button type="button" onClick={onCancelar} className="rounded border border-line px-3 py-1.5">Cancelar</button>
+          <button disabled={!pronto} className="rounded bg-brand px-3 py-1.5 font-semibold text-brand-ink disabled:opacity-40">Salvar</button>
+        </div>
+      </form>
+    </div>
+  );
+}
