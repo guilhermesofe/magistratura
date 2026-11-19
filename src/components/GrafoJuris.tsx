@@ -15,6 +15,7 @@ import {
 } from "../db";
 import { ROTULO_SITUACAO, ROTULO_TIPO, nomeCurto, superada, type Decisao, type Situacao, type TipoJuris, type Tribunal } from "../juris";
 import Visualizador from "./Visualizador";
+import { VIZINHAS } from "../agenda";
 import InfoInstrumento from "./InfoInstrumento";
 
 /** Cor de cada matéria (as demais recebem uma cor da paleta extra, na ordem). */
@@ -29,7 +30,7 @@ const EXTRA = ["#fca5a5", "#5eead4", "#bef264", "#d8b4fe", "#7dd3fc", "#fdba74",
 const COR_SUPERADA = "#6b7280";
 
 type TipoNo = "materia" | "assunto" | "decisao" | "apostila";
-interface NoG { id: string; tipo: TipoNo; rotulo: string; cor: string; tamanho: number; decisao?: Decisao; materia?: string; tribunal?: Tribunal; arquivoId?: number; pagina?: number; filhos: number }
+interface NoG { fx?: number; fy?: number; fz?: number; x?: number; y?: number; z?: number; id: string; tipo: TipoNo; rotulo: string; cor: string; tamanho: number; decisao?: Decisao; materia?: string; tribunal?: Tribunal; arquivoId?: number; pagina?: number; filhos: number }
 interface ArestaG {
   source: string | NoG; target: string | NoG;
   tipo: "hierarquia" | "superada_por" | "relacionada" | "semelhante" | "apostila" | "assunto" | "ponte";
@@ -117,6 +118,23 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
       nos.set(kd, { id: kd, tipo: "decisao", rotulo: nomeCurto(d), cor: superada(d.situacao) ? COR_SUPERADA : corDe(d.materia), tamanho: d.tipo === "sumula_vinculante" || d.tipo === "controle_concentrado" ? 1.6 : 1, decisao: d, materia: d.materia, tribunal: d.tribunal, filhos: 0 });
       arestas.push({ source: ka, target: kd, tipo: "hierarquia", cor: corDe(d.materia) });
     }
+    // Cada matéria num ponto fixo de uma esfera grande, afins lado a lado: nada se amontoa no meio
+    const ms = [...nos.values()].filter((n) => n.tipo === "materia")
+      .sort((a, b) => ((VIZINHAS.indexOf(a.materia!) + 1 || 99) - (VIZINHAS.indexOf(b.materia!) + 1 || 99)) || a.rotulo.localeCompare(b.rotulo));
+    const raioUniverso = 380 + 95 * ms.length;
+    ms.forEach((n, i) => {
+      const y = ms.length > 1 ? 1 - (2 * (i + 0.5)) / ms.length : 0, rr = Math.sqrt(1 - y * y), th = i * Math.PI * (3 - Math.sqrt(5));
+      n.fx = raioUniverso * rr * Math.cos(th); n.fy = raioUniverso * y * 0.75; n.fz = raioUniverso * rr * Math.sin(th);
+    });
+    // Assuntos e decisões já nascem perto da sua matéria (o desenho assenta rápido, sem linhas cruzando o universo)
+    const perto = (c: { x: number; y: number; z: number }, raio: number) => {
+      const u = Math.random() * 2 - 1, t = Math.random() * Math.PI * 2, q = Math.sqrt(1 - u * u);
+      return { x: c.x + raio * q * Math.cos(t), y: c.y + raio * u, z: c.z + raio * q * Math.sin(t) };
+    };
+    const centro = new Map<string, { x: number; y: number; z: number }>();
+    for (const m of ms) centro.set(m.id, { x: m.fx!, y: m.fy!, z: m.fz! });
+    for (const n of nos.values()) if (n.tipo === "assunto") { const p = perto(centro.get(`m:${n.materia}`)!, 170); Object.assign(n, p); centro.set(n.id, p); }
+    for (const n of nos.values()) if (n.tipo === "decisao" && n.decisao) Object.assign(n, perto(centro.get(`a:${n.materia}/${n.decisao.assunto}`)!, 20));
     // Pontes: decisões ligadas entre matérias (ou assuntos) diferentes ligam as matérias (e os assuntos)
     const pontesM = new Map<string, number>(), pontesA = new Map<string, number>();
     const somar = (m: Map<string, number>, a: string, b: string) => { if (a === b) return; const k = a < b ? `${a}|${b}` : `${b}|${a}`; m.set(k, (m.get(k) ?? 0) + 1); };
@@ -136,7 +154,11 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
     for (const m of new Set([...pontesM.keys()].flatMap((k) => k.split("|"))))
       [...pontesM].filter(([k]) => k.split("|").includes(m)).sort((a, b) => b[1] - a[1]).slice(0, 3).forEach(([k]) => fortes.add(k));
     for (const k of fortes) { const [a, b] = k.split("|"); arestas.push({ source: a, target: b, tipo: "ponte", peso: pontesM.get(k), cor: nos.get(a)?.cor }); }
-    for (const [k, peso] of pontesA) if (peso >= 3) { const [a, b] = k.split("|"); arestas.push({ source: a, target: b, tipo: "ponte", peso, cor: nos.get(a)?.cor }); }
+    // entre assuntos: só as 2 pontes mais fortes de cada um, com 4 ou mais decisões ligadas
+    const fortesA = new Set<string>();
+    for (const as of new Set([...pontesA.keys()].flatMap((k) => k.split("|"))))
+      [...pontesA].filter(([k, p]) => p >= 4 && k.split("|").includes(as)).sort((x, y) => y[1] - x[1]).slice(0, 2).forEach(([k]) => fortesA.add(k));
+    for (const k of fortesA) { const [a, b] = k.split("|"); arestas.push({ source: a, target: b, tipo: "ponte", peso: pontesA.get(k), cor: nos.get(a)?.cor }); }
     if (mostrarApostilas)
       for (const a of nasApostilas) {
         if (!nos.has(`d:${a.juris_id}`)) continue;
@@ -153,6 +175,8 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
   const clique = useRef<(n: NoG) => void>(() => {});
   const enquadrar = useRef(true);
   const raio = useRef(600); // tamanho do universo, medido depois que o desenho assenta
+  // Em evidência: o nó clicado e tudo o que está ligado a ele (o resto esmaece)
+  const foco = useRef<Set<NoG> | null>(null);
   useEffect(() => {
     if (!caixa.current) return;
     const g = new ForceGraph3D(caixa.current, { controlType: "orbit" })
@@ -175,6 +199,7 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
       .warmupTicks(80)
       .cooldownTicks(260)
       .onNodeClick((n) => clique.current(n as NoG))
+      .onBackgroundClick(() => { foco.current = null; })
       .onEngineStop(() => {
         // mede o universo e enquadra a visão geral
         const ms = (g.graphData().nodes as (NoG & { x: number; y: number; z: number })[]).filter((n) => n.tipo === "materia");
@@ -191,18 +216,22 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
     g.scene().add(sol);
     const controles = g.controls() as { autoRotate: boolean; autoRotateSpeed: number; addEventListener: (e: string, f: () => void) => void };
     controles.autoRotate = true;
-    controles.autoRotateSpeed = 0.25;
+    controles.autoRotateSpeed = 0.2;
+    // roda do mouse mais suave (o padrão aproxima demais a cada giro)
+    (controles as unknown as { zoomSpeed: number; enableDamping: boolean; dampingFactor: number }).zoomSpeed = 0.45;
+    (controles as unknown as { enableDamping: boolean }).enableDamping = true;
+    (controles as unknown as { dampingFactor: number }).dampingFactor = 0.08;
     let parado: number | undefined;
     controles.addEventListener("start", () => { controles.autoRotate = false; window.clearTimeout(parado); });
     controles.addEventListener("end", () => { parado = window.setTimeout(() => { controles.autoRotate = true; }, 15000); });
     // Galáxias: matérias se afastam muito, assuntos orbitam a matéria, decisões ficam junto do assunto
-    g.d3Force("charge")?.strength((n: NoG) => (n.tipo === "materia" ? -1600 : n.tipo === "assunto" ? -110 : -7)).distanceMax(1200);
+    g.d3Force("charge")?.strength((n: NoG) => (n.tipo === "materia" ? -400 : n.tipo === "assunto" ? -160 : -9)).distanceMax(420);
     g.d3Force("link")?.distance((l: ArestaG) => {
       const t = typeof l.source === "object" ? l.source.tipo : "";
-      if (l.tipo === "hierarquia") return t === "materia" ? 95 : 16;
+      if (l.tipo === "hierarquia") return t === "materia" ? 170 : 16 + Math.sqrt((typeof l.source === "object" ? l.source.filhos : 1) || 1) * 2.2;
       if (l.tipo === "ponte") return t === "materia" ? 650 : 240;
       return 160;
-    }).strength((l: ArestaG) => (l.tipo === "hierarquia" ? 1 : l.tipo === "ponte" ? 0.02 : 0.01));
+    }).strength((l: ArestaG) => (l.tipo === "hierarquia" ? 0.9 : 0)); // pontes e vínculos só desenham; quem posiciona é a hierarquia
     grafo.current = g;
 
     // Nível de detalhe: a cada poucos quadros, mostra ou esconde conforme a distância da câmera
@@ -213,6 +242,7 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
       requestAnimationFrame(detalhe);
       if (quadro++ % 5) return;
       const cam = g.camera().position, R = raio.current;
+      const f = foco.current;
       const { nodes, links } = g.graphData() as { nodes: (NoG & { __threeObj?: THREE.Object3D; x?: number; y?: number; z?: number })[]; links: (ArestaG & { __lineObj?: THREE.Object3D; __arrowObj?: THREE.Object3D })[] };
       const visivel = new Set<NoG>();
       const candidatos: { n: NoG & { __threeObj?: THREE.Object3D }; d: number }[] = [];
@@ -220,11 +250,14 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
         const o = n.__threeObj; if (!o || n.x == null) continue;
         const d = cam.distanceTo(pos.set(n.x, n.y!, n.z!));
         const verAte = n.tipo === "materia" ? Infinity : n.tipo === "assunto" ? R * 2.4 : R * 0.7;
-        o.visible = d < verAte;
+        const emFoco = !!f && f.has(n);
+        o.visible = d < verAte || emFoco;
+        esmaecer(o, !!f && !emFoco);
+        o.scale.setScalar(emFoco && n.tipo !== "materia" ? 1.7 : 1);
         if (o.visible) visivel.add(n);
         if (o.userData.rotulo) (o.userData.rotulo as THREE.Sprite).visible = false;
         const rotuloAte = n.tipo === "materia" ? Infinity : n.tipo === "assunto" ? R * 0.75 : R * 0.16;
-        if (o.visible && d < rotuloAte) candidatos.push({ n, d });
+        if (o.visible && (d < rotuloAte || emFoco)) candidatos.push({ n, d: emFoco ? -1 : d });
       }
       // Rótulos: todos os das matérias; dos assuntos e decisões, só os mais próximos (sem amontoar texto)
       candidatos.sort((a, b) => a.d - b.d);
@@ -239,7 +272,15 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
       for (const l of links) {
         const a = l.source as NoG & { x?: number; y?: number; z?: number }, b = l.target as NoG & { x?: number; y?: number; z?: number };
         let ver = visivel.has(a) && visivel.has(b);
-        if (ver && l.tipo !== "hierarquia" && l.tipo !== "ponte" && a.x != null) {
+        if (f) { // com foco, só as ligações que tocam o que está em evidência
+          if (l.__lineObj) l.__lineObj.visible = ver && f.has(a) && f.has(b);
+          if (l.__arrowObj) l.__arrowObj.visible = ver && f.has(a) && f.has(b);
+          continue;
+        }
+        // ligações entre assuntos (mesmo nome ou pontes) só quando a câmera está na região; de longe ficam só as pontes entre matérias
+        if (ver && (l.tipo === "assunto" || (l.tipo === "ponte" && a.tipo === "assunto")) && a.x != null)
+          ver = Math.min(cam.distanceTo(pos.set(a.x, a.y!, a.z!)), cam.distanceTo(pos.set(b.x!, b.y!, b.z!))) < R * 0.9;
+        if (ver && l.tipo !== "hierarquia" && l.tipo !== "ponte" && l.tipo !== "assunto" && a.x != null) {
           // vínculos entre decisões só bem de perto, para não virar um novelo
           ver = Math.min(cam.distanceTo(pos.set(a.x, a.y!, a.z!)), cam.distanceTo(pos.set(b.x!, b.y!, b.z!))) < R * 0.22;
         }
@@ -259,7 +300,16 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
   }, [cheia]);
   useEffect(() => {
     enquadrar.current = true;
-    grafo.current?.graphData(dados as never);
+    const g = grafo.current;
+    if (!g) return;
+    g.graphData(dados as never);
+    // as matérias têm lugar fixo: já dá para mostrar o universo inteiro, sem esperar o desenho assentar
+    const ms = dados.nodes.filter((n) => n.tipo === "materia");
+    if (ms.length) {
+      const R = Math.max(250, ...ms.map((n) => Math.hypot(n.fx ?? 0, n.fy ?? 0, n.fz ?? 0)));
+      raio.current = R;
+      g.cameraPosition({ x: R * 0.35, y: R * 0.9, z: R * 2.5 }, { x: 0, y: 0, z: 0 }, 0);
+    }
   }, [dados, cheia]);
 
   /** Leva a câmera até o nó, à distância em que o conteúdo dele aparece. */
@@ -268,20 +318,33 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
     const n = (g.graphData().nodes as (NoG & { x?: number; y?: number; z?: number })[]).find((x) => x.id === id);
     if (!n || n.x == null) return;
     const R = raio.current;
-    const dist = n.tipo === "decisao" ? R * 0.12 : n.tipo === "assunto" ? R * 0.45 : R * 0.9;
-    const len = Math.max(1, Math.hypot(n.x, n.y!, n.z!)), f = 1 + dist / len;
-    g.cameraPosition({ x: n.x * f, y: n.y! * f, z: n.z! * f }, { x: n.x, y: n.y!, z: n.z! }, 1100);
+    const dist = n.tipo === "decisao" ? R * 0.16 : n.tipo === "assunto" ? R * 0.5 : R * 0.95;
+    const cam = g.camera().position, alvo = new THREE.Vector3(n.x, n.y!, n.z!);
+    const dir = cam.clone().sub(alvo).normalize();
+    const novo = alvo.clone().add(dir.multiplyScalar(dist));
+    g.cameraPosition({ x: novo.x, y: novo.y, z: novo.z }, { x: n.x, y: n.y!, z: n.z! }, 1600);
   }
   /** Botões + e −: aproxima ou afasta, mantendo o ponto que está no centro. */
   function zoom(fator: number) {
     const g = grafo.current; if (!g) return;
     const alvo = (g.controls() as { target: THREE.Vector3 }).target, cam = g.camera().position;
     const novo = alvo.clone().add(cam.clone().sub(alvo).multiplyScalar(fator));
-    g.cameraPosition({ x: novo.x, y: novo.y, z: novo.z }, { x: alvo.x, y: alvo.y, z: alvo.z }, 450);
+    g.cameraPosition({ x: novo.x, y: novo.y, z: novo.z }, { x: alvo.x, y: alvo.y, z: alvo.z }, 600);
   }
 
   clique.current = (n) => {
     if (n.tipo === "apostila" && n.arquivoId) { abrirApostila(n.arquivoId); return; }
+    const g = grafo.current;
+    if (g) {
+      // vizinhos diretos; numa decisão, também o assunto e a matéria dela; numa matéria, os assuntos dela
+      const conj = new Set<NoG>([n]);
+      for (const l of g.graphData().links as ArestaG[]) {
+        const a = l.source as NoG, b = l.target as NoG;
+        if (a === n) conj.add(b); else if (b === n) conj.add(a);
+      }
+      if (n.tipo === "decisao") for (const x of g.graphData().nodes as NoG[]) if (x.id === `m:${n.materia}`) conj.add(x);
+      foco.current = conj;
+    }
     if (n.tipo === "decisao") setSel(n);
     irAte(n.id);
   };
@@ -364,12 +427,12 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
           )}
         </div>
         <div className="absolute bottom-3 left-3 flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#070a12]/75 text-[#e6e6e6] backdrop-blur-md">
-          <button onClick={() => zoom(0.6)} title="Aproximar (+)" className="grid h-9 w-9 place-items-center hover:bg-white/10"><Plus size={16} /></button>
-          <button onClick={() => zoom(1.6)} title="Afastar (−)" className="grid h-9 w-9 place-items-center border-t border-white/10 hover:bg-white/10"><Minus size={16} /></button>
+          <button onClick={() => zoom(0.82)} title="Aproximar (+)" className="grid h-9 w-9 place-items-center hover:bg-white/10"><Plus size={16} /></button>
+          <button onClick={() => zoom(1.22)} title="Afastar (−)" className="grid h-9 w-9 place-items-center border-t border-white/10 hover:bg-white/10"><Minus size={16} /></button>
           <button onClick={() => grafo.current?.zoomToFit(900, 60)} title="Visão geral" className="grid h-9 w-9 place-items-center border-t border-white/10 hover:bg-white/10"><Locate size={15} /></button>
         </div>
         {sel && (
-          <Painel no={sel} porId={porId} vinculos={vinculos} decisoes={decisoes} onFechar={() => setSel(null)}
+          <Painel no={sel} porId={porId} vinculos={vinculos} decisoes={decisoes} onFechar={() => { setSel(null); foco.current = null; }}
             onIr={(id) => { const d = porId.get(id); if (!d) return; setSel({ id: `d:${d.id}`, tipo: "decisao", rotulo: nomeCurto(d), cor: corDe(d.materia), tamanho: 1, decisao: d, filhos: 0 }); irAte(`d:${d.id}`); }}
             onEditar={(d) => setEditando(d)} onAbrirApostila={abrirApostila}
             onMudou={recarregar} />
@@ -478,6 +541,20 @@ function objeto(n: NoG): THREE.Object3D {
   }
   if (n.tipo === "materia") { const t = texto(n); grupo.add(t); grupo.userData.rotulo = t; }
   return grupo;
+}
+
+/** Esmaece (ou devolve) um nó: guarda a opacidade original de cada material. */
+function esmaecer(o: THREE.Object3D, apagado: boolean) {
+  if (o.userData.apagado === apagado) return;
+  o.userData.apagado = apagado;
+  o.traverse((x) => {
+    const m = (x as THREE.Mesh).material as THREE.Material & { opacity: number } | undefined;
+    if (!m || x === o.userData.rotulo) return;
+    if (m.userData.opacidade === undefined) m.userData.opacidade = m.opacity;
+    m.transparent = true;
+    m.opacity = apagado ? m.userData.opacidade * 0.12 : m.userData.opacidade;
+  });
+  if (o.userData.rotulo) ((o.userData.rotulo as THREE.Sprite).material as THREE.SpriteMaterial).opacity = apagado ? 0.25 : 1;
 }
 
 /** Rótulo de texto sempre de frente para a câmera e do mesmo tamanho na tela, perto ou longe. */

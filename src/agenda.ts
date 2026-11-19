@@ -108,7 +108,7 @@ export function periodosDoDia(cfg: ConfigAgenda, dia: Date): Periodo[] {
 }
 
 /** Matérias vizinhas: revisá-las em sequência ajuda a comparar institutos parecidos (intercalação). */
-const VIZINHAS: string[] = [
+export const VIZINHAS: string[] = [
   "Direito Penal", "Direito Processual Penal", "Direito Penal Militar", "Direito Processual Penal Militar",
   "Direito Constitucional", "Direito Administrativo", "Direito Tributário", "Direito Financeiro", "Direito Econômico", "Direito Urbanístico", "Direito Ambiental",
   "Direito Civil", "Direito Processual Civil", "Direito do Consumidor", "Direito Empresarial", "Direito da Criança e do Adolescente", "Direito Previdenciário",
