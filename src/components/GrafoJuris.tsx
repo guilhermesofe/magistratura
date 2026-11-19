@@ -3,7 +3,7 @@ import ForceGraph3D, { type ForceGraph3DInstance } from "3d-force-graph";
 import * as THREE from "three";
 import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
 import { open } from "@tauri-apps/plugin-dialog";
-import { AppWindow, ExternalLink, FileUp, Link2, Maximize2, Minimize2, Pencil, Plus, Scale, Search, Trash2, X } from "lucide-react";
+import { AppWindow, ChevronDown, ChevronUp, ExternalLink, FileUp, Link2, Locate, Maximize2, Minimize2, Minus, Pencil, Plus, Scale, Search, Trash2, X } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { createPortal } from "react-dom";
 
@@ -28,9 +28,16 @@ const COR_MATERIA: Record<string, string> = {
 const EXTRA = ["#fca5a5", "#5eead4", "#bef264", "#d8b4fe", "#7dd3fc", "#fdba74", "#86efac", "#f9a8d4"];
 const COR_SUPERADA = "#6b7280";
 
-type TipoNo = "nucleo" | "materia" | "assunto" | "decisao" | "apostila";
+type TipoNo = "materia" | "assunto" | "decisao" | "apostila";
 interface NoG { id: string; tipo: TipoNo; rotulo: string; cor: string; tamanho: number; decisao?: Decisao; materia?: string; tribunal?: Tribunal; arquivoId?: number; pagina?: number; filhos: number }
-interface ArestaG { source: string; target: string; tipo: "hierarquia" | "superada_por" | "relacionada" | "semelhante" | "apostila" | "assunto" }
+interface ArestaG {
+  source: string | NoG; target: string | NoG;
+  tipo: "hierarquia" | "superada_por" | "relacionada" | "semelhante" | "apostila" | "assunto" | "ponte";
+  /** Pontes entre matérias e entre assuntos: quantas ligações de decisões passam por ela */
+  peso?: number;
+  /** Cor da matéria de origem (as ligações têm a cor do grupo, como num mapa de comunidades) */
+  cor?: string;
+}
 
 const VAZIA: Omit<Decisao, "id" | "chave"> = {
   tribunal: "STF", tipo: "sumula", numero: "", processo: null, materia: "Direito Constitucional", assunto: "", enunciado: "",
@@ -38,10 +45,10 @@ const VAZIA: Omit<Decisao, "id" | "chave"> = {
 };
 
 /**
- * Grafo de conhecimento 3D da jurisprudência do STF e do STJ, ligada por matéria e assunto:
- * núcleo → matérias → assuntos → decisões dos dois tribunais juntas; assuntos de mesmo nome em matérias
- * diferentes se ligam, e as decisões se ligam por superação, por citação e às apostilas onde aparecem.
- * Clicar num nó abre os seus filhos; tudo offline, a partir do catálogo guardado no VerLex.
+ * Universo 3D da jurisprudência do STF e do STJ (os dois tribunais juntos em cada matéria):
+ * matérias são planetas ligados entre si pelas decisões que as cruzam; em volta de cada uma, os assuntos;
+ * em volta de cada assunto, as decisões. Nada precisa ser clicado para abrir: quanto mais perto a câmera,
+ * mais aparece (assuntos, depois decisões com o número, depois os vínculos entre elas). Tudo offline.
  */
 /** janela: ocupa a janela própria inteira; onFechar: aberto por cima de outra tela (ex.: durante a aula), já em tela cheia. */
 export default function GrafoJuris({ janela = false, onFechar }: { janela?: boolean; onFechar?: () => void } = {}) {
@@ -57,7 +64,7 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
   const [nasApostilas, setNasApostilas] = useState<{ juris_id: number; arquivo_id: number; pagina: number }[]>([]);
   const [titulos, setTitulos] = useState<Record<number, string>>({});
   const [materias, setMaterias] = useState<string[]>([]);
-  const [abertos, setAbertos] = useState<Set<string>>(() => new Set(["nucleo"]));
+  const [legendaAberta, setLegendaAberta] = useState<boolean>(() => { try { return localStorage.getItem("mapa.legenda") !== "fechada"; } catch { return true; } });
   const [tribunais, setTribunais] = useState<Record<Tribunal, boolean>>({ STF: true, STJ: true });
   const [soSuperadas, setSoSuperadas] = useState(false);
   const [mostrarApostilas, setMostrarApostilas] = useState(false);
@@ -96,30 +103,40 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
     }).map((d) => d.id));
   }, [busca, decisoes]);
 
-  // Monta o que está visível: os nós abertos mostram os filhos
+  // O universo inteiro: matérias, assuntos e decisões (a câmera decide o que se vê, não o clique)
   const dados = useMemo(() => {
     const nos = new Map<string, NoG>();
     const arestas: ArestaG[] = [];
     const visiveis = decisoes.filter((d) => tribunais[d.tribunal] && (!soSuperadas || superada(d.situacao)) && (!achadas || achadas.has(d.id)));
     const contar = new Map<string, number>();
-    for (const d of visiveis) for (const k of ["nucleo", `m:${d.materia}`, `a:${d.materia}/${d.assunto}`]) contar.set(k, (contar.get(k) ?? 0) + 1);
-    const aberto = (k: string) => abertos.has(k) || !!achadas;
-    if (visiveis.length) nos.set("nucleo", { id: "nucleo", tipo: "nucleo", rotulo: "STF · STJ", cor: "#f5d76e", tamanho: 40, filhos: contar.get("nucleo")! });
+    for (const d of visiveis) for (const k of [`m:${d.materia}`, `a:${d.materia}/${d.assunto}`]) contar.set(k, (contar.get(k) ?? 0) + 1);
     for (const d of visiveis) {
       const km = `m:${d.materia}`, ka = `a:${d.materia}/${d.assunto}`, kd = `d:${d.id}`;
-      if (!aberto("nucleo")) break;
-      if (!nos.has(km)) { nos.set(km, { id: km, tipo: "materia", rotulo: d.materia.replace(/^Direito (d[aeo]s? )?/, ""), cor: corDe(d.materia), tamanho: 16, materia: d.materia, filhos: contar.get(km)! }); arestas.push({ source: "nucleo", target: km, tipo: "hierarquia" }); }
-      if (!aberto(km)) continue;
-      if (!nos.has(ka)) { nos.set(ka, { id: ka, tipo: "assunto", rotulo: d.assunto, cor: corDe(d.materia), tamanho: 6, materia: d.materia, filhos: contar.get(ka)! }); arestas.push({ source: km, target: ka, tipo: "hierarquia" }); }
-      if (!aberto(ka)) continue;
-      nos.set(kd, { id: kd, tipo: "decisao", rotulo: nomeCurto(d), cor: superada(d.situacao) ? COR_SUPERADA : corDe(d.materia), tamanho: d.tipo === "sumula_vinculante" || d.tipo === "controle_concentrado" ? 3 : 2, decisao: d, materia: d.materia, tribunal: d.tribunal, filhos: 0 });
-      arestas.push({ source: ka, target: kd, tipo: "hierarquia" });
+      if (!nos.has(km)) nos.set(km, { id: km, tipo: "materia", rotulo: d.materia.replace(/^Direito (d[aeo]s? )?/, ""), cor: corDe(d.materia), tamanho: 40, materia: d.materia, filhos: contar.get(km)! });
+      if (!nos.has(ka)) { nos.set(ka, { id: ka, tipo: "assunto", rotulo: d.assunto, cor: corDe(d.materia), tamanho: 6, materia: d.materia, filhos: contar.get(ka)! }); arestas.push({ source: km, target: ka, tipo: "hierarquia", cor: corDe(d.materia) }); }
+      nos.set(kd, { id: kd, tipo: "decisao", rotulo: nomeCurto(d), cor: superada(d.situacao) ? COR_SUPERADA : corDe(d.materia), tamanho: d.tipo === "sumula_vinculante" || d.tipo === "controle_concentrado" ? 1.6 : 1, decisao: d, materia: d.materia, tribunal: d.tribunal, filhos: 0 });
+      arestas.push({ source: ka, target: kd, tipo: "hierarquia", cor: corDe(d.materia) });
+    }
+    // Pontes: decisões ligadas entre matérias (ou assuntos) diferentes ligam as matérias (e os assuntos)
+    const pontesM = new Map<string, number>(), pontesA = new Map<string, number>();
+    const somar = (m: Map<string, number>, a: string, b: string) => { if (a === b) return; const k = a < b ? `${a}|${b}` : `${b}|${a}`; m.set(k, (m.get(k) ?? 0) + 1); };
+    for (const v of vinculos) {
+      const a = porId.get(v.de), b = porId.get(v.para);
+      if (!a || !b || !nos.has(`d:${a.id}`) || !nos.has(`d:${b.id}`)) continue;
+      arestas.push({ source: `d:${v.de}`, target: `d:${v.para}`, tipo: v.tipo });
+      somar(pontesM, `m:${a.materia}`, `m:${b.materia}`);
+      somar(pontesA, `a:${a.materia}/${a.assunto}`, `a:${b.materia}/${b.assunto}`);
     }
     // Assuntos de mesmo nome em matérias diferentes (ex.: Competência no Processo Civil e no Processo Penal)
     const porNome = new Map<string, string[]>();
     for (const n of nos.values()) if (n.tipo === "assunto" && n.rotulo !== "Outros temas") porNome.set(n.rotulo, [...(porNome.get(n.rotulo) ?? []), n.id]);
-    for (const ids of porNome.values()) for (let i = 1; i < ids.length; i++) arestas.push({ source: ids[0], target: ids[i], tipo: "assunto" });
-    for (const v of vinculos) if (nos.has(`d:${v.de}`) && nos.has(`d:${v.para}`)) arestas.push({ source: `d:${v.de}`, target: `d:${v.para}`, tipo: v.tipo });
+    for (const ids of porNome.values()) for (let i = 1; i < ids.length; i++) { arestas.push({ source: ids[0], target: ids[i], tipo: "assunto" }); somar(pontesM, `m:${nos.get(ids[0])!.materia}`, `m:${nos.get(ids[i])!.materia}`); }
+    // Só as pontes mais fortes, para o universo não virar um novelo: as 3 maiores de cada matéria e assuntos com 3 ou mais ligações
+    const fortes = new Set<string>();
+    for (const m of new Set([...pontesM.keys()].flatMap((k) => k.split("|"))))
+      [...pontesM].filter(([k]) => k.split("|").includes(m)).sort((a, b) => b[1] - a[1]).slice(0, 3).forEach(([k]) => fortes.add(k));
+    for (const k of fortes) { const [a, b] = k.split("|"); arestas.push({ source: a, target: b, tipo: "ponte", peso: pontesM.get(k), cor: nos.get(a)?.cor }); }
+    for (const [k, peso] of pontesA) if (peso >= 3) { const [a, b] = k.split("|"); arestas.push({ source: a, target: b, tipo: "ponte", peso, cor: nos.get(a)?.cor }); }
     if (mostrarApostilas)
       for (const a of nasApostilas) {
         if (!nos.has(`d:${a.juris_id}`)) continue;
@@ -128,78 +145,145 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
         arestas.push({ source: `d:${a.juris_id}`, target: ka, tipo: "apostila" });
       }
     return { nodes: [...nos.values()], links: arestas };
-  }, [decisoes, vinculos, nasApostilas, titulos, abertos, tribunais, soSuperadas, achadas, mostrarApostilas, corDe]);
+  }, [decisoes, vinculos, porId, nasApostilas, titulos, tribunais, soSuperadas, achadas, mostrarApostilas, corDe]);
 
-  // O grafo em si (WebGL): criado uma vez, alimentado a cada mudança
+  // O grafo em si (WebGL). Recriado quando a área muda (tela cheia), senão o desenho fica preso à área antiga
   const caixa = useRef<HTMLDivElement>(null);
   const grafo = useRef<ForceGraph3DInstance | null>(null);
   const clique = useRef<(n: NoG) => void>(() => {});
   const enquadrar = useRef(true);
+  const raio = useRef(600); // tamanho do universo, medido depois que o desenho assenta
   useEffect(() => {
     if (!caixa.current) return;
     const g = new ForceGraph3D(caixa.current, { controlType: "orbit" })
-      .backgroundColor("#03050b")
+      .backgroundColor("#04060d")
       .showNavInfo(false)
       .nodeId("id")
       .nodeVal((n) => (n as NoG).tamanho)
       .nodeLabel((n) => rotuloHtml(n as NoG))
       .nodeThreeObject((n) => objeto(n as NoG))
-      .linkColor((l) => ({ hierarquia: "rgba(160,180,220,0.22)", superada_por: "#ff5c5c", relacionada: "#f3c969", semelhante: "#c792ff", apostila: "#f5f0e1", assunto: "rgba(120,200,255,0.55)" })[(l as ArestaG).tipo])
-      .linkWidth((l) => ({ hierarquia: 0.4, superada_por: 1.6, relacionada: 1, semelhante: 1.4, apostila: 0.8, assunto: 0.7 })[(l as ArestaG).tipo])
-      .linkOpacity(0.6)
-      .cooldownTime(6000)
-      .linkCurvature((l) => ((l as ArestaG).tipo === "hierarquia" ? 0 : 0.25))
-      .linkDirectionalArrowLength((l) => ((l as ArestaG).tipo === "superada_por" ? 5 : 0))
+      .linkColor((l) => { const a = l as ArestaG; return (a.tipo === "hierarquia" || a.tipo === "ponte") && a.cor ? `#${suave(a.cor, 0.1).getHexString()}` : COR_LIGACAO[a.tipo]; })
+      .linkWidth(0) // linhas finas (1 px), como num mapa de comunidades; cilindros grossos viram novelo de perto
+      .linkOpacity(0.32)
+      .linkCurvature((l) => ((l as ArestaG).tipo === "hierarquia" ? 0 : (l as ArestaG).tipo === "ponte" ? 0.12 : 0.25))
+      .linkDirectionalArrowLength((l) => ((l as ArestaG).tipo === "superada_por" ? 2.5 : 0))
       .linkDirectionalArrowRelPos(1)
-      .linkDirectionalParticles((l) => ((l as ArestaG).tipo === "hierarquia" ? 0 : 2))
-      .linkDirectionalParticleWidth(1.6)
-      .linkDirectionalParticleSpeed(0.006)
-      .linkDirectionalParticleColor((l) => ({ hierarquia: "#fff", superada_por: "#ff8080", relacionada: "#ffe08a", semelhante: "#dcbcff", apostila: "#fff6dc", assunto: "#9fdcff" })[(l as ArestaG).tipo])
+      .linkDirectionalParticles((l) => ((l as ArestaG).tipo === "superada_por" || (l as ArestaG).tipo === "semelhante" ? 1 : 0))
+      .linkDirectionalParticleWidth(1.2)
+      .linkDirectionalParticleSpeed(0.004)
+      .linkDirectionalParticleColor((l) => COR_LIGACAO[(l as ArestaG).tipo])
+      .warmupTicks(80)
+      .cooldownTicks(260)
       .onNodeClick((n) => clique.current(n as NoG))
-      // Enquadra tudo quando o desenho assenta (só depois de uma mudança no que aparece)
-      .onEngineStop(() => { if (enquadrar.current) { enquadrar.current = false; g.zoomToFit(900, 90); } });
-    // Brilho (bloom), céu estrelado e giro lento enquanto ninguém mexe
-    const bloom = new UnrealBloomPass(new THREE.Vector2(caixa.current.clientWidth, caixa.current.clientHeight), 0.7, 0.45, 0.32);
+      .onEngineStop(() => {
+        // mede o universo e enquadra a visão geral
+        const ms = (g.graphData().nodes as (NoG & { x: number; y: number; z: number })[]).filter((n) => n.tipo === "materia");
+        if (ms.length) raio.current = Math.max(250, ...ms.map((n) => Math.hypot(n.x, n.y, n.z)));
+        if (enquadrar.current) { enquadrar.current = false; g.zoomToFit(900, 60); }
+      });
+    // Brilho suave (sem ofuscar), luz para dar volume, céu estrelado e giro lento enquanto ninguém mexe
+    const bloom = new UnrealBloomPass(new THREE.Vector2(caixa.current.clientWidth, caixa.current.clientHeight), 0.38, 0.5, 0.55);
     g.postProcessingComposer().addPass(bloom);
     g.scene().add(estrelas());
-    g.scene().add(new THREE.AmbientLight(0xbfc8ff, 0.9));
+    g.scene().add(new THREE.AmbientLight(0xc8d0ff, 0.55));
+    const sol = new THREE.DirectionalLight(0xfff4e0, 1.1);
+    sol.position.set(1, 1.4, 0.8);
+    g.scene().add(sol);
     const controles = g.controls() as { autoRotate: boolean; autoRotateSpeed: number; addEventListener: (e: string, f: () => void) => void };
     controles.autoRotate = true;
-    controles.autoRotateSpeed = 0.35;
+    controles.autoRotateSpeed = 0.25;
     let parado: number | undefined;
     controles.addEventListener("start", () => { controles.autoRotate = false; window.clearTimeout(parado); });
-    controles.addEventListener("end", () => { parado = window.setTimeout(() => { controles.autoRotate = true; }, 12000); });
-    g.d3Force("charge")?.strength(-160);
-    // distâncias por nível: matérias bem afastadas do núcleo, assuntos ao redor da matéria, decisões coladas ao assunto
-    g.d3Force("link")?.distance((l: { tipo: ArestaG["tipo"]; source: NoG | string }) =>
-      l.tipo !== "hierarquia" ? 140 : (typeof l.source === "object" ? l.source.tipo : "") === "nucleo" ? 170 : (typeof l.source === "object" ? l.source.tipo : "") === "materia" ? 70 : 28);
+    controles.addEventListener("end", () => { parado = window.setTimeout(() => { controles.autoRotate = true; }, 15000); });
+    // Galáxias: matérias se afastam muito, assuntos orbitam a matéria, decisões ficam junto do assunto
+    g.d3Force("charge")?.strength((n: NoG) => (n.tipo === "materia" ? -1600 : n.tipo === "assunto" ? -110 : -7)).distanceMax(1200);
+    g.d3Force("link")?.distance((l: ArestaG) => {
+      const t = typeof l.source === "object" ? l.source.tipo : "";
+      if (l.tipo === "hierarquia") return t === "materia" ? 95 : 16;
+      if (l.tipo === "ponte") return t === "materia" ? 650 : 240;
+      return 160;
+    }).strength((l: ArestaG) => (l.tipo === "hierarquia" ? 1 : l.tipo === "ponte" ? 0.02 : 0.01));
     grafo.current = g;
+
+    // Nível de detalhe: a cada poucos quadros, mostra ou esconde conforme a distância da câmera
+    let quadro = 0, rodando = true;
+    const pos = new THREE.Vector3();
+    const detalhe = () => {
+      if (!rodando) return;
+      requestAnimationFrame(detalhe);
+      if (quadro++ % 5) return;
+      const cam = g.camera().position, R = raio.current;
+      const { nodes, links } = g.graphData() as { nodes: (NoG & { __threeObj?: THREE.Object3D; x?: number; y?: number; z?: number })[]; links: (ArestaG & { __lineObj?: THREE.Object3D; __arrowObj?: THREE.Object3D })[] };
+      const visivel = new Set<NoG>();
+      const candidatos: { n: NoG & { __threeObj?: THREE.Object3D }; d: number }[] = [];
+      for (const n of nodes) {
+        const o = n.__threeObj; if (!o || n.x == null) continue;
+        const d = cam.distanceTo(pos.set(n.x, n.y!, n.z!));
+        const verAte = n.tipo === "materia" ? Infinity : n.tipo === "assunto" ? R * 2.4 : R * 0.7;
+        o.visible = d < verAte;
+        if (o.visible) visivel.add(n);
+        if (o.userData.rotulo) (o.userData.rotulo as THREE.Sprite).visible = false;
+        const rotuloAte = n.tipo === "materia" ? Infinity : n.tipo === "assunto" ? R * 0.75 : R * 0.16;
+        if (o.visible && d < rotuloAte) candidatos.push({ n, d });
+      }
+      // Rótulos: todos os das matérias; dos assuntos e decisões, só os mais próximos (sem amontoar texto)
+      candidatos.sort((a, b) => a.d - b.d);
+      let nA = 0, nD = 0;
+      for (const { n } of candidatos) {
+        const o = n.__threeObj!;
+        if (n.tipo === "assunto" && nA++ >= 22) continue;
+        if (n.tipo === "decisao" && nD++ >= 28) continue;
+        if (!o.userData.rotulo) { const t = texto(n); o.add(t); o.userData.rotulo = t; }
+        (o.userData.rotulo as THREE.Sprite).visible = true;
+      }
+      for (const l of links) {
+        const a = l.source as NoG & { x?: number; y?: number; z?: number }, b = l.target as NoG & { x?: number; y?: number; z?: number };
+        let ver = visivel.has(a) && visivel.has(b);
+        if (ver && l.tipo !== "hierarquia" && l.tipo !== "ponte" && a.x != null) {
+          // vínculos entre decisões só bem de perto, para não virar um novelo
+          ver = Math.min(cam.distanceTo(pos.set(a.x, a.y!, a.z!)), cam.distanceTo(pos.set(b.x!, b.y!, b.z!))) < R * 0.22;
+        }
+        if (l.__lineObj) l.__lineObj.visible = ver;
+        if (l.__arrowObj) l.__arrowObj.visible = ver;
+      }
+    };
+    requestAnimationFrame(detalhe);
+
     const ajustar = new ResizeObserver(() => {
       if (!caixa.current) return;
       g.width(caixa.current.clientWidth).height(caixa.current.clientHeight);
       bloom.setSize(caixa.current.clientWidth, caixa.current.clientHeight);
     });
     ajustar.observe(caixa.current);
-    return () => { ajustar.disconnect(); g._destructor(); };
-  }, []);
+    return () => { rodando = false; ajustar.disconnect(); g._destructor(); grafo.current = null; };
+  }, [cheia]);
   useEffect(() => {
-    enquadrar.current = !sel || sel.tipo === "nucleo";
+    enquadrar.current = true;
     grafo.current?.graphData(dados as never);
-    // enquadra de novo quando o desenho já se espalhou (o fim da simulação pode demorar)
-    const t = window.setTimeout(() => { if (enquadrar.current) grafo.current?.zoomToFit(900, 90); }, 2600);
-    return () => window.clearTimeout(t);
-  }, [dados]);
+  }, [dados, cheia]);
+
+  /** Leva a câmera até o nó, à distância em que o conteúdo dele aparece. */
+  function irAte(id: string) {
+    const g = grafo.current; if (!g) return;
+    const n = (g.graphData().nodes as (NoG & { x?: number; y?: number; z?: number })[]).find((x) => x.id === id);
+    if (!n || n.x == null) return;
+    const R = raio.current;
+    const dist = n.tipo === "decisao" ? R * 0.12 : n.tipo === "assunto" ? R * 0.45 : R * 0.9;
+    const len = Math.max(1, Math.hypot(n.x, n.y!, n.z!)), f = 1 + dist / len;
+    g.cameraPosition({ x: n.x * f, y: n.y! * f, z: n.z! * f }, { x: n.x, y: n.y!, z: n.z! }, 1100);
+  }
+  /** Botões + e −: aproxima ou afasta, mantendo o ponto que está no centro. */
+  function zoom(fator: number) {
+    const g = grafo.current; if (!g) return;
+    const alvo = (g.controls() as { target: THREE.Vector3 }).target, cam = g.camera().position;
+    const novo = alvo.clone().add(cam.clone().sub(alvo).multiplyScalar(fator));
+    g.cameraPosition({ x: novo.x, y: novo.y, z: novo.z }, { x: alvo.x, y: alvo.y, z: alvo.z }, 450);
+  }
 
   clique.current = (n) => {
-    setSel(n);
     if (n.tipo === "apostila" && n.arquivoId) { abrirApostila(n.arquivoId); return; }
-    if (n.tipo !== "decisao" && n.tipo !== "apostila") setAbertos((a) => { const b = new Set(a); if (b.has(n.id)) b.delete(n.id); else b.add(n.id); return b; });
-    // Aproxima a câmera do nó clicado
-    const g = grafo.current; const p = n as NoG & { x?: number; y?: number; z?: number };
-    if (g && p.x != null) {
-      const dist = n.tipo === "decisao" ? 70 : n.tipo === "nucleo" ? 420 : 200, r = 1 + dist / Math.max(1, Math.hypot(p.x, p.y!, p.z!));
-      g.cameraPosition({ x: p.x * r, y: p.y! * r, z: p.z! * r }, { x: p.x, y: p.y!, z: p.z! }, 900);
-    }
+    if (n.tipo === "decisao") setSel(n);
+    irAte(n.id);
   };
 
   async function abrirApostila(arquivoId: number) {
@@ -235,7 +319,6 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
         <button onClick={() => setSoSuperadas((v) => !v)} className={`rounded-md border px-3 py-1.5 text-[12.5px] ${soSuperadas ? "border-q1 bg-q1/15 text-ink" : "border-line text-ink-2"}`}>Só superadas</button>
         <button onClick={() => setMostrarApostilas((v) => !v)} title="Liga cada decisão às apostilas onde ela aparece"
           className={`rounded-md border px-3 py-1.5 text-[12.5px] ${mostrarApostilas ? "border-brass bg-brass/15 text-ink" : "border-line text-ink-2"}`}>Apostilas</button>
-        <button onClick={() => setAbertos(new Set(["nucleo"]))} className="rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass">Recolher tudo</button>
         <button onClick={() => setEditando({ ...VAZIA })} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink"><Plus size={13} /> Nova decisão</button>
         <button onClick={importar} title="Importar um pacote verlex-juris*.json" className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass"><FileUp size={13} /> Importar pacote</button>
         {!janela && !onFechar && (
@@ -259,21 +342,35 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
             <div><Scale size={28} className="mx-auto mb-3 text-[#d4af37]" />O catálogo ainda está vazio. Importe um pacote <b>verlex-juris.json</b> (ou deixe-o na pasta Downloads) ou cadastre uma decisão em <b>Nova decisão</b>.</div>
           </div>
         )}
-        <div className="pointer-events-none absolute left-3 top-3 max-h-[calc(100%-24px)] overflow-hidden rounded-xl border border-white/10 bg-[#070a12]/70 px-4 py-3 text-[11.5px] leading-relaxed text-[#e6e6e6] shadow-2xl backdrop-blur-md">
-          <div className="font-display text-[15px] tracking-wide text-[#f5d76e]">Mapa da jurisprudência</div>
-          <div className="mb-2 text-[#9aa4b2]">{total.toLocaleString("pt-BR")} decisões · {nSup} superadas/canceladas</div>
-          {legenda.map((m) => <div key={m} className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full" style={{ background: corDe(m) }} />{m}</div>)}
-          <div className="mt-1 flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full" style={{ background: COR_SUPERADA }} />Superada ou cancelada</div>
-          <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#ff5c5c]" />Superada por (seta)</div>
-          <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#f3c969]" />Relacionada (uma cita a outra)</div>
-          <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#c792ff]" />Mesmo ponto no STF e no STJ</div>
-          <div className="flex items-center gap-1.5"><span className="h-0.5 w-3 bg-[#78c8ff]" />Mesmo assunto em outra matéria</div>
-          <div className="mt-1 flex items-center gap-1.5"><span className="text-[#f5d76e]">◆</span>STF <span className="ml-2">●</span>STJ</div>
-          <div className="mt-1 text-[#9aa4b2]">Clique para abrir · arraste para girar · role para aproximar</div>
+        <div className="absolute left-3 top-3 max-h-[calc(100%-90px)] overflow-y-auto rounded-xl border border-white/10 bg-[#070a12]/75 px-4 py-3 text-[11.5px] leading-relaxed text-[#e6e6e6] shadow-2xl backdrop-blur-md">
+          <button onClick={() => setLegendaAberta((v) => { try { localStorage.setItem("mapa.legenda", v ? "fechada" : "aberta"); } catch { /* sem armazenamento */ } return !v; })}
+            className="flex w-full items-center gap-2 text-left" title={legendaAberta ? "Recolher a legenda" : "Mostrar a legenda"}>
+            <span className="font-display text-[15px] tracking-wide text-[#f0d98a]">Universo da jurisprudência</span>
+            {legendaAberta ? <ChevronUp size={14} className="ml-auto text-[#9aa4b2]" /> : <ChevronDown size={14} className="ml-auto text-[#9aa4b2]" />}
+          </button>
+          <div className="text-[#9aa4b2]">{total.toLocaleString("pt-BR")} decisões · {nSup} superadas/canceladas</div>
+          {legendaAberta && (
+            <div className="mt-2">
+              {legenda.map((m) => <button key={m} onClick={() => irAte(`m:${m}`)} className="flex items-center gap-1.5 hover:text-white"><span className="h-2.5 w-2.5 rounded-full" style={{ background: corDe(m) }} />{m}</button>)}
+              <div className="mt-1 flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full" style={{ background: COR_SUPERADA }} />Superada ou cancelada</div>
+              <div className="flex items-center gap-1.5"><span className="h-0.5 w-3" style={{ background: COR_LIGACAO.ponte }} />Ponte entre matérias e assuntos</div>
+              <div className="flex items-center gap-1.5"><span className="h-0.5 w-3" style={{ background: COR_LIGACAO.superada_por }} />Superada por (seta)</div>
+              <div className="flex items-center gap-1.5"><span className="h-0.5 w-3" style={{ background: COR_LIGACAO.relacionada }} />Relacionada (uma cita a outra)</div>
+              <div className="flex items-center gap-1.5"><span className="h-0.5 w-3" style={{ background: COR_LIGACAO.semelhante }} />Mesmo ponto no STF e no STJ</div>
+              <div className="flex items-center gap-1.5"><span className="h-0.5 w-3" style={{ background: COR_LIGACAO.assunto }} />Mesmo assunto em outra matéria</div>
+              <div className="mt-1 flex items-center gap-1.5"><span className="text-[#f0d98a]">◆</span>STF <span className="ml-2">⬡</span>STJ</div>
+              <div className="mt-1 text-[#9aa4b2]">Role o mouse ou use + e −: quanto mais perto, mais aparece · arraste para girar</div>
+            </div>
+          )}
+        </div>
+        <div className="absolute bottom-3 left-3 flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#070a12]/75 text-[#e6e6e6] backdrop-blur-md">
+          <button onClick={() => zoom(0.6)} title="Aproximar (+)" className="grid h-9 w-9 place-items-center hover:bg-white/10"><Plus size={16} /></button>
+          <button onClick={() => zoom(1.6)} title="Afastar (−)" className="grid h-9 w-9 place-items-center border-t border-white/10 hover:bg-white/10"><Minus size={16} /></button>
+          <button onClick={() => grafo.current?.zoomToFit(900, 60)} title="Visão geral" className="grid h-9 w-9 place-items-center border-t border-white/10 hover:bg-white/10"><Locate size={15} /></button>
         </div>
         {sel && (
           <Painel no={sel} porId={porId} vinculos={vinculos} decisoes={decisoes} onFechar={() => setSel(null)}
-            onIr={(id) => { const d = porId.get(id); if (!d) return; setAbertos((a) => new Set([...a, "nucleo", `m:${d.materia}`, `a:${d.materia}/${d.assunto}`])); setSel({ id: `d:${d.id}`, tipo: "decisao", rotulo: nomeCurto(d), cor: corDe(d.materia), tamanho: 2, decisao: d, filhos: 0 }); }}
+            onIr={(id) => { const d = porId.get(id); if (!d) return; setSel({ id: `d:${d.id}`, tipo: "decisao", rotulo: nomeCurto(d), cor: corDe(d.materia), tamanho: 1, decisao: d, filhos: 0 }); irAte(`d:${d.id}`); }}
             onEditar={(d) => setEditando(d)} onAbrirApostila={abrirApostila}
             onMudou={recarregar} />
         )}
@@ -317,55 +414,95 @@ function estrelas(): THREE.Points {
   return new THREE.Points(geo, new THREE.PointsMaterial({ color: 0x9fb4ff, size: 3, sizeAttenuation: true, transparent: true, opacity: 0.7 }));
 }
 
-const GEOMETRIA = {
-  esfera: new THREE.SphereGeometry(1, 32, 24),
-  stf: new THREE.OctahedronGeometry(1.25, 0),
-  halo: new THREE.SphereGeometry(1.6, 24, 16),
+/** Cores das ligações (suaves, para não cansar a vista). */
+const COR_LIGACAO: Record<ArestaG["tipo"], string> = {
+  hierarquia: "rgba(150,170,210,0.16)", ponte: "rgba(200,190,255,0.30)", superada_por: "#f08a8a", relacionada: "#e8c97a",
+  semelhante: "#b9a2f0", apostila: "#ece6d4", assunto: "rgba(130,190,240,0.45)",
 };
 
-/** O nó em 3D: núcleo dourado, matérias e assuntos como esferas luminosas; decisões do STF em losango e do STJ em esfera. */
+/** Cor um pouco menos saturada e mais escura que a da legenda: brilho confortável no fundo escuro. */
+const suave = (c: string, quanto = 0.22) => new THREE.Color(c).lerp(new THREE.Color("#9aa3b5"), quanto).multiplyScalar(0.92);
+
+const GEOMETRIA = {
+  planeta: new THREE.SphereGeometry(1, 48, 32),
+  assunto: new THREE.SphereGeometry(1, 24, 16),
+  stf: new THREE.OctahedronGeometry(1, 0),
+  stj: new THREE.IcosahedronGeometry(1, 0),
+  anel: new THREE.TorusGeometry(1.75, 0.035, 8, 96),
+};
+
+/** Brilho em volta (atmosfera): gradiente radial num sprite, aditivo e discreto. */
+let texturaHalo: THREE.Texture | null = null;
+function halo(cor: THREE.Color, tamanho: number, opacidade: number): THREE.Sprite {
+  if (!texturaHalo) {
+    const c = document.createElement("canvas"); c.width = c.height = 128;
+    const ctx = c.getContext("2d")!, gr = ctx.createRadialGradient(64, 64, 0, 64, 64, 64);
+    gr.addColorStop(0, "rgba(255,255,255,0.55)"); gr.addColorStop(0.35, "rgba(255,255,255,0.18)"); gr.addColorStop(1, "rgba(255,255,255,0)");
+    ctx.fillStyle = gr; ctx.fillRect(0, 0, 128, 128);
+    texturaHalo = new THREE.CanvasTexture(c);
+  }
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaHalo, color: cor, transparent: true, opacity: opacidade, depthWrite: false, blending: THREE.AdditiveBlending }));
+  sp.scale.setScalar(tamanho);
+  return sp;
+}
+
+/**
+ * O nó em 3D. Matéria: planeta com atmosfera e anel inclinado. Assunto: lua com brilho leve.
+ * Decisão: cristal — octaedro (STF) ou icosaedro (STJ); superada em arame cinza.
+ * O rótulo das decisões só é criado quando a câmera chega perto (economiza memória).
+ */
 function objeto(n: NoG): THREE.Object3D {
   const grupo = new THREE.Group();
-  const raio = Math.cbrt(n.tamanho) * 4;
-  const cor = new THREE.Color(n.cor);
-  const ehSup = n.decisao && superada(n.decisao.situacao);
-  const geo = n.tipo === "decisao" && n.tribunal === "STF" ? GEOMETRIA.stf : GEOMETRIA.esfera;
-  const corpo = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({
-    color: cor, emissive: cor, emissiveIntensity: n.tipo === "nucleo" ? 0.9 : n.tipo === "decisao" ? 0.45 : 0.4,
-    roughness: 0.35, metalness: 0.25, wireframe: !!ehSup, transparent: true, opacity: ehSup ? 0.7 : 0.95,
-  }));
-  corpo.scale.setScalar(raio);
-  grupo.add(corpo);
-  if (n.tipo !== "decisao") {
-    const halo = new THREE.Mesh(GEOMETRIA.halo, new THREE.MeshBasicMaterial({ color: cor, transparent: true, opacity: n.tipo === "nucleo" ? 0.18 : 0.1, depthWrite: false }));
-    halo.scale.setScalar(raio);
-    grupo.add(halo);
+  const cor = suave(n.cor);
+  const ehSup = !!n.decisao && superada(n.decisao.situacao);
+  const material = (emissivo: number) => new THREE.MeshStandardMaterial({
+    color: cor, emissive: cor, emissiveIntensity: emissivo, roughness: n.tipo === "decisao" ? 0.25 : 0.55, metalness: n.tipo === "decisao" ? 0.35 : 0.1,
+    flatShading: n.tipo === "decisao", wireframe: ehSup, transparent: ehSup, opacity: ehSup ? 0.75 : 1,
+  });
+  if (n.tipo === "materia") {
+    const r = 10;
+    const corpo = new THREE.Mesh(GEOMETRIA.planeta, material(0.32)); corpo.scale.setScalar(r); grupo.add(corpo);
+    const anel = new THREE.Mesh(GEOMETRIA.anel, new THREE.MeshBasicMaterial({ color: cor.clone().lerp(new THREE.Color("#ffffff"), 0.35), transparent: true, opacity: 0.35, depthWrite: false }));
+    anel.scale.setScalar(r); anel.rotation.set(Math.PI / 2.6, 0.3, 0); grupo.add(anel);
+    grupo.add(halo(cor, r * 5.5, 0.32));
+  } else if (n.tipo === "assunto") {
+    const r = 2.4 + Math.min(3, Math.log2(1 + n.filhos) * 0.45);
+    const corpo = new THREE.Mesh(GEOMETRIA.assunto, material(0.28)); corpo.scale.setScalar(r); grupo.add(corpo);
+    grupo.add(halo(cor, r * 4, 0.22));
+  } else if (n.tipo === "decisao") {
+    const r = n.tamanho > 1 ? 1.5 : 1.05;
+    const corpo = new THREE.Mesh(n.tribunal === "STF" ? GEOMETRIA.stf : GEOMETRIA.stj, material(0.22));
+    corpo.scale.setScalar(r); corpo.rotation.set(Math.random() * 3, Math.random() * 3, 0); grupo.add(corpo);
+  } else {
+    const corpo = new THREE.Mesh(GEOMETRIA.assunto, material(0.3)); corpo.scale.setScalar(2.5); grupo.add(corpo);
   }
-  const rotulo = texto(n);
-  rotulo.position.y = raio + (n.tipo === "decisao" ? 2.5 : 5);
-  grupo.add(rotulo);
+  if (n.tipo === "materia") { const t = texto(n); grupo.add(t); grupo.userData.rotulo = t; }
   return grupo;
 }
 
-/** Rótulo de texto que acompanha o nó, sempre de frente para a câmera. */
-function texto(n: NoG): THREE.Object3D {
-  // a decisão mostra o número em destaque (ajuda a fixar número ↔ lugar ↔ cor)
-  const tam = n.tipo === "nucleo" ? 48 : n.tipo === "materia" ? 34 : n.tipo === "decisao" ? 26 : 24;
+/** Rótulo de texto sempre de frente para a câmera e do mesmo tamanho na tela, perto ou longe. */
+function texto(n: NoG): THREE.Sprite {
+  const tam = 40;
   const tela = document.createElement("canvas");
   const ctx = tela.getContext("2d")!;
   const rotulo = n.rotulo.length > 46 ? `${n.rotulo.slice(0, 45)}…` : n.rotulo;
   ctx.font = `600 ${tam}px system-ui, sans-serif`;
-  tela.width = Math.ceil(ctx.measureText(rotulo).width) + 28; tela.height = tam + 22;
+  tela.width = Math.ceil(ctx.measureText(rotulo).width) + 36; tela.height = tam + 26;
   ctx.font = `600 ${tam}px system-ui, sans-serif`;
   // fundo escuro arredondado: o texto fica legível por cima do brilho
-  ctx.fillStyle = "rgba(4,7,14,0.72)";
+  ctx.fillStyle = "rgba(4,7,14,0.62)";
   ctx.beginPath(); ctx.roundRect(0, 0, tela.width, tela.height, tela.height / 2); ctx.fill();
-  ctx.fillStyle = n.tipo === "apostila" ? "#f5f0e1" : n.tipo === "nucleo" ? "#f5d76e" : n.tipo === "decisao" ? "#f2f4f8" : n.cor;
+  ctx.fillStyle = n.tipo === "materia" ? `#${suave(n.cor, 0.05).lerp(new THREE.Color("#ffffff"), 0.3).getHexString()}` : n.tipo === "apostila" ? "#f5f0e1" : "#e9edf3";
   ctx.textBaseline = "middle";
-  ctx.fillText(rotulo, 14, tela.height / 2 + 1);
-  const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(tela), depthWrite: false, transparent: true }));
-  const escala = n.tipo === "nucleo" ? 0.3 : n.tipo === "materia" ? 0.22 : n.tipo === "decisao" ? 0.11 : 0.15;
-  sprite.scale.set(tela.width * escala, tela.height * escala, 1);
+  ctx.fillText(rotulo, 18, tela.height / 2 + 2);
+  const textura = new THREE.CanvasTexture(tela);
+  textura.anisotropy = 4;
+  const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: textura, depthWrite: false, depthTest: false, transparent: true, sizeAttenuation: false }));
+  // sem atenuação: a escala é fração da altura da tela
+  const altura = n.tipo === "materia" ? 0.036 : n.tipo === "assunto" ? 0.024 : 0.021;
+  sprite.scale.set(altura * tela.width / tela.height, altura, 1);
+  sprite.center.set(0.5, -0.6);
+  sprite.renderOrder = 10;
   return sprite;
 }
 

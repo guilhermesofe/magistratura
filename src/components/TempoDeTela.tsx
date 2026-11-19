@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Pause, Play } from "lucide-react";
+import { Pause, Play, RotateCcw } from "lucide-react";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { dataLocal } from "../sm2";
 
@@ -94,6 +94,19 @@ export default function TempoDeTela() {
     salvarPreferencia(CHAVE_PAUSA, p ? "1" : null).catch(() => {});
   }
 
+  // Reiniciar: sempre pergunta antes; zera só o de hoje ou também o total
+  const [confirmar, setConfirmar] = useState(false);
+  async function zerar(tudo: boolean) {
+    pendente.current = 0;
+    setHoje(0);
+    if (tudo) setTotal(0); else setTotal((t) => Math.max(0, t - hoje));
+    try {
+      await salvarPreferencia(PREFIXO + dia.current, "0");
+      await salvarPreferencia(PREFIXO + "total", String(tudo ? 0 : Math.max(0, total - hoje)));
+    } catch { /* fora do aplicativo */ }
+    setConfirmar(false);
+  }
+
   const contando = foco && !pausado;
   const estado = pausado ? "Pausado" : foco ? "Contando" : "Fora da tela";
 
@@ -112,6 +125,19 @@ export default function TempoDeTela() {
           {estado} · {horas(total)} no total
         </div>
       </div>
+      {confirmar ? (
+        <div className="flex items-center gap-1.5 text-[11.5px]">
+          <span className="text-paper/80">Tem certeza?</span>
+          <button onClick={() => zerar(false)} className="rounded-lg bg-brass/25 px-2 py-1 text-brass hover:bg-brass hover:text-ink">Zerar hoje</button>
+          <button onClick={() => zerar(true)} className="rounded-lg bg-q1/25 px-2 py-1 text-[#ffb3b3] hover:bg-q1 hover:text-paper">Zerar tudo</button>
+          <button onClick={() => setConfirmar(false)} className="rounded-lg px-2 py-1 text-paper/60 hover:text-paper">Não</button>
+        </div>
+      ) : (
+        <button onClick={() => setConfirmar(true)} aria-label="Reiniciar o relógio" title="Reiniciar o relógio (pergunta antes)"
+          className="grid h-9 w-9 place-items-center rounded-xl text-paper/50 transition-colors hover:bg-paper/10 hover:text-paper">
+          <RotateCcw size={15} />
+        </button>
+      )}
       <button
         onClick={alternar}
         aria-label={pausado ? "Continuar a contagem" : "Pausar a contagem"}
