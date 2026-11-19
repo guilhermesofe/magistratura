@@ -9,7 +9,7 @@ import { createPortal } from "react-dom";
 
 export const abrirMapaJuris = () => invoke("abrir_mapa_juris").catch(() => {});
 import {
-  apostilasDaJuris, comentariosJuris, desvincularJuris, excluirComentarioJuris, salvarComentarioJuris, excluirJuris, importarJuris, lerArquivo, listarJuris, listarMaterias, pdfPorId, questoesDaJuris,
+  apostilasDaJuris, questoesLigadasJuris, type Questao, type TipoQuestaoJuris, comentariosJuris, desvincularJuris, excluirComentarioJuris, salvarComentarioJuris, excluirJuris, importarJuris, lerArquivo, listarJuris, listarMaterias, pdfPorId, 
   salvarJuris, todasApostilasDaJuris, vincularJuris, vinculosJuris,
   type ApostilaDaJuris, type Arquivo, type ComentarioJuris, type VinculoJuris,
 } from "../db";
@@ -17,6 +17,7 @@ import { ROTULO_SITUACAO, ROTULO_TIPO, nomeCurto, superada, type Decisao, type S
 import Visualizador from "./Visualizador";
 import { VIZINHAS } from "../agenda";
 import InfoInstrumento from "./InfoInstrumento";
+import { CartaoQuestao } from "./Questoes";
 
 /** Cor de cada matéria (as demais recebem uma cor da paleta extra, na ordem). */
 const COR_MATERIA: Record<string, string> = {
@@ -609,18 +610,15 @@ function Painel({ no, porId, vinculos, decisoes, onFechar, onIr, onEditar, onAbr
 }) {
   const d = no.decisao;
   const [apostilas, setApostilas] = useState<ApostilaDaJuris[]>([]);
-  const [questoes, setQuestoes] = useState<{ id: number; prova: string; numero: number }[]>([]);
+  const [questoes, setQuestoes] = useState<(Questao & { ligacao: TipoQuestaoJuris; alternativa_ligada: string | null })[]>([]);
+  const [questaoAberta, setQuestaoAberta] = useState<(Questao & { ligacao: TipoQuestaoJuris; alternativa_ligada: string | null }) | null>(null);
   const [ligando, setLigando] = useState<null | VinculoJuris["tipo"]>(null);
   const [alvo, setAlvo] = useState("");
   const [confirmar, setConfirmar] = useState(false);
   useEffect(() => {
     if (!d) return;
     apostilasDaJuris(d.id).then(setApostilas).catch(() => setApostilas([]));
-    const n = Number(d.numero).toLocaleString("pt-BR");
-    const termos = d.tipo === "sumula_vinculante" ? [`SV ${d.numero}`, `Súmula Vinculante ${d.numero}`]
-      : d.tipo === "sumula" ? [`Súm. ${d.numero}/${d.tribunal}`, `Súmula ${d.numero}/${d.tribunal}`, `Súmula ${d.numero} do ${d.tribunal}`]
-      : d.tipo === "tema_rg" || d.tipo === "repetitivo" ? [`Tema ${n} `, `Tema ${n} –`, `Tema ${n})`, `Tema ${n},`] : d.processo ? [d.processo] : [];
-    questoesDaJuris(termos).then(setQuestoes).catch(() => setQuestoes([]));
+    questoesLigadasJuris(d.id).then(setQuestoes).catch(() => setQuestoes([]));
   }, [d?.id]);
   if (!d) return (
     <div className="absolute right-3 top-3 w-[300px] rounded-md bg-black/60 p-3 text-[12.5px] text-[#e6e6e6]">
@@ -640,27 +638,29 @@ function Painel({ no, porId, vinculos, decisoes, onFechar, onIr, onEditar, onAbr
     );
   };
   return (
-    <div className="absolute bottom-3 right-3 top-3 flex w-[400px] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#0a0d15]/85 text-[12.5px] text-[#e6e6e6] shadow-[0_20px_80px_rgba(0,0,0,0.6)] backdrop-blur-md">
-      <div className="flex items-start gap-2 border-b border-white/10 p-3" style={{ borderLeft: `4px solid ${no.cor}` }}>
+    <div className="absolute inset-0 z-20 grid place-items-center bg-[#02030a]/55 p-6 backdrop-blur-[2px]" onClick={onFechar}>
+    <div onClick={(e) => e.stopPropagation()}
+      className="surgir flex max-h-full w-full max-w-[760px] flex-col overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-[#121624]/95 to-[#0a0d15]/95 text-[13px] text-[#e6e6e6] shadow-[0_30px_120px_rgba(0,0,0,0.7)] ring-1 ring-[#d4af37]/10">
+      <div className="flex items-start gap-3 border-b border-white/10 px-5 py-4" style={{ boxShadow: `inset 4px 0 0 ${no.cor}` }}>
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wide text-[#9aa4b2]">
             <span>{d.tribunal} · {ROTULO_TIPO[d.tipo]}{d.efeito ? ` · ${d.efeito}` : ""}</span>
             <InfoInstrumento decisao={d} escuro lado="direita" />
           </div>
-          <div className="text-[15px] font-semibold">{nomeCurto(d)}{d.processo && d.tipo !== "controle_concentrado" ? <span className="font-normal text-[#9aa4b2]"> · {d.processo}</span> : null}</div>
+          <div className="font-display text-[22px] leading-tight">{nomeCurto(d)}{d.processo && d.tipo !== "controle_concentrado" ? <span className="font-normal text-[#9aa4b2]"> · {d.processo}</span> : null}</div>
           <div className="text-[#9aa4b2]">{d.materia} · {d.assunto}</div>
         </div>
         <button onClick={() => onEditar(d)} title="Editar" className="text-[#9aa4b2] hover:text-white"><Pencil size={14} /></button>
         <button onClick={onFechar} aria-label="Fechar" className="text-[#9aa4b2] hover:text-white"><X size={15} /></button>
       </div>
-      <div className="min-h-0 flex-1 space-y-3 overflow-y-auto p-3">
+      <div className="min-h-0 flex-1 space-y-4 overflow-y-auto px-5 py-4">
         {superada(d.situacao) && (
           <div className="rounded border border-[#ff6b6b]/60 bg-[#ff6b6b]/10 px-2 py-1.5 text-[#ffb3b3]">
             <b>{ROTULO_SITUACAO[d.situacao].toUpperCase()}</b>{d.nota ? ` · ${d.nota}` : ""}
           </div>
         )}
         {!superada(d.situacao) && d.situacao !== "vigente" && <div className="text-[#f3c969]">{ROTULO_SITUACAO[d.situacao]}{d.nota ? ` · ${d.nota}` : ""}</div>}
-        <p className={`whitespace-pre-wrap leading-relaxed ${superada(d.situacao) ? "text-[#b8b8b8] line-through decoration-[#ff6b6b]/60" : ""}`}>{d.enunciado}</p>
+        <p className={`whitespace-pre-wrap text-[14.5px] leading-[1.7] ${superada(d.situacao) ? "text-[#b8b8b8] line-through decoration-[#ff6b6b]/60" : ""}`}>{d.enunciado}</p>
         {d.situacao === "vigente" && d.nota && <p className="text-[#9aa4b2]">{d.nota}</p>}
         {d.mnemonico && <div className="rounded border border-[#d4af37]/40 bg-[#d4af37]/10 px-2 py-1 text-[#f3e3a8]">Mnemônico: {d.mnemonico}</div>}
         {d.julgado_em && <div className="text-[#9aa4b2]">Julgado em {d.julgado_em.split("-").reverse().join("/")}</div>}
@@ -703,8 +703,20 @@ function Painel({ no, porId, vinculos, decisoes, onFechar, onIr, onEditar, onAbr
           )) : <span className="text-[#9aa4b2]">Aparece aqui depois que a apostila da matéria for aberta e a decisão for achada nela.</span>}
         </div>
         <div>
-          <div className="mb-1 text-[11px] uppercase tracking-wide text-[#9aa4b2]">Questões que citam</div>
-          {questoes.length ? <div className="text-[#cfd6df]">{questoes.map((q) => `${q.prova} · q. ${q.numero}`).join(" | ")}</div> : <span className="text-[#9aa4b2]">Nenhuma questão comentada cita esta decisão ainda.</span>}
+          <div className="mb-1.5 text-[11px] uppercase tracking-wide text-[#9aa4b2]">Nas questões de prova ({questoes.length})</div>
+          {questoes.length ? (
+            <ul className="space-y-1">{questoes.map((q) => (
+              <li key={q.id}>
+                <button onClick={() => setQuestaoAberta(q)} className="flex w-full items-start gap-2 rounded-lg border border-white/10 px-2.5 py-1.5 text-left hover:border-[#d4af37]/60 hover:bg-white/5">
+                  <span className={`mt-0.5 shrink-0 rounded px-1.5 text-[10.5px] font-semibold uppercase ${q.ligacao === "distorcida" ? "bg-[#ff6b6b]/20 text-[#ffb3b3]" : q.ligacao === "cita" ? "bg-[#d4af37]/20 text-[#f3d77a]" : "bg-[#4ade80]/15 text-[#a8e6b8]"}`}>
+                    {q.ligacao === "distorcida" ? `pegadinha · ${q.alternativa_ligada}` : q.ligacao === "cita" ? "cita" : `cobrada · ${q.alternativa_ligada}`}
+                  </span>
+                  <span className="min-w-0 flex-1"><b className="font-medium">{q.prova} · q. {q.numero}</b><span className="block truncate text-[12px] text-[#9aa4b2]">{q.enunciado}</span></span>
+                </button>
+              </li>
+            ))}</ul>
+          ) : <span className="text-[#9aa4b2]">Nenhuma questão do banco cobra esta decisão ainda.</span>}
+          {questoes.some((q) => q.ligacao === "distorcida") && <p className="mt-1.5 text-[11.5px] text-[#9aa4b2]">“Pegadinha”: a banca trouxe esta tese distorcida numa alternativa errada.</p>}
         </div>
         <div className="pt-2">
           {confirmar
@@ -712,6 +724,18 @@ function Painel({ no, porId, vinculos, decisoes, onFechar, onIr, onEditar, onAbr
             : <button onClick={() => setConfirmar(true)} className="inline-flex items-center gap-1 text-[#9aa4b2] hover:text-[#ff6b6b]"><Trash2 size={12} /> Excluir</button>}
         </div>
       </div>
+    </div>
+    {questaoAberta && (
+      <div className="absolute inset-0 z-30 grid place-items-center bg-[#02030a]/60 p-6" onClick={(e) => { e.stopPropagation(); setQuestaoAberta(null); }}>
+        <div onClick={(e) => e.stopPropagation()} className="surgir flex max-h-full w-full max-w-[820px] flex-col overflow-hidden rounded-2xl border border-line bg-paper text-ink shadow-[0_30px_120px_rgba(0,0,0,0.7)]">
+          <div className="flex items-center gap-2 border-b border-line px-5 py-3">
+            <span className="text-[12px] uppercase tracking-wide text-ink-3">{questaoAberta.ligacao === "distorcida" ? `A alternativa ${questaoAberta.alternativa_ligada} distorce ${nomeCurto(d)}` : questaoAberta.ligacao === "cita" ? `Cita ${nomeCurto(d)}` : `Cobra ${nomeCurto(d)} (alternativa ${questaoAberta.alternativa_ligada})`}</span>
+            <button onClick={() => setQuestaoAberta(null)} aria-label="Fechar a questão" className="ml-auto grid h-7 w-7 place-items-center rounded text-ink-3 hover:bg-sunken hover:text-ink"><X size={15} /></button>
+          </div>
+          <div className="min-h-0 flex-1 overflow-y-auto p-5"><CartaoQuestao q={questaoAberta} /></div>
+        </div>
+      </div>
+    )}
     </div>
   );
 }

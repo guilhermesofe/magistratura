@@ -1158,7 +1158,7 @@ export async function cumprimento(de: string, ate: string): Promise<number | nul
 
 interface PacoteJuris {
   tipo: "verlex-juris";
-  decisoes: (Omit<Decisao, "id"> & { superada_por?: string[]; relacionadas?: string[]; semelhantes?: string[] })[];
+  decisoes: (Omit<Decisao, "id"> & { superada_por?: string[]; relacionadas?: string[]; semelhantes?: string[]; questoes?: { questao: string; tipo: TipoQuestaoJuris; alternativa: string | null }[] })[];
 }
 
 /** Importa (ou atualiza) o catálogo de súmulas, temas e teses; os vínculos entram depois de todas as decisões. */
@@ -1182,6 +1182,14 @@ export async function importarJuris(caminho: string): Promise<{ total: number; s
         await d.execute(
           `INSERT OR IGNORE INTO juris_vinculos (de, para, tipo)
            SELECT a.id, b.id, $3 FROM juris a, juris b WHERE a.chave = $1 AND b.chave = $2`, [j.chave, outra, tipo]);
+  }
+  // onde cada decisão aparece nas questões (o pacote traz a ligação pronta)
+  for (const j of p.decisoes) {
+    if (!j.questoes) continue;
+    const [{ id }] = await d.select<{ id: number }[]>("SELECT id FROM juris WHERE chave = $1", [j.chave]);
+    await d.execute("DELETE FROM juris_questoes WHERE juris_id = $1", [id]);
+    for (const q of j.questoes)
+      await d.execute("INSERT OR IGNORE INTO juris_questoes (juris_id, questao_chave, tipo, alternativa) VALUES ($1, $2, $3, $4)", [id, q.questao, q.tipo, q.alternativa ?? null]);
   }
   return { total: p.decisoes.length, superadas: p.decisoes.filter((j) => j.situacao === "superada" || j.situacao === "cancelada").length };
 }
@@ -1334,6 +1342,22 @@ export async function salvarRespostaSentenca(r: Omit<RespostaSentenca, "id" | "f
 
 export async function respostasSentenca(id: string): Promise<RespostaSentenca[]> {
   return (await db()).select("SELECT * FROM sentenca_respostas WHERE sentenca_id = $1 ORDER BY id DESC", [id]);
+}
+
+export type TipoQuestaoJuris = "cita" | "mesmo_ponto" | "distorcida";
+
+/** Questões em que a decisão aparece, com o modo (citada, cobrada certa ou distorcida) e a alternativa. */
+export async function questoesLigadasJuris(jurisId: number): Promise<(Questao & { ligacao: TipoQuestaoJuris; alternativa_ligada: string | null })[]> {
+  const l = await (await db()).select<(QuestaoBruta & { ligacao: TipoQuestaoJuris; alternativa_ligada: string | null })[]>(
+    `SELECT * FROM (${SELECT_QUESTAO.replace("FROM questoes q", ", jq.tipo AS ligacao, jq.alternativa AS alternativa_ligada FROM questoes q JOIN juris_questoes jq ON jq.questao_chave = q.chave")} WHERE jq.juris_id = $1)
+     ORDER BY CASE ligacao WHEN 'cita' THEN 0 WHEN 'distorcida' THEN 1 ELSE 2 END, ano DESC`, [jurisId]);
+  return l.map((q) => ({ ...q, alternativas: JSON.parse(q.alternativas) }));
+}
+
+/** Quantas questões cada decisão tem (para o mapa mostrar quem cai em prova). */
+export async function contagemQuestoesJuris(): Promise<Map<number, number>> {
+  const l = await (await db()).select<{ juris_id: number; n: number }[]>("SELECT juris_id, COUNT(*) AS n FROM juris_questoes GROUP BY juris_id");
+  return new Map(l.map((x) => [x.juris_id, x.n]));
 }
 
 export async function todasApostilasDaJuris(): Promise<{ juris_id: number; arquivo_id: number; pagina: number }[]> {
