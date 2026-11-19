@@ -33,6 +33,8 @@ export interface ConfigAgenda {
    *  e a aula pode continuar no dia seguinte. Sem isto, uma aula inteira por período. */
   blocosPorAula?: number;
   minutosBloco?: number;
+  /** Dia fixo de até 5h: 1 aula, 1 revisão e os treinos (questões, oral, dissertação ou sentença). */
+  diaFixo?: boolean | Partial<DiaFixo>;
 }
 
 export const AGENDA_PADRAO: ConfigAgenda = {
@@ -47,6 +49,7 @@ export const AGENDA_PADRAO: ConfigAgenda = {
   minutosTreino: 45,
   enamAte: "2026-11-29",
   minutosEnam: 60,
+  diaFixo: true,
 };
 
 /** ENAM (FGV): 80 questões em 8 matérias. Processo Penal, Tributário etc. não caem. */
@@ -133,6 +136,7 @@ export function ordenarRevisaoGeral<T extends ItemAgenda>(itens: T[]): T[] {
  * revisões do SM-2 e, no tempo que sobrar, a revisão geral das aulas vistas antes do app.
  */
 export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[], revisoes: ItemAgenda[], revisaoGeral: ItemAgenda[] = []) {
+  if (cfg.diaFixo) return montarDiaFixo(cfg, dia, ineditas, revisoes, revisaoGeral);
   const ids = new Set(revisoes.map((r) => r.id));
   const geral = cfg.revisarAntes ? revisaoGeral.filter((r) => !ids.has(r.id)) : [];
   const blocos: Bloco[] = [];
@@ -203,6 +207,97 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
   return { blocos, sobraRevisoes: fila.length - faltaGeral, aulasHoje, fase: (geral.length ? "revisao" : "aulas") as "revisao" | "aulas", faltaGeral };
 }
 
+/**
+ * Dia fixo: de manhã 1 aula nova e 1 revisão; à noite os treinos — questões, arguição oral e,
+ * alternando, dissertação ou prática de sentença. Dias úteis: até 5h30, pausas incluídas.
+ * Fim de semana (com período à tarde): mais tempo para treinar — bateria maior e peça completa à tarde,
+ * oral à noite. Nada se acumula: o que não couber segue o próprio ciclo.
+ */
+export interface DiaFixo {
+  aula: number; revisao: number; questoes: number; oral: number; escrita: number; pausa: number;
+  /** Fim de semana: questões (bateria/simulado) e escrita completa à tarde. */
+  questoesFds: number; escritaFds: number;
+}
+export const DIA_FIXO_PADRAO: DiaFixo = { aula: 150, revisao: 50, questoes: 45, oral: 25, escrita: 40, pausa: 5, questoesFds: 80, escritaFds: 90 };
+export const MAXIMO_DIA_UTIL = 330;
+
+/** Minutos do dia, pausas incluídas (manhã + treinos). */
+export function minutosDiaFixo(f: DiaFixo, fimDeSemana = false) {
+  const manha = f.aula + 2 * f.pausa + f.revisao;
+  return fimDeSemana ? manha + f.questoesFds + 2 * f.pausa + f.escritaFds + f.oral : manha + f.questoes + f.pausa + f.oral + f.pausa + f.escrita;
+}
+
+/** Escrita do dia: dissertação (seg, qua, sex, dom) ou prática de sentença (ter, qui, sáb). */
+export const escritaDoDia = (dia: Date) => ([2, 4, 6].includes(dia.getDay()) ? "sentenca" : "dissertacao") as "sentenca" | "dissertacao";
+
+export function montarDiaFixo(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[], revisoes: ItemAgenda[], revisaoGeral: ItemAgenda[] = []) {
+  const f: DiaFixo = { ...DIA_FIXO_PADRAO, ...(cfg.diaFixo === true ? {} : cfg.diaFixo || {}) };
+  const ps = periodosDoDia(cfg, dia);
+  const blocos: Bloco[] = [];
+  if (!ps.length) return { blocos, sobraRevisoes: revisoes.length, aulasHoje: [] as ItemAgenda[], fase: "aulas" as const, faltaGeral: 0 };
+  const fds = (dia.getDay() === 0 || dia.getDay() === 6) && ps.length >= 3;
+  const manha = min(ps[0].inicio);
+  const fimManha = manha + f.aula + 2 * f.pausa + f.revisao;
+  const noite = ps.length > 1 ? Math.max(fimManha, min(ps[ps.length - 1].inicio)) : fimManha;
+  const tarde = fds ? Math.max(fimManha, min(ps[1].inicio)) : noite;
+  let t = manha;
+  const aulasHoje: ItemAgenda[] = [];
+  const a = ineditas[0];
+  if (a) {
+    aulasHoje.push(a);
+    if (cfg.blocosPorAula) {
+      // Em blocos de vídeo: o que faltar da aula continua amanhã, no mesmo horário (continua sendo 1 aula por dia)
+      const passo = (cfg.minutosBloco ?? 30) + f.pausa;
+      let k = a.blocosVistos ?? 0;
+      while (k < cfg.blocosPorAula && t + passo - f.pausa <= manha + f.aula) {
+        k++;
+        blocos.push({ inicio: hora(t), fim: hora(t + passo - f.pausa), tipo: "aula", titulo: a.titulo, bloco: k,
+          detalhe: `Bloco ${k} de ${cfg.blocosPorAula} · ${a.materia}${a.curso ? ` · ${a.curso}` : ""}${k === cfg.blocosPorAula ? " · último bloco: fechar com resumo de 5 linhas" : ""}`, itemId: a.id });
+        t += passo;
+      }
+      if (manha + f.aula - t >= 10) blocos.push({ inicio: hora(t), fim: hora(manha + f.aula), tipo: "questoes", titulo: "Fixação: resumo de 5 linhas e técnica de memorização" });
+    } else {
+      blocos.push({ inicio: hora(t), fim: hora(t + f.aula), tipo: "aula", titulo: a.titulo, detalhe: `${a.materia}${a.curso ? ` · ${a.curso}` : ""} · blocos de 30 min com 5 min de pausa; fechar com resumo de 5 linhas`, itemId: a.id });
+    }
+  }
+  t = manha + f.aula;
+  blocos.push({ inicio: hora(t), fim: hora(t + 2 * f.pausa), tipo: "pausa", titulo: "Intervalo: levantar, água, sem celular" });
+  t += 2 * f.pausa;
+  // 1 revisão: a mais importante das que vencem hoje; sem nenhuma, uma da revisão geral
+  const ids = new Set(revisoes.map((r) => r.id));
+  const rev = revisoes[0] ?? (cfg.revisarAntes ? revisaoGeral.find((r) => !ids.has(r.id)) : undefined);
+  if (rev) blocos.push({ inicio: hora(t), fim: hora(t + f.revisao), tipo: "revisao", titulo: rev.titulo,
+    detalhe: `${rev.materia}${rev.curso ? ` · ${rev.curso}` : ""} · ${revisoes[0] ? "revisão do dia" : "revisão geral"}: 30 min relendo a apostila + 20 min no método do dia`, itemId: rev.id });
+  else blocos.push({ inicio: hora(t), fim: hora(t + f.revisao), tipo: "livre", titulo: "Sem revisão vencida hoje: flashcards ou Decorar números da jurisprudência" });
+
+  const enam = emFocoEnam(cfg, dia);
+  const escrita = escritaDoDia(dia);
+  const questoes = (inicio: number, minutos: number) => blocos.push({ inicio: hora(inicio), fim: hora(inicio + minutos), tipo: "questoes",
+    titulo: enam ? `${fds ? "Simulado" : "Bateria"} ENAM: ${Math.round(minutos / 3.75)} questões FGV intercaladas` : `Questões de juiz${fds ? " (bateria da semana)" : " da aula de hoje e das revisões"}`,
+    detalhe: enam ? "Aba Questões comentadas › Bateria ENAM · 3min45 por questão" : aulasHoje.map((x) => `${x.titulo.split(" · ")[0]} ${x.materia.replace("Direito ", "")}`).join(", ") || "Aba Questões comentadas" });
+  const peca = (inicio: number, minutos: number, completa: boolean) => blocos.push({ inicio: hora(inicio), fim: hora(inicio + minutos), tipo: "questoes",
+    titulo: escrita === "sentenca" ? `Prática de sentença${completa ? " completa" : ""}: relatório, fundamentação e dispositivo` : `Dissertação${completa ? ": 2 questões discursivas" : ": 1 questão discursiva"} com espelho`,
+    detalhe: escrita === "sentenca" ? "Aba Treino escrito e oral › Escrita · estrutura do art. 489 do CPC (ou art. 381 do CPP)" : "Aba Treino escrito e oral › Escrita · critérios do edital" });
+  const oral = (inicio: number) => blocos.push({ inicio: hora(inicio), fim: hora(inicio + f.oral), tipo: "questoes", titulo: "Arguição oral: 1 ponto sorteado (3 perguntas)", detalhe: "Aba Treino escrito e oral › Oral · responder em voz alta, gravando" });
+  const pausa = (inicio: number, minutos: number) => blocos.push({ inicio: hora(inicio), fim: hora(inicio + minutos), tipo: "pausa", titulo: "Pausa" });
+
+  if (fds) {
+    t = tarde;
+    questoes(t, f.questoesFds); t += f.questoesFds;
+    pausa(t, 2 * f.pausa); t += 2 * f.pausa;
+    peca(t, f.escritaFds, true);
+    oral(Math.max(noite, t + f.escritaFds));
+  } else {
+    t = noite;
+    questoes(t, f.questoes); t += f.questoes;
+    pausa(t, f.pausa); t += f.pausa;
+    oral(t); t += f.oral;
+    pausa(t, f.pausa); t += f.pausa;
+    peca(t, f.escrita, false);
+  }
+  return { blocos, sobraRevisoes: Math.max(0, revisoes.length - (revisoes[0] ? 1 : 0)), aulasHoje, fase: "aulas" as const, faltaGeral: 0 };
+}
+
 /** Bloco fixo da noite: no foco ENAM, bateria de questões; fora dele, treino escrito e oral. */
 function minutosFixos(cfg: ConfigAgenda, dia: Date) {
   return emFocoEnam(cfg, dia) ? cfg.minutosEnam + (dia.getDay() === 0 ? cfg.minutosTreino : 0) : cfg.minutosTreino;
@@ -230,9 +325,12 @@ export function diasRevisaoGeral(cfg: ConfigAgenda, total: number, hoje = new Da
 
 /** Quantas aulas novas cabem por semana e em que data terminam as pendentes. */
 export function previsao(cfg: ConfigAgenda, totalIneditas: number, hoje = new Date()) {
-  const cabe = (ps: Periodo[], dia: Date) => ps.filter((p) => p.aulaNova && !(emFocoEnam(cfg, dia) && dia.getDay() === 6 && min(p.inicio) >= 720) && min(p.fim) - min(p.inicio) >= cfg.minutosAula).length;
+  // Dia fixo: 1 aula por dia (em blocos, a aula pode levar mais de um dia)
+  const porDiaFixo = cfg.blocosPorAula ? Math.min(1, (DIA_FIXO_PADRAO.aula / ((cfg.minutosBloco ?? 30) + 5)) / cfg.blocosPorAula) : 1;
+  const cabe = (ps: Periodo[], dia: Date) => cfg.diaFixo ? (ps.length ? porDiaFixo : 0)
+    : ps.filter((p) => p.aulaNova && !(emFocoEnam(cfg, dia) && dia.getDay() === 6 && min(p.inicio) >= 720) && min(p.fim) - min(p.inicio) >= cfg.minutosAula).length;
   const segunda = new Date(2030, 0, 7), sabado = new Date(2030, 0, 5); // fora do foco ENAM: ritmo normal
-  const porSemana = cabe(cfg.util, segunda) * 5 + cabe(cfg.fimDeSemana, sabado) * 2;
+  const porSemana = Math.round((cabe(cfg.util, segunda) * 5 + cabe(cfg.fimDeSemana, sabado) * 2) * 10) / 10;
   if (!porSemana || !totalIneditas) return { porSemana, termino: null as Date | null };
   const d = new Date(hoje);
   let falta = totalIneditas, guarda = 0;

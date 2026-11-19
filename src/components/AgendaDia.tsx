@@ -327,6 +327,9 @@ function EditorHorarios({ cfg, onSalvar }: { cfg: ConfigAgenda; onSalvar: (c: Co
         <label>Foco ENAM até <input type="date" className={campo} value={c.enamAte ?? ""} onChange={(e) => setC({ ...c, enamAte: e.target.value || null })} /></label>
         <label>Bateria ENAM (min) <input type="number" className={`${campo} w-14`} value={c.minutosEnam} onChange={(e) => setC({ ...c, minutosEnam: Number(e.target.value) || 60 })} /></label>
         <label>Treino escrito e oral (min) <input type="number" className={`${campo} w-14`} value={c.minutosTreino} onChange={(e) => setC({ ...c, minutosTreino: Number(e.target.value) || 0 })} /></label>
+        <label className="flex items-center gap-1.5" title="1 aula, 1 revisão e os treinos (questões, oral, dissertação ou sentença): até 5h30 nos dias úteis e mais no fim de semana">
+          <input type="checkbox" checked={!!c.diaFixo} onChange={(e) => setC({ ...c, diaFixo: e.target.checked })} /> Dia fixo (1 aula + 1 revisão + treinos, até 5h30)
+        </label>
         <label>Questões do dia (min) <input type="number" className={`${campo} w-14`} value={c.minutosQuestoes} onChange={(e) => setC({ ...c, minutosQuestoes: Number(e.target.value) || 30 })} /></label>
         <button onClick={() => onSalvar(c)} className="ml-auto rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink">Salvar</button>
       </div>
