@@ -91,14 +91,14 @@ describe("dia fixo: 5h30 nos dias úteis, mais no fim de semana", () => {
   const it_ = (id: number, status: "inedita" | "revisao"): ItemAgenda => ({ id, titulo: `Aula ${id}`, materia: "Direito Civil", curso: "Intensivo I", aula: id, status });
   const m = (h: string) => Number(h.slice(0, 2)) * 60 + Number(h.slice(3));
   const total = (bs: { inicio: string; fim: string }[]) => bs.reduce((s, b) => s + m(b.fim) - m(b.inicio), 0);
-  it("dia útil: 1 aula, 1 revisão, questões, oral e sentença, até 5h30", async () => {
+  it("dia útil: 1 aula, 1 revisão, questões, oral e dissertação, até 5h30", async () => {
     const { DIA_FIXO_PADRAO, MAXIMO_DIA_UTIL, minutosDiaFixo } = await import("./agenda");
     expect(minutosDiaFixo(DIA_FIXO_PADRAO)).toBeLessThanOrEqual(MAXIMO_DIA_UTIL);
     const terca = new Date(2027, 0, 5);
     const { blocos } = montarAgenda({ ...AGENDA_PADRAO, enamAte: null }, terca, [it_(1, "inedita"), it_(2, "inedita")], [it_(3, "revisao"), it_(4, "revisao")]);
     expect(blocos.filter((b) => b.tipo === "aula").map((b) => b.itemId)).toEqual([1]);
     expect(blocos.filter((b) => b.tipo === "revisao").map((b) => b.itemId)).toEqual([3]);
-    expect(blocos.some((b) => /sentença/.test(b.titulo))).toBe(true);
+    expect(blocos.some((b) => /Dissertação/.test(b.titulo))).toBe(true);
     expect(blocos.some((b) => /oral/i.test(b.titulo))).toBe(true);
     expect(total(blocos)).toBeLessThanOrEqual(330);
   });
@@ -107,6 +107,8 @@ describe("dia fixo: 5h30 nos dias úteis, mais no fim de semana", () => {
     const { blocos } = montarAgenda({ ...AGENDA_PADRAO, enamAte: null }, sabado, [it_(1, "inedita")], [it_(3, "revisao"), it_(4, "revisao")]);
     expect(blocos.filter((b) => b.tipo === "revisao")).toHaveLength(1);
     expect(total(blocos)).toBeGreaterThan(330);
-    expect(blocos.some((b) => /completa/.test(b.titulo))).toBe(true);
+    expect(blocos.some((b) => /Sentença cível completa/.test(b.titulo))).toBe(true);
+    const domingo = montarAgenda({ ...AGENDA_PADRAO, enamAte: null }, new Date(2027, 0, 10), [it_(1, "inedita")], []).blocos;
+    expect(domingo.some((b) => /Sentença penal completa/.test(b.titulo))).toBe(true);
   });
 });

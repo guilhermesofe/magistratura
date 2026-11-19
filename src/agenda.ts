@@ -227,8 +227,8 @@ export function minutosDiaFixo(f: DiaFixo, fimDeSemana = false) {
   return fimDeSemana ? manha + f.questoesFds + 2 * f.pausa + f.escritaFds + f.oral : manha + f.questoes + f.pausa + f.oral + f.pausa + f.escrita;
 }
 
-/** Escrita do dia: dissertação (seg, qua, sex, dom) ou prática de sentença (ter, qui, sáb). */
-export const escritaDoDia = (dia: Date) => ([2, 4, 6].includes(dia.getDay()) ? "sentenca" : "dissertacao") as "sentenca" | "dissertacao";
+/** Escrita do dia: dissertação de segunda a sexta; 1 sentença cível (sábado) e 1 penal (domingo) por semana. */
+export const escritaDoDia = (dia: Date) => (dia.getDay() === 6 ? "civel" : dia.getDay() === 0 ? "penal" : "dissertacao") as "civel" | "penal" | "dissertacao";
 
 export function montarDiaFixo(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[], revisoes: ItemAgenda[], revisaoGeral: ItemAgenda[] = []) {
   const f: DiaFixo = { ...DIA_FIXO_PADRAO, ...(cfg.diaFixo === true ? {} : cfg.diaFixo || {}) };
@@ -276,8 +276,12 @@ export function montarDiaFixo(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda
     titulo: enam ? `${fds ? "Simulado" : "Bateria"} ENAM: ${Math.round(minutos / 3.75)} questões FGV intercaladas` : `Questões de juiz${fds ? " (bateria da semana)" : " da aula de hoje e das revisões"}`,
     detalhe: enam ? "Aba Questões comentadas › Bateria ENAM · 3min45 por questão" : aulasHoje.map((x) => `${x.titulo.split(" · ")[0]} ${x.materia.replace("Direito ", "")}`).join(", ") || "Aba Questões comentadas" });
   const peca = (inicio: number, minutos: number, completa: boolean) => blocos.push({ inicio: hora(inicio), fim: hora(inicio + minutos), tipo: "questoes",
-    titulo: escrita === "sentenca" ? `Prática de sentença${completa ? " completa" : ""}: relatório, fundamentação e dispositivo` : `Dissertação${completa ? ": 2 questões discursivas" : ": 1 questão discursiva"} com espelho`,
-    detalhe: escrita === "sentenca" ? "Aba Treino escrito e oral › Escrita · estrutura do art. 489 do CPC (ou art. 381 do CPP)" : "Aba Treino escrito e oral › Escrita · critérios do edital" });
+    titulo: escrita === "civel" ? `Sentença cível${completa ? " completa" : ""}: relatório, fundamentação e dispositivo`
+      : escrita === "penal" ? `Sentença penal${completa ? " completa" : ""}: relatório, fundamentação, dosimetria e dispositivo`
+      : `Dissertação${completa ? ": 2 questões discursivas" : ": 1 questão discursiva"} com espelho`,
+    detalhe: escrita === "civel" ? "Aba Treino escrito e oral › Escrita · CPC, art. 489 (elementos e fundamentação), honorários e custas"
+      : escrita === "penal" ? "Aba Treino escrito e oral › Escrita · CPP, art. 381; dosimetria trifásica (CP, arts. 59 e 68), regime, substituição e efeitos"
+      : "Aba Treino escrito e oral › Escrita · critérios do edital" });
   const oral = (inicio: number) => blocos.push({ inicio: hora(inicio), fim: hora(inicio + f.oral), tipo: "questoes", titulo: "Arguição oral: 1 ponto sorteado (3 perguntas)", detalhe: "Aba Treino escrito e oral › Oral · responder em voz alta, gravando" });
   const pausa = (inicio: number, minutos: number) => blocos.push({ inicio: hora(inicio), fim: hora(inicio + minutos), tipo: "pausa", titulo: "Pausa" });
 
