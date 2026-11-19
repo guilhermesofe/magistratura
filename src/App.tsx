@@ -19,6 +19,7 @@ import Curiosidades from "./components/Curiosidades";
 import Questoes from "./components/Questoes";
 import Edital from "./components/Edital";
 import Treino from "./components/Treino";
+import PraticaSentenca from "./components/PraticaSentenca";
 import DesafioDoDia from "./components/DesafioDoDia";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
@@ -226,7 +227,7 @@ export default function App() {
             {aba === "desafio" && <DesafioDoDia onErro={setErro} />}
             {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} onIniciar={setItem} />}
             {aba === "cadastro" && <Cadastro materias={materias} onSalvo={salvo} onErro={setErro} />}
-            {aba === "treino" && <Treino onErro={setErro} />}
+            {aba === "treino" && <TreinoComSentenca onErro={setErro} />}
             {aba === "edital" && <Edital onErro={setErro} />}
             {aba === "questoes" && <Questoes onErro={setErro} pedido={pedidoQuestoes} />}
             {aba === "jurisprudencia" && <Jurisprudencia />}
@@ -248,6 +249,21 @@ export default function App() {
           <CircleCheck size={16} className="text-brass" /> {aviso}
         </div>
       )}
+    </div>
+  );
+}
+
+/** Aba de treino: escrita e oral do dia, e a prática de sentença com provas anteriores. */
+function TreinoComSentenca({ onErro }: { onErro: (e: string) => void }) {
+  const fds = [0, 6].includes(new Date().getDay());
+  const [parte, setParte] = useState<"dia" | "sentenca">(fds ? "sentenca" : "dia");
+  const botao = (id: typeof parte, rotulo: string) => (
+    <button onClick={() => setParte(id)} className={`rounded-md px-3 py-1.5 text-[13px] ${parte === id ? "bg-ink text-paper" : "text-ink-2 hover:bg-sunken"}`}>{rotulo}</button>
+  );
+  return (
+    <div className="space-y-3">
+      <div className="flex items-center gap-1">{botao("dia", "Escrita e oral do dia")}{botao("sentenca", "Prática de sentença")}</div>
+      {parte === "dia" ? <Treino onErro={onErro} /> : <PraticaSentenca onErro={onErro} />}
     </div>
   );
 }

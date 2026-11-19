@@ -720,6 +720,8 @@ export async function importarPacotesDoDownloads(): Promise<string | null> {
     } else if (nome.startsWith("verlex-treino") && nome.endsWith(".json")) {
       const r = await importarTreino(c);
       partes.push(`${r.total} perguntas de treino escrito e oral`);
+    } else if (nome.startsWith("verlex-sentencas") && nome.endsWith(".json")) {
+      partes.push(`${await importarSentencas(c)} casos de sentença de provas anteriores`);
     } else if (nome.startsWith("verlex-juris") && nome.endsWith(".json")) {
       const r = await importarJuris(c);
       partes.push(`${r.total} decisões do STF e do STJ (${r.superadas} superadas ou canceladas)`);
@@ -1297,6 +1299,41 @@ export async function salvarComentarioJuris(c: { id?: number; juris_id: number; 
 
 export async function excluirComentarioJuris(id: number) {
   await (await db()).execute("DELETE FROM juris_comentarios WHERE id = $1", [id]);
+}
+
+// ---------- Prática de sentença (casos de provas anteriores) ----------
+
+export interface CasoSentenca { id: string; tribunal: string; ano: number | null; banca: string; tipo: "civel" | "penal"; enunciado: string; espelho: string | null; url: string | null; feitas: number }
+
+export async function importarSentencas(caminho: string): Promise<number> {
+  const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; casos: Omit<CasoSentenca, "feitas">[] };
+  if (p.tipo !== "verlex-sentencas") throw new Error("Este arquivo não é um pacote de sentenças do VerLex.");
+  const d = await db();
+  for (const c of p.casos)
+    await d.execute(
+      `INSERT INTO sentencas (id, tribunal, ano, banca, tipo, enunciado, espelho, url) VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
+       ON CONFLICT (id) DO UPDATE SET tribunal = excluded.tribunal, ano = excluded.ano, banca = excluded.banca, tipo = excluded.tipo,
+         enunciado = excluded.enunciado, espelho = excluded.espelho, url = excluded.url`,
+      [c.id, c.tribunal, c.ano ?? null, c.banca, c.tipo, c.enunciado, c.espelho ?? null, c.url ?? null]);
+  return p.casos.length;
+}
+
+export async function listarSentencas(): Promise<CasoSentenca[]> {
+  return (await db()).select(
+    `SELECT s.*, (SELECT COUNT(*) FROM sentenca_respostas r WHERE r.sentenca_id = s.id) AS feitas FROM sentencas s
+     ORDER BY s.tipo, s.ano DESC, s.tribunal`);
+}
+
+export interface RespostaSentenca { id: number; sentenca_id: string; texto: string; minutos: number; itens_ok: number; itens_total: number; nota: number | null; feito_em: string }
+
+export async function salvarRespostaSentenca(r: Omit<RespostaSentenca, "id" | "feito_em">) {
+  await (await db()).execute(
+    "INSERT INTO sentenca_respostas (sentenca_id, texto, minutos, itens_ok, itens_total, nota) VALUES ($1, $2, $3, $4, $5, $6)",
+    [r.sentenca_id, r.texto, r.minutos, r.itens_ok, r.itens_total, r.nota]);
+}
+
+export async function respostasSentenca(id: string): Promise<RespostaSentenca[]> {
+  return (await db()).select("SELECT * FROM sentenca_respostas WHERE sentenca_id = $1 ORDER BY id DESC", [id]);
 }
 
 export async function todasApostilasDaJuris(): Promise<{ juris_id: number; arquivo_id: number; pagina: number }[]> {

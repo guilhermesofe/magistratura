@@ -279,8 +279,8 @@ export function montarDiaFixo(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda
     titulo: escrita === "civel" ? `Sentença cível${completa ? " completa" : ""}: relatório, fundamentação e dispositivo`
       : escrita === "penal" ? `Sentença penal${completa ? " completa" : ""}: relatório, fundamentação, dosimetria e dispositivo`
       : `Dissertação${completa ? ": 2 questões discursivas" : ": 1 questão discursiva"} com espelho`,
-    detalhe: escrita === "civel" ? "Aba Treino escrito e oral › Escrita · CPC, art. 489 (elementos e fundamentação), honorários e custas"
-      : escrita === "penal" ? "Aba Treino escrito e oral › Escrita · CPP, art. 381; dosimetria trifásica (CP, arts. 59 e 68), regime, substituição e efeitos"
+    detalhe: escrita === "civel" ? "Aba Treino escrito e oral › Prática de sentença · caso de prova anterior · CPC, art. 489, honorários e custas"
+      : escrita === "penal" ? "Aba Treino escrito e oral › Prática de sentença · caso de prova anterior · CPP, art. 381; dosimetria trifásica, regime, substituição e efeitos"
       : "Aba Treino escrito e oral › Escrita · critérios do edital" });
   const oral = (inicio: number) => blocos.push({ inicio: hora(inicio), fim: hora(inicio + f.oral), tipo: "questoes", titulo: "Arguição oral: 1 ponto sorteado (3 perguntas)", detalhe: "Aba Treino escrito e oral › Oral · responder em voz alta, gravando" });
   const pausa = (inicio: number, minutos: number) => blocos.push({ inicio: hora(inicio), fim: hora(inicio + minutos), tipo: "pausa", titulo: "Pausa" });
