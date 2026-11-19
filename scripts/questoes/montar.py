@@ -18,6 +18,10 @@ from classificar import CHAVES, materias_do_cabecalho, classificar_prova, sem_ac
 CONCURSOS = {
     "enam": ("ENAM 2024.1", 2024, "magistraturacns001-tipo-1.pdf", "comunicado-com-gabarito_definitivo-aposanulacao.pdf", "enam-20241-gabaritos-para-publicacao_1das84as165as.pdf"),
     "enam-r": ("ENAM 2024.1 (reaplicação)", 2024, "magistraturacns001-tipo-1_0.pdf", "enam2024r_gabarito_definitivo.pdf", "enam-20241-gabaritos-para-publicacao-v20240519_dsa41c.pdf"),
+    "enam2": ("ENAM 2024.2", 2024, "magistraturacns001-tipo-1_1.pdf", "enam202402_recursos_gabarito_definitivo_0.pdf", "enam20242-gabaritos-para-publicacaodpndsa645d1as3.pdf"),
+    "enam3": ("ENAM 2025.1", 2025, "magistraturacns001-tipo-1_2.pdf", "gabarito-definitivo-enam-2025.1_v2.pdf", "enam-20251-gabaritos-para-publicacaosssas51c3.pdf"),
+    "enam4": ("ENAM 2025.2", 2025, "magistraturacns001-tipo-1_3.pdf", "gabarito-definitivo-v2.pdf", "enam-20252-gabaritos-para-publicacao-v20251028.pdf"),
+    "enam5": ("ENAM 2026.1", 2026, "magistratura-cns001-tipo-1.pdf", "enam-exame-nacional-de-magistratura-2026.1.pdf", "enam20261-gabaritos-para-publicacao-v20260610.pdf"),
     "tjap21": ("TJAP 2022 · Juiz de Direito", 2022, "juiz_de_direito_substitutojuizsubst_tipo_1_-_revisada.pdf", "tjap2022_gabarito_definitivo.pdf", "tjap2022_gabarito_preliminar.pdf"),
     "tjce25": ("TJCE 2025 · Juiz", 2025, "juiz-substituto-cns001-tipo-1.pdf", "gabarito-definitivo.pdf", "gabarito-preliminar-002.pdf"),
     "tjes23": ("TJES 2023 · Juiz", 2023, "juiz-substitutojuizsubstituto-tipo-1.pdf", "tjes2023_gabarito_definitivo.pdf", "tj-es-2023-juiz-substituto-gabaritos-para-publicacao.pdf"),
@@ -53,6 +57,24 @@ def sequencia_de_materias(pdf: Path) -> list[str]:
         elif 8 < len(s) < 60 and re.fullmatch(r"(?i)(direito|direitos|no[çc][õo]es|forma[çc][ãa]o)[^.;:,]*", s):
             seq += [m for m in materias_do_cabecalho(s) if m not in seq]
     return seq
+
+
+def pelos_titulos(qs: list[dict], mats: list[str]) -> list[str]:
+    """Quando o caderno traz o título de cada matéria antes da primeira questão dela, o título manda:
+    da questão marcada até o próximo título, tudo é daquela matéria (o palpite por palavras só vale sem títulos)."""
+    marcas = [(i, materias_do_cabecalho(q["titulo"])) for i, q in enumerate(qs) if q.get("titulo")]
+    marcas = [(i, m[0]) for i, m in marcas if len(m) == 1]
+    if len(marcas) < 3:
+        return mats
+    # títulos de bloco (várias matérias) não servem: só vale se nenhum trecho ficar grande demais
+    if any((marcas[k + 1][0] if k + 1 < len(marcas) else len(qs)) - i > 20 for k, (i, _) in enumerate(marcas)):
+        return mats
+    out = list(mats)
+    for k, (i, materia) in enumerate(marcas):
+        fim = marcas[k + 1][0] if k + 1 < len(marcas) else len(qs)
+        for j in range(i, fim):
+            out[j] = materia
+    return out
 
 
 # Cebraspe: (rótulo, ano, prova, gabarito definitivo, justificativas de recursos)
@@ -117,6 +139,7 @@ def montar(pasta_fgv: Path, pasta_cebraspe: Path | None = None) -> dict:
             resumo.append(f"{rotulo}: gabarito definitivo ilegível — fora")
             continue
         mats = classificar_prova(qs, sequencia_de_materias(pdf))
+        mats = pelos_titulos(qs, mats)
         fechar(rotulo, [registro("FGV", chave, rotulo, ano, q, m, g.get(q["numero"]), gp.get(q["numero"])) for q, m in zip(qs, mats)])
 
     if pasta_cebraspe:

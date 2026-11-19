@@ -33,6 +33,9 @@ def limpar(s: str) -> str:
     return re.sub(r"\s{2,}", " ", s).strip()
 
 
+# Título de matéria sozinho na linha ("DIREITO CIVIL", "Direitos Humanos", "Noções gerais de Direito e formação humanística")
+TITULO = re.compile(r"(?i)(direito|direitos|no[çc][õo]es|forma[çc][ãa]o)[^.;:,()?!]*")
+
 RUIDO = re.compile(r"^(Tribunal|TRIBUNAL|Juiz|JUIZ|Página|FGV|Tipo \d|TIPO \d|Prova|PROVA|Concurso|CONCURSO|Exame Nacional|Realização|Bloco|BLOCO|ENAM)\b.*$|^\d+\s*$")
 
 
@@ -60,6 +63,7 @@ def questoes(pdf: Path) -> list[dict]:
         pos = achou + 1
         esperado += 1
     out = []
+    pos_anterior = 0
     nums = sorted(inicio)
     for k, n in enumerate(nums):
         fim = inicio[nums[k + 1]] if k + 1 < len(nums) else len(linhas)
@@ -72,10 +76,17 @@ def questoes(pdf: Path) -> list[dict]:
         alts = {}
         for j in range(1, len(partes) - 1, 2):
             alts[partes[j]] = limpar(partes[j + 1])
+        # título de matéria (só uma) que aparece antes da questão: marca o início do bloco daquela matéria
+        titulo = None
+        for l in linhas[pos_anterior:inicio[n]]:
+            t = l.strip()
+            if 8 < len(t) < 70 and TITULO.fullmatch(t):
+                titulo = t
+        pos_anterior = inicio[n]
         if len(alts) == 5 and enunciado:
             # a última alternativa pode trazer o título do próximo bloco: corta no ponto final
             alts["E"] = re.sub(r"(;|\.)\s+[A-ZÁÉÍÓÚ][^.;]{0,120}$", r"\1", alts["E"]) if len(alts["E"]) > 400 else alts["E"]
-            out.append({"numero": n, "enunciado": enunciado, "alternativas": alts})
+            out.append({"numero": n, "enunciado": enunciado, "alternativas": alts, "titulo": titulo})
     return com_textos_de_apoio(out)
 
 

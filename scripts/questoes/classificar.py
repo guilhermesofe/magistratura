@@ -83,33 +83,41 @@ def pontos(texto: str, materia: str) -> float:
     return sum(peso * len(re.findall(r"\b" + re.escape(chave), s)) for chave, peso in CHAVES.get(materia, []))
 
 def classificar_prova(questoes: list[dict], sequencia: list[str]) -> list[str]:
-    """Matéria de cada questão: maior soma de pontos com a ordem do caderno preservada (não volta atrás)."""
-    texto0 = [q["enunciado"] + " " + " ".join(q["alternativas"].values()) for q in questoes]
+    """Matéria de cada questão: o caderno vem em blocos contíguos, na ordem da sequência.
+    Escolhe os cortes que somam mais pontos por palavra-chave, com penalidade para "blocos" de uma questão só
+    (uma matéria raramente tem só uma questão; quase sempre é palavra-chave enganando)."""
+    texto = [q["enunciado"] + " " + " ".join(q["alternativas"].values()) for q in questoes]
     if len(sequencia) < 3:
         # caderno sem a lista de matérias: cada questão pela maior pontuação
-        return [max(CHAVES, key=lambda m: pontos(t, m)) for t in texto0]
+        return [max(CHAVES, key=lambda m: pontos(t, m)) for t in texto]
     n, k = len(questoes), len(sequencia)
-    texto = [q["enunciado"] + " " + " ".join(q["alternativas"].values()) for q in questoes]
     p = [[pontos(t, m) for m in sequencia] for t in texto]
-    # normaliza por questão para uma questão longa não dominar
-    p = [[x / (1 + max(linha)) for x in linha] for linha in p]
-    NEG = -1e9
-    melhor = [[NEG] * k for _ in range(n)]
-    de = [[0] * k for _ in range(n)]
+    p = [[x / (1 + max(linha)) for x in linha] for linha in p]  # questão longa não domina
+    acum = [[0.0] * (n + 1) for _ in range(k)]
     for j in range(k):
-        melhor[0][j] = p[0][j] - 0.2 * j   # pular matérias no começo custa um pouco
-    for i in range(1, n):
-        acum, arg = NEG, 0
-        for j in range(k):
-            if melhor[i - 1][j] > acum:
-                acum, arg = melhor[i - 1][j], j
-            melhor[i][j] = acum + p[i][j]
-            de[i][j] = arg
-    j = max(range(k), key=lambda x: melhor[n - 1][x])
+        for i in range(n):
+            acum[j][i + 1] = acum[j][i] + p[i][j]
+    NEG = -1e9
+    # melhor[j][i]: primeiras i questões distribuídas entre as matérias 0..j (cada uma com 0 ou mais questões)
+    melhor = [[NEG] * (n + 1) for _ in range(k)]
+    de = [[0] * (n + 1) for _ in range(k)]
+    for j in range(k):
+        for i in range(n + 1):
+            for a in range(i + 1):  # a matéria j fica com as questões a..i-1
+                antes = 0.0 if j == 0 and a == 0 else (NEG if j == 0 else melhor[j - 1][a])
+                if antes <= NEG / 2:
+                    continue
+                tam = i - a
+                v = antes + acum[j][i] - acum[j][a] - (0.9 if tam == 1 else 0.0)
+                if v > melhor[j][i]:
+                    melhor[j][i], de[j][i] = v, a
     out = [""] * n
-    for i in range(n - 1, -1, -1):
-        out[i] = sequencia[j]
-        j = de[i][j]
+    i, j = n, k - 1
+    while j >= 0:
+        a = de[j][i]
+        for x in range(a, i):
+            out[x] = sequencia[j]
+        i, j = a, j - 1
     return out
 
 def tema(texto: str, materia: str) -> str | None:
