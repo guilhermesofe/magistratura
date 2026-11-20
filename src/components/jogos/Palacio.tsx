@@ -282,7 +282,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             const topo = new THREE.Vector3(b.min.x + a.fx * t.x, b.min.y + a.fz * t.y, b.max.z - a.fy * t.z);
             const alt = Math.max(6, t.y * 0.12);
             const m = new THREE.Mesh(new THREE.CylinderGeometry(t.x * 0.025, t.x * 0.025, alt, 12), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false }));
-            m.position.copy(topo).setY(topo.y - alt / 2); cena.scene.add(m);
+            m.position.copy(topo).setY(topo.y - alt / 2); m.userData.ancora = true; cena.scene.add(m);
             return { malhas: [m], caixa: new THREE.Box3().setFromObject(m) };
           });
           montarComodos(est);
@@ -315,7 +315,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           const e = lugar.get(mt);
           if (!e) return;
           e.malhas.forEach((ms) => {
-            const mats = (Array.isArray(ms.material) ? ms.material : [ms.material]).map((x) => { const c = (x as THREE.MeshStandardMaterial).clone(); if (aceso) { c.emissive = new THREE.Color(0xffb84a); c.emissiveIntensity = 0.12; } else c.color?.multiplyScalar(0.45); return c; });
+            const mats = (Array.isArray(ms.material) ? ms.material : [ms.material]).map((x) => { if (ms.userData.ancora || !(x as THREE.MeshStandardMaterial).isMeshStandardMaterial) return x; const c = (x as THREE.MeshStandardMaterial).clone(); if (aceso) { c.emissive = new THREE.Color(0xffb84a); c.emissiveIntensity = 0.12; } else c.color?.multiplyScalar(0.45); return c; }); // marcadores invisíveis e materiais sem brilho ficam como estão
             ms.material = Array.isArray(ms.material) ? mats : mats[0];
             if (aceso) { ms.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(ms); }
           });

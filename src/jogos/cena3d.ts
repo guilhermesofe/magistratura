@@ -121,10 +121,8 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
       camera.position.lerpVectors(voo.camDe, voo.camPara, e);
       if (k >= 1) voo = null;
     }
-    animar.forEach((f) => f(t));
-    controls.update();
-    renderer.render(scene, camera);
-    id = requestAnimationFrame(loop);
+    id = requestAnimationFrame(loop); // agenda antes: um erro num quadro não congela a cena
+    try { animar.forEach((f) => f(t)); controls.update(); renderer.render(scene, camera); } catch (e) { console.error("cena 3D:", e); }
   };
   id = requestAnimationFrame(loop);
   const cenaObj: Cena = {
