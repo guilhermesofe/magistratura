@@ -281,12 +281,20 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     });
     }
     if (!modelo) montarComodos(null);
-    // floresta em volta
-    for (let i = 0; i < 260; i++) {
+    // paisagem com peças reais (diorama "Grandma's House", de Yarina Usenko, CC-BY 4.0):
+    // floresta de pinheiros e bétulas, pedras, lanternas no caminho, gazebo e ovelhas à beira do lago, ponte
+    const peca = (nome: string, altura: number, x: number, z: number, rot = 0, y = 0) =>
+      modeloReal(`/modelos/paisagem/${nome}.glb`, altura).then((g) => { if (g) { g.position.set(x, y, z); g.rotation.y = rot; cena.scene.add(g); } else if (nome.includes("pine") || nome.includes("birch")) arvore(cena.scene, x, z, Math.round(x + z)); });
+    const ARVORES = ["big_pine", "small_pine", "big_birch", "small_birch"];
+    for (let i = 0; i < 170; i++) {
       const x = ((i * 97) % 760) - 380, z = ((i * 61) % 760) - 380;
       const livre = Math.hypot(x - CENTRO.x, z - CENTRO.z) > 125 && Math.hypot(x + 200, z + 60) > 115;
-      if (livre) arvore(cena.scene, x, z, i);
+      if (livre) peca(ARVORES[i % 4], 14 + (i % 5) * 3, x, z, i);
     }
+    for (let i = 0; i < 14; i++) { const a = (i / 14) * Math.PI * 2; peca(i % 3 ? "rocks" : "stone_props", 3 + (i % 3), CENTRO.x + Math.cos(a) * 128, CENTRO.z + Math.sin(a) * 128, a); }
+    for (let k = 0; k < 6; k++) peca("lanterns", 4, (k % 2 ? 9 : -9), CENTRO.z + 75 + k * 14);
+    peca("gazebo", 12, -110, 20, 0.6); peca("birdbath", 3, -98, 32); peca("fence", 3, -120, 34, 0.2);
+    peca("bridge", 6, -140, -10, Math.PI / 3); peca("sheep", 3, -95, 45, 1); peca("cats", 2, -104, 18, 2);
     return () => cena.destruir();
   }, [m, porMateria, modelo]); // eslint-disable-line react-hooks/exhaustive-deps
 
