@@ -740,7 +740,11 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       const P = PATIO, W0 = MIOLO.x0, E1 = MIOLO.x1, S0 = MIOLO.y0, N1 = MIOLO.y1;
       // o pátio: paredes altas, com o arco do portão (tamanho do original) e uma porta para cada cômodo vizinho
       muro(P.x0, P.y0, P.x0, P.y1, HPATIO, [{ t: 13.5 - P.y0 }, { t: 17.0 - P.y0 }], false, [2.75, 5.9]);           // oeste: copa, grande salão
-      muro(P.x0, P.y1, P.x1, P.y1, HPATIO, [{ t: -19.95 - P.x0 }, { t: -17.05 - P.x0 }], false, [0.9, 3.98, 6.3]);        // norte: câmara, capela
+      // norte: a escada de pedra do pátio sobe encostada nela até o adarve (como no original); no canto de chegada
+      // a parede fica na altura do adarve, para sair direto nele. (Câmara e Capela seguem ligadas pelas portas internas)
+      const X_SAIDA = -17.0;
+      muro(P.x0, P.y1, X_SAIDA, P.y1, HPATIO, [], false, []);
+      muro(X_SAIDA, P.y1, P.x1, P.y1, 5.51 - CHAO);
       muro(P.x1, P.y1, P.x1, P.y0, HPATIO, [{ t: P.y1 - 18.6 }, { t: P.y1 - 15.995, esc: 1 }, { t: P.y1 - 13.4 }]); // leste: aposentos, PORTÃO, estábulos
       muro(P.x1, P.y0, P.x0, P.y0, HPATIO, [{ t: 1.5 }, { t: 5.0 }], false, [0.45, 3.25, 6.4]);                            // sul: cozinha dos criados, salão dos criados
       // o túnel do portão continua até o pátio (alvenaria dos dois lados, teto de pedra)
@@ -866,6 +870,19 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         [-17.0, 7.6, Math.PI / 2, 2.6],      // cozinha dos criados
       ];
       const aberturas: [number, number][][] = [];
+      { // a escada de pedra do pátio (a do modelo, na escala dela), encostada na parede norte, subindo para leste até o adarve
+        const sx = P.x0 + 0.5, sy = P.y1 - 0.75, comp = X_SAIDA + 0.35 - sx, alt = 5.51 - CHAO, fx = comp / L_ESC, fz = alt / H_ESC, fw = 1.0;
+        copiaEscada(1, (s0, w, h) => new THREE.Vector3(sx + s0 * fx, sy + w * fw, CHAO + h * fz));
+        guias.push({
+          proj: (x, y) => ({ s: (x - sx) / comp, lat: y - sy }),
+          pos: (u) => [sx + u * comp, sy, CHAO + u * alt], tang: () => [1, 0], larg: 1.3, centro: [X_SAIDA + 0.6, P.y1 + 0.4],
+        });
+        // patamar de pedra no alto: do fim da escada até a parede baixa (e dali ao adarve)
+        const yP0 = sy - 0.65, yP1 = P.y1, xP0 = X_SAIDA - 0.2, xP1 = P.x1 - 0.14, espP = 0.3;
+        const geoP = new THREE.BoxGeometry((xP1 - xP0) * k, espP * k, (yP1 - yP0) * k);
+        const yl = geoP.attributes.position; pedraPelaAltura(geoP, (q) => 5.51 - espP / 2 + yl.getY(q) / k);
+        const pat = new THREE.Mesh(geoP, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 })); pat.position.copy(B((xP0 + xP1) / 2, (yP0 + yP1) / 2, 5.51 - espP / 2)); pat.userData.piso = true; g.add(pat);
+      }
       for (const [sx, sy, a, comp] of ESCADAS) {
         const ca = Math.cos(a), sa = Math.sin(a), fx = comp / (L_ESC * fE);
         guias.push({
@@ -1050,7 +1067,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         }
         { // ameias na beira do pátio, onde o adarve encosta (como o adarve original tinha dos dois lados)
           const ZT = CHAO + HPATIO, COMP = 0.42, ALT = 0.42, PASSO_A = 0.9;
-          for (let x = P.x0 + 0.3; x < P.x1 - 0.2; x += PASSO_A) { bloco(x, P.y1, ZT + ALT / 2, 0, COMP, ESPP + 0.06, ALT); bloco(x, P.y0, ZT + ALT / 2, 0, COMP, ESPP + 0.06, ALT); }
+          for (let x = P.x0 + 0.3; x < P.x1 - 0.2; x += PASSO_A) { if (x < X_SAIDA - 0.3) bloco(x, P.y1, ZT + ALT / 2, 0, COMP, ESPP + 0.06, ALT); bloco(x, P.y0, ZT + ALT / 2, 0, COMP, ESPP + 0.06, ALT); }
           for (let y = P.y0 + 0.3; y < P.y1 - 0.2; y += PASSO_A) { bloco(P.x0, y, ZT + ALT / 2, Math.PI / 2, COMP, ESPP + 0.06, ALT); if (!(y > 14.5 && y < 17.5)) bloco(P.x1, y, ZT + ALT / 2, Math.PI / 2, COMP, ESPP + 0.06, ALT); } // (sobre o arco do portão, sem ameias)
         }
         {
@@ -1081,11 +1098,11 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           const sh = new THREE.Shape([V(P.x0 - W_ANEL, P.y0 - W_ANEL), V(P.x1 + W_ANEL, P.y0 - W_ANEL), V(P.x1 + W_ANEL, P.y1 + W_ANEL), V(P.x0 - W_ANEL, P.y1 + W_ANEL)]);
           sh.holes.push(new THREE.Path([V(P.x0, P.y0), V(P.x0, P.y1), V(P.x1, P.y1), V(P.x1, P.y0)]));
           const ga = new THREE.ShapeGeometry(sh); pedraPelaAltura(ga, () => Z_DEGRAU);
-          const anel = new THREE.Mesh(ga, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); anel.rotation.x = -Math.PI / 2; anel.position.y = B(0, 0, Z_DEGRAU + 0.02).y; g.add(anel);
+          const anel = new THREE.Mesh(ga, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); anel.rotation.x = -Math.PI / 2; anel.position.y = B(0, 0, Z_DEGRAU + 0.02).y; anel.userData.piso = true; g.add(anel);
         }
         if (aPos.length) {
           const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(aPos, 3)); pedraPelaAltura(geo, (q) => aZ[q]); geo.computeVertexNormals();
-          g.add(new THREE.Mesh(geo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 })));
+          const chaoAdarve = new THREE.Mesh(geo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 })); chaoAdarve.userData.piso = true; g.add(chaoAdarve);
         }
       }
       // ---- o recorte na GPU: o fragmento do castelo que cai dentro de um vão não é desenhado
