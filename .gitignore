@@ -6,3 +6,4 @@ src-tauri/gen
 *.tsbuildinfo
 public/ort/
 __pycache__/
+public/castelo-teste.glb

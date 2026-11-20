@@ -125,7 +125,11 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
   const cenaRef = useRef<Cena | null>(null);
   const [ligacoes, setLigacoes] = useState<[string, number][]>([]);
   const [modelo, setModelo] = useState<string | null>(null);
-  useEffect(() => { lerPreferencia("palacio.modelo").then((v) => v && setModelo(v)).catch(() => {}); }, []);
+  useEffect(() => {
+    const teste = new URLSearchParams(location.search).get("modelo"); // bancada de teste no navegador
+    if (teste) { setModelo(teste); return; }
+    lerPreferencia("palacio.modelo").then((v) => v && setModelo(v)).catch(() => {});
+  }, []);
   useEffect(() => {
     const el = ref.current!;
     const cena = criarCena(el, (o) => {
@@ -146,7 +150,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
 
     if (modelo) {
       // castelo próprio do estudante (arquivo .glb/.gltf): as torres das matérias ficam em volta dele
-      lerArquivo({ arquivo: modelo }).then((buf) => new GLTFLoader().parse(buf, "", (gltf) => {
+      (modelo.startsWith("/") ? fetch(modelo).then((r) => r.arrayBuffer()) : lerArquivo({ arquivo: modelo })).then((buf) => new GLTFLoader().parse(buf, "", (gltf) => {
         const obj = gltf.scene;
         const caixaM = new THREE.Box3().setFromObject(obj), tam = caixaM.getSize(new THREE.Vector3());
         const esc = 150 / Math.max(tam.x, tam.z, 1); obj.scale.setScalar(esc);
@@ -154,6 +158,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         obj.position.sub(new THREE.Vector3(centro.x - CENTRO.x, c2.min.y - CENTRO.y, centro.z - CENTRO.z));
         obj.traverse((o) => { o.castShadow = true; o.receiveShadow = true; });
         cena.scene.add(obj);
+        // modelos baixados costumam vir escuros: luz de preenchimento quente sobre o castelo
+        const preenche = new THREE.PointLight(0xffe2b0, 2.5, 0, 0); preenche.position.set(CENTRO.x + 60, CENTRO.y + 120, CENTRO.z + 120); cena.scene.add(preenche);
+        cena.scene.add(new THREE.AmbientLight(0xfff2e0, 0.6));
       })).catch(() => {});
     } else {
       // muralhas com ameias e torres de canto
@@ -190,11 +197,17 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         for (let q = -20; q <= 20; q += 4) [-1, 1].forEach((s) => caixa(cena.scene, 1.2, 2.2, 0.3, 0xffd27a, ax + q, CENTRO.y + 7, az + s * 7.05, { emissive: 0xffb84a, emissiveIntensity: 0.9 }));
         caixa(cena.scene, 47, 1, 15, 0x5a3a3a, ax, CENTRO.y + 13.5, az);
       }
-      const rot = placa(ar.nome, { tamanho: 7, largura: 700 }); rot.position.set(ax, CENTRO.y + 58, az); cena.scene.add(rot);
+      const angA = ((k + 0.5) / AREAS.length) * Math.PI * 2;
+      const rot = placa(ar.nome, { tamanho: 7, largura: 700 });
+      if (modelo) rot.position.set(CENTRO.x + Math.cos(angA) * 125, CENTRO.y + 50, CENTRO.z + Math.sin(angA) * 125); else rot.position.set(ax, CENTRO.y + 58, az);
+      cena.scene.add(rot);
       const corTelhado = [0x8a5a2b, 0x6b2b2b, 0x2f5a8a, 0x4e3a7a][k];
       ar.materias.forEach((mt, i) => {
         const n = porMateria.get(mt)?.length ?? 0, aceso = n > 0;
-        const tx = ax - 20 + (i * 40) / Math.max(1, ar.materias.length - 1), tz = az + (i % 2 ? -9 : 9);
+        // com o modelo próprio, as torres das matérias formam um anel em volta do castelo, agrupadas por área
+        const ang = ((k + (i + 0.5) / ar.materias.length) / AREAS.length) * Math.PI * 2;
+        const tx = modelo ? CENTRO.x + Math.cos(ang) * 100 : ax - 20 + (i * 40) / Math.max(1, ar.materias.length - 1);
+        const tz = modelo ? CENTRO.z + Math.sin(ang) * 100 : az + (i % 2 ? -9 : 9);
         const h = 22 + Math.min(26, n * 1.1);
         const t = torre(cena.scene, tx, tz, 3.6 + Math.min(2, n * 0.08), h, corTelhado, aceso);
         if (aceso) { t.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(t); }
