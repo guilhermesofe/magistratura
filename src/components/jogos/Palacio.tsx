@@ -507,7 +507,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       // porta em arco na fachada do pátio, igual à do portão: F = ponto na fachada, (nx, ny) = para o pátio
       const portaEmArco = (fx: number, fy: number, nx: number, ny: number, esc = 1) => {
         const tx = ny, ty = -nx;
-        vaos.push({ arco: true, cx: fx, cy: fy, a: Math.atan2(ty, tx), hw: 1.4 * esc, hd: 0.4, base: CHAO - 0.1, mola: CHAO + (2.17 - CHAO) * esc });
+        vaos.push({ arco: true, cx: fx, cy: fy, a: Math.atan2(ty, tx), hw: 1.4 * esc, hd: 0.4, base: CHAO + 0.03, mola: CHAO + (2.17 - CHAO) * esc });
         if (!arco.pos.length) return;
         const arr = new Float32Array(arco.pos.length);
         for (let q = 0; q < arco.pos.length; q += 3) { const d = arco.pos[q] * esc, u0 = arco.pos[q + 1] * esc, z = CHAO + (arco.pos[q + 2] - CHAO) * esc; const p = B(fx + nx * d + tx * u0, fy + ny * d + ty * u0, z); arr[q] = p.x; arr[q + 1] = p.y; arr[q + 2] = p.z; }
@@ -551,7 +551,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         canto(X1 - RO, Y0 + RO, -Math.PI / 2); canto(X1 - RO, Y1 - RO, 0); canto(X0 + RO, Y1 - RO, Math.PI / 2); canto(X0 + RO, Y0 + RO, Math.PI);
         return pts;
       };
-      noAnel = (b: THREE.Vector3) => { if (noPortao(b.x, b.y)) return false; if (b.z < CHAO + 0.05 || b.z > ZTETO - 0.05) return false; const d = distAnel(b.x, b.y); return d > 0.03 && d < LARG - 0.03; };
+      noAnel = (b: THREE.Vector3) => { if (noPortao(b.x, b.y)) return false; if (b.z < CHAO + 0.12 || b.z > ZTETO - 0.05) return false; const d = distAnel(b.x, b.y); return d > 0.03 && d < LARG - 0.03; };
       // casa do portão (como nos castelos de verdade): o túnel fica como no original, com alvenaria grossa dos dois lados.
       // As salas da guarda NÃO se abrem para o túnel: só se chega a elas depois de passar o portão, por portas no pátio
       const PORTAO = { x0: -12.45, x1: -9.6, y0: 14.1, y1: 17.9, alt: 3.5 };
@@ -581,6 +581,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const tg = new THREE.ShapeGeometry(sh);
         pedraPelaAltura(tg, () => ZTETO);
         const teto = new THREE.Mesh(tg, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); teto.rotation.x = -Math.PI / 2; teto.position.y = B(0, 0, ZTETO).y; g.add(teto);
+        // piso de pedra contínuo no corredor (o terreno por baixo das alas nem sempre fecha)
+        const pg = new THREE.ShapeGeometry(sh); pedraPelaAltura(pg, () => 3);
+        const piso = new THREE.Mesh(pg, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); piso.rotation.x = -Math.PI / 2; piso.position.y = B(0, 0, CHAO + 0.01).y; piso.userData.piso = true; g.add(piso);
       }
       // parede de fora do corredor, em pedaços: aberta nas passagens para as torres e no portão
       const passagens: { sx: number; sy: number; tx: number; ty: number }[] = [];
@@ -603,7 +606,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       const passagem = (sx: number, sy: number, tx: number, ty: number, r: number) => {
         const dx = tx - sx, dy = ty - sy, L = Math.hypot(dx, dy), a = Math.atan2(dy, dx);
         passagens.push({ sx, sy, tx, ty });
-        vaos.push({ cx: (sx + tx) / 2, cy: (sy + ty) / 2, cz: CHAO + PORTA.alt / 2, a, hx: L / 2, hy: PORTA.larg / 2, hz: PORTA.alt / 2 });
+        vaos.push({ cx: (sx + tx) / 2, cy: (sy + ty) / 2, cz: CHAO + 0.03 + PORTA.alt / 2, a, hx: L / 2, hy: PORTA.larg / 2, hz: PORTA.alt / 2 }); // começa acima do chão (o piso não é recortado)
         // forro: do ponto onde o raio encontra a primeira parede até a parede da torre
         const rc = new THREE.Raycaster(B(sx, sy, CHAO + 0.6), B(tx, ty, CHAO + 0.6).sub(B(sx, sy, CHAO + 0.6)).normalize()); const h = rc.intersectObject(obj, true)[0];
         const d0 = h ? Math.min(L - r, h.distance / k) : 0, d1 = L - r * 0.9;
@@ -624,7 +627,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       ];
       const H_ANDAR = 3.0, fT = H_ANDAR / H_ESC;
       for (const tw of TORRES) {
-        vaos.push({ cil: true, cx: tw.x, cy: tw.y, r: tw.r * 0.93, z0: CHAO + 0.04, z1: tw.topo }); // raio pelo ponto mais próximo da parede (as torres são octogonais)
+        vaos.push({ cil: true, cx: tw.x, cy: tw.y, r: tw.r * 0.93, z0: CHAO + 0.12, z1: tw.topo }); // raio pelo ponto mais próximo da parede (as torres são octogonais)
         passagem(tw.pS[0], tw.pS[1], tw.x, tw.y, tw.r);
         const porta = Math.atan2(tw.pS[1] - tw.y, tw.pS[0] - tw.x);
         let nAnd = 1; while (nAnd < 3 && CHAO + nAnd * H_ANDAR + 1.3 < tw.topo) nAnd++;
@@ -633,6 +636,11 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         // placa da porta (do lado de fora, no pátio ou na sala)
         const t1 = nomeSala(tw.nome, 1);
         pl(`${t1.texto}${nAnd > 1 ? " · 1º andar" : ""}`, tw.pS[0], tw.pS[1], CHAO + PORTA.alt + 0.45, t1.aceso, 0.32);
+        { // piso de pedra no térreo da torre (há torre sem chão no modelo: por baixo é o morro)
+          const cg = new THREE.CircleGeometry(tw.r * 1.05 * k, 32); pedraPelaAltura(cg, () => 3);
+          const m = new THREE.Mesh(cg, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); m.rotation.x = -Math.PI / 2;
+          const c0 = B(tw.x, tw.y, CHAO + 0.01); m.position.copy(c0); m.userData.piso = true; g.add(m);
+        }
         for (let andar = 1; andar <= nAnd; andar++) {
           const z = CHAO + (andar - 1) * H_ANDAR, ti = nomeSala(tw.nome, andar);
           pl(`${ti.texto}${nAnd > 1 ? ` · ${andar}º andar` : ""}`, tw.x, tw.y, z + 1.6, ti.aceso);
@@ -712,14 +720,14 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       vaos.slice(0, N).forEach((v, q) => { if ("cil" in v) { uA[q].set(v.cx, v.cy, v.z0, v.z1); uB[q].set(v.r, 0, 0, 1); } else if ("arco" in v) { uA[q].set(v.cx, v.cy, v.mola, v.a); uB[q].set(v.hw, v.hd, v.base, 2); } else { uA[q].set(v.cx, v.cy, v.cz, v.a); uB[q].set(v.hx, v.hy, v.hz, 0); } });
       const uS = new THREE.Vector3(BSX / t.x, BSY / t.z, BSZ / t.y), uOff = new THREE.Vector3(BX0 - lb.min.x * uS.x, BY0 + lb.max.z * uS.y, BZ0 - lb.min.y * uS.z);
       const uniforms = { uVaoA: { value: uA }, uVaoB: { value: uB }, uNVao: { value: Math.min(N, vaos.length) }, uS: { value: uS }, uOff: { value: uOff },
-        uAnel: { value: new THREE.Vector4(anel.cx, anel.cy, anel.hx, anel.hy) }, uAnel2: { value: new THREE.Vector4(anel.r, LARG, CHAO + 0.05, ZTETO - 0.05) }, uPortao: { value: new THREE.Vector4(PORTAO.x0, PORTAO.x1, PORTAO.y0, PORTAO.y1) } };
+        uAnel: { value: new THREE.Vector4(anel.cx, anel.cy, anel.hx, anel.hy) }, uAnel2: { value: new THREE.Vector4(anel.r, LARG, CHAO + 0.12, ZTETO - 0.05) }, uPortao: { value: new THREE.Vector4(PORTAO.x0, PORTAO.x1, PORTAO.y0, PORTAO.y1) }, uDentro: { value: 0 } };
       for (const m of mats) {
         m.onBeforeCompile = (sh) => {
           Object.assign(sh.uniforms, uniforms);
           sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundoV;").replace("#include <project_vertex>", "#include <project_vertex>\nvMundoV = (modelMatrix * vec4(transformed, 1.0)).xyz;");
-          sh.fragmentShader = sh.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec3 vMundoV;\nuniform vec4 uVaoA[${N}];\nuniform vec4 uVaoB[${N}];\nuniform int uNVao;\nuniform vec3 uS;\nuniform vec3 uOff;\nuniform vec4 uAnel;\nuniform vec4 uAnel2;\nuniform vec4 uPortao;`)
+          sh.fragmentShader = sh.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec3 vMundoV;\nuniform vec4 uVaoA[${N}];\nuniform vec4 uVaoB[${N}];\nuniform int uNVao;\nuniform vec3 uS;\nuniform vec3 uOff;\nuniform vec4 uAnel;\nuniform vec4 uAnel2;\nuniform vec4 uPortao;\nuniform float uDentro;`)
             .replace("#include <clipping_planes_fragment>", `#include <clipping_planes_fragment>
-            { vec3 bq = vec3(uOff.x + vMundoV.x * uS.x, uOff.y - vMundoV.z * uS.y, uOff.z + vMundoV.y * uS.z);
+            if (uDentro > 0.5) { vec3 bq = vec3(uOff.x + vMundoV.x * uS.x, uOff.y - vMundoV.z * uS.y, uOff.z + vMundoV.y * uS.z);
               bool portao = bq.x > uPortao.x && bq.x < uPortao.y && bq.y > uPortao.z && bq.y < uPortao.w;
               if (!portao && bq.z > uAnel2.z && bq.z < uAnel2.w) { vec2 qa = abs(bq.xy - uAnel.xy) - (uAnel.zw - vec2(uAnel2.x)); float da = length(max(qa, 0.0)) + min(max(qa.x, qa.y), 0.0) - uAnel2.x; if (da > 0.03 && da < uAnel2.y - 0.03) discard; }
               for (int i = 0; i < ${N}; i++) { if (i >= uNVao) break; vec4 A = uVaoA[i]; vec4 Bq = uVaoB[i];
@@ -733,7 +741,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       }
       g.updateMatrixWorld(true);
       const livre = (p: THREE.Vector3) => dentro(deB(p));
-      mundo.livre = livre; cena.andar.ignorar = livre;
+      const dentroDoCastelo = () => { if (!mundo.ativo) return false; const b = deB(cena.camera.position); return b.x > -31.6 && b.x < -9.3 && b.y > 4.0 && b.y < 28.0 && b.z < 22; };
+      cena.animar.push(() => { uniforms.uDentro.value = dentroDoCastelo() ? 1 : 0; });
+      mundo.livre = (p) => dentroDoCastelo() && livre(p); cena.andar.ignorar = (p) => dentroDoCastelo() && livre(p);
       if (import.meta.env.DEV) Object.assign(window, { __deB: deB, __B: B, __livre: livre, __esc: esc.pos.length, __obj: obj, __THREE: THREE });
       cena.andar.colisores = [obj, g];
       const chao: THREE.Object3D[] = []; g.traverse((o) => { if (o.userData.piso) chao.push(o); }); mundo.chaoExtra = chao;
