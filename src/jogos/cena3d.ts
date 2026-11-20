@@ -12,7 +12,7 @@ export interface Cena {
   /** Clique num ponto da sala (para colocar itens): o ponto atingido e o objeto clicado, se houver. */
   aoClicarPonto?: (p: THREE.Vector3, o: THREE.Object3D | null) => void;
   /** Modo caminhar: setas/WASD andam à altura dos olhos (passo por segundo, em unidades da cena); 0 desliga. */
-  andar: { velocidade: number }; voar: (alvo: THREE.Vector3, distancia?: number) => void; destruir: () => void;
+  andar: { velocidade: number; colisores: THREE.Object3D[]; folga: number; ignorar: ((p: THREE.Vector3) => boolean) | null; salto: number }; voar: (alvo: THREE.Vector3, distancia?: number) => void; destruir: () => void;
 }
 
 export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | null, instancia?: number) => void, ceu = 0x0f1f1a): Cena {
@@ -100,24 +100,48 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
   renderer.domElement.addEventListener("pointerup", onUp);
   // caminhar: setas/WASD movem câmera e alvo juntos no plano do chão (a altura dos olhos não muda); Shift corre
   const teclas = new Set<string>();
-  const kd = (e: KeyboardEvent) => { if ((e.target as HTMLElement)?.tagName === "INPUT" || (e.target as HTMLElement)?.tagName === "TEXTAREA") return; teclas.add(e.key.toLowerCase()); if (andar.velocidade && /^(arrow|w$|a$|s$|d$)/.test(e.key.toLowerCase())) e.preventDefault(); };
+  const kd = (e: KeyboardEvent) => { if ((e.target as HTMLElement)?.tagName === "INPUT" || (e.target as HTMLElement)?.tagName === "TEXTAREA") return; teclas.add(e.key.toLowerCase()); if (andar.velocidade && /^(arrow|w$|a$|s$|d$| $)/.test(e.key.toLowerCase())) e.preventDefault();
+    if (e.key === " " && andar.velocidade && andar.salto === 0) vSalto = andar.velocidade * 2.2; }; // espaço: pula
   const ku = (e: KeyboardEvent) => teclas.delete(e.key.toLowerCase());
   window.addEventListener("keydown", kd); window.addEventListener("keyup", ku);
-  const andar = { velocidade: 0 };
+  const andar = { velocidade: 0, colisores: [] as THREE.Object3D[], folga: 0.5, ignorar: null as ((p: THREE.Vector3) => boolean) | null, salto: 0 };
+  let vSalto = 0;
+  const vel = new THREE.Vector3(); const rayAndar = new THREE.Raycaster(); rayAndar.camera = camera;
   let ultimo = performance.now();
   animar.push((t) => {
     const dt = Math.min(0.05, (t - ultimo) / 1000); ultimo = t;
-    if (!andar.velocidade || !teclas.size) return;
+    if (!andar.velocidade) return;
+    // pulo: sobe e cai com gravidade; quem segue o chão soma esta altura (dá para subir em obstáculos)
+    if (vSalto || andar.salto > 0) { vSalto -= andar.velocidade * 7 * dt; andar.salto = Math.max(0, andar.salto + vSalto * dt); if (andar.salto === 0) vSalto = 0; }
     const frente = new THREE.Vector3(); camera.getWorldDirection(frente); frente.y = 0; frente.normalize();
     const lado = new THREE.Vector3().crossVectors(frente, new THREE.Vector3(0, 1, 0));
     const mv = new THREE.Vector3();
-    if (teclas.has("w") || teclas.has("arrowup")) mv.add(frente);
-    if (teclas.has("s") || teclas.has("arrowdown")) mv.sub(frente);
-    if (teclas.has("d") || teclas.has("arrowright")) mv.add(lado);
-    if (teclas.has("a") || teclas.has("arrowleft")) mv.sub(lado);
-    if (!mv.lengthSq()) return;
-    mv.normalize().multiplyScalar(andar.velocidade * dt * (teclas.has("shift") ? 2.2 : 1));
-    camera.position.add(mv); controls.target.add(mv);
+    // W S A D andam; as setas viram a cabeça (a câmera gira no lugar, sem sair de onde a pessoa está)
+    if (teclas.has("w")) mv.add(frente);
+    if (teclas.has("s")) mv.sub(frente);
+    if (teclas.has("d")) mv.add(lado);
+    if (teclas.has("a")) mv.sub(lado);
+    const giro = (teclas.has("arrowleft") ? 1 : 0) - (teclas.has("arrowright") ? 1 : 0), inclina = (teclas.has("arrowup") ? 1 : 0) - (teclas.has("arrowdown") ? 1 : 0);
+    if (giro || inclina) {
+      const olhar = controls.target.clone().sub(camera.position);
+      if (giro) olhar.applyAxisAngle(new THREE.Vector3(0, 1, 0), giro * dt * 1.7);
+      if (inclina) { const ang = Math.asin(THREE.MathUtils.clamp(olhar.clone().normalize().y, -1, 1)), novo = THREE.MathUtils.clamp(ang + inclina * dt * 1.2, -1.3, 1.3); const hz = Math.hypot(olhar.x, olhar.z), L = olhar.length(); olhar.set((olhar.x / hz) * Math.cos(novo) * L, Math.sin(novo) * L, (olhar.z / hz) * Math.cos(novo) * L); }
+      controls.target.copy(camera.position).add(olhar);
+    }
+    // passo suave: acelera e freia aos poucos (sem trancos)
+    const alvoV = mv.lengthSq() ? mv.normalize().multiplyScalar(andar.velocidade * (teclas.has("shift") ? 2 : 1)) : new THREE.Vector3();
+    vel.lerp(alvoV, Math.min(1, dt * 8));
+    if (vel.lengthSq() < 1e-6) return;
+    const passo = vel.clone().multiplyScalar(dt);
+    // paredes bloqueiam: um raio na altura dos olhos e outro na dos joelhos, na direção do passo
+    if (andar.colisores.length) {
+      const dir = passo.clone().normalize(), dist = passo.length() + andar.folga;
+      for (const alt of [0, -andar.folga * 1.2]) {
+        rayAndar.set(camera.position.clone().add(new THREE.Vector3(0, alt, 0)), dir); rayAndar.far = dist;
+        if (rayAndar.intersectObjects(andar.colisores, true).some((h) => !(h.object as THREE.Sprite).isSprite && !andar.ignorar?.(h.point))) { vel.set(0, 0, 0); return; }
+      }
+    }
+    camera.position.add(passo); controls.target.add(passo);
   });
   let id = 0;
   const loop = (t: number) => {

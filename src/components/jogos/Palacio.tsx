@@ -182,6 +182,12 @@ function telhas(obj: THREE.Object3D) {
 
 /** O painel das fases do palácio volta quando os cômodos tiverem móveis escolhidos pelo estudante. */
 const MOSTRAR_FASES = false as boolean;
+// livro.glb: coordenadas medidas no Blender (x, y no chão; z para cima) -> cena, pela caixa do modelo carregado
+const CAIXA_BLENDER = { x0: -56.3265, y0: -36.4365, z0: -23.203, sx: 103.0656, sy: 72.3171, sz: 46.406 };
+function doBlender(lb: THREE.Box3, x: number, y: number, z: number) {
+  const t = lb.getSize(new THREE.Vector3()), c = CAIXA_BLENDER;
+  return new THREE.Vector3(lb.min.x + ((x - c.x0) / c.sx) * t.x, lb.min.y + ((z - c.z0) / c.sz) * t.y, lb.max.z - ((y - c.y0) / c.sy) * t.z);
+}
 
 /** Estilo fixo de alguns cômodos (os outros alternam). */
 /** Subsolo do castelo: por enquanto, só a St Olave's Church (o escaneamento inteiro, com as cadeiras). */
@@ -207,6 +213,7 @@ function lanterna() {
 
 function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, Aula[]>; onSala: (materia: string) => void }) {
   const ref = useRef<HTMLDivElement>(null);
+  void onSala; // não se troca mais de cena: os cômodos ficam dentro do próprio castelo
   const cenaRef = useRef<Cena | null>(null);
 
   // o castelo é o Hohenzollern (escaneamento do castelo real); os outros castelos saíram do projeto
@@ -223,6 +230,26 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       if (o?.userData.clique === "ala") { const p = topo.get(o.userData.materia); if (p) cena.voar(p.clone().setY(p.y - 8), 6); }
     }, 0x1b2b3a); } catch { return; } // sem 3D: criarCena já deixou o aviso na tela
     cenaRef.current = cena;
+    if (import.meta.env.DEV) (window as unknown as { __cena: Cena }).__cena = cena; // inspeção no navegador durante o desenvolvimento
+    // nomes dos lugares escondidos: só aparecem com o cursor em cima
+    {
+      const rotulos = new Set<THREE.Sprite>(); let coleta = 0;
+      cena.animar.push((t: number) => {
+        if (t - coleta < 800) return; coleta = t;
+        cena.scene.traverse((o) => { const sp = o as THREE.Sprite; if (sp.isSprite && sp.renderOrder === 10 && !rotulos.has(sp)) { rotulos.add(sp); (sp.material as THREE.SpriteMaterial).opacity = 0; } });
+      });
+      const rc = new THREE.Raycaster(); rc.camera = cena.camera; const ndc = new THREE.Vector2();
+      let aceso: THREE.Sprite | null = null;
+      cena.renderer.domElement.addEventListener("pointermove", (e) => {
+        const r = cena.renderer.domElement.getBoundingClientRect();
+        ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+        rc.setFromCamera(ndc, cena.camera);
+        const h = rc.intersectObjects([...rotulos], false)[0]?.object as THREE.Sprite | undefined;
+        if (h === aceso) return;
+        if (aceso) (aceso.material as THREE.SpriteMaterial).opacity = 0;
+        aceso = h ?? null; if (aceso) (aceso.material as THREE.SpriteMaterial).opacity = 1;
+      });
+    }
     cena.scene.fog = new THREE.Fog(0x1b2b3a, 300, 700);
     cena.camera.position.set(150, 120, 170);
     // textura em 8K: a de 16K original ocupa ~1 GB de vídeo e derruba o WebGL
@@ -235,7 +262,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     const chao = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: 0x3a6a46, roughness: 1 }));
     chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.scene.add(chao);
     // mundo único: o livro por fora e, escondidos sob ele, os interiores (corredor + cômodos). Entrar e sair não troca de cena.
-    const mundo = { ativo: false, olhos: 1.6, livro: null as THREE.Box3 | null, onde: "fora" as "fora" | "dentro", portaria: null as THREE.Vector3 | null, centroCastelo: null as THREE.Vector3 | null };
+    const mundo = { noAlto: false, obj: null as THREE.Object3D | null, ativo: false, olhos: 1.6, pessoa: 0.64, chaoExtra: [] as THREE.Object3D[], livre: (_p: THREE.Vector3) => false, livro: null as THREE.Box3 | null, onde: "fora" as "fora" | "dentro", portaria: null as THREE.Vector3 | null, centroCastelo: null as THREE.Vector3 | null };
     const morro = cilindro(cena.scene, 100, 118, CENTRO.y, PEDRA_ESC, CENTRO.x, CENTRO.y / 2, CENTRO.z, 40);
     morro.visible = false; // o Hohenzollern traz a própria montanha
     const topo = new Map<string, THREE.Vector3>();
@@ -261,38 +288,44 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         // caminhar: segue o relevo do livro (raio para baixo a cada quadro) e deixa olhar para cima, para ver as torres inteiras
         const ray = new THREE.Raycaster();
         const caixaLivro = new THREE.Box3().setFromObject(obj);
-        const OLHOS = (caixaLivro.max.y - caixaLivro.min.y) * 0.035;
-        mundo.olhos = OLHOS; mundo.livro = caixaLivro;
+        // REGUA mede portas, andares e cômodos; o personagem é bem menor que ela (os olhos dele ficam baixos),
+        // para o castelo e as instalações parecerem enormes ao caminhar
+        const REGUA = (caixaLivro.max.y - caixaLivro.min.y) * 0.035, OLHOS = REGUA * 0.3;
+        mundo.olhos = REGUA; mundo.pessoa = OLHOS; mundo.livro = caixaLivro; mundo.obj = obj;
+        cena.andar.colisores = [obj]; cena.andar.folga = OLHOS * 0.35;
+        const pertoOriginal = cena.camera.near;
         const visao = { min: cena.controls.minDistance, max: cena.controls.maxDistance, polar: cena.controls.maxPolarAngle };
         cena.animar.push(() => {
           if (!mundo.ativo || mundo.onde !== "fora") return;
           const c = cena.camera.position;
-          ray.set(new THREE.Vector3(c.x, caixaLivro.max.y + 20, c.z), new THREE.Vector3(0, -1, 0));
-          const h = ray.intersectObject(obj, true)[0];
+          ray.set(new THREE.Vector3(c.x, c.y + OLHOS * 0.6, c.z), new THREE.Vector3(0, -1, 0));
+          const h = ray.intersectObjects([obj, ...mundo.chaoExtra], true).find((q) => !(q.object as THREE.Sprite).isSprite && !mundo.livre(q.point));
           if (!h) return;
-          const dy = h.point.y + OLHOS - c.y;
-          c.y += dy * 0.3; cena.controls.target.y += dy * 0.3;
+          const dy = h.point.y + OLHOS + cena.andar.salto - c.y, f = cena.andar.salto > 0 ? 0.6 : 0.15;
+          c.y += dy * f; cena.controls.target.y += dy * f; // sobe e desce suave com o relevo (e com o pulo)
         });
         andarRef.current = {
           ligar: (sim) => {
             mundo.ativo = sim; mundo.onde = "fora";
             if (sim) {
-              // começa de frente para o castelo: diante da portaria, olhando para o centro do castelo
-              const castelo = mundo.centroCastelo ?? cena.controls.target.clone();
-              const porta = mundo.portaria ?? castelo.clone().add(new THREE.Vector3(0, 0, 20));
-              const fora = porta.clone().sub(castelo).setY(0).normalize();
-              const p0 = porta.clone().add(fora.multiplyScalar(OLHOS * 9));
+              // começa na ponte levadiça, de frente para o portão do castelo
+              const castelo = doBlender(caixaLivro, -12, 15.95, 0);
+              const p0 = doBlender(caixaLivro, -4.2, 15.95, 0);
               ray.set(new THREE.Vector3(p0.x, caixaLivro.max.y + 20, p0.z), new THREE.Vector3(0, -1, 0));
-              const h = ray.intersectObject(obj, true)[0];
+              const h = ray.intersectObject(obj, true).find((q) => !mundo.livre(q.point));
               const chao = h ? h.point : new THREE.Vector3(p0.x, caixaLivro.min.y, p0.z);
               cena.camera.position.set(chao.x, chao.y + OLHOS, chao.z);
-              const olhar = castelo.clone().sub(chao).setY(0).normalize().multiplyScalar(2);
-              cena.controls.target.set(chao.x + olhar.x, chao.y + OLHOS * 1.15, chao.z + olhar.z);
-              cena.controls.minDistance = 0.3; cena.controls.maxDistance = 4; cena.controls.maxPolarAngle = Math.PI * 0.9;
-              cena.andar.velocidade = OLHOS * 4;
+              const olhar = castelo.clone().sub(chao).setY(0).normalize().multiplyScalar(OLHOS * 0.05);
+              cena.controls.target.set(chao.x + olhar.x, chao.y + OLHOS, chao.z + olhar.z);
+              cena.controls.minDistance = OLHOS * 0.04; cena.controls.maxDistance = OLHOS * 0.06; cena.controls.maxPolarAngle = Math.PI * 0.95;
+              cena.controls.enableZoom = false; cena.controls.enablePan = false;
+              cena.camera.near = OLHOS * 0.05; cena.camera.updateProjectionMatrix(); // tão perto das paredes, sem cortá-las
+              cena.andar.velocidade = OLHOS * 3; // passo de gente pequena: o castelo demora a ser atravessado
             } else {
               cena.controls.minDistance = visao.min; cena.controls.maxDistance = visao.max; cena.controls.maxPolarAngle = visao.polar;
               cena.andar.velocidade = 0;
+              cena.camera.near = pertoOriginal; cena.camera.updateProjectionMatrix();
+              cena.controls.enableZoom = true; cena.controls.enablePan = true;
               cena.voar(CENTRO.clone(), 150);
             }
           },
@@ -390,6 +423,224 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       });
     });
 
+
+    // ---------- o castelo por dentro, no próprio castelo (sem trocar de cena) ----------
+    // Medido no Blender (coordenadas do modelo): pátio x[-26,-12] y[8.9,23], chão -0.2; ala oeste e ala sul (vãos de 2,1 de largura,
+    // 5 de altura); 6 torres; a escada de pedra do pátio sobe 5,4 em 6,5 de comprimento. O modelo NÃO é alterado: os vãos (portas,
+    // corredores, interior das torres) são recortados na hora de desenhar e as paredes continuam inteiras por fora.
+    function construirCasteloReal(obj: THREE.Object3D, castelo: { mt: string; andar: number; nome: string }[]) {
+      const lb = mundo.livro!, t = lb.getSize(new THREE.Vector3());
+      const BX0 = -56.3265, BY0 = -36.4365, BZ0 = -23.203, BSX = 103.0656, BSY = 72.3171, BSZ = 46.406;
+      const k = t.x / BSX; // 1 unidade do Blender em unidades da cena
+      const B = (x: number, y: number, z: number) => new THREE.Vector3(lb.min.x + ((x - BX0) / BSX) * t.x, lb.min.y + ((z - BZ0) / BSZ) * t.y, lb.max.z - ((y - BY0) / BSY) * t.z);
+      const deB = (v: THREE.Vector3) => new THREE.Vector3(BX0 + ((v.x - lb.min.x) / t.x) * BSX, BY0 + ((lb.max.z - v.z) / t.z) * BSY, BZ0 + ((v.y - lb.min.y) / t.y) * BSZ);
+      const CHAO = -0.2;
+      // ---- vãos: caixas (centro, ângulo, meias-medidas) e cilindros (centro, raio, z) em coordenadas do Blender
+      type Vao = { cx: number; cy: number; cz: number; a: number; hx: number; hy: number; hz: number } | { cil: true; cx: number; cy: number; r: number; z0: number; z1: number };
+      const vaos: Vao[] = [];
+      let noAnel = (_b: THREE.Vector3) => false;
+      const dentro = (b: THREE.Vector3): boolean => noAnel(b) || vaos.some((v) => {
+        if ("cil" in v) return b.z > v.z0 && b.z < v.z1 && Math.hypot(b.x - v.cx, b.y - v.cy) < v.r;
+        const dx = b.x - v.cx, dy = b.y - v.cy, c = Math.cos(v.a), sn = Math.sin(v.a);
+        return Math.abs(c * dx + sn * dy) < v.hx && Math.abs(-sn * dx + c * dy) < v.hy && Math.abs(b.z - v.cz) < v.hz;
+      });
+      // materiais: os do castelo (com recorte) e cópias sem recorte para o que se constrói dentro (escadas, forros)
+      const mats = new Set<THREE.MeshStandardMaterial>();
+      obj.updateMatrixWorld(true);
+      obj.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((m) => { m.side = THREE.DoubleSide; mats.add(m as THREE.MeshStandardMaterial); }); });
+      const semCorte = new Map<THREE.Material, THREE.Material>(); for (const m of mats) semCorte.set(m, m.clone());
+      // ---- a escada de pedra do próprio modelo (pátio, ao pé da muralha norte): copiada triângulo a triângulo, com a mesma textura
+      const esc: { pos: number[]; uv: number[]; mat: THREE.Material | null } = { pos: [], uv: [], mat: null };
+      obj.traverse((o) => {
+        const ms = o as THREE.Mesh; if (!ms.isMesh) return;
+        const geo = ms.geometry as THREE.BufferGeometry, pos = geo.attributes.position, uv = geo.attributes.uv; if (!pos) return;
+        const idx = geo.index; const n = idx ? idx.count : pos.count;
+        const v = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()];
+        for (let q = 0; q < n; q += 3) {
+          let ok = true; const ids: number[] = [];
+          for (let r = 0; r < 3; r++) {
+            const id = idx ? idx.getX(q + r) : q + r; ids.push(id);
+            const b = deB(v[r].fromBufferAttribute(pos, id).applyMatrix4(ms.matrixWorld));
+            if (!(b.x > -18.85 && b.x < -12.25 && b.y > 19.0 && b.y < 20.4 && b.z > -0.35 && b.z < 5.15)) { ok = false; break; }
+            v[r].copy(b);
+          }
+          if (!ok) continue;
+          for (let r = 0; r < 3; r++) { esc.pos.push(v[r].x + 18.76, v[r].y - 19.7, v[r].z + 0.29); esc.uv.push(uv ? uv.getX(ids[r]) : 0, uv ? uv.getY(ids[r]) : 0); }
+          if (!esc.mat) esc.mat = semCorte.get(Array.isArray(ms.material) ? ms.material[0] : ms.material) ?? null;
+        }
+      });
+      const L_ESC = 6.46, H_ESC = 5.4;
+      const g = new THREE.Group(); cena.scene.add(g);
+      // uma cópia da escada: f = escala; ponto(s, w, h) -> posição no Blender
+      const copiaEscada = (f: number, ponto: (s: number, w: number, h: number) => THREE.Vector3) => {
+        if (!esc.pos.length) return;
+        const arr = new Float32Array(esc.pos.length);
+        for (let q = 0; q < esc.pos.length; q += 3) { const p = B(...(ponto(esc.pos[q] * f, esc.pos[q + 1] * f, esc.pos[q + 2] * f).toArray() as [number, number, number])); arr[q] = p.x; arr[q + 1] = p.y; arr[q + 2] = p.z; }
+        const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.BufferAttribute(arr, 3)); geo.setAttribute("uv", new THREE.BufferAttribute(new Float32Array(esc.uv), 2)); geo.computeVertexNormals();
+        const m = new THREE.Mesh(geo, esc.mat ?? new THREE.MeshStandardMaterial({ color: 0x9a9a9a })); m.userData.piso = true; g.add(m);
+      };
+      // pisos de madeira dos andares de cima
+      const madeira = materialTextura("tabuas", 2, 2);
+      const tabua = (geo: THREE.BufferGeometry, z: number) => { const m = new THREE.Mesh(geo, madeira); m.rotation.x = -Math.PI / 2; m.position.y = B(0, 0, z).y; m.userData.piso = true; g.add(m); return m; };
+      const retangulo = (x0: number, x1: number, y0: number, y1: number, z: number) => {
+        const a = B(x0, y0, z), b = B(x1, y1, z);
+        const m = tabua(new THREE.PlaneGeometry(Math.abs(b.x - a.x), Math.abs(b.z - a.z)), z); m.position.x = (a.x + b.x) / 2; m.position.z = (a.z + b.z) / 2;
+      };
+      // forro de pedra dos corredores (as paredes do vão, na mesma textura): caixa fina
+      let matPedra: THREE.Material | null = null, uvPedra: THREE.Vector2 | null = null;
+      { const rc = new THREE.Raycaster(B(-20, 16, 1), B(-30, 16, 1).sub(B(-20, 16, 1)).normalize()); const h = rc.intersectObject(obj, true)[0];
+        if (h) { const ms = h.object as THREE.Mesh; const m0 = Array.isArray(ms.material) ? ms.material[h.face?.materialIndex ?? 0] : ms.material; matPedra = semCorte.get(m0) ?? m0; uvPedra = h.uv?.clone() ?? null; } }
+      const bloco = (cx: number, cy: number, cz: number, a: number, lx: number, ly: number, lz: number) => {
+        const geo = new THREE.BoxGeometry(lx * k, lz * k, ly * k);
+        if (uvPedra) { const n = geo.attributes.position.count, uv = new Float32Array(n * 2); for (let q = 0; q < n; q++) { uv[q * 2] = uvPedra.x; uv[q * 2 + 1] = uvPedra.y; } geo.setAttribute("uv", new THREE.BufferAttribute(uv, 2)); }
+        const m = new THREE.Mesh(geo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 })); m.position.copy(B(cx, cy, cz)); m.rotation.y = a; g.add(m);
+      };
+      const pl = (texto: string, x: number, y: number, z: number, aceso = true, tam = 0.45) => { const p = placa(texto, { tamanho: tam * k, largura: 700, cor: aceso ? "#f5d98f" : "#8a8a80" }); p.position.copy(B(x, y, z)); g.add(p); };
+      const nomeSala = (nome: string, andar: number) => { const s0 = castelo.find((x) => x.nome === nome && x.andar === andar); return s0 ? { texto: `${s0.mt}${porMateria.has(s0.mt) ? "" : " · ainda não estudada"}`, aceso: porMateria.has(s0.mt) } : { texto: "cômodo livre", aceso: false }; };
+      const PORTA = { larg: 0.95, alt: 1.55 }; // ~2 vezes a altura da pessoa
+      // ---- corredor DENTRO da muralha (na largura das alas: ~2,1), dando a volta no pátio. O portão desemboca nele;
+      // o pátio (vão interno) só se vê pelas portas. Parede de fora forrada de pedra; teto logo abaixo do telhado/adarve.
+      const X0 = -26.05, X1 = -12.0, Y0 = 8.92, Y1 = 22.99, RO = 3, LARG = 2.14, ZTETO = 4.8; // medido: as quatro alas têm 2,14 de largura (a parede de fora do modelo é a do corredor)
+      const anel = { cx: (X0 + X1) / 2, cy: (Y0 + Y1) / 2, hx: (X1 - X0) / 2, hy: (Y1 - Y0) / 2, r: RO };
+      const distAnel = (x: number, y: number) => { const qx = Math.abs(x - anel.cx) - (anel.hx - anel.r), qy = Math.abs(y - anel.cy) - (anel.hy - anel.r); return Math.hypot(Math.max(qx, 0), Math.max(qy, 0)) + Math.min(Math.max(qx, qy), 0) - anel.r; };
+      const contorno = (o: number, passos = 8) => { // retângulo arredondado afastado "o" da fachada do pátio
+        const pts: [number, number][] = [], r = RO + o;
+        const canto = (cx: number, cy: number, a0: number) => { for (let q = 0; q <= passos; q++) { const a = a0 + (q / passos) * (Math.PI / 2); pts.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); } };
+        canto(X1 - RO, Y0 + RO, -Math.PI / 2); canto(X1 - RO, Y1 - RO, 0); canto(X0 + RO, Y1 - RO, Math.PI / 2); canto(X0 + RO, Y0 + RO, Math.PI);
+        return pts;
+      };
+      noAnel = (b: THREE.Vector3) => { if (noPortao(b.x, b.y)) return false; if (b.z < CHAO + 0.05 || b.z > ZTETO - 0.05) return false; const d = distAnel(b.x, b.y); return d > 0.03 && d < LARG - 0.03; };
+      const PORTAO = { x0: -12.45, x1: -8.6, y0: 14.35, y1: 17.65, alt: 3.5 }; // o túnel do portão fica como no original
+      for (const yy of [14.5, 17.5]) vaos.push({ cx: -10.1, cy: yy, cz: CHAO + PORTA.alt / 2, a: 0, hx: 0.3, hy: 0.3, hz: PORTA.alt / 2 }); // portas do túnel para o corredor (entre as folhas abertas do portão e o arco de fora)
+      // teto do corredor
+      {
+        const fora = contorno(LARG), dentroC = contorno(0);
+        const sh = new THREE.Shape(fora.map(([x, y]) => { const v = B(x, y, ZTETO); return new THREE.Vector2(v.x, -v.z); }));
+        sh.holes.push(new THREE.Path(dentroC.map(([x, y]) => { const v = B(x, y, ZTETO); return new THREE.Vector2(v.x, -v.z); }).reverse()));
+        const tg = new THREE.ShapeGeometry(sh);
+        if (uvPedra) { const n = tg.attributes.position.count, uv = new Float32Array(n * 2); for (let q = 0; q < n; q++) { uv[q * 2] = uvPedra.x; uv[q * 2 + 1] = uvPedra.y; } tg.setAttribute("uv", new THREE.BufferAttribute(uv, 2)); }
+        const teto = new THREE.Mesh(tg, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); teto.rotation.x = -Math.PI / 2; teto.position.y = B(0, 0, ZTETO).y; g.add(teto);
+      }
+      // parede de fora do corredor, em pedaços: aberta nas passagens para as torres e no portão
+      const passagens: { sx: number; sy: number; tx: number; ty: number }[] = [];
+      const naPassagem = (x: number, y: number) => passagens.some((pp) => { const dx = pp.tx - pp.sx, dy = pp.ty - pp.sy, L = Math.hypot(dx, dy), tt = ((x - pp.sx) * dx + (y - pp.sy) * dy) / L, d = Math.abs(-(x - pp.sx) * dy + (y - pp.sy) * dx) / L; return tt > -0.2 && tt < L + 0.2 && d < PORTA.larg / 2 + 0.05; });
+      const noPortao = (x: number, y: number) => x > PORTAO.x0 && x < PORTAO.x1 && y > PORTAO.y0 && y < PORTAO.y1;
+      const forrarFora = () => {
+        const pts = contorno(LARG + 0.06, 10);
+        for (let q = 0; q < pts.length; q++) {
+          const [ax, ay] = pts[q], [bx, by] = pts[(q + 1) % pts.length], L = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.ceil(L / 0.35));
+          for (let m = 0; m < n; m++) {
+            const x0 = ax + ((bx - ax) * m) / n, y0 = ay + ((by - ay) * m) / n, x1 = ax + ((bx - ax) * (m + 1)) / n, y1 = ay + ((by - ay) * (m + 1)) / n, mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
+            const a = Math.atan2(y1 - y0, x1 - x0), comp = Math.hypot(x1 - x0, y1 - y0) + 0.02;
+            const base = noPortao(mx, my) ? CHAO + PORTAO.alt : naPassagem(mx, my) ? CHAO + PORTA.alt : CHAO;
+            bloco(mx, my, (base + ZTETO) / 2, a, comp, 0.1, ZTETO - base);
+          }
+        }
+      };
+      // passagem: do ponto S (pátio ou sala) até o centro da torre T (recorta e forra o trecho dentro da muralha)
+      const passagem = (sx: number, sy: number, tx: number, ty: number, r: number) => {
+        const dx = tx - sx, dy = ty - sy, L = Math.hypot(dx, dy), a = Math.atan2(dy, dx);
+        passagens.push({ sx, sy, tx, ty });
+        vaos.push({ cx: (sx + tx) / 2, cy: (sy + ty) / 2, cz: CHAO + PORTA.alt / 2, a, hx: L / 2, hy: PORTA.larg / 2, hz: PORTA.alt / 2 });
+        // forro: do ponto onde o raio encontra a primeira parede até a parede da torre
+        const rc = new THREE.Raycaster(B(sx, sy, CHAO + 0.6), B(tx, ty, CHAO + 0.6).sub(B(sx, sy, CHAO + 0.6)).normalize()); const h = rc.intersectObject(obj, true)[0];
+        const d0 = h ? Math.min(L - r, h.distance / k) : 0, d1 = L - r * 0.9;
+        if (d1 - d0 > 0.6) {
+          const m0 = (d0 + d1) / 2, mx = sx + Math.cos(a) * m0, my = sy + Math.sin(a) * m0, nx = -Math.sin(a), ny = Math.cos(a), comp = d1 - d0;
+          for (const l of [-1, 1]) bloco(mx + nx * l * (PORTA.larg / 2 + 0.04), my + ny * l * (PORTA.larg / 2 + 0.04), CHAO + PORTA.alt / 2, a, comp, 0.08, PORTA.alt);
+          bloco(mx, my, CHAO + PORTA.alt + 0.04, a, comp, PORTA.larg + 0.16, 0.08);
+        }
+      };
+      // ---- torres: interior oco, andares de madeira e a escada do modelo curvada em caracol junto à parede
+      const TORRES: { nome: string; x: number; y: number; r: number; topo: number; pS: [number, number] }[] = [
+        { nome: "Torre de Direito Penal", x: -29.353, y: 20.089, r: 1.62, topo: 16, pS: [-27.1, 18.4] },
+        { nome: "Torre de Direito Civil", x: -29.411, y: 12.586, r: 1.62, topo: 16, pS: [-27.1, 14.2] },
+        { nome: "Torre NO", x: -26.16, y: 25.517, r: 1.72, topo: 9.9, pS: [-25.92, 22.86] },
+        { nome: "Torre SO", x: -26.223, y: 6.713, r: 1.6, topo: 9.9, pS: [-25.92, 9.06] },
+        { nome: "Torre NE", x: -11.548, y: 25.795, r: 1.78, topo: 7.2, pS: [-12.13, 22.86] },
+        { nome: "Torre SE", x: -11.548, y: 6.414, r: 1.76, topo: 7.2, pS: [-12.13, 9.06] },
+      ];
+      const H_ANDAR = 3.0, fT = H_ANDAR / H_ESC;
+      for (const tw of TORRES) {
+        vaos.push({ cil: true, cx: tw.x, cy: tw.y, r: tw.r * 0.96, z0: CHAO + 0.04, z1: tw.topo });
+        passagem(tw.pS[0], tw.pS[1], tw.x, tw.y, tw.r);
+        const porta = Math.atan2(tw.pS[1] - tw.y, tw.pS[0] - tw.x);
+        let nAnd = 1; while (nAnd < 3 && CHAO + nAnd * H_ANDAR + 1.3 < tw.topo) nAnd++;
+        const Rc = tw.r - (1.3 * fT) / 2 - 0.1, varre = (L_ESC * fT) / Rc;
+        let th0 = porta + 0.55;
+        // placa da porta (do lado de fora, no pátio ou na sala)
+        const t1 = nomeSala(tw.nome, 1);
+        pl(`${t1.texto}${nAnd > 1 ? " · 1º andar" : ""}`, tw.pS[0], tw.pS[1], CHAO + PORTA.alt + 0.45, t1.aceso, 0.32);
+        for (let andar = 1; andar <= nAnd; andar++) {
+          const z = CHAO + (andar - 1) * H_ANDAR, ti = nomeSala(tw.nome, andar);
+          pl(`${ti.texto}${nAnd > 1 ? ` · ${andar}º andar` : ""}`, tw.x, tw.y, z + 1.6, ti.aceso);
+          if (andar > 1) { // piso com o vão por onde a escada chega
+            const chegou = th0 - 0.35; // onde a escada de baixo termina; o vão fica sobre a parte alta dela
+            const pie = new THREE.CircleGeometry(tw.r * k, 40, chegou, Math.PI * 2 - varre * 0.6);
+            const m = tabua(pie, z); const c0 = B(tw.x, tw.y, z); m.position.x = c0.x; m.position.z = c0.z;
+            const nucleo = new THREE.CircleGeometry((Rc - 0.65 * fT - 0.03) * k, 24);
+            const m2 = tabua(nucleo, z); m2.position.x = c0.x; m2.position.z = c0.z;
+          }
+          if (andar < nAnd) {
+            const a0 = th0;
+            copiaEscada(fT, (s0, w, h) => { const th = a0 + s0 / Rc, rr = Rc + w; return new THREE.Vector3(tw.x + Math.cos(th) * rr, tw.y + Math.sin(th) * rr, z + h); });
+            th0 = a0 + varre + 0.35;
+          }
+        }
+      }
+      void forrarFora; // não precisa: a parede de fora do corredor é a própria parede do castelo
+      // ---- alas: oeste (Portaria) e sul (Muralha Sul); porta no pátio, 2 andares com a escada do modelo, reta, junto à parede
+      const ALAS = [
+        { nome: "Portaria", x0: -28.2, x1: -26.05, y0: 12.91, y1: 19.03, porta: { x: -26.05, y: 15.0, a: 0 }, escada: { sx: -26.45, sy: 15.9, a: Math.PI / 2 }, abre: [-26.85, -26.05, 17.1, 19.03] },
+        { nome: "Muralha Sul", x0: -22.09, x1: -15.97, y0: 6.78, y1: 8.92, porta: { x: -17.0, y: 8.92, a: Math.PI / 2 }, escada: { sx: -21.9, sy: 7.18, a: 0 }, abre: [-20.7, -18.9, 6.78, 7.58] },
+      ];
+      const H_ALA = 2.5, fA = H_ALA / H_ESC;
+      for (const al of ALAS) {
+        vaos.push({ cx: (al.x0 + al.x1) / 2, cy: (al.y0 + al.y1) / 2, cz: (CHAO + 4.87) / 2, a: 0, hx: (al.x1 - al.x0) / 2 - 0.05, hy: (al.y1 - al.y0) / 2 - 0.05, hz: (4.87 - CHAO) / 2 - 0.05 });
+        vaos.push({ cx: al.porta.x, cy: al.porta.y, cz: CHAO + PORTA.alt / 2, a: al.porta.a, hx: 0.6, hy: PORTA.larg / 2, hz: PORTA.alt / 2 });
+        const fora = al.porta.a === 0 ? [al.porta.x + 0.7, al.porta.y] : [al.porta.x, al.porta.y + 0.7];
+        const t1 = nomeSala(al.nome, 1), t2 = nomeSala(al.nome, 2);
+        pl(`${t1.texto} · 1º andar`, fora[0], fora[1], CHAO + PORTA.alt + 0.45, t1.aceso, 0.32);
+        const cx = (al.x0 + al.x1) / 2, cy = (al.y0 + al.y1) / 2;
+        pl(`${t1.texto} · 1º andar`, cx, cy, CHAO + 1.5, t1.aceso);
+        pl(`${t2.texto} · 2º andar`, cx, cy, CHAO + H_ALA + 1.5, t2.aceso);
+        const e = al.escada, ca = Math.cos(e.a), sa = Math.sin(e.a);
+        copiaEscada(fA, (s0, w, h) => new THREE.Vector3(e.sx + ca * s0 - sa * w, e.sy + sa * s0 + ca * w, CHAO + h));
+        // piso do 2º andar com a abertura sobre a parte alta da escada
+        const z = CHAO + H_ALA, [ax0, ax1, ay0, ay1] = al.abre;
+        if (al.nome === "Portaria") { retangulo(al.x0, ax0, al.y0, al.y1, z); retangulo(ax0, ax1, al.y0, ay0, z); }
+        else { retangulo(al.x0, al.x1, ay1, al.y1, z); retangulo(al.x0, ax0, al.y0, ay1, z); retangulo(ax1, al.x1, al.y0, ay1, z); }
+      }
+      // ---- o recorte na GPU: o fragmento do castelo que cai dentro de um vão não é desenhado
+      const N = 24, uA = Array.from({ length: N }, () => new THREE.Vector4()), uB = Array.from({ length: N }, () => new THREE.Vector4());
+      vaos.slice(0, N).forEach((v, q) => { if ("cil" in v) { uA[q].set(v.cx, v.cy, v.z0, v.z1); uB[q].set(v.r, 0, 0, 1); } else { uA[q].set(v.cx, v.cy, v.cz, v.a); uB[q].set(v.hx, v.hy, v.hz, 0); } });
+      const uS = new THREE.Vector3(BSX / t.x, BSY / t.z, BSZ / t.y), uOff = new THREE.Vector3(BX0 - lb.min.x * uS.x, BY0 + lb.max.z * uS.y, BZ0 - lb.min.y * uS.z);
+      const uniforms = { uVaoA: { value: uA }, uVaoB: { value: uB }, uNVao: { value: Math.min(N, vaos.length) }, uS: { value: uS }, uOff: { value: uOff },
+        uAnel: { value: new THREE.Vector4(anel.cx, anel.cy, anel.hx, anel.hy) }, uAnel2: { value: new THREE.Vector4(anel.r, LARG, CHAO + 0.05, ZTETO - 0.05) }, uPortao: { value: new THREE.Vector4(PORTAO.x0, PORTAO.x1, PORTAO.y0, PORTAO.y1) } };
+      for (const m of mats) {
+        m.onBeforeCompile = (sh) => {
+          Object.assign(sh.uniforms, uniforms);
+          sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundoV;").replace("#include <project_vertex>", "#include <project_vertex>\nvMundoV = (modelMatrix * vec4(transformed, 1.0)).xyz;");
+          sh.fragmentShader = sh.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec3 vMundoV;\nuniform vec4 uVaoA[${N}];\nuniform vec4 uVaoB[${N}];\nuniform int uNVao;\nuniform vec3 uS;\nuniform vec3 uOff;\nuniform vec4 uAnel;\nuniform vec4 uAnel2;\nuniform vec4 uPortao;`)
+            .replace("#include <clipping_planes_fragment>", `#include <clipping_planes_fragment>
+            { vec3 bq = vec3(uOff.x + vMundoV.x * uS.x, uOff.y - vMundoV.z * uS.y, uOff.z + vMundoV.y * uS.z);
+              bool portao = bq.x > uPortao.x && bq.x < uPortao.y && bq.y > uPortao.z && bq.y < uPortao.w;
+              if (!portao && bq.z > uAnel2.z && bq.z < uAnel2.w) { vec2 qa = abs(bq.xy - uAnel.xy) - (uAnel.zw - vec2(uAnel2.x)); float da = length(max(qa, 0.0)) + min(max(qa.x, qa.y), 0.0) - uAnel2.x; if (da > 0.03 && da < uAnel2.y - 0.03) discard; }
+              for (int i = 0; i < ${N}; i++) { if (i >= uNVao) break; vec4 A = uVaoA[i]; vec4 Bq = uVaoB[i];
+                if (Bq.w > 0.5) { if (bq.z > A.z && bq.z < A.w && length(bq.xy - A.xy) < Bq.x) discard; }
+                else { vec2 d = bq.xy - A.xy; float c = cos(A.w), sn = sin(A.w); if (abs(c * d.x + sn * d.y) < Bq.x && abs(-sn * d.x + c * d.y) < Bq.y && abs(bq.z - A.z) < Bq.z) discard; } } }`);
+        };
+        m.customProgramCacheKey = () => "vaos-castelo";
+        m.needsUpdate = true;
+      }
+      g.updateMatrixWorld(true);
+      const livre = (p: THREE.Vector3) => dentro(deB(p));
+      mundo.livre = livre; cena.andar.ignorar = livre;
+      if (import.meta.env.DEV) Object.assign(window, { __deB: deB, __B: B, __livre: livre, __esc: esc.pos.length });
+      cena.andar.colisores = [obj, g];
+      const chao: THREE.Object3D[] = []; g.traverse((o) => { if (o.userData.piso) chao.push(o); }); mundo.chaoExtra = chao;
+    }
+
     // ---------- interiores (mesma cena, sob o livro): um corredor por prédio, com os cômodos das matérias dos dois lados ----------
     function construirInteriores(lugar: Map<string, { e: Estrutura; andar: number }>, estruturasCastelo: Estrutura[] = []) {
       if (!mundo.livro) return;
@@ -449,92 +700,16 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           const pl2 = placa(c.mt, { tamanho: u * 1.4, largura: 700 }); pl2.position.set(cx + lado * (W / 2 - 0.3), H * 0.8, -zc); g.add(pl2); // nome na parede do fundo do cômodo
         });
         g.updateMatrixWorld(true);
-        const inicio = new THREE.Vector3(0, u, -u * 1.5).add(g.position);
-        portas.push({ entrada: ala.entrada, inicio, saida: new THREE.Vector3(0, 0, 0).add(g.position), olhar: new THREE.Vector3(0, u, -u * 4).add(g.position) });
+        const inicio = new THREE.Vector3(0, mundo.pessoa, -u * 1.5).add(g.position);
+        portas.push({ entrada: ala.entrada, inicio, saida: new THREE.Vector3(0, 0, 0).add(g.position), olhar: new THREE.Vector3(0, mundo.pessoa, -u * 4).add(g.position) });
       });
 
       // o castelo por dentro segue a planta de fora: anel de corredores pela muralha e uma sala redonda em cada torre, com andares
-      if (castelo.length && mundo.centroCastelo) {
-        const doCasteloE = [...porPredio.keys()].filter(doCastelo);
-        const todas = estruturasCastelo.length ? estruturasCastelo : doCasteloE;
-        const cc = mundo.centroCastelo;
-        const ang = (e: Estrutura) => { const c = e.caixa.getCenter(new THREE.Vector3()); return Math.atan2(c.z - cc.z, c.x - cc.x); };
-        const anel = [...todas].sort((a, b) => ang(a) - ang(b));
-        const pts0 = anel.map((e) => e.caixa.getCenter(new THREE.Vector3()).sub(cc).setY(0));
-        const dmed = pts0.reduce((acc, p, i) => acc + p.distanceTo(pts0[(i + 1) % pts0.length]), 0) / pts0.length;
-        const S = (u * 16) / Math.max(dmed, 0.001); // escala: entre duas torres vizinhas, ~16 passos
-        const g = new THREE.Group(); g.position.set(-u * 200, base, 0); cena.scene.add(g);
-        const pts = pts0.map((p) => p.clone().multiplyScalar(S));
-        const HT = H * 1.25, R = u * 4.2;
-        const salaDe = new Map<Estrutura, { mt: string; andar: number }[]>();
-        for (const x of castelo) { const e = anel.find((q) => q.nome === x.nome); if (e) salaDe.set(e, [...(salaDe.get(e) ?? []), { mt: x.mt, andar: x.andar }]); }
-        // pátio central a céu aberto: o vão no meio do castelo
-        const forma = new THREE.Shape(pts.map((p) => new THREE.Vector2(p.x * 0.78, -p.z * 0.78)));
-        const patio = new THREE.Mesh(new THREE.ShapeGeometry(forma), new THREE.MeshStandardMaterial({ color: 0x5a7a46, roughness: 1 }));
-        patio.rotation.x = -Math.PI / 2; patio.position.y = -0.02; patio.userData.piso = true; g.add(patio);
-        const solPatio = new THREE.DirectionalLight(0xfff2d8, 0.9); solPatio.position.set(0, H * 6, 0); solPatio.target.position.set(0, 0, 0); g.add(solPatio, solPatio.target);
-        // corredores do anel (de uma torre à seguinte)
-        pts.forEach((a, i) => {
-          const b = pts[(i + 1) % pts.length], dir = b.clone().sub(a), L = dir.length() - R * 1.6; if (L <= 0) return;
-          const meio = a.clone().add(b).multiplyScalar(0.5), giro = Math.atan2(dir.x, dir.z);
-          const seg = new THREE.Group(); seg.position.copy(meio); seg.rotation.y = giro; g.add(seg);
-          const piso = new THREE.Mesh(new THREE.PlaneGeometry(CW, L), matI("tabuas", 1, L / CW)); piso.rotation.x = -Math.PI / 2; piso.userData.piso = true; seg.add(piso);
-          const teto = piso.clone(); teto.rotation.x = Math.PI / 2; teto.position.y = H; seg.add(teto);
-          // parede de fora inteira; a de dentro (voltada ao pátio) com janelas
-          const ladoPatio = (() => { const n = new THREE.Vector3(Math.cos(giro), 0, -Math.sin(giro)); return n.dot(meio.clone().negate()) > 0 ? 1 : -1; })();
-          [-1, 1].forEach((l) => {
-            if (l !== ladoPatio) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.2, H, L), matI("muralha", L / (u * 3), 1)); m.position.set(l * CW / 2, H / 2, 0); seg.add(m); return; }
-            const nJ = Math.max(1, Math.floor(L / (u * 4))), passo = L / nJ;
-            for (let q = 0; q < nJ; q++) {
-              const z0 = -L / 2 + q * passo;
-              const peit = new THREE.Mesh(new THREE.BoxGeometry(0.2, H * 0.35, passo), matI("muralha", passo / (u * 3), 0.35)); peit.position.set(l * CW / 2, H * 0.175, z0 + passo / 2); seg.add(peit);
-              const verga = new THREE.Mesh(new THREE.BoxGeometry(0.2, H * 0.25, passo), matI("muralha", passo / (u * 3), 0.25)); verga.position.set(l * CW / 2, H * 0.875, z0 + passo / 2); seg.add(verga);
-              const pilar = new THREE.Mesh(new THREE.BoxGeometry(0.2, H * 0.4, passo * 0.35), matI("muralha", 0.4, 0.4)); pilar.position.set(l * CW / 2, H * 0.55, z0 + passo * 0.175); seg.add(pilar);
-            }
-          });
-          /* sem luz pontual: muitas derrubam a fluidez */
-        });
-        // salas redondas nas torres (e salas na portaria e na muralha), com os andares empilhados
-        anel.forEach((e, i) => {
-          const c = pts[i], salas = (salaDe.get(e) ?? []).sort((a, b) => a.andar - b.andar), nAnd = Math.max(1, ...salas.map((x) => x.andar));
-          for (let andar = 1; andar <= nAnd; andar++) {
-            const y = (andar - 1) * HT * 1.4;
-            const sala = new THREE.Group(); sala.position.set(c.x, y, c.z); g.add(sala);
-            const piso = new THREE.Mesh(new THREE.CircleGeometry(R, 28), matI("tabuas", 3, 3)); piso.rotation.x = -Math.PI / 2; piso.userData.piso = true; sala.add(piso);
-            const teto = piso.clone(); teto.rotation.x = Math.PI / 2; teto.position.y = HT; sala.add(teto);
-            // parede redonda com vão de porta voltado para o centro (o corredor) no térreo
-            const vao = andar === 1 ? 0.55 : 0, rumo = Math.atan2(-c.x, -c.z);
-            const pr = new THREE.Mesh(new THREE.CylinderGeometry(R, R, HT, 32, 1, true, rumo + vao / 2 + Math.PI / 2, Math.PI * 2 - vao), matI("muralha", 6, 1));
-            (pr.material as THREE.MeshStandardMaterial).side = THREE.DoubleSide; pr.position.y = HT / 2; sala.add(pr);
-            /* sem luz pontual: muitas derrubam a fluidez */
-            const s0 = salas.find((x) => x.andar === andar);
-            const texto = s0 ? `${s0.mt}${porMateria.has(s0.mt) ? "" : " · ainda não estudada"}` : "(cômodo livre)";
-            const pl = placa(`${e.nome ?? ""}${nAnd > 1 ? ` · ${andar}º andar` : ""}`, { tamanho: u * 0.8, largura: 700 }); pl.position.set(0, HT * 0.92, 0); sala.add(pl);
-            const pl2 = placa(texto, { tamanho: u * 1.2, largura: 700, cor: s0 && porMateria.has(s0.mt) ? "#f5d98f" : "#8a8a80" }); pl2.position.set(0, HT * 0.62, 0); sala.add(pl2);
-            // escada em caracol de verdade, encostada na parede (do lado oposto à porta), até o andar de cima
-            if (andar < nAnd) {
-              const n = 16, subida = HT * 1.4, giroTotal = Math.PI * 1.5, r = R * 0.62;
-              for (let k = 0; k < n; k++) {
-                const a = rumo + Math.PI * 0.35 + (k / n) * giroTotal;
-                const degrau = new THREE.Mesh(new THREE.BoxGeometry(u * 0.9, subida / n, u * 1.5), matI("tabuas", 1, 1));
-                degrau.position.set(Math.sin(a) * r, (k + 0.5) * (subida / n), Math.cos(a) * r);
-                degrau.rotation.y = a; degrau.userData.piso = true; sala.add(degrau);
-              }
-              const corrimao = new THREE.Mesh(new THREE.CylinderGeometry(u * 0.12, u * 0.12, subida + HT * 0.3, 10), matI("tabuas", 1, 2));
-              corrimao.position.set(0, subida / 2, 0); sala.add(corrimao); // eixo central da escada
-            }
-          }
-        });
-        // a entrada do castelo por dentro fica na portaria (ou na primeira sala do anel)
-        const iPort = Math.max(0, anel.findIndex((e) => e.nome === "Portaria"));
-        const cp = pts[iPort], foraP = cp.clone().normalize();
-        const saidaLocal = cp.clone().add(foraP.clone().multiplyScalar(R * 0.85));
-        const saidaM = new THREE.Mesh(new THREE.BoxGeometry(u * 2, H * 0.9, 0.1), new THREE.MeshStandardMaterial({ color: 0xffe2a0, emissive: 0xffc060, emissiveIntensity: 1.2 }));
-        saidaM.position.set(saidaLocal.x, H * 0.45, saidaLocal.z); saidaM.lookAt(new THREE.Vector3(0, H * 0.45, 0)); g.add(saidaM);
-        const ps = placa("Saída · Castelo da Magistratura", { tamanho: u * 0.9, largura: 700 }); ps.position.set(saidaLocal.x, H * 1.05, saidaLocal.z); g.add(ps);
-        g.updateMatrixWorld(true);
-        const inicio = cp.clone().add(foraP.clone().multiplyScalar(R * 0.4)).setY(u).add(g.position);
-        portas.unshift({ entrada: mundo.portaria ?? cc, inicio, saida: saidaLocal.clone().add(g.position), olhar: new THREE.Vector3(0, u, 0).add(g.position) });
+      if (castelo.length && mundo.centroCastelo && mundo.obj) {
+        const porNome = new Map<string, THREE.Vector3>(); for (const e of porPredio.keys()) if (e.nome) porNome.set(e.nome, e.caixa.getCenter(new THREE.Vector3()));
+        void estruturasCastelo;
+        void porNome;
+        construirCasteloReal(mundo.obj, castelo);
       }
 
       // portas: chegar à entrada de um prédio (andando) leva ao corredor dele; a porta de saída devolve para fora, de frente para o prédio
@@ -549,10 +724,10 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       cena.animar.push(() => {
         if (!mundo.ativo || mundo.onde !== "dentro") return;
         const c = cena.camera.position;
-        rayI.set(new THREE.Vector3(c.x, c.y + u * 0.45, c.z), new THREE.Vector3(0, -1, 0)); // pisa no degrau logo abaixo dos pés
+        rayI.set(new THREE.Vector3(c.x, c.y - mundo.pessoa * 0.4, c.z), new THREE.Vector3(0, -1, 0)); // pisa no degrau logo abaixo dos pés
         const h = rayI.intersectObjects(chaoInterior, false)[0];
         if (!h) return;
-        const dy = h.point.y + u - c.y;
+        const dy = h.point.y + mundo.pessoa - c.y;
         c.y += dy * 0.35; cena.controls.target.y += dy * 0.35;
       });
       cena.animar.push(() => {
@@ -573,25 +748,16 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
               const centro = mundo.centroCastelo ?? p.entrada;
               const fora = p.entrada.clone().sub(atual === 0 ? centro : p.entrada.clone().add(new THREE.Vector3(0, 0, -1))).setY(0).normalize();
               const pos = p.entrada.clone().add(fora.clone().multiplyScalar(u * 6));
-              cena.camera.position.set(pos.x, p.entrada.y + u, pos.z);
-              cena.controls.target.set(pos.x - fora.x * 2, p.entrada.y + u, pos.z - fora.z * 2);
+              cena.camera.position.set(pos.x, p.entrada.y + mundo.pessoa, pos.z);
+              cena.controls.target.set(pos.x - fora.x * mundo.pessoa * 1.5, p.entrada.y + mundo.pessoa, pos.z - fora.z * mundo.pessoa * 1.5);
               ocupado = false;
             });
           }
         }
       });
     }
-    // chegar perto de uma torre acesa leva para dentro do cômodo (como atravessar a porta)
-    let entrou = false;
-    const centros = [...topo.entries()].filter(([mt]) => porMateria.has(mt));
-    cena.animar.push(() => {
-      if (entrou || mundo.ativo) return;
-      for (const [mt, p] of centros) {
-        if (variosAndares.has(mt)) continue; // em torre de vários andares, entra-se pela placa do andar
-        const c = cena.camera.position;
-        if (Math.hypot(c.x - p.x, c.z - p.z) < (modelo ? 12 : 9) && c.y < p.y + 6) { entrou = true; tocar("virar"); onSala(mt); return; }
-      }
-    });
+    // chegar perto de uma torre NÃO troca de cena: entra-se andando, pelos vãos do próprio castelo
+    void variosAndares;
     if (estruturas) construirInteriores(lugar, estruturas.filter((e) => /^(Torre|Portaria|Muralha)/.test(e.nome ?? "")));
     // fios entre os cômodos (torres): decisões vigentes que ligam uma matéria a outra
     const lig = ligacoesEntreMaterias(porMateria, m.juris);
