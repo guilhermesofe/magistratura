@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { ArrowLeft, Building2, Castle, Eye, Footprints, Map as MapaIcone, RotateCcw } from "lucide-react";
 import { confere, type JurisJogo } from "../../conteudo";
 import { RITMO_INICIAL, responder, tocar, type Ritmo } from "../../jogos/motor";
-import { TIPOS_MOVEL, arvore, cadeira, caixa, casa as casaImovel, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, poste, quadro, tapete, type Cena } from "../../jogos/cena3d";
+import { TIPOS_MOVEL, arvore, cadeira, caixa, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, quadro, tapete, type Cena } from "../../jogos/cena3d";
 import { lerArquivo, lerPreferencia, salvarPreferencia } from "../../db";
 import { invoke } from "@tauri-apps/api/core";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
@@ -281,18 +281,10 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     });
     }
     if (!modelo) montarComodos(null);
-    // vila ao pé do morro: imóveis de vários tamanhos e estilos ao longo da estrada
-    caixa(cena.scene, 10, 0.06, 240, 0x5a5448, 0, 0.04, 150);
-    let sem = 1;
-    for (let z = 75; z <= 260; z += 15) {
-      casaImovel(cena.scene, -20 - (sem % 4) * 2, z, Math.PI / 2, sem++); casaImovel(cena.scene, 20 + (sem % 4) * 2, z, -Math.PI / 2, sem++);
-      poste(cena.scene, -7, z); poste(cena.scene, 7, z + 7);
-    }
-    for (let k = 0; k < 30; k++) { const x = (k % 2 ? 1 : -1) * (50 + (k % 5) * 22), z = 110 + Math.floor(k / 5) * 24; casaImovel(cena.scene, x, z, (k % 4) * (Math.PI / 2), 50 + k); }
     // floresta em volta
-    for (let i = 0; i < 180; i++) {
+    for (let i = 0; i < 260; i++) {
       const x = ((i * 97) % 760) - 380, z = ((i * 61) % 760) - 380;
-      const livre = Math.hypot(x - CENTRO.x, z - CENTRO.z) > 125 && Math.hypot(x + 200, z + 60) > 115 && !(Math.abs(x) < 170 && z > 60 && z < 280);
+      const livre = Math.hypot(x - CENTRO.x, z - CENTRO.z) > 125 && Math.hypot(x + 200, z + 60) > 115;
       if (livre) arvore(cena.scene, x, z, i);
     }
     return () => cena.destruir();
