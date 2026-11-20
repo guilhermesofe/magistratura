@@ -20,7 +20,7 @@ const ROT: Record<Tipo, string> = { tema: "Tema", subitem: "Subitem", detalhe: "
  * atribuir cada tema, subitem, conceito e decisão a um móvel ou ponto da cripta. Escolha no painel e clique na sala;
  * depois, arraste para ajustar. Tudo fica salvo.
  */
-export default function SalaAtribuir({ cena, arquivo, juris }: { cena: Cena; arquivo: string; juris: JurisJogo[] }) {
+export default function SalaAtribuir({ cena, arquivo, juris, nome, subtitulo }: { cena: Cena; arquivo: string; juris: JurisJogo[]; nome: string; subtitulo: string }) {
   const [aulas, setAulas] = useState<AulaSala[]>([]);
   const [pos, setPos] = useState<Record<string, [number, number, number]>>({});
   const [carregado, setCarregado] = useState(false);
@@ -100,8 +100,8 @@ export default function SalaAtribuir({ cena, arquivo, juris }: { cena: Cena; arq
     <>
       <div className="absolute right-3 top-3 flex max-h-[594px] w-[min(330px,80%)] flex-col rounded-lg bg-black/70 text-[12px] backdrop-blur">
         <div className="border-b border-white/10 p-2.5">
-          <div className="font-display text-[15px] font-extrabold">St Olave's Church</div>
-          <div className="text-white/55">1º andar da Torre de Direito Penal · Intensivo I</div>
+          <div className="font-display text-[15px] font-extrabold">{nome}</div>
+          <div className="text-white/55">{subtitulo}</div>
           <div className="mt-1.5 h-1.5 overflow-hidden rounded bg-white/10"><div className="h-full bg-[#e2b553]" style={{ width: `${(colocados / Math.max(1, itens.length)) * 100}%` }} /></div>
           <div className="mt-1 text-white/60">{colocados} de {itens.length} itens colocados na sala</div>
           <div className="mt-2 flex items-center gap-1 rounded bg-white/10 px-2"><Search size={12} /><input value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Buscar tema, conceito, súmula…" aria-label="Buscar item" className="w-full bg-transparent py-1 outline-none" /></div>

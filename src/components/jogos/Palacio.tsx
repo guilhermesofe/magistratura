@@ -190,7 +190,7 @@ const ESTILO_SALA: Record<string, "cripta" | "biblioteca" | "pedra" | "nobre"> =
 export const nomeDoComodo = (materia: string) => {
   const e = ESTILO_SALA[materia] ?? (["biblioteca", "pedra", "nobre"] as const)[materia.length % 3];
   const m = (materia.startsWith("Direitos") ? "dos " : materia.startsWith("Formação") ? "da " : "do ") + materia;
-  if (materia === "Direito Penal") return "St Olave's Church · 1º andar da Torre de Direito Penal";
+  if (materia === "Direito Penal") return "Torre de Direito Penal";
   return e === "cripta" ? `Cripta ${m}` : e === "biblioteca" ? `Biblioteca ${m}` : e === "pedra" ? `Salão de Pedra ${m}` : `Sala Nobre ${m}`;
 };
 /** Marcador da rota na cripta: lanterna de ferro com chama. */
@@ -394,6 +394,10 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
   const [fase, setFase] = useState<Fase | null>(null);
   const [cenaPronta, setCenaPronta] = useState<Cena | null>(null);
   const ehCripta = (ESTILO_SALA[materia] ?? "") === "cripta";
+  // Torre de Direito Penal: 1º andar = St Olave's Church (Intensivo I); 2º andar = Fortaleza de Najac (Intensivo II)
+  const [andar, setAndar] = useState<1 | 2>(1);
+  const ANDARES = { 1: { nome: "St Olave's Church", modelo: "/modelos/cripta.glb", arquivo: "penal-intensivo-i", curso: "Intensivo I" }, 2: { nome: "Fortaleza de Najac", modelo: "/modelos/najac.glb", arquivo: "penal-intensivo-ii", curso: "Intensivo II" } } as const;
+  const andarAtual = ANDARES[andar];
   const [passo, setPasso] = useState(0);
   const [salvo, setSalvo] = useState<Salvo>({ imagens: {}, fase: 0, degrau: 0, volta: null });
   const [txt, setTxt] = useState("");
@@ -447,7 +451,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     porta(cena.scene, -L + 4.5, L - 0.45, Math.PI);
     // casca de pedra real: a cripta escaneada de St Olave's (artfletch, CC-BY 4.0) vira o salão; piso e paredes desenhados saem
     const casca = cena.scene.children.slice(antesDaCasca);
-    if (estilo === "cripta") modeloReal("/modelos/cripta.glb", 1).then((cr) => {
+    if (estilo === "cripta") modeloReal(andarAtual.modelo, 1).then((cr) => {
       if (!cr) return;
       const t = new THREE.Box3().setFromObject(cr).getSize(new THREE.Vector3());
       const esc = (lado * 1.08) / Math.min(t.x, t.z);
@@ -556,9 +560,9 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     cena.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh && !o.userData.arrasta) cena.pousos.push(o); });
     setCenaPronta(cena);
     cena.camera.position.set(0, lado * 0.75, lado * 0.85);
-    if (estilo === "cripta") { cena.camera.position.set(0, 9, lado * 0.42); cena.controls.target.set(0, 3, 0); cena.controls.maxDistance = lado * 0.48; } // dentro da cripta, à altura dos olhos
+    if (estilo === "cripta") { cena.camera.position.set(0, 9, lado * 0.42); cena.controls.target.set(0, 3, 0); cena.controls.maxDistance = lado * 2.5; } // dentro da cripta, à altura dos olhos
     return () => cena.destruir();
-  }, [locais, materia, posProntas]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [locais, materia, posProntas, andar]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const ordem = fase === "inverso" ? [...locais.keys()].reverse() : [...locais.keys()];
   const atual = fase ? locais[ordem[passo]] : null;
@@ -594,7 +598,16 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     <div className="relative">
       <div ref={ref} className="h-[620px] w-full" />
       <button onClick={onVoltar} className="absolute left-4 top-4 flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><ArrowLeft size={14} /> Mapa dos palácios</button>
-      {ehCripta && cenaPronta && <SalaAtribuir cena={cenaPronta} arquivo="penal-intensivo-i" juris={juris} />}
+      {ehCripta && cenaPronta && <SalaAtribuir key={andarAtual.arquivo} cena={cenaPronta} arquivo={andarAtual.arquivo} nome={andarAtual.nome} subtitulo={`${andar}º andar da Torre de Direito Penal · ${andarAtual.curso}`} juris={juris} />}
+      {ehCripta && (
+        <div className="absolute left-4 top-14 z-20 flex flex-col gap-1 rounded-lg bg-black/60 p-1 text-[12px]">
+          {([1, 2] as const).map((n) => (
+            <button key={n} onClick={() => { setCenaPronta(null); setAndar(n); }} className={`rounded-md px-3 py-1.5 ${andar === n ? "bg-[#e2b553] font-semibold text-black" : "hover:bg-white/10"}`}>
+              {n}º andar · {ANDARES[n].nome}
+            </button>
+          ))}
+        </div>
+      )}
       {!fase && !ehCripta && (
         <div className="jogo-entra absolute right-3 top-3 w-[min(250px,70%)] rounded-lg bg-black/55 p-2.5 text-[12px] backdrop-blur">
           <div className="font-display text-[18px] font-extrabold">{nomeDoComodo(materia)}</div>

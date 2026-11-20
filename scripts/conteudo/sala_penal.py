@@ -14,7 +14,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 from extrair import estruturar, texto_pdf  # noqa: E402
 
 APP = Path(os.environ["APPDATA"]) / "br.verlex.app"
-SAIDA = Path(__file__).resolve().parents[2] / "public" / "salas" / "penal-intensivo-i.json"
+CURSO = sys.argv[1] if len(sys.argv) > 1 else "Intensivo I"
+SALA = sys.argv[2] if len(sys.argv) > 2 else "St Olave's Church"
+SAIDA = Path(__file__).resolve().parents[2] / "public" / "salas" / ("penal-" + CURSO.lower().replace(" ", "-") + ".json")
 NUM = re.compile(r"^(\d{1,2}(?:\.\d{1,2}){0,3})\.?[)º°]?\s+(\S.{1,140})$")
 LETRA = re.compile(r"^([a-h](?:\.\d)?)\)\s+(\S.{1,110})$")
 RUIDO = re.compile(r"g7juridico|^www\.|^\d{1,3}$|^p[aá]gina", re.I)
@@ -73,7 +75,7 @@ def main():
                   (SELECT group_concat(a.arquivo, '|') FROM arquivos a WHERE a.item_id = i.id AND a.tipo = 'apostila'),
                   (SELECT group_concat(a.arquivo, '|') FROM arquivos a WHERE a.item_id = i.id AND a.tipo = 'slide')
            FROM itens i JOIN materias m ON m.id = i.materia_id
-           WHERE m.nome = 'Direito Penal' AND i.curso = 'Intensivo I' ORDER BY i.aula""").fetchall()
+           WHERE m.nome = 'Direito Penal' AND i.curso = ? ORDER BY i.aula""", (CURSO,)).fetchall()
     out, total = [], 0
     for item_id, aula, titulo, aps, sls in aulas:
         aps = [APP / "pdfs" / f for f in (aps or "").split("|") if f]
@@ -88,7 +90,7 @@ def main():
         out.append({"id": item_id, "aula": aula, "titulo": titulo, "temas": temas, "conceitos": [[c[0], c[1]] for c in conceitos]})
         print(f"Aula {aula:>2}: {len(temas):>3} temas · {n:>3} itens · {'slide' if sls and len(temas) >= 3 else 'apostila'}")
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
-    SAIDA.write_text(json.dumps({"sala": "St Olave's Church", "materia": "Direito Penal", "curso": "Intensivo I", "aulas": out}, ensure_ascii=False), encoding="utf-8")
+    SAIDA.write_text(json.dumps({"sala": SALA, "materia": "Direito Penal", "curso": CURSO, "aulas": out}, ensure_ascii=False), encoding="utf-8")
     print(f"\n{total} itens → {SAIDA}")
 
 
