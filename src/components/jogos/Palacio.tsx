@@ -1023,7 +1023,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           const dAdarve = Math.min(distRet(x, y, P.x1, MIOLO.x1, ADARVE_L_Y, MIOLO.y1), distRet(x, y, ADARVE_N_X, MIOLO.x1, P.y1, MIOLO.y1));
           return Math.min(Z_FORA + INC * dFora, Z_DEGRAU + INC * Math.max(0, dPatio - W_ANEL), Z_DEGRAU + INC * dAdarve); void Z_DENTRO; // o beiral encosta no nível de baixo do adarve
         };
-        const naTorre = (x: number, y: number) => TORRES.some((tw) => Math.hypot(x - tw.x, y - tw.y) < tw.casca - 0.15);
+        const naTorre = (x: number, y: number) => TORRES.some((tw) => Math.hypot(x - tw.x, y - tw.y) < tw.casca - 0.45); // encosta na parede da torre, sem vão
         const tPos: number[] = [], tUv: number[] = [], aPos: number[] = [], aZ: number[] = [];
         const nx = Math.ceil((MIOLO.x1 - MIOLO.x0) / PASSO), ny = Math.ceil((MIOLO.y1 - MIOLO.y0) / PASSO);
         for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) {
@@ -1031,7 +1031,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           if (noPatioR(xm, ym)) continue;
           if (!noAdarve(xm, ym) && naTorre(xm, ym)) continue;
           if (noAdarve(xm, ym)) { // adarve: chão de pedra plano, até encostar na muralha de fora e nas torres
-            if (TORRES.some((tw) => Math.hypot(xm - tw.x, ym - tw.y) < tw.casca - 0.3)) continue;
+            if (TORRES.some((tw) => Math.hypot(xm - tw.x, ym - tw.y) < tw.casca - 0.45)) continue;
             const ex0 = i === 0 ? xa - 0.16 : xa, ex1 = i === nx - 1 ? xb + 0.16 : xb, ey0 = j === 0 ? ya - 0.16 : ya, ey1 = j === ny - 1 ? yb + 0.16 : yb;
             const dFora = Math.min(xm - MIOLO.x0, MIOLO.x1 - xm, ym - MIOLO.y0, MIOLO.y1 - ym), zc = dFora < 1.0 ? Z_ADARVE : Z_DEGRAU;
             alturaAdarve.set(i + "," + j, zc);
@@ -1058,7 +1058,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             const h = altura(x, y);
             const dobraX = altura(x + D, y) + altura(x - D, y) - 2 * h, dobraY = altura(x, y + D) + altura(x, y - D) - 2 * h;
             if (Math.min(dobraX, dobraY) > -0.12) continue; // não é cumeeira nem espigão
-            const bx = new THREE.BoxGeometry(0.13 * k, 0.07 * k, 0.13 * k); const c0 = B(x, y, h + 0.03); bx.translate(c0.x, c0.y, c0.z);
+            const bx = new THREE.BoxGeometry(0.24 * k, 0.08 * k, 0.24 * k); // sobrepostas: peça contínua const c0 = B(x, y, h + 0.03); bx.translate(c0.x, c0.y, c0.z);
             pedraPelaAltura(bx, () => 8); pecas.push(bx);
           }
           if (pecas.length) { const geo = mergeGeometries(pecas.map((q) => q.toNonIndexed()), false); if (geo) { geo.computeVertexNormals(); g.add(new THREE.Mesh(geo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 }))); } }
