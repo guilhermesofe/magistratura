@@ -180,6 +180,9 @@ function telhas(obj: THREE.Object3D) {
   });
 }
 
+/** O painel das fases do palácio volta quando os cômodos tiverem móveis escolhidos pelo estudante. */
+const MOSTRAR_FASES = false as boolean;
+
 /** Estilo fixo de alguns cômodos (os outros alternam). */
 /** Subsolo do castelo: por enquanto, só a St Olave's Church (o escaneamento inteiro, com as cadeiras). */
 export const SUBSOLO = "Subsolo do Castelo";
@@ -231,6 +234,8 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     // terreno, morro de pedra e lago
     const chao = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: 0x3a6a46, roughness: 1 }));
     chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.scene.add(chao);
+    // mundo único: o livro por fora e, escondidos sob ele, os interiores (corredor + cômodos). Entrar e sair não troca de cena.
+    const mundo = { ativo: false, olhos: 1.6, livro: null as THREE.Box3 | null, onde: "fora" as "fora" | "dentro", portaria: null as THREE.Vector3 | null, centroCastelo: null as THREE.Vector3 | null };
     const morro = cilindro(cena.scene, 100, 118, CENTRO.y, PEDRA_ESC, CENTRO.x, CENTRO.y / 2, CENTRO.z, 40);
     morro.visible = false; // o Hohenzollern traz a própria montanha
     const topo = new Map<string, THREE.Vector3>();
@@ -257,10 +262,10 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const ray = new THREE.Raycaster();
         const caixaLivro = new THREE.Box3().setFromObject(obj);
         const OLHOS = (caixaLivro.max.y - caixaLivro.min.y) * 0.035;
-        let ativo = false;
+        mundo.olhos = OLHOS; mundo.livro = caixaLivro;
         const visao = { min: cena.controls.minDistance, max: cena.controls.maxDistance, polar: cena.controls.maxPolarAngle };
         cena.animar.push(() => {
-          if (!ativo) return;
+          if (!mundo.ativo || mundo.onde !== "fora") return;
           const c = cena.camera.position;
           ray.set(new THREE.Vector3(c.x, caixaLivro.max.y + 20, c.z), new THREE.Vector3(0, -1, 0));
           const h = ray.intersectObject(obj, true)[0];
@@ -270,14 +275,19 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         });
         andarRef.current = {
           ligar: (sim) => {
-            ativo = sim;
+            mundo.ativo = sim; mundo.onde = "fora";
             if (sim) {
-              const alvo = cena.controls.target.clone();
-              ray.set(new THREE.Vector3(alvo.x, caixaLivro.max.y + 20, alvo.z + (caixaLivro.max.z - caixaLivro.min.z) * 0.3), new THREE.Vector3(0, -1, 0));
+              // começa de frente para o castelo: diante da portaria, olhando para o centro do castelo
+              const castelo = mundo.centroCastelo ?? cena.controls.target.clone();
+              const porta = mundo.portaria ?? castelo.clone().add(new THREE.Vector3(0, 0, 20));
+              const fora = porta.clone().sub(castelo).setY(0).normalize();
+              const p0 = porta.clone().add(fora.multiplyScalar(OLHOS * 9));
+              ray.set(new THREE.Vector3(p0.x, caixaLivro.max.y + 20, p0.z), new THREE.Vector3(0, -1, 0));
               const h = ray.intersectObject(obj, true)[0];
-              const chao = h ? h.point : new THREE.Vector3(alvo.x, caixaLivro.min.y, alvo.z);
+              const chao = h ? h.point : new THREE.Vector3(p0.x, caixaLivro.min.y, p0.z);
               cena.camera.position.set(chao.x, chao.y + OLHOS, chao.z);
-              cena.controls.target.set(chao.x, chao.y + OLHOS, chao.z - 2);
+              const olhar = castelo.clone().sub(chao).setY(0).normalize().multiplyScalar(2);
+              cena.controls.target.set(chao.x + olhar.x, chao.y + OLHOS * 1.15, chao.z + olhar.z);
               cena.controls.minDistance = 0.3; cena.controls.maxDistance = 4; cena.controls.maxPolarAngle = Math.PI * 0.9;
               cena.andar.velocidade = OLHOS * 4;
             } else {
@@ -379,17 +389,109 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         p.position.set(tx, CENTRO.y + h + 11, tz); cena.scene.add(p);
       });
     });
+
+    // ---------- interiores (mesma cena, sob o livro): um corredor por prédio, com os cômodos das matérias dos dois lados ----------
+    function construirInteriores(lugar: Map<string, { e: Estrutura; andar: number }>) {
+      if (!mundo.livro) return;
+      const u = mundo.olhos; // altura dos olhos = a régua dos interiores
+      const base = mundo.livro.min.y - 400;
+      const porPredio = new Map<Estrutura, { mt: string; andar: number }[]>();
+      for (const [mt, v] of lugar) porPredio.set(v.e, [...(porPredio.get(v.e) ?? []), { mt, andar: v.andar }]);
+      // o castelo é um prédio só por dentro: um corredor com os cômodos de todas as torres, portaria e muralha
+      const doCastelo = (e: Estrutura) => /^(Torre|Portaria|Muralha)/.test(e.nome ?? "");
+      const castelo: { mt: string; andar: number; nome: string }[] = [];
+      const alas: { nome: string; entrada: THREE.Vector3; comodos: { mt: string; rotulo: string }[] }[] = [];
+      const centros: THREE.Vector3[] = [];
+      for (const [e, l] of porPredio) {
+        const c = e.caixa.getCenter(new THREE.Vector3());
+        if (doCastelo(e)) { centros.push(c); l.forEach((x) => castelo.push({ ...x, nome: e.nome ?? "" })); if (e.nome === "Portaria") mundo.portaria = c.clone(); }
+        else alas.push({ nome: e.nome ?? "Instalação", entrada: c, comodos: l.sort((a, b) => a.andar - b.andar).map((x) => ({ mt: x.mt, rotulo: x.mt })) });
+      }
+      if (centros.length) mundo.centroCastelo = centros.reduce((a, b) => a.add(b), new THREE.Vector3()).multiplyScalar(1 / centros.length);
+      if (castelo.length) alas.unshift({ nome: "Castelo da Magistratura", entrada: mundo.portaria ?? mundo.centroCastelo!, comodos: castelo.sort((a, b) => a.andar - b.andar || a.nome.localeCompare(b.nome)).map((x) => ({ mt: x.mt, rotulo: `${x.mt} · ${x.nome}${x.andar > 1 ? ` · ${x.andar}º andar` : ""}` })) });
+
+      const W = u * 8, D = u * 8, H = u * 2.6, CW = u * 3.2; // cômodo, pé-direito e largura do corredor
+      const portas: { entrada: THREE.Vector3; inicio: THREE.Vector3; saida: THREE.Vector3; olhar: THREE.Vector3 }[] = [];
+      alas.forEach((ala, k) => {
+        const g = new THREE.Group(); g.position.set(k * u * 120, base, 0); cena.scene.add(g);
+        const metade = Math.ceil(ala.comodos.length / 2), L = Math.max(2, metade) * W + u * 6;
+        const piso = new THREE.Mesh(new THREE.PlaneGeometry(CW, L), materialTextura("tabuas", 1, L / CW)); piso.rotation.x = -Math.PI / 2; piso.position.set(0, 0, -L / 2); g.add(piso);
+        const teto = piso.clone(); teto.rotation.x = Math.PI / 2; teto.position.y = H; g.add(teto);
+        // paredes do corredor, com vãos de porta para cada cômodo
+        const parede = (x: number, z0: number, z1: number) => { const m = new THREE.Mesh(new THREE.BoxGeometry(0.2, H, z1 - z0), materialTextura("parede2", (z1 - z0) / (u * 3), 1)); m.position.set(x, H / 2, -(z0 + z1) / 2); g.add(m); };
+        [-1, 1].forEach((lado) => {
+          let z = 0;
+          for (let i = 0; i < metade; i++) { const zc = u * 3 + i * W + W / 2; parede(lado * CW / 2, z, zc - u * 0.8); z = zc + u * 0.8; }
+          parede(lado * CW / 2, z, L);
+        });
+        const fundo = new THREE.Mesh(new THREE.BoxGeometry(CW, H, 0.2), materialTextura("parede2", 1, 1)); fundo.position.set(0, H / 2, -L); g.add(fundo);
+        // porta de saída, no começo do corredor (brilha)
+        const saida = new THREE.Mesh(new THREE.BoxGeometry(CW * 0.7, H * 0.85, 0.1), new THREE.MeshStandardMaterial({ color: 0xffe2a0, emissive: 0xffc060, emissiveIntensity: 1.2 }));
+        saida.position.set(0, H * 0.42, 0.05); g.add(saida);
+        const ps = placa(`Saída · ${ala.nome}`, { tamanho: u * 0.9, largura: 640 }); ps.position.set(0, H * 0.95, 0.3); g.add(ps);
+        for (let i = 0; i < 1 + Math.floor(L / (u * 6)); i++) { const l = new THREE.PointLight(0xffd8a0, 8, u * 10, 1.6); l.position.set(0, H * 0.85, -i * u * 6 - u * 2); g.add(l); }
+        // cômodos dos dois lados
+        ala.comodos.forEach((c, i) => {
+          const lado = i % 2 ? 1 : -1, zc = u * 3 + Math.floor(i / 2) * W + W / 2, cx = lado * (CW / 2 + W / 2);
+          const pisoC = new THREE.Mesh(new THREE.PlaneGeometry(W, D), materialTextura("tabuas", W / (u * 3), D / (u * 3))); pisoC.rotation.x = -Math.PI / 2; pisoC.position.set(cx, 0, -zc); g.add(pisoC);
+          const tetoC = pisoC.clone(); tetoC.rotation.x = Math.PI / 2; tetoC.position.y = H * 1.2; g.add(tetoC);
+          const pc = (w: number, d: number, x: number, z: number) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, H * 1.2, d), materialTextura("muralha", Math.max(w, d) / (u * 3), 1)); m.position.set(x, H * 0.6, -z); g.add(m); };
+          pc(0.2, D, cx + lado * W / 2, zc); pc(W, 0.2, cx, zc - D / 2); pc(W, 0.2, cx, zc + D / 2);
+          const luz = new THREE.PointLight(0xffd8a0, 14, W * 1.5, 1.6); luz.position.set(cx, H, -zc); g.add(luz);
+          const aceso = porMateria.has(c.mt);
+          const pl = placa(c.rotulo + (aceso ? "" : " · ainda não estudada"), { tamanho: u * 0.8, largura: 700, cor: aceso ? "#f5d98f" : "#8a8a80" });
+          pl.position.set(lado * (CW / 2 - 0.05), H * 0.85, -zc); g.add(pl); // placa sobre a porta, no corredor
+          const pl2 = placa(c.mt, { tamanho: u * 1.4, largura: 700 }); pl2.position.set(cx + lado * (W / 2 - 0.3), H * 0.8, -zc); g.add(pl2); // nome na parede do fundo do cômodo
+        });
+        g.updateMatrixWorld(true);
+        const inicio = new THREE.Vector3(0, u, -u * 1.5).add(g.position);
+        portas.push({ entrada: ala.entrada, inicio, saida: new THREE.Vector3(0, 0, 0).add(g.position), olhar: new THREE.Vector3(0, u, -u * 4).add(g.position) });
+      });
+
+      // portas: chegar à entrada de um prédio (andando) leva ao corredor dele; a porta de saída devolve para fora, de frente para o prédio
+      const fade = document.createElement("div");
+      Object.assign(fade.style, { position: "absolute", inset: "0", background: "#000", opacity: "0", transition: "opacity .25s", pointerEvents: "none" });
+      ref.current?.appendChild(fade);
+      const piscar = (f: () => void) => { fade.style.opacity = "1"; setTimeout(() => { f(); fade.style.opacity = "0"; }, 260); };
+      let atual = -1, ocupado = false;
+      cena.animar.push(() => {
+        if (!mundo.ativo || ocupado) return;
+        const c = cena.camera.position;
+        if (mundo.onde === "fora") {
+          portas.forEach((p, k) => {
+            if (ocupado || Math.hypot(c.x - p.entrada.x, c.z - p.entrada.z) > u * 3.5) return;
+            ocupado = true; atual = k; tocar("virar");
+            piscar(() => { mundo.onde = "dentro"; cena.camera.position.copy(p.inicio); cena.controls.target.copy(p.olhar); ocupado = false; });
+          });
+        } else if (atual >= 0) {
+          const p = portas[atual];
+          if (Math.hypot(c.x - p.saida.x, c.z - p.saida.z) < u * 0.9) {
+            ocupado = true; tocar("virar");
+            piscar(() => {
+              mundo.onde = "fora";
+              const centro = mundo.centroCastelo ?? p.entrada;
+              const fora = p.entrada.clone().sub(atual === 0 ? centro : p.entrada.clone().add(new THREE.Vector3(0, 0, -1))).setY(0).normalize();
+              const pos = p.entrada.clone().add(fora.clone().multiplyScalar(u * 6));
+              cena.camera.position.set(pos.x, p.entrada.y + u, pos.z);
+              cena.controls.target.set(pos.x - fora.x * 2, p.entrada.y + u, pos.z - fora.z * 2);
+              ocupado = false;
+            });
+          }
+        }
+      });
+    }
     // chegar perto de uma torre acesa leva para dentro do cômodo (como atravessar a porta)
     let entrou = false;
     const centros = [...topo.entries()].filter(([mt]) => porMateria.has(mt));
     cena.animar.push(() => {
-      if (entrou) return;
+      if (entrou || mundo.ativo) return;
       for (const [mt, p] of centros) {
         if (variosAndares.has(mt)) continue; // em torre de vários andares, entra-se pela placa do andar
         const c = cena.camera.position;
         if (Math.hypot(c.x - p.x, c.z - p.z) < (modelo ? 12 : 9) && c.y < p.y + 6) { entrou = true; tocar("virar"); onSala(mt); return; }
       }
     });
+    if (estruturas) construirInteriores(lugar);
     // fios entre os cômodos (torres): decisões vigentes que ligam uma matéria a outra
     const lig = ligacoesEntreMaterias(porMateria, m.juris);
 
@@ -607,7 +709,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     };
     const souCripta = () => estilo === "cripta";
     locais.forEach((l, i) => {
-      if (souCripta()) return; // St Olave's Church: os itens são colocados por você (painel)
+      void souCripta; return; // cômodos vazios: os móveis (e o que vai em cada um) você escolhe depois
       const [x, z, rot] = lugarDe.get(i)!;
       // na cripta, cada lugar da rota é uma lanterna pousada na pedra (a própria cripta já tem os seus bancos e arcos)
       const g = estilo === "cripta" ? lanterna() : movel(l.tipo, [0x9b2c2c, 0x2c5f9b, 0x2f7a4f, 0x7a2f7a][i % 4]);
@@ -647,8 +749,11 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     }
     cena.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh && !o.userData.arrasta) cena.pousos.push(o); });
     setCenaPronta(cena);
-    cena.camera.position.set(0, lado * 0.75, lado * 0.85);
-    cena.andar.velocidade = lado * 0.12; // caminhar com setas/WASD em qualquer cômodo
+    // entra-se de pé, à altura dos olhos, já caminhando (setas/WASD): nada de vista de cima
+    cena.camera.position.set(0, 5, L * 0.8);
+    cena.controls.target.set(0, 5, L * 0.8 - 2);
+    cena.controls.minDistance = 0.3; cena.controls.maxDistance = 4; cena.controls.maxPolarAngle = Math.PI * 0.9;
+    cena.andar.velocidade = lado * 0.12;
     if (estilo === "cripta" && andarAtual.modelo) { cena.camera.position.set(0, lado * 0.55, lado * 0.95); cena.controls.target.set(0, 3, 0); cena.controls.maxDistance = lado * 2.5; } // dentro da cripta, à altura dos olhos
     return () => cena.destruir();
   }, [locais, materia, posProntas, andar]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -698,7 +803,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
           ))}
         </div>
       )}
-      {!fase && !ehCripta && (
+      {MOSTRAR_FASES && !fase && !ehCripta && ( /* painel de fases sai enquanto os cômodos estão vazios */
         <div className="jogo-entra absolute right-3 top-3 w-[min(250px,70%)] rounded-lg bg-black/55 p-2.5 text-[12px] backdrop-blur">
           <div className="font-display text-[18px] font-extrabold">{nomeDoComodo(materia)}</div>
           <div className="text-[12.5px] text-white/60">{locais.length} móveis · {locais.reduce((s, l) => s + l.itens.length, 0)} itens das apostilas · {locais.reduce((s, l) => s + l.juris.length, 0)} decisões ligadas</div>
