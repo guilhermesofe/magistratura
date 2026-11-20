@@ -10,7 +10,9 @@ export interface Cena {
   /** Chamado ao soltar um objeto arrastado. */
   aoSoltar?: (o: THREE.Object3D) => void;
   /** Clique num ponto da sala (para colocar itens): o ponto atingido e o objeto clicado, se houver. */
-  aoClicarPonto?: (p: THREE.Vector3, o: THREE.Object3D | null) => void; voar: (alvo: THREE.Vector3, distancia?: number) => void; destruir: () => void;
+  aoClicarPonto?: (p: THREE.Vector3, o: THREE.Object3D | null) => void;
+  /** Modo caminhar: setas/WASD andam à altura dos olhos (passo por segundo, em unidades da cena); 0 desliga. */
+  andar: { velocidade: number }; voar: (alvo: THREE.Vector3, distancia?: number) => void; destruir: () => void;
 }
 
 export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | null, instancia?: number) => void, ceu = 0x0f1f1a): Cena {
@@ -87,6 +89,27 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
   };
   renderer.domElement.addEventListener("pointerdown", onDown);
   renderer.domElement.addEventListener("pointerup", onUp);
+  // caminhar: setas/WASD movem câmera e alvo juntos no plano do chão (a altura dos olhos não muda); Shift corre
+  const teclas = new Set<string>();
+  const kd = (e: KeyboardEvent) => { if ((e.target as HTMLElement)?.tagName === "INPUT" || (e.target as HTMLElement)?.tagName === "TEXTAREA") return; teclas.add(e.key.toLowerCase()); if (andar.velocidade && /^(arrow|w$|a$|s$|d$)/.test(e.key.toLowerCase())) e.preventDefault(); };
+  const ku = (e: KeyboardEvent) => teclas.delete(e.key.toLowerCase());
+  window.addEventListener("keydown", kd); window.addEventListener("keyup", ku);
+  const andar = { velocidade: 0 };
+  let ultimo = performance.now();
+  animar.push((t) => {
+    const dt = Math.min(0.05, (t - ultimo) / 1000); ultimo = t;
+    if (!andar.velocidade || !teclas.size) return;
+    const frente = new THREE.Vector3(); camera.getWorldDirection(frente); frente.y = 0; frente.normalize();
+    const lado = new THREE.Vector3().crossVectors(frente, new THREE.Vector3(0, 1, 0));
+    const mv = new THREE.Vector3();
+    if (teclas.has("w") || teclas.has("arrowup")) mv.add(frente);
+    if (teclas.has("s") || teclas.has("arrowdown")) mv.sub(frente);
+    if (teclas.has("d") || teclas.has("arrowright")) mv.add(lado);
+    if (teclas.has("a") || teclas.has("arrowleft")) mv.sub(lado);
+    if (!mv.lengthSq()) return;
+    mv.normalize().multiplyScalar(andar.velocidade * dt * (teclas.has("shift") ? 2.2 : 1));
+    camera.position.add(mv); controls.target.add(mv);
+  });
   let id = 0;
   const loop = (t: number) => {
     if (voo) {
@@ -102,9 +125,9 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
   };
   id = requestAnimationFrame(loop);
   const cenaObj: Cena = {
-    scene, camera, controls, renderer, clicaveis, animar, voar, pousos,
+    scene, camera, controls, renderer, clicaveis, animar, voar, pousos, andar,
     destruir() {
-      cancelAnimationFrame(id); ro.disconnect(); controls.dispose();
+      cancelAnimationFrame(id); ro.disconnect(); controls.dispose(); window.removeEventListener("keydown", kd); window.removeEventListener("keyup", ku);
       scene.traverse((o) => { const m = o as THREE.Mesh; m.geometry?.dispose(); const mat = m.material as THREE.Material | THREE.Material[] | undefined; (Array.isArray(mat) ? mat : mat ? [mat] : []).forEach((x) => { (x as THREE.MeshStandardMaterial).map?.dispose(); x.dispose(); }); });
       renderer.dispose(); renderer.domElement.remove();
     },

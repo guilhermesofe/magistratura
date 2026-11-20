@@ -512,6 +512,8 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
       cena.camera.position.set(ct.x, olhos, ct.z + fundo * 0.28);
       cena.controls.target.set(ct.x, olhos, ct.z - fundo * 0.05);
       cena.controls.minDistance = 0.5; cena.controls.maxDistance = fundo * 1.6;
+      cena.andar.velocidade = fundo * 0.12; // anda pela sala com setas/WASD
+      cena.controls.target.set(ct.x, olhos, ct.z + fundo * 0.28 - 1.2); // o alvo bem à frente dos olhos: arrastar = girar a cabeça
       cena.controls.maxPolarAngle = Math.PI * 0.85; // pode olhar para cima e para baixo
       const ray = new THREE.Raycaster();
       marcadores.forEach((mk) => {
@@ -611,6 +613,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     cena.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh && !o.userData.arrasta) cena.pousos.push(o); });
     setCenaPronta(cena);
     cena.camera.position.set(0, lado * 0.75, lado * 0.85);
+    cena.andar.velocidade = lado * 0.12; // caminhar com setas/WASD em qualquer cômodo
     if (estilo === "cripta" && andarAtual.modelo) { cena.camera.position.set(0, lado * 0.55, lado * 0.95); cena.controls.target.set(0, 3, 0); cena.controls.maxDistance = lado * 2.5; } // dentro da cripta, à altura dos olhos
     return () => cena.destruir();
   }, [locais, materia, posProntas, andar]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -648,6 +651,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
   return (
     <div className="relative">
       <div ref={ref} className="h-[620px] w-full" />
+      <div className="pointer-events-none absolute bottom-3 left-1/2 -translate-x-1/2 rounded-full bg-black/55 px-3 py-1 text-[11.5px] text-white/75">Caminhe com ↑ ↓ ← → ou W A S D · Shift corre · arraste para olhar ao redor</div>
       <button onClick={onVoltar} className="absolute left-4 top-4 flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><ArrowLeft size={14} /> Mapa dos palácios</button>
       {ehCripta && cenaPronta && andarAtual.arquivo && <SalaAtribuir key={andarAtual.arquivo} cena={cenaPronta} arquivo={andarAtual.arquivo} nome={andarAtual.nome} materia={materia === SUBSOLO ? "Direito Constitucional" : materia} subtitulo={materia === SUBSOLO ? `Subsolo do Castelo · Direito Constitucional · ${andarAtual.curso}` : `${andar}º andar da Torre de Direito Penal · ${andarAtual.curso}`} juris={juris} />}
       {ehCripta && materia !== SUBSOLO && (
