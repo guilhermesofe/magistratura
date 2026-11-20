@@ -632,7 +632,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       const Z2 = CHAO + 2.5; // piso do 2º andar
       // guias de escada: na escada, a pessoa fica no centro dela, a altura acompanha os degraus (não cai) e,
       // andando para frente, a cabeça vira sozinha no sentido da escada (no caracol, vai girando junto)
-      type Guia = { proj: (x: number, y: number) => { s: number; lat: number }; pos: (u: number) => [number, number, number]; tang: (u: number) => [number, number]; larg: number };
+      type Guia = { proj: (x: number, y: number) => { s: number; lat: number }; pos: (u: number) => [number, number, number]; tang: (u: number) => [number, number]; larg: number; centro?: [number, number] };
       const guias: Guia[] = [];
       const itensCastelo: ItemMapa[] = [];
       // Portas e janelas como em Bodiam: arco ogival (pontudo), com moldura de pedra saliente; janelas altas e estreitas.
@@ -776,9 +776,23 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       };
       // forro da muralha por dentro, em todo o contorno: perto dos cantos a muralha real se curva para dentro e seria
       // recortada; com o forro, nenhum cômodo vê o lado de fora. Aberturas: o portão e as passagens das torres.
-      muro(W0, S0, W0, N1, ZTETO, [{ t: 12.72 - S0 }, { t: 19.84 - S0 }]);   // oeste: torres Civil e Penal
-      muro(W0, N1, E1, N1, ZTETO, [{ t: -26.2 - W0 }, { t: -11.7 - W0 }]);   // norte: torres NO e NE
-      muro(E1, S0, W0, S0, ZTETO, [{ t: E1 - -11.7 }, { t: E1 - -26.25 }]);  // sul: torres SE e SO
+      // o forro não entra nas torres (nas de canto ele cortaria a torre e a escada ao meio): ali, a parede da torre fecha o cômodo
+      const CIRC = [[-26.16, 25.517, 1.6], [-26.223, 6.713, 1.4], [-11.548, 25.795, 1.6], [-11.548, 6.414, 1.6], [-29.353, 20.089, 1.25], [-29.411, 12.586, 1.22]];
+      const forro = (ax: number, ay: number, bx: number, by: number, portas: { t: number }[]) => {
+        const L = Math.hypot(bx - ax, by - ay), ux = (bx - ax) / L, uy = (by - ay) / L, fora: [number, number][] = [];
+        for (const [cx, cy, r] of CIRC) { // trecho do segmento dentro do círculo da torre
+          const rr = r + 0.04, px = ax - cx, py = ay - cy, bq = px * ux + py * uy, cq = px * px + py * py - rr * rr, disc = bq * bq - cq;
+          if (disc > 0) { const t1 = -bq - Math.sqrt(disc), t2 = -bq + Math.sqrt(disc); if (t2 > 0 && t1 < L) fora.push([Math.max(0, t1), Math.min(L, t2)]); }
+        }
+        fora.sort((x, y) => x[0] - y[0]);
+        let t0 = 0; const trechos: [number, number][] = [];
+        for (const [f0, f1] of fora) { if (f0 > t0 + 0.05) trechos.push([t0, f0]); t0 = Math.max(t0, f1); }
+        if (L > t0 + 0.05) trechos.push([t0, L]);
+        for (const [t0b, t1b] of trechos) muro(ax + ux * t0b, ay + uy * t0b, ax + ux * t1b, ay + uy * t1b, ZTETO, portas.filter((pt) => pt.t > t0b + 0.7 && pt.t < t1b - 0.7).map((pt) => ({ t: pt.t - t0b })), true);
+      };
+      forro(W0, S0, W0, N1, [{ t: 12.72 - S0 }, { t: 20.22 - S0 }]);   // oeste: torres Civil e Penal (térreo e 2º andar)
+      forro(W0, N1, E1, N1, []);                                        // norte (as torres NO e NE abrem direto para os cômodos)
+      forro(E1, S0, W0, S0, []);                                        // sul (torres SE e SO)
       muro(E1, N1, E1, 17.37, ZTETO); muro(E1, 14.62, E1, S0, ZTETO);         // leste, dos dois lados do portão
       bloco(E1, 15.995, (CHAO + 3.6 + ZTETO) / 2, Math.PI / 2, 2.75, ESPP, ZTETO - CHAO - 3.6); // sobre o portão
       // divisórias (porta em arco)
@@ -787,7 +801,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       muro(-25.3, 12.5, -25.3, 14.5, ZTETO, [{ t: 1.0 }], true);                    // despensa | copa
       muro(W0, 12.5, P.x0, 12.5, ZTETO, [{ t: 1.35 }], true);                       // despensa | cozinha
       muro(P.x0, S0, P.x0, P.y0, ZTETO, [{ t: 9.7 - S0 }], true);                   // cozinha | salão dos criados
-      muro(-25.0, 19.5, -25.0, N1, ZTETO, [{ t: (N1 - 19.5) / 2 }], true);          // antessala | salão
+      muro(-24.3, 19.5, -24.3, N1, ZTETO, [{ t: (N1 - 19.5) / 2 }], true);          // antessala | salão (fora do círculo da torre NO)
       muro(-21.3, 19.5, -21.3, N1, ZTETO, [{ t: (N1 - 19.5) / 2 }], true);          // salão | câmara
       muro(-18.6, 19.5, -18.6, N1, ZTETO, [{ t: (N1 - 19.5) / 2 }], true);          // câmara | capela
       muro(P.x1, P.y1, P.x1, N1, ZTETO, [{ t: 22.2 - P.y1 }], true);                // capela | aposentos
@@ -798,13 +812,13 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       // os cômodos (as matérias da "Portaria" e da "Muralha Sul" ficam no grande salão e no salão dos criados)
       const COMODOS: [string, number, number, string?][] = [
         ["Grande Salão", -25.3, 17.0, "Portaria"], ["Despensa", -26.7, 13.5], ["Copa", -23.9, 13.5], ["Cozinha", -25.3, 9.7],
-        ["Antessala", -26.5, 22.2], ["Salão", -23.1, 22.2], ["Câmara", -19.95, 22.2], ["Capela", -17.05, 22.2],
+        ["Antessala", -26.3, 22.2], ["Salão", -22.8, 22.2], ["Câmara", -19.95, 22.2], ["Capela", -17.05, 22.2],
         ["Aposentos", -12.7, 21.2], ["Estábulos", -12.7, 12.5], ["Serviços", -12.7, 8.7],
         ["Salão dos Criados", -20.5, 9.7, "Muralha Sul"], ["Cozinha dos Criados", -17.0, 9.7],
       ];
       const RET: Record<string, [number, number, number, number]> = {
         "Grande Salão": [W0, P.x0, 14.5, 19.5], "Despensa": [W0, -25.3, 12.5, 14.5], "Copa": [-25.3, P.x0, 12.5, 14.5], "Cozinha": [W0, P.x0, S0, 12.5],
-        "Antessala": [W0, -25.0, 19.5, N1], "Salão": [-25.0, -21.3, 19.5, N1], "Câmara": [-21.3, -18.6, 19.5, N1], "Capela": [-18.6, P.x1, 19.5, N1],
+        "Antessala": [W0, -24.3, 19.5, N1], "Salão": [-24.3, -21.3, 19.5, N1], "Câmara": [-21.3, -18.6, 19.5, N1], "Capela": [-18.6, P.x1, 19.5, N1],
         "Aposentos": [P.x1, E1, 17.37, N1], "Estábulos": [P.x1, E1, 10.5, 14.62], "Serviços": [P.x1, E1, S0, 10.5],
         "Salão dos Criados": [P.x0, -18.5, S0, P.y0], "Cozinha dos Criados": [-18.5, P.x1, S0, P.y0],
       };
@@ -826,7 +840,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         [-27.6, 15.4, Math.PI / 2, 3.0],     // grande salão
         [-26.6, 11.0, 0, 3.0],               // cozinha (longe das torres do canto)
         [-26.6, 20.5, Math.PI / 2, 2.6],     // antessala
-        [-24.35, 23.9, 0, 2.6],              // salão
+        [-24.0, 23.9, 0, 2.45],              // salão
         [-20.9, 20.4, Math.PI / 2, 3.0],     // câmara
         [-17.05, 21.0, Math.PI / 2, 2.6],    // capela
         [-10.45, 18.3, Math.PI / 2, 3.0],    // aposentos
@@ -841,6 +855,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         guias.push({
           proj: (x, y) => ({ s: ((x - sx) * ca + (y - sy) * sa) / comp, lat: -(x - sx) * sa + (y - sy) * ca }),
           pos: (u) => [sx + ca * u * comp, sy + sa * u * comp, CHAO + u * (Z2 - CHAO)], tang: () => [ca, sa], larg: 1.3 * fE,
+          centro: (() => { const r0 = Object.values(RET).find(([x0, x1, y0, y1]) => sx > x0 && sx < x1 && sy > y0 && sy < y1); return r0 ? [(r0[0] + r0[1]) / 2, (r0[2] + r0[3]) / 2] as [number, number] : undefined; })(),
         });
         copiaEscada(fE, (s0, w, h) => new THREE.Vector3(sx + ca * s0 * fx - sa * w, sy + sa * s0 * fx + ca * w, CHAO + h));
         // abertura no piso de cima, sobre a parte alta da escada (de 40% ao fim), um pouco mais larga que ela
@@ -863,6 +878,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       // passagem: do ponto S (pátio ou sala) até o centro da torre T (recorta e forra o trecho dentro da muralha)
       const passagem = (sx: number, sy: number, tx: number, ty: number, r: number) => {
         const dx = tx - sx, dy = ty - sy, L = Math.hypot(dx, dy), a = Math.atan2(dy, dx);
+        vaos.push({ cx: (sx + tx) / 2, cy: (sy + ty) / 2, cz: Z2 + 0.03 + PORTA.alt / 2, a, hx: L / 2, hy: PORTA.larg / 2, hz: PORTA.alt / 2 }); // a mesma passagem no 2º andar
         vaos.push({ cx: (sx + tx) / 2, cy: (sy + ty) / 2, cz: CHAO + 0.03 + PORTA.alt / 2, a, hx: L / 2, hy: PORTA.larg / 2, hz: PORTA.alt / 2 }); // começa acima do chão (o piso não é recortado)
         // forro: do ponto onde o raio encontra a primeira parede até a parede da torre
         const rc = new THREE.Raycaster(B(sx, sy, CHAO + 0.6), B(tx, ty, CHAO + 0.6).sub(B(sx, sy, CHAO + 0.6)).normalize()); const h = rc.intersectObject(obj, true)[0];
@@ -875,7 +891,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       };
       // ---- torres: interior oco, andares de madeira e a escada do modelo curvada em caracol junto à parede
       const TORRES: { nome: string; x: number; y: number; r: number; topo: number; pS: [number, number]; casca: number }[] = [
-        { nome: "Torre de Direito Penal", x: -29.353, y: 20.089, r: 1.25, topo: 16, pS: [-27.3, 19.7], casca: 2.1 },
+        { nome: "Torre de Direito Penal", x: -29.353, y: 20.089, r: 1.25, topo: 16, pS: [-27.3, 20.3], casca: 2.1 },
         { nome: "Torre de Direito Civil", x: -29.411, y: 12.586, r: 1.22, topo: 16, pS: [-27.3, 12.8], casca: 2.1 },
         { nome: "Torre NO", x: -26.16, y: 25.517, r: 1.6, topo: 9.9, pS: [-26.3, 23.6], casca: 2.27 },
         { nome: "Torre SO", x: -26.223, y: 6.713, r: 1.4, topo: 9.9, pS: [-26.3, 8.4], casca: 2.14 },
@@ -897,23 +913,23 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         for (let q = 0; q < N2; q++) {
           const a0 = (q / N2) * Math.PI * 2, a1 = ((q + 1) / N2) * Math.PI * 2, am = (a0 + a1) / 2;
           if (!dentroMiolo(am)) continue;
-          if (naPorta(am)) quad(a0, a1, CHAO + PORTA.alt + 0.05, z1); else quad(a0, a1, CHAO, z1);
+          if (naPorta(am)) { quad(a0, a1, CHAO + PORTA.alt + 0.05, Z2 - 0.04); quad(a0, a1, Z2 + PORTA.alt + 0.05, z1); } else quad(a0, a1, CHAO, z1);
         }
         if (!pos.length) return;
         const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); pedraPelaAltura(geo, (q) => zs[q]); geo.computeVertexNormals();
         g.add(new THREE.Mesh(geo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })));
       };
-      for (const tw of TORRES) { const t0 = nomeSala(tw.nome, 1), t2 = nomeSala(tw.nome, 2); itensCastelo.push({ nome: tw.nome, sub: t0.texto, aceso: t0.aceso, sub2: t2.texto, aceso2: t2.aceso, alvo2: [tw.x + 0.3, tw.y + 0.3, CHAO + 3.0], redondo: true, x0: tw.x - tw.r * 1.1, x1: tw.x + tw.r * 1.1, y0: tw.y - tw.r * 1.1, y1: tw.y + tw.r * 1.1, alvo: [tw.x, tw.y, CHAO] }); }
+      for (const tw of TORRES) { const t0 = nomeSala(tw.nome, 1), t2 = nomeSala(tw.nome, 2); itensCastelo.push({ nome: tw.nome, sub: t0.texto, aceso: t0.aceso, sub2: t2.texto, aceso2: t2.aceso, alvo2: [tw.x + 0.3, tw.y + 0.3, Z2], redondo: true, x0: tw.x - tw.r * 1.1, x1: tw.x + tw.r * 1.1, y0: tw.y - tw.r * 1.1, y1: tw.y + tw.r * 1.1, alvo: [tw.x, tw.y, CHAO] }); }
       void portaEmArco; void retangulo;
-      const H_ANDAR = 3.0, fT = H_ANDAR / H_ESC;
+      const H_ANDAR = Z2 - CHAO, fT = H_ANDAR / H_ESC; // o 2º andar da torre na mesma altura do 2º andar do castelo
       for (const tw of TORRES) {
         vaos.push({ cil: true, cx: tw.x, cy: tw.y, r: tw.r * 0.86, z0: CHAO + 0.12, z1: tw.topo }); // menor que a parede mais próxima (as torres afinam para cima) // raio pelo ponto mais próximo da parede (as torres são octogonais)
         passagem(tw.pS[0], tw.pS[1], tw.x, tw.y, tw.r);
         paredeDaTorre(tw);
         const porta = Math.atan2(tw.pS[1] - tw.y, tw.pS[0] - tw.x);
-        let nAnd = 1; while (nAnd < 3 && CHAO + nAnd * H_ANDAR + 1.3 < tw.topo) nAnd++;
+        const nAnd = 2; // térreo e 2º andar (alto, até o teto da torre): numa torre tão estreita, um 2º lance de escada fecharia a porta do 2º andar
         const Rc = tw.r - (1.3 * fT) / 2 - 0.1, varre = (L_ESC * fT) / Rc;
-        let th0 = porta + 0.55;
+        let th0 = porta + 1.2; // o 1º degrau fica de lado, não na frente da porta
         // placa da porta (do lado de fora, no pátio ou na sala)
         const t1 = nomeSala(tw.nome, 1);
         pl(`${t1.texto}${nAnd > 1 ? " · 1º andar" : ""}`, tw.pS[0], tw.pS[1], CHAO + PORTA.alt + 0.45, t1.aceso, 0.32);
@@ -949,7 +965,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             const vr = varre, cx0 = tw.x, cy0 = tw.y, zb = z;
             guias.push({
               proj: (x, y) => { let d = Math.atan2(y - cy0, x - cx0) - a0; d = ((d % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2); if (d > vr + 0.6) d -= Math.PI * 2; return { s: d / vr, lat: Math.hypot(x - cx0, y - cy0) - Rc }; },
-              pos: (u) => [cx0 + Math.cos(a0 + u * vr) * Rc, cy0 + Math.sin(a0 + u * vr) * Rc, zb + u * H_ANDAR], tang: (u) => [-Math.sin(a0 + u * vr), Math.cos(a0 + u * vr)], larg: 1.3 * fT,
+              pos: (u) => [cx0 + Math.cos(a0 + u * vr) * Rc, cy0 + Math.sin(a0 + u * vr) * Rc, zb + u * H_ANDAR], tang: (u) => [-Math.sin(a0 + u * vr), Math.cos(a0 + u * vr)], larg: 1.3 * fT, centro: [cx0, cy0],
             });
             th0 = a0 + varre + 0.35;
           }
@@ -1106,7 +1122,11 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             const dirW = B(px + sx2, py + sy2, pz).sub(B(px, py, pz)).setY(0).normalize().multiplyScalar(L);
             cam.copy(novo); cena.controls.target.set(cam.x + dirW.x, cam.y + dy, cam.z + dirW.z);
             mundo.naEscada = true;
-            if (fim) { cena.andar.velocidade = auto.vel0; auto = null; mundo.naEscada = false; }
+            if (fim) {
+              const ce = auto.gu.centro; // chegou: a cabeça vira para o centro do cômodo (ou da torre)
+              if (ce) { const d2 = B(ce[0], ce[1], pz).sub(B(px + sx2 * avanco, py + sy2 * avanco, pz)).setY(0); if (d2.lengthSq() > 1e-8) { d2.normalize().multiplyScalar(L); cena.controls.target.set(cam.x + d2.x, cam.y, cam.z + d2.z); } }
+              cena.andar.velocidade = auto.vel0; auto = null; mundo.naEscada = false;
+            }
             antes = cam.clone(); return;
           }
           const b = deB(cam), pe = b.z - olhoB;
