@@ -1023,7 +1023,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           const dAdarve = Math.min(distRet(x, y, P.x1, MIOLO.x1, ADARVE_L_Y, MIOLO.y1), distRet(x, y, ADARVE_N_X, MIOLO.x1, P.y1, MIOLO.y1));
           return Math.min(Z_FORA + INC * dFora, Z_DEGRAU + INC * Math.max(0, dPatio - W_ANEL), Z_DEGRAU + INC * dAdarve); void Z_DENTRO; // o beiral encosta no nível de baixo do adarve
         };
-        const naTorre = (x: number, y: number) => TORRES.some((tw) => Math.hypot(x - tw.x, y - tw.y) < tw.casca - 0.45); // encosta na parede da torre, sem vão
+        const naTorre = (x: number, y: number) => TORRES.some((tw) => Math.hypot(x - tw.x, y - tw.y) < tw.casca - 0.3); // encosta na parede da torre sem passar dela
         const tPos: number[] = [], tUv: number[] = [], aPos: number[] = [], aZ: number[] = [];
         const nx = Math.ceil((MIOLO.x1 - MIOLO.x0) / PASSO), ny = Math.ceil((MIOLO.y1 - MIOLO.y0) / PASSO);
         for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) {
