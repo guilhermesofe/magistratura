@@ -3,9 +3,8 @@ import * as THREE from "three";
 import { ArrowLeft, Building2, Castle, Eye, Footprints, Map as MapaIcone, RotateCcw } from "lucide-react";
 import { confere, type JurisJogo } from "../../conteudo";
 import { RITMO_INICIAL, responder, tocar, type Ritmo } from "../../jogos/motor";
-import { afinarTexturas, pontosDoFio, MODELO_DO_MOVEL, TIPOS_MOVEL, arvore, caminhoMovel, materialTextura, modeloReal, caixa, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, quadro, type Cena } from "../../jogos/cena3d";
+import { afinarTexturas, pontosDoFio, MODELO_DO_MOVEL, TIPOS_MOVEL, caminhoMovel, materialTextura, modeloReal, caixa, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, quadro, type Cena } from "../../jogos/cena3d";
 import { lerArquivo, lerPreferencia, salvarPreferencia } from "../../db";
-import { invoke } from "@tauri-apps/api/core";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { dataLocal } from "../../sm2";
 import { Palco, useRetorno } from "./Palco";
@@ -88,14 +87,6 @@ export default function Palacio({ m, onFim }: { m: Material; onFim?: (e: number,
 // ---------------- Mapa: o castelo (uma ala por área, uma torre por matéria), a vila e o lago ----------------
 const CENTRO = new THREE.Vector3(0, 10, -40);
 const PEDRA = 0x8c867a, PEDRA_ESC = 0x6e6a60;
-/** Muralha reta com ameias. */
-function muralha(g: THREE.Object3D, x1: number, z1: number, x2: number, z2: number, h: number) {
-  const dx = x2 - x1, dz = z2 - z1, L = Math.hypot(dx, dz), ang = Math.atan2(dz, dx);
-  const w = new THREE.Group(); w.position.set((x1 + x2) / 2, CENTRO.y, (z1 + z2) / 2); w.rotation.y = -ang;
-  caixa(w, L, h, 3, PEDRA, 0, h / 2, 0);
-  for (let k = -L / 2 + 1; k < L / 2; k += 2.4) caixa(w, 1.2, 1.4, 3.2, PEDRA, k, h + 0.7, 0);
-  g.add(w);
-}
 /** Torre redonda com ameias, janelas acesas e coruchéu. */
 function torre(g: THREE.Object3D, x: number, z: number, r: number, h: number, telhado: number, acesa = true) {
   const t = new THREE.Group(); t.position.set(x, CENTRO.y, z);
@@ -210,12 +201,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
   const ref = useRef<HTMLDivElement>(null);
   const cenaRef = useRef<Cena | null>(null);
 
-  const [modelo, setModelo] = useState<string | null>(null);
-  useEffect(() => {
-    const teste = new URLSearchParams(location.search).get("modelo") ?? (location.pathname.endsWith("jogos-teste.html") ? "/castelo-teste.glb" : null); // bancada de teste no navegador
-    if (teste) { setModelo(teste); return; }
-    lerPreferencia("palacio.modelo").then((v) => v && setModelo(v)).catch(() => {});
-  }, []);
+  // o castelo é o Hohenzollern (escaneamento do castelo real); os outros castelos saíram do projeto
+  const modelo = "/modelos/hohenzollern.glb";
+  const subsoloRef = useRef<{ girar: () => void; tamanho: (k: number) => void } | null>(null);
   useEffect(() => {
     const el = ref.current!;
     const cena = criarCena(el, (o) => {
@@ -232,26 +220,38 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.scene.add(chao);
     const morro = cilindro(cena.scene, 100, 118, CENTRO.y, PEDRA_ESC, CENTRO.x, CENTRO.y / 2, CENTRO.z, 40);
     // subsolo: a St Olave's Church inteira (com as cadeiras) encaixada no vão sob a plataforma do castelo
-    function subsolo(_obj: THREE.Object3D) {
-      modeloReal("/modelos/cripta.glb?v=4", 1).then((cr) => {
+    function subsolo(obj: THREE.Object3D) {
+      const caixaCastelo = new THREE.Box3().setFromObject(obj), tc = caixaCastelo.getSize(new THREE.Vector3());
+      modeloReal("/modelos/cripta.glb?v=4", 1).then(async (cr) => {
         if (!cr) return;
         cr.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) { ms.userData = { clique: "subsolo" }; (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.DoubleSide; }); } });
+        cr.userData.arrasta = true; // arraste para escolher o lugar; o lugar fica salvo
         const pl = placa("Subsolo · Cripta de Santo Olavo · Constitucional I", { tamanho: 4, largura: 640 });
         const lz = new THREE.PointLight(0xffc070, 30, 60, 1.6);
         cena.scene.add(cr, pl, lz); cena.clicaveis.push(cr);
-        // POSIÇÃO E TAMANHO FIXOS, escolhidos pelo estudante em 20/11/2026: sob a plataforma, ao lado do pilar de tijolos,
-        // com o teto rente ao piso do castelo. Não mover nem redimensionar.
-        cr.position.set(-5.952, 10, -41.79);
-        cr.rotation.y = 0;
-        cr.scale.setScalar(27.1673);
-        const topo = new THREE.Box3().setFromObject(cr).max.y;
-        pl.position.set(-5.952, topo + 1, -41.79);
-        lz.position.set(-5.952, 10 + (topo - 10) * 0.6, -41.79);
+        let salvo: { x: number; y: number; z: number; giro: number; altura: number } | null = null;
+        try { const t = await lerPreferencia("palacio.subsolo.hz"); salvo = t ? JSON.parse(t) : null; } catch { try { const t = localStorage.getItem("palacio.subsolo.hz"); salvo = t ? JSON.parse(t) : null; } catch { /* nada salvo */ } }
+        let altura = salvo?.altura ?? tc.y * 0.12;
+        const ajustar = () => {
+          cr.scale.setScalar(1); const t = new THREE.Box3().setFromObject(cr).getSize(new THREE.Vector3());
+          cr.scale.setScalar(altura / t.y);
+          const topo = new THREE.Box3().setFromObject(cr).max.y;
+          pl.position.set(cr.position.x, topo + 2, cr.position.z);
+          lz.position.set(cr.position.x, cr.position.y + altura * 0.6, cr.position.z);
+        };
+        cr.position.set(salvo?.x ?? caixaCastelo.max.x + tc.x * 0.05, salvo?.y ?? caixaCastelo.min.y, salvo?.z ?? (caixaCastelo.min.z + caixaCastelo.max.z) / 2);
+        cr.rotation.y = salvo?.giro ?? 0;
+        ajustar();
+        const guardar = () => { const d = JSON.stringify({ x: cr.position.x, y: cr.position.y, z: cr.position.z, giro: cr.rotation.y, altura }); salvarPreferencia("palacio.subsolo.hz", d).catch(() => {}); try { localStorage.setItem("palacio.subsolo.hz", d); } catch { /* sem armazenamento */ } };
+        subsoloRef.current = {
+          girar: () => { cr.rotation.y += Math.PI / 2; ajustar(); guardar(); },
+          tamanho: (k) => { altura *= k; ajustar(); guardar(); },
+        };
+        cena.pousos.push(obj);
+        cena.aoSoltar = (o) => { if (o === cr) { cr.position.y -= 0.8; ajustar(); guardar(); tocar("acerto"); } };
       });
     }
-    { const t = new THREE.TextureLoader().load("/texturas/rocha_scan_cor.jpg"); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(36, 0.6); t.colorSpace = THREE.SRGBColorSpace; morro.material = new THREE.MeshStandardMaterial({ map: t, roughness: 1 }); }
-    const lago = new THREE.Mesh(new THREE.CircleGeometry(110, 48), new THREE.MeshStandardMaterial({ color: 0x2a5a80, roughness: 0.15, metalness: 0.4 }));
-    lago.rotation.x = -Math.PI / 2; lago.position.set(-200, 0.08, -60); cena.scene.add(lago);
+    morro.visible = false; // o Hohenzollern traz a própria montanha
     const topo = new Map<string, THREE.Vector3>();
 
     if (modelo) {
@@ -288,29 +288,6 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           montarComodos(est);
         });
       })).catch(() => montarComodos(null));
-    } else {
-      // muralhas com ameias e torres de canto
-      const W = 82, D = 62;
-      muralha(cena.scene, -W, CENTRO.z - D, W, CENTRO.z - D, 9); muralha(cena.scene, -W, CENTRO.z + D, -12, CENTRO.z + D, 9); muralha(cena.scene, 12, CENTRO.z + D, W, CENTRO.z + D, 9);
-      muralha(cena.scene, -W, CENTRO.z - D, -W, CENTRO.z + D, 9); muralha(cena.scene, W, CENTRO.z - D, W, CENTRO.z + D, 9);
-      [[-W, -D], [W, -D], [-W, D], [W, D]].forEach(([x, z]) => torre(cena.scene, x, CENTRO.z + z, 6, 16, 0x3b4a6a));
-      // portão com torres e ponte levadiça
-      torre(cena.scene, -14, CENTRO.z + D, 5, 18, 0x6b2b2b); torre(cena.scene, 14, CENTRO.z + D, 5, 18, 0x6b2b2b);
-      caixa(cena.scene, 10, 9, 2, 0x3a2414, 0, CENTRO.y + 4.5, CENTRO.z + D + 0.5);
-      caixa(cena.scene, 10, 0.8, 36, 0x6b4423, 0, CENTRO.y / 2 + 0.5, CENTRO.z + D + 18).rotation.x = -0.27;
-      // grande salão: nave alta com vitrais acesos
-      const salao = new THREE.Group(); salao.position.copy(CENTRO);
-      caixa(salao, 18, 20, 52, 0x9a9282, 0, 10, 0);
-      const tel = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 14, 54, 3), new THREE.MeshStandardMaterial({ color: 0x3b4a6a }));
-      tel.rotation.x = Math.PI / 2; tel.position.y = 24.5; tel.scale.set(1, 1, 0.6); salao.add(tel);
-      for (let k = -22; k <= 22; k += 5.5) [-1, 1].forEach((lado) => caixa(salao, 0.3, 9, 2.4, 0xffcf7a, lado * 9.05, 12, k, { emissive: 0xffa040, emissiveIntensity: 1.1 }));
-      cena.scene.add(salao);
-      // torre de menagem, a mais alta
-      torre(cena.scene, 0, CENTRO.z - 38, 8, 58, 0x6b2b2b);
-      // pátio, jardim e passarelas cobertas
-      caixa(cena.scene, 70, 0.1, 36, 0x4a7a50, 0, CENTRO.y + 0.05, CENTRO.z + 40);
-      [-1, 1].forEach((s) => caixa(cena.scene, 4, 3, 50, PEDRA, s * 26, CENTRO.y + 14, CENTRO.z));
-      for (let k = 0; k < 10; k++) arvore(cena.scene, -30 + k * 6.6, CENTRO.z + 52, k);
     }
     const nome = placa("Castelo da Magistratura", { tamanho: 12, largura: 760 }); nome.position.set(0, CENTRO.y + 92, CENTRO.z - 38); cena.scene.add(nome);
 
@@ -378,30 +355,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     });
     }
     if (!modelo) montarComodos(null);
-    // paisagem com peças reais (diorama "Grandma's House", de Yarina Usenko, CC-BY 4.0):
-    // floresta de pinheiros e bétulas, pedras, lanternas no caminho, gazebo e ovelhas à beira do lago, ponte
-    const peca = (nome: string, altura: number, x: number, z: number, rot = 0, y = 0) =>
-      modeloReal(`/modelos/paisagem/${nome}.glb`, altura).then((g) => { if (g) { g.position.set(x, y, z); g.rotation.y = rot; cena.scene.add(g); } else if (nome.includes("pine") || nome.includes("birch")) arvore(cena.scene, x, z, Math.round(x + z)); });
-    const ARVORES = ["big_pine", "small_pine", "big_birch", "small_birch"];
-    for (let i = 0; i < 170; i++) {
-      const x = ((i * 97) % 760) - 380, z = ((i * 61) % 760) - 380;
-      const livre = Math.hypot(x - CENTRO.x, z - CENTRO.z) > 125 && Math.hypot(x + 200, z + 60) > 115;
-      if (livre) peca(ARVORES[i % 4], 14 + (i % 5) * 3, x, z, i);
-    }
-    for (let i = 0; i < 14; i++) { const a = (i / 14) * Math.PI * 2; peca(i % 3 ? "rocks" : "stone_props", 3 + (i % 3), CENTRO.x + Math.cos(a) * 128, CENTRO.z + Math.sin(a) * 128, a); }
-    for (let k = 0; k < 6; k++) peca("lanterns", 4, (k % 2 ? 9 : -9), CENTRO.z + 75 + k * 14);
-    peca("gazebo", 12, -110, 20, 0.6); peca("birdbath", 3, -98, 32); peca("fence", 3, -120, 34, 0.2);
-    peca("bridge", 6, -140, -10, Math.PI / 3); peca("holofote", 10, 95, CENTRO.z + 70, -0.8); peca("sheep", 3, -95, 45, 1); peca("cats", 2, -104, 18, 2);
     return () => cena.destruir();
   }, [m, porMateria, modelo]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  async function escolherModelo() {
-    const { open } = await import("@tauri-apps/plugin-dialog");
-    const c = await open({ multiple: false, filters: [{ name: "Modelo 3D (.glb)", extensions: ["glb"] }] });
-    if (typeof c !== "string") return;
-    const nome = await invoke<string>("importar_pdf", { origem: c }); // copia para a biblioteca do app
-    await salvarPreferencia("palacio.modelo", nome); setModelo(nome);
-  }
   return (
     <div className="relative">
       <div ref={ref} className="h-[680px] w-full" />
@@ -412,8 +368,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       <div className="absolute right-4 top-4 flex flex-col items-end gap-2">
         <div className="flex gap-2">
           <button onClick={() => cenaRef.current?.voar(CENTRO.clone(), 150)} className="flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><MapaIcone size={14} /> Visão geral</button>
-          <button onClick={() => escolherModelo().catch(() => {})} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Usar o seu próprio modelo 3D (.glb) como castelo">{modelo ? "Trocar modelo 3D" : "Usar meu modelo 3D"}</button>
-          {modelo && <button onClick={() => { salvarPreferencia("palacio.modelo", null).catch(() => {}); setModelo(null); }} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70">Castelo padrão</button>}
+          <button onClick={() => subsoloRef.current?.girar()} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Arraste a cripta para escolher o lugar; aqui você a gira">Girar cripta</button>
+          <button onClick={() => subsoloRef.current?.tamanho(1.1)} className="rounded-lg bg-black/50 px-2.5 py-1.5 text-[12.5px] hover:bg-black/70">Cripta +</button>
+          <button onClick={() => subsoloRef.current?.tamanho(1 / 1.1)} className="rounded-lg bg-black/50 px-2.5 py-1.5 text-[12.5px] hover:bg-black/70">Cripta −</button>
         </div>
       </div>
     </div>

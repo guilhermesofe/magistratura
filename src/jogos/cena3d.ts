@@ -298,40 +298,6 @@ export function cadeira(g: THREE.Object3D, x: number, z: number, rotY: number, c
   g.add(c); return c;
 }
 
-/** Imóveis de tamanhos e arquiteturas diferentes: térrea, sobrado, colonial com varanda, chalé, moderna, casarão com torreão e prédio. */
-export const ESTILOS_CASA = ["térrea", "sobrado", "colonial", "chalé", "moderna", "casarão", "prédio"] as const;
-export function casa(g: THREE.Object3D, x: number, z: number, rotY: number, semente: number) {
-  const c = new THREE.Group(); c.position.set(x, 0, z); c.rotation.y = rotY;
-  const paredes = [0xe8d8b0, 0xd9c2a0, 0xc9d6c0, 0xe0c0b0, 0xd0d8e8, 0xf0e6d6, 0xb8c4cc][semente % 7];
-  const telhado = [0x8a3b2b, 0x5a4a3a, 0x3b4a6a, 0x6a3a3a, 0x2f2f2f][semente % 5];
-  const estilo = ESTILOS_CASA[(semente * 3) % ESTILOS_CASA.length];
-  const luz = { emissive: 0xffb84a, emissiveIntensity: 0.7 };
-  const janelas = (w: number, d: number, andares: number, por: number) => {
-    for (let a = 0; a < andares; a++) for (let k = 0; k < por; k++) caixa(c, 0.9, 1.1, 0.1, 0xffd27a, (k - (por - 1) / 2) * (w / por), 1.7 + a * 2.8, d / 2 + 0.05, luz);
-  };
-  const telhadoQuatro = (w: number, d: number, h: number, alto = 2.6) => { const t = new THREE.Mesh(new THREE.ConeGeometry(Math.max(w, d) * 0.75, alto, 4), mat(telhado)); t.position.y = h + alto / 2; t.rotation.y = Math.PI / 4; t.scale.set(w / Math.max(w, d), 1, d / Math.max(w, d)); t.castShadow = true; c.add(t); };
-  const portaFrente = (d: number) => caixa(c, 1.1, 2.1, 0.1, 0x4a2c17, 0, 1.05, d / 2 + 0.06);
-  switch (estilo) {
-    case "térrea": { const w = 6, d = 5, h = 3.2; caixa(c, w, h, d, paredes, 0, h / 2, 0); telhadoQuatro(w, d, h); janelas(w, d, 1, 2); portaFrente(d); break; }
-    case "sobrado": { const w = 6, d = 6, h = 6.2; caixa(c, w, h, d, paredes, 0, h / 2, 0); telhadoQuatro(w, d, h); janelas(w, d, 2, 3); portaFrente(d); caixa(c, 0.7, 2.4, 0.7, 0x8c8478, w * 0.25, h + 1.8, 0); caixa(c, 3, 0.15, 1.2, 0xe8e2d4, 0, 3.2, d / 2 + 0.6); break; }
-    case "colonial": { const w = 9, d = 6, h = 3.8; caixa(c, w, h, d, paredes, 0, h / 2, 0); telhadoQuatro(w + 2, d + 3, h, 2.2); janelas(w, d, 1, 4); portaFrente(d);
-      for (let k = 0; k < 5; k++) cilindro(c, 0.15, 0.15, h, 0xf5f0e4, -w / 2 + 0.5 + k * ((w - 1) / 4), h / 2, d / 2 + 1.3, 8); caixa(c, w + 1, 0.2, 2, 0x8c8478, 0, 0.1, d / 2 + 1); break; }
-    case "chalé": { const w = 5, d = 6, h = 2.6; caixa(c, w, h, d, 0x7a5230, 0, h / 2, 0);
-      const t = new THREE.Mesh(new THREE.CylinderGeometry(0.01, w * 0.8, 4.5, 3), mat(telhado)); t.rotation.z = Math.PI / 2; t.rotation.y = Math.PI / 2; t.scale.set(1, d / 4.2, 1); t.position.y = h + 1.9; t.castShadow = true; c.add(t);
-      janelas(w, d, 1, 2); portaFrente(d); caixa(c, 0.6, 3, 0.6, 0x6a6a6a, -w * 0.25, h + 2.5, 0); break; }
-    case "moderna": { const w = 9, d = 6, h = 3.4; caixa(c, w, h, d, 0xf0f0ec, 0, h / 2, 0); caixa(c, w * 0.6, h, d * 0.8, 0x3a3a3a, w * 0.15, h * 1.5, -0.4);
-      caixa(c, w * 0.55, h * 0.8, 0.1, 0x9fd3ff, -w * 0.15, h / 2, d / 2 + 0.05, { emissive: 0x2a5a80, emissiveIntensity: 0.6, metalness: 0.5, roughness: 0.1 });
-      caixa(c, w * 0.5, h * 0.7, 0.1, 0x9fd3ff, w * 0.15, h * 1.5, d * 0.4 - 0.35, { emissive: 0x2a5a80, emissiveIntensity: 0.6 }); caixa(c, 4, 0.1, 2.5, 0x5fb0d8, -w * 0.25, 0.08, d / 2 + 2.2); break; }
-    case "casarão": { const w = 11, d = 8, h = 6.5; caixa(c, w, h, d, paredes, 0, h / 2, 0); telhadoQuatro(w, d, h, 3); janelas(w, d, 2, 5); portaFrente(d);
-      cilindro(c, 1.6, 1.6, h + 3, paredes, w / 2, (h + 3) / 2, d / 2, 16); const cone = new THREE.Mesh(new THREE.ConeGeometry(2, 3.5, 16), mat(telhado)); cone.position.set(w / 2, h + 4.75, d / 2); c.add(cone);
-      caixa(c, 3, 0.2, 1, 0xe8e2d4, 0, h * 0.5, d / 2 + 0.5); break; }
-    default: { const w = 7, d = 7, andares = 4 + (semente % 4), h = andares * 2.8 + 0.6; caixa(c, w, h, d, [0xb8c4cc, 0xc9b8a0, 0xa8b8a8][semente % 3], 0, h / 2, 0); janelas(w, d, andares, 3);
-      caixa(c, w + 0.3, 0.4, d + 0.3, 0x6a6a6a, 0, h + 0.2, 0); portaFrente(d); }
-  }
-  caixa(c, 10, 0.06, 3, 0x3c8f5c, 0, 0.03, 5);
-  g.add(c); return c;
-}
-
 export function arvore(g: THREE.Object3D, x: number, z: number, semente: number) {
   const a = new THREE.Group(); a.position.set(x, 0, z);
   const h = 2 + (semente % 3);
@@ -341,10 +307,6 @@ export function arvore(g: THREE.Object3D, x: number, z: number, semente: number)
   g.add(a); return a;
 }
 
-export function poste(g: THREE.Object3D, x: number, z: number) {
-  cilindro(g, 0.1, 0.14, 4.5, 0x222222, x, 2.25, z, 8, { metalness: 0.6 });
-  esfera(g, 0.32, 0xfff2b0, x, 4.6, z, { emissive: 0xffd27a, emissiveIntensity: 1.6 });
-}
 
 // ---------------- Modelos e texturas reais (Poly Haven, CC0; janela de Saandy, CC-BY 4.0) ----------------
 import { GLTFLoader as Carregador } from "three/examples/jsm/loaders/GLTFLoader.js";
