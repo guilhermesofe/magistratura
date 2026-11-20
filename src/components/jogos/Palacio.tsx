@@ -396,7 +396,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
   const ehCripta = (ESTILO_SALA[materia] ?? "") === "cripta";
   // Torre de Direito Penal: 1º andar = St Olave's Church (Intensivo I); 2º andar = Fortaleza de Najac (Intensivo II)
   const [andar, setAndar] = useState<1 | 2>(1);
-  const ANDARES = { 1: { nome: "St Olave's Church", modelo: "/modelos/cripta.glb", arquivo: "penal-intensivo-i", curso: "Intensivo I" }, 2: { nome: "Fortaleza de Najac", modelo: "/modelos/najac.glb", arquivo: "penal-intensivo-ii", curso: "Intensivo II" } } as const;
+  const ANDARES = { 1: { nome: "St Olave's Church", modelo: "/modelos/cripta.glb?v=3", arquivo: "penal-intensivo-i", curso: "Intensivo I" }, 2: { nome: "Fortaleza de Najac", modelo: "/modelos/najac.glb?v=3", arquivo: "penal-intensivo-ii", curso: "Intensivo II" } } as const;
   const andarAtual = ANDARES[andar];
   const [passo, setPasso] = useState(0);
   const [salvo, setSalvo] = useState<Salvo>({ imagens: {}, fase: 0, degrau: 0, volta: null });
@@ -457,11 +457,21 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
       const esc = (lado * 1.08) / Math.min(t.x, t.z);
       cr.scale.setScalar(esc);
       // só a face de dentro: vista de cima, o teto da cripta não tapa a sala
-      cr.traverse((o) => { o.receiveShadow = true; const ms = o as THREE.Mesh; if (ms.isMesh) (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.FrontSide; }); });
+      cr.traverse((o) => { o.receiveShadow = true; const ms = o as THREE.Mesh; if (ms.isMesh) (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.DoubleSide; /* por dentro, à altura dos olhos: os dois lados, sem buracos */ }); });
       cena.scene.add(cr);
       cr.traverse((o) => { if ((o as THREE.Mesh).isMesh) cena.pousos.push(o); });
       casca.forEach((o) => { o.visible = andar === 2 && o === piso; }); // em Najac o escaneamento não tem chão: fica o piso de tábuas
       cr.updateMatrixWorld(true);
+      // o piso acompanha o tamanho exato do escaneamento, e a câmera entra nele à altura dos olhos
+      const bx = new THREE.Box3().setFromObject(cr), tm = bx.getSize(new THREE.Vector3()), ct = bx.getCenter(new THREE.Vector3());
+      piso.scale.set(tm.x / lado, tm.z / lado, 1); piso.position.set(ct.x, bx.min.y + 0.05, ct.z);
+      // à altura dos olhos, como quem está de pé na sala: olha para a frente, no mesmo nível
+      const chao = (() => { const r = new THREE.Raycaster(new THREE.Vector3(ct.x, bx.max.y + 5, ct.z), new THREE.Vector3(0, -1, 0)); const h = r.intersectObject(cr, true).filter((x) => x.face && x.face.normal.y > 0.3).pop(); return h ? h.point.y : bx.min.y; })();
+      const olhos = chao + tm.y * 0.16, fundo = Math.max(tm.x, tm.z);
+      cena.camera.position.set(ct.x, olhos, ct.z + fundo * 0.28);
+      cena.controls.target.set(ct.x, olhos, ct.z - fundo * 0.05);
+      cena.controls.minDistance = 0.5; cena.controls.maxDistance = fundo * 1.6;
+      cena.controls.maxPolarAngle = Math.PI * 0.85; // pode olhar para cima e para baixo
       const ray = new THREE.Raycaster();
       marcadores.forEach((mk) => {
         ray.set(new THREE.Vector3(mk.x, 60, mk.z), new THREE.Vector3(0, -1, 0));
