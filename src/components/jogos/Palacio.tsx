@@ -520,6 +520,22 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           if (!arco.mat) arco.mat = semCorte.get(Array.isArray(ms.material) ? ms.material[0] : ms.material) ?? null;
         }
       });
+      { // só a escada em si: a maior peça ligada (sem pedrinhas e enfeites do chão que caíram dentro da caixa)
+        const nT = esc.pos.length / 9, pai = Array.from({ length: nT }, (_, q) => q);
+        const raiz = (q: number): number => { while (pai[q] !== q) { pai[q] = pai[pai[q]]; q = pai[q]; } return q; };
+        const porVert = new Map<string, number>();
+        for (let t = 0; t < nT; t++) for (let r = 0; r < 3; r++) {
+          const o = t * 9 + r * 3, chave = `${esc.pos[o].toFixed(3)},${esc.pos[o + 1].toFixed(3)},${esc.pos[o + 2].toFixed(3)}`;
+          const u0 = porVert.get(chave); if (u0 === undefined) porVert.set(chave, t); else { const a1 = raiz(u0), b1 = raiz(t); if (a1 !== b1) pai[a1] = b1; }
+        }
+        const tam = new Map<number, number>(); for (let t = 0; t < nT; t++) { const r0 = raiz(t); tam.set(r0, (tam.get(r0) ?? 0) + 1); }
+        const maior = [...tam.entries()].sort((x, y) => y[1] - x[1])[0]?.[0];
+        if (maior !== undefined) {
+          const pos2: number[] = [], uv2: number[] = [];
+          for (let t = 0; t < nT; t++) if (raiz(t) === maior) { pos2.push(...esc.pos.slice(t * 9, t * 9 + 9)); uv2.push(...esc.uv.slice(t * 6, t * 6 + 6)); }
+          esc.pos = pos2; esc.uv = uv2;
+        }
+      }
       const L_ESC = 6.46, H_ESC = 5.4;
       const g = new THREE.Group(); cena.scene.add(g);
       // uma cópia da escada: f = escala; ponto(s, w, h) -> posição no Blender
@@ -581,7 +597,8 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       const noPortao = (x: number, y: number) => x > PORTAO.x0 && x < PORTAO.x1 && y > PORTAO.y0 && y < PORTAO.y1;
       let cascas: { x: number; y: number; r: number }[] = [];
       noAnel = (b: THREE.Vector3) => {
-        if (b.z < CHAO + 0.12 || b.z > ZTETO + 0.05 || b.x <= MIOLO.x0 || b.x >= MIOLO.x1 || b.y <= MIOLO.y0 || b.y >= MIOLO.y1) return false;
+        const noPatio = b.x > PATIO.x0 && b.x < PATIO.x1 && b.y > PATIO.y0 && b.y < PATIO.y1;
+        if (b.z < (noPatio ? CHAO + 0.12 : CHAO - 1) || b.z > ZTETO + 0.05 || b.x <= MIOLO.x0 || b.x >= MIOLO.x1 || b.y <= MIOLO.y0 || b.y >= MIOLO.y1) return false;
         if (noPortao(b.x, b.y) && b.z < ZTETO) return false;
         return !cascas.some((c) => Math.hypot(b.x - c.x, b.y - c.y) < c.r);
       };
@@ -628,7 +645,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const vs: Vao2[] = [];
         for (const p0 of portasTerreo) {
           if ((p0.esc ?? ESC_PORTA) !== ESC_PORTA) vs.push({ t: p0.t, base: CHAO, lp: 1.4 * (p0.esc ?? 1), reto: (2.17 - CHAO) * (p0.esc ?? 1), redondo: true, e: p0.esc ?? 1 });
-          else { vs.push({ t: p0.t, base: CHAO, lp: 0.55, reto: 1.4 }); if (doisAndares) vs.push({ t: p0.t, base: Z2, lp: 0.55, reto: 1.4 }); }
+          else { vs.push({ t: p0.t, base: CHAO, lp: 0.55, reto: 1.4 }); if (doisAndares) vs.push({ t: p0.t, base: Z2 - 0.04, lp: 0.55, reto: 1.44 }); } // soleira um pouco abaixo do piso de madeira (sem faixa de pedra no chão)
         }
         for (const tj of janelas) for (const base of [CHAO + 0.85, Z2 + 0.85]) vs.push({ t: tj, base, lp: 0.2, reto: 0.9 });
         const L = Math.hypot(bx - ax, by - ay), tx = (bx - ax) / L, ty = (by - ay) / L, nx = -ty, ny = tx;
@@ -825,6 +842,10 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         // abertura no piso de cima, sobre a parte alta da escada (de 40% ao fim), um pouco mais larga que ela
         const l0 = comp * 0.4, l1 = comp - 0.05, mw = 0.42; // termina no último degrau: dali se pisa direto no piso de cima
         aberturas.push([[l0, -mw], [l1, -mw], [l1, mw], [l0, mw]].map(([u0, w]) => [sx + ca * u0 - sa * w, sy + sa * u0 + ca * w] as [number, number]));
+        // parapeito baixo de pedra em volta da abertura, no 2º andar (aberto só onde se chega da escada)
+        const H_PAR = 0.42, ESP_PAR = 0.08, Pt = (u0: number, w: number): [number, number] => [sx + ca * u0 - sa * w, sy + sa * u0 + ca * w];
+        for (const lado of [-1, 1]) { const [mx, my] = Pt((l0 + l1) / 2, lado * (mw + ESP_PAR / 2)); bloco(mx, my, Z2 + H_PAR / 2, a, l1 - l0 + ESP_PAR, ESP_PAR, H_PAR); }
+        { const [mx, my] = Pt(l0 - ESP_PAR / 2, 0); bloco(mx, my, Z2 + H_PAR / 2, a, ESP_PAR, 2 * mw + 2 * ESP_PAR, H_PAR); }
       }
       {
         const madeira2 = (madeira as THREE.Material).clone(); madeira2.side = THREE.DoubleSide;
@@ -937,7 +958,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         uC[q].set(Math.cos(ang), Math.sin(ang), alcance + 0.01, 0); });
       const uS = new THREE.Vector3(BSX / t.x, BSY / t.z, BSZ / t.y), uOff = new THREE.Vector3(BX0 - lb.min.x * uS.x, BY0 + lb.max.z * uS.y, BZ0 - lb.min.y * uS.z);
       const uniforms = { uVaoA: { value: uA }, uVaoB: { value: uB }, uVaoC: { value: uC }, uNVao: { value: Math.min(N, vaos.length) }, uS: { value: uS }, uOff: { value: uOff },
-        uAnel: { value: new THREE.Vector4(MIOLO.x0, MIOLO.x1, MIOLO.y0, MIOLO.y1) }, uAnel2: { value: new THREE.Vector4(CHAO + 0.12, ZTETO, 0, 0) }, uPortao: { value: new THREE.Vector4(PORTAO.x0, PORTAO.x1, PORTAO.y0, PORTAO.y1) }, uDentro: { value: 0 },
+        uAnel: { value: new THREE.Vector4(MIOLO.x0, MIOLO.x1, MIOLO.y0, MIOLO.y1) }, uAnel2: { value: new THREE.Vector4(CHAO + 0.12, ZTETO, 0, 0) }, uPortao: { value: new THREE.Vector4(PORTAO.x0, PORTAO.x1, PORTAO.y0, PORTAO.y1) }, uDentro: { value: 0 }, uPatio: { value: new THREE.Vector4(PATIO.x0, PATIO.x1, PATIO.y0, PATIO.y1) },
         uTorres: { value: Array.from({ length: 6 }, (_, q) => new THREE.Vector4(cascas[q]?.x ?? 0, cascas[q]?.y ?? 0, cascas[q]?.r ?? 0, 0)) } };
       // Desempenho: o recorte (discard) e a dupla face deixam a placa de vídeo desenhar tudo, inclusive o escondido.
       // Por isso o livro usa os materiais originais (rápidos) e só troca por cópias com recorte com a pessoa dentro do castelo.
@@ -947,11 +968,12 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         m.onBeforeCompile = (sh) => {
           Object.assign(sh.uniforms, uniforms);
           sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundoV;").replace("#include <project_vertex>", "#include <project_vertex>\nvMundoV = (modelMatrix * vec4(transformed, 1.0)).xyz;");
-          sh.fragmentShader = sh.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec3 vMundoV;\nuniform vec4 uVaoA[${N}];\nuniform vec4 uVaoB[${N}];\nuniform vec4 uVaoC[${N}];\nuniform int uNVao;\nuniform vec3 uS;\nuniform vec3 uOff;\nuniform vec4 uAnel;\nuniform vec4 uAnel2;\nuniform vec4 uPortao;\nuniform vec4 uTorres[6];\nuniform float uDentro;`)
+          sh.fragmentShader = sh.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec3 vMundoV;\nuniform vec4 uVaoA[${N}];\nuniform vec4 uVaoB[${N}];\nuniform vec4 uVaoC[${N}];\nuniform int uNVao;\nuniform vec3 uS;\nuniform vec3 uOff;\nuniform vec4 uAnel;\nuniform vec4 uAnel2;\nuniform vec4 uPortao;\nuniform vec4 uPatio;\nuniform vec4 uTorres[6];\nuniform float uDentro;`)
             .replace("#include <clipping_planes_fragment>", `#include <clipping_planes_fragment>
             if (uDentro > 0.5) { vec3 bq = vec3(uOff.x + vMundoV.x * uS.x, uOff.y - vMundoV.z * uS.y, uOff.z + vMundoV.y * uS.z);
               bool portao = bq.x > uPortao.x && bq.x < uPortao.y && bq.y > uPortao.z && bq.y < uPortao.w && bq.z < uAnel2.y;
-              if (!portao && bq.z > uAnel2.x && bq.z < uAnel2.y + 0.05 && bq.x > uAnel.x && bq.x < uAnel.y && bq.y > uAnel.z && bq.y < uAnel.w) {
+              bool patio = bq.x > uPatio.x && bq.x < uPatio.y && bq.y > uPatio.z && bq.y < uPatio.w;
+              if (!portao && bq.z > (patio ? uAnel2.x : uAnel2.x - 1.2) && bq.z < uAnel2.y + 0.05 && bq.x > uAnel.x && bq.x < uAnel.y && bq.y > uAnel.z && bq.y < uAnel.w) {
                 bool casca = false; for (int t = 0; t < 6; t++) { vec2 dt = bq.xy - uTorres[t].xy; if (dot(dt, dt) < uTorres[t].z * uTorres[t].z) casca = true; }
                 if (!casca) discard; }
               for (int i = 0; i < ${N}; i++) { if (i >= uNVao) break; vec4 A = uVaoA[i]; vec4 Cq = uVaoC[i];
