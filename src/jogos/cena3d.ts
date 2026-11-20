@@ -62,7 +62,8 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
   const onMove = (e: PointerEvent) => {
     if (!arrastando) return;
     raio(e);
-    const hit = ray.intersectObjects(pousos, true).find((h) => !h.object.userData.arrasta);
+    const dentro = (o: THREE.Object3D | null): boolean => { for (let x = o; x; x = x.parent) if (x === arrastando || x.userData.arrasta) return true; return false; };
+    const hit = ray.intersectObjects(pousos, true).find((h) => !dentro(h.object));
     if (hit) { arrastando.position.copy(hit.point).add((hit.face?.normal.clone().transformDirection(hit.object.matrixWorld) ?? new THREE.Vector3(0, 1, 0)).multiplyScalar(0.8)); arrastando.userData.aoMover?.(); }
   };
   renderer.domElement.addEventListener("pointermove", onMove);

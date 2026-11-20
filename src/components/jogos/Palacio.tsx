@@ -243,6 +243,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
   const cenaRef = useRef<Cena | null>(null);
 
   const [modelo, setModelo] = useState<string | null>(null);
+  const subsoloRef = useRef<{ cr: THREE.Object3D; girar: () => void } | null>(null);
   useEffect(() => {
     const teste = new URLSearchParams(location.search).get("modelo") ?? (location.pathname.endsWith("jogos-teste.html") ? "/castelo-teste.glb" : null); // bancada de teste no navegador
     if (teste) { setModelo(teste); return; }
@@ -266,22 +267,44 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     // subsolo: a St Olave's Church inteira (com as cadeiras) encaixada no vão sob a plataforma do castelo
     function subsolo(obj: THREE.Object3D) {
       const v = vaoDoSubsolo(obj);
-      const alvo = v ?? { x0: CENTRO.x - 20, x1: CENTRO.x + 20, z0: CENTRO.z + 20, z1: CENTRO.z + 50, teto: CENTRO.y + 10, chao: CENTRO.y };
-      modeloReal("/modelos/cripta.glb?v=4", 1).then((cr) => {
-        if (!cr) return;
-        // ocupa a área do vão (a planta da cripta cobre o pátio sob a plataforma), na proporção certa
+      const ray = new THREE.Raycaster();
+      const superficies = [obj, morro];
+      // encaixa a cripta em (x, z): chão do vão embaixo e o teto dela encostando no piso do castelo (a parte de baixo da plataforma)
+      function encaixar(cr: THREE.Object3D, pl: THREE.Object3D, lz: THREE.PointLight, x: number, z: number) {
+        ray.set(new THREE.Vector3(x, CENTRO.y + 400, z), new THREE.Vector3(0, -1, 0));
+        const desce = ray.intersectObjects(superficies, true);
+        const chao = desce.length ? Math.min(...desce.map((h) => h.point.y)) : CENTRO.y;
+        ray.set(new THREE.Vector3(x, chao + 0.3, z), new THREE.Vector3(0, 1, 0));
+        const sobe = ray.intersectObjects(superficies, true)[0];
+        const teto = sobe ? sobe.point.y : chao + 15;
+        cr.scale.setScalar(1);
         const t = new THREE.Box3().setFromObject(cr).getSize(new THREE.Vector3());
-        const larg = alvo.x1 - alvo.x0 + 6, prof = alvo.z1 - alvo.z0 + 6;
-        const giro = (larg > prof) !== (t.x > t.z); // deita a cripta no sentido mais comprido do vão
-        if (giro) cr.rotation.y = Math.PI / 2;
-        // proporção: a altura da cripta é a altura do vão (do chão ao teto de pedra)
-        cr.scale.multiplyScalar(Math.max(2, (alvo.teto - alvo.chao) * 0.92) / t.y);
-        cr.position.set((alvo.x0 + alvo.x1) / 2, alvo.chao, (alvo.z0 + alvo.z1) / 2);
+        cr.scale.setScalar(Math.max(1, teto - chao) / t.y);
+        cr.position.set(x, chao, z);
+        pl.position.set(x, teto - 1.5, z);
+        lz.position.set(x, chao + (teto - chao) * 0.6, z);
+        return { chao, teto };
+      }
+      modeloReal("/modelos/cripta.glb?v=4", 1).then(async (cr) => {
+        if (!cr) return;
         cr.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) { ms.userData = { clique: "subsolo" }; (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.DoubleSide; }); } });
-        cena.scene.add(cr); cena.clicaveis.push(cr);
-        const pl = placa("Subsolo · St Olave's Church", { tamanho: 5, largura: 640 });
-        pl.position.set((alvo.x0 + alvo.x1) / 2, alvo.teto + 3, (alvo.z0 + alvo.z1) / 2); cena.scene.add(pl);
-        const lz = new THREE.PointLight(0xffc070, 30, 60, 1.6); lz.position.set((alvo.x0 + alvo.x1) / 2, alvo.chao + (alvo.teto - alvo.chao) * 0.7, (alvo.z0 + alvo.z1) / 2); cena.scene.add(lz);
+        cr.userData.arrasta = true; // arraste para pôr onde quiser; ao soltar, ela se reencaixa sob o piso do castelo
+        const pl = placa("Subsolo · St Olave's Church", { tamanho: 4, largura: 640 });
+        const lz = new THREE.PointLight(0xffc070, 30, 60, 1.6);
+        cena.scene.add(cr, pl, lz); cena.clicaveis.push(cr);
+        let salvo: { x: number; z: number; giro: number } | null = null;
+        try { const t = await lerPreferencia("palacio.subsolo"); salvo = t ? JSON.parse(t) : null; } catch { /* sem preferência */ }
+        const x = salvo?.x ?? (v ? (v.x0 + v.x1) / 2 : CENTRO.x), z = salvo?.z ?? (v ? (v.z0 + v.z1) / 2 : CENTRO.z + 35);
+        cr.rotation.y = salvo?.giro ?? 0;
+        encaixar(cr, pl, lz, x, z);
+        subsoloRef.current = { cr, girar: () => { cr.rotation.y += Math.PI / 2; encaixar(cr, pl, lz, cr.position.x, cr.position.z); salvarPreferencia("palacio.subsolo", JSON.stringify({ x: cr.position.x, z: cr.position.z, giro: cr.rotation.y })).catch(() => {}); } };
+        cena.pousos.push(obj, morro);
+        cena.aoSoltar = (o) => {
+          if (o !== cr) return;
+          encaixar(cr, pl, lz, cr.position.x, cr.position.z);
+          salvarPreferencia("palacio.subsolo", JSON.stringify({ x: cr.position.x, z: cr.position.z, giro: cr.rotation.y })).catch(() => {});
+          tocar("acerto");
+        };
       });
     }
     { const t = new THREE.TextureLoader().load("/texturas/rocha_scan_cor.jpg"); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(36, 0.6); t.colorSpace = THREE.SRGBColorSpace; morro.material = new THREE.MeshStandardMaterial({ map: t, roughness: 1 }); }
@@ -432,6 +455,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       <div className="absolute right-4 top-4 flex flex-col items-end gap-2">
         <div className="flex gap-2">
           <button onClick={() => cenaRef.current?.voar(CENTRO.clone(), 150)} className="flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><MapaIcone size={14} /> Visão geral</button>
+          <button onClick={() => subsoloRef.current?.girar()} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Gira a St Olave's no subsolo; para mudar de lugar, arraste-a">Girar subsolo</button>
           <button onClick={() => escolherModelo().catch(() => {})} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Usar o seu próprio modelo 3D (.glb) como castelo">{modelo ? "Trocar modelo 3D" : "Usar meu modelo 3D"}</button>
           {modelo && <button onClick={() => { salvarPreferencia("palacio.modelo", null).catch(() => {}); setModelo(null); }} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70">Castelo padrão</button>}
         </div>
@@ -742,7 +766,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
           <button onClick={() => { setFim(false); setFase(null); }} className="mx-auto mt-3 flex items-center gap-1 text-[13px] text-white/70 underline"><RotateCcw size={13} /> Voltar à sala</button>
         </div>
       )}
-      {!locais.length && <div className="absolute inset-0 grid place-items-center text-white/60"><Building2 className="mr-2 inline" /> Nenhuma aula desta matéria com sumário na apostila.</div>}
+      {!locais.length && materia !== SUBSOLO && <div className="absolute inset-0 grid place-items-center text-white/60"><Building2 className="mr-2 inline" /> Nenhuma aula desta matéria com sumário na apostila.</div>}
     </div>
   );
 }
