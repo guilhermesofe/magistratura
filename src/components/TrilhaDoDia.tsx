@@ -52,7 +52,10 @@ export default function TrilhaDoDia({ fila, onIniciar, onErro, onFechar }: {
   const resta = Math.max(0, limite - usados);
   const atual = faseAtual(fases, estado);
   const aula = fila.find((i) => i.status === "inedita");
-  const revisao = fila.find((i) => i.status === "revisao");
+  // Revisão do dia: entre as vencidas, a da matéria mais fraca no balanço semanal
+  const [pesosMat, setPesosMat] = useState<Record<string, number>>({});
+  useEffect(() => { lerPreferencia("cronograma.pesos").then((v) => v && setPesosMat(JSON.parse(v))).catch(() => {}); }, []);
+  const revisao = [...fila.filter((i) => i.status === "revisao")].sort((a, b) => (pesosMat[b.materia] ?? 1) - (pesosMat[a.materia] ?? 1))[0];
 
   function terminar(f: Fase, est: number) {
     const e = { ...estado, feitas: { ...estado.feitas, [f.id]: est } };

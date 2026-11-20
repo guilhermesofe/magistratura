@@ -109,6 +109,8 @@ export function ordenarIneditas<T extends ItemAgenda>(itens: T[], focoEnam = fal
   // Intercala por matéria: uma aula de cada, girando, para não passar dias seguidos na mesma.
   const filas = new Map<string, T[]>();
   for (const i of ordenados.filter((i) => peso(i.curso) > 0)) filas.set(i.materia, [...(filas.get(i.materia) ?? []), i]);
+  // Se não couber tudo no ano, as aulas de baixa incidência ficam por último (decisão do cronograma)
+  for (const [k, l] of filas) filas.set(k, [...l.filter((i) => (i as { incidencia?: string | null }).incidencia !== "baixa"), ...l.filter((i) => (i as { incidencia?: string | null }).incidencia === "baixa")]);
   const grupos = [...filas.values()].filter((g) => peso(g[0].curso) === 1).sort((a, b) => b.length - a.length);
   const resto: T[] = [];
   while (grupos.some((g) => g.length)) for (const g of grupos) if (g.length) resto.push(g.shift()!);

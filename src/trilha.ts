@@ -25,6 +25,7 @@ export function fasesDoDia(dia: Date): Fase[] {
   return ids.map((id) => {
     const f = { id, ...BASE[id] };
     if (id === "escrita" && d === 6) return { ...f, nome: "Sentença cível", descricao: "Caso de prova: relatório, fundamentação e dispositivo", xp: 150 };
+    if (id === "chefao" && d === 6 && dia.getDate() <= 7) return { ...f, nome: "Simulado do mês", descricao: "1º sábado: simulado completo, só com matéria já vista", xp: 300 };
     if (id === "escrita" && d === 0) return { ...f, nome: "Sentença penal", descricao: "Caso de prova: com dosimetria trifásica", xp: 150 };
     return f;
   });

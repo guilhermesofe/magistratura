@@ -5,6 +5,7 @@ import type { ItemFila, Materia } from "../db";
 import { FONTES } from "../fontes";
 import AgendaDia, { type PedidoQuestoes } from "./AgendaDia";
 import TrilhaDoDia from "./TrilhaDoDia";
+import CronogramaAno from "./CronogramaAno";
 
 interface Props {
   painel: Painel;
@@ -63,6 +64,7 @@ export default function MetaDoDia({ painel, materias, onIniciar, onMeta, onAtual
             <div className="font-display text-[22px]">Iniciar o dia</div>
             <div className="text-[13px] opacity-80">Trilha de fases com o cronômetro do jogo: aquecimento, aula, revisão em jogos, jurisprudência, questões, arena, oral e escrita</div>
           </button>
+          <CronogramaAno />
           {trilha && <TrilhaDoDia fila={fila} materias={materias} onIniciar={onIniciar} onErro={(e) => onAviso?.(e)} onFechar={() => setTrilha(false)} />}
           {/* A programação por horários foi trocada pela trilha; continua calculando a meta do dia por trás */}
           <div className="hidden"><AgendaDia fila={fila} onIniciar={onIniciar} onAtualizar={onAtualizar} onQuestoes={onQuestoes} onAviso={onAviso} onMeta={(ids) => { setMetaIds(ids); onMeta?.(ids); }} /></div>

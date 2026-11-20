@@ -145,3 +145,28 @@ export function casoDePrazo(texto: string): { texto: string; numero: string; uni
   if (!m) return null;
   return { texto: texto.replace(m[0], `▢▢ ${m[3]}`), numero: m[1], unidade: m[3] };
 }
+
+// ---------- Cronograma do Sucesso ----------
+export interface Cobertura { total: number; cobertos: number; revisados: number }
+/** Blocos do edital (TJMG + TJBA) cobertos (aula vista) e revisados (2 ou mais revisões). */
+export async function coberturaDoEdital(): Promise<Cobertura> {
+  const [r] = await (await db()).select<Cobertura[]>(
+    `SELECT COUNT(*) AS total, SUM(coberto) AS cobertos, SUM(revisado) AS revisados FROM (
+       SELECT b.id, MAX(CASE WHEN s.status = 'revisao' THEN 1 ELSE 0 END) AS coberto, MAX(CASE WHEN s.repeticoes >= 2 THEN 1 ELSE 0 END) AS revisado
+       FROM edital_blocos b LEFT JOIN edital_bloco_itens x ON x.bloco_id = b.id LEFT JOIN sm2_estado s ON s.item_id = x.item_id GROUP BY b.id)`);
+  return { total: r?.total ?? 0, cobertos: r?.cobertos ?? 0, revisados: r?.revisados ?? 0 };
+}
+/** Buracos do edital: blocos sem nenhuma aula ligada (cobrir com lei seca e jurisprudência vigente). */
+export async function buracosDoEdital(): Promise<{ edital: string; materia: string; bloco: string }[]> {
+  return (await db()).select(`SELECT edital, materia, bloco FROM edital_blocos b WHERE NOT EXISTS (SELECT 1 FROM edital_bloco_itens x WHERE x.bloco_id = b.id) ORDER BY materia, edital`);
+}
+/** Desempenho por matéria nas questões dos últimos 7 dias. */
+export async function desempenhoSemana(): Promise<{ materia: string; feitas: number; acertos: number }[]> {
+  return (await db()).select(
+    `SELECT m.nome AS materia, COUNT(*) AS feitas, SUM(r.acertou) AS acertos FROM respostas r JOIN questoes q ON q.id = r.questao_id
+     JOIN materias m ON m.id = q.materia_id WHERE r.em >= datetime('now', 'localtime', '-7 days') GROUP BY m.nome ORDER BY m.nome`);
+}
+export async function aulasNovasQueFaltam(): Promise<number> {
+  const [r] = await (await db()).select<{ n: number }[]>("SELECT COUNT(*) AS n FROM sm2_estado WHERE status = 'inedita'");
+  return r?.n ?? 0;
+}
