@@ -165,7 +165,7 @@ function telhas(obj: THREE.Object3D) {
     map: tex(`${nome}_cor.${png ? "png" : "jpg"}`, rep), roughness: 0.95,
     ...(png ? {} : { normalMap: tex(`${nome}_normal.jpg`, rep, false), roughnessMap: tex(`${nome}_rugosidade.jpg`, rep, false) }),
   });
-  const tijolo = mat("parede", 6), rocha = mat("pedra", 4), telha = mat("telhado", 4, true), musgo = mat("telhado_musgo", 4, true);
+  const tijolo = mat("parede", 6), rocha = (() => { const t = tex("rocha_scan_cor.jpg", 5); return new THREE.MeshStandardMaterial({ map: t, roughness: 1 }); })() /* rocha do escaneamento do holofote */, telha = mat("telhado", 4, true), musgo = mat("telhado_musgo", 4, true);
   const QUAL: Record<string, THREE.Material> = { "Material.005": tijolo, "JANELAS.001": tijolo, "JANELAS.002": tijolo, "JANELAS": rocha, "Material.002": telha, "Material.007": musgo, "Material.011": telha };
   obj.traverse((o) => {
     const ms = o as THREE.Mesh;
@@ -180,6 +180,7 @@ function telhas(obj: THREE.Object3D) {
       g.setAttribute("uv", new THREE.BufferAttribute(uv, 2));
     }
     ms.material = novo;
+    if ((Array.isArray(ms.material) ? ms.material : [ms.material]).includes(rocha)) ms.userData.rochedo = true; // o morro de pedra do castelo
   });
 }
 
@@ -225,13 +226,32 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     // terreno, morro de pedra e lago
     const chao = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: 0x3a6a46, roughness: 1 }));
     chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.scene.add(chao);
-    cilindro(cena.scene, 100, 118, CENTRO.y, PEDRA_ESC, CENTRO.x, CENTRO.y / 2, CENTRO.z, 40);
-    // pedras de fora: o próprio escaneamento do holofote de Brean Down (artfletch, CC-BY), com a forma e a textura originais,
-    // repetido em volta do morro como formações de rocha
-    for (let k = 0; k < 10; k++) {
-      const a = (k / 10) * Math.PI * 2;
-      modeloReal("/modelos/paisagem/holofote.glb", 16 + (k % 3) * 4).then((g) => { if (!g) return; g.position.set(CENTRO.x + Math.cos(a) * 112, 0, CENTRO.z + Math.sin(a) * 112); g.rotation.y = -a + Math.PI / 2; cena.scene.add(g); });
+    const morro = cilindro(cena.scene, 100, 118, CENTRO.y, PEDRA_ESC, CENTRO.x, CENTRO.y / 2, CENTRO.z, 40);
+    { const t = new THREE.TextureLoader().load("/texturas/rocha_scan_cor.jpg"); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(36, 0.6); t.colorSpace = THREE.SRGBColorSpace; morro.material = new THREE.MeshStandardMaterial({ map: t, roughness: 1 }); }
+    // pedras dos morros: pedaços do escaneamento do holofote de Brean Down (artfletch, CC-BY), com forma e textura originais,
+    // espalhados e meio enterrados por toda a encosta (posição, tamanho e giro variados), assentados na superfície por raio
+    function espalharPedras(superficies: THREE.Object3D[], soNoRochedo = false) {
+      const ray = new THREE.Raycaster();
+      let semente = 7;
+      const rnd = () => { semente = (semente * 16807) % 2147483647; return semente / 2147483647; };
+      for (let k = 0; k < (soNoRochedo ? 160 : 70); k++) {
+        const a = rnd() * Math.PI * 2, r = soNoRochedo ? rnd() * 80 : 40 + rnd() * 80;
+        const x = CENTRO.x + Math.cos(a) * r, z = CENTRO.z + Math.sin(a) * r;
+        ray.set(new THREE.Vector3(x, 300, z), new THREE.Vector3(0, -1, 0));
+        const hit = ray.intersectObjects(superficies, true)[0];
+        if (soNoRochedo && !hit) continue; // só onde há encosta de pedra do castelo
+        const y = hit ? hit.point.y : 0;
+        const tam = soNoRochedo ? 0.8 + rnd() * 3 : 2 + rnd() * (r > 100 ? 9 : 5);
+        modeloReal("/modelos/paisagem/holofote.glb", tam).then((g) => {
+          if (!g) return;
+          g.position.set(x, y - tam * 0.35, z);
+          g.rotation.set((rnd() - 0.5) * 0.6, rnd() * Math.PI * 2, (rnd() - 0.5) * 0.6);
+          g.scale.multiply(new THREE.Vector3(0.7 + rnd() * 0.8, 0.6 + rnd() * 0.5, 0.7 + rnd() * 0.8));
+          cena.scene.add(g);
+        });
+      }
     }
+    if (!modelo) espalharPedras([morro]);
     const lago = new THREE.Mesh(new THREE.CircleGeometry(110, 48), new THREE.MeshStandardMaterial({ color: 0x2a5a80, roughness: 0.15, metalness: 0.4 }));
     lago.rotation.x = -Math.PI / 2; lago.position.set(-200, 0.08, -60); cena.scene.add(lago);
     const topo = new Map<string, THREE.Vector3>();
@@ -246,6 +266,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         obj.position.sub(new THREE.Vector3(centro.x - CENTRO.x, c2.min.y - CENTRO.y, centro.z - CENTRO.z));
         obj.traverse((o) => { o.castShadow = true; o.receiveShadow = true; });
         telhas(obj);
+        obj.updateMatrixWorld(true);
+        const rochedo: THREE.Object3D[] = []; obj.traverse((o) => { if (o.userData.rochedo) rochedo.push(o); });
+        espalharPedras(rochedo.length ? rochedo : [morro], true);
         cena.scene.add(obj);
         // modelos baixados costumam vir escuros: luz de preenchimento quente sobre o castelo
         const preenche = new THREE.PointLight(0xffe2b0, 2.5, 0, 0); preenche.position.set(CENTRO.x + 60, CENTRO.y + 120, CENTRO.z + 120); cena.scene.add(preenche);
