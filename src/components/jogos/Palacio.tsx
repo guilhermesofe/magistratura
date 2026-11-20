@@ -551,7 +551,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         canto(X1 - RO, Y0 + RO, -Math.PI / 2); canto(X1 - RO, Y1 - RO, 0); canto(X0 + RO, Y1 - RO, Math.PI / 2); canto(X0 + RO, Y0 + RO, Math.PI);
         return pts;
       };
-      noAnel = (b: THREE.Vector3) => { if (noPortao(b.x, b.y)) return false; if (b.z < CHAO + 0.12 || b.z > ZTETO - 0.05) return false; const d = distAnel(b.x, b.y); return d > 0.03 && d < LARG - 0.03; };
+      noAnel = (b: THREE.Vector3) => { if (noPortao(b.x, b.y)) return false; if (b.z < CHAO + 0.12 || b.z > ZTETO - 0.05) return false; const d = distAnel(b.x, b.y); return d > 0.16 && d < LARG - 0.14; };
       // casa do portão (como nos castelos de verdade): o túnel fica como no original, com alvenaria grossa dos dois lados.
       // As salas da guarda NÃO se abrem para o túnel: só se chega a elas depois de passar o portão, por portas no pátio
       const PORTAO = { x0: -12.45, x1: -9.6, y0: 14.1, y1: 17.9, alt: 3.5 };
@@ -564,7 +564,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         for (let q = 0; q < idx.count; q += 3) {
           const ids = [idx.getX(q), idx.getX(q + 1), idx.getX(q + 2)];
           const bs = ids.map((id) => deB(v.fromBufferAttribute(pos, id).applyMatrix4(ms.matrixWorld)));
-          const noTunel = bs.every((b) => b.x > -11.95 && b.x < -10.35 && b.y > 14.58 && b.y < 17.42 && b.z > -0.15 && b.z < 3.45);
+          const noTunel = bs.every((b) => b.x > -11.95 && b.x < -9.0 && b.y > 14.3 && b.y < 17.7 && b.z > -0.3 && b.z < 5.0) && Math.min(...bs.map((b) => b.z)) < 2.8; // a porta de madeira (folhas e postes, que descem até o chão); a grade, no alto, fica
           const parede = bs.every((b) => Math.abs(b.y - 14.62) < 0.04) || bs.every((b) => Math.abs(b.y - 17.37) < 0.04) || bs.every((b) => b.z < 0);
           const madeira = ids.every((id) => uv.getY(id) < 0.93);
           if (noTunel && !parede && madeira) { tirou++; continue; }
@@ -586,8 +586,8 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const piso = new THREE.Mesh(pg, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); piso.rotation.x = -Math.PI / 2; piso.position.y = B(0, 0, CHAO + 0.01).y; piso.userData.piso = true; g.add(piso);
       }
       // parede de fora do corredor, em pedaços: aberta nas passagens para as torres e no portão
-      const passagens: { sx: number; sy: number; tx: number; ty: number }[] = [];
-      const naPassagem = (x: number, y: number) => passagens.some((pp) => { const dx = pp.tx - pp.sx, dy = pp.ty - pp.sy, L = Math.hypot(dx, dy), tt = ((x - pp.sx) * dx + (y - pp.sy) * dy) / L, d = Math.abs(-(x - pp.sx) * dy + (y - pp.sy) * dx) / L; return tt > -0.2 && tt < L + 0.2 && d < PORTA.larg / 2 + 0.05; });
+      const passagens: { sx: number; sy: number; tx: number; ty: number; r: number }[] = [];
+      const naPassagem = (x: number, y: number) => passagens.some((pp) => { const dx = pp.tx - pp.sx, dy = pp.ty - pp.sy, L = Math.hypot(dx, dy), tt = ((x - pp.sx) * dx + (y - pp.sy) * dy) / L, d = Math.abs(-(x - pp.sx) * dy + (y - pp.sy) * dx) / L; return tt > -0.2 && tt < L + 0.2 && d < PORTA.larg / 2 + 0.05 && Math.hypot(x - pp.tx, y - pp.ty) < pp.r + 0.45; });
       const noPortao = (x: number, y: number) => x > PORTAO.x0 && x < PORTAO.x1 && y > PORTAO.y0 && y < PORTAO.y1;
       const forrarFora = () => {
         const pts = contorno(LARG + 0.06, 10);
@@ -605,7 +605,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       // passagem: do ponto S (pátio ou sala) até o centro da torre T (recorta e forra o trecho dentro da muralha)
       const passagem = (sx: number, sy: number, tx: number, ty: number, r: number) => {
         const dx = tx - sx, dy = ty - sy, L = Math.hypot(dx, dy), a = Math.atan2(dy, dx);
-        passagens.push({ sx, sy, tx, ty });
+        passagens.push({ sx, sy, tx, ty, r });
         vaos.push({ cx: (sx + tx) / 2, cy: (sy + ty) / 2, cz: CHAO + 0.03 + PORTA.alt / 2, a, hx: L / 2, hy: PORTA.larg / 2, hz: PORTA.alt / 2 }); // começa acima do chão (o piso não é recortado)
         // forro: do ponto onde o raio encontra a primeira parede até a parede da torre
         const rc = new THREE.Raycaster(B(sx, sy, CHAO + 0.6), B(tx, ty, CHAO + 0.6).sub(B(sx, sy, CHAO + 0.6)).normalize()); const h = rc.intersectObject(obj, true)[0];
@@ -701,7 +701,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       ];
       const H_ALA = 2.5, fA = H_ALA / H_ESC;
       for (const al of ALAS) {
-        vaos.push({ cx: (al.x0 + al.x1) / 2, cy: (al.y0 + al.y1) / 2, cz: (CHAO + 4.87) / 2, a: 0, hx: (al.x1 - al.x0) / 2 - 0.05, hy: (al.y1 - al.y0) / 2 - 0.05, hz: (4.87 - CHAO) / 2 - 0.05 });
+        vaos.push({ cx: (al.x0 + al.x1) / 2, cy: (al.y0 + al.y1) / 2, cz: (CHAO + 4.87) / 2, a: 0, hx: (al.x1 - al.x0) / 2 - 0.14, hy: (al.y1 - al.y0) / 2 - 0.14, hz: (4.87 - CHAO) / 2 - 0.05 });
         portaEmArco(al.porta.x, al.porta.y, al.porta.nx, al.porta.ny);
         const fora = [al.porta.x + al.porta.nx * 0.7, al.porta.y + al.porta.ny * 0.7];
         const t1 = nomeSala(al.nome, 1), t2 = nomeSala(al.nome, 2);
@@ -729,7 +729,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             .replace("#include <clipping_planes_fragment>", `#include <clipping_planes_fragment>
             if (uDentro > 0.5) { vec3 bq = vec3(uOff.x + vMundoV.x * uS.x, uOff.y - vMundoV.z * uS.y, uOff.z + vMundoV.y * uS.z);
               bool portao = bq.x > uPortao.x && bq.x < uPortao.y && bq.y > uPortao.z && bq.y < uPortao.w;
-              if (!portao && bq.z > uAnel2.z && bq.z < uAnel2.w) { vec2 qa = abs(bq.xy - uAnel.xy) - (uAnel.zw - vec2(uAnel2.x)); float da = length(max(qa, 0.0)) + min(max(qa.x, qa.y), 0.0) - uAnel2.x; if (da > 0.03 && da < uAnel2.y - 0.03) discard; }
+              if (!portao && bq.z > uAnel2.z && bq.z < uAnel2.w) { vec2 qa = abs(bq.xy - uAnel.xy) - (uAnel.zw - vec2(uAnel2.x)); float da = length(max(qa, 0.0)) + min(max(qa.x, qa.y), 0.0) - uAnel2.x; if (da > 0.16 && da < uAnel2.y - 0.14) discard; }
               for (int i = 0; i < ${N}; i++) { if (i >= uNVao) break; vec4 A = uVaoA[i]; vec4 Bq = uVaoB[i];
                 if (Bq.w > 1.5) { vec2 d = bq.xy - A.xy; float c = cos(A.w), sn = sin(A.w); float uu = c * d.x + sn * d.y, dd = -sn * d.x + c * d.y;
                   if (abs(uu) < Bq.x && abs(dd) < Bq.y && bq.z > Bq.z && (bq.z < A.z || (bq.z - A.z) * (bq.z - A.z) + uu * uu < Bq.x * Bq.x)) discard; }
