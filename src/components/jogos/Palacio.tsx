@@ -1064,7 +1064,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           if (pecas.length) { const geo = mergeGeometries(pecas.map((q) => q.toNonIndexed()), false); if (geo) { geo.computeVertexNormals(); g.add(new THREE.Mesh(geo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 }))); } }
         }
         { // beiral: o telhado continua descendo para fora da muralha (oeste e sul) até encostar no telhado original das janelinhas
-          const du = (RU1 - RU0) / 4, dv = (RV1 - RV0) / 16, INC_B = 1.7; // caimento do telhado original por fora
+          const du = (RU1 - RU0) / 4, dv = (RV1 - RV0) / 16, INC_B = 1.8; // caimento do telhado original por fora (o beiral fica logo abaixo dele: as janelinhas encaixam por cima)
           const faixa = (ax: number, ay: number, bx: number, by: number, ox: number, oy: number, AB: number) => { // de A a B, saindo na direção (ox, oy)
             const L = Math.hypot(bx - ax, by - ay), n = Math.ceil(L / PASSO);
             for (let q = 0; q < n; q++) {
@@ -1072,7 +1072,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
               if ([[x0, y0], [x1, y1], [x0 + ox * AB, y0 + oy * AB], [x1 + ox * AB, y1 + oy * AB]].some(([px, py]) => TORRES.some((tw) => Math.hypot(px - tw.x, py - tw.y) < tw.casca + 0.4))) continue; // não entra nas torres
               const h0 = altura(x0 - ox * 0.01, y0 - oy * 0.01), h1 = altura(x1 - ox * 0.01, y1 - oy * 0.01);
               if (Math.abs(h0 - h1) > 0.05 || h0 < Z_FORA - 0.05) continue; // só onde o beiral é reto (nos espigões e cantos ficaria torto)
-              const pts: [number, number, number, number, number][] = [[x0, y0, h0, RU0 + (q % 4) * du, RV1], [x1, y1, h1, RU0 + (q % 4) * du + du, RV1], [x1 + ox * AB, y1 + oy * AB, h1 - INC_B * AB, RU0 + (q % 4) * du + du, RV1 - dv], [x0 + ox * AB, y0 + oy * AB, h0 - INC_B * AB, RU0 + (q % 4) * du, RV1 - dv]];
+              const pts: [number, number, number, number, number][] = [[x0, y0, h0, RU0 + (q % 4) * du, RV1], [x1, y1, h1, RU0 + (q % 4) * du + du, RV1], [x1 + ox * AB, y1 + oy * AB, h1 - 0.12 - INC_B * AB, RU0 + (q % 4) * du + du, RV1 - dv], [x0 + ox * AB, y0 + oy * AB, h0 - 0.12 - INC_B * AB, RU0 + (q % 4) * du, RV1 - dv]];
               for (const kk of [0, 1, 2, 0, 2, 3]) { const [x, y, z, uu, vv] = pts[kk]; const v = B(x, y, z); tPos.push(v.x, v.y, v.z); tUv.push(uu, vv); }
             }
           };
