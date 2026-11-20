@@ -598,16 +598,16 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       };
       // ---- torres: interior oco, andares de madeira e a escada do modelo curvada em caracol junto à parede
       const TORRES: { nome: string; x: number; y: number; r: number; topo: number; pS: [number, number] }[] = [
-        { nome: "Torre de Direito Penal", x: -29.353, y: 20.089, r: 1.62, topo: 16, pS: [-27.1, 18.4] },
-        { nome: "Torre de Direito Civil", x: -29.411, y: 12.586, r: 1.62, topo: 16, pS: [-27.1, 14.2] },
-        { nome: "Torre NO", x: -26.16, y: 25.517, r: 1.72, topo: 9.9, pS: [-25.92, 22.86] },
-        { nome: "Torre SO", x: -26.223, y: 6.713, r: 1.6, topo: 9.9, pS: [-25.92, 9.06] },
-        { nome: "Torre NE", x: -11.548, y: 25.795, r: 1.78, topo: 7.2, pS: [-12.13, 22.86] },
-        { nome: "Torre SE", x: -11.548, y: 6.414, r: 1.76, topo: 7.2, pS: [-12.13, 9.06] },
+        { nome: "Torre de Direito Penal", x: -29.353, y: 20.089, r: 1.25, topo: 16, pS: [-27.1, 18.4] },
+        { nome: "Torre de Direito Civil", x: -29.411, y: 12.586, r: 1.22, topo: 16, pS: [-27.1, 14.2] },
+        { nome: "Torre NO", x: -26.16, y: 25.517, r: 1.6, topo: 9.9, pS: [-25.92, 22.86] },
+        { nome: "Torre SO", x: -26.223, y: 6.713, r: 1.4, topo: 9.9, pS: [-25.92, 9.06] },
+        { nome: "Torre NE", x: -11.548, y: 25.795, r: 1.6, topo: 7.2, pS: [-12.13, 22.86] },
+        { nome: "Torre SE", x: -11.548, y: 6.414, r: 1.6, topo: 7.2, pS: [-12.13, 9.06] },
       ];
       const H_ANDAR = 3.0, fT = H_ANDAR / H_ESC;
       for (const tw of TORRES) {
-        vaos.push({ cil: true, cx: tw.x, cy: tw.y, r: tw.r * 0.86, z0: CHAO + 0.04, z1: tw.topo });
+        vaos.push({ cil: true, cx: tw.x, cy: tw.y, r: tw.r * 0.93, z0: CHAO + 0.04, z1: tw.topo }); // raio pelo ponto mais próximo da parede (as torres são octogonais)
         passagem(tw.pS[0], tw.pS[1], tw.x, tw.y, tw.r);
         const porta = Math.atan2(tw.pS[1] - tw.y, tw.pS[0] - tw.x);
         let nAnd = 1; while (nAnd < 3 && CHAO + nAnd * H_ANDAR + 1.3 < tw.topo) nAnd++;
