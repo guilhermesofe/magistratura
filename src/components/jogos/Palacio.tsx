@@ -496,8 +496,19 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
       const bx = new THREE.Box3().setFromObject(cr), tm = bx.getSize(new THREE.Vector3()), ct = bx.getCenter(new THREE.Vector3());
       piso.scale.set(tm.x / lado, tm.z / lado, 1); piso.position.set(ct.x, bx.min.y + 0.05, ct.z);
       // à altura dos olhos, como quem está de pé na sala: olha para a frente, no mesmo nível
-      const chao = (() => { const r = new THREE.Raycaster(new THREE.Vector3(ct.x, bx.max.y + 5, ct.z), new THREE.Vector3(0, -1, 0)); const h = r.intersectObject(cr, true).filter((x) => x.face && x.face.normal.y > 0.3).pop(); return h ? h.point.y : bx.min.y; })();
-      const olhos = chao + tm.y * 0.16, fundo = Math.max(tm.x, tm.z);
+      // chão: em vários pontos da planta, a superfície mais baixa virada para cima; fica a mediana (ignora altar, escada e buracos)
+      const chao = (() => {
+        const r = new THREE.Raycaster(), alts: number[] = [];
+        for (let a = 0; a < 5; a++) for (let b = 0; b < 5; b++) {
+          const x = bx.min.x + tm.x * (0.2 + a * 0.15), z = bx.min.z + tm.z * (0.2 + b * 0.15);
+          r.set(new THREE.Vector3(x, bx.max.y + 5, z), new THREE.Vector3(0, -1, 0));
+          const h = r.intersectObject(cr, true).filter((q) => q.face && q.face.normal.clone().transformDirection(q.object.matrixWorld).y > 0.3).pop();
+          if (h) alts.push(h.point.y);
+        }
+        alts.sort((p, q) => p - q);
+        return alts.length ? alts[Math.floor(alts.length / 2)] : bx.min.y;
+      })();
+      const fundo = Math.max(tm.x, tm.z), olhos = chao + Math.min(tm.y * 0.16, fundo * 0.06);
       cena.camera.position.set(ct.x, olhos, ct.z + fundo * 0.28);
       cena.controls.target.set(ct.x, olhos, ct.z - fundo * 0.05);
       cena.controls.minDistance = 0.5; cena.controls.maxDistance = fundo * 1.6;
