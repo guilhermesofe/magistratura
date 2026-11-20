@@ -636,7 +636,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           for (let q = 0; q < idx.count; q += 3) {
             const ids = [idx.getX(q), idx.getX(q + 1), idx.getX(q + 2)];
             const bs = ids.map((id) => deB(v.fromBufferAttribute(pos, id).applyMatrix4(ms.matrixWorld)));
-            const ponta = bs.every((b) => b.x > -15.2 && b.x < -9.0 && b.y > 5.0 && b.y < 10.5 && b.z > 4.4 && b.z < 9.5) && ids.every((id) => { const uu = uv.getX(id), vv = uv.getY(id); return uu > 0.68 && uu < 0.83 && vv > 0.55 && vv < 0.87; });
+            const ponta = bs.every((b) => b.x > -15.2 && b.x < -9.0 && b.y > 5.0 && b.y < 14.6 && b.z > 4.4 && b.z < 9.5) && ids.every((id) => { const uu = uv.getX(id), vv = uv.getY(id); return uu > 0.68 && uu < 0.83 && vv > 0.55 && vv < 0.87; });
             if (ponta) { tirou++; continue; }
             novo.push(...ids);
           }
