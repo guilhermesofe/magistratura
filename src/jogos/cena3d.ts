@@ -4,7 +4,11 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 
 export interface Cena {
   scene: THREE.Scene; camera: THREE.PerspectiveCamera; controls: OrbitControls; renderer: THREE.WebGLRenderer;
-  clicaveis: THREE.Object3D[]; animar: ((t: number) => void)[]; voar: (alvo: THREE.Vector3, distancia?: number) => void; destruir: () => void;
+  clicaveis: THREE.Object3D[]; animar: ((t: number) => void)[];
+  /** Superfícies onde um objeto arrastado pode pousar (chão, paredes, móveis). */
+  pousos: THREE.Object3D[];
+  /** Chamado ao soltar um objeto arrastado. */
+  aoSoltar?: (o: THREE.Object3D) => void; voar: (alvo: THREE.Vector3, distancia?: number) => void; destruir: () => void;
 }
 
 export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | null, instancia?: number) => void, ceu = 0x0f1f1a): Cena {
@@ -43,8 +47,25 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
   const ro = new ResizeObserver(tam); ro.observe(el);
   const ray = new THREE.Raycaster(), ponto = new THREE.Vector2();
   let baixo = { x: 0, y: 0 };
-  const onDown = (e: PointerEvent) => { baixo = { x: e.clientX, y: e.clientY }; };
+  let arrastando: THREE.Object3D | null = null;
+  const pousos: THREE.Object3D[] = [];
+  const raio = (e: PointerEvent) => { const r = renderer.domElement.getBoundingClientRect(); ponto.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ponto, camera); };
+  const onDown = (e: PointerEvent) => {
+    baixo = { x: e.clientX, y: e.clientY };
+    raio(e);
+    let o: THREE.Object3D | null = ray.intersectObjects(clicaveis, true)[0]?.object ?? null;
+    while (o && !o.userData.arrasta) o = o.parent;
+    if (o) { arrastando = o; controls.enabled = false; }
+  };
+  const onMove = (e: PointerEvent) => {
+    if (!arrastando) return;
+    raio(e);
+    const hit = ray.intersectObjects(pousos, true).find((h) => !h.object.userData.arrasta);
+    if (hit) { arrastando.position.copy(hit.point).add((hit.face?.normal.clone().transformDirection(hit.object.matrixWorld) ?? new THREE.Vector3(0, 1, 0)).multiplyScalar(0.8)); arrastando.userData.aoMover?.(); }
+  };
+  renderer.domElement.addEventListener("pointermove", onMove);
   const onUp = (e: PointerEvent) => {
+    if (arrastando) { const a = arrastando; arrastando = null; controls.enabled = true; if (Math.hypot(e.clientX - baixo.x, e.clientY - baixo.y) > 5) { cenaObj.aoSoltar?.(a); return; } }
     if (Math.hypot(e.clientX - baixo.x, e.clientY - baixo.y) > 5) return; // foi arrasto, não clique
     const r = renderer.domElement.getBoundingClientRect();
     ponto.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
@@ -70,14 +91,15 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
     id = requestAnimationFrame(loop);
   };
   id = requestAnimationFrame(loop);
-  return {
-    scene, camera, controls, renderer, clicaveis, animar, voar,
+  const cenaObj: Cena = {
+    scene, camera, controls, renderer, clicaveis, animar, voar, pousos,
     destruir() {
       cancelAnimationFrame(id); ro.disconnect(); controls.dispose();
       scene.traverse((o) => { const m = o as THREE.Mesh; m.geometry?.dispose(); const mat = m.material as THREE.Material | THREE.Material[] | undefined; (Array.isArray(mat) ? mat : mat ? [mat] : []).forEach((x) => { (x as THREE.MeshStandardMaterial).map?.dispose(); x.dispose(); }); });
       renderer.dispose(); renderer.domElement.remove();
     },
   };
+  return cenaObj;
 }
 
 const mats = new Map<string, THREE.MeshStandardMaterial>();
@@ -158,11 +180,11 @@ export function movel(tipo: number, cor: number): THREE.Group {
 }
 
 /** Fio entre dois pontos (jurisprudência ↔ móvel), que pulsa. */
+export const pontosDoFio = (a: THREE.Vector3, b: THREE.Vector3) =>
+  new THREE.QuadraticBezierCurve3(a, a.clone().lerp(b, 0.5).add(new THREE.Vector3(0, Math.max(2, a.distanceTo(b) * 0.25), 0)), b).getPoints(24);
 export function fio(cena: Cena, a: THREE.Vector3, b: THREE.Vector3, cor = 0x7cc4ff) {
-  const meio = a.clone().lerp(b, 0.5).add(new THREE.Vector3(0, Math.max(2, a.distanceTo(b) * 0.25), 0));
-  const curva = new THREE.QuadraticBezierCurve3(a, meio, b);
   const m = new THREE.LineBasicMaterial({ color: cor, transparent: true, opacity: 0.7 });
-  const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints(curva.getPoints(24)), m);
+  const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pontosDoFio(a, b)), m);
   const fase = Math.random() * 6;
   cena.animar.push((t) => { m.opacity = 0.35 + 0.35 * Math.sin(t / 400 + fase); });
   cena.scene.add(l);

@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { ArrowLeft, Building2, Castle, Eye, Footprints, Map as MapaIcone, RotateCcw } from "lucide-react";
 import { confere, type JurisJogo } from "../../conteudo";
 import { RITMO_INICIAL, responder, tocar, type Ritmo } from "../../jogos/motor";
-import { MODELO_DO_MOVEL, TIPOS_MOVEL, arvore, caminhoMovel, materialTextura, modeloReal, caixa, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, quadro, type Cena } from "../../jogos/cena3d";
+import { pontosDoFio, MODELO_DO_MOVEL, TIPOS_MOVEL, arvore, caminhoMovel, materialTextura, modeloReal, caixa, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, quadro, type Cena } from "../../jogos/cena3d";
 import { lerArquivo, lerPreferencia, salvarPreferencia } from "../../db";
 import { invoke } from "@tauri-apps/api/core";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
@@ -53,6 +53,7 @@ const DEGRAUS = [1, 3, 7, 15, 30];
 export default function Palacio({ m, onFim }: { m: Material; onFim?: (e: number, xp: number) => void }) {
   const [vista, setVista] = useState<{ tipo: "mapa" } | { tipo: "sala"; materia: string }>({ tipo: "mapa" });
   const [juris, setJuris] = useState<JurisJogo | null>(null);
+  const [conceito, setConceito] = useState<{ t: string; d: string } | null>(null);
   const porMateria = useMemo(() => {
     const g = new Map<string, Aula[]>();
     for (const a of m.aulas) g.set(a.materia, [...(g.get(a.materia) ?? []), a]);
@@ -62,7 +63,13 @@ export default function Palacio({ m, onFim }: { m: Material; onFim?: (e: number,
     <div className="jogo-palco relative overflow-hidden rounded-2xl text-[#eef3ee]">
       {vista.tipo === "mapa"
         ? <Mapa m={m} porMateria={porMateria} onSala={(materia) => setVista({ tipo: "sala", materia })} />
-        : <Sala aulas={porMateria.get(vista.materia) ?? []} juris={m.juris} materia={vista.materia} onVoltar={() => setVista({ tipo: "mapa" })} onFim={onFim} onJuris={setJuris} />}
+        : <Sala aulas={porMateria.get(vista.materia) ?? []} juris={m.juris} materia={vista.materia} onVoltar={() => setVista({ tipo: "mapa" })} onFim={onFim} onJuris={setJuris} onConceito={setConceito} />}
+      {conceito && (
+        <div className="jogo-entra absolute bottom-4 left-1/2 z-30 w-[min(520px,92%)] -translate-x-1/2 rounded-xl border border-[#b08cff]/40 bg-[#140f20]/95 p-4 shadow-2xl">
+          <div className="flex items-start justify-between gap-3"><div className="font-display text-[16px] font-bold text-[#cdb6ff]">{conceito.t}</div><button onClick={() => setConceito(null)} className="text-white/60 hover:text-white">✕</button></div>
+          <p className="mt-1 text-[14px] leading-relaxed">{conceito.d}</p>
+        </div>
+      )}
       {juris && (
         <div className="jogo-entra absolute bottom-4 left-1/2 z-30 w-[min(560px,92%)] -translate-x-1/2 rounded-xl border border-[#7cc4ff]/40 bg-[#0b1620]/95 p-4 shadow-2xl">
           <div className="flex items-start justify-between gap-3">
@@ -150,32 +157,28 @@ function estruturasDoModelo(obj: THREE.Object3D): Estrutura[] {
 
 /** Telhas do diorama (Yarina Usenko, CC-BY) nos telhados do castelo: materiais escuros sem textura que ficam no alto das torres. */
 function telhas(obj: THREE.Object3D) {
+  // o arquivo do castelo perdeu as texturas originais: aplica pedra, tijolo e telha reais pelo nome do material
   const ld = new THREE.TextureLoader();
-  const tex = (n: string) => { const t = ld.load(`/texturas/${n}.png`); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.repeat.set(3, 3); return t; };
-  const comum = new THREE.MeshStandardMaterial({ map: tex("telhado_cor"), roughness: 0.85 });
-  const musgo = new THREE.MeshStandardMaterial({ map: tex("telhado_musgo_cor"), roughness: 0.9 });
-  const geral = new THREE.Box3().setFromObject(obj), alto = geral.min.y + (geral.max.y - geral.min.y) * 0.45;
-  let k = 0;
+  const tex = (arq: string, rep: number, cor = true) => { const t = ld.load(`/texturas/${arq}`); t.wrapS = t.wrapT = THREE.RepeatWrapping; if (cor) t.colorSpace = THREE.SRGBColorSpace; t.repeat.set(rep, rep); return t; };
+  const mat = (nome: string, rep: number, png = false) => new THREE.MeshStandardMaterial({
+    map: tex(`${nome}_cor.${png ? "png" : "jpg"}`, rep), roughness: 0.95,
+    ...(png ? {} : { normalMap: tex(`${nome}_normal.jpg`, rep, false), roughnessMap: tex(`${nome}_rugosidade.jpg`, rep, false) }),
+  });
+  const tijolo = mat("parede", 6), rocha = mat("pedra", 4), telha = mat("telhado", 4, true), musgo = mat("telhado_musgo", 4, true);
+  const QUAL: Record<string, THREE.Material> = { "Material.005": tijolo, "JANELAS.001": tijolo, "JANELAS.002": tijolo, "JANELAS": rocha, "Material.002": telha, "Material.007": musgo, "Material.011": telha };
   obj.traverse((o) => {
     const ms = o as THREE.Mesh;
-    if (!ms.isMesh || Array.isArray(ms.material)) return;
-    const m = ms.material as THREE.MeshStandardMaterial;
-    void m;
-    const b = new THREE.Box3().setFromObject(ms);
-    if (b.min.y < alto || (b.max.y - b.min.y) > (geral.max.y - geral.min.y) * 0.3) return; // só peças pequenas no alto (telhados), nunca uma torre inteira
-    // telhado = forma que afina para cima (cone/pirâmide): no topo, a largura cai a menos de 30% da base
-    const g = ms.geometry as THREE.BufferGeometry, pos0 = g.attributes.position;
-    g.computeBoundingBox(); const bb = g.boundingBox!, hy = bb.max.y - bb.min.y;
-    if (hy <= 0) return;
-    let tmin = Infinity, tmax = -Infinity;
-    for (let i = 0; i < pos0.count; i++) if (pos0.getY(i) > bb.max.y - hy * 0.15) { const x = pos0.getX(i); tmin = Math.min(tmin, x); tmax = Math.max(tmax, x); }
-    if (!(tmax - tmin < (bb.max.x - bb.min.x) * 0.3)) return;
-    if (!g.attributes.uv) { // gera coordenadas de textura pela posição (projeção cilíndrica)
+    if (!ms.isMesh) return;
+    const troca = (m: THREE.Material) => QUAL[m.name] ?? m;
+    const novo = Array.isArray(ms.material) ? ms.material.map(troca) : troca(ms.material);
+    if (novo === ms.material) return;
+    const g = ms.geometry as THREE.BufferGeometry;
+    if (!g.attributes.uv) { // sem coordenadas de textura: projeção pela posição (cilíndrica)
       const pos = g.attributes.position, uv = new Float32Array(pos.count * 2);
-      for (let i = 0; i < pos.count; i++) { uv[i * 2] = Math.atan2(pos.getZ(i), pos.getX(i)) / Math.PI; uv[i * 2 + 1] = pos.getY(i); }
+      for (let k = 0; k < pos.count; k++) { uv[k * 2] = Math.atan2(pos.getZ(k), pos.getX(k)) / Math.PI; uv[k * 2 + 1] = pos.getY(k) * 4; }
       g.setAttribute("uv", new THREE.BufferAttribute(uv, 2));
     }
-    ms.material = (k++ % 3 === 0 ? musgo : comum);
+    ms.material = novo;
   });
 }
 
@@ -374,9 +377,8 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
 }
 
 // ---------------- Sala: a matéria, com um móvel por aula ----------------
-function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
-  aulas: Aula[]; juris: JurisJogo[]; materia: string; onVoltar: () => void; onFim?: (e: number, xp: number) => void; onJuris: (j: JurisJogo) => void;
-}) {
+function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
+  aulas: Aula[]; juris: JurisJogo[]; materia: string; onVoltar: () => void; onFim?: (e: number, xp: number) => void; onJuris: (j: JurisJogo) => void; onConceito: (c: { t: string; d: string }) => void}) {
   const locais = useMemo<Local[]>(() => aulas.map((a, i) => ({
     aula: a, tipo: (i * 7 + a.materia.length) % TIPOS_MOVEL.length,
     itens: a.c.sumario.map((s) => s.t).filter((t) => t.length <= 90).slice(0, 12), juris: jurisDaAula(a, juris),
@@ -395,13 +397,22 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
   const ret = useRetorno();
   const chave = `palacio.${materia}`;
   useEffect(() => { lerPreferencia(chave).then((v) => v && setSalvo(JSON.parse(v))).catch(() => {}); }, [chave]);
+  // onde você deixou cada bolinha (jurisprudência e conceitos) neste cômodo
+  const posSalvas = useRef<Record<string, [number, number, number]>>({});
+  const [posProntas, setPosProntas] = useState(false);
+  useEffect(() => {
+    setPosProntas(false);
+    lerPreferencia(`palacio.bolas.${materia}`).then((v) => { posSalvas.current = v ? JSON.parse(v) : {}; }).catch(() => { posSalvas.current = {}; }).finally(() => setPosProntas(true));
+  }, [materia]);
 
   // monta a sala 3D
   useEffect(() => {
+    if (!posProntas) return;
     const el = ref.current!;
     const cena = criarCena(el, (o) => {
       if (!o) return;
       if (o.userData.clique === "juris") { tocar("virar"); onJuris(o.userData.j); }
+      if (o.userData.clique === "conceito") { tocar("virar"); onConceito({ t: o.userData.t, d: o.userData.d }); }
       if (o.userData.clique === "movel") cena.voar(o.position.clone().setY(2), 12);
     }, 0x1a120c);
     cenaRef.current = cena;
@@ -437,12 +448,20 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
       // só a face de dentro: vista de cima, o teto da cripta não tapa a sala
       cr.traverse((o) => { o.receiveShadow = true; const ms = o as THREE.Mesh; if (ms.isMesh) (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.FrontSide; }); });
       cena.scene.add(cr);
+      cr.traverse((o) => { if ((o as THREE.Mesh).isMesh) cena.pousos.push(o); });
       casca.forEach((o) => { o.visible = false; });
+      cr.updateMatrixWorld(true);
+      const ray = new THREE.Raycaster();
+      marcadores.forEach((mk) => {
+        ray.set(new THREE.Vector3(mk.x, 60, mk.z), new THREE.Vector3(0, -1, 0));
+        const hit = ray.intersectObject(cr, true).find((h) => h.face && h.face.normal.y > -0.2);
+        if (hit) { mk.g.position.y = hit.point.y; mk.num.position.y = hit.point.y + 3.2; }
+      });
     });
     const nl = Math.max(1, Math.round(lado / 16));
     for (let i = 0; i < nl; i++) for (let k = 0; k < nl; k++) {
       const x = (i - (nl - 1) / 2) * (lado / nl), z = (k - (nl - 1) / 2) * (lado / nl);
-      lustre(cena.scene, x, h - 2.4, z);
+      if (estilo !== "cripta") lustre(cena.scene, x, h - 2.4, z);
       const luz = new THREE.PointLight(0xffd8a0, 22, lado * 0.8, 1.6); luz.position.set(x, h - 2.6, z); cena.scene.add(luz);
     }
     // plantas nos cantos
@@ -479,6 +498,14 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
       if ((q + pw) % 2) modeloReal("/modelos/janela.glb", 6.5).then((jn) => { if (jn) { jn.position.set(wx, 7.5, wz); jn.rotation.y = rot; cena.scene.add(jn); } else janela(cena.scene, wx, 11, wz, rot); });
       else quadro(cena.scene, wx, 11.2, wz, rot, q + pw + materia.length);
     }
+    const marcadores: { g: THREE.Object3D; num: THREE.Object3D; x: number; z: number }[] = [];
+    const posBolas: Record<string, [number, number, number]> = posSalvas.current;
+    const bandeja = { n: 0 }; // bolinhas ainda não colocadas: em fila, separadas, perto da entrada
+    cena.aoSoltar = (o) => {
+      posBolas[o.userData.chaveBola] = [o.position.x, o.position.y, o.position.z];
+      salvarPreferencia(`palacio.bolas.${materia}`, JSON.stringify(posBolas)).catch(() => {});
+      tocar("virar");
+    };
     locais.forEach((l, i) => {
       const [x, z, rot] = lugarDe.get(i)!;
       // na cripta, cada lugar da rota é uma lanterna pousada na pedra (a própria cripta já tem os seus bancos e arcos)
@@ -490,14 +517,25 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
       g.userData = { clique: "movel", i };
       cena.scene.add(g); cena.clicaveis.push(g);
       pos.current.push(new THREE.Vector3(x, 0, z));
-      const num = placa(`${i + 1} · ${estilo === "cripta" ? "lanterna" : TIPOS_MOVEL[l.tipo]}`, { tamanho: 3.2 }); num.position.set(x, 9, z); cena.scene.add(num);
-      // jurisprudência ligada: orbes com fios até o móvel
-      l.juris.forEach((j, q) => {
-        const p = new THREE.Vector3(x + (q - 1) * 1.8, 10.5 + q * 0.8, z);
-        const o = esfera(cena.scene, 0.42, j.tribunal === "STF" ? 0xe2b553 : 0x7cc4ff, p.x, p.y, p.z, { emissive: j.tribunal === "STF" ? 0x8a6a20 : 0x1d5a85, emissiveIntensity: 1 });
-        o.userData = { clique: "juris", j }; cena.clicaveis.push(o);
-        const f = Math.random() * 6; cena.animar.push((tt) => { o.position.y = p.y + Math.sin(tt / 600 + f) * 0.25; });
-        fio(cena, p, new THREE.Vector3(x, 7, z), j.tribunal === "STF" ? 0xe2b553 : 0x7cc4ff);
+      const num = placa(`${i + 1} · ${estilo === "cripta" ? "lanterna" : TIPOS_MOVEL[l.tipo]}`, { tamanho: estilo === "cripta" ? 1.8 : 3.2 }); num.position.set(x, estilo === "cripta" ? 4.5 : 9, z); cena.scene.add(num);
+      marcadores.push({ g, num, x, z });
+      // jurisprudência (azul STJ, dourada STF) e conceitos da apostila (lilás): bolinhas presas por fio ao lugar;
+      // arraste qualquer uma para o objeto do cômodo que quiser associar; a posição fica salva
+      const bolas = [
+        ...l.juris.map((j) => ({ chave: `j${j.id}`, cor: j.tribunal === "STF" ? 0xe2b553 : 0x7cc4ff, emis: j.tribunal === "STF" ? 0x8a6a20 : 0x1d5a85, dado: { clique: "juris", j } })),
+        ...l.aula.c.conceitos.slice(0, 3).map(([t, d], q) => ({ chave: `c${l.aula.id}-${q}`, cor: 0xb08cff, emis: 0x4a2a8a, dado: { clique: "conceito", t, d } })),
+      ];
+      bolas.forEach((b, q) => {
+        const salvo = posBolas[b.chave];
+        const n0 = bandeja.n++, porFila = Math.max(6, Math.floor((lado - 10) / 2.4));
+        const p = salvo ? new THREE.Vector3(...salvo) : new THREE.Vector3(-L + 5 + (n0 % porFila) * 2.4, 1.2, L - 4 - Math.floor(n0 / porFila) * 2.4);
+        void q;
+        const o = esfera(cena.scene, 0.45, b.cor, p.x, p.y, p.z, { emissive: b.emis, emissiveIntensity: 1 });
+        o.userData = { ...b.dado, arrasta: true, chaveBola: b.chave };
+        cena.clicaveis.push(o);
+        const base = new THREE.Vector3(x, 7, z);
+        const linha = fio(cena, p, base, b.cor);
+        o.userData.aoMover = () => linha.geometry.setFromPoints(pontosDoFio(o.position, base));
       });
     });
     // rota: tracejado no chão
@@ -506,9 +544,11 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
       const linha = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({ color: 0xf5d98f, dashSize: 0.6, gapSize: 0.4 }));
       linha.computeLineDistances(); cena.scene.add(linha);
     }
+    cena.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh && !o.userData.arrasta) cena.pousos.push(o); });
     cena.camera.position.set(0, lado * 0.75, lado * 0.85);
+    if (estilo === "cripta") { cena.camera.position.set(0, 9, lado * 0.42); cena.controls.target.set(0, 3, 0); cena.controls.maxDistance = lado * 0.48; } // dentro da cripta, à altura dos olhos
     return () => cena.destruir();
-  }, [locais, materia]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [locais, materia, posProntas]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const ordem = fase === "inverso" ? [...locais.keys()].reverse() : [...locais.keys()];
   const atual = fase ? locais[ordem[passo]] : null;
@@ -545,14 +585,14 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
       <div ref={ref} className="h-[620px] w-full" />
       <button onClick={onVoltar} className="absolute left-4 top-4 flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><ArrowLeft size={14} /> Mapa dos palácios</button>
       {!fase && (
-        <div className="jogo-entra absolute right-4 top-4 w-[min(360px,90%)] rounded-xl bg-black/60 p-4 backdrop-blur">
+        <div className="jogo-entra absolute right-3 top-3 w-[min(250px,70%)] rounded-lg bg-black/55 p-2.5 text-[12px] backdrop-blur">
           <div className="font-display text-[18px] font-extrabold">{nomeDoComodo(materia)}</div>
           <div className="text-[12.5px] text-white/60">{locais.length} móveis · {locais.reduce((s, l) => s + l.itens.length, 0)} itens das apostilas · {locais.reduce((s, l) => s + l.juris.length, 0)} decisões ligadas</div>
           {salvo.volta && <div className="mt-1 text-[12px] text-[#f5d98f]">{salvo.volta <= dataLocal() ? "Revisão do palácio vence hoje" : `Próxima revisão: ${salvo.volta.split("-").reverse().join("/")}`}</div>}
           <div className="mt-3 flex flex-col gap-2">
             {FASES.map((f, i) => (
-              <button key={f.id} disabled={i > salvo.fase} onClick={() => { setFase(f.id); setPasso(0); setFim(false); setPlacar({ ok: 0, total: 0 }); setRitmo(RITMO_INICIAL(4)); }}
-                className={`rounded-lg border px-3 py-2 text-left text-[13px] ${i > salvo.fase ? "border-white/10 text-white/30" : "border-[#e2b553]/50 hover:bg-white/10"}`}>
+              <button key={f.id} onClick={() => { setFase(f.id); setPasso(0); setFim(false); setPlacar({ ok: 0, total: 0 }); setRitmo(RITMO_INICIAL(4)); }}
+                className={`rounded-lg border px-3 py-2 text-left text-[13px] ${i <= salvo.fase ? "border-[#e2b553]/50" : "border-white/15"} hover:bg-white/10`}>
                 <b>{f.nome}</b><div className="text-[11.5px] text-white/55">{f.desc}</div>
               </button>
             ))}
