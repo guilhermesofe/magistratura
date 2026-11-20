@@ -5,6 +5,7 @@ import { confere, type JurisJogo } from "../../conteudo";
 import { RITMO_INICIAL, responder, tocar, type Ritmo } from "../../jogos/motor";
 import { afinarTexturas, pontosDoFio, MODELO_DO_MOVEL, TIPOS_MOVEL, caminhoMovel, materialTextura, modeloReal, caixa, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, quadro, type Cena } from "../../jogos/cena3d";
 import { lerArquivo, lerPreferencia, salvarPreferencia } from "../../db";
+import { prioridadeComplementar } from "../../agenda";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { dataLocal } from "../../sm2";
 import { Palco, useRetorno } from "./Palco";
@@ -277,12 +278,14 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       // matérias centrais no castelo (torres, portaria, muralha); complementares nas outras construções (moinho, casas)
       const CENTRAIS = new Set(["Direito Civil", "Direito Processual Civil", "Direito Penal", "Direito Processual Penal", "Direito Constitucional", "Direito Administrativo", "Direito Tributário", "Direito Empresarial"]);
       const doCastelo = (e: Estrutura) => /^(Torre|Portaria|Muralha)/.test(e.nome ?? "Torre");
-      const vagasDe = (lista: Estrutura[]) => { const v: { e: Estrutura; andar: number }[] = []; for (let andar = 1; andar <= 3; andar++) for (const e of lista) v.push({ e, andar }); return v; };
-      const vagasCastelo = vagasDe(estruturas.filter(doCastelo)), vagasFora = vagasDe(estruturas.filter((e) => !doCastelo(e)));
+      const vagasDe = (lista: Estrutura[], andares: number) => { const v: { e: Estrutura; andar: number }[] = []; for (let andar = 1; andar <= andares; andar++) for (const e of lista) v.push({ e, andar }); return v; };
+      // só o castelo tem 3 andares; as instalações de fora têm 1 andar, com mais de um cômodo lado a lado quando faltar lugar
+      const vagasCastelo = vagasDe(estruturas.filter(doCastelo), 3), vagasFora = vagasDe(estruturas.filter((e) => !doCastelo(e)), 3);
       const ocupar = (mt: string, v: { e: Estrutura; andar: number }) => { lugar.set(mt, v); ocupacao.set(v.e, (ocupacao.get(v.e) ?? 0) + 1); };
       // torres que já têm dono pelo nome (ex.: "Torre de Direito Penal"): a matéria fica no 1º andar dela
       for (const mt of ordem) { const i = vagasCastelo.findIndex((v) => v.andar === 1 && v.e.nome === `Torre de ${mt}`); if (i >= 0) ocupar(mt, vagasCastelo.splice(i, 1)[0]); }
-      for (const mt of ordem) {
+      const prio = (mt: string) => prioridadeComplementar({ materia: mt, curso: "Disciplinas Complementares" });
+      for (const mt of [...ordem].sort((x, y) => (CENTRAIS.has(x) ? 0 : prio(x)) - (CENTRAIS.has(y) ? 0 : prio(y)))) {
         if (lugar.has(mt)) continue;
         const fila = CENTRAIS.has(mt) ? vagasCastelo : vagasFora;
         const v = fila.shift();
@@ -315,10 +318,12 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             if (aceso) { ms.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(ms); }
           });
           const t = e.caixa.max.clone(); t.x = (e.caixa.min.x + e.caixa.max.x) / 2; t.z = (e.caixa.min.z + e.caixa.max.z) / 2;
-          const dy = (andar - 1) * 5; // cada andar, uma placa acima da outra (o 1º embaixo)
+          const torreDoCastelo = /^(Torre|Portaria|Muralha)/.test(e.nome ?? "Torre");
+          const dy = torreDoCastelo ? (andar - 1) * 5 : 0; // castelo: andares empilhados (o 1º embaixo)
+          if (!torreDoCastelo) t.x += (andar - 1) * 7; // fora do castelo: cômodos lado a lado, no mesmo andar
           topo.set(mt, t.clone().setY(t.y + 2 + dy));
           if (aceso) { const b = esfera(cena.scene, 1.2, 0xffd27a, t.x, t.y + 3 + dy, t.z, { emissive: 0xffb84a, emissiveIntensity: 2 }); b.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(b); }
-          const p = placa(`${dividido ? `${andar}º andar · ` : ""}${rotulo}${e.nome ? ` · ${e.nome}` : ""}`, { tamanho: 4, cor: aceso ? "#f5d98f" : "#8a8a80" });
+          const p = placa(`${dividido ? (torreDoCastelo ? `${andar}º andar · ` : `cômodo ${andar} · `) : ""}${rotulo}${e.nome ? ` · ${e.nome}` : ""}`, { tamanho: 4, cor: aceso ? "#f5d98f" : "#8a8a80" });
           p.position.set(t.x, t.y + 8 + dy, t.z); cena.scene.add(p);
           if (aceso) { p.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(p); } // clicar na placa do andar entra nele
           return;
