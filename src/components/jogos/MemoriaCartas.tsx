@@ -82,7 +82,7 @@ export default function MemoriaCartas({ pares, onFim, faseInicial = 0 }: { pares
       if (ok) setAchadas(new Set([...achadas, x.par]));
       setAbertas([]);
       trava.current = false;
-    }, ok ? 350 : 900);
+    }, ok ? 450 : 1700); // errou: as duas cartas ficam abertas um pouco mais, para memorizar
   }
 
   if (pares.length < 6) return <p className="rounded-lg border border-dashed border-line p-6 text-center text-ink-3">Ainda não há conceitos suficientes das aulas já vistas para montar o tabuleiro.</p>;

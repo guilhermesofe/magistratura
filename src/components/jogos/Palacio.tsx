@@ -185,9 +185,12 @@ function telhas(obj: THREE.Object3D) {
 }
 
 /** Estilo fixo de alguns cômodos (os outros alternam). */
-const ESTILO_SALA: Record<string, "cripta" | "biblioteca" | "pedra" | "nobre"> = { "Direito Penal": "cripta", "Direito Civil": "biblioteca", "Direito Constitucional": "nobre", "Direito Processual Penal": "pedra" };
+/** Subsolo do castelo: por enquanto, só a St Olave's Church (o escaneamento inteiro, com as cadeiras). */
+export const SUBSOLO = "Subsolo do Castelo";
+const ESTILO_SALA: Record<string, "cripta" | "biblioteca" | "pedra" | "nobre"> = { [SUBSOLO]: "cripta", "Direito Penal": "cripta", "Direito Civil": "biblioteca", "Direito Constitucional": "nobre", "Direito Processual Penal": "pedra" };
 /** Nome temático do cômodo (original, ligado ao estilo). */
 export const nomeDoComodo = (materia: string) => {
+  if (materia === SUBSOLO) return "St Olave's Church · Subsolo do Castelo";
   const e = ESTILO_SALA[materia] ?? (["biblioteca", "pedra", "nobre"] as const)[materia.length % 3];
   const m = (materia.startsWith("Direitos") ? "dos " : materia.startsWith("Formação") ? "da " : "do ") + materia;
   if (materia === "Direito Penal") return "Torre de Direito Penal";
@@ -201,6 +204,38 @@ function lanterna() {
   const tampa = new THREE.Mesh(new THREE.ConeGeometry(0.55, 0.5, 12), new THREE.MeshStandardMaterial({ color: 0x222222, metalness: 0.7 })); tampa.position.y = 1.65; g.add(tampa);
   const luz = new THREE.PointLight(0xffb060, 6, 14, 1.8); luz.position.y = 1; g.add(luz);
   return g;
+}
+
+/** Procura no modelo o maior vão coberto (teto de pedra com chão embaixo), como os arcos sob a plataforma. */
+function vaoDoSubsolo(obj: THREE.Object3D) {
+  const bx = new THREE.Box3().setFromObject(obj), ray = new THREE.Raycaster();
+  const N = 20, celulas: { x: number; z: number; teto: number; chao: number }[] = [];
+  for (let i = 0; i < N; i++) for (let k = 0; k < N; k++) {
+    const x = bx.min.x + ((i + 0.5) / N) * (bx.max.x - bx.min.x), z = bx.min.z + ((k + 0.5) / N) * (bx.max.z - bx.min.z);
+    ray.set(new THREE.Vector3(x, bx.max.y + 10, z), new THREE.Vector3(0, -1, 0));
+    const hits = ray.intersectObject(obj, true);
+    for (let h = 0; h + 1 < hits.length; h++) {
+      const a = hits[h], b = hits[h + 1];
+      const na = a.face ? a.face.normal.clone().transformDirection(a.object.matrixWorld) : null;
+      const nb = b.face ? b.face.normal.clone().transformDirection(b.object.matrixWorld) : null;
+      const vao = a.point.y - b.point.y;
+      void na; void nb; // as normais do modelo nem sempre são confiáveis: vale o vão entre duas superfícies
+      const baixo = b.point.y < bx.min.y + (bx.max.y - bx.min.y) * 0.4; // o chão do vão fica na parte de baixo do castelo
+      if (vao > 4 && vao < 30 && h > 0 && baixo) { celulas.push({ x, z, teto: a.point.y, chao: b.point.y }); break; }
+    }
+  }
+  if (celulas.length < 3) return null;
+  // agrupa as células vizinhas e fica com o maior grupo
+  const passo = Math.max((bx.max.x - bx.min.x) / N, (bx.max.z - bx.min.z) / N) * 1.6;
+  const grupos: (typeof celulas)[] = [];
+  for (const c of celulas) {
+    const g = grupos.find((gr) => gr.some((o) => Math.hypot(o.x - c.x, o.z - c.z) <= passo));
+    if (g) g.push(c); else grupos.push([c]);
+  }
+  const g = grupos.sort((a, b) => b.length - a.length)[0];
+  const xs = g.map((c) => c.x), zs = g.map((c) => c.z);
+  const med = (l: number[]) => [...l].sort((a, b) => a - b)[Math.floor(l.length / 2)];
+  return { x0: Math.min(...xs), x1: Math.max(...xs), z0: Math.min(...zs), z1: Math.max(...zs), teto: med(g.map((c) => c.teto)), chao: med(g.map((c) => c.chao)) };
 }
 
 function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, Aula[]>; onSala: (materia: string) => void }) {
@@ -217,6 +252,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     const el = ref.current!;
     const cena = criarCena(el, (o) => {
       // clicar numa torre: a câmera voa até ela e, ao chegar perto, entra no cômodo
+      if (o?.userData.clique === "subsolo") { tocar("virar"); onSala(SUBSOLO); return; }
       if (o?.userData.clique === "ala") { const p = topo.get(o.userData.materia); if (p) cena.voar(p.clone().setY(p.y - 8), 6); }
     }, 0x1b2b3a);
     cenaRef.current = cena;
@@ -227,6 +263,27 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     const chao = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: 0x3a6a46, roughness: 1 }));
     chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.scene.add(chao);
     const morro = cilindro(cena.scene, 100, 118, CENTRO.y, PEDRA_ESC, CENTRO.x, CENTRO.y / 2, CENTRO.z, 40);
+    // subsolo: a St Olave's Church inteira (com as cadeiras) encaixada no vão sob a plataforma do castelo
+    function subsolo(obj: THREE.Object3D) {
+      const v = vaoDoSubsolo(obj);
+      const alvo = v ?? { x0: CENTRO.x - 20, x1: CENTRO.x + 20, z0: CENTRO.z + 20, z1: CENTRO.z + 50, teto: CENTRO.y + 10, chao: CENTRO.y };
+      modeloReal("/modelos/cripta.glb?v=4", 1).then((cr) => {
+        if (!cr) return;
+        // ocupa a área do vão (a planta da cripta cobre o pátio sob a plataforma), na proporção certa
+        const t = new THREE.Box3().setFromObject(cr).getSize(new THREE.Vector3());
+        const larg = alvo.x1 - alvo.x0 + 6, prof = alvo.z1 - alvo.z0 + 6;
+        const giro = (larg > prof) !== (t.x > t.z); // deita a cripta no sentido mais comprido do vão
+        if (giro) cr.rotation.y = Math.PI / 2;
+        // proporção: a altura da cripta é a altura do vão (do chão ao teto de pedra)
+        cr.scale.multiplyScalar(Math.max(2, (alvo.teto - alvo.chao) * 0.92) / t.y);
+        cr.position.set((alvo.x0 + alvo.x1) / 2, alvo.chao, (alvo.z0 + alvo.z1) / 2);
+        cr.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) { ms.userData = { clique: "subsolo" }; (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.DoubleSide; }); } });
+        cena.scene.add(cr); cena.clicaveis.push(cr);
+        const pl = placa("Subsolo · St Olave's Church", { tamanho: 5, largura: 640 });
+        pl.position.set((alvo.x0 + alvo.x1) / 2, alvo.teto + 3, (alvo.z0 + alvo.z1) / 2); cena.scene.add(pl);
+        const lz = new THREE.PointLight(0xffc070, 30, 60, 1.6); lz.position.set((alvo.x0 + alvo.x1) / 2, alvo.chao + (alvo.teto - alvo.chao) * 0.7, (alvo.z0 + alvo.z1) / 2); cena.scene.add(lz);
+      });
+    }
     { const t = new THREE.TextureLoader().load("/texturas/rocha_scan_cor.jpg"); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(36, 0.6); t.colorSpace = THREE.SRGBColorSpace; morro.material = new THREE.MeshStandardMaterial({ map: t, roughness: 1 }); }
     const lago = new THREE.Mesh(new THREE.CircleGeometry(110, 48), new THREE.MeshStandardMaterial({ color: 0x2a5a80, roughness: 0.15, metalness: 0.4 }));
     lago.rotation.x = -Math.PI / 2; lago.position.set(-200, 0.08, -60); cena.scene.add(lago);
@@ -242,6 +299,8 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         obj.position.sub(new THREE.Vector3(centro.x - CENTRO.x, c2.min.y - CENTRO.y, centro.z - CENTRO.z));
         obj.traverse((o) => { o.castShadow = true; o.receiveShadow = true; });
         telhas(obj);
+        obj.updateMatrixWorld(true);
+        subsolo(obj);
         obj.updateMatrixWorld(true);
         cena.scene.add(obj);
         // modelos baixados costumam vir escuros: luz de preenchimento quente sobre o castelo
@@ -396,7 +455,10 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
   const ehCripta = (ESTILO_SALA[materia] ?? "") === "cripta";
   // Torre de Direito Penal: 1º andar = St Olave's Church (Intensivo I); 2º andar = Fortaleza de Najac (Intensivo II)
   const [andar, setAndar] = useState<1 | 2>(1);
-  const ANDARES = { 1: { nome: "St Olave's Church", modelo: "/modelos/cripta.glb?v=3", arquivo: "penal-intensivo-i", curso: "Intensivo I" }, 2: { nome: "Fortaleza de Najac", modelo: "/modelos/najac.glb?v=3", arquivo: "penal-intensivo-ii", curso: "Intensivo II" } } as const;
+  type Andar = { nome: string; modelo: string | null; arquivo: string | null; curso: string };
+  const ANDARES: Record<1 | 2, Andar> = materia === SUBSOLO
+    ? { 1: { nome: "St Olave's Church", modelo: "/modelos/cripta.glb?v=4", arquivo: null, curso: "" }, 2: { nome: "St Olave's Church", modelo: "/modelos/cripta.glb?v=4", arquivo: null, curso: "" } }
+    : { 1: { nome: "Sala do 1º andar (provisória)", modelo: null, arquivo: "penal-intensivo-i", curso: "Intensivo I" }, 2: { nome: "Fortaleza de Najac", modelo: "/modelos/najac.glb?v=3", arquivo: "penal-intensivo-ii", curso: "Intensivo II" } };
   const andarAtual = ANDARES[andar];
   const [passo, setPasso] = useState(0);
   const [salvo, setSalvo] = useState<Salvo>({ imagens: {}, fase: 0, degrau: 0, volta: null });
@@ -451,7 +513,10 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     porta(cena.scene, -L + 4.5, L - 0.45, Math.PI);
     // casca de pedra real: a cripta escaneada de St Olave's (artfletch, CC-BY 4.0) vira o salão; piso e paredes desenhados saem
     const casca = cena.scene.children.slice(antesDaCasca);
-    if (estilo === "cripta") modeloReal(andarAtual.modelo, 1).then((cr) => {
+    if (estilo === "cripta" && !andarAtual.modelo) { // cômodo provisório, sem nada: à altura dos olhos
+      cena.camera.position.set(0, 5, L * 0.75); cena.controls.target.set(0, 5, 0); cena.controls.maxPolarAngle = Math.PI * 0.85;
+    }
+    if (estilo === "cripta" && andarAtual.modelo) modeloReal(andarAtual.modelo, 1).then((cr) => {
       if (!cr) return;
       const t = new THREE.Box3().setFromObject(cr).getSize(new THREE.Vector3());
       const esc = (lado * 1.08) / Math.min(t.x, t.z);
@@ -570,7 +635,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     cena.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh && !o.userData.arrasta) cena.pousos.push(o); });
     setCenaPronta(cena);
     cena.camera.position.set(0, lado * 0.75, lado * 0.85);
-    if (estilo === "cripta") { cena.camera.position.set(0, lado * 0.55, lado * 0.95); cena.controls.target.set(0, 3, 0); cena.controls.maxDistance = lado * 2.5; } // dentro da cripta, à altura dos olhos
+    if (estilo === "cripta" && andarAtual.modelo) { cena.camera.position.set(0, lado * 0.55, lado * 0.95); cena.controls.target.set(0, 3, 0); cena.controls.maxDistance = lado * 2.5; } // dentro da cripta, à altura dos olhos
     return () => cena.destruir();
   }, [locais, materia, posProntas, andar]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -608,8 +673,8 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     <div className="relative">
       <div ref={ref} className="h-[620px] w-full" />
       <button onClick={onVoltar} className="absolute left-4 top-4 flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><ArrowLeft size={14} /> Mapa dos palácios</button>
-      {ehCripta && cenaPronta && <SalaAtribuir key={andarAtual.arquivo} cena={cenaPronta} arquivo={andarAtual.arquivo} nome={andarAtual.nome} subtitulo={`${andar}º andar da Torre de Direito Penal · ${andarAtual.curso}`} juris={juris} />}
-      {ehCripta && (
+      {ehCripta && cenaPronta && andarAtual.arquivo && <SalaAtribuir key={andarAtual.arquivo} cena={cenaPronta} arquivo={andarAtual.arquivo} nome={andarAtual.nome} subtitulo={`${andar}º andar da Torre de Direito Penal · ${andarAtual.curso}`} juris={juris} />}
+      {ehCripta && materia !== SUBSOLO && (
         <div className="absolute left-4 top-14 z-20 flex flex-col gap-1 rounded-lg bg-black/60 p-1 text-[12px]">
           {([2, 1] as const).map((n) => ( /* 2º andar em cima, 1º embaixo */
             <button key={n} onClick={() => { setCenaPronta(null); setAndar(n); }} className={`rounded-md px-3 py-1.5 ${andar === n ? "bg-[#e2b553] font-semibold text-black" : "hover:bg-white/10"}`}>
