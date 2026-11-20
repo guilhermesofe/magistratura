@@ -2,7 +2,8 @@ Créditos dos modelos 3D
 - Móveis e texturas: Poly Haven (https://polyhaven.com), CC0 1.0.
 - Janela: "Great Hall Window [FREE]", Saandy (https://sketchfab.com/Saandy), CC-BY 4.0 — https://sketchfab.com/3d-models/great-hall-window-free-33d667d21faa4de1b77a9cfacc1233c5
 - Paisagem (árvores, pedras, lanternas, gazebo, ponte, bebedouro, cerca, ovelhas, gatos) e telhas (public/texturas/telhado*.png): "DAE Diorama - Grandma's House", Yarina Usenko (https://sketchfab.com/Crimoonza), CC-BY 4.0 — https://sketchfab.com/3d-models/dae-diorama-grandmas-house-fe347d42b3374511ab169c0c0f9f4ed9 (peças separadas e texturas reduzidas)
-- Interior de pedra dos cômodos: "St Olave's Church Crypt", artfletch (https://sketchfab.com/artfletch), CC-BY 4.0 — https://sketchfab.com/3d-models/st-olaves-church-crypt-1588a1bcc1ef4588adbb8698fe40f2fa (malha e texturas reduzidas)
+- (removido) "St Olave's Church Crypt", artfletch (https://sketchfab.com/artfletch), CC-BY 4.0 — https://sketchfab.com/3d-models/st-olaves-church-crypt-1588a1bcc1ef4588adbb8698fe40f2fa (malha e texturas reduzidas)
 - Holofote: "Brean Down Searchlight", artfletch, CC-BY 4.0 — https://sketchfab.com/3d-models/brean-down-searchlight-98004b5b4bc442b1b927b45ae7cbbbdb (reduzido)
 - 2º andar da Torre de Direito Penal: "Forteresse Royale de Najac (12)", Archéomatique (https://sketchfab.com/archeomatique), CC-BY-NC 4.0 (uso não comercial) — https://sketchfab.com/3d-models/forteresse-royale-de-najac-12-781822d8412642fb8228cc5fb2627a7b
 - Texturas de muralha, parede, tábuas e portão: "Medieval PBR Materials By Jungle Jim", Jungle Jim (https://sketchfab.com/jungle_jim), CC-BY 4.0 — https://sketchfab.com/3d-models/medieval-pbr-materials-by-jungle-jim-b56a7a9c040244978ae516d88f9ca043
+- Castelo da Magistratura: "Medieval Fantasy Book", Pixel (https://sketchfab.com/stefan.lengyel1), CC-BY 4.0 — https://sketchfab.com/3d-models/medieval-fantasy-book-06d5a80a04fc4c5ab552759e9a97d91a

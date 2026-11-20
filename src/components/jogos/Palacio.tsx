@@ -202,14 +202,13 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
   const cenaRef = useRef<Cena | null>(null);
 
   // o castelo é o Hohenzollern (escaneamento do castelo real); os outros castelos saíram do projeto
-  const modelo = "/modelos/hohenzollern.glb";
-  const subsoloRef = useRef<{ girar: () => void; tamanho: (k: number) => void } | null>(null);
+  // o castelo é o "Medieval Fantasy Book" (Pixel, CC-BY 4.0): leve, nítido de qualquer distância
+  const modelo = "/modelos/livro.glb";
   useEffect(() => {
     const el = ref.current!;
     let cena: Cena;
     try { cena = criarCena(el, (o) => {
       // clicar numa torre: a câmera voa até ela e, ao chegar perto, entra no cômodo
-      if (o?.userData.clique === "subsolo") { tocar("virar"); onSala(SUBSOLO); return; }
       if (o?.userData.clique === "ala") { const p = topo.get(o.userData.materia); if (p) cena.voar(p.clone().setY(p.y - 8), 6); }
     }, 0x1b2b3a); } catch { return; } // sem 3D: criarCena já deixou o aviso na tela
     cenaRef.current = cena;
@@ -218,44 +217,12 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     // textura em 8K: a de 16K original ocupa ~1 GB de vídeo e derruba o WebGL
     const arquivoCastelo = modelo;
     // o escaneamento aéreo é bonito de longe e derrete de perto: a câmera não chega perto demais da montanha
-    cena.controls.minDistance = 70;
+    cena.controls.minDistance = 20;
     cena.controls.target.set(0, 20, -40);
     // terreno, morro de pedra e lago
     const chao = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: 0x3a6a46, roughness: 1 }));
     chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.scene.add(chao);
     const morro = cilindro(cena.scene, 100, 118, CENTRO.y, PEDRA_ESC, CENTRO.x, CENTRO.y / 2, CENTRO.z, 40);
-    // subsolo: a St Olave's Church inteira (com as cadeiras) encaixada no vão sob a plataforma do castelo
-    function subsolo(obj: THREE.Object3D) {
-      const caixaCastelo = new THREE.Box3().setFromObject(obj), tc = caixaCastelo.getSize(new THREE.Vector3());
-      modeloReal("/modelos/cripta.glb?v=4", 1).then(async (cr) => {
-        if (!cr) return;
-        cr.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) { ms.userData = { clique: "subsolo" }; (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.DoubleSide; }); } });
-        cr.userData.arrasta = true; // arraste para escolher o lugar; o lugar fica salvo
-        const pl = placa("Subsolo · Cripta de Santo Olavo · Constitucional I", { tamanho: 4, largura: 640 });
-        const lz = new THREE.PointLight(0xffc070, 30, 60, 1.6);
-        cena.scene.add(cr, pl, lz); cena.clicaveis.push(cr);
-        let salvo: { x: number; y: number; z: number; giro: number; altura: number } | null = null;
-        try { const t = await lerPreferencia("palacio.subsolo.hz"); salvo = t ? JSON.parse(t) : null; } catch { try { const t = localStorage.getItem("palacio.subsolo.hz"); salvo = t ? JSON.parse(t) : null; } catch { /* nada salvo */ } }
-        let altura = salvo?.altura ?? tc.y * 0.12;
-        const ajustar = () => {
-          cr.scale.setScalar(1); const t = new THREE.Box3().setFromObject(cr).getSize(new THREE.Vector3());
-          cr.scale.setScalar(altura / t.y);
-          const topo = new THREE.Box3().setFromObject(cr).max.y;
-          pl.position.set(cr.position.x, topo + 2, cr.position.z);
-          lz.position.set(cr.position.x, cr.position.y + altura * 0.6, cr.position.z);
-        };
-        cr.position.set(salvo?.x ?? caixaCastelo.max.x + tc.x * 0.05, salvo?.y ?? caixaCastelo.min.y, salvo?.z ?? (caixaCastelo.min.z + caixaCastelo.max.z) / 2);
-        cr.rotation.y = salvo?.giro ?? 0;
-        ajustar();
-        const guardar = () => { const d = JSON.stringify({ x: cr.position.x, y: cr.position.y, z: cr.position.z, giro: cr.rotation.y, altura }); salvarPreferencia("palacio.subsolo.hz", d).catch(() => {}); try { localStorage.setItem("palacio.subsolo.hz", d); } catch { /* sem armazenamento */ } };
-        subsoloRef.current = {
-          girar: () => { cr.rotation.y += Math.PI / 2; ajustar(); guardar(); },
-          tamanho: (k) => { altura *= k; ajustar(); guardar(); },
-        };
-        cena.pousos.push(obj);
-        cena.aoSoltar = (o) => { if (o === cr) { cr.position.y -= 0.8; ajustar(); guardar(); tocar("acerto"); } };
-      });
-    }
     morro.visible = false; // o Hohenzollern traz a própria montanha
     const topo = new Map<string, THREE.Vector3>();
 
@@ -263,6 +230,10 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       // castelo próprio (arquivo .glb): cada cômodo é uma das torres e construções do próprio modelo
       (arquivoCastelo.startsWith("/") ? fetch(arquivoCastelo).then((r) => r.arrayBuffer()) : lerArquivo({ arquivo: modelo })).then((buf) => new GLTFLoader().parse(buf, "", (gltf) => {
         const obj = gltf.scene;
+        if (gltf.animations.length) { // "The Life": pás do moinho, roda d'água, bandeiras e cervos se movendo
+          const mixer = new THREE.AnimationMixer(obj); gltf.animations.forEach((c) => mixer.clipAction(c).play());
+          let ant = performance.now(); cena.animar.push((t) => { mixer.update(Math.min(0.1, (t - ant) / 1000)); ant = t; });
+        }
         const caixaM = new THREE.Box3().setFromObject(obj), tam = caixaM.getSize(new THREE.Vector3());
         const esc = 150 / Math.max(tam.x, tam.z, 1); obj.scale.setScalar(esc);
         const c2 = new THREE.Box3().setFromObject(obj), centro = c2.getCenter(new THREE.Vector3());
@@ -271,7 +242,6 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         telhas(obj);
         afinarTexturas(obj);
         obj.updateMatrixWorld(true);
-        subsolo(obj);
         obj.updateMatrixWorld(true);
         cena.scene.add(obj);
         // modelos baixados costumam vir escuros: luz de preenchimento quente sobre o castelo
@@ -373,9 +343,6 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       <div className="absolute right-4 top-4 flex flex-col items-end gap-2">
         <div className="flex gap-2">
           <button onClick={() => cenaRef.current?.voar(CENTRO.clone(), 150)} className="flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><MapaIcone size={14} /> Visão geral</button>
-          <button onClick={() => subsoloRef.current?.girar()} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Arraste a cripta para escolher o lugar; aqui você a gira">Girar cripta</button>
-          <button onClick={() => subsoloRef.current?.tamanho(1.1)} className="rounded-lg bg-black/50 px-2.5 py-1.5 text-[12.5px] hover:bg-black/70">Cripta +</button>
-          <button onClick={() => subsoloRef.current?.tamanho(1 / 1.1)} className="rounded-lg bg-black/50 px-2.5 py-1.5 text-[12.5px] hover:bg-black/70">Cripta −</button>
         </div>
       </div>
     </div>
