@@ -53,7 +53,7 @@ def eh_caixa_alta(l: str) -> bool:
     return 4 <= len(l) <= 80 and len(letras) >= 4 and sum(c.isupper() for c in letras) / len(letras) > 0.85
 
 
-def estruturar(linhas: list[str]):
+def estruturar(linhas: list[str], limite=True):
     sumario: list[dict] = []
     conceitos: list[list[str]] = []
     vistos_t, vistos_c = set(), set()
@@ -119,7 +119,7 @@ def estruturar(linhas: list[str]):
             continue
         vistos_l.add(k)
         leis.append([ref, corpo_art])
-    return sumario[:40], conceitos[:80], leis[:40]
+    return (sumario[:40], conceitos[:80], leis[:40]) if limite else (sumario, conceitos, leis)
 
 
 def main():

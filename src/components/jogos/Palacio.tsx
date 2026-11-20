@@ -9,6 +9,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { dataLocal } from "../../sm2";
 import { Palco, useRetorno } from "./Palco";
+import SalaAtribuir from "./SalaAtribuir";
 import { rotuloJuris } from "./NumeroTese";
 import type { Material } from "./Arena";
 
@@ -51,7 +52,7 @@ interface Salvo { imagens: Record<string, string>; fase: number; degrau: number;
 const DEGRAUS = [1, 3, 7, 15, 30];
 
 export default function Palacio({ m, onFim }: { m: Material; onFim?: (e: number, xp: number) => void }) {
-  const [vista, setVista] = useState<{ tipo: "mapa" } | { tipo: "sala"; materia: string }>({ tipo: "mapa" });
+  const [vista, setVista] = useState<{ tipo: "mapa" } | { tipo: "sala"; materia: string }>(() => { const sl = new URLSearchParams(location.search).get("sala"); return sl ? { tipo: "sala", materia: sl } : { tipo: "mapa" }; }); // ?sala= só na bancada de teste
   const [juris, setJuris] = useState<JurisJogo | null>(null);
   const [conceito, setConceito] = useState<{ t: string; d: string } | null>(null);
   const porMateria = useMemo(() => {
@@ -188,6 +189,7 @@ const ESTILO_SALA: Record<string, "cripta" | "biblioteca" | "pedra" | "nobre"> =
 export const nomeDoComodo = (materia: string) => {
   const e = ESTILO_SALA[materia] ?? (["biblioteca", "pedra", "nobre"] as const)[materia.length % 3];
   const m = (materia.startsWith("Direitos") ? "dos " : materia.startsWith("Formação") ? "da " : "do ") + materia;
+  if (materia === "Direito Penal") return "St Olave's Church · 1º andar da Torre de Direito Penal";
   return e === "cripta" ? `Cripta ${m}` : e === "biblioteca" ? `Biblioteca ${m}` : e === "pedra" ? `Salão de Pedra ${m}` : `Sala Nobre ${m}`;
 };
 /** Marcador da rota na cripta: lanterna de ferro com chama. */
@@ -224,6 +226,12 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     const chao = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: 0x3a6a46, roughness: 1 }));
     chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.scene.add(chao);
     cilindro(cena.scene, 100, 118, CENTRO.y, PEDRA_ESC, CENTRO.x, CENTRO.y / 2, CENTRO.z, 40);
+    // pedras de fora: o próprio escaneamento do holofote de Brean Down (artfletch, CC-BY), com a forma e a textura originais,
+    // repetido em volta do morro como formações de rocha
+    for (let k = 0; k < 10; k++) {
+      const a = (k / 10) * Math.PI * 2;
+      modeloReal("/modelos/paisagem/holofote.glb", 16 + (k % 3) * 4).then((g) => { if (!g) return; g.position.set(CENTRO.x + Math.cos(a) * 112, 0, CENTRO.z + Math.sin(a) * 112); g.rotation.y = -a + Math.PI / 2; cena.scene.add(g); });
+    }
     const lago = new THREE.Mesh(new THREE.CircleGeometry(110, 48), new THREE.MeshStandardMaterial({ color: 0x2a5a80, roughness: 0.15, metalness: 0.4 }));
     lago.rotation.x = -Math.PI / 2; lago.position.set(-200, 0.08, -60); cena.scene.add(lago);
     const topo = new Map<string, THREE.Vector3>();
@@ -387,6 +395,8 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
   const cenaRef = useRef<Cena | null>(null);
   const pos = useRef<THREE.Vector3[]>([]);
   const [fase, setFase] = useState<Fase | null>(null);
+  const [cenaPronta, setCenaPronta] = useState<Cena | null>(null);
+  const ehCripta = (ESTILO_SALA[materia] ?? "") === "cripta";
   const [passo, setPasso] = useState(0);
   const [salvo, setSalvo] = useState<Salvo>({ imagens: {}, fase: 0, degrau: 0, volta: null });
   const [txt, setTxt] = useState("");
@@ -506,7 +516,9 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
       salvarPreferencia(`palacio.bolas.${materia}`, JSON.stringify(posBolas)).catch(() => {});
       tocar("virar");
     };
+    const souCripta = () => estilo === "cripta";
     locais.forEach((l, i) => {
+      if (souCripta()) return; // St Olave's Church: os itens são colocados por você (painel)
       const [x, z, rot] = lugarDe.get(i)!;
       // na cripta, cada lugar da rota é uma lanterna pousada na pedra (a própria cripta já tem os seus bancos e arcos)
       const g = estilo === "cripta" ? lanterna() : movel(l.tipo, [0x9b2c2c, 0x2c5f9b, 0x2f7a4f, 0x7a2f7a][i % 4]);
@@ -545,6 +557,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
       linha.computeLineDistances(); cena.scene.add(linha);
     }
     cena.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh && !o.userData.arrasta) cena.pousos.push(o); });
+    setCenaPronta(cena);
     cena.camera.position.set(0, lado * 0.75, lado * 0.85);
     if (estilo === "cripta") { cena.camera.position.set(0, 9, lado * 0.42); cena.controls.target.set(0, 3, 0); cena.controls.maxDistance = lado * 0.48; } // dentro da cripta, à altura dos olhos
     return () => cena.destruir();
@@ -584,7 +597,8 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     <div className="relative">
       <div ref={ref} className="h-[620px] w-full" />
       <button onClick={onVoltar} className="absolute left-4 top-4 flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><ArrowLeft size={14} /> Mapa dos palácios</button>
-      {!fase && (
+      {ehCripta && cenaPronta && <SalaAtribuir cena={cenaPronta} arquivo="penal-intensivo-i" juris={juris} />}
+      {!fase && !ehCripta && (
         <div className="jogo-entra absolute right-3 top-3 w-[min(250px,70%)] rounded-lg bg-black/55 p-2.5 text-[12px] backdrop-blur">
           <div className="font-display text-[18px] font-extrabold">{nomeDoComodo(materia)}</div>
           <div className="text-[12.5px] text-white/60">{locais.length} móveis · {locais.reduce((s, l) => s + l.itens.length, 0)} itens das apostilas · {locais.reduce((s, l) => s + l.juris.length, 0)} decisões ligadas</div>

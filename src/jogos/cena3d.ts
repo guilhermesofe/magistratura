@@ -8,7 +8,9 @@ export interface Cena {
   /** Superfícies onde um objeto arrastado pode pousar (chão, paredes, móveis). */
   pousos: THREE.Object3D[];
   /** Chamado ao soltar um objeto arrastado. */
-  aoSoltar?: (o: THREE.Object3D) => void; voar: (alvo: THREE.Vector3, distancia?: number) => void; destruir: () => void;
+  aoSoltar?: (o: THREE.Object3D) => void;
+  /** Clique num ponto da sala (para colocar itens): o ponto atingido e o objeto clicado, se houver. */
+  aoClicarPonto?: (p: THREE.Vector3, o: THREE.Object3D | null) => void; voar: (alvo: THREE.Vector3, distancia?: number) => void; destruir: () => void;
 }
 
 export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | null, instancia?: number) => void, ceu = 0x0f1f1a): Cena {
@@ -67,6 +69,13 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
   const onUp = (e: PointerEvent) => {
     if (arrastando) { const a = arrastando; arrastando = null; controls.enabled = true; if (Math.hypot(e.clientX - baixo.x, e.clientY - baixo.y) > 5) { cenaObj.aoSoltar?.(a); return; } }
     if (Math.hypot(e.clientX - baixo.x, e.clientY - baixo.y) > 5) return; // foi arrasto, não clique
+    if (cenaObj.aoClicarPonto) {
+      raio(e);
+      const marcado = ray.intersectObjects(clicaveis, true).find((h) => h.object.userData.itemSala);
+      if (marcado) { cenaObj.aoClicarPonto(marcado.point, marcado.object); return; }
+      const hit = ray.intersectObjects(pousos, true)[0];
+      if (hit) cenaObj.aoClicarPonto(hit.point, null);
+    }
     const r = renderer.domElement.getBoundingClientRect();
     ponto.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
     ray.setFromCamera(ponto, camera);
