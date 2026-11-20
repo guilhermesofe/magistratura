@@ -992,13 +992,15 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       {
         const RU0 = 0.706, RU1 = 0.794, RV0 = 0.6, RV1 = 0.83; // só o miolo da faixa de telhas da textura (sem as bordas claras)
         const Z_FORA = 6.0, Z_DENTRO = CHAO + HPATIO, Z_ADARVE = 5.8, INC = 1.6, PASSO = 0.6; // caimento íngreme, como o das torres
-        const noAdarve = (x: number, y: number) => (x > P.x1) || (y > P.y1 && x > P.x0); // frente (leste) e norte
+        // onde era o adarve no original: a frente (leste) acima do canto SE, e o norte a partir do meio; o resto tinha telhado (fazia a volta)
+        const ADARVE_N_X = -21.8, ADARVE_L_Y = 11.6;
+        const noAdarve = (x: number, y: number) => (x > P.x1 && y > ADARVE_L_Y) || (y > P.y1 && x > ADARVE_N_X);
         const noPatioR = (x: number, y: number) => x > P.x0 && x < P.x1 && y > P.y0 && y < P.y1;
         const distRet = (x: number, y: number, x0: number, x1: number, y0: number, y1: number) => Math.hypot(Math.max(x0 - x, 0, x - x1), Math.max(y0 - y, 0, y - y1));
         const altura = (x: number, y: number) => {
           const dFora = Math.min(x - MIOLO.x0, MIOLO.x1 - x, y - MIOLO.y0, MIOLO.y1 - y);
           const dPatio = distRet(x, y, P.x0, P.x1, P.y0, P.y1);
-          const dAdarve = Math.min(distRet(x, y, P.x1, MIOLO.x1, MIOLO.y0, MIOLO.y1), distRet(x, y, P.x0, MIOLO.x1, P.y1, MIOLO.y1));
+          const dAdarve = Math.min(distRet(x, y, P.x1, MIOLO.x1, ADARVE_L_Y, MIOLO.y1), distRet(x, y, ADARVE_N_X, MIOLO.x1, P.y1, MIOLO.y1));
           return Math.min(Z_FORA + INC * dFora, Z_DENTRO + INC * dPatio, Z_ADARVE + INC * dAdarve);
         };
         const naTorre = (x: number, y: number) => TORRES.some((tw) => Math.hypot(x - tw.x, y - tw.y) < tw.casca - 0.15);
@@ -1026,7 +1028,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         { // cumeeira das alas oeste e sul: segue o ponto mais alto de cada corte da ala
           const xr = (MIOLO.x0 + P.x0) / 2, yr = (MIOLO.y0 + P.y0) / 2, pts: THREE.Vector3[][] = [[], []];
           for (let y = MIOLO.y0; y <= MIOLO.y1; y += 0.2) { let best = -1, bx = xr; for (let x = MIOLO.x0; x <= P.x0; x += 0.05) { const h = altura(x, y); if (h > best) { best = h; bx = x; } } if (!naTorre(bx, y)) pts[0].push(B(bx, y, best + 0.04)); }
-          for (let x = P.x0; x <= P.x1; x += 0.2) { let best = -1, by = yr; for (let y = MIOLO.y0; y <= P.y0; y += 0.05) { const h = altura(x, y); if (h > best) { best = h; by = y; } } if (!naTorre(x, by)) pts[1].push(B(x, by, best + 0.04)); }
+          pts.push([]);
+          for (let x = P.x0; x <= ADARVE_N_X; x += 0.2) { const yn = (MIOLO.y1 + P.y1) / 2; let best = -1, by = yn; for (let y = P.y1; y <= MIOLO.y1; y += 0.05) { const h = altura(x, y); if (h > best) { best = h; by = y; } } if (!naTorre(x, by)) pts[2].push(B(x, by, best + 0.04)); }
+          for (let x = P.x0; x <= MIOLO.x1; x += 0.2) { let best = -1, by = yr; for (let y = MIOLO.y0; y <= P.y0; y += 0.05) { const h = altura(x, y); if (h > best) { best = h; by = y; } } if (!naTorre(x, by)) pts[1].push(B(x, by, best + 0.04)); }
           for (const lin of pts) if (lin.length > 2) {
             const tubo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(lin), lin.length * 2, 0.07 * k, 6, false);
             pedraPelaAltura(tubo, () => 8); g.add(new THREE.Mesh(tubo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 })));
