@@ -125,7 +125,7 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
     if (giro || inclina) {
       const olhar = controls.target.clone().sub(camera.position);
       if (giro) olhar.applyAxisAngle(new THREE.Vector3(0, 1, 0), giro * dt * 1.7);
-      if (inclina) { const ang = Math.asin(THREE.MathUtils.clamp(olhar.clone().normalize().y, -1, 1)), novo = THREE.MathUtils.clamp(ang + inclina * dt * 1.2, -1.3, 1.3); const hz = Math.hypot(olhar.x, olhar.z), L = olhar.length(); olhar.set((olhar.x / hz) * Math.cos(novo) * L, Math.sin(novo) * L, (olhar.z / hz) * Math.cos(novo) * L); }
+      if (inclina) { const ang = Math.asin(THREE.MathUtils.clamp(olhar.clone().normalize().y, -1, 1)), novo = THREE.MathUtils.clamp(ang + inclina * dt * 1.0, -0.85, 0.85); const hz = Math.hypot(olhar.x, olhar.z), L = olhar.length(); olhar.set((olhar.x / hz) * Math.cos(novo) * L, Math.sin(novo) * L, (olhar.z / hz) * Math.cos(novo) * L); }
       controls.target.copy(camera.position).add(olhar);
     }
     // passo suave: acelera e freia aos poucos (sem trancos)
