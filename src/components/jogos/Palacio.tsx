@@ -991,7 +991,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       // sem telhado: o piso do adarve, de pedra, estendido até o pátio. Tudo recortado em volta das torres.
       {
         const RU0 = 0.706, RU1 = 0.794, RV0 = 0.6, RV1 = 0.83; // só o miolo da faixa de telhas da textura (sem as bordas claras)
-        const Z_FORA = 6.0, Z_DENTRO = CHAO + HPATIO, Z_ADARVE = 5.8, INC = 0.95, PASSO = 0.5;
+        const Z_FORA = 6.0, Z_DENTRO = CHAO + HPATIO, Z_ADARVE = 5.8, INC = 1.6, PASSO = 0.6; // caimento íngreme, como o das torres
         const noAdarve = (x: number, y: number) => (x > P.x1) || (y > P.y1 && x > P.x0); // frente (leste) e norte
         const noPatioR = (x: number, y: number) => x > P.x0 && x < P.x1 && y > P.y0 && y < P.y1;
         const distRet = (x: number, y: number, x0: number, x1: number, y0: number, y1: number) => Math.hypot(Math.max(x0 - x, 0, x - x1), Math.max(y0 - y, 0, y - y1));
@@ -1012,10 +1012,25 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             continue;
           }
           // telhado: cada quadrado com uma "placa" da telha vermelha (a mesma do castelo)
-          // a repetição das telhas segue a grade (2 quadrados por placa), sem emenda no meio da placa
-          const du = (RU1 - RU0) / 2, dv = (RV1 - RV0) / 2, u0 = RU0 + (i % 2) * du, v0 = RV1 - (j % 2) * dv;
-          const cs: [number, number, number, number][] = [[xa, ya, u0, v0], [xb, ya, u0 + du, v0], [xb, yb, u0 + du, v0 - dv], [xa, yb, u0, v0 - dv]];
+          // telhas como no cone das torres: fileiras paralelas ao beiral, na mesma escala (a faixa da textura cobre
+          // ~2,4 de largura e ~9,6 ao longo da água); cada placa pega o seu pedaço, sem emenda
+          const gx = Math.abs(altura(xb, ym) - altura(xa, ym)), gy = Math.abs(altura(xm, yb) - altura(xm, ya));
+          const NU = 4, NV = 16, du = (RU1 - RU0) / NU, dv = (RV1 - RV0) / NV;
+          const [iu, iv] = gx >= gy ? [j % NU, i % NV] : [i % NU, j % NV]; // a água corre em x (alas oeste) ou em y (ala sul)
+          const u0 = RU0 + iu * du, v0 = RV1 - iv * dv;
+          const cs: [number, number, number, number][] = gx >= gy
+            ? [[xa, ya, u0, v0], [xb, ya, u0, v0 - dv], [xb, yb, u0 + du, v0 - dv], [xa, yb, u0 + du, v0]]
+            : [[xa, ya, u0, v0], [xb, ya, u0 + du, v0], [xb, yb, u0 + du, v0 - dv], [xa, yb, u0, v0 - dv]];
           for (const k of [0, 1, 2, 0, 2, 3]) { const [x, y, uu, vv] = cs[k]; const v = B(x, y, altura(x, y)); tPos.push(v.x, v.y, v.z); tUv.push(uu, vv); }
+        }
+        { // cumeeira das alas oeste e sul: segue o ponto mais alto de cada corte da ala
+          const xr = (MIOLO.x0 + P.x0) / 2, yr = (MIOLO.y0 + P.y0) / 2, pts: THREE.Vector3[][] = [[], []];
+          for (let y = MIOLO.y0; y <= MIOLO.y1; y += 0.2) { let best = -1, bx = xr; for (let x = MIOLO.x0; x <= P.x0; x += 0.05) { const h = altura(x, y); if (h > best) { best = h; bx = x; } } if (!naTorre(bx, y)) pts[0].push(B(bx, y, best + 0.04)); }
+          for (let x = P.x0; x <= P.x1; x += 0.2) { let best = -1, by = yr; for (let y = MIOLO.y0; y <= P.y0; y += 0.05) { const h = altura(x, y); if (h > best) { best = h; by = y; } } if (!naTorre(x, by)) pts[1].push(B(x, by, best + 0.04)); }
+          for (const lin of pts) if (lin.length > 2) {
+            const tubo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(lin), lin.length * 2, 0.07 * k, 6, false);
+            pedraPelaAltura(tubo, () => 8); g.add(new THREE.Mesh(tubo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 })));
+          }
         }
         if (tPos.length) {
           const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(tPos, 3)); geo.setAttribute("uv", new THREE.Float32BufferAttribute(tUv, 2)); geo.computeVertexNormals();
