@@ -243,7 +243,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
   const cenaRef = useRef<Cena | null>(null);
 
   const [modelo, setModelo] = useState<string | null>(null);
-  const subsoloRef = useRef<{ cr: THREE.Object3D; girar: () => void } | null>(null);
+  const subsoloRef = useRef<{ cr: THREE.Object3D; girar: () => void; tamanho: (k: number) => void } | null>(null);
   useEffect(() => {
     const teste = new URLSearchParams(location.search).get("modelo") ?? (location.pathname.endsWith("jogos-teste.html") ? "/castelo-teste.glb" : null); // bancada de teste no navegador
     if (teste) { setModelo(teste); return; }
@@ -269,6 +269,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       const v = vaoDoSubsolo(obj);
       const ray = new THREE.Raycaster();
       const superficies = [obj, morro];
+      const fator = { v: 1.9 }; // a St Olave's maior, com o teto no piso do castelo
       // encaixa a cripta em (x, z): chão do vão embaixo e o teto dela encostando no piso do castelo (a parte de baixo da plataforma)
       function encaixar(cr: THREE.Object3D, pl: THREE.Object3D, lz: THREE.PointLight, x: number, z: number) {
         ray.set(new THREE.Vector3(x, CENTRO.y + 400, z), new THREE.Vector3(0, -1, 0));
@@ -279,7 +280,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const teto = sobe ? sobe.point.y : chao + 15;
         cr.scale.setScalar(1);
         const t = new THREE.Box3().setFromObject(cr).getSize(new THREE.Vector3());
-        cr.scale.setScalar(Math.max(1, teto - chao) / t.y);
+        cr.scale.setScalar((Math.max(1, teto - chao) / t.y) * fator.v);
         cr.position.set(x, chao, z);
         pl.position.set(x, teto - 1.5, z);
         lz.position.set(x, chao + (teto - chao) * 0.6, z);
@@ -292,17 +293,25 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const pl = placa("Subsolo · St Olave's Church", { tamanho: 4, largura: 640 });
         const lz = new THREE.PointLight(0xffc070, 30, 60, 1.6);
         cena.scene.add(cr, pl, lz); cena.clicaveis.push(cr);
-        let salvo: { x: number; z: number; giro: number } | null = null;
-        try { const t = await lerPreferencia("palacio.subsolo"); salvo = t ? JSON.parse(t) : null; } catch { /* sem preferência */ }
-        const x = salvo?.x ?? (v ? (v.x0 + v.x1) / 2 : CENTRO.x), z = salvo?.z ?? (v ? (v.z0 + v.z1) / 2 : CENTRO.z + 35);
+        let salvo: { x: number; z: number; giro: number; fator?: number } | null = null;
+        try { const t = await lerPreferencia("palacio.subsolo"); salvo = t ? JSON.parse(t) : null; } catch { try { const t = localStorage.getItem("palacio.subsolo"); salvo = t ? JSON.parse(t) : null; } catch { /* sem preferência */ } }
+        // lugar marcado pelo estudante em 20/11/2026 (sob a plataforma, ao lado do pilar): fica fixo como padrão
+        const x = salvo?.x ?? -5.952, z = salvo?.z ?? -41.79;
+        void v;
         cr.rotation.y = salvo?.giro ?? 0;
+        if (salvo?.fator) fator.v = salvo.fator;
         encaixar(cr, pl, lz, x, z);
-        subsoloRef.current = { cr, girar: () => { cr.rotation.y += Math.PI / 2; encaixar(cr, pl, lz, cr.position.x, cr.position.z); salvarPreferencia("palacio.subsolo", JSON.stringify({ x: cr.position.x, z: cr.position.z, giro: cr.rotation.y })).catch(() => {}); } };
+        const guardar = () => { const d = JSON.stringify({ x: cr.position.x, z: cr.position.z, giro: cr.rotation.y, fator: fator.v }); salvarPreferencia("palacio.subsolo", d).catch(() => {}); try { localStorage.setItem("palacio.subsolo", d); } catch { /* sem armazenamento */ } };
+        subsoloRef.current = {
+          cr,
+          girar: () => { cr.rotation.y += Math.PI / 2; encaixar(cr, pl, lz, cr.position.x, cr.position.z); guardar(); },
+          tamanho: (k: number) => { fator.v = Math.max(0.3, fator.v * k); encaixar(cr, pl, lz, cr.position.x, cr.position.z); guardar(); },
+        };
         cena.pousos.push(obj, morro);
         cena.aoSoltar = (o) => {
           if (o !== cr) return;
           encaixar(cr, pl, lz, cr.position.x, cr.position.z);
-          salvarPreferencia("palacio.subsolo", JSON.stringify({ x: cr.position.x, z: cr.position.z, giro: cr.rotation.y })).catch(() => {});
+          subsoloRef.current?.tamanho(1);
           tocar("acerto");
         };
       });
@@ -456,6 +465,8 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         <div className="flex gap-2">
           <button onClick={() => cenaRef.current?.voar(CENTRO.clone(), 150)} className="flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><MapaIcone size={14} /> Visão geral</button>
           <button onClick={() => subsoloRef.current?.girar()} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Gira a St Olave's no subsolo; para mudar de lugar, arraste-a">Girar subsolo</button>
+          <button onClick={() => subsoloRef.current?.tamanho(1.1)} className="rounded-lg bg-black/50 px-2.5 py-1.5 text-[12.5px] hover:bg-black/70" title="Aumentar a St Olave's">Subsolo +</button>
+          <button onClick={() => subsoloRef.current?.tamanho(1 / 1.1)} className="rounded-lg bg-black/50 px-2.5 py-1.5 text-[12.5px] hover:bg-black/70" title="Diminuir a St Olave's">Subsolo −</button>
           <button onClick={() => escolherModelo().catch(() => {})} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Usar o seu próprio modelo 3D (.glb) como castelo">{modelo ? "Trocar modelo 3D" : "Usar meu modelo 3D"}</button>
           {modelo && <button onClick={() => { salvarPreferencia("palacio.modelo", null).catch(() => {}); setModelo(null); }} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70">Castelo padrão</button>}
         </div>
