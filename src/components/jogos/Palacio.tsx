@@ -206,44 +206,11 @@ function lanterna() {
   return g;
 }
 
-/** Procura no modelo o maior vão coberto (teto de pedra com chão embaixo), como os arcos sob a plataforma. */
-function vaoDoSubsolo(obj: THREE.Object3D) {
-  const bx = new THREE.Box3().setFromObject(obj), ray = new THREE.Raycaster();
-  const N = 20, celulas: { x: number; z: number; teto: number; chao: number }[] = [];
-  for (let i = 0; i < N; i++) for (let k = 0; k < N; k++) {
-    const x = bx.min.x + ((i + 0.5) / N) * (bx.max.x - bx.min.x), z = bx.min.z + ((k + 0.5) / N) * (bx.max.z - bx.min.z);
-    ray.set(new THREE.Vector3(x, bx.max.y + 10, z), new THREE.Vector3(0, -1, 0));
-    const hits = ray.intersectObject(obj, true);
-    for (let h = 0; h + 1 < hits.length; h++) {
-      const a = hits[h], b = hits[h + 1];
-      const na = a.face ? a.face.normal.clone().transformDirection(a.object.matrixWorld) : null;
-      const nb = b.face ? b.face.normal.clone().transformDirection(b.object.matrixWorld) : null;
-      const vao = a.point.y - b.point.y;
-      void na; void nb; // as normais do modelo nem sempre são confiáveis: vale o vão entre duas superfícies
-      const baixo = b.point.y < bx.min.y + (bx.max.y - bx.min.y) * 0.4; // o chão do vão fica na parte de baixo do castelo
-      if (vao > 4 && vao < 30 && h > 0 && baixo) { celulas.push({ x, z, teto: a.point.y, chao: b.point.y }); break; }
-    }
-  }
-  if (celulas.length < 3) return null;
-  // agrupa as células vizinhas e fica com o maior grupo
-  const passo = Math.max((bx.max.x - bx.min.x) / N, (bx.max.z - bx.min.z) / N) * 1.6;
-  const grupos: (typeof celulas)[] = [];
-  for (const c of celulas) {
-    const g = grupos.find((gr) => gr.some((o) => Math.hypot(o.x - c.x, o.z - c.z) <= passo));
-    if (g) g.push(c); else grupos.push([c]);
-  }
-  const g = grupos.sort((a, b) => b.length - a.length)[0];
-  const xs = g.map((c) => c.x), zs = g.map((c) => c.z);
-  const med = (l: number[]) => [...l].sort((a, b) => a - b)[Math.floor(l.length / 2)];
-  return { x0: Math.min(...xs), x1: Math.max(...xs), z0: Math.min(...zs), z1: Math.max(...zs), teto: med(g.map((c) => c.teto)), chao: med(g.map((c) => c.chao)) };
-}
-
 function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, Aula[]>; onSala: (materia: string) => void }) {
   const ref = useRef<HTMLDivElement>(null);
   const cenaRef = useRef<Cena | null>(null);
 
   const [modelo, setModelo] = useState<string | null>(null);
-  const subsoloRef = useRef<{ cr: THREE.Object3D; girar: () => void; tamanho: (k: number) => void } | null>(null);
   useEffect(() => {
     const teste = new URLSearchParams(location.search).get("modelo") ?? (location.pathname.endsWith("jogos-teste.html") ? "/castelo-teste.glb" : null); // bancada de teste no navegador
     if (teste) { setModelo(teste); return; }
@@ -265,55 +232,21 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.scene.add(chao);
     const morro = cilindro(cena.scene, 100, 118, CENTRO.y, PEDRA_ESC, CENTRO.x, CENTRO.y / 2, CENTRO.z, 40);
     // subsolo: a St Olave's Church inteira (com as cadeiras) encaixada no vão sob a plataforma do castelo
-    function subsolo(obj: THREE.Object3D) {
-      const v = vaoDoSubsolo(obj);
-      const ray = new THREE.Raycaster();
-      const superficies = [obj, morro];
-      const fator = { v: 1.35 }; // a St Olave's maior, com o teto no piso do castelo
-      // encaixa a cripta em (x, z): chão do vão embaixo e o teto dela encostando no piso do castelo (a parte de baixo da plataforma)
-      function encaixar(cr: THREE.Object3D, pl: THREE.Object3D, lz: THREE.PointLight, x: number, z: number) {
-        ray.set(new THREE.Vector3(x, CENTRO.y + 400, z), new THREE.Vector3(0, -1, 0));
-        const desce = ray.intersectObjects(superficies, true);
-        const chao = desce.length ? Math.min(...desce.map((h) => h.point.y)) : CENTRO.y;
-        ray.set(new THREE.Vector3(x, chao + 0.3, z), new THREE.Vector3(0, 1, 0));
-        const sobe = ray.intersectObjects(superficies, true)[0];
-        const teto = sobe ? sobe.point.y : chao + 15;
-        cr.scale.setScalar(1);
-        const t = new THREE.Box3().setFromObject(cr).getSize(new THREE.Vector3());
-        cr.scale.setScalar((Math.max(1, teto - chao) / t.y) * fator.v);
-        cr.position.set(x, chao, z);
-        pl.position.set(x, teto - 1.5, z);
-        lz.position.set(x, chao + (teto - chao) * 0.6, z);
-        return { chao, teto };
-      }
-      modeloReal("/modelos/cripta.glb?v=4", 1).then(async (cr) => {
+    function subsolo(_obj: THREE.Object3D) {
+      modeloReal("/modelos/cripta.glb?v=4", 1).then((cr) => {
         if (!cr) return;
         cr.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) { ms.userData = { clique: "subsolo" }; (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.DoubleSide; }); } });
-        cr.userData.arrasta = true; // arraste para pôr onde quiser; ao soltar, ela se reencaixa sob o piso do castelo
         const pl = placa("Subsolo · St Olave's Church", { tamanho: 4, largura: 640 });
         const lz = new THREE.PointLight(0xffc070, 30, 60, 1.6);
         cena.scene.add(cr, pl, lz); cena.clicaveis.push(cr);
-        let salvo: { x: number; z: number; giro: number; fator?: number } | null = null;
-        try { const t = await lerPreferencia("palacio.subsolo"); salvo = t ? JSON.parse(t) : null; } catch { try { const t = localStorage.getItem("palacio.subsolo"); salvo = t ? JSON.parse(t) : null; } catch { /* sem preferência */ } }
-        // lugar marcado pelo estudante em 20/11/2026 (sob a plataforma, ao lado do pilar): fica fixo como padrão
-        const x = salvo?.x ?? -5.952, z = salvo?.z ?? -41.79;
-        void v;
-        cr.rotation.y = salvo?.giro ?? 0;
-        if (salvo?.fator) fator.v = salvo.fator;
-        encaixar(cr, pl, lz, x, z);
-        const guardar = () => { const d = JSON.stringify({ x: cr.position.x, z: cr.position.z, giro: cr.rotation.y, fator: fator.v }); salvarPreferencia("palacio.subsolo", d).catch(() => {}); try { localStorage.setItem("palacio.subsolo", d); } catch { /* sem armazenamento */ } };
-        subsoloRef.current = {
-          cr,
-          girar: () => { cr.rotation.y += Math.PI / 2; encaixar(cr, pl, lz, cr.position.x, cr.position.z); guardar(); },
-          tamanho: (k: number) => { fator.v = Math.max(0.3, fator.v * k); encaixar(cr, pl, lz, cr.position.x, cr.position.z); guardar(); },
-        };
-        cena.pousos.push(obj, morro);
-        cena.aoSoltar = (o) => {
-          if (o !== cr) return;
-          encaixar(cr, pl, lz, cr.position.x, cr.position.z);
-          subsoloRef.current?.tamanho(1);
-          tocar("acerto");
-        };
+        // POSIÇÃO E TAMANHO FIXOS, escolhidos pelo estudante em 20/11/2026: sob a plataforma, ao lado do pilar de tijolos,
+        // com o teto rente ao piso do castelo. Não mover nem redimensionar.
+        cr.position.set(-5.952, 10, -41.79);
+        cr.rotation.y = 0;
+        cr.scale.setScalar(27.1673);
+        const topo = new THREE.Box3().setFromObject(cr).max.y;
+        pl.position.set(-5.952, topo + 1, -41.79);
+        lz.position.set(-5.952, 10 + (topo - 10) * 0.6, -41.79);
       });
     }
     { const t = new THREE.TextureLoader().load("/texturas/rocha_scan_cor.jpg"); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(36, 0.6); t.colorSpace = THREE.SRGBColorSpace; morro.material = new THREE.MeshStandardMaterial({ map: t, roughness: 1 }); }
@@ -464,9 +397,6 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       <div className="absolute right-4 top-4 flex flex-col items-end gap-2">
         <div className="flex gap-2">
           <button onClick={() => cenaRef.current?.voar(CENTRO.clone(), 150)} className="flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><MapaIcone size={14} /> Visão geral</button>
-          <button onClick={() => subsoloRef.current?.girar()} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Gira a St Olave's no subsolo; para mudar de lugar, arraste-a">Girar subsolo</button>
-          <button onClick={() => subsoloRef.current?.tamanho(1.1)} className="rounded-lg bg-black/50 px-2.5 py-1.5 text-[12.5px] hover:bg-black/70" title="Aumentar a St Olave's">Subsolo +</button>
-          <button onClick={() => subsoloRef.current?.tamanho(1 / 1.1)} className="rounded-lg bg-black/50 px-2.5 py-1.5 text-[12.5px] hover:bg-black/70" title="Diminuir a St Olave's">Subsolo −</button>
           <button onClick={() => escolherModelo().catch(() => {})} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Usar o seu próprio modelo 3D (.glb) como castelo">{modelo ? "Trocar modelo 3D" : "Usar meu modelo 3D"}</button>
           {modelo && <button onClick={() => { salvarPreferencia("palacio.modelo", null).catch(() => {}); setModelo(null); }} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70">Castelo padrão</button>}
         </div>
