@@ -1082,7 +1082,6 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
               for (const kk of [0, 1, 2, 0, 2, 3]) { const [x, y, z, uu, vv] = pts[kk]; const v = B(x, y, z); tPos.push(v.x, v.y, v.z); tUv.push(uu, vv); }
             }
           };
-          faixa(MIOLO.x0, MIOLO.y0, MIOLO.x0, MIOLO.y1, -1, 0, 0.5); // oeste (no original, o telhado passa ~0,4 da muralha)
           faixa(MIOLO.x0, MIOLO.y0, SUL_ORIG.x0, MIOLO.y0, 0, -1, 1.55); faixa(SUL_ORIG.x1, MIOLO.y0, MIOLO.x1, MIOLO.y0, 0, -1, 1.55); // sul, fora da água original
         }
         if (tPos.length) {
