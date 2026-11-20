@@ -148,6 +148,55 @@ function estruturasDoModelo(obj: THREE.Object3D): Estrutura[] {
   });
 }
 
+/** Telhas do diorama (Yarina Usenko, CC-BY) nos telhados do castelo: materiais escuros sem textura que ficam no alto das torres. */
+function telhas(obj: THREE.Object3D) {
+  const ld = new THREE.TextureLoader();
+  const tex = (n: string) => { const t = ld.load(`/texturas/${n}.png`); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.repeat.set(3, 3); return t; };
+  const comum = new THREE.MeshStandardMaterial({ map: tex("telhado_cor"), roughness: 0.85 });
+  const musgo = new THREE.MeshStandardMaterial({ map: tex("telhado_musgo_cor"), roughness: 0.9 });
+  const geral = new THREE.Box3().setFromObject(obj), alto = geral.min.y + (geral.max.y - geral.min.y) * 0.45;
+  let k = 0;
+  obj.traverse((o) => {
+    const ms = o as THREE.Mesh;
+    if (!ms.isMesh || Array.isArray(ms.material)) return;
+    const m = ms.material as THREE.MeshStandardMaterial;
+    void m;
+    const b = new THREE.Box3().setFromObject(ms);
+    if (b.min.y < alto || (b.max.y - b.min.y) > (geral.max.y - geral.min.y) * 0.3) return; // só peças pequenas no alto (telhados), nunca uma torre inteira
+    // telhado = forma que afina para cima (cone/pirâmide): no topo, a largura cai a menos de 30% da base
+    const g = ms.geometry as THREE.BufferGeometry, pos0 = g.attributes.position;
+    g.computeBoundingBox(); const bb = g.boundingBox!, hy = bb.max.y - bb.min.y;
+    if (hy <= 0) return;
+    let tmin = Infinity, tmax = -Infinity;
+    for (let i = 0; i < pos0.count; i++) if (pos0.getY(i) > bb.max.y - hy * 0.15) { const x = pos0.getX(i); tmin = Math.min(tmin, x); tmax = Math.max(tmax, x); }
+    if (!(tmax - tmin < (bb.max.x - bb.min.x) * 0.3)) return;
+    if (!g.attributes.uv) { // gera coordenadas de textura pela posição (projeção cilíndrica)
+      const pos = g.attributes.position, uv = new Float32Array(pos.count * 2);
+      for (let i = 0; i < pos.count; i++) { uv[i * 2] = Math.atan2(pos.getZ(i), pos.getX(i)) / Math.PI; uv[i * 2 + 1] = pos.getY(i); }
+      g.setAttribute("uv", new THREE.BufferAttribute(uv, 2));
+    }
+    ms.material = (k++ % 3 === 0 ? musgo : comum);
+  });
+}
+
+/** Estilo fixo de alguns cômodos (os outros alternam). */
+const ESTILO_SALA: Record<string, "cripta" | "biblioteca" | "pedra" | "nobre"> = { "Direito Penal": "cripta", "Direito Civil": "biblioteca", "Direito Constitucional": "nobre", "Direito Processual Penal": "pedra" };
+/** Nome temático do cômodo (original, ligado ao estilo). */
+export const nomeDoComodo = (materia: string) => {
+  const e = ESTILO_SALA[materia] ?? (["biblioteca", "pedra", "nobre"] as const)[materia.length % 3];
+  const m = (materia.startsWith("Direitos") ? "dos " : materia.startsWith("Formação") ? "da " : "do ") + materia;
+  return e === "cripta" ? `Cripta ${m}` : e === "biblioteca" ? `Biblioteca ${m}` : e === "pedra" ? `Salão de Pedra ${m}` : `Sala Nobre ${m}`;
+};
+/** Marcador da rota na cripta: lanterna de ferro com chama. */
+function lanterna() {
+  const g = new THREE.Group();
+  cilindro(g, 0.5, 0.6, 0.3, 0x222222, 0, 0.15, 0, 12, { metalness: 0.7 });
+  cilindro(g, 0.35, 0.35, 1.1, 0xffd27a, 0, 0.85, 0, 12, { emissive: 0xffa040, emissiveIntensity: 1.6, transparent: true, opacity: 0.85 });
+  const tampa = new THREE.Mesh(new THREE.ConeGeometry(0.55, 0.5, 12), new THREE.MeshStandardMaterial({ color: 0x222222, metalness: 0.7 })); tampa.position.y = 1.65; g.add(tampa);
+  const luz = new THREE.PointLight(0xffb060, 6, 14, 1.8); luz.position.y = 1; g.add(luz);
+  return g;
+}
+
 function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, Aula[]>; onSala: (materia: string) => void }) {
   const ref = useRef<HTMLDivElement>(null);
   const cenaRef = useRef<Cena | null>(null);
@@ -185,6 +234,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const c2 = new THREE.Box3().setFromObject(obj), centro = c2.getCenter(new THREE.Vector3());
         obj.position.sub(new THREE.Vector3(centro.x - CENTRO.x, c2.min.y - CENTRO.y, centro.z - CENTRO.z));
         obj.traverse((o) => { o.castShadow = true; o.receiveShadow = true; });
+        telhas(obj);
         cena.scene.add(obj);
         // modelos baixados costumam vir escuros: luz de preenchimento quente sobre o castelo
         const preenche = new THREE.PointLight(0xffe2b0, 2.5, 0, 0); preenche.position.set(CENTRO.x + 60, CENTRO.y + 120, CENTRO.z + 120); cena.scene.add(preenche);
@@ -294,7 +344,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     for (let i = 0; i < 14; i++) { const a = (i / 14) * Math.PI * 2; peca(i % 3 ? "rocks" : "stone_props", 3 + (i % 3), CENTRO.x + Math.cos(a) * 128, CENTRO.z + Math.sin(a) * 128, a); }
     for (let k = 0; k < 6; k++) peca("lanterns", 4, (k % 2 ? 9 : -9), CENTRO.z + 75 + k * 14);
     peca("gazebo", 12, -110, 20, 0.6); peca("birdbath", 3, -98, 32); peca("fence", 3, -120, 34, 0.2);
-    peca("bridge", 6, -140, -10, Math.PI / 3); peca("sheep", 3, -95, 45, 1); peca("cats", 2, -104, 18, 2);
+    peca("bridge", 6, -140, -10, Math.PI / 3); peca("holofote", 10, 95, CENTRO.z + 70, -0.8); peca("sheep", 3, -95, 45, 1); peca("cats", 2, -104, 18, 2);
     return () => cena.destruir();
   }, [m, porMateria, modelo]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -358,7 +408,10 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
     const n = locais.length;
     const lado = Math.max(28, Math.ceil(n / 4) * 10 + 12);
     // salão: piso de tábuas, paredes, tapete, lustres
-    const piso = new THREE.Mesh(new THREE.PlaneGeometry(lado, lado), materialTextura("madeira", lado / 6, lado / 6));
+    // cada cômodo tem o seu estilo: a cripta é só do Direito Penal; os demais alternam biblioteca, salão de pedra e sala nobre
+    const estilo = ESTILO_SALA[materia] ?? (["biblioteca", "pedra", "nobre"] as const)[materia.length % 3];
+    const antesDaCasca = cena.scene.children.length;
+    const piso = new THREE.Mesh(new THREE.PlaneGeometry(lado, lado), materialTextura(estilo === "pedra" ? "piso" : "madeira", lado / 6, lado / 6));
     piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; cena.scene.add(piso);
     // cada matéria tem a sua cor de parede, para o cômodo não se confundir com os outros
     const CORES_SALA = [0x3e5a4e, 0x5a3e4e, 0x3e4a5a, 0x5a4e3e, 0x4e5a3e, 0x3e5a5a, 0x5a3e3e];
@@ -367,13 +420,25 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
     // paredes com rodapé de madeira (lambri) e friso dourado no alto
     ([[0, -L, 0], [0, L, 0], [-L, 0, 1], [L, 0, 1]] as const).forEach(([x, z, vert]) => {
       const [w, d] = vert ? [0.6, lado] : [lado, 0.6];
-      caixa(cena.scene, w, h, d, parede, x, h / 2, z).material = materialTextura("parede", (vert ? lado : lado) / 5, h / 5);
+      caixa(cena.scene, w, h, d, parede, x, h / 2, z).material = materialTextura(estilo === "pedra" ? "pedra" : "parede", lado / 5, h / 5);
       caixa(cena.scene, vert ? 0.75 : lado, 2.2, vert ? lado : 0.75, 0x5b3b22, x, 1.1, z);
       caixa(cena.scene, vert ? 0.8 : lado, 0.25, vert ? lado : 0.8, 0xb8892c, x, h - 0.6, z, { metalness: 0.6 });
     });
     // colunas nos cantos, porta de entrada e lustres
     [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => coluna(cena.scene, a * (L - 1.2), b * (L - 1.2), h - 0.3));
     porta(cena.scene, -L + 4.5, L - 0.45, Math.PI);
+    // casca de pedra real: a cripta escaneada de St Olave's (artfletch, CC-BY 4.0) vira o salão; piso e paredes desenhados saem
+    const casca = cena.scene.children.slice(antesDaCasca);
+    if (estilo === "cripta") modeloReal("/modelos/cripta.glb", 1).then((cr) => {
+      if (!cr) return;
+      const t = new THREE.Box3().setFromObject(cr).getSize(new THREE.Vector3());
+      const esc = (lado * 1.08) / Math.min(t.x, t.z);
+      cr.scale.setScalar(esc);
+      // só a face de dentro: vista de cima, o teto da cripta não tapa a sala
+      cr.traverse((o) => { o.receiveShadow = true; const ms = o as THREE.Mesh; if (ms.isMesh) (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.FrontSide; }); });
+      cena.scene.add(cr);
+      casca.forEach((o) => { o.visible = false; });
+    });
     const nl = Math.max(1, Math.round(lado / 16));
     for (let i = 0; i < nl; i++) for (let k = 0; k < nl; k++) {
       const x = (i - (nl - 1) / 2) * (lado / nl), z = (k - (nl - 1) / 2) * (lado / nl);
@@ -382,7 +447,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
     }
     // plantas nos cantos
     [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b], i) => planta(cena.scene, a * (L - 3), b * (L - 3), 1.2 + (i % 2) * 0.3));
-    const t = placa(materia, { tamanho: 7, largura: 640 }); t.position.set(0, h + 1.5, -lado / 2 + 1); cena.scene.add(t);
+    const t = placa(nomeDoComodo(materia), { tamanho: 7, largura: 760 }); t.position.set(0, h + 1.5, -lado / 2 + 1); cena.scene.add(t);
     // arrumação confortável: os móveis de encostar vão às paredes (com folga entre eles);
     // os de centro formam grupos soltos pelo salão, com corredores livres para circular
     pos.current = [];
@@ -416,15 +481,16 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
     }
     locais.forEach((l, i) => {
       const [x, z, rot] = lugarDe.get(i)!;
-      const g = movel(l.tipo, [0x9b2c2c, 0x2c5f9b, 0x2f7a4f, 0x7a2f7a][i % 4]);
+      // na cripta, cada lugar da rota é uma lanterna pousada na pedra (a própria cripta já tem os seus bancos e arcos)
+      const g = estilo === "cripta" ? lanterna() : movel(l.tipo, [0x9b2c2c, 0x2c5f9b, 0x2f7a4f, 0x7a2f7a][i % 4]);
       // troca o móvel desenhado pelo modelo real equivalente, quando houver
       const real = MODELO_DO_MOVEL[TIPOS_MOVEL[l.tipo]];
-      if (real) modeloReal(caminhoMovel(real), 4.2).then((mr) => { if (mr) { g.clear(); g.add(mr); } });
+      if (real && estilo !== "cripta") modeloReal(caminhoMovel(real), estilo === "nobre" ? 4.6 : 4.2).then((mr) => { if (mr) { g.clear(); g.add(mr); } });
       g.position.set(x, 0, z); g.rotation.y = rot; g.scale.setScalar(1.7);
       g.userData = { clique: "movel", i };
       cena.scene.add(g); cena.clicaveis.push(g);
       pos.current.push(new THREE.Vector3(x, 0, z));
-      const num = placa(`${i + 1} · ${TIPOS_MOVEL[l.tipo]}`, { tamanho: 3.2 }); num.position.set(x, 9, z); cena.scene.add(num);
+      const num = placa(`${i + 1} · ${estilo === "cripta" ? "lanterna" : TIPOS_MOVEL[l.tipo]}`, { tamanho: 3.2 }); num.position.set(x, 9, z); cena.scene.add(num);
       // jurisprudência ligada: orbes com fios até o móvel
       l.juris.forEach((j, q) => {
         const p = new THREE.Vector3(x + (q - 1) * 1.8, 10.5 + q * 0.8, z);
@@ -480,7 +546,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
       <button onClick={onVoltar} className="absolute left-4 top-4 flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><ArrowLeft size={14} /> Mapa dos palácios</button>
       {!fase && (
         <div className="jogo-entra absolute right-4 top-4 w-[min(360px,90%)] rounded-xl bg-black/60 p-4 backdrop-blur">
-          <div className="font-display text-[18px] font-extrabold">{materia}</div>
+          <div className="font-display text-[18px] font-extrabold">{nomeDoComodo(materia)}</div>
           <div className="text-[12.5px] text-white/60">{locais.length} móveis · {locais.reduce((s, l) => s + l.itens.length, 0)} itens das apostilas · {locais.reduce((s, l) => s + l.juris.length, 0)} decisões ligadas</div>
           {salvo.volta && <div className="mt-1 text-[12px] text-[#f5d98f]">{salvo.volta <= dataLocal() ? "Revisão do palácio vence hoje" : `Próxima revisão: ${salvo.volta.split("-").reverse().join("/")}`}</div>}
           <div className="mt-3 flex flex-col gap-2">

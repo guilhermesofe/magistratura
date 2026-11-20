@@ -1,4 +1,6 @@
 Créditos dos modelos 3D
 - Móveis e texturas: Poly Haven (https://polyhaven.com), CC0 1.0.
 - Janela: "Great Hall Window [FREE]", Saandy (https://sketchfab.com/Saandy), CC-BY 4.0 — https://sketchfab.com/3d-models/great-hall-window-free-33d667d21faa4de1b77a9cfacc1233c5
-- Paisagem (árvores, pedras, lanternas, gazebo, ponte, bebedouro, cerca, ovelhas, gatos): "DAE Diorama - Grandma's House", Yarina Usenko (https://sketchfab.com/Crimoonza), CC-BY 4.0 — https://sketchfab.com/3d-models/dae-diorama-grandmas-house-fe347d42b3374511ab169c0c0f9f4ed9 (peças separadas e texturas reduzidas)
+- Paisagem (árvores, pedras, lanternas, gazebo, ponte, bebedouro, cerca, ovelhas, gatos) e telhas (public/texturas/telhado*.png): "DAE Diorama - Grandma's House", Yarina Usenko (https://sketchfab.com/Crimoonza), CC-BY 4.0 — https://sketchfab.com/3d-models/dae-diorama-grandmas-house-fe347d42b3374511ab169c0c0f9f4ed9 (peças separadas e texturas reduzidas)
+- Interior de pedra dos cômodos: "St Olave's Church Crypt", artfletch (https://sketchfab.com/artfletch), CC-BY 4.0 — https://sketchfab.com/3d-models/st-olaves-church-crypt-1588a1bcc1ef4588adbb8698fe40f2fa (malha e texturas reduzidas)
+- Holofote: "Brean Down Searchlight", artfletch, CC-BY 4.0 — https://sketchfab.com/3d-models/brean-down-searchlight-98004b5b4bc442b1b927b45ae7cbbbdb (reduzido)
