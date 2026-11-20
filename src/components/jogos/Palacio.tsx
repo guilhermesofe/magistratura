@@ -535,6 +535,10 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           for (let t = 0; t < nT; t++) if (raiz(t) === maior) { pos2.push(...esc.pos.slice(t * 9, t * 9 + 9)); uv2.push(...esc.uv.slice(t * 6, t * 6 + 6)); }
           esc.pos = pos2; esc.uv = uv2;
         }
+        // a escada que sobrou vai de novo do chão (0) exatamente até a borda de cima (comprimento e altura cheios)
+        let s0 = Infinity, s1 = -Infinity, h0 = Infinity, h1 = -Infinity;
+        for (let q = 0; q < esc.pos.length; q += 3) { s0 = Math.min(s0, esc.pos[q]); s1 = Math.max(s1, esc.pos[q]); h0 = Math.min(h0, esc.pos[q + 2]); h1 = Math.max(h1, esc.pos[q + 2]); }
+        if (s1 > s0 && h1 > h0) for (let q = 0; q < esc.pos.length; q += 3) { esc.pos[q] = ((esc.pos[q] - s0) / (s1 - s0)) * 6.46; esc.pos[q + 2] = ((esc.pos[q + 2] - h0) / (h1 - h0)) * 5.4; }
       }
       const L_ESC = 6.46, H_ESC = 5.4;
       const g = new THREE.Group(); cena.scene.add(g);
