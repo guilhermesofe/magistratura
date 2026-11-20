@@ -436,11 +436,13 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       const deB = (v: THREE.Vector3) => new THREE.Vector3(BX0 + ((v.x - lb.min.x) / t.x) * BSX, BY0 + ((lb.max.z - v.z) / t.z) * BSY, BZ0 + ((v.y - lb.min.y) / t.y) * BSZ);
       const CHAO = -0.2;
       // ---- vãos: caixas (centro, ângulo, meias-medidas) e cilindros (centro, raio, z) em coordenadas do Blender
-      type Vao = { cx: number; cy: number; cz: number; a: number; hx: number; hy: number; hz: number } | { cil: true; cx: number; cy: number; r: number; z0: number; z1: number };
+      type Vao = { cx: number; cy: number; cz: number; a: number; hx: number; hy: number; hz: number } | { cil: true; cx: number; cy: number; r: number; z0: number; z1: number }
+        | { arco: true; cx: number; cy: number; a: number; hw: number; hd: number; base: number; mola: number }; // porta em arco (a = direção da parede)
       const vaos: Vao[] = [];
       let noAnel = (_b: THREE.Vector3) => false;
       const dentro = (b: THREE.Vector3): boolean => noAnel(b) || vaos.some((v) => {
         if ("cil" in v) return b.z > v.z0 && b.z < v.z1 && Math.hypot(b.x - v.cx, b.y - v.cy) < v.r;
+        if ("arco" in v) { const dx = b.x - v.cx, dy = b.y - v.cy, c = Math.cos(v.a), sn = Math.sin(v.a), uu = c * dx + sn * dy, dd = -sn * dx + c * dy; return Math.abs(uu) < v.hw && Math.abs(dd) < v.hd && b.z > v.base && (b.z < v.mola || (b.z - v.mola) ** 2 + uu * uu < v.hw * v.hw); }
         const dx = b.x - v.cx, dy = b.y - v.cy, c = Math.cos(v.a), sn = Math.sin(v.a);
         return Math.abs(c * dx + sn * dy) < v.hx && Math.abs(-sn * dx + c * dy) < v.hy && Math.abs(b.z - v.cz) < v.hz;
       });
@@ -469,6 +471,26 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           if (!esc.mat) esc.mat = semCorte.get(Array.isArray(ms.material) ? ms.material[0] : ms.material) ?? null;
         }
       });
+      // o arco de pedra do portão, do lado do pátio (91 faces): copiado nas outras portas para o pátio
+      const arco: { pos: number[]; uv: number[]; mat: THREE.Material | null } = { pos: [], uv: [], mat: null };
+      obj.traverse((o) => {
+        const ms = o as THREE.Mesh; if (!ms.isMesh) return;
+        const geo = ms.geometry as THREE.BufferGeometry, pos = geo.attributes.position, uv = geo.attributes.uv; if (!pos) return;
+        const idx = geo.index; const n = idx ? idx.count : pos.count;
+        const v = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()];
+        for (let q = 0; q < n; q += 3) {
+          let ok = true; const ids: number[] = [];
+          for (let r = 0; r < 3; r++) {
+            const id = idx ? idx.getX(q + r) : q + r; ids.push(id);
+            const b = deB(v[r].fromBufferAttribute(pos, id).applyMatrix4(ms.matrixWorld));
+            if (!(b.x > -12.32 && b.x < -11.9 && b.y > 14.0 && b.y < 17.92 && b.z > -0.25 && b.z < 3.95)) { ok = false; break; }
+            v[r].copy(b);
+          }
+          if (!ok) continue;
+          for (let r = 0; r < 3; r++) { arco.pos.push(-(v[r].x + 12.0), v[r].y - 15.965, v[r].z); arco.uv.push(uv ? uv.getX(ids[r]) : 0, uv ? uv.getY(ids[r]) : 0); }
+          if (!arco.mat) arco.mat = semCorte.get(Array.isArray(ms.material) ? ms.material[0] : ms.material) ?? null;
+        }
+      });
       const L_ESC = 6.46, H_ESC = 5.4;
       const g = new THREE.Group(); cena.scene.add(g);
       // uma cópia da escada: f = escala; ponto(s, w, h) -> posição no Blender
@@ -478,6 +500,16 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         for (let q = 0; q < esc.pos.length; q += 3) { const p = B(...(ponto(esc.pos[q] * f, esc.pos[q + 1] * f, esc.pos[q + 2] * f).toArray() as [number, number, number])); arr[q] = p.x; arr[q + 1] = p.y; arr[q + 2] = p.z; }
         const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.BufferAttribute(arr, 3)); geo.setAttribute("uv", new THREE.BufferAttribute(new Float32Array(esc.uv), 2)); geo.computeVertexNormals();
         const m = new THREE.Mesh(geo, esc.mat ?? new THREE.MeshStandardMaterial({ color: 0x9a9a9a })); m.userData.piso = true; g.add(m);
+      };
+      // porta em arco na fachada do pátio, igual à do portão: F = ponto na fachada, (nx, ny) = para o pátio
+      const portaEmArco = (fx: number, fy: number, nx: number, ny: number) => {
+        const tx = ny, ty = -nx;
+        vaos.push({ arco: true, cx: fx, cy: fy, a: Math.atan2(ty, tx), hw: 1.4, hd: 0.4, base: CHAO - 0.1, mola: 2.17 });
+        if (!arco.pos.length) return;
+        const arr = new Float32Array(arco.pos.length);
+        for (let q = 0; q < arco.pos.length; q += 3) { const d = arco.pos[q], u0 = arco.pos[q + 1], z = arco.pos[q + 2]; const p = B(fx + nx * d + tx * u0, fy + ny * d + ty * u0, z); arr[q] = p.x; arr[q + 1] = p.y; arr[q + 2] = p.z; }
+        const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.BufferAttribute(arr, 3)); geo.setAttribute("uv", new THREE.BufferAttribute(new Float32Array(arco.uv), 2)); geo.computeVertexNormals();
+        g.add(new THREE.Mesh(geo, arco.mat ?? new THREE.MeshStandardMaterial({ color: 0x9a9a9a })));
       };
       // pisos de madeira dos andares de cima
       const madeira = materialTextura("tabuas", 2, 2);
@@ -510,8 +542,19 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         return pts;
       };
       noAnel = (b: THREE.Vector3) => { if (noPortao(b.x, b.y)) return false; if (b.z < CHAO + 0.05 || b.z > ZTETO - 0.05) return false; const d = distAnel(b.x, b.y); return d > 0.03 && d < LARG - 0.03; };
-      const PORTAO = { x0: -12.45, x1: -8.6, y0: 14.35, y1: 17.65, alt: 3.5 }; // o túnel do portão fica como no original
-      for (const yy of [14.5, 17.5]) vaos.push({ cx: -10.1, cy: yy, cz: CHAO + PORTA.alt / 2, a: 0, hx: 0.3, hy: 0.3, hz: PORTA.alt / 2 }); // portas do túnel para o corredor (entre as folhas abertas do portão e o arco de fora)
+      // casa do portão (como nos castelos de verdade): o túnel fica como no original, com alvenaria grossa dos dois lados;
+      // uma porta pequena de cada lado do túnel (entre as folhas abertas do portão e o arco de fora) leva ao corredor
+      const PORTAO = { x0: -12.45, x1: -9.6, y0: 13.55, y1: 18.35, alt: 3.5 };
+      for (const [yy, yp, yt] of [[14.08, 13.55, 14.62], [17.89, 18.35, 17.37]] as [number, number, number][]) {
+        vaos.push({ cx: -10.15, cy: yy, cz: CHAO + PORTA.alt / 2, a: 0, hx: 0.29, hy: 0.62, hz: PORTA.alt / 2 });
+        // parede de pedra que fecha o corredor junto à casa do portão, com o vão da porta
+        bloco((-12.0 + -10.45) / 2, yp, (CHAO + 4.8) / 2, 0, 1.55, 0.12, 4.8 - CHAO);
+        bloco((-10.45 + -9.84) / 2, yp, (CHAO + PORTA.alt + 4.8) / 2, 0, 0.61, 0.12, 4.8 - CHAO - PORTA.alt);
+        // forro da passagem pela alvenaria
+        const y0p = Math.min(yp, yt), y1p = Math.max(yp, yt);
+        bloco(-10.48, (y0p + y1p) / 2, CHAO + PORTA.alt / 2, Math.PI / 2, y1p - y0p, 0.06, PORTA.alt);
+        bloco(-10.15, (y0p + y1p) / 2, CHAO + PORTA.alt + 0.03, Math.PI / 2, y1p - y0p, 0.62, 0.06);
+      }
       // teto do corredor
       {
         const fora = contorno(LARG), dentroC = contorno(0);
@@ -529,6 +572,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const pts = contorno(LARG + 0.06, 10);
         for (let q = 0; q < pts.length; q++) {
           const [ax, ay] = pts[q], [bx, by] = pts[(q + 1) % pts.length], L = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.ceil(L / 0.35));
+          if (L > 1.5) continue; // retas: a parede do modelo já está lá
           for (let m = 0; m < n; m++) {
             const x0 = ax + ((bx - ax) * m) / n, y0 = ay + ((by - ay) * m) / n, x1 = ax + ((bx - ax) * (m + 1)) / n, y1 = ay + ((by - ay) * (m + 1)) / n, mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
             const a = Math.atan2(y1 - y0, x1 - x0), comp = Math.hypot(x1 - x0, y1 - y0) + 0.02;
@@ -588,19 +632,19 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           }
         }
       }
-      void forrarFora; // não precisa: a parede de fora do corredor é a própria parede do castelo
+      forrarFora(); // só nos cantos: nas retas, a parede de fora do corredor é a própria parede do castelo
       // ---- alas: oeste (Portaria) e sul (Muralha Sul); porta no pátio, 2 andares com a escada do modelo, reta, junto à parede
       const ALAS = [
-        { nome: "Portaria", x0: -28.2, x1: -26.05, y0: 12.91, y1: 19.03, porta: { x: -26.05, y: 15.0, a: 0 }, escada: { sx: -26.45, sy: 15.9, a: Math.PI / 2 }, abre: [-26.85, -26.05, 17.1, 19.03] },
-        { nome: "Muralha Sul", x0: -22.09, x1: -15.97, y0: 6.78, y1: 8.92, porta: { x: -17.0, y: 8.92, a: Math.PI / 2 }, escada: { sx: -21.9, sy: 7.18, a: 0 }, abre: [-20.7, -18.9, 6.78, 7.58] },
+        { nome: "Portaria", x0: -28.2, x1: -26.05, y0: 12.91, y1: 19.03, porta: { x: -26.05, y: 14.2, nx: 1, ny: 0 }, escada: { sx: -26.45, sy: 19.0, a: -Math.PI / 2 }, abre: [-26.85, -26.05, 15.9, 17.8] },
+        { nome: "Muralha Sul", x0: -22.09, x1: -15.97, y0: 6.78, y1: 8.92, porta: { x: -17.0, y: 8.92, nx: 0, ny: 1 }, escada: { sx: -21.9, sy: 7.18, a: 0 }, abre: [-20.7, -18.9, 6.78, 7.58] },
       ];
       const H_ALA = 2.5, fA = H_ALA / H_ESC;
       for (const al of ALAS) {
         vaos.push({ cx: (al.x0 + al.x1) / 2, cy: (al.y0 + al.y1) / 2, cz: (CHAO + 4.87) / 2, a: 0, hx: (al.x1 - al.x0) / 2 - 0.05, hy: (al.y1 - al.y0) / 2 - 0.05, hz: (4.87 - CHAO) / 2 - 0.05 });
-        vaos.push({ cx: al.porta.x, cy: al.porta.y, cz: CHAO + PORTA.alt / 2, a: al.porta.a, hx: 0.6, hy: PORTA.larg / 2, hz: PORTA.alt / 2 });
-        const fora = al.porta.a === 0 ? [al.porta.x + 0.7, al.porta.y] : [al.porta.x, al.porta.y + 0.7];
+        portaEmArco(al.porta.x, al.porta.y, al.porta.nx, al.porta.ny);
+        const fora = [al.porta.x + al.porta.nx * 0.7, al.porta.y + al.porta.ny * 0.7];
         const t1 = nomeSala(al.nome, 1), t2 = nomeSala(al.nome, 2);
-        pl(`${t1.texto} · 1º andar`, fora[0], fora[1], CHAO + PORTA.alt + 0.45, t1.aceso, 0.32);
+        pl(`${t1.texto} · 1º andar`, fora[0], fora[1], CHAO + 4.0, t1.aceso, 0.32);
         const cx = (al.x0 + al.x1) / 2, cy = (al.y0 + al.y1) / 2;
         pl(`${t1.texto} · 1º andar`, cx, cy, CHAO + 1.5, t1.aceso);
         pl(`${t2.texto} · 2º andar`, cx, cy, CHAO + H_ALA + 1.5, t2.aceso);
@@ -608,12 +652,11 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         copiaEscada(fA, (s0, w, h) => new THREE.Vector3(e.sx + ca * s0 - sa * w, e.sy + sa * s0 + ca * w, CHAO + h));
         // piso do 2º andar com a abertura sobre a parte alta da escada
         const z = CHAO + H_ALA, [ax0, ax1, ay0, ay1] = al.abre;
-        if (al.nome === "Portaria") { retangulo(al.x0, ax0, al.y0, al.y1, z); retangulo(ax0, ax1, al.y0, ay0, z); }
-        else { retangulo(al.x0, al.x1, ay1, al.y1, z); retangulo(al.x0, ax0, al.y0, ay1, z); retangulo(ax1, al.x1, al.y0, ay1, z); }
+        for (const [a0, a1, b0, b1] of [[al.x0, ax0, al.y0, al.y1], [ax1, al.x1, al.y0, al.y1], [ax0, ax1, al.y0, ay0], [ax0, ax1, ay1, al.y1]]) if (a1 - a0 > 0.01 && b1 - b0 > 0.01) retangulo(a0, a1, b0, b1, z);
       }
       // ---- o recorte na GPU: o fragmento do castelo que cai dentro de um vão não é desenhado
       const N = 24, uA = Array.from({ length: N }, () => new THREE.Vector4()), uB = Array.from({ length: N }, () => new THREE.Vector4());
-      vaos.slice(0, N).forEach((v, q) => { if ("cil" in v) { uA[q].set(v.cx, v.cy, v.z0, v.z1); uB[q].set(v.r, 0, 0, 1); } else { uA[q].set(v.cx, v.cy, v.cz, v.a); uB[q].set(v.hx, v.hy, v.hz, 0); } });
+      vaos.slice(0, N).forEach((v, q) => { if ("cil" in v) { uA[q].set(v.cx, v.cy, v.z0, v.z1); uB[q].set(v.r, 0, 0, 1); } else if ("arco" in v) { uA[q].set(v.cx, v.cy, v.mola, v.a); uB[q].set(v.hw, v.hd, v.base, 2); } else { uA[q].set(v.cx, v.cy, v.cz, v.a); uB[q].set(v.hx, v.hy, v.hz, 0); } });
       const uS = new THREE.Vector3(BSX / t.x, BSY / t.z, BSZ / t.y), uOff = new THREE.Vector3(BX0 - lb.min.x * uS.x, BY0 + lb.max.z * uS.y, BZ0 - lb.min.y * uS.z);
       const uniforms = { uVaoA: { value: uA }, uVaoB: { value: uB }, uNVao: { value: Math.min(N, vaos.length) }, uS: { value: uS }, uOff: { value: uOff },
         uAnel: { value: new THREE.Vector4(anel.cx, anel.cy, anel.hx, anel.hy) }, uAnel2: { value: new THREE.Vector4(anel.r, LARG, CHAO + 0.05, ZTETO - 0.05) }, uPortao: { value: new THREE.Vector4(PORTAO.x0, PORTAO.x1, PORTAO.y0, PORTAO.y1) } };
@@ -627,7 +670,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
               bool portao = bq.x > uPortao.x && bq.x < uPortao.y && bq.y > uPortao.z && bq.y < uPortao.w;
               if (!portao && bq.z > uAnel2.z && bq.z < uAnel2.w) { vec2 qa = abs(bq.xy - uAnel.xy) - (uAnel.zw - vec2(uAnel2.x)); float da = length(max(qa, 0.0)) + min(max(qa.x, qa.y), 0.0) - uAnel2.x; if (da > 0.03 && da < uAnel2.y - 0.03) discard; }
               for (int i = 0; i < ${N}; i++) { if (i >= uNVao) break; vec4 A = uVaoA[i]; vec4 Bq = uVaoB[i];
-                if (Bq.w > 0.5) { if (bq.z > A.z && bq.z < A.w && length(bq.xy - A.xy) < Bq.x) discard; }
+                if (Bq.w > 1.5) { vec2 d = bq.xy - A.xy; float c = cos(A.w), sn = sin(A.w); float uu = c * d.x + sn * d.y, dd = -sn * d.x + c * d.y;
+                  if (abs(uu) < Bq.x && abs(dd) < Bq.y && bq.z > Bq.z && (bq.z < A.z || (bq.z - A.z) * (bq.z - A.z) + uu * uu < Bq.x * Bq.x)) discard; }
+                else if (Bq.w > 0.5) { if (bq.z > A.z && bq.z < A.w && length(bq.xy - A.xy) < Bq.x) discard; }
                 else { vec2 d = bq.xy - A.xy; float c = cos(A.w), sn = sin(A.w); if (abs(c * d.x + sn * d.y) < Bq.x && abs(-sn * d.x + c * d.y) < Bq.y && abs(bq.z - A.z) < Bq.z) discard; } } }`);
         };
         m.customProgramCacheKey = () => "vaos-castelo";
