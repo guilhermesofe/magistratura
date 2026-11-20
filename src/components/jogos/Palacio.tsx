@@ -996,13 +996,15 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const ADARVE_N_X = -21.8, ADARVE_L_Y = 13.3; // na frente, o telhado vinha até junto do portão (onde ficou o resquício)
         const noAdarve = (x: number, y: number) => (x > P.x1 && y > ADARVE_L_Y) || (y > P.y1 && x > ADARVE_N_X);
         const W_ANEL = 0.75; // faixa de adarve em volta de todo o pátio (o telhado começa atrás dela)
+        const Z_DEGRAU = 5.51; // o nível de baixo do adarve (no original, 29 cm abaixo do de cima): o "degrauzinho" que divide
+        const alturaAdarve = new Map<string, number>();
         const noPatioR = (x: number, y: number) => x > P.x0 && x < P.x1 && y > P.y0 && y < P.y1;
         const distRet = (x: number, y: number, x0: number, x1: number, y0: number, y1: number) => Math.hypot(Math.max(x0 - x, 0, x - x1), Math.max(y0 - y, 0, y - y1));
         const altura = (x: number, y: number) => {
           const dFora = Math.min(x - MIOLO.x0, MIOLO.x1 - x, y - MIOLO.y0, MIOLO.y1 - y);
           const dPatio = distRet(x, y, P.x0, P.x1, P.y0, P.y1);
           const dAdarve = Math.min(distRet(x, y, P.x1, MIOLO.x1, ADARVE_L_Y, MIOLO.y1), distRet(x, y, ADARVE_N_X, MIOLO.x1, P.y1, MIOLO.y1));
-          return Math.min(Z_FORA + INC * dFora, Z_ADARVE + INC * Math.max(0, dPatio - W_ANEL), Z_ADARVE + INC * dAdarve); void Z_DENTRO;
+          return Math.min(Z_FORA + INC * dFora, Z_DEGRAU + INC * Math.max(0, dPatio - W_ANEL), Z_DEGRAU + INC * dAdarve); void Z_DENTRO; // o beiral encosta no nível de baixo do adarve
         };
         const naTorre = (x: number, y: number) => TORRES.some((tw) => Math.hypot(x - tw.x, y - tw.y) < tw.casca - 0.15);
         const tPos: number[] = [], tUv: number[] = [], aPos: number[] = [], aZ: number[] = [];
@@ -1014,7 +1016,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           if (noAdarve(xm, ym)) { // adarve: chão de pedra plano, até encostar na muralha de fora e nas torres
             if (TORRES.some((tw) => Math.hypot(xm - tw.x, ym - tw.y) < tw.casca - 0.3)) continue;
             const ex0 = i === 0 ? xa - 0.16 : xa, ex1 = i === nx - 1 ? xb + 0.16 : xb, ey0 = j === 0 ? ya - 0.16 : ya, ey1 = j === ny - 1 ? yb + 0.16 : yb;
-            for (const [x, y] of [[ex0, ey0], [ex1, ey0], [ex1, ey1], [ex0, ey0], [ex1, ey1], [ex0, ey1]]) { const v = B(x, y, Z_ADARVE); aPos.push(v.x, v.y, v.z); aZ.push(Z_ADARVE); }
+            const dFora = Math.min(xm - MIOLO.x0, MIOLO.x1 - xm, ym - MIOLO.y0, MIOLO.y1 - ym), zc = dFora < 1.0 ? Z_ADARVE : Z_DEGRAU;
+            alturaAdarve.set(i + "," + j, zc);
+            for (const [x, y] of [[ex0, ey0], [ex1, ey0], [ex1, ey1], [ex0, ey0], [ex1, ey1], [ex0, ey1]]) { const v = B(x, y, zc); aPos.push(v.x, v.y, v.z); aZ.push(zc); }
             continue;
           }
           // telhado: cada quadrado com uma "placa" da telha vermelha (a mesma do castelo)
@@ -1050,11 +1054,34 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           for (let y = P.y0 + 0.3; y < P.y1 - 0.2; y += PASSO_A) { bloco(P.x0, y, ZT + ALT / 2, Math.PI / 2, COMP, ESPP + 0.06, ALT); if (!(y > 14.5 && y < 17.5)) bloco(P.x1, y, ZT + ALT / 2, Math.PI / 2, COMP, ESPP + 0.06, ALT); } // (sobre o arco do portão, sem ameias)
         }
         {
-          const V = (x: number, y: number) => { const v = B(x, y, Z_ADARVE + 0.02); return new THREE.Vector2(v.x, -v.z); };
+          // espelhos (a face de pé) do degrau: entre o nível alto e o baixo do adarve
+          const esp = (x: number, y: number, a: number, comp: number) => bloco(x, y, (Z_DEGRAU + Z_ADARVE) / 2, a, comp, 0.06, Z_ADARVE - Z_DEGRAU);
+          for (const [kk, zc] of alturaAdarve) {
+            if (zc !== Z_ADARVE) continue;
+            const [ii, jj] = kk.split(",").map(Number), xa = MIOLO.x0 + ii * PASSO, ya = MIOLO.y0 + jj * PASSO;
+            for (const [di, dj] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+              const viz = alturaAdarve.get((ii + di) + "," + (jj + dj)), xv = xa + PASSO / 2 + di * PASSO, yv = ya + PASSO / 2 + dj * PASSO;
+              const foraDoMiolo = xv < MIOLO.x0 || xv > MIOLO.x1 || yv < MIOLO.y0 || yv > MIOLO.y1;
+              if (viz === Z_ADARVE || foraDoMiolo || (viz === undefined && naTorre(xv, yv))) continue; // degrau só onde o nível de cima acaba
+              if (di) esp(di > 0 ? xa + PASSO : xa, ya + PASSO / 2, Math.PI / 2, PASSO); else esp(xa + PASSO / 2, dj > 0 ? ya + PASSO : ya, 0, PASSO);
+            }
+          }
+          // entre a faixa do pátio (nível baixo) e o beiral do telhado: o mesmo degrau, em pedra
+          const passoE = 0.3;
+          for (const [x0, y0, x1, y1] of [[P.x0 - W_ANEL, P.y0 - W_ANEL, P.x1 + W_ANEL, P.y0 - W_ANEL], [P.x0 - W_ANEL, P.y1 + W_ANEL, P.x1 + W_ANEL, P.y1 + W_ANEL], [P.x0 - W_ANEL, P.y0 - W_ANEL, P.x0 - W_ANEL, P.y1 + W_ANEL], [P.x1 + W_ANEL, P.y0 - W_ANEL, P.x1 + W_ANEL, P.y1 + W_ANEL]] as [number, number, number, number][]) {
+            const L = Math.hypot(x1 - x0, y1 - y0), n = Math.ceil(L / passoE), hor = y0 === y1;
+            for (let q = 0; q < n; q++) {
+              const xm = x0 + ((x1 - x0) * (q + 0.5)) / n, ym = y0 + ((y1 - y0) * (q + 0.5)) / n;
+              const fx = xm + (hor ? 0 : (x0 < P.x0 ? -0.05 : 0.05)), fy = ym + (hor ? (y0 < P.y0 ? -0.05 : 0.05) : 0);
+              if (noAdarve(fx, fy) || naTorre(fx, fy) || true) continue; // o telhado já encosta no nível baixo: aqui não há degrau
+              esp(xm, ym, hor ? 0 : Math.PI / 2, L / n + 0.01);
+            }
+          }
+          const V = (x: number, y: number) => { const v = B(x, y, Z_DEGRAU + 0.02); return new THREE.Vector2(v.x, -v.z); };
           const sh = new THREE.Shape([V(P.x0 - W_ANEL, P.y0 - W_ANEL), V(P.x1 + W_ANEL, P.y0 - W_ANEL), V(P.x1 + W_ANEL, P.y1 + W_ANEL), V(P.x0 - W_ANEL, P.y1 + W_ANEL)]);
           sh.holes.push(new THREE.Path([V(P.x0, P.y0), V(P.x0, P.y1), V(P.x1, P.y1), V(P.x1, P.y0)]));
-          const ga = new THREE.ShapeGeometry(sh); pedraPelaAltura(ga, () => Z_ADARVE);
-          const anel = new THREE.Mesh(ga, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); anel.rotation.x = -Math.PI / 2; anel.position.y = B(0, 0, Z_ADARVE + 0.02).y; g.add(anel);
+          const ga = new THREE.ShapeGeometry(sh); pedraPelaAltura(ga, () => Z_DEGRAU);
+          const anel = new THREE.Mesh(ga, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); anel.rotation.x = -Math.PI / 2; anel.position.y = B(0, 0, Z_DEGRAU + 0.02).y; g.add(anel);
         }
         if (aPos.length) {
           const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(aPos, 3)); pedraPelaAltura(geo, (q) => aZ[q]); geo.computeVertexNormals();
