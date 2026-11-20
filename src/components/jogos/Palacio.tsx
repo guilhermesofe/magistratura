@@ -206,14 +206,19 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
   const subsoloRef = useRef<{ girar: () => void; tamanho: (k: number) => void } | null>(null);
   useEffect(() => {
     const el = ref.current!;
-    const cena = criarCena(el, (o) => {
+    let cena: Cena;
+    try { cena = criarCena(el, (o) => {
       // clicar numa torre: a câmera voa até ela e, ao chegar perto, entra no cômodo
       if (o?.userData.clique === "subsolo") { tocar("virar"); onSala(SUBSOLO); return; }
       if (o?.userData.clique === "ala") { const p = topo.get(o.userData.materia); if (p) cena.voar(p.clone().setY(p.y - 8), 6); }
-    }, 0x1b2b3a);
+    }, 0x1b2b3a); } catch { return; } // sem 3D: criarCena já deixou o aviso na tela
     cenaRef.current = cena;
     cena.scene.fog = new THREE.Fog(0x1b2b3a, 300, 700);
     cena.camera.position.set(150, 120, 170);
+    // textura em 8K: a de 16K original ocupa ~1 GB de vídeo e derruba o WebGL
+    const arquivoCastelo = modelo;
+    // o escaneamento aéreo é bonito de longe e derrete de perto: a câmera não chega perto demais da montanha
+    cena.controls.minDistance = 70;
     cena.controls.target.set(0, 20, -40);
     // terreno, morro de pedra e lago
     const chao = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: 0x3a6a46, roughness: 1 }));
@@ -256,7 +261,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
 
     if (modelo) {
       // castelo próprio (arquivo .glb): cada cômodo é uma das torres e construções do próprio modelo
-      (modelo.startsWith("/") ? fetch(modelo).then((r) => r.arrayBuffer()) : lerArquivo({ arquivo: modelo })).then((buf) => new GLTFLoader().parse(buf, "", (gltf) => {
+      (arquivoCastelo.startsWith("/") ? fetch(arquivoCastelo).then((r) => r.arrayBuffer()) : lerArquivo({ arquivo: modelo })).then((buf) => new GLTFLoader().parse(buf, "", (gltf) => {
         const obj = gltf.scene;
         const caixaM = new THREE.Box3().setFromObject(obj), tam = caixaM.getSize(new THREE.Vector3());
         const esc = 150 / Math.max(tam.x, tam.z, 1); obj.scale.setScalar(esc);
@@ -419,12 +424,13 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
   useEffect(() => {
     if (!posProntas) return;
     const el = ref.current!;
-    const cena = criarCena(el, (o) => {
+    let cena: Cena;
+    try { cena = criarCena(el, (o) => {
       if (!o) return;
       if (o.userData.clique === "juris") { tocar("virar"); onJuris(o.userData.j); }
       if (o.userData.clique === "conceito") { tocar("virar"); onConceito({ t: o.userData.t, d: o.userData.d }); }
       if (o.userData.clique === "movel") cena.voar(o.position.clone().setY(2), 12);
-    }, 0x1a120c);
+    }, 0x1a120c); } catch { return; }
     cenaRef.current = cena;
     const n = locais.length;
     const lado = Math.max(28, Math.ceil(n / 4) * 10 + 12);

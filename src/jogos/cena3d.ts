@@ -16,7 +16,13 @@ export interface Cena {
 }
 
 export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | null, instancia?: number) => void, ceu = 0x0f1f1a): Cena {
-  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  let renderer: THREE.WebGLRenderer;
+  try { renderer = new THREE.WebGLRenderer({ antialias: true }); }
+  catch {
+    // o navegador recusou o 3D (placa de vídeo sobrecarregada ou WebGL bloqueado): aviso em vez de tela branca
+    el.innerHTML = '<div style="display:grid;place-items:center;height:100%;padding:24px;text-align:center;color:#eef3ee;font:14px system-ui">O navegador desligou o 3D desta página (a placa de vídeo ficou sobrecarregada).<br>Feche e abra o navegador (ou o VerLex) de novo para voltar.</div>';
+    throw new Error("WebGL indisponível");
+  }
   renderer.setPixelRatio(Math.min(2.5, window.devicePixelRatio));
   // saída em sRGB (cores fiéis às fotos dos escaneamentos)
   renderer.outputColorSpace = THREE.SRGBColorSpace;
