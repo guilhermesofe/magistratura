@@ -129,7 +129,8 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
   useEffect(() => {
     const el = ref.current!;
     const cena = criarCena(el, (o) => {
-      if (o?.userData.clique === "ala") { tocar("virar"); onSala(o.userData.materia); }
+      // clicar numa torre: a câmera voa até ela e, ao chegar perto, entra no cômodo
+      if (o?.userData.clique === "ala") { const p = topo.get(o.userData.materia); if (p) cena.voar(p.clone().setY(p.y - 8), 6); }
     }, 0x1b2b3a);
     cenaRef.current = cena;
     cena.scene.fog = new THREE.Fog(0x1b2b3a, 300, 700);
@@ -202,6 +203,16 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         p.position.set(tx, CENTRO.y + h + 11, tz); cena.scene.add(p);
       });
     });
+    // chegar perto de uma torre acesa leva para dentro do cômodo (como atravessar a porta)
+    let entrou = false;
+    const centros = [...topo.entries()].filter(([mt]) => porMateria.has(mt));
+    cena.animar.push(() => {
+      if (entrou) return;
+      for (const [mt, p] of centros) {
+        const c = cena.camera.position;
+        if (Math.hypot(c.x - p.x, c.z - p.z) < 9 && c.y < p.y + 6) { entrou = true; tocar("virar"); onSala(mt); return; }
+      }
+    });
     // fios entre os cômodos (torres): decisões vigentes que ligam uma matéria a outra
     const lig = ligacoesEntreMaterias(porMateria, m.juris);
     setLigacoes(lig);
@@ -239,7 +250,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       <div ref={ref} className="h-[680px] w-full" />
       <div className="pointer-events-none absolute left-4 top-4 max-w-sm rounded-xl bg-black/50 p-3 text-[13px] backdrop-blur">
         <div className="flex items-center gap-2 font-display text-[17px] font-extrabold"><Castle size={18} className="text-[#e2b553]" /> Castelo da Magistratura</div>
-        <p className="mt-1 text-white/70">Uma ala por área do direito; cada torre acesa é um cômodo, a matéria que você já estudou. Clique numa torre para entrar. Os fios ligam cômodos que a jurisprudência vigente conecta; dentro de cada cômodo, as decisões ficam presas por fios aos móveis.</p>
+        <p className="mt-1 text-white/70">Uma ala por área do direito; cada torre acesa é um cômodo, a matéria que você já estudou. Clique numa torre ou aproxime-se dela para entrar. Os fios ligam cômodos que a jurisprudência vigente conecta; dentro de cada cômodo, as decisões ficam presas por fios aos móveis.</p>
         <p className="mt-1 text-white/45">Arraste para girar · role para aproximar</p>
       </div>
       <div className="absolute right-4 top-4 flex flex-col items-end gap-2">
