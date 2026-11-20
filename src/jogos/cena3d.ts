@@ -17,7 +17,10 @@ export interface Cena {
 
 export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | null, instancia?: number) => void, ceu = 0x0f1f1a): Cena {
   const renderer = new THREE.WebGLRenderer({ antialias: true });
-  renderer.setPixelRatio(Math.min(2, window.devicePixelRatio));
+  renderer.setPixelRatio(Math.min(2.5, window.devicePixelRatio));
+  // saída em sRGB (cores fiéis às fotos dos escaneamentos)
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  ANISO = renderer.capabilities.getMaxAnisotropy();
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   el.appendChild(renderer.domElement);
@@ -355,6 +358,20 @@ export const MODELO_DO_MOVEL: Record<string, string> = {
 };
 const cacheModelos = new Map<string, Promise<THREE.Group | null>>();
 /** Carrega um .gltf/.glb de public/ (uma vez só) e devolve uma cópia já com a altura pedida e apoiada no chão. */
+/** Filtragem anisotrópica máxima do vídeo: pedra e tijolo nítidos mesmo vistos de lado ou de longe. */
+let ANISO = 8;
+export function afinarTexturas(obj: THREE.Object3D) {
+  obj.traverse((o) => {
+    const ms = o as THREE.Mesh;
+    if (!ms.isMesh) return;
+    (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((m) => {
+      const mm = m as THREE.MeshStandardMaterial;
+      for (const t of [mm.map, mm.normalMap, mm.roughnessMap, mm.aoMap, mm.emissiveMap]) if (t) { t.anisotropy = ANISO; t.needsUpdate = true; }
+      if (mm.map) mm.map.colorSpace = THREE.SRGBColorSpace;
+    });
+  });
+}
+
 export async function modeloReal(caminho: string, altura: number): Promise<THREE.Group | null> {
   if (!cacheModelos.has(caminho)) cacheModelos.set(caminho, new Promise((ok) => new Carregador().load(caminho, (g) => ok(g.scene), undefined, () => ok(null))));
   const base = await cacheModelos.get(caminho)!;
@@ -365,6 +382,7 @@ export async function modeloReal(caminho: string, altura: number): Promise<THREE
   const c2 = new THREE.Box3().setFromObject(c), m = c2.getCenter(new THREE.Vector3());
   c.position.set(-m.x, -c2.min.y, -m.z);
   c.traverse((o) => { o.castShadow = true; o.receiveShadow = true; });
+  afinarTexturas(c);
   const g = new THREE.Group(); g.add(c); return g;
 }
 export const caminhoMovel = (id: string) => `/modelos/${id}/${id}_1k.gltf`;
@@ -378,5 +396,7 @@ export function materialTextura(nome: "parede" | "pedra" | "madeira" | "piso" | 
     if (!cacheTex.has(k)) { const x = ld.load(`/texturas/${k}.jpg`); x.wrapS = x.wrapT = THREE.RepeatWrapping; if (cor) x.colorSpace = THREE.SRGBColorSpace; cacheTex.set(k, x); }
     const x = cacheTex.get(k)!.clone(); x.repeat.set(rx, ry); x.needsUpdate = true; return x;
   };
-  return new THREE.MeshStandardMaterial({ map: t("cor", true), normalMap: t("normal"), roughnessMap: t("rugosidade"), roughness: 1 });
+  const mat = new THREE.MeshStandardMaterial({ map: t("cor", true), normalMap: t("normal"), roughnessMap: t("rugosidade"), roughness: 1 });
+  for (const x of [mat.map, mat.normalMap, mat.roughnessMap]) if (x) x.anisotropy = ANISO;
+  return mat;
 }

@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { ArrowLeft, Building2, Castle, Eye, Footprints, Map as MapaIcone, RotateCcw } from "lucide-react";
 import { confere, type JurisJogo } from "../../conteudo";
 import { RITMO_INICIAL, responder, tocar, type Ritmo } from "../../jogos/motor";
-import { pontosDoFio, MODELO_DO_MOVEL, TIPOS_MOVEL, arvore, caminhoMovel, materialTextura, modeloReal, caixa, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, quadro, type Cena } from "../../jogos/cena3d";
+import { afinarTexturas, pontosDoFio, MODELO_DO_MOVEL, TIPOS_MOVEL, arvore, caminhoMovel, materialTextura, modeloReal, caixa, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, quadro, type Cena } from "../../jogos/cena3d";
 import { lerArquivo, lerPreferencia, salvarPreferencia } from "../../db";
 import { invoke } from "@tauri-apps/api/core";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
@@ -264,6 +264,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         obj.position.sub(new THREE.Vector3(centro.x - CENTRO.x, c2.min.y - CENTRO.y, centro.z - CENTRO.z));
         obj.traverse((o) => { o.castShadow = true; o.receiveShadow = true; });
         telhas(obj);
+        afinarTexturas(obj);
         obj.updateMatrixWorld(true);
         subsolo(obj);
         obj.updateMatrixWorld(true);
@@ -509,11 +510,29 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
         return alts.length ? alts[Math.floor(alts.length / 2)] : bx.min.y;
       })();
       const fundo = Math.max(tm.x, tm.z), olhos = chao + Math.min(tm.y * 0.16, fundo * 0.06);
-      cena.camera.position.set(ct.x, olhos, ct.z + fundo * 0.28);
-      cena.controls.target.set(ct.x, olhos, ct.z - fundo * 0.05);
+      // ponto de partida: o lugar do chão mais livre (longe de paredes, bancos e cadeiras), olhando para o lado mais aberto
+      {
+        const r = new THREE.Raycaster(); let melhor = { folga: -1, x: ct.x, z: ct.z, dir: new THREE.Vector3(0, 0, -1) };
+        const dirs = Array.from({ length: 6 }, (_, k) => new THREE.Vector3(Math.cos((k / 6) * Math.PI * 2), 0, Math.sin((k / 6) * Math.PI * 2)));
+        for (let a = 1; a < 5; a++) for (let b = 1; b < 5; b++) { // 16 pontos (o escaneamento é pesado para muitos raios)
+          const x = bx.min.x + (tm.x * a) / 5, z = bx.min.z + (tm.z * b) / 5;
+          r.set(new THREE.Vector3(x, olhos, z), new THREE.Vector3(0, -1, 0));
+          const pe = r.intersectObject(cr, true)[0];
+          if (!pe || Math.abs(pe.point.y - chao) > tm.y * 0.06) continue; // tem de haver chão livre embaixo (não banco nem altar)
+          let folga = Infinity, maisAberta = dirs[0], maior = 0;
+          for (const d of dirs) {
+            r.set(new THREE.Vector3(x, olhos, z), d);
+            const h = r.intersectObject(cr, true)[0], dist = h ? h.distance : fundo;
+            folga = Math.min(folga, dist);
+            if (dist > maior) { maior = dist; maisAberta = d; }
+          }
+          if (folga > melhor.folga) melhor = { folga, x, z, dir: maisAberta };
+        }
+        cena.camera.position.set(melhor.x, olhos, melhor.z);
+        cena.controls.target.set(melhor.x + melhor.dir.x * fundo * 0.3, olhos, melhor.z + melhor.dir.z * fundo * 0.3);
+      }
       cena.controls.minDistance = 0.5; cena.controls.maxDistance = fundo * 1.6;
       cena.andar.velocidade = fundo * 0.12; // anda pela sala com setas/WASD
-      cena.controls.target.set(ct.x, olhos, ct.z + fundo * 0.28 - 1.2); // o alvo bem à frente dos olhos: arrastar = girar a cabeça
       cena.controls.maxPolarAngle = Math.PI * 0.85; // pode olhar para cima e para baixo
       const ray = new THREE.Raycaster();
       marcadores.forEach((mk) => {
