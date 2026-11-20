@@ -555,6 +555,23 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       // casa do portão (como nos castelos de verdade): o túnel fica como no original, com alvenaria grossa dos dois lados.
       // As salas da guarda NÃO se abrem para o túnel: só se chega a elas depois de passar o portão, por portas no pátio
       const PORTAO = { x0: -12.45, x1: -9.6, y0: 14.1, y1: 17.9, alt: 3.5 };
+      // sem as folhas de madeira do portão (e suas ferragens): tiram-se só os triângulos de madeira/ferro de dentro do túnel
+      // (textura fora da faixa da pedra), sem tocar nas paredes, no chão nem no teto do túnel
+      obj.traverse((o) => {
+        const ms = o as THREE.Mesh; if (!ms.isMesh) return;
+        const geo = ms.geometry as THREE.BufferGeometry, pos = geo.attributes.position, uv = geo.attributes.uv, idx = geo.index; if (!pos || !uv || !idx) return;
+        const v = new THREE.Vector3(), novo: number[] = []; let tirou = 0;
+        for (let q = 0; q < idx.count; q += 3) {
+          const ids = [idx.getX(q), idx.getX(q + 1), idx.getX(q + 2)];
+          const bs = ids.map((id) => deB(v.fromBufferAttribute(pos, id).applyMatrix4(ms.matrixWorld)));
+          const noTunel = bs.every((b) => b.x > -11.95 && b.x < -10.35 && b.y > 14.58 && b.y < 17.42 && b.z > -0.15 && b.z < 3.45);
+          const parede = bs.every((b) => Math.abs(b.y - 14.62) < 0.04) || bs.every((b) => Math.abs(b.y - 17.37) < 0.04) || bs.every((b) => b.z < 0);
+          const madeira = ids.every((id) => uv.getY(id) < 0.93);
+          if (noTunel && !parede && madeira) { tirou++; continue; }
+          novo.push(...ids);
+        }
+        if (tirou) { geo.setIndex(novo); geo.computeBoundingSphere(); }
+      });
       for (const yp of [14.1, 17.9]) bloco((-12.0 + -9.84) / 2, yp, (CHAO + 4.8) / 2, 0, 2.16, 0.12, 4.8 - CHAO);
       // teto do corredor
       {
