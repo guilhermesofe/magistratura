@@ -995,22 +995,26 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         // onde era o adarve no original: a frente (leste) acima do canto SE, e o norte a partir do meio; o resto tinha telhado (fazia a volta)
         const ADARVE_N_X = -21.8, ADARVE_L_Y = 13.3; // na frente, o telhado vinha até junto do portão (onde ficou o resquício)
         const noAdarve = (x: number, y: number) => (x > P.x1 && y > ADARVE_L_Y) || (y > P.y1 && x > ADARVE_N_X);
+        const W_ANEL = 0.75; // faixa de adarve em volta de todo o pátio (o telhado começa atrás dela)
         const noPatioR = (x: number, y: number) => x > P.x0 && x < P.x1 && y > P.y0 && y < P.y1;
         const distRet = (x: number, y: number, x0: number, x1: number, y0: number, y1: number) => Math.hypot(Math.max(x0 - x, 0, x - x1), Math.max(y0 - y, 0, y - y1));
         const altura = (x: number, y: number) => {
           const dFora = Math.min(x - MIOLO.x0, MIOLO.x1 - x, y - MIOLO.y0, MIOLO.y1 - y);
           const dPatio = distRet(x, y, P.x0, P.x1, P.y0, P.y1);
           const dAdarve = Math.min(distRet(x, y, P.x1, MIOLO.x1, ADARVE_L_Y, MIOLO.y1), distRet(x, y, ADARVE_N_X, MIOLO.x1, P.y1, MIOLO.y1));
-          return Math.min(Z_FORA + INC * dFora, Z_DENTRO + INC * dPatio, Z_ADARVE + INC * dAdarve);
+          return Math.min(Z_FORA + INC * dFora, Z_ADARVE + INC * Math.max(0, dPatio - W_ANEL), Z_ADARVE + INC * dAdarve); void Z_DENTRO;
         };
         const naTorre = (x: number, y: number) => TORRES.some((tw) => Math.hypot(x - tw.x, y - tw.y) < tw.casca - 0.15);
         const tPos: number[] = [], tUv: number[] = [], aPos: number[] = [], aZ: number[] = [];
         const nx = Math.ceil((MIOLO.x1 - MIOLO.x0) / PASSO), ny = Math.ceil((MIOLO.y1 - MIOLO.y0) / PASSO);
         for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) {
           const xa = MIOLO.x0 + i * PASSO, xb = Math.min(MIOLO.x1, xa + PASSO), ya = MIOLO.y0 + j * PASSO, yb = Math.min(MIOLO.y1, ya + PASSO), xm = (xa + xb) / 2, ym = (ya + yb) / 2;
-          if (noPatioR(xm, ym) || naTorre(xm, ym)) continue;
-          if (noAdarve(xm, ym)) { // adarve: chão de pedra plano
-            for (const [x, y] of [[xa, ya], [xb, ya], [xb, yb], [xa, ya], [xb, yb], [xa, yb]]) { const v = B(x, y, Z_ADARVE); aPos.push(v.x, v.y, v.z); aZ.push(Z_ADARVE); }
+          if (noPatioR(xm, ym)) continue;
+          if (!noAdarve(xm, ym) && naTorre(xm, ym)) continue;
+          if (noAdarve(xm, ym)) { // adarve: chão de pedra plano, até encostar na muralha de fora e nas torres
+            if (TORRES.some((tw) => Math.hypot(xm - tw.x, ym - tw.y) < tw.casca - 0.3)) continue;
+            const ex0 = i === 0 ? xa - 0.16 : xa, ex1 = i === nx - 1 ? xb + 0.16 : xb, ey0 = j === 0 ? ya - 0.16 : ya, ey1 = j === ny - 1 ? yb + 0.16 : yb;
+            for (const [x, y] of [[ex0, ey0], [ex1, ey0], [ex1, ey1], [ex0, ey0], [ex1, ey1], [ex0, ey1]]) { const v = B(x, y, Z_ADARVE); aPos.push(v.x, v.y, v.z); aZ.push(Z_ADARVE); }
             continue;
           }
           // telhado: cada quadrado com uma "placa" da telha vermelha (a mesma do castelo)
@@ -1042,8 +1046,15 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         }
         { // ameias na beira do pátio, onde o adarve encosta (como o adarve original tinha dos dois lados)
           const ZT = CHAO + HPATIO, COMP = 0.42, ALT = 0.42, PASSO_A = 0.9;
-          for (let x = ADARVE_N_X + 0.4; x < P.x1 - 0.2; x += PASSO_A) bloco(x, P.y1, ZT + ALT / 2, 0, COMP, ESPP + 0.06, ALT);
-          for (let y = ADARVE_L_Y + 0.4; y < P.y1 - 0.2; y += PASSO_A) { if (y > 14.5 && y < 17.5) continue; bloco(P.x1, y, ZT + ALT / 2, Math.PI / 2, COMP, ESPP + 0.06, ALT); } // (sobre o portão, sem ameias: o arco)
+          for (let x = P.x0 + 0.3; x < P.x1 - 0.2; x += PASSO_A) { bloco(x, P.y1, ZT + ALT / 2, 0, COMP, ESPP + 0.06, ALT); bloco(x, P.y0, ZT + ALT / 2, 0, COMP, ESPP + 0.06, ALT); }
+          for (let y = P.y0 + 0.3; y < P.y1 - 0.2; y += PASSO_A) { bloco(P.x0, y, ZT + ALT / 2, Math.PI / 2, COMP, ESPP + 0.06, ALT); if (!(y > 14.5 && y < 17.5)) bloco(P.x1, y, ZT + ALT / 2, Math.PI / 2, COMP, ESPP + 0.06, ALT); } // (sobre o arco do portão, sem ameias)
+        }
+        {
+          const V = (x: number, y: number) => { const v = B(x, y, Z_ADARVE + 0.02); return new THREE.Vector2(v.x, -v.z); };
+          const sh = new THREE.Shape([V(P.x0 - W_ANEL, P.y0 - W_ANEL), V(P.x1 + W_ANEL, P.y0 - W_ANEL), V(P.x1 + W_ANEL, P.y1 + W_ANEL), V(P.x0 - W_ANEL, P.y1 + W_ANEL)]);
+          sh.holes.push(new THREE.Path([V(P.x0, P.y0), V(P.x0, P.y1), V(P.x1, P.y1), V(P.x1, P.y0)]));
+          const ga = new THREE.ShapeGeometry(sh); pedraPelaAltura(ga, () => Z_ADARVE);
+          const anel = new THREE.Mesh(ga, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); anel.rotation.x = -Math.PI / 2; anel.position.y = B(0, 0, Z_ADARVE + 0.02).y; g.add(anel);
         }
         if (aPos.length) {
           const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(aPos, 3)); pedraPelaAltura(geo, (q) => aZ[q]); geo.computeVertexNormals();
