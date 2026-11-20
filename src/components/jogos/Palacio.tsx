@@ -742,7 +742,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       g.updateMatrixWorld(true);
       const livre = (p: THREE.Vector3) => dentro(deB(p));
       const dentroDoCastelo = () => { if (!mundo.ativo) return false; const b = deB(cena.camera.position); return b.x > -31.6 && b.x < -9.3 && b.y > 4.0 && b.y < 28.0 && b.z < 22; };
-      cena.animar.push(() => { uniforms.uDentro.value = dentroDoCastelo() ? 1 : 0; });
+      cena.animar.push(() => { const d = dentroDoCastelo(); uniforms.uDentro.value = d ? 1 : 0; g.visible = d; }); // o que se construiu por dentro só aparece de dentro
       mundo.livre = (p) => dentroDoCastelo() && livre(p); cena.andar.ignorar = (p) => dentroDoCastelo() && livre(p);
       if (import.meta.env.DEV) Object.assign(window, { __deB: deB, __B: B, __livre: livre, __esc: esc.pos.length, __obj: obj, __THREE: THREE });
       cena.andar.colisores = [obj, g];
