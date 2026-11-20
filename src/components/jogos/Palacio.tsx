@@ -1069,8 +1069,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             const L = Math.hypot(bx - ax, by - ay), n = Math.ceil(L / PASSO);
             for (let q = 0; q < n; q++) {
               const x0 = ax + ((bx - ax) * q) / n, y0 = ay + ((by - ay) * q) / n, x1 = ax + ((bx - ax) * (q + 1)) / n, y1 = ay + ((by - ay) * (q + 1)) / n;
-              if ([[x0, y0], [x1, y1], [x0 + ox * AB, y0 + oy * AB], [x1 + ox * AB, y1 + oy * AB]].some(([px, py]) => TORRES.some((tw) => Math.hypot(px - tw.x, py - tw.y) < tw.casca + 0.05))) continue; // não entra nas torres
+              if ([[x0, y0], [x1, y1], [x0 + ox * AB, y0 + oy * AB], [x1 + ox * AB, y1 + oy * AB]].some(([px, py]) => TORRES.some((tw) => Math.hypot(px - tw.x, py - tw.y) < tw.casca + 0.4))) continue; // não entra nas torres
               const h0 = altura(x0 - ox * 0.01, y0 - oy * 0.01), h1 = altura(x1 - ox * 0.01, y1 - oy * 0.01);
+              if (Math.abs(h0 - h1) > 0.05 || h0 < Z_FORA - 0.05) continue; // só onde o beiral é reto (nos espigões e cantos ficaria torto)
               const pts: [number, number, number, number, number][] = [[x0, y0, h0, RU0 + (q % 4) * du, RV1], [x1, y1, h1, RU0 + (q % 4) * du + du, RV1], [x1 + ox * AB, y1 + oy * AB, h1 - INC * AB, RU0 + (q % 4) * du + du, RV1 - dv], [x0 + ox * AB, y0 + oy * AB, h0 - INC * AB, RU0 + (q % 4) * du, RV1 - dv]];
               for (const kk of [0, 1, 2, 0, 2, 3]) { const [x, y, z, uu, vv] = pts[kk]; const v = B(x, y, z); tPos.push(v.x, v.y, v.z); tUv.push(uu, vv); }
             }
