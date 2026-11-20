@@ -114,3 +114,34 @@ export function adulterar(enunciado: string): { texto: string; trocado: string; 
   }
   return null;
 }
+
+/** Questões oficiais ligadas a aulas já vistas ou revisadas (sem anuladas). */
+export interface QuestaoJogo { id: number; prova: string; materia: string | null; enunciado: string; alternativas: Record<string, string>; gabarito: string }
+export async function questoesVistas(): Promise<QuestaoJogo[]> {
+  const l = await (await db()).select<(Omit<QuestaoJogo, "alternativas"> & { alternativas: string })[]>(
+    `SELECT DISTINCT q.id, q.prova, m.nome AS materia, q.enunciado, q.alternativas, q.gabarito FROM questoes q
+     JOIN questao_itens qi ON qi.questao_id = q.id JOIN sm2_estado s ON s.item_id = qi.item_id
+     LEFT JOIN materias m ON m.id = q.materia_id
+     WHERE s.status = 'revisao' AND q.gabarito IS NOT NULL AND COALESCE(q.anulada, 0) = 0`);
+  return l.map((q) => ({ ...q, alternativas: JSON.parse(q.alternativas) }));
+}
+
+/** Quem julga? Enunciados vigentes que definem competência, com o órgão escondido. */
+export const ORGAOS = ["Supremo Tribunal Federal", "Superior Tribunal de Justiça", "Justiça Federal", "Justiça Estadual", "Justiça do Trabalho", "Justiça Militar", "Justiça Eleitoral", "Tribunal do Júri", "Juizado Especial"];
+const RE_ORGAO = /(Justiça Estadual Militar|Justiça Militar Estadual|Supremo Tribunal Federal|Superior Tribunal de Justiça|Justiça Federal|Justiça Comum Estadual|Justiça Estadual|Justiça do Trabalho|Justiça Militar|Justiça Eleitoral|Tribunal do Júri|Juizados? Especia(?:l|is)(?: Cíve(?:l|is)| Crimina(?:l|is))?)/;
+export function casoDeCompetencia(enunciado: string): { texto: string; orgao: string } | null {
+  if (!/(compet|julgar)/i.test(enunciado)) return null;
+  const m = enunciado.match(RE_ORGAO);
+  if (!m) return null;
+  const bruto = m[1];
+  const orgao = /Militar/.test(bruto) ? "Justiça Militar" : /Estadual/.test(bruto) ? "Justiça Estadual" : /Juizado/.test(bruto) ? "Juizado Especial" : bruto;
+  return { texto: enunciado.replace(bruto, "▢▢▢▢▢"), orgao };
+}
+
+/** Prazos: dispositivos com prazo numérico; o número some e você digita. */
+const RE_PRAZO = /(\d{1,3})\s*(\([a-zçãéêíóú\s-]+\)\s*)?(dias|meses|anos|horas)/i;
+export function casoDePrazo(texto: string): { texto: string; numero: string; unidade: string } | null {
+  const m = texto.match(RE_PRAZO);
+  if (!m) return null;
+  return { texto: texto.replace(m[0], `▢▢ ${m[3]}`), numero: m[1], unidade: m[3] };
+}
