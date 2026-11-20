@@ -300,10 +300,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
   return (
     <div className="relative">
       <div ref={ref} className="h-[680px] w-full" />
-      <div className="pointer-events-none absolute left-4 top-4 max-w-sm rounded-xl bg-black/50 p-3 text-[13px] backdrop-blur">
+      <div className="pointer-events-none absolute left-4 top-4 rounded-xl bg-black/40 px-3 py-2 text-[13px] backdrop-blur">
         <div className="flex items-center gap-2 font-display text-[17px] font-extrabold"><Castle size={18} className="text-[#e2b553]" /> Castelo da Magistratura</div>
-        <p className="mt-1 text-white/70">Uma ala por área do direito; cada torre acesa é um cômodo, a matéria que você já estudou. Clique numa torre ou aproxime-se dela para entrar. Os fios ligam cômodos que a jurisprudência vigente conecta; dentro de cada cômodo, as decisões ficam presas por fios aos móveis.</p>
-        <p className="mt-1 text-white/45">Arraste para girar · role para aproximar</p>
+
       </div>
       <div className="absolute right-4 top-4 flex flex-col items-end gap-2">
         <div className="flex gap-2">
