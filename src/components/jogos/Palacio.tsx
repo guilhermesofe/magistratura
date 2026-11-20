@@ -1,0 +1,460 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import * as THREE from "three";
+import { ArrowLeft, Building2, Castle, Eye, Footprints, Map as MapaIcone, RotateCcw } from "lucide-react";
+import { confere, type JurisJogo } from "../../conteudo";
+import { RITMO_INICIAL, responder, tocar, type Ritmo } from "../../jogos/motor";
+import { TIPOS_MOVEL, arvore, cadeira, caixa, casa as casaImovel, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, poste, quadro, tapete, type Cena } from "../../jogos/cena3d";
+import { lerArquivo, lerPreferencia, salvarPreferencia } from "../../db";
+import { invoke } from "@tauri-apps/api/core";
+import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
+import { dataLocal } from "../../sm2";
+import { Palco, useRetorno } from "./Palco";
+import { rotuloJuris } from "./NumeroTese";
+import type { Material } from "./Arena";
+
+/** Um palácio por área do direito; cada matéria é um cômodo (ala). */
+const AREAS = [
+  { id: "privado", nome: "Palácio do Direito Privado", estilo: "villa", cor: 0xc9a46a, materias: ["Direito Civil", "Direito Processual Civil", "Direito do Consumidor", "Direito Empresarial", "Direito da Criança e do Adolescente"] },
+  { id: "penal", nome: "Fortaleza Penal", estilo: "castelo", cor: 0x8c8478, materias: ["Direito Penal", "Direito Processual Penal"] },
+  { id: "publico", nome: "Palácio do Direito Público", estilo: "tribunal", cor: 0xe8e2d4, materias: ["Direito Constitucional", "Direito Administrativo", "Direito Tributário", "Direito Ambiental", "Direito Eleitoral", "Direito Previdenciário"] },
+  { id: "humanistico", nome: "Biblioteca Humanística", estilo: "biblioteca", cor: 0x7a6a9b, materias: ["Formação Humanística", "Direitos Humanos", "Direito Internacional"] },
+];
+
+type Aula = Material["aulas"][number];
+interface Local { aula: Aula; tipo: number; itens: string[]; juris: JurisJogo[] }
+type Fase = "colocar" | "dicas" | "sem" | "inverso";
+const FASES: { id: Fase; nome: string; desc: string }[] = [
+  { id: "colocar", nome: "1 · Colocar", desc: "Percorra a rota e crie uma imagem absurda ligando cada móvel aos itens da aula" },
+  { id: "dicas", nome: "2 · Refazer com dicas", desc: "Em cada móvel, escreva os itens; aparecem as iniciais" },
+  { id: "sem", nome: "3 · Refazer sem dicas", desc: "Só o móvel e você: reconstrua a lista de memória" },
+  { id: "inverso", nome: "4 · De trás para frente", desc: "A rota ao contrário, sem dicas" },
+];
+
+const palavras = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().split(/[^a-z0-9]+/).filter((p) => p.length >= 4);
+/** O que você digitou corresponde a este item da apostila? */
+export function casa(digitado: string, item: string) {
+  if (confere(digitado, item)) return true;
+  const d = new Set(palavras(digitado)), it = palavras(item);
+  if (!it.length || !d.size) return false;
+  const comuns = it.filter((p) => d.has(p) || [...d].some((x) => x.length >= 5 && (p.startsWith(x) || x.startsWith(p))));
+  return comuns.length >= Math.max(1, Math.ceil(it.length * 0.5));
+}
+/** Liga a jurisprudência vigente às aulas pelo assunto (palavras em comum com o sumário da apostila). */
+export function jurisDaAula(a: Aula, juris: JurisJogo[], max = 3) {
+  const alvo = new Set(palavras([a.titulo, ...a.c.sumario.flatMap((s) => [s.t, ...s.f])].join(" ")));
+  return juris.filter((j) => j.materia === a.materia)
+    .map((j) => ({ j, n: new Set(palavras(j.assunto + " " + j.enunciado).filter((p) => alvo.has(p))).size }))
+    .filter((x) => x.n >= 3).sort((x, y) => y.n - x.n).slice(0, max).map((x) => x.j);
+}
+
+interface Salvo { imagens: Record<string, string>; fase: number; degrau: number; volta: string | null }
+const DEGRAUS = [1, 3, 7, 15, 30];
+
+export default function Palacio({ m, onFim }: { m: Material; onFim?: (e: number, xp: number) => void }) {
+  const [vista, setVista] = useState<{ tipo: "mapa" } | { tipo: "sala"; materia: string }>({ tipo: "mapa" });
+  const [juris, setJuris] = useState<JurisJogo | null>(null);
+  const porMateria = useMemo(() => {
+    const g = new Map<string, Aula[]>();
+    for (const a of m.aulas) g.set(a.materia, [...(g.get(a.materia) ?? []), a]);
+    return g;
+  }, [m]);
+  return (
+    <div className="jogo-palco relative overflow-hidden rounded-2xl text-[#eef3ee]">
+      {vista.tipo === "mapa"
+        ? <Mapa m={m} porMateria={porMateria} onSala={(materia) => setVista({ tipo: "sala", materia })} />
+        : <Sala aulas={porMateria.get(vista.materia) ?? []} juris={m.juris} materia={vista.materia} onVoltar={() => setVista({ tipo: "mapa" })} onFim={onFim} onJuris={setJuris} />}
+      {juris && (
+        <div className="jogo-entra absolute bottom-4 left-1/2 z-30 w-[min(560px,92%)] -translate-x-1/2 rounded-xl border border-[#7cc4ff]/40 bg-[#0b1620]/95 p-4 shadow-2xl">
+          <div className="flex items-start justify-between gap-3">
+            <div className="font-mono text-[13px] text-[#7cc4ff]">{rotuloJuris(juris)} · vigente</div>
+            <button onClick={() => setJuris(null)} className="text-white/60 hover:text-white">✕</button>
+          </div>
+          <div className="mt-1 text-[12px] text-white/50">{juris.materia} · {juris.assunto}</div>
+          <p className="mt-2 text-[14.5px] leading-relaxed">{juris.enunciado}</p>
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ---------------- Mapa: o castelo (uma ala por área, uma torre por matéria), a vila e o lago ----------------
+const CENTRO = new THREE.Vector3(0, 10, -40);
+const PEDRA = 0x8c867a, PEDRA_ESC = 0x6e6a60;
+/** Muralha reta com ameias. */
+function muralha(g: THREE.Object3D, x1: number, z1: number, x2: number, z2: number, h: number) {
+  const dx = x2 - x1, dz = z2 - z1, L = Math.hypot(dx, dz), ang = Math.atan2(dz, dx);
+  const w = new THREE.Group(); w.position.set((x1 + x2) / 2, CENTRO.y, (z1 + z2) / 2); w.rotation.y = -ang;
+  caixa(w, L, h, 3, PEDRA, 0, h / 2, 0);
+  for (let k = -L / 2 + 1; k < L / 2; k += 2.4) caixa(w, 1.2, 1.4, 3.2, PEDRA, k, h + 0.7, 0);
+  g.add(w);
+}
+/** Torre redonda com ameias, janelas acesas e coruchéu. */
+function torre(g: THREE.Object3D, x: number, z: number, r: number, h: number, telhado: number, acesa = true) {
+  const t = new THREE.Group(); t.position.set(x, CENTRO.y, z);
+  cilindro(t, r, r * 1.08, h, acesa ? PEDRA : 0x4a4a46, 0, h / 2, 0, 20);
+  for (let k = 0; k < 8; k++) { const a = (k / 8) * Math.PI * 2; caixa(t, 1, 1.4, 1, PEDRA, Math.cos(a) * r, h + 0.7, Math.sin(a) * r); }
+  const c = new THREE.Mesh(new THREE.ConeGeometry(r * 1.25, r * 2.6, 20), new THREE.MeshStandardMaterial({ color: acesa ? telhado : 0x333333, roughness: 0.6 }));
+  c.position.y = h + r * 1.3 + 0.6; c.castShadow = true; t.add(c);
+  for (let a = 4; a < h - 2; a += 4.5) for (let k = 0; k < 4; k++) {
+    const ang = (k / 4) * Math.PI * 2 + a;
+    const jn = caixa(t, 0.8, 1.6, 0.3, acesa ? 0xffd27a : 0x1a1a1a, Math.cos(ang) * (r + 0.05), a, Math.sin(ang) * (r + 0.05), acesa ? { emissive: 0xffb84a, emissiveIntensity: 1 } : {});
+    jn.rotation.y = -ang + Math.PI / 2;
+  }
+  g.add(t); return t;
+}
+
+/** Ligações entre cômodos: decisões vigentes de uma matéria que tocam o conteúdo das aulas de outra. */
+function ligacoesEntreMaterias(porMateria: Map<string, Aula[]>, juris: JurisJogo[]) {
+  const vocab = new Map<string, Set<string>>();
+  for (const [mt, aulas] of porMateria) vocab.set(mt, new Set(palavras(aulas.flatMap((a) => [a.titulo, ...a.c.sumario.map((s) => s.t)]).join(" "))));
+  const conta = new Map<string, number>();
+  for (const j of juris) {
+    if (!vocab.has(j.materia)) continue;
+    const ps = new Set(palavras(j.enunciado));
+    for (const [mt, v] of vocab) {
+      if (mt === j.materia) continue;
+      let n = 0; for (const p of ps) if (v.has(p)) n++;
+      if (n >= 6) { const k = [j.materia, mt].sort().join("|"); conta.set(k, (conta.get(k) ?? 0) + 1); }
+    }
+  }
+  return [...conta.entries()].sort((a, b) => b[1] - a[1]).slice(0, 30);
+}
+
+function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, Aula[]>; onSala: (materia: string) => void }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const cenaRef = useRef<Cena | null>(null);
+  const [ligacoes, setLigacoes] = useState<[string, number][]>([]);
+  const [modelo, setModelo] = useState<string | null>(null);
+  useEffect(() => { lerPreferencia("palacio.modelo").then((v) => v && setModelo(v)).catch(() => {}); }, []);
+  useEffect(() => {
+    const el = ref.current!;
+    const cena = criarCena(el, (o) => {
+      if (o?.userData.clique === "ala") { tocar("virar"); onSala(o.userData.materia); }
+    }, 0x1b2b3a);
+    cenaRef.current = cena;
+    cena.scene.fog = new THREE.Fog(0x1b2b3a, 300, 700);
+    cena.camera.position.set(150, 120, 170);
+    cena.controls.target.set(0, 20, -40);
+    // terreno, morro de pedra e lago
+    const chao = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: 0x3a6a46, roughness: 1 }));
+    chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.scene.add(chao);
+    cilindro(cena.scene, 100, 118, CENTRO.y, PEDRA_ESC, CENTRO.x, CENTRO.y / 2, CENTRO.z, 40);
+    const lago = new THREE.Mesh(new THREE.CircleGeometry(110, 48), new THREE.MeshStandardMaterial({ color: 0x2a5a80, roughness: 0.15, metalness: 0.4 }));
+    lago.rotation.x = -Math.PI / 2; lago.position.set(-200, 0.08, -60); cena.scene.add(lago);
+    const topo = new Map<string, THREE.Vector3>();
+
+    if (modelo) {
+      // castelo próprio do estudante (arquivo .glb/.gltf): as torres das matérias ficam em volta dele
+      lerArquivo({ arquivo: modelo }).then((buf) => new GLTFLoader().parse(buf, "", (gltf) => {
+        const obj = gltf.scene;
+        const caixaM = new THREE.Box3().setFromObject(obj), tam = caixaM.getSize(new THREE.Vector3());
+        const esc = 150 / Math.max(tam.x, tam.z, 1); obj.scale.setScalar(esc);
+        const c2 = new THREE.Box3().setFromObject(obj), centro = c2.getCenter(new THREE.Vector3());
+        obj.position.sub(new THREE.Vector3(centro.x - CENTRO.x, c2.min.y - CENTRO.y, centro.z - CENTRO.z));
+        obj.traverse((o) => { o.castShadow = true; o.receiveShadow = true; });
+        cena.scene.add(obj);
+      })).catch(() => {});
+    } else {
+      // muralhas com ameias e torres de canto
+      const W = 82, D = 62;
+      muralha(cena.scene, -W, CENTRO.z - D, W, CENTRO.z - D, 9); muralha(cena.scene, -W, CENTRO.z + D, -12, CENTRO.z + D, 9); muralha(cena.scene, 12, CENTRO.z + D, W, CENTRO.z + D, 9);
+      muralha(cena.scene, -W, CENTRO.z - D, -W, CENTRO.z + D, 9); muralha(cena.scene, W, CENTRO.z - D, W, CENTRO.z + D, 9);
+      [[-W, -D], [W, -D], [-W, D], [W, D]].forEach(([x, z]) => torre(cena.scene, x, CENTRO.z + z, 6, 16, 0x3b4a6a));
+      // portão com torres e ponte levadiça
+      torre(cena.scene, -14, CENTRO.z + D, 5, 18, 0x6b2b2b); torre(cena.scene, 14, CENTRO.z + D, 5, 18, 0x6b2b2b);
+      caixa(cena.scene, 10, 9, 2, 0x3a2414, 0, CENTRO.y + 4.5, CENTRO.z + D + 0.5);
+      caixa(cena.scene, 10, 0.8, 36, 0x6b4423, 0, CENTRO.y / 2 + 0.5, CENTRO.z + D + 18).rotation.x = -0.27;
+      // grande salão: nave alta com vitrais acesos
+      const salao = new THREE.Group(); salao.position.copy(CENTRO);
+      caixa(salao, 18, 20, 52, 0x9a9282, 0, 10, 0);
+      const tel = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 14, 54, 3), new THREE.MeshStandardMaterial({ color: 0x3b4a6a }));
+      tel.rotation.x = Math.PI / 2; tel.position.y = 24.5; tel.scale.set(1, 1, 0.6); salao.add(tel);
+      for (let k = -22; k <= 22; k += 5.5) [-1, 1].forEach((lado) => caixa(salao, 0.3, 9, 2.4, 0xffcf7a, lado * 9.05, 12, k, { emissive: 0xffa040, emissiveIntensity: 1.1 }));
+      cena.scene.add(salao);
+      // torre de menagem, a mais alta
+      torre(cena.scene, 0, CENTRO.z - 38, 8, 58, 0x6b2b2b);
+      // pátio, jardim e passarelas cobertas
+      caixa(cena.scene, 70, 0.1, 36, 0x4a7a50, 0, CENTRO.y + 0.05, CENTRO.z + 40);
+      [-1, 1].forEach((s) => caixa(cena.scene, 4, 3, 50, PEDRA, s * 26, CENTRO.y + 14, CENTRO.z));
+      for (let k = 0; k < 10; k++) arvore(cena.scene, -30 + k * 6.6, CENTRO.z + 52, k);
+    }
+    const nome = placa("Castelo da Magistratura", { tamanho: 12, largura: 760 }); nome.position.set(0, CENTRO.y + 92, CENTRO.z - 38); cena.scene.add(nome);
+
+    // alas: uma por área; em cada ala, uma torre por matéria (o cômodo); só acendem as já estudadas
+    const POS_ALA = [{ x: -48, z: 26 }, { x: 48, z: 26 }, { x: -48, z: -24 }, { x: 48, z: -24 }];
+    AREAS.forEach((ar, k) => {
+      const ax = POS_ALA[k].x, az = CENTRO.z + POS_ALA[k].z;
+      if (!modelo) {
+        caixa(cena.scene, 46, 13, 14, ar.cor, ax, CENTRO.y + 6.5, az);
+        for (let q = -20; q <= 20; q += 4) [-1, 1].forEach((s) => caixa(cena.scene, 1.2, 2.2, 0.3, 0xffd27a, ax + q, CENTRO.y + 7, az + s * 7.05, { emissive: 0xffb84a, emissiveIntensity: 0.9 }));
+        caixa(cena.scene, 47, 1, 15, 0x5a3a3a, ax, CENTRO.y + 13.5, az);
+      }
+      const rot = placa(ar.nome, { tamanho: 7, largura: 700 }); rot.position.set(ax, CENTRO.y + 58, az); cena.scene.add(rot);
+      const corTelhado = [0x8a5a2b, 0x6b2b2b, 0x2f5a8a, 0x4e3a7a][k];
+      ar.materias.forEach((mt, i) => {
+        const n = porMateria.get(mt)?.length ?? 0, aceso = n > 0;
+        const tx = ax - 20 + (i * 40) / Math.max(1, ar.materias.length - 1), tz = az + (i % 2 ? -9 : 9);
+        const h = 22 + Math.min(26, n * 1.1);
+        const t = torre(cena.scene, tx, tz, 3.6 + Math.min(2, n * 0.08), h, corTelhado, aceso);
+        if (aceso) { t.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(t); }
+        topo.set(mt, new THREE.Vector3(tx, CENTRO.y + h + 4, tz));
+        const p = placa(`${mt.replace("Direito ", "")}${aceso ? ` · ${n} aulas` : " · ainda não estudada"}`, { tamanho: 4, cor: aceso ? "#f5d98f" : "#8a8a80" });
+        p.position.set(tx, CENTRO.y + h + 11, tz); cena.scene.add(p);
+      });
+    });
+    // fios entre os cômodos (torres): decisões vigentes que ligam uma matéria a outra
+    const lig = ligacoesEntreMaterias(porMateria, m.juris);
+    setLigacoes(lig);
+    const max = lig[0]?.[1] ?? 1;
+    lig.forEach(([k, n]) => {
+      const [a, b] = k.split("|"); const pa = topo.get(a), pb = topo.get(b);
+      if (pa && pb) fio(cena, pa, pb, n / max > 0.5 ? 0xffd27a : 0x7cc4ff);
+    });
+    // vila ao pé do morro: imóveis de vários tamanhos e estilos ao longo da estrada
+    caixa(cena.scene, 10, 0.06, 240, 0x5a5448, 0, 0.04, 150);
+    let sem = 1;
+    for (let z = 75; z <= 260; z += 15) {
+      casaImovel(cena.scene, -20 - (sem % 4) * 2, z, Math.PI / 2, sem++); casaImovel(cena.scene, 20 + (sem % 4) * 2, z, -Math.PI / 2, sem++);
+      poste(cena.scene, -7, z); poste(cena.scene, 7, z + 7);
+    }
+    for (let k = 0; k < 30; k++) { const x = (k % 2 ? 1 : -1) * (50 + (k % 5) * 22), z = 110 + Math.floor(k / 5) * 24; casaImovel(cena.scene, x, z, (k % 4) * (Math.PI / 2), 50 + k); }
+    // floresta em volta
+    for (let i = 0; i < 180; i++) {
+      const x = ((i * 97) % 760) - 380, z = ((i * 61) % 760) - 380;
+      const livre = Math.hypot(x - CENTRO.x, z - CENTRO.z) > 125 && Math.hypot(x + 200, z + 60) > 115 && !(Math.abs(x) < 170 && z > 60 && z < 280);
+      if (livre) arvore(cena.scene, x, z, i);
+    }
+    return () => cena.destruir();
+  }, [m, porMateria, modelo]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  async function escolherModelo() {
+    const { open } = await import("@tauri-apps/plugin-dialog");
+    const c = await open({ multiple: false, filters: [{ name: "Modelo 3D (.glb)", extensions: ["glb"] }] });
+    if (typeof c !== "string") return;
+    const nome = await invoke<string>("importar_pdf", { origem: c }); // copia para a biblioteca do app
+    await salvarPreferencia("palacio.modelo", nome); setModelo(nome);
+  }
+  return (
+    <div className="relative">
+      <div ref={ref} className="h-[680px] w-full" />
+      <div className="pointer-events-none absolute left-4 top-4 max-w-sm rounded-xl bg-black/50 p-3 text-[13px] backdrop-blur">
+        <div className="flex items-center gap-2 font-display text-[17px] font-extrabold"><Castle size={18} className="text-[#e2b553]" /> Castelo da Magistratura</div>
+        <p className="mt-1 text-white/70">Uma ala por área do direito; cada torre acesa é um cômodo, a matéria que você já estudou. Clique numa torre para entrar. Os fios ligam cômodos que a jurisprudência vigente conecta; dentro de cada cômodo, as decisões ficam presas por fios aos móveis.</p>
+        <p className="mt-1 text-white/45">Arraste para girar · role para aproximar</p>
+      </div>
+      <div className="absolute right-4 top-4 flex flex-col items-end gap-2">
+        <div className="flex gap-2">
+          <button onClick={() => cenaRef.current?.voar(CENTRO.clone(), 150)} className="flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><MapaIcone size={14} /> Visão geral</button>
+          <button onClick={() => escolherModelo().catch(() => {})} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Usar o seu próprio modelo 3D (.glb) como castelo">{modelo ? "Trocar modelo 3D" : "Usar meu modelo 3D"}</button>
+          {modelo && <button onClick={() => { salvarPreferencia("palacio.modelo", null).catch(() => {}); setModelo(null); }} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70">Castelo padrão</button>}
+        </div>
+        {ligacoes.length > 0 && (
+          <div className="max-h-48 w-64 overflow-y-auto rounded-lg bg-black/50 p-2 text-[11.5px] text-white/75 backdrop-blur">
+            <div className="mb-1 font-semibold text-[#f5d98f]">Ligações entre cômodos</div>
+            {ligacoes.slice(0, 12).map(([k, n]) => <div key={k}>{k.replace(/Direito /g, "").replace("|", " ↔ ")} · {n} decisões</div>)}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+// ---------------- Sala: a matéria, com um móvel por aula ----------------
+function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
+  aulas: Aula[]; juris: JurisJogo[]; materia: string; onVoltar: () => void; onFim?: (e: number, xp: number) => void; onJuris: (j: JurisJogo) => void;
+}) {
+  const locais = useMemo<Local[]>(() => aulas.map((a, i) => ({
+    aula: a, tipo: (i * 7 + a.materia.length) % TIPOS_MOVEL.length,
+    itens: a.c.sumario.map((s) => s.t).filter((t) => t.length <= 90).slice(0, 12), juris: jurisDaAula(a, juris),
+  })).filter((l) => l.itens.length >= 2), [aulas, juris]);
+  const ref = useRef<HTMLDivElement>(null);
+  const cenaRef = useRef<Cena | null>(null);
+  const pos = useRef<THREE.Vector3[]>([]);
+  const [fase, setFase] = useState<Fase | null>(null);
+  const [passo, setPasso] = useState(0);
+  const [salvo, setSalvo] = useState<Salvo>({ imagens: {}, fase: 0, degrau: 0, volta: null });
+  const [txt, setTxt] = useState("");
+  const [achados, setAchados] = useState<Set<number>>(new Set());
+  const [ritmo, setRitmo] = useState<Ritmo>(RITMO_INICIAL(4));
+  const [fim, setFim] = useState(false);
+  const [placar, setPlacar] = useState({ ok: 0, total: 0 });
+  const ret = useRetorno();
+  const chave = `palacio.${materia}`;
+  useEffect(() => { lerPreferencia(chave).then((v) => v && setSalvo(JSON.parse(v))).catch(() => {}); }, [chave]);
+
+  // monta a sala 3D
+  useEffect(() => {
+    const el = ref.current!;
+    const cena = criarCena(el, (o) => {
+      if (!o) return;
+      if (o.userData.clique === "juris") { tocar("virar"); onJuris(o.userData.j); }
+      if (o.userData.clique === "movel") cena.voar(o.position.clone().setY(2), 12);
+    }, 0x1a120c);
+    cenaRef.current = cena;
+    const n = locais.length;
+    const lado = Math.max(28, Math.ceil(n / 4) * 10 + 12);
+    // salão: piso de tábuas, paredes, tapete, lustres
+    const piso = new THREE.Mesh(new THREE.PlaneGeometry(lado, lado), new THREE.MeshStandardMaterial({ color: 0x6b4a2e, roughness: 0.9 }));
+    piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; cena.scene.add(piso);
+    // cada matéria tem a sua cor de parede, para o cômodo não se confundir com os outros
+    const CORES_SALA = [0x3e5a4e, 0x5a3e4e, 0x3e4a5a, 0x5a4e3e, 0x4e5a3e, 0x3e5a5a, 0x5a3e3e];
+    const parede = CORES_SALA[materia.length % CORES_SALA.length];
+    const h = 15, L = lado / 2;
+    tapete(cena.scene, lado * 0.42, lado * 0.62, 0, 0, [0x7a1f2b, 0x1f3a7a, 0x2f5a2f, 0x5a2f5a][materia.length % 4]);
+    // paredes com rodapé de madeira (lambri) e friso dourado no alto
+    ([[0, -L, 0], [0, L, 0], [-L, 0, 1], [L, 0, 1]] as const).forEach(([x, z, vert]) => {
+      const [w, d] = vert ? [0.6, lado] : [lado, 0.6];
+      caixa(cena.scene, w, h, d, parede, x, h / 2, z);
+      caixa(cena.scene, vert ? 0.75 : lado, 2.2, vert ? lado : 0.75, 0x5b3b22, x, 1.1, z);
+      caixa(cena.scene, vert ? 0.8 : lado, 0.25, vert ? lado : 0.8, 0xb8892c, x, h - 0.6, z, { metalness: 0.6 });
+    });
+    // colunas nos cantos, porta de entrada e lustres
+    [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => coluna(cena.scene, a * (L - 1.2), b * (L - 1.2), h - 0.3));
+    porta(cena.scene, -L + 4.5, L - 0.45, Math.PI);
+    const nl = Math.max(1, Math.round(lado / 16));
+    for (let i = 0; i < nl; i++) for (let k = 0; k < nl; k++) {
+      const x = (i - (nl - 1) / 2) * (lado / nl), z = (k - (nl - 1) / 2) * (lado / nl);
+      lustre(cena.scene, x, h - 2.4, z);
+      const luz = new THREE.PointLight(0xffd8a0, 22, lado * 0.8, 1.6); luz.position.set(x, h - 2.6, z); cena.scene.add(luz);
+    }
+    // mesa de leitura no centro, com cadeiras e livros
+    caixa(cena.scene, 6, 0.3, 2.6, 0x4a2c17, 0, 1.6, 0); [[-2.7, -1.1], [2.7, -1.1], [-2.7, 1.1], [2.7, 1.1]].forEach(([x, z]) => caixa(cena.scene, 0.25, 1.5, 0.25, 0x4a2c17, x, 0.75, z));
+    [-1.8, 0, 1.8].forEach((x, i) => { cadeira(cena.scene, x, -2, 0); cadeira(cena.scene, x, 2, Math.PI); caixa(cena.scene, 0.9, 0.18 + i * 0.1, 0.6, [0x9b2c2c, 0x2c5f9b, 0xe2b553][i], x, 1.85 + i * 0.05, 0); });
+    esfera(cena.scene, 0.25, 0xfff2b0, 2.4, 2.2, 0, { emissive: 0xffd27a, emissiveIntensity: 1.5 });
+    // plantas nos cantos
+    [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b], i) => planta(cena.scene, a * (L - 3), b * (L - 3), 1.2 + (i % 2) * 0.3));
+    const t = placa(materia, { tamanho: 7, largura: 640 }); t.position.set(0, h + 1.5, -lado / 2 + 1); cena.scene.add(t);
+    // móveis ao longo das paredes, na ordem da rota
+    pos.current = [];
+    const porLado = Math.ceil(n / 4);
+    locais.forEach((l, i) => {
+      const parede = Math.floor(i / porLado), k = i % porLado;
+      const passo = (lado - 8) / Math.max(1, porLado - 1 || 1);
+      const s = porLado === 1 ? 0 : -lado / 2 + 4 + k * passo;
+      const d = lado / 2 - 3;
+      const [x, z, rot] = parede === 0 ? [s, -d, 0] : parede === 1 ? [d, s, -Math.PI / 2] : parede === 2 ? [-s, d, Math.PI] : [-d, -s, Math.PI / 2];
+      const g = movel(l.tipo, [0x9b2c2c, 0x2c5f9b, 0x2f7a4f, 0x7a2f7a][i % 4]);
+      g.position.set(x, 0, z); g.rotation.y = rot; g.scale.setScalar(1.7);
+      g.userData = { clique: "movel", i };
+      cena.scene.add(g); cena.clicaveis.push(g);
+      pos.current.push(new THREE.Vector3(x, 0, z));
+      const num = placa(`${i + 1} · ${TIPOS_MOVEL[l.tipo]}`, { tamanho: 3.2 }); num.position.set(x, 9, z); cena.scene.add(num);
+      // acima de cada móvel, alternando, uma janela ou um quadro (âncoras visuais a mais para a memória)
+      const wx = parede === 1 ? L - 0.5 : parede === 3 ? -L + 0.5 : x, wz = parede === 0 ? -L + 0.5 : parede === 2 ? L - 0.5 : z;
+      if (i % 2) janela(cena.scene, wx, 11, wz, rot); else quadro(cena.scene, wx, 11.2, wz, rot, i + materia.length);
+      // jurisprudência ligada: orbes com fios até o móvel
+      l.juris.forEach((j, q) => {
+        const p = new THREE.Vector3(x * 0.72 + (q - 1) * 1.8, 9 + q * 0.8, z * 0.72);
+        const o = esfera(cena.scene, 0.42, j.tribunal === "STF" ? 0xe2b553 : 0x7cc4ff, p.x, p.y, p.z, { emissive: j.tribunal === "STF" ? 0x8a6a20 : 0x1d5a85, emissiveIntensity: 1 });
+        o.userData = { clique: "juris", j }; cena.clicaveis.push(o);
+        const f = Math.random() * 6; cena.animar.push((tt) => { o.position.y = p.y + Math.sin(tt / 600 + f) * 0.25; });
+        fio(cena, p, new THREE.Vector3(x, 7, z), j.tribunal === "STF" ? 0xe2b553 : 0x7cc4ff);
+      });
+    });
+    // rota: tracejado no chão
+    if (pos.current.length > 1) {
+      const pts = pos.current.map((p) => p.clone().multiplyScalar(0.8).setY(0.08));
+      const linha = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({ color: 0xf5d98f, dashSize: 0.6, gapSize: 0.4 }));
+      linha.computeLineDistances(); cena.scene.add(linha);
+    }
+    cena.camera.position.set(0, lado * 0.75, lado * 0.85);
+    return () => cena.destruir();
+  }, [locais, materia]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const ordem = fase === "inverso" ? [...locais.keys()].reverse() : [...locais.keys()];
+  const atual = fase ? locais[ordem[passo]] : null;
+  useEffect(() => { if (fase && pos.current[ordem[passo]]) cenaRef.current?.voar(pos.current[ordem[passo]].clone().setY(4), 24); }, [fase, passo]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  function tentar(e: React.FormEvent) {
+    e.preventDefault();
+    if (!atual || !txt.trim()) return;
+    const k = atual.itens.findIndex((it, i) => !achados.has(i) && casa(txt, it));
+    const ok = k >= 0;
+    const r = responder(ritmo, ok);
+    setRitmo(r.ritmo); ret.marcar(ok, r.ganho, r.ritmo.combo, r.subiu);
+    if (ok) setAchados(new Set([...achados, k]));
+    setTxt("");
+  }
+  async function avancar() {
+    if (fase !== "colocar" && atual) setPlacar((p) => ({ ok: p.ok + achados.size, total: p.total + atual.itens.length }));
+    setAchados(new Set()); setTxt("");
+    if (passo + 1 < locais.length) { setPasso(passo + 1); return; }
+    const faseN = FASES.findIndex((f) => f.id === fase);
+    const total = placar.total + (atual?.itens.length ?? 0), ok = placar.ok + achados.size;
+    const taxa = fase === "colocar" ? 1 : ok / Math.max(1, total);
+    const degrau = taxa >= 0.8 ? Math.min(salvo.degrau + 1, DEGRAUS.length - 1) : 0;
+    const novo = { ...salvo, fase: Math.max(salvo.fase, faseN + (taxa >= 0.6 ? 1 : 0)), degrau, volta: dataLocal(DEGRAUS[degrau]) };
+    setSalvo(novo); await salvarPreferencia(chave, JSON.stringify(novo));
+    setFim(true);
+  }
+
+  const imagem = atual ? salvo.imagens[`${atual.aula.id}`] ?? "" : "";
+  const iniciais = (s: string) => s.split(" ").map((p) => (p.length > 3 ? p[0] + "…" : p)).join(" ");
+
+  return (
+    <div className="relative">
+      <div ref={ref} className="h-[620px] w-full" />
+      <button onClick={onVoltar} className="absolute left-4 top-4 flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><ArrowLeft size={14} /> Mapa dos palácios</button>
+      {!fase && (
+        <div className="jogo-entra absolute right-4 top-4 w-[min(360px,90%)] rounded-xl bg-black/60 p-4 backdrop-blur">
+          <div className="font-display text-[18px] font-extrabold">{materia}</div>
+          <div className="text-[12.5px] text-white/60">{locais.length} móveis · {locais.reduce((s, l) => s + l.itens.length, 0)} itens das apostilas · {locais.reduce((s, l) => s + l.juris.length, 0)} decisões ligadas</div>
+          {salvo.volta && <div className="mt-1 text-[12px] text-[#f5d98f]">{salvo.volta <= dataLocal() ? "Revisão do palácio vence hoje" : `Próxima revisão: ${salvo.volta.split("-").reverse().join("/")}`}</div>}
+          <div className="mt-3 flex flex-col gap-2">
+            {FASES.map((f, i) => (
+              <button key={f.id} disabled={i > salvo.fase} onClick={() => { setFase(f.id); setPasso(0); setFim(false); setPlacar({ ok: 0, total: 0 }); setRitmo(RITMO_INICIAL(4)); }}
+                className={`rounded-lg border px-3 py-2 text-left text-[13px] ${i > salvo.fase ? "border-white/10 text-white/30" : "border-[#e2b553]/50 hover:bg-white/10"}`}>
+                <b>{f.nome}</b><div className="text-[11.5px] text-white/55">{f.desc}</div>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+      {fase && !fim && atual && (
+        <div key={ret.chave} className={`jogo-entra absolute bottom-4 right-4 w-[min(440px,92%)] rounded-xl bg-black/70 p-4 backdrop-blur ${ret.classe}`}>
+          {ret.ganho && <div key={ret.ganho.k} className="jogo-ganho absolute -top-6 right-6 font-display text-[22px] font-extrabold text-[#f5d98f]">+{ret.ganho.n}</div>}
+          <div className="flex items-center justify-between text-[12px] text-white/60">
+            <span className="flex items-center gap-1"><Footprints size={13} /> Lugar {passo + 1} de {locais.length} · {FASES.find((f) => f.id === fase)!.nome}</span>
+            <span className="font-mono text-[#f5d98f]">{ritmo.xp} XP · combo {ritmo.combo}</span>
+          </div>
+          <div className="mt-1 font-display text-[17px] font-extrabold capitalize">{TIPOS_MOVEL[atual.tipo]} <span className="text-[13px] font-normal normal-case text-white/60">· Aula {atual.aula.aula}{fase === "colocar" || fase === "dicas" ? ` · ${atual.aula.titulo.replace(/^Aula \d+ [·—–-] /, "")}` : ""}</span></div>
+          {fase === "colocar" ? (
+            <>
+              <ol className="mt-2 max-h-40 list-decimal overflow-y-auto pl-5 text-[13px] leading-snug text-white/85">{atual.itens.map((it) => <li key={it}>{it}</li>)}</ol>
+              <label className="mt-2 block text-[12px] text-white/60" htmlFor="imagem-mental">Sua imagem mental (quanto mais absurda, melhor):</label>
+              <textarea id="imagem-mental" value={imagem} rows={2} onChange={(e) => setSalvo({ ...salvo, imagens: { ...salvo.imagens, [`${atual.aula.id}`]: e.target.value } })}
+                className="mt-1 w-full rounded-lg bg-white/10 p-2 text-[13px] outline-none focus:ring-1 focus:ring-[#e2b553]" placeholder={`Ex.: no ${TIPOS_MOVEL[atual.tipo]}, ${atual.itens[0]?.toLowerCase()} pegando fogo…`} />
+            </>
+          ) : (
+            <>
+              {imagem && fase === "dicas" && <div className="mt-1 text-[12px] italic text-white/55"><Eye size={12} className="inline" /> {imagem}</div>}
+              <ul className="mt-2 grid grid-cols-1 gap-1 text-[13px]">
+                {atual.itens.map((it, i) => (
+                  <li key={it} className={`rounded px-2 py-1 ${achados.has(i) ? "bg-[#5fd39a]/20 text-[#bff0d6]" : "bg-white/5 text-white/40"}`}>
+                    {achados.has(i) ? `✓ ${it}` : fase === "dicas" ? iniciais(it) : "• • •"}
+                  </li>
+                ))}
+              </ul>
+              <form onSubmit={tentar} className="mt-2 flex gap-2">
+                <input autoFocus value={txt} onChange={(e) => setTxt(e.target.value)} aria-label="Item lembrado" placeholder="Escreva um item e Enter"
+                  className="flex-1 rounded-lg bg-white/10 px-3 py-1.5 text-[14px] outline-none focus:ring-1 focus:ring-[#e2b553]" />
+              </form>
+              <div className="mt-1 text-[11.5px] text-white/45">{achados.size} de {atual.itens.length} lembrados</div>
+            </>
+          )}
+          <div className="mt-3 flex justify-end gap-2">
+            <button onClick={avancar} className="rounded-lg bg-[#e2b553] px-4 py-1.5 text-[13.5px] font-semibold text-black">{passo + 1 < locais.length ? "Próximo lugar →" : "Fim da rota"}</button>
+          </div>
+        </div>
+      )}
+      {fim && (
+        <div className="absolute inset-0 z-20 bg-black/60 p-6 backdrop-blur-sm">
+          <Palco jogo={`palacio-${materia}`} titulo={`Palácio · ${materia}`} cenario="tribunal" ritmo={fase === "colocar" ? { ...ritmo, acertos: 1, erros: 0, xp: ritmo.xp + 40 } : { ...ritmo, acertos: placar.ok, erros: Math.max(0, placar.total - placar.ok) }}
+            fim onFim={onFim} onDeNovo={() => { setFim(false); setFase(null); }}>{null}</Palco>
+          <button onClick={() => { setFim(false); setFase(null); }} className="mx-auto mt-3 flex items-center gap-1 text-[13px] text-white/70 underline"><RotateCcw size={13} /> Voltar à sala</button>
+        </div>
+      )}
+      {!locais.length && <div className="absolute inset-0 grid place-items-center text-white/60"><Building2 className="mr-2 inline" /> Nenhuma aula desta matéria com sumário na apostila.</div>}
+    </div>
+  );
+}

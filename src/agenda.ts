@@ -80,6 +80,21 @@ export interface Bloco {
 const min = (h: string) => { const [a, b] = h.split(":").map(Number); return a * 60 + b; };
 const hora = (m: number) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
 
+/**
+ * Disciplinas complementares que caem nos editais do TJMG e do TJBA, da mais para a menos cobrada.
+ * As que não estão em nenhum dos dois editais (99) não entram na aula do dia.
+ */
+export const PRIORIDADE_COMPLEMENTAR: Record<string, number> = {
+  "Formação Humanística": 1, "Direito Eleitoral": 2, "Direito Ambiental|Disciplinas Complementares": 3,
+  "Direito do Consumidor": 4, "Direito da Criança e do Adolescente": 5, "Direitos Humanos": 6,
+  "Direito Processual Civil|Processo Coletivo": 7, "Direito Administrativo|Defesa do Patrimônio Público": 8,
+  "Direito Processual Civil|Fazenda Pública em Juízo": 9, "Direito Tributário|Direito Financeiro": 10,
+  "Direito Tributário|Reforma Tributária": 11, "Direito Penal|Criminologia": 12, "Direito Ambiental|Direito Urbanístico": 13,
+};
+export function prioridadeComplementar(i: { materia: string; curso: string | null }) {
+  return PRIORIDADE_COMPLEMENTAR[`${i.materia}|${i.curso}`] ?? PRIORIDADE_COMPLEMENTAR[i.materia] ?? 99;
+}
+
 /** Ordem das aulas novas: primeiro o que sobrou do Intensivo I, depois as matérias intercaladas. */
 export function ordenarIneditas<T extends ItemAgenda>(itens: T[], focoEnam = false): T[] {
   if (focoEnam) {
@@ -88,16 +103,22 @@ export function ordenarIneditas<T extends ItemAgenda>(itens: T[], focoEnam = fal
     return [...ordenarIneditas(enam), ...ordenarIneditas(resto)];
   }
   const peso = (c: string | null) => (c === "Intensivo I" ? 0 : c === "Intensivo II" ? 1 : 2);
-  const ordenados = [...itens].sort((a, b) =>
+  const ordenados = [...itens].filter((i) => peso(i.curso) < 2 || prioridadeComplementar(i) < 99).sort((a, b) =>
     peso(a.curso) - peso(b.curso) || a.materia.localeCompare(b.materia) || (a.curso ?? "").localeCompare(b.curso ?? "") || (a.aula ?? 0) - (b.aula ?? 0));
   const primeiro = ordenados.filter((i) => peso(i.curso) === 0);
   // Intercala por matéria: uma aula de cada, girando, para não passar dias seguidos na mesma.
   const filas = new Map<string, T[]>();
   for (const i of ordenados.filter((i) => peso(i.curso) > 0)) filas.set(i.materia, [...(filas.get(i.materia) ?? []), i]);
-  const grupos = [...filas.values()].sort((a, b) => b.length - a.length);
+  const grupos = [...filas.values()].filter((g) => peso(g[0].curso) === 1).sort((a, b) => b.length - a.length);
   const resto: T[] = [];
   while (grupos.some((g) => g.length)) for (const g of grupos) if (g.length) resto.push(g.shift()!);
-  return [...primeiro, ...resto];
+  // Complementares: em ordem de importância nos editais (TJMG + TJBA), uma de cada vez, intercaladas com o Intensivo II
+  const comp = ordenados.filter((i) => peso(i.curso) === 2)
+    .sort((a, b) => prioridadeComplementar(a) - prioridadeComplementar(b) || (a.curso ?? "").localeCompare(b.curso ?? "") || (a.aula ?? 0) - (b.aula ?? 0));
+  const mistura: T[] = [];
+  let k = 0;
+  for (const r of resto) { mistura.push(r); if (++k % 2 === 0 && comp.length) mistura.push(comp.shift()!); }
+  return [...primeiro, ...mistura, ...comp];
 }
 
 export function periodosDoDia(cfg: ConfigAgenda, dia: Date): Periodo[] {

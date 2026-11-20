@@ -71,7 +71,7 @@ export interface NovoItem {
 }
 
 let conexao: Promise<Database> | null = null;
-function db() {
+export function db() {
   conexao ??= Database.load("sqlite:verlex.db").then(async (d) => {
     await d.execute("PRAGMA foreign_keys = ON");
     return d;

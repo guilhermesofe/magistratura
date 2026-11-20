@@ -8,7 +8,7 @@ use std::time::{SystemTime, UNIX_EPOCH};
 use tauri::{ipc::Response, AppHandle, Manager};
 
 /// Formatos aceitos na biblioteca.
-const EXTENSOES: &[&str] = &["pdf", "docx", "mp3", "m4a", "wav", "ogg", "webm", "png", "jpg", "jpeg", "webp", "gif"];
+const EXTENSOES: &[&str] = &["glb", "pdf", "docx", "mp3", "m4a", "wav", "ogg", "webm", "png", "jpg", "jpeg", "webp", "gif"];
 
 /// A pasta mantém o nome "pdfs" de quando só havia PDFs, para não mover arquivos já guardados.
 fn pasta_pdfs(app: &AppHandle) -> Result<PathBuf, String> {

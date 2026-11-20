@@ -1,16 +1,16 @@
 import { useEffect, useMemo, useState } from "react";
-import { Award, Check, Lock, Pause, Play, Shield, Star, Trophy, X } from "lucide-react";
+import { Award, Check, Hourglass, Lock, Pause, Play, Shield, Star, Trophy, X } from "lucide-react";
 import type { ItemFila, Materia } from "../db";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { dataLocal } from "../sm2";
 import { CONQUISTAS, PERFIL_VAZIO, concluirFase, faseAtual, fasesDoDia, nivel, semana, vencerDia, xpDaFase, type EstadoDia, type Fase, type Perfil } from "../trilha";
-import MetodoRevisao from "./MetodoRevisao";
-import TreinoNumeros from "./TreinoNumeros";
 import Questoes from "./Questoes";
-import DesafioDoDia from "./DesafioDoDia";
 import Treino from "./Treino";
 import PraticaSentenca from "./PraticaSentenca";
-import Flashcards from "./Flashcards";
+import Arena, { useMaterial } from "./jogos/Arena";
+import NumeroTese, { rotuloJuris } from "./jogos/NumeroTese";
+import { jurisDaAula } from "./jogos/Palacio";
+import { aulasVistas } from "../conteudo";
 
 const CHAVE_PERFIL = "trilha.perfil";
 const chaveDia = (d: string) => `trilha.dia.${d}`;
@@ -39,12 +39,20 @@ export default function TrilhaDoDia({ fila, onIniciar, onErro, onFechar }: {
     salvarPreferencia(CHAVE_PERFIL, JSON.stringify(p)).catch(() => {});
   };
 
+  // Cronômetro do jogo: o tempo do dia (5h30 nos dias úteis, 7h no fim de semana) corre só com a trilha aberta e sem pausa
+  const fds = [0, 6].includes(new Date().getDay());
+  const limite = (fds ? 420 : 330) * 60;
+  const [usados, setUsados] = useState(0);
+  useEffect(() => { lerPreferencia(`trilha.tempo.${hoje}`).then((v) => v && setUsados(Number(v))).catch(() => {}); }, [hoje]);
+  useEffect(() => {
+    if (estado.pausado) return;
+    const i = setInterval(() => setUsados((u) => { const n = u + 5; salvarPreferencia(`trilha.tempo.${hoje}`, String(n)).catch(() => {}); return n; }), 5000);
+    return () => clearInterval(i);
+  }, [estado.pausado, hoje]);
+  const resta = Math.max(0, limite - usados);
   const atual = faseAtual(fases, estado);
   const aula = fila.find((i) => i.status === "inedita");
   const revisao = fila.find((i) => i.status === "revisao");
-  // Só o que já foi visto: matérias das revisões (aulas já assistidas)
-  const materiasVistas = useMemo(() => [...new Set(fila.filter((i) => i.status === "revisao").map((i) => i.materia))], [fila]);
-  const idsVistos = fila.filter((i) => i.status === "revisao").map((i) => i.id);
 
   function terminar(f: Fase, est: number) {
     const e = { ...estado, feitas: { ...estado.feitas, [f.id]: est } };
@@ -78,6 +86,10 @@ export default function TrilhaDoDia({ fila, onIniciar, onErro, onFechar }: {
             <span title="Sequência de dias">🔥 {perfil.sequencia} {perfil.sequencia === 1 ? "dia" : "dias"}</span>
             <span title="Escudo da semana: cobre 1 dia perdido" className={escudoDisponivel ? "text-brass" : "text-ink-3"}><Shield size={15} className="inline" /> {escudoDisponivel ? "escudo pronto" : "escudo usado"}</span>
             <span><Star size={15} className="inline text-brass" /> {estrelasHoje}/{fases.length * 3}</span>
+            <span title="Tempo de jogo que ainda resta hoje" className={`flex items-center gap-1 font-mono tabular-nums ${resta < 1800 ? "text-[#c0392b]" : ""}`}>
+              <Hourglass size={15} className="text-brass" /> {Math.floor(resta / 3600)}h{String(Math.floor((resta % 3600) / 60)).padStart(2, "0")}
+              <span className="h-1.5 w-20 overflow-hidden rounded-full bg-sunken"><span className="block h-full bg-brass" style={{ width: `${(resta / limite) * 100}%` }} /></span>
+            </span>
             <button onClick={() => { const pausado = !estado.pausado; salvar({ ...estado, pausado }, perfil); const i = faseAtual(fases, estado); setAberta(!pausado && i < fases.length ? fases[i] : null); }} className="rounded-md border border-line px-3 py-1.5">
               {estado.pausado ? <><Play size={14} className="inline" /> Retomar de onde parei</> : <><Pause size={14} className="inline" /> Pausar</>}
             </button>
@@ -100,7 +112,8 @@ export default function TrilhaDoDia({ fila, onIniciar, onErro, onFechar }: {
                 <button onClick={() => setAvaliar(aberta)} className="rounded-md bg-ink px-3 py-1.5 text-[13px] text-paper">Concluir fase</button>
               </div>
             </div>
-            <ConteudoFase f={aberta} aula={aula} revisao={revisao} materiasVistas={materiasVistas} idsVistos={idsVistos} onIniciar={onIniciar} onErro={onErro} />
+            {resta <= 0 && <p className="mb-3 rounded-lg bg-[#c0392b]/10 p-3 text-[13px]">Acabou o tempo de hoje. Conclua a fase em que está; o que sobrar não passa para amanhã.</p>}
+            <ConteudoFase key={aberta.id} f={aberta} aula={aula} revisao={revisao} onIniciar={onIniciar} onErro={onErro} onJogoFim={(e) => terminar(aberta, Math.max(1, Math.min(3, e)))} />
           </section>
         ) : (
           <Mapa fases={fases} estado={estado} atual={atual} onAbrir={setAberta} />
@@ -181,13 +194,37 @@ function Mapa({ fases, estado, atual, onAbrir }: { fases: Fase[]; estado: Estado
   );
 }
 
-function ConteudoFase({ f, aula, revisao, materiasVistas, idsVistos, onIniciar, onErro }: {
-  f: Fase; aula?: ItemFila; revisao?: ItemFila; materiasVistas: string[]; idsVistos: number[]; onIniciar: (i: ItemFila) => void; onErro: (e: string) => void;
+/** Questões e chefão: só das aulas já vistas ou revisadas. */
+function QuestoesVistas({ onErro }: { onErro: (e: string) => void }) {
+  const [ids, setIds] = useState<number[] | null>(null);
+  useEffect(() => { aulasVistas().then((a) => setIds(a.map((x) => x.id))).catch(() => setIds([])); }, []);
+  if (!ids) return null;
+  return ids.length ? <Questoes onErro={onErro} pedido={{ tipo: "aulas", itemIds: ids }} /> : <p className="p-6 text-center text-ink-3">Ainda não há aula vista para gerar questões.</p>;
+}
+
+/** Jurisprudência do dia: 3 decisões vigentes do assunto da revisão e, em seguida, o cofre dos números. */
+function JurisDoDia({ itemId, onFim }: { itemId?: number; onFim: (e: number) => void }) {
+  const m = useMaterial(itemId ? [itemId] : undefined);
+  const [lidas, setLidas] = useState(false);
+  if (!m) return null;
+  const ligadas = m.aulas[0] ? jurisDaAula(m.aulas[0], m.juris) : [];
+  const tres = (ligadas.length ? ligadas : m.juris).slice(0, 3);
+  if (!lidas && tres.length) return (
+    <div className="flex flex-col gap-3">
+      {tres.map((j) => <div key={j.id} className="jogo-palco rounded-xl p-4 text-[#eef3ee]"><div className="font-mono text-[12px] text-[#7cc4ff]">{rotuloJuris(j)} · vigente · {j.assunto}</div><p className="mt-1 text-[15px] leading-relaxed">{j.enunciado}</p></div>)}
+      <button onClick={() => setLidas(true)} className="self-end rounded-lg bg-ink px-5 py-2 text-paper">Li as três: abrir o cofre dos números →</button>
+    </div>
+  );
+  return <NumeroTese decisoes={m.juris} rodadas={8} onFim={(e) => onFim(e)} />;
+}
+
+function ConteudoFase({ f, aula, revisao, onIniciar, onErro, onJogoFim }: {
+  f: Fase; aula?: ItemFila; revisao?: ItemFila; onIniciar: (i: ItemFila) => void; onErro: (e: string) => void; onJogoFim: (estrelas: number) => void;
 }) {
   const vazio = (t: string) => <p className="rounded-lg border border-dashed border-line p-6 text-center text-ink-3">{t}</p>;
   switch (f.id) {
     case "aquecimento":
-      return revisao ? <Flashcards itemId={revisao.id} onErro={onErro} /> : vazio("Sem flashcards vencidos hoje: siga para a próxima fase.");
+      return <Arena itemIds={revisao ? [revisao.id] : undefined} sorteio={1} onFim={onJogoFim} />;
     case "aula":
       return aula ? (
         <div className="rounded-lg border border-line p-6">
@@ -198,17 +235,16 @@ function ConteudoFase({ f, aula, revisao, materiasVistas, idsVistos, onIniciar, 
         </div>
       ) : vazio("Nenhuma aula nova na fila.");
     case "revisao":
-      return revisao ? <MetodoRevisao itemId={revisao.id} titulo={revisao.titulo} revisoesFeitas={0} onErro={onErro} /> : vazio("Nenhuma revisão vencida hoje.");
+      return revisao ? <Arena itemIds={[revisao.id]} sorteio={3} onFim={onJogoFim} /> : <Arena sorteio={2} onFim={onJogoFim} />;
     case "juris":
-      return <TreinoNumeros materias={materiasVistas} />;
+      return <JurisDoDia itemId={revisao?.id} onFim={onJogoFim} />;
     case "questoes":
-      return idsVistos.length ? <Questoes onErro={onErro} pedido={{ tipo: "aulas", itemIds: idsVistos }} /> : vazio("Ainda não há aula revisada para gerar questões.");
+    case "chefao":
+      return <QuestoesVistas onErro={onErro} />;
     case "arena":
-      return <DesafioDoDia onErro={onErro} />;
+      return <Arena onFim={onJogoFim} />;
     case "oral":
     case "escrita":
       return f.nome.startsWith("Sentença") ? <PraticaSentenca onErro={onErro} /> : <Treino onErro={onErro} />;
-    case "chefao":
-      return idsVistos.length ? <Questoes onErro={onErro} pedido={{ tipo: "aulas", itemIds: idsVistos }} /> : vazio("Sem matéria vista ainda para o simulado.");
   }
 }
