@@ -391,8 +391,14 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     });
 
     // ---------- interiores (mesma cena, sob o livro): um corredor por prédio, com os cômodos das matérias dos dois lados ----------
-    function construirInteriores(lugar: Map<string, { e: Estrutura; andar: number }>) {
+    function construirInteriores(lugar: Map<string, { e: Estrutura; andar: number }>, estruturasCastelo: Estrutura[] = []) {
       if (!mundo.livro) return;
+      const memo = new Map<string, THREE.MeshStandardMaterial>();
+      const matI = (nome: Parameters<typeof materialTextura>[0], rx: number, ry: number) => {
+        const k = `${nome}|${Math.max(1, Math.round(rx))}|${Math.max(1, Math.round(ry))}`;
+        if (!memo.has(k)) memo.set(k, materialTextura(nome, Math.max(1, Math.round(rx)), Math.max(1, Math.round(ry))));
+        return memo.get(k)!;
+      };
       const u = mundo.olhos; // altura dos olhos = a régua dos interiores
       const base = mundo.livro.min.y - 400;
       const porPredio = new Map<Estrutura, { mt: string; andar: number }[]>();
@@ -408,36 +414,35 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         else alas.push({ nome: e.nome ?? "Instalação", entrada: c, comodos: l.sort((a, b) => a.andar - b.andar).map((x) => ({ mt: x.mt, rotulo: x.mt })) });
       }
       if (centros.length) mundo.centroCastelo = centros.reduce((a, b) => a.add(b), new THREE.Vector3()).multiplyScalar(1 / centros.length);
-      if (castelo.length) alas.unshift({ nome: "Castelo da Magistratura", entrada: mundo.portaria ?? mundo.centroCastelo!, comodos: castelo.sort((a, b) => a.andar - b.andar || a.nome.localeCompare(b.nome)).map((x) => ({ mt: x.mt, rotulo: `${x.mt} · ${x.nome}${x.andar > 1 ? ` · ${x.andar}º andar` : ""}` })) });
 
       const W = u * 8, D = u * 8, H = u * 2.6, CW = u * 3.2; // cômodo, pé-direito e largura do corredor
       const portas: { entrada: THREE.Vector3; inicio: THREE.Vector3; saida: THREE.Vector3; olhar: THREE.Vector3 }[] = [];
-      alas.forEach((ala, k) => {
+      alas.forEach((ala, k0) => { const k = k0 + 1;
         const g = new THREE.Group(); g.position.set(k * u * 120, base, 0); cena.scene.add(g);
         const metade = Math.ceil(ala.comodos.length / 2), L = Math.max(2, metade) * W + u * 6;
-        const piso = new THREE.Mesh(new THREE.PlaneGeometry(CW, L), materialTextura("tabuas", 1, L / CW)); piso.rotation.x = -Math.PI / 2; piso.position.set(0, 0, -L / 2); g.add(piso);
+        const piso = new THREE.Mesh(new THREE.PlaneGeometry(CW, L), matI("tabuas", 1, L / CW)); piso.rotation.x = -Math.PI / 2; piso.position.set(0, 0, -L / 2); g.add(piso);
         const teto = piso.clone(); teto.rotation.x = Math.PI / 2; teto.position.y = H; g.add(teto);
         // paredes do corredor, com vãos de porta para cada cômodo
-        const parede = (x: number, z0: number, z1: number) => { const m = new THREE.Mesh(new THREE.BoxGeometry(0.2, H, z1 - z0), materialTextura("parede2", (z1 - z0) / (u * 3), 1)); m.position.set(x, H / 2, -(z0 + z1) / 2); g.add(m); };
+        const parede = (x: number, z0: number, z1: number) => { const m = new THREE.Mesh(new THREE.BoxGeometry(0.2, H, z1 - z0), matI("parede2", (z1 - z0) / (u * 3), 1)); m.position.set(x, H / 2, -(z0 + z1) / 2); g.add(m); };
         [-1, 1].forEach((lado) => {
           let z = 0;
           for (let i = 0; i < metade; i++) { const zc = u * 3 + i * W + W / 2; parede(lado * CW / 2, z, zc - u * 0.8); z = zc + u * 0.8; }
           parede(lado * CW / 2, z, L);
         });
-        const fundo = new THREE.Mesh(new THREE.BoxGeometry(CW, H, 0.2), materialTextura("parede2", 1, 1)); fundo.position.set(0, H / 2, -L); g.add(fundo);
+        const fundo = new THREE.Mesh(new THREE.BoxGeometry(CW, H, 0.2), matI("parede2", 1, 1)); fundo.position.set(0, H / 2, -L); g.add(fundo);
         // porta de saída, no começo do corredor (brilha)
         const saida = new THREE.Mesh(new THREE.BoxGeometry(CW * 0.7, H * 0.85, 0.1), new THREE.MeshStandardMaterial({ color: 0xffe2a0, emissive: 0xffc060, emissiveIntensity: 1.2 }));
         saida.position.set(0, H * 0.42, 0.05); g.add(saida);
         const ps = placa(`Saída · ${ala.nome}`, { tamanho: u * 0.9, largura: 640 }); ps.position.set(0, H * 0.95, 0.3); g.add(ps);
-        for (let i = 0; i < 1 + Math.floor(L / (u * 6)); i++) { const l = new THREE.PointLight(0xffd8a0, 8, u * 10, 1.6); l.position.set(0, H * 0.85, -i * u * 6 - u * 2); g.add(l); }
+        
         // cômodos dos dois lados
         ala.comodos.forEach((c, i) => {
           const lado = i % 2 ? 1 : -1, zc = u * 3 + Math.floor(i / 2) * W + W / 2, cx = lado * (CW / 2 + W / 2);
-          const pisoC = new THREE.Mesh(new THREE.PlaneGeometry(W, D), materialTextura("tabuas", W / (u * 3), D / (u * 3))); pisoC.rotation.x = -Math.PI / 2; pisoC.position.set(cx, 0, -zc); g.add(pisoC);
+          const pisoC = new THREE.Mesh(new THREE.PlaneGeometry(W, D), matI("tabuas", W / (u * 3), D / (u * 3))); pisoC.rotation.x = -Math.PI / 2; pisoC.position.set(cx, 0, -zc); g.add(pisoC);
           const tetoC = pisoC.clone(); tetoC.rotation.x = Math.PI / 2; tetoC.position.y = H * 1.2; g.add(tetoC);
-          const pc = (w: number, d: number, x: number, z: number) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, H * 1.2, d), materialTextura("muralha", Math.max(w, d) / (u * 3), 1)); m.position.set(x, H * 0.6, -z); g.add(m); };
+          const pc = (w: number, d: number, x: number, z: number) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, H * 1.2, d), matI("muralha", Math.max(w, d) / (u * 3), 1)); m.position.set(x, H * 0.6, -z); g.add(m); };
           pc(0.2, D, cx + lado * W / 2, zc); pc(W, 0.2, cx, zc - D / 2); pc(W, 0.2, cx, zc + D / 2);
-          const luz = new THREE.PointLight(0xffd8a0, 14, W * 1.5, 1.6); luz.position.set(cx, H, -zc); g.add(luz);
+          
           const aceso = porMateria.has(c.mt);
           const pl = placa(c.rotulo + (aceso ? "" : " · ainda não estudada"), { tamanho: u * 0.8, largura: 700, cor: aceso ? "#f5d98f" : "#8a8a80" });
           pl.position.set(lado * (CW / 2 - 0.05), H * 0.85, -zc); g.add(pl); // placa sobre a porta, no corredor
@@ -448,12 +453,108 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         portas.push({ entrada: ala.entrada, inicio, saida: new THREE.Vector3(0, 0, 0).add(g.position), olhar: new THREE.Vector3(0, u, -u * 4).add(g.position) });
       });
 
+      // o castelo por dentro segue a planta de fora: anel de corredores pela muralha e uma sala redonda em cada torre, com andares
+      if (castelo.length && mundo.centroCastelo) {
+        const doCasteloE = [...porPredio.keys()].filter(doCastelo);
+        const todas = estruturasCastelo.length ? estruturasCastelo : doCasteloE;
+        const cc = mundo.centroCastelo;
+        const ang = (e: Estrutura) => { const c = e.caixa.getCenter(new THREE.Vector3()); return Math.atan2(c.z - cc.z, c.x - cc.x); };
+        const anel = [...todas].sort((a, b) => ang(a) - ang(b));
+        const pts0 = anel.map((e) => e.caixa.getCenter(new THREE.Vector3()).sub(cc).setY(0));
+        const dmed = pts0.reduce((acc, p, i) => acc + p.distanceTo(pts0[(i + 1) % pts0.length]), 0) / pts0.length;
+        const S = (u * 16) / Math.max(dmed, 0.001); // escala: entre duas torres vizinhas, ~16 passos
+        const g = new THREE.Group(); g.position.set(-u * 200, base, 0); cena.scene.add(g);
+        const pts = pts0.map((p) => p.clone().multiplyScalar(S));
+        const HT = H * 1.25, R = u * 4.2;
+        const salaDe = new Map<Estrutura, { mt: string; andar: number }[]>();
+        for (const x of castelo) { const e = anel.find((q) => q.nome === x.nome); if (e) salaDe.set(e, [...(salaDe.get(e) ?? []), { mt: x.mt, andar: x.andar }]); }
+        // pátio central a céu aberto: o vão no meio do castelo
+        const forma = new THREE.Shape(pts.map((p) => new THREE.Vector2(p.x * 0.78, -p.z * 0.78)));
+        const patio = new THREE.Mesh(new THREE.ShapeGeometry(forma), new THREE.MeshStandardMaterial({ color: 0x5a7a46, roughness: 1 }));
+        patio.rotation.x = -Math.PI / 2; patio.position.y = -0.02; patio.userData.piso = true; g.add(patio);
+        const solPatio = new THREE.DirectionalLight(0xfff2d8, 0.9); solPatio.position.set(0, H * 6, 0); solPatio.target.position.set(0, 0, 0); g.add(solPatio, solPatio.target);
+        // corredores do anel (de uma torre à seguinte)
+        pts.forEach((a, i) => {
+          const b = pts[(i + 1) % pts.length], dir = b.clone().sub(a), L = dir.length() - R * 1.6; if (L <= 0) return;
+          const meio = a.clone().add(b).multiplyScalar(0.5), giro = Math.atan2(dir.x, dir.z);
+          const seg = new THREE.Group(); seg.position.copy(meio); seg.rotation.y = giro; g.add(seg);
+          const piso = new THREE.Mesh(new THREE.PlaneGeometry(CW, L), matI("tabuas", 1, L / CW)); piso.rotation.x = -Math.PI / 2; piso.userData.piso = true; seg.add(piso);
+          const teto = piso.clone(); teto.rotation.x = Math.PI / 2; teto.position.y = H; seg.add(teto);
+          // parede de fora inteira; a de dentro (voltada ao pátio) com janelas
+          const ladoPatio = (() => { const n = new THREE.Vector3(Math.cos(giro), 0, -Math.sin(giro)); return n.dot(meio.clone().negate()) > 0 ? 1 : -1; })();
+          [-1, 1].forEach((l) => {
+            if (l !== ladoPatio) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.2, H, L), matI("muralha", L / (u * 3), 1)); m.position.set(l * CW / 2, H / 2, 0); seg.add(m); return; }
+            const nJ = Math.max(1, Math.floor(L / (u * 4))), passo = L / nJ;
+            for (let q = 0; q < nJ; q++) {
+              const z0 = -L / 2 + q * passo;
+              const peit = new THREE.Mesh(new THREE.BoxGeometry(0.2, H * 0.35, passo), matI("muralha", passo / (u * 3), 0.35)); peit.position.set(l * CW / 2, H * 0.175, z0 + passo / 2); seg.add(peit);
+              const verga = new THREE.Mesh(new THREE.BoxGeometry(0.2, H * 0.25, passo), matI("muralha", passo / (u * 3), 0.25)); verga.position.set(l * CW / 2, H * 0.875, z0 + passo / 2); seg.add(verga);
+              const pilar = new THREE.Mesh(new THREE.BoxGeometry(0.2, H * 0.4, passo * 0.35), matI("muralha", 0.4, 0.4)); pilar.position.set(l * CW / 2, H * 0.55, z0 + passo * 0.175); seg.add(pilar);
+            }
+          });
+          /* sem luz pontual: muitas derrubam a fluidez */
+        });
+        // salas redondas nas torres (e salas na portaria e na muralha), com os andares empilhados
+        anel.forEach((e, i) => {
+          const c = pts[i], salas = (salaDe.get(e) ?? []).sort((a, b) => a.andar - b.andar), nAnd = Math.max(1, ...salas.map((x) => x.andar));
+          for (let andar = 1; andar <= nAnd; andar++) {
+            const y = (andar - 1) * HT * 1.4;
+            const sala = new THREE.Group(); sala.position.set(c.x, y, c.z); g.add(sala);
+            const piso = new THREE.Mesh(new THREE.CircleGeometry(R, 28), matI("tabuas", 3, 3)); piso.rotation.x = -Math.PI / 2; piso.userData.piso = true; sala.add(piso);
+            const teto = piso.clone(); teto.rotation.x = Math.PI / 2; teto.position.y = HT; sala.add(teto);
+            // parede redonda com vão de porta voltado para o centro (o corredor) no térreo
+            const vao = andar === 1 ? 0.55 : 0, rumo = Math.atan2(-c.x, -c.z);
+            const pr = new THREE.Mesh(new THREE.CylinderGeometry(R, R, HT, 32, 1, true, rumo + vao / 2 + Math.PI / 2, Math.PI * 2 - vao), matI("muralha", 6, 1));
+            (pr.material as THREE.MeshStandardMaterial).side = THREE.DoubleSide; pr.position.y = HT / 2; sala.add(pr);
+            /* sem luz pontual: muitas derrubam a fluidez */
+            const s0 = salas.find((x) => x.andar === andar);
+            const texto = s0 ? `${s0.mt}${porMateria.has(s0.mt) ? "" : " · ainda não estudada"}` : "(cômodo livre)";
+            const pl = placa(`${e.nome ?? ""}${nAnd > 1 ? ` · ${andar}º andar` : ""}`, { tamanho: u * 0.8, largura: 700 }); pl.position.set(0, HT * 0.92, 0); sala.add(pl);
+            const pl2 = placa(texto, { tamanho: u * 1.2, largura: 700, cor: s0 && porMateria.has(s0.mt) ? "#f5d98f" : "#8a8a80" }); pl2.position.set(0, HT * 0.62, 0); sala.add(pl2);
+            // escada em caracol de verdade, encostada na parede (do lado oposto à porta), até o andar de cima
+            if (andar < nAnd) {
+              const n = 16, subida = HT * 1.4, giroTotal = Math.PI * 1.5, r = R * 0.62;
+              for (let k = 0; k < n; k++) {
+                const a = rumo + Math.PI * 0.35 + (k / n) * giroTotal;
+                const degrau = new THREE.Mesh(new THREE.BoxGeometry(u * 0.9, subida / n, u * 1.5), matI("tabuas", 1, 1));
+                degrau.position.set(Math.sin(a) * r, (k + 0.5) * (subida / n), Math.cos(a) * r);
+                degrau.rotation.y = a; degrau.userData.piso = true; sala.add(degrau);
+              }
+              const corrimao = new THREE.Mesh(new THREE.CylinderGeometry(u * 0.12, u * 0.12, subida + HT * 0.3, 10), matI("tabuas", 1, 2));
+              corrimao.position.set(0, subida / 2, 0); sala.add(corrimao); // eixo central da escada
+            }
+          }
+        });
+        // a entrada do castelo por dentro fica na portaria (ou na primeira sala do anel)
+        const iPort = Math.max(0, anel.findIndex((e) => e.nome === "Portaria"));
+        const cp = pts[iPort], foraP = cp.clone().normalize();
+        const saidaLocal = cp.clone().add(foraP.clone().multiplyScalar(R * 0.85));
+        const saidaM = new THREE.Mesh(new THREE.BoxGeometry(u * 2, H * 0.9, 0.1), new THREE.MeshStandardMaterial({ color: 0xffe2a0, emissive: 0xffc060, emissiveIntensity: 1.2 }));
+        saidaM.position.set(saidaLocal.x, H * 0.45, saidaLocal.z); saidaM.lookAt(new THREE.Vector3(0, H * 0.45, 0)); g.add(saidaM);
+        const ps = placa("Saída · Castelo da Magistratura", { tamanho: u * 0.9, largura: 700 }); ps.position.set(saidaLocal.x, H * 1.05, saidaLocal.z); g.add(ps);
+        g.updateMatrixWorld(true);
+        const inicio = cp.clone().add(foraP.clone().multiplyScalar(R * 0.4)).setY(u).add(g.position);
+        portas.unshift({ entrada: mundo.portaria ?? cc, inicio, saida: saidaLocal.clone().add(g.position), olhar: new THREE.Vector3(0, u, 0).add(g.position) });
+      }
+
       // portas: chegar à entrada de um prédio (andando) leva ao corredor dele; a porta de saída devolve para fora, de frente para o prédio
       const fade = document.createElement("div");
       Object.assign(fade.style, { position: "absolute", inset: "0", background: "#000", opacity: "0", transition: "opacity .25s", pointerEvents: "none" });
       ref.current?.appendChild(fade);
       const piscar = (f: () => void) => { fade.style.opacity = "1"; setTimeout(() => { f(); fade.style.opacity = "0"; }, 260); };
       let atual = -1, ocupado = false;
+      const chaoInterior: THREE.Object3D[] = [];
+      cena.scene.traverse((o) => { if (o.userData.piso) chaoInterior.push(o); });
+      const rayI = new THREE.Raycaster();
+      cena.animar.push(() => {
+        if (!mundo.ativo || mundo.onde !== "dentro") return;
+        const c = cena.camera.position;
+        rayI.set(new THREE.Vector3(c.x, c.y + u * 0.45, c.z), new THREE.Vector3(0, -1, 0)); // pisa no degrau logo abaixo dos pés
+        const h = rayI.intersectObjects(chaoInterior, false)[0];
+        if (!h) return;
+        const dy = h.point.y + u - c.y;
+        c.y += dy * 0.35; cena.controls.target.y += dy * 0.35;
+      });
       cena.animar.push(() => {
         if (!mundo.ativo || ocupado) return;
         const c = cena.camera.position;
@@ -491,7 +592,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         if (Math.hypot(c.x - p.x, c.z - p.z) < (modelo ? 12 : 9) && c.y < p.y + 6) { entrou = true; tocar("virar"); onSala(mt); return; }
       }
     });
-    if (estruturas) construirInteriores(lugar);
+    if (estruturas) construirInteriores(lugar, estruturas.filter((e) => /^(Torre|Portaria|Muralha)/.test(e.nome ?? "")));
     // fios entre os cômodos (torres): decisões vigentes que ligam uma matéria a outra
     const lig = ligacoesEntreMaterias(porMateria, m.juris);
 
