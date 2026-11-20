@@ -20,7 +20,7 @@ const ROT: Record<Tipo, string> = { tema: "Tema", subitem: "Subitem", detalhe: "
  * atribuir cada tema, subitem, conceito e decisão a um móvel ou ponto da cripta. Escolha no painel e clique na sala;
  * depois, arraste para ajustar. Tudo fica salvo.
  */
-export default function SalaAtribuir({ cena, arquivo, juris, nome, subtitulo }: { cena: Cena; arquivo: string; juris: JurisJogo[]; nome: string; subtitulo: string }) {
+export default function SalaAtribuir({ cena, arquivo, juris, nome, subtitulo, materia = "Direito Penal" }: { cena: Cena; arquivo: string; juris: JurisJogo[]; nome: string; subtitulo: string; materia?: string }) {
   const [aulas, setAulas] = useState<AulaSala[]>([]);
   const [pos, setPos] = useState<Record<string, [number, number, number]>>({});
   const [carregado, setCarregado] = useState(false);
@@ -51,13 +51,13 @@ export default function SalaAtribuir({ cena, arquivo, juris, nome, subtitulo }: 
       a.conceitos.forEach(([t, d], q) => out.push({ id: `a${a.aula}-c${q}`, tipo: "conceito", texto: t, detalhe: d, aula: a.aula, nivel: 0 }));
       // decisões vigentes que tratam do assunto da aula (palavras do sumário em comum)
       const alvo = termos([a.titulo, ...a.temas.flatMap((t) => [t.t, ...t.sub.map((s) => s.t)])].join(" "));
-      juris.filter((j) => j.materia === "Direito Penal")
+      juris.filter((j) => j.materia === materia)
         .map((j) => ({ j, n: [...termos(j.assunto + " " + j.enunciado)].filter((p) => alvo.has(p)).length }))
         .filter((x) => x.n >= 3).sort((x, y) => y.n - x.n).slice(0, 4)
         .forEach(({ j }) => out.push({ id: `a${a.aula}-j${j.id}`, tipo: "juris", texto: rotuloJuris(j), detalhe: j.enunciado, aula: a.aula, nivel: 0 }));
     }
     return out;
-  }, [aulas, juris]);
+  }, [aulas, juris, materia]);
   const porId = useMemo(() => new Map(itens.map((i) => [i.id, i])), [itens]);
 
   function desenhar(it: Item, p: [number, number, number]) {

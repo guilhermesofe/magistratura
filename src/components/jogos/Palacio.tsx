@@ -190,7 +190,7 @@ export const SUBSOLO = "Subsolo do Castelo";
 const ESTILO_SALA: Record<string, "cripta" | "biblioteca" | "pedra" | "nobre"> = { [SUBSOLO]: "cripta", "Direito Penal": "cripta", "Direito Civil": "biblioteca", "Direito Constitucional": "nobre", "Direito Processual Penal": "pedra" };
 /** Nome temático do cômodo (original, ligado ao estilo). */
 export const nomeDoComodo = (materia: string) => {
-  if (materia === SUBSOLO) return "St Olave's Church · Subsolo do Castelo";
+  if (materia === SUBSOLO) return "Cripta de Santo Olavo · Subsolo do Castelo";
   const e = ESTILO_SALA[materia] ?? (["biblioteca", "pedra", "nobre"] as const)[materia.length % 3];
   const m = (materia.startsWith("Direitos") ? "dos " : materia.startsWith("Formação") ? "da " : "do ") + materia;
   if (materia === "Direito Penal") return "Torre de Direito Penal";
@@ -236,7 +236,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       modeloReal("/modelos/cripta.glb?v=4", 1).then((cr) => {
         if (!cr) return;
         cr.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) { ms.userData = { clique: "subsolo" }; (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.DoubleSide; }); } });
-        const pl = placa("Subsolo · St Olave's Church", { tamanho: 4, largura: 640 });
+        const pl = placa("Subsolo · Cripta de Santo Olavo · Constitucional I", { tamanho: 4, largura: 640 });
         const lz = new THREE.PointLight(0xffc070, 30, 60, 1.6);
         cena.scene.add(cr, pl, lz); cena.clicaveis.push(cr);
         // POSIÇÃO E TAMANHO FIXOS, escolhidos pelo estudante em 20/11/2026: sob a plataforma, ao lado do pilar de tijolos,
@@ -422,7 +422,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
   const [andar, setAndar] = useState<1 | 2>(1);
   type Andar = { nome: string; modelo: string | null; arquivo: string | null; curso: string };
   const ANDARES: Record<1 | 2, Andar> = materia === SUBSOLO
-    ? { 1: { nome: "St Olave's Church", modelo: "/modelos/cripta.glb?v=4", arquivo: null, curso: "" }, 2: { nome: "St Olave's Church", modelo: "/modelos/cripta.glb?v=4", arquivo: null, curso: "" } }
+    ? { 1: { nome: "Cripta de Santo Olavo", modelo: "/modelos/cripta.glb?v=4", arquivo: "constitucional-intensivo-i-1a5", curso: "Intensivo I · aulas 1 a 5" }, 2: { nome: "Cripta de Santo Olavo", modelo: "/modelos/cripta.glb?v=4", arquivo: "constitucional-intensivo-i-1a5", curso: "Intensivo I · aulas 1 a 5" } }
     : { 1: { nome: "Sala do 1º andar (provisória)", modelo: null, arquivo: "penal-intensivo-i", curso: "Intensivo I" }, 2: { nome: "Fortaleza de Najac", modelo: "/modelos/najac.glb?v=3", arquivo: "penal-intensivo-ii", curso: "Intensivo II" } };
   const andarAtual = ANDARES[andar];
   const [passo, setPasso] = useState(0);
@@ -638,7 +638,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     <div className="relative">
       <div ref={ref} className="h-[620px] w-full" />
       <button onClick={onVoltar} className="absolute left-4 top-4 flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><ArrowLeft size={14} /> Mapa dos palácios</button>
-      {ehCripta && cenaPronta && andarAtual.arquivo && <SalaAtribuir key={andarAtual.arquivo} cena={cenaPronta} arquivo={andarAtual.arquivo} nome={andarAtual.nome} subtitulo={`${andar}º andar da Torre de Direito Penal · ${andarAtual.curso}`} juris={juris} />}
+      {ehCripta && cenaPronta && andarAtual.arquivo && <SalaAtribuir key={andarAtual.arquivo} cena={cenaPronta} arquivo={andarAtual.arquivo} nome={andarAtual.nome} materia={materia === SUBSOLO ? "Direito Constitucional" : materia} subtitulo={materia === SUBSOLO ? `Subsolo do Castelo · Direito Constitucional · ${andarAtual.curso}` : `${andar}º andar da Torre de Direito Penal · ${andarAtual.curso}`} juris={juris} />}
       {ehCripta && materia !== SUBSOLO && (
         <div className="absolute left-4 top-14 z-20 flex flex-col gap-1 rounded-lg bg-black/60 p-1 text-[12px]">
           {([2, 1] as const).map((n) => ( /* 2º andar em cima, 1º embaixo */
