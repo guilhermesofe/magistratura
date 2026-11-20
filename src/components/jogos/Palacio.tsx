@@ -628,6 +628,21 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         }
         if (tirou) { geo.setIndex(novo); geo.computeBoundingSphere(); }
       });
+      { // a ponta do telhado vermelho original junto à torre SE (lado do portão) ficou pendurada: sai
+        obj.traverse((o) => {
+          const ms = o as THREE.Mesh; if (!ms.isMesh) return;
+          const geo = ms.geometry as THREE.BufferGeometry, pos = geo.attributes.position, uv = geo.attributes.uv, idx = geo.index; if (!pos || !uv || !idx) return;
+          const v = new THREE.Vector3(), novo: number[] = []; let tirou = 0;
+          for (let q = 0; q < idx.count; q += 3) {
+            const ids = [idx.getX(q), idx.getX(q + 1), idx.getX(q + 2)];
+            const bs = ids.map((id) => deB(v.fromBufferAttribute(pos, id).applyMatrix4(ms.matrixWorld)));
+            const ponta = bs.every((b) => b.x > -15.2 && b.x < -9.0 && b.y > 5.0 && b.y < 10.5 && b.z > 4.4 && b.z < 9.5) && ids.every((id) => { const uu = uv.getX(id), vv = uv.getY(id); return uu > 0.68 && uu < 0.83 && vv > 0.55 && vv < 0.87; });
+            if (ponta) { tirou++; continue; }
+            novo.push(...ids);
+          }
+          if (tirou) { geo.setIndex(novo); geo.computeBoundingSphere(); }
+        });
+      }
       // paredes novas com portas em arco (a moldura de pedras é a do portão, na escala da porta)
       const ESC_PORTA = 0.43;
       const Z2 = CHAO + 2.5; // piso do 2º andar
@@ -975,7 +990,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       // ---- o telhado vermelho de antes, no tamanho novo (alas oeste e sul, até a beira do pátio); na frente (portão) e no norte,
       // sem telhado: o piso do adarve, de pedra, estendido até o pátio. Tudo recortado em volta das torres.
       {
-        const RU0 = 0.695, RU1 = 0.815, RV0 = 0.58, RV1 = 0.84; // a telha vermelha na textura do castelo
+        const RU0 = 0.706, RU1 = 0.794, RV0 = 0.6, RV1 = 0.83; // só o miolo da faixa de telhas da textura (sem as bordas claras)
         const Z_FORA = 6.0, Z_DENTRO = CHAO + HPATIO, Z_ADARVE = 5.8, INC = 0.95, PASSO = 0.5;
         const noAdarve = (x: number, y: number) => (x > P.x1) || (y > P.y1 && x > P.x0); // frente (leste) e norte
         const noPatioR = (x: number, y: number) => x > P.x0 && x < P.x1 && y > P.y0 && y < P.y1;
@@ -997,7 +1012,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             continue;
           }
           // telhado: cada quadrado com uma "placa" da telha vermelha (a mesma do castelo)
-          const cs: [number, number, number, number][] = [[xa, ya, RU0, RV1], [xb, ya, RU1, RV1], [xb, yb, RU1, RV0], [xa, yb, RU0, RV0]];
+          // a repetição das telhas segue a grade (2 quadrados por placa), sem emenda no meio da placa
+          const du = (RU1 - RU0) / 2, dv = (RV1 - RV0) / 2, u0 = RU0 + (i % 2) * du, v0 = RV1 - (j % 2) * dv;
+          const cs: [number, number, number, number][] = [[xa, ya, u0, v0], [xb, ya, u0 + du, v0], [xb, yb, u0 + du, v0 - dv], [xa, yb, u0, v0 - dv]];
           for (const k of [0, 1, 2, 0, 2, 3]) { const [x, y, uu, vv] = cs[k]; const v = B(x, y, altura(x, y)); tPos.push(v.x, v.y, v.z); tUv.push(uu, vv); }
         }
         if (tPos.length) {
