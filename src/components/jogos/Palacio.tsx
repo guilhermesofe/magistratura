@@ -596,7 +596,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       // Assim não sobram bordas nem pedras soltas da construção antiga. Por fora, nada muda (o modelo original aparece inteiro).
       const ZTETO = 4.8, HPATIO = 6.5, ESPP = 0.26, ZTELHADO = 30;
       // ala sul: a água de fora (das janelinhas) é a original do modelo; a de dentro (até o pátio) é a nova
-      const SUL_ORIG = { x0: -24.0, x1: -15.2, y0: 6.92, y1: 8.6 }, Z_CUME_SUL = 9.07;
+      const SUL_ORIG = { x0: -24.4, x1: -13.5, y0: 6.92, y1: 8.6 } /* pontas escondidas nas torres dos cantos */, Z_CUME_SUL = 9.07;
       const naAguaOriginal = (x: number, y: number) => x > SUL_ORIG.x0 && x < SUL_ORIG.x1 && y > SUL_ORIG.y0 - 3 && y < SUL_ORIG.y1; // acima do teto dos cômodos, o miolo do modelo também sai (fica o telhado/adarve no tamanho novo)
       const MIOLO = { x0: -28.06, x1: -9.98, y0: 6.92, y1: 24.99 }; // por dentro das paredes de fora (medidas), com folga
       const PATIO = { x0: -22.5, x1: -15.5, y0: 12.5, y1: 19.5 };   // o vão interno, bem menor que o do modelo
@@ -608,7 +608,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         if (b.z < (noPatio ? CHAO + 0.12 : CHAO - 1) || b.z > ZTELHADO || b.x <= MIOLO.x0 || b.x >= MIOLO.x1 || b.y <= MIOLO.y0 || b.y >= MIOLO.y1) return false;
         if (noPortao(b.x, b.y) && b.z < ZTETO) return false;
         if (b.z <= ZTETO + 0.05) return true;
-        if (naAguaOriginal(b.x, b.y)) return false; // a água original das janelinhas fica
+        if (naAguaOriginal(b.x, b.y) && b.z > 5.4) return false; // a água original das janelinhas fica (só acima da muralha)
         return !cascas.some((c) => Math.hypot(b.x - c.x, b.y - c.y) < c.r); // acima do teto: as torres ficam
       };
       // sem as folhas de madeira do portão (e suas ferragens): tiram-se só os triângulos de madeira/ferro de dentro do túnel
@@ -640,7 +640,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           for (let q = 0; q < idx.count; q += 3) {
             const ids = [idx.getX(q), idx.getX(q + 1), idx.getX(q + 2)];
             const bs = ids.map((id) => deB(v.fromBufferAttribute(pos, id).applyMatrix4(ms.matrixWorld)));
-            const ponta = bs.every((b) => b.x > -15.2 && b.x < -9.0 && b.y > 5.0 && b.y < 14.6 && b.z > 4.4 && b.z < 9.5) && ids.every((id) => { const uu = uv.getX(id), vv = uv.getY(id); return uu > 0.68 && uu < 0.83 && vv > 0.55 && vv < 0.87; });
+            const ponta = bs.every((b) => b.x > -13.5 && b.x < -9.0 && b.y > 5.0 && b.y < 14.6 && b.z > 4.4 && b.z < 9.5) && ids.every((id) => { const uu = uv.getX(id), vv = uv.getY(id); return uu > 0.68 && uu < 0.83 && vv > 0.55 && vv < 0.87; });
             if (ponta) { tirou++; continue; }
             novo.push(...ids);
           }
@@ -1028,7 +1028,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           const dAdarve = Math.min(distRet(x, y, P.x1, MIOLO.x1, ADARVE_L_Y, MIOLO.y1), distRet(x, y, ADARVE_N_X, MIOLO.x1, P.y1, MIOLO.y1));
           return Math.min(Z_FORA + INC * dFora, Z_DEGRAU + INC * Math.max(0, dPatio - W_ANEL), Z_DEGRAU + INC * dAdarve); void Z_DENTRO; // o beiral encosta no nível de baixo do adarve
         };
-        const naTorre = (x: number, y: number) => TORRES.some((tw) => Math.hypot(x - tw.x, y - tw.y) < tw.casca - 0.3); // encosta na parede da torre sem passar dela
+        const naTorre = (x: number, y: number) => TORRES.some((tw) => Math.hypot(x - tw.x, y - tw.y) < tw.casca - 0.38); // encosta na parede da torre sem passar dela
         const tPos: number[] = [], tUv: number[] = [], aPos: number[] = [], aZ: number[] = [];
         const nx = Math.ceil((MIOLO.x1 - MIOLO.x0) / PASSO), ny = Math.ceil((MIOLO.y1 - MIOLO.y0) / PASSO);
         for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) {
@@ -1152,7 +1152,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
               bool portao = bq.x > uPortao.x && bq.x < uPortao.y && bq.y > uPortao.z && bq.y < uPortao.w && bq.z < uAnel2.y;
               bool patio = bq.x > uPatio.x && bq.x < uPatio.y && bq.y > uPatio.z && bq.y < uPatio.w;
               if (!portao && bq.z > (patio ? uAnel2.x : uAnel2.x - 1.2) && bq.z < uAnel2.z && bq.x > uAnel.x && bq.x < uAnel.y && bq.y > uAnel.z && bq.y < uAnel.w) {
-                bool casca = false; if (bq.z > uAnel2.y + 0.05 && bq.x > uSul.x && bq.x < uSul.y && bq.y > uSul.z && bq.y < uSul.w) casca = true; if (bq.z > uAnel2.y + 0.05) { for (int t = 0; t < 6; t++) { vec2 dt = bq.xy - uTorres[t].xy; if (dot(dt, dt) < uTorres[t].z * uTorres[t].z) casca = true; } }
+                bool casca = false; if (bq.z > 5.4 && bq.x > uSul.x && bq.x < uSul.y && bq.y > uSul.z && bq.y < uSul.w) casca = true; if (bq.z > uAnel2.y + 0.05) { for (int t = 0; t < 6; t++) { vec2 dt = bq.xy - uTorres[t].xy; if (dot(dt, dt) < uTorres[t].z * uTorres[t].z) casca = true; } }
                 if (!casca) discard; }
               for (int i = 0; i < ${N}; i++) { if (i >= uNVao) break; vec4 A = uVaoA[i]; vec4 Cq = uVaoC[i];
                 vec2 dd0 = bq.xy - A.xy; if (dot(dd0, dd0) > Cq.z * Cq.z) continue; vec4 Bq = uVaoB[i];
