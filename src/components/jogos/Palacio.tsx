@@ -272,7 +272,21 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         // modelos baixados costumam vir escuros: luz de preenchimento quente sobre o castelo
         const preenche = new THREE.PointLight(0xffe2b0, 2.5, 0, 0); preenche.position.set(CENTRO.x + 60, CENTRO.y + 120, CENTRO.z + 120); cena.scene.add(preenche);
         cena.scene.add(new THREE.AmbientLight(0xfff2e0, 0.6));
-        montarComodos(estruturasDoModelo(obj));
+        // modelo de peça única (ex.: castelo-ilha): as torres-cômodo vêm dos picos calculados no Blender (arquivo .json ao lado)
+        const json = modelo.replace(/\.glb(\?.*)?$/, ".json");
+        (modelo.startsWith("/") ? fetch(json).then((r) => (r.ok ? r.json() : null)) : Promise.resolve(null)).catch(() => null).then((cfg: { ancoras: { fx: number; fy: number; fz: number }[] } | null) => {
+          if (!cfg?.ancoras?.length) { montarComodos(estruturasDoModelo(obj)); return; }
+          morro.visible = false; // a ilha já traz penhasco e água
+          const b = new THREE.Box3().setFromObject(obj), t = b.getSize(new THREE.Vector3());
+          const est = cfg.ancoras.map((a) => {
+            const topo = new THREE.Vector3(b.min.x + a.fx * t.x, b.min.y + a.fz * t.y, b.max.z - a.fy * t.z);
+            const alt = Math.max(6, t.y * 0.12);
+            const m = new THREE.Mesh(new THREE.CylinderGeometry(t.x * 0.025, t.x * 0.025, alt, 12), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false }));
+            m.position.copy(topo).setY(topo.y - alt / 2); cena.scene.add(m);
+            return { malhas: [m], caixa: new THREE.Box3().setFromObject(m) };
+          });
+          montarComodos(est);
+        });
       })).catch(() => montarComodos(null));
     } else {
       // muralhas com ameias e torres de canto
