@@ -117,7 +117,11 @@ function ligacoesEntreMaterias(porMateria: Map<string, Aula[]>, juris: JurisJogo
       if (n >= 6) { const k = [j.materia, mt].sort().join("|"); conta.set(k, (conta.get(k) ?? 0) + 1); }
     }
   }
-  return [...conta.entries()].sort((a, b) => b[1] - a[1]).slice(0, 30);
+  // as 30 ligações mais fortes e, além delas, as 2 mais fortes de cada matéria (assim as complementares, com menos decisões, também ganham fios)
+  const todas = [...conta.entries()].sort((a, b) => b[1] - a[1]);
+  const escolhidas = new Set(todas.slice(0, 30).map(([k]) => k));
+  for (const mt of vocab.keys()) todas.filter(([k]) => k.split("|").includes(mt)).slice(0, 2).forEach(([k]) => escolhidas.add(k));
+  return todas.filter(([k]) => escolhidas.has(k));
 }
 
 /** Uma construção do modelo (torre, salão, ala): malhas próximas agrupadas, com a caixa que as envolve. */
@@ -205,6 +209,9 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
   // o castelo é o Hohenzollern (escaneamento do castelo real); os outros castelos saíram do projeto
   // o castelo é o "Medieval Fantasy Book" (Pixel, CC-BY 4.0): leve, nítido de qualquer distância
   const modelo = "/modelos/livro.glb";
+  // modo "andar pelo mapa": a câmera desce ao chão do livro, à altura de uma pessoa, e caminha com setas/WASD
+  const [andando, setAndando] = useState(false);
+  const andarRef = useRef<{ ligar: (sim: boolean) => void } | null>(null);
   useEffect(() => {
     const el = ref.current!;
     let cena: Cena;
@@ -218,7 +225,8 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     // textura em 8K: a de 16K original ocupa ~1 GB de vídeo e derruba o WebGL
     const arquivoCastelo = modelo;
     // o escaneamento aéreo é bonito de longe e derrete de perto: a câmera não chega perto demais da montanha
-    cena.controls.minDistance = 20;
+    cena.controls.minDistance = 8;
+    cena.controls.maxPolarAngle = Math.PI * 0.62; // dá para baixar a câmera e ver as torres inteiras
     cena.controls.target.set(0, 20, -40);
     // terreno, morro de pedra e lago
     const chao = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshStandardMaterial({ color: 0x3a6a46, roughness: 1 }));
@@ -245,6 +253,40 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         obj.updateMatrixWorld(true);
         obj.updateMatrixWorld(true);
         cena.scene.add(obj);
+        // caminhar: segue o relevo do livro (raio para baixo a cada quadro) e deixa olhar para cima, para ver as torres inteiras
+        const ray = new THREE.Raycaster();
+        const caixaLivro = new THREE.Box3().setFromObject(obj);
+        const OLHOS = (caixaLivro.max.y - caixaLivro.min.y) * 0.035;
+        let ativo = false;
+        const visao = { min: cena.controls.minDistance, max: cena.controls.maxDistance, polar: cena.controls.maxPolarAngle };
+        cena.animar.push(() => {
+          if (!ativo) return;
+          const c = cena.camera.position;
+          ray.set(new THREE.Vector3(c.x, caixaLivro.max.y + 20, c.z), new THREE.Vector3(0, -1, 0));
+          const h = ray.intersectObject(obj, true)[0];
+          if (!h) return;
+          const dy = h.point.y + OLHOS - c.y;
+          c.y += dy * 0.3; cena.controls.target.y += dy * 0.3;
+        });
+        andarRef.current = {
+          ligar: (sim) => {
+            ativo = sim;
+            if (sim) {
+              const alvo = cena.controls.target.clone();
+              ray.set(new THREE.Vector3(alvo.x, caixaLivro.max.y + 20, alvo.z + (caixaLivro.max.z - caixaLivro.min.z) * 0.3), new THREE.Vector3(0, -1, 0));
+              const h = ray.intersectObject(obj, true)[0];
+              const chao = h ? h.point : new THREE.Vector3(alvo.x, caixaLivro.min.y, alvo.z);
+              cena.camera.position.set(chao.x, chao.y + OLHOS, chao.z);
+              cena.controls.target.set(chao.x, chao.y + OLHOS, chao.z - 2);
+              cena.controls.minDistance = 0.3; cena.controls.maxDistance = 4; cena.controls.maxPolarAngle = Math.PI * 0.9;
+              cena.andar.velocidade = OLHOS * 4;
+            } else {
+              cena.controls.minDistance = visao.min; cena.controls.maxDistance = visao.max; cena.controls.maxPolarAngle = visao.polar;
+              cena.andar.velocidade = 0;
+              cena.voar(CENTRO.clone(), 150);
+            }
+          },
+        };
         // modelos baixados costumam vir escuros: luz de preenchimento quente sobre o castelo
         const preenche = new THREE.PointLight(0xffe2b0, 2.5, 0, 0); preenche.position.set(CENTRO.x + 60, CENTRO.y + 120, CENTRO.z + 120); cena.scene.add(preenche);
         cena.scene.add(new THREE.AmbientLight(0xfff2e0, 0.6));
@@ -368,9 +410,11 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         <div className="flex items-center gap-2 font-display text-[17px] font-extrabold"><Castle size={18} className="text-[#e2b553]" /> Castelo da Magistratura</div>
 
       </div>
+      {andando && <div className="pointer-events-none absolute bottom-3 left-1/2 -translate-x-1/2 rounded-full bg-black/55 px-3 py-1 text-[11.5px] text-white/80">Caminhe com ↑ ↓ ← → ou W A S D · Shift corre · arraste para olhar (inclusive para cima)</div>}
       <div className="absolute right-4 top-4 flex flex-col items-end gap-2">
         <div className="flex gap-2">
           <button onClick={() => cenaRef.current?.voar(CENTRO.clone(), 150)} className="flex items-center gap-1 rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70"><MapaIcone size={14} /> Visão geral</button>
+          <button onClick={() => { const n = !andando; setAndando(n); andarRef.current?.ligar(n); }} className={`rounded-lg px-3 py-1.5 text-[12.5px] ${andando ? "bg-[#e2b553] font-semibold text-black" : "bg-black/50 hover:bg-black/70"}`} title="Descer ao chão e caminhar pelo livro com ↑ ↓ ← → ou W A S D">{andando ? "Parar de andar" : "Andar pelo mapa"}</button>
         </div>
       </div>
     </div>
