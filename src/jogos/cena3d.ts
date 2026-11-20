@@ -287,3 +287,41 @@ export function poste(g: THREE.Object3D, x: number, z: number) {
   cilindro(g, 0.1, 0.14, 4.5, 0x222222, x, 2.25, z, 8, { metalness: 0.6 });
   esfera(g, 0.32, 0xfff2b0, x, 4.6, z, { emissive: 0xffd27a, emissiveIntensity: 1.6 });
 }
+
+// ---------------- Modelos e texturas reais (Poly Haven, CC0; janela de Saandy, CC-BY 4.0) ----------------
+import { GLTFLoader as Carregador } from "three/examples/jsm/loaders/GLTFLoader.js";
+
+/** Móvel desenhado → modelo real equivalente (em public/modelos). */
+export const MODELO_DO_MOVEL: Record<string, string> = {
+  "estante": "wooden_bookshelf_worn", "mesa": "gothic_coffee_table", "baú": "treasure_chest", "poltrona": "Rockingchair_01",
+  "relógio de pé": "vintage_grandfather_clock_01", "estátua": "gothic_statue", "armário": "vintage_cabinet_01", "cômoda": "vintage_wooden_drawer_01",
+  "espelho": "ornate_mirror_01", "escrivaninha": "dining_table", "trono": "painted_wooden_sofa", "aquário": "wine_barrel_01",
+  "globo": "antique_ceramic_vase_01", "harpa": "wooden_candlestick", "cavalete": "mantel_clock_01", "fonte": "potted_plant_02",
+};
+const cacheModelos = new Map<string, Promise<THREE.Group | null>>();
+/** Carrega um .gltf/.glb de public/ (uma vez só) e devolve uma cópia já com a altura pedida e apoiada no chão. */
+export async function modeloReal(caminho: string, altura: number): Promise<THREE.Group | null> {
+  if (!cacheModelos.has(caminho)) cacheModelos.set(caminho, new Promise((ok) => new Carregador().load(caminho, (g) => ok(g.scene), undefined, () => ok(null))));
+  const base = await cacheModelos.get(caminho)!;
+  if (!base) return null;
+  const c = base.clone(true);
+  const caixa = new THREE.Box3().setFromObject(c), t = caixa.getSize(new THREE.Vector3());
+  c.scale.setScalar(altura / Math.max(t.y, 0.001));
+  const c2 = new THREE.Box3().setFromObject(c), m = c2.getCenter(new THREE.Vector3());
+  c.position.set(-m.x, -c2.min.y, -m.z);
+  c.traverse((o) => { o.castShadow = true; o.receiveShadow = true; });
+  const g = new THREE.Group(); g.add(c); return g;
+}
+export const caminhoMovel = (id: string) => `/modelos/${id}/${id}_1k.gltf`;
+
+const cacheTex = new Map<string, THREE.Texture>();
+/** Material com textura real (cor, relevo e rugosidade), repetida `rx` × `ry` vezes. */
+export function materialTextura(nome: "parede" | "pedra" | "madeira" | "piso", rx: number, ry: number) {
+  const ld = new THREE.TextureLoader();
+  const t = (suf: string, cor = false) => {
+    const k = `${nome}_${suf}`;
+    if (!cacheTex.has(k)) { const x = ld.load(`/texturas/${k}.jpg`); x.wrapS = x.wrapT = THREE.RepeatWrapping; if (cor) x.colorSpace = THREE.SRGBColorSpace; cacheTex.set(k, x); }
+    const x = cacheTex.get(k)!.clone(); x.repeat.set(rx, ry); x.needsUpdate = true; return x;
+  };
+  return new THREE.MeshStandardMaterial({ map: t("cor", true), normalMap: t("normal"), roughnessMap: t("rugosidade"), roughness: 1 });
+}

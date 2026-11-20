@@ -4,9 +4,15 @@ import { RITMO_INICIAL, anotarErro, responder, segundosPorPergunta, type Ritmo }
 import { dataLocal } from "../../sm2";
 import { Palco, useCronometro, useRetorno } from "./Palco";
 
+/** Só frases inteiras e legíveis da lei: nada de trechos cortados como "(." ou listas soltas de incisos. */
+export function dispositivoBom(t: string) {
+  const ps = t.split(/\s+/);
+  const palavras = ps.filter((p) => /^[A-Za-zÀ-ú]{3,}[,.;:]?$/.test(p));
+  return ps.length >= 14 && t.length <= 420 && palavras.length / ps.length >= 0.7 && /[.;]$/.test(t.trim()) && !/\(\.|\.\.\.|\(…\)|:\s*\(/.test(t);
+}
 export interface Dispositivo { chave: string; ref: string; texto: string; origem: string }
 export const dispositivosDe = (leis: Lei[], origem: string, base: string): Dispositivo[] =>
-  leis.filter(([, t]) => t.split(" ").length >= 10 && t.length <= 420).map(([ref, texto], i) => ({ chave: `${base}#lei${i}`, ref, texto, origem }));
+  leis.filter(([, t]) => dispositivoBom(t)).map(([ref, texto], i) => ({ chave: `${base}#lei${i}`, ref, texto, origem }));
 
 /** Lacunas da lei: o texto literal das apostilas com palavras-chave em branco. Mais nível, mais lacunas e menos tempo. */
 export default function Lacunas({ itens, rodadas = 10, onFim }: { itens: Dispositivo[]; rodadas?: number; onFim?: (e: number, xp: number) => void }) {

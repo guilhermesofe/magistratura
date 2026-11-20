@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { ArrowLeft, Building2, Castle, Eye, Footprints, Map as MapaIcone, RotateCcw } from "lucide-react";
 import { confere, type JurisJogo } from "../../conteudo";
 import { RITMO_INICIAL, responder, tocar, type Ritmo } from "../../jogos/motor";
-import { TIPOS_MOVEL, arvore, cadeira, caixa, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, quadro, tapete, type Cena } from "../../jogos/cena3d";
+import { MODELO_DO_MOVEL, TIPOS_MOVEL, arvore, caminhoMovel, materialTextura, modeloReal, caixa, cilindro, coluna, criarCena, esfera, fio, janela, lustre, movel, placa, planta, porta, quadro, type Cena } from "../../jogos/cena3d";
 import { lerArquivo, lerPreferencia, salvarPreferencia } from "../../db";
 import { invoke } from "@tauri-apps/api/core";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
@@ -151,10 +151,10 @@ function estruturasDoModelo(obj: THREE.Object3D): Estrutura[] {
 function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, Aula[]>; onSala: (materia: string) => void }) {
   const ref = useRef<HTMLDivElement>(null);
   const cenaRef = useRef<Cena | null>(null);
-  const [ligacoes, setLigacoes] = useState<[string, number][]>([]);
+
   const [modelo, setModelo] = useState<string | null>(null);
   useEffect(() => {
-    const teste = new URLSearchParams(location.search).get("modelo"); // bancada de teste no navegador
+    const teste = new URLSearchParams(location.search).get("modelo") ?? (location.pathname.endsWith("jogos-teste.html") ? "/castelo-teste.glb" : null); // bancada de teste no navegador
     if (teste) { setModelo(teste); return; }
     lerPreferencia("palacio.modelo").then((v) => v && setModelo(v)).catch(() => {});
   }, []);
@@ -273,7 +273,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     });
     // fios entre os cômodos (torres): decisões vigentes que ligam uma matéria a outra
     const lig = ligacoesEntreMaterias(porMateria, m.juris);
-    setLigacoes(lig);
+
     const max = lig[0]?.[1] ?? 1;
     lig.forEach(([k, n]) => {
       const [a, b] = k.split("|"); const pa = topo.get(a), pb = topo.get(b);
@@ -311,12 +311,6 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           <button onClick={() => escolherModelo().catch(() => {})} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70" title="Usar o seu próprio modelo 3D (.glb) como castelo">{modelo ? "Trocar modelo 3D" : "Usar meu modelo 3D"}</button>
           {modelo && <button onClick={() => { salvarPreferencia("palacio.modelo", null).catch(() => {}); setModelo(null); }} className="rounded-lg bg-black/50 px-3 py-1.5 text-[12.5px] hover:bg-black/70">Castelo padrão</button>}
         </div>
-        {ligacoes.length > 0 && (
-          <div className="max-h-48 w-64 overflow-y-auto rounded-lg bg-black/50 p-2 text-[11.5px] text-white/75 backdrop-blur">
-            <div className="mb-1 font-semibold text-[#f5d98f]">Ligações entre cômodos</div>
-            {ligacoes.slice(0, 12).map(([k, n]) => <div key={k}>{k.replace(/Direito /g, "").replace("|", " ↔ ")} · {n} decisões</div>)}
-          </div>
-        )}
       </div>
     </div>
   );
@@ -357,17 +351,16 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
     const n = locais.length;
     const lado = Math.max(28, Math.ceil(n / 4) * 10 + 12);
     // salão: piso de tábuas, paredes, tapete, lustres
-    const piso = new THREE.Mesh(new THREE.PlaneGeometry(lado, lado), new THREE.MeshStandardMaterial({ color: 0x6b4a2e, roughness: 0.9 }));
+    const piso = new THREE.Mesh(new THREE.PlaneGeometry(lado, lado), materialTextura("madeira", lado / 6, lado / 6));
     piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; cena.scene.add(piso);
     // cada matéria tem a sua cor de parede, para o cômodo não se confundir com os outros
     const CORES_SALA = [0x3e5a4e, 0x5a3e4e, 0x3e4a5a, 0x5a4e3e, 0x4e5a3e, 0x3e5a5a, 0x5a3e3e];
     const parede = CORES_SALA[materia.length % CORES_SALA.length];
     const h = 15, L = lado / 2;
-    tapete(cena.scene, lado * 0.42, lado * 0.62, 0, 0, [0x7a1f2b, 0x1f3a7a, 0x2f5a2f, 0x5a2f5a][materia.length % 4]);
     // paredes com rodapé de madeira (lambri) e friso dourado no alto
     ([[0, -L, 0], [0, L, 0], [-L, 0, 1], [L, 0, 1]] as const).forEach(([x, z, vert]) => {
       const [w, d] = vert ? [0.6, lado] : [lado, 0.6];
-      caixa(cena.scene, w, h, d, parede, x, h / 2, z);
+      caixa(cena.scene, w, h, d, parede, x, h / 2, z).material = materialTextura("parede", (vert ? lado : lado) / 5, h / 5);
       caixa(cena.scene, vert ? 0.75 : lado, 2.2, vert ? lado : 0.75, 0x5b3b22, x, 1.1, z);
       caixa(cena.scene, vert ? 0.8 : lado, 0.25, vert ? lado : 0.8, 0xb8892c, x, h - 0.6, z, { metalness: 0.6 });
     });
@@ -380,34 +373,54 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris }: {
       lustre(cena.scene, x, h - 2.4, z);
       const luz = new THREE.PointLight(0xffd8a0, 22, lado * 0.8, 1.6); luz.position.set(x, h - 2.6, z); cena.scene.add(luz);
     }
-    // mesa de leitura no centro, com cadeiras e livros
-    caixa(cena.scene, 6, 0.3, 2.6, 0x4a2c17, 0, 1.6, 0); [[-2.7, -1.1], [2.7, -1.1], [-2.7, 1.1], [2.7, 1.1]].forEach(([x, z]) => caixa(cena.scene, 0.25, 1.5, 0.25, 0x4a2c17, x, 0.75, z));
-    [-1.8, 0, 1.8].forEach((x, i) => { cadeira(cena.scene, x, -2, 0); cadeira(cena.scene, x, 2, Math.PI); caixa(cena.scene, 0.9, 0.18 + i * 0.1, 0.6, [0x9b2c2c, 0x2c5f9b, 0xe2b553][i], x, 1.85 + i * 0.05, 0); });
-    esfera(cena.scene, 0.25, 0xfff2b0, 2.4, 2.2, 0, { emissive: 0xffd27a, emissiveIntensity: 1.5 });
     // plantas nos cantos
     [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b], i) => planta(cena.scene, a * (L - 3), b * (L - 3), 1.2 + (i % 2) * 0.3));
     const t = placa(materia, { tamanho: 7, largura: 640 }); t.position.set(0, h + 1.5, -lado / 2 + 1); cena.scene.add(t);
-    // móveis ao longo das paredes, na ordem da rota
+    // arrumação confortável: os móveis de encostar vão às paredes (com folga entre eles);
+    // os de centro formam grupos soltos pelo salão, com corredores livres para circular
     pos.current = [];
-    const porLado = Math.ceil(n / 4);
+    const ENCOSTA = new Set(["estante", "armário", "relógio de pé", "espelho", "cômoda", "lareira", "piano", "escrivaninha", "harpa", "aquário", "cavalete"]);
+    const naParede = locais.map((l, i) => ({ l, i })).filter(({ l }) => ENCOSTA.has(TIPOS_MOVEL[l.tipo]));
+    const noCentro = locais.map((l, i) => ({ l, i })).filter(({ l }) => !ENCOSTA.has(TIPOS_MOVEL[l.tipo]));
+    const lugarDe = new Map<number, [number, number, number, number]>(); // x, z, rotação, parede (-1 = centro)
+    const porLado = Math.max(1, Math.ceil(naParede.length / 4));
+    naParede.forEach(({ i }, k) => {
+      const parede = k % 4, idx = Math.floor(k / 4);
+      const s = -L + 6 + ((idx + 0.5) * (lado - 12)) / porLado;
+      const d = L - 2.8;
+      lugarDe.set(i, parede === 0 ? [s, -d, 0, 0] : parede === 1 ? [d, s, -Math.PI / 2, 1] : parede === 2 ? [-s, d, Math.PI, 2] : [-d, -s, Math.PI / 2, 3]);
+    });
+    // centro: grade com espaçamento largo (no mínimo 9 unidades), deixando livre a faixa junto às paredes
+    const cols = Math.max(1, Math.ceil(Math.sqrt(noCentro.length)));
+    const rows = Math.max(1, Math.ceil(noCentro.length / cols));
+    const util = lado - 18, dx = cols > 1 ? Math.max(9, util / (cols - 1)) : 0, dz = rows > 1 ? Math.max(9, util / (rows - 1)) : 0;
+    noCentro.forEach(({ i }, k) => {
+      const c = k % cols, r = Math.floor(k / cols);
+      const x = (c - (cols - 1) / 2) * Math.min(dx, util / Math.max(1, cols - 1) || 0) + (r % 2 ? 2 : -2);
+      const z = (r - (rows - 1) / 2) * Math.min(dz, util / Math.max(1, rows - 1) || 0);
+      lugarDe.set(i, [x, z, Math.atan2(-x, -z) + Math.PI, -1]); // de frente para quem entra pelo centro
+    });
+    // janelas e quadros espaçados pelas paredes, independentes dos móveis
+    for (let pw = 0; pw < 4; pw++) for (let q = 0; q < Math.max(2, Math.round(lado / 14)); q++) {
+      const nq = Math.max(2, Math.round(lado / 14)), s = -L + ((q + 0.5) * lado) / nq;
+      const [wx, wz, rot] = pw === 0 ? [s, -L + 0.5, 0] : pw === 1 ? [L - 0.5, s, -Math.PI / 2] : pw === 2 ? [-s, L - 0.5, Math.PI] : [-L + 0.5, -s, Math.PI / 2];
+      if ((q + pw) % 2) modeloReal("/modelos/janela.glb", 6.5).then((jn) => { if (jn) { jn.position.set(wx, 7.5, wz); jn.rotation.y = rot; cena.scene.add(jn); } else janela(cena.scene, wx, 11, wz, rot); });
+      else quadro(cena.scene, wx, 11.2, wz, rot, q + pw + materia.length);
+    }
     locais.forEach((l, i) => {
-      const parede = Math.floor(i / porLado), k = i % porLado;
-      const passo = (lado - 8) / Math.max(1, porLado - 1 || 1);
-      const s = porLado === 1 ? 0 : -lado / 2 + 4 + k * passo;
-      const d = lado / 2 - 3;
-      const [x, z, rot] = parede === 0 ? [s, -d, 0] : parede === 1 ? [d, s, -Math.PI / 2] : parede === 2 ? [-s, d, Math.PI] : [-d, -s, Math.PI / 2];
+      const [x, z, rot] = lugarDe.get(i)!;
       const g = movel(l.tipo, [0x9b2c2c, 0x2c5f9b, 0x2f7a4f, 0x7a2f7a][i % 4]);
+      // troca o móvel desenhado pelo modelo real equivalente, quando houver
+      const real = MODELO_DO_MOVEL[TIPOS_MOVEL[l.tipo]];
+      if (real) modeloReal(caminhoMovel(real), 4.2).then((mr) => { if (mr) { g.clear(); g.add(mr); } });
       g.position.set(x, 0, z); g.rotation.y = rot; g.scale.setScalar(1.7);
       g.userData = { clique: "movel", i };
       cena.scene.add(g); cena.clicaveis.push(g);
       pos.current.push(new THREE.Vector3(x, 0, z));
       const num = placa(`${i + 1} · ${TIPOS_MOVEL[l.tipo]}`, { tamanho: 3.2 }); num.position.set(x, 9, z); cena.scene.add(num);
-      // acima de cada móvel, alternando, uma janela ou um quadro (âncoras visuais a mais para a memória)
-      const wx = parede === 1 ? L - 0.5 : parede === 3 ? -L + 0.5 : x, wz = parede === 0 ? -L + 0.5 : parede === 2 ? L - 0.5 : z;
-      if (i % 2) janela(cena.scene, wx, 11, wz, rot); else quadro(cena.scene, wx, 11.2, wz, rot, i + materia.length);
       // jurisprudência ligada: orbes com fios até o móvel
       l.juris.forEach((j, q) => {
-        const p = new THREE.Vector3(x * 0.72 + (q - 1) * 1.8, 9 + q * 0.8, z * 0.72);
+        const p = new THREE.Vector3(x + (q - 1) * 1.8, 10.5 + q * 0.8, z);
         const o = esfera(cena.scene, 0.42, j.tribunal === "STF" ? 0xe2b553 : 0x7cc4ff, p.x, p.y, p.z, { emissive: j.tribunal === "STF" ? 0x8a6a20 : 0x1d5a85, emissiveIntensity: 1 });
         o.userData = { clique: "juris", j }; cena.clicaveis.push(o);
         const f = Math.random() * 6; cena.animar.push((tt) => { o.position.y = p.y + Math.sin(tt / 600 + f) * 0.25; });
