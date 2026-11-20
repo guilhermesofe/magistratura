@@ -165,7 +165,7 @@ function telhas(obj: THREE.Object3D) {
     map: tex(`${nome}_cor.${png ? "png" : "jpg"}`, rep), roughness: 0.95,
     ...(png ? {} : { normalMap: tex(`${nome}_normal.jpg`, rep, false), roughnessMap: tex(`${nome}_rugosidade.jpg`, rep, false) }),
   });
-  const tijolo = mat("parede", 6), rocha = (() => { const t = tex("rocha_scan_cor.jpg", 5); return new THREE.MeshStandardMaterial({ map: t, roughness: 1 }); })() /* rocha do escaneamento do holofote */, telha = mat("telhado", 4, true), musgo = mat("telhado_musgo", 4, true);
+  const tijolo = mat("muralha", 6) /* muralha de Jungle Jim (CC-BY) */, rocha = (() => { const t = tex("rocha_scan_cor.jpg", 5); return new THREE.MeshStandardMaterial({ map: t, roughness: 1 }); })() /* rocha do escaneamento do holofote */, telha = mat("telhado", 4, true), musgo = mat("telhado_musgo", 4, true);
   const QUAL: Record<string, THREE.Material> = { "Material.005": tijolo, "JANELAS.001": tijolo, "JANELAS.002": tijolo, "JANELAS": rocha, "Material.002": telha, "Material.007": musgo, "Material.011": telha };
   obj.traverse((o) => {
     const ms = o as THREE.Mesh;
@@ -433,7 +433,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     // cada cômodo tem o seu estilo: a cripta é só do Direito Penal; os demais alternam biblioteca, salão de pedra e sala nobre
     const estilo = ESTILO_SALA[materia] ?? (["biblioteca", "pedra", "nobre"] as const)[materia.length % 3];
     const antesDaCasca = cena.scene.children.length;
-    const piso = new THREE.Mesh(new THREE.PlaneGeometry(lado, lado), materialTextura(estilo === "pedra" ? "piso" : "madeira", lado / 6, lado / 6));
+    const piso = new THREE.Mesh(new THREE.PlaneGeometry(lado, lado), materialTextura(estilo === "pedra" ? "piso" : "tabuas", lado / 6, lado / 6));
     piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; cena.scene.add(piso);
     // cada matéria tem a sua cor de parede, para o cômodo não se confundir com os outros
     const CORES_SALA = [0x3e5a4e, 0x5a3e4e, 0x3e4a5a, 0x5a4e3e, 0x4e5a3e, 0x3e5a5a, 0x5a3e3e];
@@ -442,7 +442,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     // paredes com rodapé de madeira (lambri) e friso dourado no alto
     ([[0, -L, 0], [0, L, 0], [-L, 0, 1], [L, 0, 1]] as const).forEach(([x, z, vert]) => {
       const [w, d] = vert ? [0.6, lado] : [lado, 0.6];
-      caixa(cena.scene, w, h, d, parede, x, h / 2, z).material = materialTextura(estilo === "pedra" ? "pedra" : "parede", lado / 5, h / 5);
+      caixa(cena.scene, w, h, d, parede, x, h / 2, z).material = materialTextura(estilo === "pedra" ? "pedra" : "parede2", lado / 5, h / 5);
       caixa(cena.scene, vert ? 0.75 : lado, 2.2, vert ? lado : 0.75, 0x5b3b22, x, 1.1, z);
       caixa(cena.scene, vert ? 0.8 : lado, 0.25, vert ? lado : 0.8, 0xb8892c, x, h - 0.6, z, { metalness: 0.6 });
     });
@@ -460,7 +460,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
       cr.traverse((o) => { o.receiveShadow = true; const ms = o as THREE.Mesh; if (ms.isMesh) (Array.isArray(ms.material) ? ms.material : [ms.material]).forEach((x) => { x.side = THREE.FrontSide; }); });
       cena.scene.add(cr);
       cr.traverse((o) => { if ((o as THREE.Mesh).isMesh) cena.pousos.push(o); });
-      casca.forEach((o) => { o.visible = false; });
+      casca.forEach((o) => { o.visible = andar === 2 && o === piso; }); // em Najac o escaneamento não tem chão: fica o piso de tábuas
       cr.updateMatrixWorld(true);
       const ray = new THREE.Raycaster();
       marcadores.forEach((mk) => {
@@ -476,7 +476,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
       const luz = new THREE.PointLight(0xffd8a0, 22, lado * 0.8, 1.6); luz.position.set(x, h - 2.6, z); cena.scene.add(luz);
     }
     // plantas nos cantos
-    [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b], i) => planta(cena.scene, a * (L - 3), b * (L - 3), 1.2 + (i % 2) * 0.3));
+    if (estilo !== "cripta") [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b], i) => planta(cena.scene, a * (L - 3), b * (L - 3), 1.2 + (i % 2) * 0.3));
     const t = placa(nomeDoComodo(materia), { tamanho: 7, largura: 760 }); t.position.set(0, h + 1.5, -lado / 2 + 1); cena.scene.add(t);
     // arrumação confortável: os móveis de encostar vão às paredes (com folga entre eles);
     // os de centro formam grupos soltos pelo salão, com corredores livres para circular
@@ -503,7 +503,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
       lugarDe.set(i, [x, z, Math.atan2(-x, -z) + Math.PI, -1]); // de frente para quem entra pelo centro
     });
     // janelas e quadros espaçados pelas paredes, independentes dos móveis
-    for (let pw = 0; pw < 4; pw++) for (let q = 0; q < Math.max(2, Math.round(lado / 14)); q++) {
+    if (estilo !== "cripta") for (let pw = 0; pw < 4; pw++) for (let q = 0; q < Math.max(2, Math.round(lado / 14)); q++) { // nos escaneamentos (cripta, Najac) não entram janelas nem quadros desenhados
       const nq = Math.max(2, Math.round(lado / 14)), s = -L + ((q + 0.5) * lado) / nq;
       const [wx, wz, rot] = pw === 0 ? [s, -L + 0.5, 0] : pw === 1 ? [L - 0.5, s, -Math.PI / 2] : pw === 2 ? [-s, L - 0.5, Math.PI] : [-L + 0.5, -s, Math.PI / 2];
       if ((q + pw) % 2) modeloReal("/modelos/janela.glb", 6.5).then((jn) => { if (jn) { jn.position.set(wx, 7.5, wz); jn.rotation.y = rot; cena.scene.add(jn); } else janela(cena.scene, wx, 11, wz, rot); });
@@ -560,7 +560,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
     cena.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh && !o.userData.arrasta) cena.pousos.push(o); });
     setCenaPronta(cena);
     cena.camera.position.set(0, lado * 0.75, lado * 0.85);
-    if (estilo === "cripta") { cena.camera.position.set(0, 9, lado * 0.42); cena.controls.target.set(0, 3, 0); cena.controls.maxDistance = lado * 2.5; } // dentro da cripta, à altura dos olhos
+    if (estilo === "cripta") { cena.camera.position.set(0, lado * 0.55, lado * 0.95); cena.controls.target.set(0, 3, 0); cena.controls.maxDistance = lado * 2.5; } // dentro da cripta, à altura dos olhos
     return () => cena.destruir();
   }, [locais, materia, posProntas, andar]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -601,7 +601,7 @@ function Sala({ aulas, juris, materia, onVoltar, onFim, onJuris, onConceito }: {
       {ehCripta && cenaPronta && <SalaAtribuir key={andarAtual.arquivo} cena={cenaPronta} arquivo={andarAtual.arquivo} nome={andarAtual.nome} subtitulo={`${andar}º andar da Torre de Direito Penal · ${andarAtual.curso}`} juris={juris} />}
       {ehCripta && (
         <div className="absolute left-4 top-14 z-20 flex flex-col gap-1 rounded-lg bg-black/60 p-1 text-[12px]">
-          {([1, 2] as const).map((n) => (
+          {([2, 1] as const).map((n) => ( /* 2º andar em cima, 1º embaixo */
             <button key={n} onClick={() => { setCenaPronta(null); setAndar(n); }} className={`rounded-md px-3 py-1.5 ${andar === n ? "bg-[#e2b553] font-semibold text-black" : "hover:bg-white/10"}`}>
               {n}º andar · {ANDARES[n].nome}
             </button>

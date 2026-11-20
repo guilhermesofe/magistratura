@@ -347,7 +347,7 @@ export const caminhoMovel = (id: string) => `/modelos/${id}/${id}_1k.gltf`;
 
 const cacheTex = new Map<string, THREE.Texture>();
 /** Material com textura real (cor, relevo e rugosidade), repetida `rx` × `ry` vezes. */
-export function materialTextura(nome: "parede" | "pedra" | "madeira" | "piso", rx: number, ry: number) {
+export function materialTextura(nome: "parede" | "pedra" | "madeira" | "piso" | "muralha" | "parede2" | "tabuas" | "portao", rx: number, ry: number) {
   const ld = new THREE.TextureLoader();
   const t = (suf: string, cor = false) => {
     const k = `${nome}_${suf}`;

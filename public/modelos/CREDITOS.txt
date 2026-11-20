@@ -5,3 +5,4 @@ Créditos dos modelos 3D
 - Interior de pedra dos cômodos: "St Olave's Church Crypt", artfletch (https://sketchfab.com/artfletch), CC-BY 4.0 — https://sketchfab.com/3d-models/st-olaves-church-crypt-1588a1bcc1ef4588adbb8698fe40f2fa (malha e texturas reduzidas)
 - Holofote: "Brean Down Searchlight", artfletch, CC-BY 4.0 — https://sketchfab.com/3d-models/brean-down-searchlight-98004b5b4bc442b1b927b45ae7cbbbdb (reduzido)
 - 2º andar da Torre de Direito Penal: "Forteresse Royale de Najac (12)", Archéomatique (https://sketchfab.com/archeomatique), CC-BY-NC 4.0 (uso não comercial) — https://sketchfab.com/3d-models/forteresse-royale-de-najac-12-781822d8412642fb8228cc5fb2627a7b
+- Texturas de muralha, parede, tábuas e portão: "Medieval PBR Materials By Jungle Jim", Jungle Jim (https://sketchfab.com/jungle_jim), CC-BY 4.0 — https://sketchfab.com/3d-models/medieval-pbr-materials-by-jungle-jim-b56a7a9c040244978ae516d88f9ca043
