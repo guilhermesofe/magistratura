@@ -120,6 +120,34 @@ function ligacoesEntreMaterias(porMateria: Map<string, Aula[]>, juris: JurisJogo
   return [...conta.entries()].sort((a, b) => b[1] - a[1]).slice(0, 30);
 }
 
+/** Uma construção do modelo (torre, salão, ala): malhas próximas agrupadas, com a caixa que as envolve. */
+interface Estrutura { malhas: THREE.Mesh[]; caixa: THREE.Box3 }
+/** Acha no modelo as estruturas que podem ser cômodos: as mais altas e destacadas (torres, salões), ordenadas em volta do centro. */
+function estruturasDoModelo(obj: THREE.Object3D): Estrutura[] {
+  obj.updateMatrixWorld(true);
+  const geral = new THREE.Box3().setFromObject(obj), alturaTotal = geral.max.y - geral.min.y;
+  const brutas: Estrutura[] = [];
+  obj.traverse((o) => {
+    const ms = o as THREE.Mesh;
+    if (!ms.isMesh) return;
+    const b = new THREE.Box3().setFromObject(ms), t = b.getSize(new THREE.Vector3());
+    const pegada = Math.max(t.x, t.z);
+    if (t.y >= alturaTotal * 0.12 && pegada <= 60 && t.y >= pegada * 0.5) brutas.push({ malhas: [ms], caixa: b });
+  });
+  // junta malhas da mesma construção (centros a menos de 8 unidades no chão)
+  const juntas: Estrutura[] = [];
+  for (const e of brutas.sort((a, b) => (b.caixa.max.y - b.caixa.min.y) - (a.caixa.max.y - a.caixa.min.y))) {
+    const c = e.caixa.getCenter(new THREE.Vector3());
+    const ja = juntas.find((j) => { const d = j.caixa.getCenter(new THREE.Vector3()); return Math.hypot(c.x - d.x, c.z - d.z) < 8; });
+    if (ja) { ja.malhas.push(...e.malhas); ja.caixa.union(e.caixa); } else juntas.push({ malhas: [...e.malhas], caixa: e.caixa.clone() });
+  }
+  const cg = geral.getCenter(new THREE.Vector3());
+  return juntas.slice(0, 24).sort((a, b) => {
+    const ca = a.caixa.getCenter(new THREE.Vector3()), cb = b.caixa.getCenter(new THREE.Vector3());
+    return Math.atan2(ca.z - cg.z, ca.x - cg.x) - Math.atan2(cb.z - cg.z, cb.x - cg.x);
+  });
+}
+
 function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, Aula[]>; onSala: (materia: string) => void }) {
   const ref = useRef<HTMLDivElement>(null);
   const cenaRef = useRef<Cena | null>(null);
@@ -149,7 +177,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     const topo = new Map<string, THREE.Vector3>();
 
     if (modelo) {
-      // castelo próprio do estudante (arquivo .glb/.gltf): as torres das matérias ficam em volta dele
+      // castelo próprio (arquivo .glb): cada cômodo é uma das torres e construções do próprio modelo
       (modelo.startsWith("/") ? fetch(modelo).then((r) => r.arrayBuffer()) : lerArquivo({ arquivo: modelo })).then((buf) => new GLTFLoader().parse(buf, "", (gltf) => {
         const obj = gltf.scene;
         const caixaM = new THREE.Box3().setFromObject(obj), tam = caixaM.getSize(new THREE.Vector3());
@@ -161,7 +189,8 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         // modelos baixados costumam vir escuros: luz de preenchimento quente sobre o castelo
         const preenche = new THREE.PointLight(0xffe2b0, 2.5, 0, 0); preenche.position.set(CENTRO.x + 60, CENTRO.y + 120, CENTRO.z + 120); cena.scene.add(preenche);
         cena.scene.add(new THREE.AmbientLight(0xfff2e0, 0.6));
-      })).catch(() => {});
+        montarComodos(estruturasDoModelo(obj));
+      })).catch(() => montarComodos(null));
     } else {
       // muralhas com ameias e torres de canto
       const W = 82, D = 62;
@@ -189,30 +218,46 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     const nome = placa("Castelo da Magistratura", { tamanho: 12, largura: 760 }); nome.position.set(0, CENTRO.y + 92, CENTRO.z - 38); cena.scene.add(nome);
 
     // alas: uma por área; em cada ala, uma torre por matéria (o cômodo); só acendem as já estudadas
+    function montarComodos(estruturas: Estrutura[] | null) {
+    // com o modelo, as matérias já estudadas ganham primeiro uma estrutura do castelo; as demais, as que sobrarem
+    const ordem = AREAS.flatMap((ar) => ar.materias).sort((a, b) => Number(porMateria.has(b)) - Number(porMateria.has(a)));
+    const lugar = new Map<string, Estrutura>();
+    if (estruturas) ordem.forEach((mt, k) => { if (estruturas[k]) lugar.set(mt, estruturas[k]); });
     const POS_ALA = [{ x: -48, z: 26 }, { x: 48, z: 26 }, { x: -48, z: -24 }, { x: 48, z: -24 }];
     AREAS.forEach((ar, k) => {
       const ax = POS_ALA[k].x, az = CENTRO.z + POS_ALA[k].z;
-      if (!modelo) {
+      if (!estruturas) {
         caixa(cena.scene, 46, 13, 14, ar.cor, ax, CENTRO.y + 6.5, az);
         for (let q = -20; q <= 20; q += 4) [-1, 1].forEach((s) => caixa(cena.scene, 1.2, 2.2, 0.3, 0xffd27a, ax + q, CENTRO.y + 7, az + s * 7.05, { emissive: 0xffb84a, emissiveIntensity: 0.9 }));
         caixa(cena.scene, 47, 1, 15, 0x5a3a3a, ax, CENTRO.y + 13.5, az);
       }
-      const angA = ((k + 0.5) / AREAS.length) * Math.PI * 2;
-      const rot = placa(ar.nome, { tamanho: 7, largura: 700 });
-      if (modelo) rot.position.set(CENTRO.x + Math.cos(angA) * 125, CENTRO.y + 50, CENTRO.z + Math.sin(angA) * 125); else rot.position.set(ax, CENTRO.y + 58, az);
-      cena.scene.add(rot);
+      if (!estruturas) { const rot = placa(ar.nome, { tamanho: 7, largura: 700 }); rot.position.set(ax, CENTRO.y + 58, az); cena.scene.add(rot); }
       const corTelhado = [0x8a5a2b, 0x6b2b2b, 0x2f5a8a, 0x4e3a7a][k];
       ar.materias.forEach((mt, i) => {
         const n = porMateria.get(mt)?.length ?? 0, aceso = n > 0;
-        // com o modelo próprio, as torres das matérias formam um anel em volta do castelo, agrupadas por área
-        const ang = ((k + (i + 0.5) / ar.materias.length) / AREAS.length) * Math.PI * 2;
-        const tx = modelo ? CENTRO.x + Math.cos(ang) * 100 : ax - 20 + (i * 40) / Math.max(1, ar.materias.length - 1);
-        const tz = modelo ? CENTRO.z + Math.sin(ang) * 100 : az + (i % 2 ? -9 : 9);
+        const rotulo = `${mt.replace("Direito ", "")}${aceso ? ` · ${n} aulas` : " · ainda não estudada"}`;
+        if (estruturas) {
+          // cômodo = uma estrutura do próprio castelo: acende (ou escurece) e passa a ser clicável
+          const e = lugar.get(mt);
+          if (!e) return;
+          e.malhas.forEach((ms) => {
+            const mats = (Array.isArray(ms.material) ? ms.material : [ms.material]).map((x) => { const c = (x as THREE.MeshStandardMaterial).clone(); if (aceso) { c.emissive = new THREE.Color(0xffb84a); c.emissiveIntensity = 0.12; } else c.color?.multiplyScalar(0.45); return c; });
+            ms.material = Array.isArray(ms.material) ? mats : mats[0];
+            if (aceso) { ms.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(ms); }
+          });
+          const t = e.caixa.max.clone(); t.x = (e.caixa.min.x + e.caixa.max.x) / 2; t.z = (e.caixa.min.z + e.caixa.max.z) / 2;
+          topo.set(mt, t.clone().setY(t.y + 2));
+          if (aceso) esfera(cena.scene, 1.4, 0xffd27a, t.x, t.y + 3, t.z, { emissive: 0xffb84a, emissiveIntensity: 2 });
+          const p = placa(rotulo, { tamanho: 4, cor: aceso ? "#f5d98f" : "#8a8a80" });
+          p.position.set(t.x, t.y + 8, t.z); cena.scene.add(p);
+          return;
+        }
+        const tx = ax - 20 + (i * 40) / Math.max(1, ar.materias.length - 1), tz = az + (i % 2 ? -9 : 9);
         const h = 22 + Math.min(26, n * 1.1);
         const t = torre(cena.scene, tx, tz, 3.6 + Math.min(2, n * 0.08), h, corTelhado, aceso);
         if (aceso) { t.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(t); }
         topo.set(mt, new THREE.Vector3(tx, CENTRO.y + h + 4, tz));
-        const p = placa(`${mt.replace("Direito ", "")}${aceso ? ` · ${n} aulas` : " · ainda não estudada"}`, { tamanho: 4, cor: aceso ? "#f5d98f" : "#8a8a80" });
+        const p = placa(rotulo, { tamanho: 4, cor: aceso ? "#f5d98f" : "#8a8a80" });
         p.position.set(tx, CENTRO.y + h + 11, tz); cena.scene.add(p);
       });
     });
@@ -223,7 +268,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       if (entrou) return;
       for (const [mt, p] of centros) {
         const c = cena.camera.position;
-        if (Math.hypot(c.x - p.x, c.z - p.z) < 9 && c.y < p.y + 6) { entrou = true; tocar("virar"); onSala(mt); return; }
+        if (Math.hypot(c.x - p.x, c.z - p.z) < (modelo ? 12 : 9) && c.y < p.y + 6) { entrou = true; tocar("virar"); onSala(mt); return; }
       }
     });
     // fios entre os cômodos (torres): decisões vigentes que ligam uma matéria a outra
@@ -234,6 +279,8 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       const [a, b] = k.split("|"); const pa = topo.get(a), pb = topo.get(b);
       if (pa && pb) fio(cena, pa, pb, n / max > 0.5 ? 0xffd27a : 0x7cc4ff);
     });
+    }
+    if (!modelo) montarComodos(null);
     // vila ao pé do morro: imóveis de vários tamanhos e estilos ao longo da estrada
     caixa(cena.scene, 10, 0.06, 240, 0x5a5448, 0, 0.04, 150);
     let sem = 1;
