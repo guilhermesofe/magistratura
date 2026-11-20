@@ -269,7 +269,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
       const v = vaoDoSubsolo(obj);
       const ray = new THREE.Raycaster();
       const superficies = [obj, morro];
-      const fator = { v: 1.9 }; // a St Olave's maior, com o teto no piso do castelo
+      const fator = { v: 1.35 }; // a St Olave's maior, com o teto no piso do castelo
       // encaixa a cripta em (x, z): chão do vão embaixo e o teto dela encostando no piso do castelo (a parte de baixo da plataforma)
       function encaixar(cr: THREE.Object3D, pl: THREE.Object3D, lz: THREE.PointLight, x: number, z: number) {
         ray.set(new THREE.Vector3(x, CENTRO.y + 400, z), new THREE.Vector3(0, -1, 0));
