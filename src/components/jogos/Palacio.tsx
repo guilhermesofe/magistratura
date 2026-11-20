@@ -564,10 +564,12 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         for (let q = 0; q < idx.count; q += 3) {
           const ids = [idx.getX(q), idx.getX(q + 1), idx.getX(q + 2)];
           const bs = ids.map((id) => deB(v.fromBufferAttribute(pos, id).applyMatrix4(ms.matrixWorld)));
-          const noTunel = bs.every((b) => b.x > -11.95 && b.x < -9.0 && b.y > 14.3 && b.y < 17.7 && b.z > -0.3 && b.z < 5.0) && Math.min(...bs.map((b) => b.z)) < 2.8; // a porta de madeira (folhas e postes, que descem até o chão); a grade, no alto, fica
+          const noTunel = bs.every((b) => b.x > -11.95 && b.x < -9.0 && b.y > 14.3 && b.y < 17.7 && b.z > -0.3 && b.z < 5.0); // dentro do túnel do portão
           const parede = bs.every((b) => Math.abs(b.y - 14.62) < 0.04) || bs.every((b) => Math.abs(b.y - 17.37) < 0.04) || bs.every((b) => b.z < 0);
           const madeira = ids.every((id) => uv.getY(id) < 0.93);
-          if (noTunel && !parede && madeira) { tirou++; continue; }
+          const tomDaPorta = ids.every((id) => Math.abs(uv.getY(id) - 0.713) < 0.02) && Math.max(...bs.map((b) => b.z)) < 3.5; // a madeira da porta (a grade tem outro tom)
+          const desceAoChao = Math.min(...bs.map((p) => p.z)) < 2.8; // folhas e postes descem até o chão; a grade fica no alto
+          if (noTunel && ((!parede && madeira && desceAoChao) || tomDaPorta)) { tirou++; continue; }
           novo.push(...ids);
         }
         if (tirou) { geo.setIndex(novo); geo.computeBoundingSphere(); }
