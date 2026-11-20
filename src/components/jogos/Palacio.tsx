@@ -1050,16 +1050,18 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             : [[xa, ya, u0, v0], [xb, ya, u0 + du, v0], [xb, yb, u0 + du, v0 - dv], [xa, yb, u0, v0 - dv]];
           for (const k of [0, 1, 2, 0, 2, 3]) { const [x, y, uu, vv] = cs[k]; const v = B(x, y, altura(x, y)); tPos.push(v.x, v.y, v.z); tUv.push(uu, vv); }
         }
-        { // cumeeira das alas oeste e sul: segue o ponto mais alto de cada corte da ala
-          const xr = (MIOLO.x0 + P.x0) / 2, yr = (MIOLO.y0 + P.y0) / 2, pts: THREE.Vector3[][] = [[], []];
-          for (let y = MIOLO.y0; y <= MIOLO.y1; y += 0.2) { let best = -1, bx = xr; for (let x = MIOLO.x0; x <= P.x0; x += 0.05) { const h = altura(x, y); if (h > best) { best = h; bx = x; } } if (!naTorre(bx, y)) pts[0].push(B(bx, y, best + 0.04)); }
-          pts.push([]);
-          for (let x = P.x0; x <= ADARVE_N_X; x += 0.2) { const yn = (MIOLO.y1 + P.y1) / 2; let best = -1, by = yn; for (let y = P.y1; y <= MIOLO.y1; y += 0.05) { const h = altura(x, y); if (h > best) { best = h; by = y; } } if (!naTorre(x, by)) pts[2].push(B(x, by, best + 0.04)); }
-          for (let x = P.x0; x <= MIOLO.x1; x += 0.2) { let best = -1, by = yr; for (let y = MIOLO.y0; y <= P.y0; y += 0.05) { const h = altura(x, y); if (h > best) { best = h; by = y; } } if (!naTorre(x, by)) pts[1].push(B(x, by, best + 0.04)); }
-          for (const lin of pts) if (lin.length > 2) {
-            const tubo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(lin), lin.length * 2, 0.07 * k, 6, false);
-            pedraPelaAltura(tubo, () => 8); g.add(new THREE.Mesh(tubo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 })));
+        { // cumeeira e espigões: peça cinza só onde o telhado dobra para cima (as duas águas se encontram), nunca na beirada
+          const noTelhado = (x: number, y: number) => x > MIOLO.x0 && x < MIOLO.x1 && y > MIOLO.y0 && y < MIOLO.y1 && !noAdarve(x, y) && distRet(x, y, P.x0, P.x1, P.y0, P.y1) > W_ANEL + 0.05 && !naTorre(x, y);
+          const D = 0.12, pecas: THREE.BufferGeometry[] = [];
+          for (let x = MIOLO.x0 + 0.2; x < MIOLO.x1 - 0.2; x += 0.1) for (let y = MIOLO.y0 + 0.2; y < MIOLO.y1 - 0.2; y += 0.1) {
+            if (!noTelhado(x, y) || !noTelhado(x + D, y + D) || !noTelhado(x - D, y - D) || !noTelhado(x + D, y - D) || !noTelhado(x - D, y + D)) continue;
+            const h = altura(x, y);
+            const dobraX = altura(x + D, y) + altura(x - D, y) - 2 * h, dobraY = altura(x, y + D) + altura(x, y - D) - 2 * h;
+            if (Math.min(dobraX, dobraY) > -0.12) continue; // não é cumeeira nem espigão
+            const bx = new THREE.BoxGeometry(0.13 * k, 0.07 * k, 0.13 * k); const c0 = B(x, y, h + 0.03); bx.translate(c0.x, c0.y, c0.z);
+            pedraPelaAltura(bx, () => 8); pecas.push(bx);
           }
+          if (pecas.length) { const geo = mergeGeometries(pecas.map((q) => q.toNonIndexed()), false); if (geo) { geo.computeVertexNormals(); g.add(new THREE.Mesh(geo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 }))); } }
         }
         if (tPos.length) {
           const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(tPos, 3)); geo.setAttribute("uv", new THREE.Float32BufferAttribute(tUv, 2)); geo.computeVertexNormals();
