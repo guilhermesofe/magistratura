@@ -993,7 +993,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const RU0 = 0.706, RU1 = 0.794, RV0 = 0.6, RV1 = 0.83; // só o miolo da faixa de telhas da textura (sem as bordas claras)
         const Z_FORA = 6.0, Z_DENTRO = CHAO + HPATIO, Z_ADARVE = 5.8, INC = 1.6, PASSO = 0.6; // caimento íngreme, como o das torres
         // onde era o adarve no original: a frente (leste) acima do canto SE, e o norte a partir do meio; o resto tinha telhado (fazia a volta)
-        const ADARVE_N_X = -21.8, ADARVE_L_Y = 11.6;
+        const ADARVE_N_X = -21.8, ADARVE_L_Y = 13.3; // na frente, o telhado vinha até junto do portão (onde ficou o resquício)
         const noAdarve = (x: number, y: number) => (x > P.x1 && y > ADARVE_L_Y) || (y > P.y1 && x > ADARVE_N_X);
         const noPatioR = (x: number, y: number) => x > P.x0 && x < P.x1 && y > P.y0 && y < P.y1;
         const distRet = (x: number, y: number, x0: number, x1: number, y0: number, y1: number) => Math.hypot(Math.max(x0 - x, 0, x - x1), Math.max(y0 - y, 0, y - y1));
@@ -1039,6 +1039,11 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         if (tPos.length) {
           const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(tPos, 3)); geo.setAttribute("uv", new THREE.Float32BufferAttribute(tUv, 2)); geo.computeVertexNormals();
           g.add(new THREE.Mesh(geo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0xa04a30 })));
+        }
+        { // ameias na beira do pátio, onde o adarve encosta (como o adarve original tinha dos dois lados)
+          const ZT = CHAO + HPATIO, COMP = 0.42, ALT = 0.42, PASSO_A = 0.9;
+          for (let x = ADARVE_N_X + 0.4; x < P.x1 - 0.2; x += PASSO_A) bloco(x, P.y1, ZT + ALT / 2, 0, COMP, ESPP + 0.06, ALT);
+          for (let y = ADARVE_L_Y + 0.4; y < P.y1 - 0.2; y += PASSO_A) { if (y > 14.5 && y < 17.5) continue; bloco(P.x1, y, ZT + ALT / 2, Math.PI / 2, COMP, ESPP + 0.06, ALT); } // (sobre o portão, sem ameias: o arco)
         }
         if (aPos.length) {
           const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(aPos, 3)); pedraPelaAltura(geo, (q) => aZ[q]); geo.computeVertexNormals();
