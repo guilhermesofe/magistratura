@@ -120,7 +120,7 @@ function ligacoesEntreMaterias(porMateria: Map<string, Aula[]>, juris: JurisJogo
 }
 
 /** Uma construção do modelo (torre, salão, ala): malhas próximas agrupadas, com a caixa que as envolve. */
-interface Estrutura { malhas: THREE.Mesh[]; caixa: THREE.Box3 }
+interface Estrutura { malhas: THREE.Mesh[]; caixa: THREE.Box3; nome?: string }
 /** Acha no modelo as estruturas que podem ser cômodos: as mais altas e destacadas (torres, salões), ordenadas em volta do centro. */
 function estruturasDoModelo(obj: THREE.Object3D): Estrutura[] {
   obj.updateMatrixWorld(true);
@@ -258,7 +258,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             const alt = Math.max(6, t.y * 0.12);
             const m = new THREE.Mesh(new THREE.CylinderGeometry(t.x * 0.025, t.x * 0.025, alt, 12), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false }));
             m.position.copy(topo).setY(topo.y - alt / 2); m.userData.ancora = true; cena.scene.add(m);
-            return { malhas: [m], caixa: new THREE.Box3().setFromObject(m) };
+            return { malhas: [m], caixa: new THREE.Box3().setFromObject(m), nome: (a as { nome?: string }).nome };
           });
           montarComodos(est);
         });
@@ -270,8 +270,26 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     function montarComodos(estruturas: Estrutura[] | null) {
     // com o modelo, as matérias já estudadas ganham primeiro uma estrutura do castelo; as demais, as que sobrarem
     const ordem = AREAS.flatMap((ar) => ar.materias).sort((a, b) => Number(porMateria.has(b)) - Number(porMateria.has(a)));
-    const lugar = new Map<string, Estrutura>();
-    if (estruturas) ordem.forEach((mt, k) => { if (estruturas[k]) lugar.set(mt, estruturas[k]); });
+    // andares: cada torre tem 3 andares (um cômodo por andar); os demais prédios, 1. Primeiro o térreo de todos, depois os andares de cima
+    const lugar = new Map<string, { e: Estrutura; andar: number }>();
+    const ocupacao = new Map<Estrutura, number>();
+    if (estruturas) {
+      // matérias centrais no castelo (torres, portaria, muralha); complementares nas outras construções (moinho, casas)
+      const CENTRAIS = new Set(["Direito Civil", "Direito Processual Civil", "Direito Penal", "Direito Processual Penal", "Direito Constitucional", "Direito Administrativo", "Direito Tributário", "Direito Empresarial"]);
+      const doCastelo = (e: Estrutura) => /^(Torre|Portaria|Muralha)/.test(e.nome ?? "Torre");
+      const vagasDe = (lista: Estrutura[]) => { const v: { e: Estrutura; andar: number }[] = []; for (let andar = 1; andar <= 3; andar++) for (const e of lista) v.push({ e, andar }); return v; };
+      const vagasCastelo = vagasDe(estruturas.filter(doCastelo)), vagasFora = vagasDe(estruturas.filter((e) => !doCastelo(e)));
+      const ocupar = (mt: string, v: { e: Estrutura; andar: number }) => { lugar.set(mt, v); ocupacao.set(v.e, (ocupacao.get(v.e) ?? 0) + 1); };
+      // torres que já têm dono pelo nome (ex.: "Torre de Direito Penal"): a matéria fica no 1º andar dela
+      for (const mt of ordem) { const i = vagasCastelo.findIndex((v) => v.andar === 1 && v.e.nome === `Torre de ${mt}`); if (i >= 0) ocupar(mt, vagasCastelo.splice(i, 1)[0]); }
+      for (const mt of ordem) {
+        if (lugar.has(mt)) continue;
+        const fila = CENTRAIS.has(mt) ? vagasCastelo : vagasFora;
+        const v = fila.shift();
+        if (v) ocupar(mt, v);
+      }
+    }
+    const variosAndares = new Set<string>();
     const POS_ALA = [{ x: -48, z: 26 }, { x: 48, z: 26 }, { x: -48, z: -24 }, { x: 48, z: -24 }];
     AREAS.forEach((ar, k) => {
       const ax = POS_ALA[k].x, az = CENTRO.z + POS_ALA[k].z;
@@ -287,18 +305,22 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const rotulo = `${mt.replace("Direito ", "")}${aceso ? ` · ${n} aulas` : " · ainda não estudada"}`;
         if (estruturas) {
           // cômodo = uma estrutura do próprio castelo: acende (ou escurece) e passa a ser clicável
-          const e = lugar.get(mt);
-          if (!e) return;
-          e.malhas.forEach((ms) => {
+          const vaga = lugar.get(mt);
+          if (!vaga) return;
+          const e = vaga.e, andar = vaga.andar, dividido = (ocupacao.get(e) ?? 1) > 1;
+          if (dividido) variosAndares.add(mt);
+          if (!dividido) e.malhas.forEach((ms) => {
             const mats = (Array.isArray(ms.material) ? ms.material : [ms.material]).map((x) => { if (ms.userData.ancora || !(x as THREE.MeshStandardMaterial).isMeshStandardMaterial) return x; const c = (x as THREE.MeshStandardMaterial).clone(); if (aceso) { c.emissive = new THREE.Color(0xffb84a); c.emissiveIntensity = 0.12; } else c.color?.multiplyScalar(0.45); return c; }); // marcadores invisíveis e materiais sem brilho ficam como estão
             ms.material = Array.isArray(ms.material) ? mats : mats[0];
             if (aceso) { ms.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(ms); }
           });
           const t = e.caixa.max.clone(); t.x = (e.caixa.min.x + e.caixa.max.x) / 2; t.z = (e.caixa.min.z + e.caixa.max.z) / 2;
-          topo.set(mt, t.clone().setY(t.y + 2));
-          if (aceso) esfera(cena.scene, 1.4, 0xffd27a, t.x, t.y + 3, t.z, { emissive: 0xffb84a, emissiveIntensity: 2 });
-          const p = placa(rotulo, { tamanho: 4, cor: aceso ? "#f5d98f" : "#8a8a80" });
-          p.position.set(t.x, t.y + 8, t.z); cena.scene.add(p);
+          const dy = (andar - 1) * 5; // cada andar, uma placa acima da outra (o 1º embaixo)
+          topo.set(mt, t.clone().setY(t.y + 2 + dy));
+          if (aceso) { const b = esfera(cena.scene, 1.2, 0xffd27a, t.x, t.y + 3 + dy, t.z, { emissive: 0xffb84a, emissiveIntensity: 2 }); b.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(b); }
+          const p = placa(`${dividido ? `${andar}º andar · ` : ""}${rotulo}${e.nome ? ` · ${e.nome}` : ""}`, { tamanho: 4, cor: aceso ? "#f5d98f" : "#8a8a80" });
+          p.position.set(t.x, t.y + 8 + dy, t.z); cena.scene.add(p);
+          if (aceso) { p.userData = { clique: "ala", materia: mt }; cena.clicaveis.push(p); } // clicar na placa do andar entra nele
           return;
         }
         const tx = ax - 20 + (i * 40) / Math.max(1, ar.materias.length - 1), tz = az + (i % 2 ? -9 : 9);
@@ -316,6 +338,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
     cena.animar.push(() => {
       if (entrou) return;
       for (const [mt, p] of centros) {
+        if (variosAndares.has(mt)) continue; // em torre de vários andares, entra-se pela placa do andar
         const c = cena.camera.position;
         if (Math.hypot(c.x - p.x, c.z - p.z) < (modelo ? 12 : 9) && c.y < p.y + 6) { entrou = true; tocar("virar"); onSala(mt); return; }
       }
