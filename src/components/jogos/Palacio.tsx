@@ -1063,6 +1063,21 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           }
           if (pecas.length) { const geo = mergeGeometries(pecas.map((q) => q.toNonIndexed()), false); if (geo) { geo.computeVertexNormals(); g.add(new THREE.Mesh(geo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88 }))); } }
         }
+        { // beiral: o telhado continua descendo para fora da muralha (oeste e sul) até encostar no telhado original das janelinhas
+          const AB = 0.8, du = (RU1 - RU0) / 4, dv = (RV1 - RV0) / 16;
+          const faixa = (ax: number, ay: number, bx: number, by: number, ox: number, oy: number) => { // de A a B, saindo na direção (ox, oy)
+            const L = Math.hypot(bx - ax, by - ay), n = Math.ceil(L / PASSO);
+            for (let q = 0; q < n; q++) {
+              const x0 = ax + ((bx - ax) * q) / n, y0 = ay + ((by - ay) * q) / n, x1 = ax + ((bx - ax) * (q + 1)) / n, y1 = ay + ((by - ay) * (q + 1)) / n;
+              if ([[x0, y0], [x1, y1], [x0 + ox * AB, y0 + oy * AB], [x1 + ox * AB, y1 + oy * AB]].some(([px, py]) => TORRES.some((tw) => Math.hypot(px - tw.x, py - tw.y) < tw.casca + 0.05))) continue; // não entra nas torres
+              const h0 = altura(x0 - ox * 0.01, y0 - oy * 0.01), h1 = altura(x1 - ox * 0.01, y1 - oy * 0.01);
+              const pts: [number, number, number, number, number][] = [[x0, y0, h0, RU0 + (q % 4) * du, RV1], [x1, y1, h1, RU0 + (q % 4) * du + du, RV1], [x1 + ox * AB, y1 + oy * AB, h1 - INC * AB, RU0 + (q % 4) * du + du, RV1 - dv], [x0 + ox * AB, y0 + oy * AB, h0 - INC * AB, RU0 + (q % 4) * du, RV1 - dv]];
+              for (const kk of [0, 1, 2, 0, 2, 3]) { const [x, y, z, uu, vv] = pts[kk]; const v = B(x, y, z); tPos.push(v.x, v.y, v.z); tUv.push(uu, vv); }
+            }
+          };
+          faixa(MIOLO.x0, MIOLO.y0, MIOLO.x0, MIOLO.y1, -1, 0); // oeste
+          faixa(MIOLO.x0, MIOLO.y0, MIOLO.x1, MIOLO.y0, 0, -1); // sul
+        }
         if (tPos.length) {
           const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(tPos, 3)); geo.setAttribute("uv", new THREE.Float32BufferAttribute(tUv, 2)); geo.computeVertexNormals();
           g.add(new THREE.Mesh(geo, matPedra ?? new THREE.MeshStandardMaterial({ color: 0xa04a30 })));
