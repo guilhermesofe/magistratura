@@ -718,29 +718,35 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
           const qtd = Math.round((w.L * w.h) / 9 + rnd() * 1.5);
           for (let n = 0; n < qtd; n++) for (const lado of [1, -1]) {
             if (rnd() < 0.45) continue;
-            let u = 0.3 + rnd() * (w.L - 0.6), z = CHAO + 0.2 + rnd() * (w.h - 0.6);
-            const segs = 3 + Math.floor(rnd() * 4), pontos: [number, number][] = [[u, z]];
-            let ang = (rnd() < 0.7 ? Math.PI / 2 : 0) + (rnd() - 0.5) * 1.3, ok = true;
-            for (let k2 = 0; k2 < segs; k2++) {
-              const comp = 0.25 + rnd() * 0.7; ang += (rnd() - 0.5) * 1.1; u += Math.cos(ang) * comp; z += Math.sin(ang) * comp;
-              if (u < 0.1 || u > w.L - 0.1 || z < CHAO + 0.05 || z > CHAO + w.h - 0.1) { ok = false; break; }
-              pontos.push([u, z]);
-            }
-            if (!ok || pontos.some(([pu, pz]) => w.vaos.some(([u0, u1, z0, z1]) => pu > u0 && pu < u1 && pz > z0 && pz < z1))) continue;
-            const d = lado * (ESPP / 2 + 0.006), larg = 0.012 + rnd() * 0.012;
-            const P3 = (uu: number, zz: number, dd: number) => B(w.ax + w.tx * uu + w.nx * dd, w.ay + w.ty * uu + w.ny * dd, zz);
-            for (let k2 = 0; k2 < pontos.length - 1; k2++) {
-              const [u0, z0] = pontos[k2], [u1, z1] = pontos[k2 + 1], du = u1 - u0, dz = z1 - z0, l = Math.hypot(du, dz), pu = -dz / l, pz = du / l;
-              for (const [off, c] of [[0, [0.24, 0.24, 0.22]], [larg * 1.1, [0.78, 0.76, 0.7]]] as [number, [number, number, number]][]) {
-                const a1 = P3(u0 + pu * off, z0 + pz * off, d), b1 = P3(u1 + pu * off, z1 + pz * off, d), a2 = P3(u0 + pu * (off + larg), z0 + pz * (off + larg), d), b2 = P3(u1 + pu * (off + larg), z1 + pz * (off + larg), d);
-                tri([a1, b1, b2], c); tri([a1, b2, a2], c);
+            // rachadura de verdade: traço fino e irregular (muitos trechos curtos), que afina até sumir, às vezes com um galho
+            const u0r = 0.3 + rnd() * (w.L - 0.6), z0r = CHAO + 0.3 + rnd() * (w.h - 0.8);
+            const caminho = (u: number, z: number, ang: number, n: number, larg0: number): [number, number, number][] | null => {
+              const pts: [number, number, number][] = [[u, z, larg0]];
+              for (let k2 = 0; k2 < n; k2++) {
+                const comp = 0.06 + rnd() * 0.16; ang += (rnd() - 0.5) * 1.4; u += Math.cos(ang) * comp; z += Math.sin(ang) * comp;
+                if (u < 0.1 || u > w.L - 0.1 || z < CHAO + 0.05 || z > CHAO + w.h - 0.1) return pts.length > 2 ? pts : null;
+                pts.push([u, z, larg0 * (1 - (k2 + 1) / (n + 1))]);
               }
+              return pts;
+            };
+            const principal = caminho(u0r, z0r, (rnd() < 0.7 ? -Math.PI / 2 : 0) + (rnd() - 0.5) * 1.2, 7 + Math.floor(rnd() * 8), 0.006 + rnd() * 0.006);
+            if (!principal) continue;
+            const trechos = [principal];
+            if (rnd() < 0.5) { const b0 = principal[Math.floor(principal.length / 3)]; const galho = caminho(b0[0], b0[1], rnd() * Math.PI * 2, 3 + Math.floor(rnd() * 4), b0[2] * 0.7); if (galho) trechos.push(galho); }
+            if (trechos.some((tr) => tr.some(([pu, pz]) => w.vaos.some(([u0, u1, z0, z1]) => pu > u0 && pu < u1 && pz > z0 && pz < z1)))) continue;
+            const d = lado * (ESPP / 2 + 0.004), c: [number, number, number] = [0.24, 0.235, 0.22];
+            const P3 = (uu: number, zz: number) => B(w.ax + w.tx * uu + w.nx * d, w.ay + w.ty * uu + w.ny * d, zz);
+            for (const tr of trechos) for (let k2 = 0; k2 < tr.length - 1; k2++) {
+              const [ua, za, la] = tr[k2], [ub, zb, lb2] = tr[k2 + 1], du = ub - ua, dz = zb - za, l = Math.hypot(du, dz); if (l < 1e-5) continue;
+              const pu = -dz / l, pz = du / l, ha = Math.max(la, 0.0015) / 2, hb = Math.max(lb2, 0.0015) / 2;
+              const a1 = P3(ua + pu * ha, za + pz * ha), a2 = P3(ua - pu * ha, za - pz * ha), b1 = P3(ub + pu * hb, zb + pz * hb), b2 = P3(ub - pu * hb, zb - pz * hb);
+              tri([a1, b1, b2], c); tri([a1, b2, a2], c);
             }
           }
         }
         if (!pos.length) return;
         const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute("color", new THREE.Float32BufferAttribute(cor, 3));
-        g.add(new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })));
+        geo.computeVertexNormals(); g.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }))); // recebe a mesma luz da parede
       };
       const juntarPedras = () => { // todas as pedras das portas e janelas numa peça só (uma chamada de desenho)
         if (!pedrasDasPortas.length) return;
