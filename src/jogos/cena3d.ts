@@ -12,7 +12,7 @@ export interface Cena {
   /** Clique num ponto da sala (para colocar itens): o ponto atingido e o objeto clicado, se houver. */
   aoClicarPonto?: (p: THREE.Vector3, o: THREE.Object3D | null) => void;
   /** Modo caminhar: setas/WASD andam à altura dos olhos (passo por segundo, em unidades da cena); 0 desliga. */
-  andar: { velocidade: number; colisores: THREE.Object3D[]; folga: number; ignorar: ((p: THREE.Vector3) => boolean) | null; salto: number }; voar: (alvo: THREE.Vector3, distancia?: number) => void; destruir: () => void;
+  andar: { velocidade: number; colisores: THREE.Object3D[]; folga: number; ignorar: ((p: THREE.Vector3, o?: THREE.Object3D) => boolean) | null; salto: number }; voar: (alvo: THREE.Vector3, distancia?: number) => void; destruir: () => void;
 }
 
 export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | null, instancia?: number) => void, ceu = 0x0f1f1a): Cena {
@@ -104,7 +104,7 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
     if (e.key === " " && andar.velocidade && andar.salto === 0) vSalto = andar.velocidade * 2.2; }; // espaço: pula
   const ku = (e: KeyboardEvent) => teclas.delete(e.key.toLowerCase());
   window.addEventListener("keydown", kd); window.addEventListener("keyup", ku);
-  const andar = { velocidade: 0, colisores: [] as THREE.Object3D[], folga: 0.5, ignorar: null as ((p: THREE.Vector3) => boolean) | null, salto: 0 };
+  const andar = { velocidade: 0, colisores: [] as THREE.Object3D[], folga: 0.5, ignorar: null as ((p: THREE.Vector3, o?: THREE.Object3D) => boolean) | null, salto: 0 };
   let vSalto = 0;
   const vel = new THREE.Vector3(); const rayAndar = new THREE.Raycaster(); rayAndar.camera = camera;
   let ultimo = performance.now();
@@ -138,7 +138,7 @@ export function criarCena(el: HTMLDivElement, onClique: (o: THREE.Object3D | nul
       const dir = passo.clone().normalize(), dist = passo.length() + andar.folga;
       for (const alt of [0, -andar.folga * 1.2]) {
         rayAndar.set(camera.position.clone().add(new THREE.Vector3(0, alt, 0)), dir); rayAndar.far = dist;
-        if (rayAndar.intersectObjects(andar.colisores, true).some((h) => !(h.object as THREE.Sprite).isSprite && !andar.ignorar?.(h.point))) { vel.set(0, 0, 0); return; }
+        if (rayAndar.intersectObjects(andar.colisores, true).some((h) => !(h.object as THREE.Sprite).isSprite && !h.object.userData.piso && !andar.ignorar?.(h.point, h.object))) { vel.set(0, 0, 0); return; } // degraus e pisos não barram: sobe-se por eles
       }
     }
     camera.position.add(passo); controls.target.add(passo);
