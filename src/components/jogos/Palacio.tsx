@@ -967,7 +967,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
         const t1 = nomeSala(tw.nome, 1);
         pl(`${t1.texto}${nAnd > 1 ? " · 1º andar" : ""}`, tw.pS[0], tw.pS[1], CHAO + PORTA.alt + 0.45, t1.aceso, 0.32);
         { // piso de pedra no térreo da torre (há torre sem chão no modelo: por baixo é o morro)
-          const cg = new THREE.CircleGeometry((tw.r + 0.06) * k, 32); pedraPelaAltura(cg, () => 3);
+          const cg = new THREE.CircleGeometry((tw.r - 0.03) * k, 32); pedraPelaAltura(cg, () => 3);
           const m = new THREE.Mesh(cg, matPedra ?? new THREE.MeshStandardMaterial({ color: 0x8c8c88, side: THREE.DoubleSide })); m.rotation.x = -Math.PI / 2;
           const c0 = B(tw.x, tw.y, CHAO + 0.01); m.position.copy(c0); m.userData.piso = true; g.add(m);
         }
@@ -984,7 +984,7 @@ function Mapa({ m, porMateria, onSala }: { m: Material; porMateria: Map<string, 
             const ini = chegou, tam = Math.PI * 2 - varre * 0.6, NP = 48, ppos: number[] = [], puv: number[] = [];
             for (let q = 0; q < NP; q++) {
               const a0 = ini + (tam * q) / NP, a1 = ini + (tam * (q + 1)) / NP;
-              const raio = (a: number) => { const x = tw.x + Math.cos(a) * tw.r, y = tw.y + Math.sin(a) * tw.r; return x > MIOLO.x0 && x < MIOLO.x1 && y > MIOLO.y0 && y < MIOLO.y1 ? tw.r + 0.02 : tw.r + 0.06; }; // sem passar da parede do octógono (não aparece por fora)
+              const raio = (a: number) => { const x = tw.x + Math.cos(a) * tw.r, y = tw.y + Math.sin(a) * tw.r; return x > MIOLO.x0 && x < MIOLO.x1 && y > MIOLO.y0 && y < MIOLO.y1 ? tw.r + 0.02 : tw.r - 0.03; }; // sem passar da parede do octógono (não aparece por fora)
               for (const [a, rr] of [[0, 0], [a0, raio(a0)], [a1, raio(a1)]] as [number, number][]) { const x = Math.cos(a) * rr * k, yy = Math.sin(a) * rr * k; ppos.push(x, yy, 0); puv.push(0.5 + x * 0.3, 0.5 + yy * 0.3); }
             }
             const pie = new THREE.BufferGeometry(); pie.setAttribute("position", new THREE.Float32BufferAttribute(ppos, 3)); pie.setAttribute("uv", new THREE.Float32BufferAttribute(puv, 2)); pie.computeVertexNormals();
