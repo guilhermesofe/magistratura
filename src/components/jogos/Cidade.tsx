@@ -5,11 +5,23 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { Building2, DoorOpen, X } from "lucide-react";
 import type { Material } from "./Arena";
+import Loft from "./Loft";
 
 /** O ambiente do VerLex: uma cidade pronta, vista de cima; cada prédio é uma área e dentro dele fica o loft. */
 
 interface Predio { id: number; x0: number; x1: number; z0: number; z1: number; h: number; area: number }
-interface Destino { nome: string; tipo: "materia" | "area" }
+interface Destino { nome: string; tipo: "materia" | "area"; loft?: string }
+
+// o loft de cada matéria (public/lofts/*.glb): os maiores e mais bonitos para as matérias de mais peso
+const LOFT: Record<string, string> = {
+  "Direito Constitucional": "constitucional", "Direito Civil": "civil", "Direito Processual Civil": "processo-civil", "Direito Penal": "penal",
+  "Direito Administrativo": "administrativo", "Direito Processual Penal": "processo-penal", "Direito Empresarial": "empresarial",
+  "Direitos Humanos": "direitos-humanos", "Formação Humanística": "formacao-humanistica", "Direito Tributário": "tributario",
+  "Direito do Consumidor": "consumidor", "Direito da Criança e do Adolescente": "eca", "Direito Ambiental": "ambiental",
+  "Direito Eleitoral": "eleitoral", "Direito Previdenciário": "previdenciario", "Direito Financeiro": "financeiro",
+  "Direito Econômico": "economico", "Direito Urbanístico": "urbanistico", "Direito Internacional": "internacional",
+  "Direito Penal Militar": "penal-militar", "Direito Processual Penal Militar": "processo-penal-militar",
+};
 
 // as matérias de mais peso ficam nos prédios mais altos (a lista de prédios vem do mais alto para o mais baixo)
 const DESTINOS: Destino[] = [
@@ -19,7 +31,7 @@ const DESTINOS: Destino[] = [
     "Direito do Consumidor", "Direito da Criança e do Adolescente", "Direito Ambiental", "Direito Eleitoral",
     "Direito Previdenciário", "Direito Financeiro", "Direito Econômico", "Direito Urbanístico", "Direito Internacional",
     "Direito Penal Militar", "Direito Processual Penal Militar",
-  ].map((nome) => ({ nome, tipo: "materia" as const })),
+  ].map((nome) => ({ nome, tipo: "materia" as const, loft: LOFT[nome] })),
   ...["Jogos", "Cronograma", "Revisão", "Jurisprudência", "ENAM"].map((nome) => ({ nome, tipo: "area" as const })),
 ];
 
@@ -31,6 +43,7 @@ export default function Cidade(_: { m: Material; onFim?: (e: number, xp: number)
   const [sobre, setSobre] = useState<{ nome: string; x: number; y: number } | null>(null);
   const [escolhido, setEscolhido] = useState<{ predio: Predio; destino: Destino | null } | null>(null);
   const api = useRef<{ voltar: () => void } | null>(null);
+  const [dentro, setDentro] = useState<Destino | null>(null);
 
   useEffect(() => {
     const el = caixa.current!;
@@ -163,6 +176,7 @@ export default function Cidade(_: { m: Material; onFim?: (e: number, xp: number)
           </div>
         </div>
       )}
+      {dentro?.loft && <Loft arquivo={dentro.loft} nome={dentro.nome} onSair={() => setDentro(null)} />}
       {erro && <p className="absolute inset-0 grid place-items-center p-6 text-center text-sm text-red-900">Não consegui abrir a cidade: {erro}</p>}
       {pronta && sobre && !escolhido && (
         <div className="pointer-events-none absolute rounded-lg bg-[#0f1f1a]/85 px-3 py-1.5 text-sm text-[#f5d98f]" style={{ left: sobre.x + 14, top: sobre.y + 10 }}>{sobre.nome}</div>
@@ -182,8 +196,8 @@ export default function Cidade(_: { m: Material; onFim?: (e: number, xp: number)
             </div>
             <button aria-label="Fechar" onClick={() => { setEscolhido(null); api.current?.voltar(); }} className="rounded p-1 hover:bg-white/10"><X size={18} /></button>
           </div>
-          <button disabled className="flex items-center justify-center gap-2 rounded-xl bg-[#e2b553] px-4 py-2 font-semibold text-[#0f1f1a] opacity-60" title="O loft vem no próximo passo">
-            <DoorOpen size={18} /> Entrar no loft (em breve)
+          <button disabled={!escolhido.destino?.loft} onClick={() => setDentro(escolhido.destino)} className="flex items-center justify-center gap-2 rounded-xl bg-[#e2b553] px-4 py-2 font-semibold text-[#0f1f1a] disabled:opacity-50">
+            <DoorOpen size={18} /> {escolhido.destino?.loft ? "Entrar no loft" : "Loft ainda vazio"}
           </button>
         </div>
       )}
