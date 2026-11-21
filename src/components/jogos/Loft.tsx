@@ -486,12 +486,33 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (ocupado) return; ocupado = true;
       const costas = encosto(assento) ?? pe.clone().sub(assento).setY(0).normalize().negate();
       const frente = costas.clone().negate();
-      // chega até a frente do assento (sem entrar no móvel)
-      ocupado = false; await irAte(assento.clone().addScaledVector(frente, 0.55).setY(pe.y)); ocupado = true;
-      antesDeSentar = pe.clone();
-      // fica em pé na frente do assento, de costas para o encosto; a animação leva o corpo até o assento
-      ondeSentado = pe.clone();
+      // o corpo cabe ali? (de cima: nada entre 15 cm e 1,75 m do chão, no centro e a 22 cm em volta)
+      const cabe = (q: THREE.Vector3) => [[0, 0], [0.22, 0], [-0.22, 0], [0, 0.22], [0, -0.22]].every(([ox, oz]) => {
+        rc.set(new THREE.Vector3(q.x + ox, pe.y + 1.75, q.z + oz), BAIXO); rc.far = 1.6;
+        const h = rc.intersectObjects(perto(q, 0.6), false).find((x) => !ehVidro(x.object) && !x.object.userData.doBoneco);
+        return !h || h.point.y - pe.y <= 0.15;
+      });
+      // em pé na frente do assento, no ponto livre mais perto (cadeira encostada na mesa pode não ter espaço)
+      let emPe: THREE.Vector3 | null = null;
+      for (const d of [0.5, 0.45, 0.4, 0.35]) { const q = assento.clone().addScaledVector(frente, d).setY(pe.y); if (cabe(q)) { emPe = q; break; } }
       rumo = Math.atan2(frente.x, frente.z);
+      if (!emPe) {
+        // sem espaço na frente: chega pelo lado livre mais perto e senta direto (a vista sentado é em primeira pessoa)
+        let lado: THREE.Vector3 | null = null, dm = 1e9;
+        for (let k = 0; k < 16; k++) for (const r of [0.6, 0.8, 1.0]) {
+          const a = (k / 16) * Math.PI * 2, q = assento.clone().add(new THREE.Vector3(Math.sin(a) * r, 0, Math.cos(a) * r)).setY(pe.y);
+          if (cabe(q)) { const dd = q.distanceTo(pe); if (dd < dm) { dm = dd; lado = q; } }
+        }
+        if (lado) { ocupado = false; await irAte(lado); ocupado = true; }
+        antesDeSentar = pe.clone();
+        ondeSentado = assento.clone().addScaledVector(frente, 0.42).setY(pe.y); // pés sob a mesa, quadril no assento
+        sentado = assento; yaw = rumo + Math.PI; pitch = -0.1; tocarB("Sitting Idle", "sempre", 0.01); porCamera();
+        ocupado = false; return;
+      }
+      ocupado = false; await irAte(emPe); ocupado = true;
+      antesDeSentar = pe.clone();
+      // em pé na frente do assento, de costas para o encosto; a animação leva o corpo até o assento
+      ondeSentado = pe.clone();
       sentado = assento; porCamera(); if (boneco) boneco.visible = true;
       await esperarB("Sitting");
       yaw = rumo + Math.PI; pitch = -0.1; tocarB("Sitting Idle"); porCamera();
