@@ -69,7 +69,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     // --- o personagem (terceira pessoa ao andar; primeira pessoa sentado e no óculos)
     let boneco: THREE.Object3D | null = null, mixerB: THREE.AnimationMixer | null = null, oculos: THREE.Object3D | null = null, cabeca: THREE.Object3D | null = null;
     const acoes = new Map<string, THREE.AnimationAction>();
-    let atual: THREE.AnimationAction | null = null, rumo = 0, noOculos = false, ocupado = false;
+    let atual: THREE.AnimationAction | null = null, rumo = 0, noOculos = false, ocupado = false, carregandoB = false;
     const tocarB = (nome: string, vezes: "sempre" | "uma" = "sempre", fade = 0.3) => {
       const a = acoes.get(nome); if (!a || a === atual) return a;
       a.reset(); a.setLoop(vezes === "uma" ? THREE.LoopOnce : THREE.LoopRepeat, Infinity); a.clampWhenFinished = vezes === "uma";
@@ -297,7 +297,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         renderer.clippingPlanes = [];
         if (pe.lengthSq() === 0) partida();
         pitch = 0; rumo = yaw + Math.PI; porCamera();
-        if (!boneco) carregarBoneco().then(porCamera).catch(() => {});
+        // carrega o personagem uma vez só (cliques repetidos enquanto carrega não criam outro)
+        if (!boneco && !carregandoB) { carregandoB = true; carregarBoneco().then(porCamera).catch(() => { carregandoB = false; }); }
       }
       desenhar();
     };
