@@ -218,12 +218,21 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
       if (!vivo) return;
       g.scene.traverse((o) => { const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined; if (m && "envMapIntensity" in m) m.envMapIntensity = 0.5; });
       cena.add(g.scene);
-      g.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh) malhas.push(o); });
-      caixaLoft = new THREE.Box3().setFromObject(g.scene);
+      // céu panorâmico e cenário gigante (esferas de 100 m, prédios em volta) ficam fora da conta do loft
+      caixaLoft = new THREE.Box3();
+      g.scene.updateMatrixWorld(true);
+      g.scene.traverse((o) => {
+        if (!(o as THREE.Mesh).isMesh) return;
+        const b = new THREE.Box3().setFromObject(o), t = b.getSize(new THREE.Vector3());
+        if (Math.max(t.x, t.y, t.z) > 60) return;
+        malhas.push(o); caixaLoft.union(b);
+      });
+      if (caixaLoft.isEmpty()) caixaLoft.setFromObject(g.scene);
       const alto = caixaLoft.max.y - caixaLoft.min.y;
       // apartamento de um andar: corta um pouco abaixo do teto; pé-direito alto ou dois andares: corta perto do topo
       corte.constant = caixaLoft.min.y + (CORTE[arquivo] ?? (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92));
       porModo("maquete");
+      if (import.meta.env.DEV) Object.assign(window, { __loft: { cam, pe, malhas, porModo, desenhar, setYaw: (y: number) => { yaw = y; porCamera(); } } });
       setPronto(true);
     }).catch((e) => setErro(String(e)));
 

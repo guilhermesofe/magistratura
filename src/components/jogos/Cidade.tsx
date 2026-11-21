@@ -32,8 +32,25 @@ const DESTINOS: Destino[] = [
     "Direito Previdenciário", "Direito Financeiro", "Direito Econômico", "Direito Urbanístico", "Direito Internacional",
     "Direito Penal Militar", "Direito Processual Penal Militar",
   ].map((nome) => ({ nome, tipo: "materia" as const, loft: LOFT[nome] })),
-  ...["Jogos", "Cronograma", "Revisão", "Jurisprudência", "ENAM"].map((nome) => ({ nome, tipo: "area" as const })),
+  ...["Jogos", "Cronograma", "Revisão", "Jurisprudência", "ENAM"].map((nome) => ({ nome, tipo: "area" as const, loft: nome === "Jogos" ? "jogos" : undefined })),
 ];
+
+/** Faixa com o nome da matéria, flutuando sobre o prédio (sempre de frente para a câmera). */
+function faixa(texto: string) {
+  // plaquinha discreta: texto claro sobre fundo escuro translúcido, filete dourado embaixo; tamanho fixo na tela
+  const dpr = 2, fonte = `500 ${13 * dpr}px Georgia, serif`;
+  const cv = document.createElement("canvas"), ctx = cv.getContext("2d")!;
+  ctx.font = fonte;
+  const w = Math.ceil(ctx.measureText(texto).width) + 16 * dpr, h = 22 * dpr;
+  cv.width = w; cv.height = h;
+  ctx.fillStyle = "rgba(15,31,26,0.72)"; ctx.beginPath(); ctx.roundRect(0, 0, w, h, 5 * dpr); ctx.fill();
+  ctx.fillStyle = "#e2b553"; ctx.fillRect(8 * dpr, h - 3 * dpr, w - 16 * dpr, 1 * dpr);
+  ctx.font = fonte; ctx.fillStyle = "#f3ead2"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(texto, w / 2, h / 2 - 1);
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: false, transparent: true, sizeAttenuation: false }));
+  const alto = 0.028; sp.scale.set(alto * (w / h), alto, 1); sp.renderOrder = 5;
+  return sp;
+}
 
 export default function Cidade(_: { m: Material; onFim?: (e: number, xp: number) => void }) {
   const caixa = useRef<HTMLDivElement>(null);
@@ -94,6 +111,8 @@ export default function Cidade(_: { m: Material; onFim?: (e: number, xp: number)
         b.position.set((p.x0 + p.x1) / 2, lista.chao + p.h / 2, (p.z0 + p.z1) / 2);
         b.userData = { predio: p, destino: DESTINOS[p.id] ?? null };
         cena.add(b); alvos.push(b);
+        const dest = b.userData.destino as Destino | null;
+        if (dest) { const f = faixa(dest.nome.replace(/^Direito (d[aoe]s? )?/, "").replace(/^Processual /, "Proc. ")); f.position.set(b.position.x, lista.chao + p.h + 5, b.position.z); cena.add(f); }
       }
       const bb = new THREE.Box3().setFromObject(gltf.scene), c = bb.getCenter(new THREE.Vector3()), s = bb.getSize(new THREE.Vector3());
       inicio = { alvo: c.clone().setY(lista.chao), cam: c.clone().add(new THREE.Vector3(s.x * 0.45, Math.max(s.x, s.z) * 0.55, s.z * 0.9)) };
