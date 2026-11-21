@@ -92,8 +92,12 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       g.scene.updateMatrixWorld(true);
       const b = new THREE.Box3().setFromObject(g.scene, true), alt = b.getSize(new THREE.Vector3()).y || 1;
       g.scene.scale.multiplyScalar(1.75 / alt);
-      g.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh) { o.castShadow = false; (o as THREE.Mesh).frustumCulled = false; } if (/^Head$/.test(o.name)) cabeca = o; });
+      g.scene.traverse((o) => {
+        if ((o as THREE.Mesh).isMesh) {
+          o.castShadow = false; (o as THREE.Mesh).frustumCulled = false;
+        } if (/^Head$/.test(o.name)) cabeca = o; });
       boneco = new THREE.Group(); boneco.add(g.scene); cena.add(boneco);
+      boneco.traverse((o) => { o.userData.doBoneco = true; });
       mixerB = new THREE.AnimationMixer(g.scene);
       for (const c of g.animations) acoes.set(c.name, mixerB.clipAction(c));
       tocarB("idle");
@@ -123,9 +127,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       return !!m && ((m.transparent && m.opacity < 0.75) || (m.transmission ?? 0) > 0.3);
     };
     const bate = (de: THREE.Vector3, dir: THREE.Vector3, dist: number) => {
-      for (const h of [0.45, 1.1]) {
-        rc.set(de.clone().setY(de.y + h), dir); rc.far = dist + 0.3;
-        if (rc.intersectObjects(malhas, false).some((q) => !ehVidro(q.object))) return true;
+      // o corpo tem largura: testa o centro e os dois ombros, nos pés, no quadril e na cabeça
+      const lado = new THREE.Vector3(-dir.z, 0, dir.x).multiplyScalar(0.22);
+      for (const h of [0.3, 0.9, 1.5]) for (const l of [0, 1, -1]) {
+        rc.set(de.clone().setY(de.y + h).addScaledVector(lado, l), dir); rc.far = dist + 0.3;
+        if (rc.intersectObjects(malhas, false).some((q) => !ehVidro(q.object) && !q.object.userData.doBoneco)) return true;
       }
       return false;
     };
@@ -157,6 +163,12 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (y !== null) cand.push(new THREE.Vector3(x, y, z));
       }
       // começa sob um teto (dentro de casa), não no terraço ou no jardim, se houver pontos cobertos
+      // com folga em volta (não encostado em balcão, mesa ou parede)
+      const folgados = cand.filter((q) => [0, 1, 2, 3, 4, 5, 6, 7].every((k) => {
+        const ang = (k / 8) * Math.PI * 2; rc.set(q.clone().setY(q.y + 0.9), new THREE.Vector3(Math.sin(ang), 0, Math.cos(ang))); rc.far = 0.5;
+        return !rc.intersectObjects(malhas, false).length;
+      }));
+      if (folgados.length >= 3) cand.splice(0, cand.length, ...folgados);
       const cobertos = cand.filter((q) => { const t = teto(q.x, q.y + 0.3, q.z); return !!t && t.distance < 4.5; });
       if (cobertos.length >= 3) cand.splice(0, cand.length, ...cobertos);
       const conta = new Map<number, number>();
@@ -212,6 +224,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         const novo = pe.clone().addScaledVector(u, passo);
         const h = piso(novo.x, novo.z, pe.y + 0.5);
         if (!h || pe.y - h.point.y > 0.6) continue; // sem chão (vão) ou degrau grande para baixo
+        if (h.point.y - pe.y > 0.2) continue; // móvel (sofá, mesinha, cama): não sobe, contorna
         novo.y = h.point.y; pe.copy(novo); ajustarOlho(); return true;
       }
       return false;
