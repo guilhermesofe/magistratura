@@ -27,6 +27,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   };
   const caixa = useRef<HTMLDivElement>(null);
   const [carga, setCarga] = useState(0);
+  const [etapa, setEtapa] = useState("");
   const [pronto, setPronto] = useState(false);
   const [erro, setErro] = useState("");
   const [modo, setModo] = useState<"maquete" | "dentro">("maquete");
@@ -38,6 +39,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   abrirRef.current = () => setJogo(true);
   useEffect(() => {
     const abrirJogo = () => abrirRef.current();
+    // barra de carregamento: tudo do loft carrega antes de entrar (loft, personagem, movimentos, cartas, mapas)
+    const pesos: Record<string, number> = { loft: 0.5, fbx: 0.17, mov: 0.2, resto: 0.13 }, feito: Record<string, number> = {};
+    const parte = (k: string, f: number) => { feito[k] = Math.max(feito[k] ?? 0, Math.min(1, f)); setCarga(Object.entries(pesos).reduce((a, [n, w]) => a + w * (feito[n] ?? 0), 0)); };
     const el = caixa.current!;
     const renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setPixelRatio(Math.min(2.5, window.devicePixelRatio));
@@ -86,8 +90,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       // o personagem original (FBX do Mixamo) e os movimentos (convertidos dos FBX de animação)
       const { FBXLoader } = await import("three/examples/jsm/loaders/FBXLoader.js");
       const [modelo, movs] = await Promise.all([
-        new FBXLoader().setResourcePath("/modelos/personagem/").loadAsync("/modelos/personagem/personagem.fbx"),
-        fetch("/modelos/personagem/movimentos.json").then((r) => r.json()) as Promise<object[]>,
+        new FBXLoader().setResourcePath("/modelos/personagem/").loadAsync("/modelos/personagem/personagem.fbx", (e) => e.total && parte("fbx", e.loaded / e.total)),
+        new THREE.FileLoader().setResponseType("json").loadAsync("/modelos/personagem/movimentos.json", (e) => e.total && parte("mov", e.loaded / e.total)) as Promise<unknown> as Promise<object[]>,
       ]);
       if (!vivo) return;
       const g = { scene: modelo as THREE.Object3D, animations: movs.map((j) => THREE.AnimationClip.parse(j as THREE.AnimationClipJSON)) };
@@ -206,10 +210,10 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       let deY = caixaLoft.max.y + 1;
       for (let n = 0; n < 8; n++) {
         rc.set(new THREE.Vector3(x, deY, z), BAIXO); rc.far = 60;
-        const h = rc.intersectObjects(malhas, false).find((q) => q.face && q.face.normal.clone().transformDirection(q.object.matrixWorld).y > 0.5);
+        const h = rc.intersectObjects(perto(new THREE.Vector3(x, 0, z), 0.5), false).find((q) => q.face && q.face.normal.clone().transformDirection(q.object.matrixWorld).y > 0.5);
         if (!h) return null;
         rc.set(h.point.clone().setY(h.point.y + 0.05), CIMA); rc.far = 1.9;
-        if (!rc.intersectObjects(malhas, false).length) return h.point.y;
+        if (!rc.intersectObjects(perto(new THREE.Vector3(x, 0, z), 0.5), false).length) return h.point.y;
         deY = h.point.y - 0.05;
       }
       return null;
@@ -226,7 +230,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       // com folga em volta (não encostado em balcão, mesa ou parede)
       const folgados = cand.filter((q) => [0, 1, 2, 3, 4, 5, 6, 7].every((k) => {
         const ang = (k / 8) * Math.PI * 2; rc.set(q.clone().setY(q.y + 0.9), new THREE.Vector3(Math.sin(ang), 0, Math.cos(ang))); rc.far = 0.5;
-        return !rc.intersectObjects(malhas, false).length;
+        return !rc.intersectObjects(perto(q, 1), false).length;
       }));
       if (folgados.length >= 3) cand.splice(0, cand.length, ...folgados);
       const cobertos = cand.filter((q) => { const t = teto(q.x, q.y + 0.3, q.z); return !!t && t.distance < 4.5; });
@@ -240,7 +244,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         let soma = 0;
         for (let k = 0; k < 8; k++) {
           const ang = (k / 8) * Math.PI * 2; rc.set(q.clone().setY(q.y + 1.2), new THREE.Vector3(Math.sin(ang), 0, Math.cos(ang))); rc.far = 5;
-          soma += rc.intersectObjects(malhas, false)[0]?.distance ?? 5;
+          soma += rc.intersectObjects(perto(q, 5.2), false)[0]?.distance ?? 5;
         }
         if (soma > nota) { nota = soma; melhor = q; }
       }
@@ -251,7 +255,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       for (let k = 0; k < 16; k++) {
         const a = (k / 16) * Math.PI * 2, dir = new THREE.Vector3(-Math.sin(a), 0, -Math.cos(a));
         rc.set(pe.clone().setY(pe.y + olho), dir); rc.far = 60;
-        const d = rc.intersectObjects(malhas, false)[0]?.distance ?? 60;
+        const d = rc.intersectObjects(perto(pe, 8), false)[0]?.distance ?? 60;
         if (d > longe) { longe = d; yaw = a; }
       }
     };
@@ -472,9 +476,10 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       carta.traverse((o) => { if ((o as THREE.Mesh).isMesh) malhas.push(o); });
       cena.add(carta); desenhar();
     };
+    let baralhoP: Promise<{ scene: THREE.Object3D }> = Promise.resolve({ scene: new THREE.Group() });
     const virarCarta = async () => {
       if (!carta || virando) return;
-      const g = await new GLTFLoader().loadAsync("/modelos/cartas/baralho.glb");
+      const g = await baralhoP;
       g.scene.updateMatrixWorld(true);
       const nomes: THREE.Object3D[] = [];
       g.scene.traverse((o) => { if (/[ _]of[ _](Spades|Hearts|Diamonds|Clubs)$/.test(o.name)) nomes.push(o); });
@@ -590,7 +595,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       for (let k = 0; k < 16; k++) {
         const a = (k / 16) * Math.PI * 2, d = new THREE.Vector3(Math.sin(a), 0, Math.cos(a));
         rc.set(assento.clone().setY(assento.y + 0.35), d); rc.far = 0.8;
-        const h = rc.intersectObjects(malhas, false).find((q) => !q.object.userData.doBoneco);
+        const h = rc.intersectObjects(perto(assento, 1.2), false).find((q) => !q.object.userData.doBoneco);
         if (h && h.distance < dm) { dm = h.distance; melhor = d; }
       }
       return melhor;
@@ -730,7 +735,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       for (let i = -7; i <= 7; i++) for (let j = -7; j <= 7; j++) {
         const x = mesa.x + i * 0.2, z = mesa.z + j * 0.2; if (Math.hypot(i * 0.2, j * 0.2) > 1.4) continue;
         rc.set(new THREE.Vector3(x, pe.y + 0.65, z), BAIXO); rc.far = 0.5;
-        const h = rc.intersectObjects(malhas, false)[0];
+        const h = rc.intersectObjects(perto(new THREE.Vector3(x, 0, z), 0.5), false)[0];
         if (!h || !h.face || h.face.normal.clone().transformDirection(h.object.matrixWorld).y < 0.9) continue;
         const alt = h.point.y - pe.y; if (alt < 0.38 || alt > 0.6) continue;
         const dd = h.point.distanceTo(pe); if (dd < dm) { dm = dd; melhor = h.point.clone(); }
@@ -857,7 +862,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     };
     api.current = { modo: porModo };
 
-    new GLTFLoader().loadAsync(`/lofts/${arquivo}.glb`, (e) => e.total && setCarga(e.loaded / e.total)).then((g) => {
+    new GLTFLoader().loadAsync(`/lofts/${arquivo}.glb`, (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
       if (!vivo) return;
       // qualidade máxima: filtragem anisotrópica no máximo da placa em todas as texturas (nítidas vistas de lado)
       const aniso = renderer.capabilities.getMaxAnisotropy();
@@ -882,8 +887,20 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       const alto = caixaLoft.max.y - caixaLoft.min.y;
       // apartamento de um andar: corta um pouco abaixo do teto; pé-direito alto ou dois andares: corta perto do topo
       corte.constant = caixaLoft.min.y + (CORTE[arquivo] ?? (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92));
+      parte("loft", 1); setEtapa("Preparando o personagem, os movimentos e as cartas");
+      // tudo antes de entrar: personagem + movimentos + óculos, carta da mesa, baralho, ponto de partida e mapa de caminhada
+      baralhoP = new GLTFLoader().loadAsync("/modelos/cartas/baralho.glb");
+      carregandoB = true;
+      await Promise.all([
+        carregarBoneco().catch(() => { carregandoB = false; }),
+        baralhoP.catch(() => null),
+        (async () => { partida(); await porCarta().catch(() => {}); })(),
+      ]);
+      if (!vivo) return;
+      setEtapa("Montando o mapa de caminhada"); await new Promise((r) => setTimeout(r, 30));
+      mapear(); parte("resto", 1);
+      if (boneco) boneco.visible = false;
       porModo("maquete");
-      setTimeout(() => { porCarta().catch(() => {}); }, 300);
       if (import.meta.env.DEV) Object.assign(window, { __loft: { caminho, mapear, nav: () => nav, sentar, levantar, cama, deitar, assentoPerto, mesa: () => cartaBase, virarCarta, carta: () => carta, boneco: () => boneco, oculos: () => oculos, porOculos, tirarOculos, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
       setPronto(true);
     }).catch((e) => setErro(String(e)));
@@ -911,6 +928,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         <div className="absolute inset-0 grid place-items-center text-[#eef3ee]">
           <div className="flex w-72 flex-col items-center gap-3">
             <p className="text-sm">Abrindo o loft de {nome}… {Math.round(carga * 100)}%</p>
+            {etapa && <p className="text-xs text-white/60">{etapa}</p>}
             <div className="h-2 w-full overflow-hidden rounded bg-white/15"><div className="h-full bg-[#e2b553] transition-all" style={{ width: `${carga * 100}%` }} /></div>
           </div>
         </div>
