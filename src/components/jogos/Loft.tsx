@@ -241,14 +241,14 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       }
     };
     const porCamera = () => {
-      if (sentado || noOculos || !boneco) {
+      if (noOculos || !boneco) {
         // primeira pessoa: os olhos do personagem
         if (sentado) cam.position.set(sentado.x, sentado.y + 0.75, sentado.z);
         else cam.position.set(pe.x, pe.y + (agachado ? Math.min(olho, 1.0) : olho), pe.z);
         cam.rotation.set(pitch, yaw, 0, "YXZ");
       } else {
         // terceira pessoa: atrás e um pouco acima do personagem; não atravessa parede
-        const cab = new THREE.Vector3(pe.x, pe.y + 1.5, pe.z);
+        const base = ondeSentado ?? pe, cab = new THREE.Vector3(base.x, pe.y + (sentado ? 1.1 : 1.5), base.z);
         const atras = new THREE.Vector3(Math.sin(yaw), 0, Math.cos(yaw));
         const desejada = cab.clone().addScaledVector(atras, 2.3 * Math.cos(pitch * 0.6)).add(new THREE.Vector3(0, 0.35 - Math.sin(pitch) * 1.4, 0));
         const dir = desejada.clone().sub(cab), dist = dir.length(); dir.normalize();
@@ -257,7 +257,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         cam.position.copy(h ? cab.clone().addScaledVector(dir, Math.max(0.3, h.distance - 0.2)) : desejada);
         cam.lookAt(cab.x - atras.x * 0.8, cab.y - 0.15 + Math.sin(pitch) * 0.8, cab.z - atras.z * 0.8);
       }
-      if (boneco) { boneco.visible = andando && !sentado && !noOculos; boneco.position.copy(ondeSentado ?? pe); boneco.rotation.y = rumo; }
+      if (boneco) { boneco.visible = andando && !noOculos; boneco.position.copy(ondeSentado ?? pe); boneco.rotation.y = rumo; }
       desenhar();
     };
     const mover = (dir: THREE.Vector3, dist: number) => {
@@ -272,7 +272,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (h.point.y - pe.y > 0.2) continue; // móvel (sofá, mesinha, cama): não sobe, contorna
         // o espaço do corpo (centro e 4 pontos a 22 cm): olhando de cima, não pode haver nada entre 15 cm e 1,75 m do chão
         let livre = true;
-        for (const [ox, oz] of [[0, 0], [0.22, 0], [-0.22, 0], [0, 0.22], [0, -0.22]]) {
+        const fr = u.clone().multiplyScalar(0.4), la = new THREE.Vector3(-u.z, 0, u.x).multiplyScalar(0.2);
+        const pontos: [number, number][] = [[0, 0], [0.22, 0], [-0.22, 0], [0, 0.22], [0, -0.22], [fr.x, fr.z], [fr.x + la.x, fr.z + la.z], [fr.x - la.x, fr.z - la.z]];
+        for (const [ox, oz] of pontos) {
           rc.set(new THREE.Vector3(novo.x + ox, h.point.y + 1.75, novo.z + oz), BAIXO); rc.far = 1.6;
           const q = rc.intersectObjects(perto(novo, 0.6), false).find((x) => !ehVidro(x.object) && !x.object.userData.doBoneco);
           if (q && q.point.y - h.point.y > 0.15) { livre = false; break; }
@@ -620,10 +622,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (mixerB) { mixerB.update(dt); if (boneco?.visible || sentado || noOculos) desenhar(); }
       if (v.lengthSq() > 0 && !sentado && !ocupado) {
         const vn = v.clone().normalize();
-        if (!mover(vn, 1.4 * dt)) destino = null;
+        const andou = mover(vn, 1.4 * dt);
+        if (!andou) destino = null;
         // o personagem vira suave para a direção em que anda
         const alvoR = Math.atan2(vn.x, vn.z); let dr = alvoR - rumo; dr = Math.atan2(Math.sin(dr), Math.cos(dr)); rumo += dr * Math.min(1, dt * 10);
-        tocarB("walking");
+        tocarB(andou ? "walking" : "idle");
         if (chegada && destino === null) { const f = chegada; chegada = null; f(); }
         porCamera();
       } else if (!sentado && !ocupado && boneco) {
