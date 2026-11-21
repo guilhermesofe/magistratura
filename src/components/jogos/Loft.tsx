@@ -91,8 +91,10 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (!vivo) return;
       const g = { scene: modelo as THREE.Object3D, animations: movs.map((j) => THREE.AnimationClip.parse(j as THREE.AnimationClipJSON)) };
       // fica parado no lugar: tira o deslocamento horizontal da raiz (quem anda pelo loft é o código)
+      // só a locomoção perde o deslocamento; sentar/levantar e gestos mantêm o movimento original (o corpo vai até o assento)
+      const LOCOMOCAO = /walk|run|strafe|turn|stairs|jump/i;
       for (const c of g.animations) for (const t of c.tracks) {
-        if (!/Hips\.position$/.test(t.name)) continue;
+        if (!LOCOMOCAO.test(c.name) || !/Hips\.position$/.test(t.name)) continue;
         const v = t.values; for (let i = 0; i < v.length; i += 3) { v[i] = v[0]; v[i + 2] = v[2]; }
       }
       g.scene.updateMatrixWorld(true);
@@ -486,8 +488,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       // chega até a frente do assento (sem entrar no móvel)
       ocupado = false; await irAte(assento.clone().addScaledVector(frente, 0.55).setY(pe.y)); ocupado = true;
       antesDeSentar = pe.clone();
-      // o corpo fica sobre o assento, de costas para o encosto; aí senta
-      ondeSentado = assento.clone().addScaledVector(frente, 0.05).setY(pe.y);
+      // fica em pé na frente do assento, de costas para o encosto; a animação leva o corpo até o assento
+      ondeSentado = pe.clone();
       rumo = Math.atan2(frente.x, frente.z);
       sentado = assento; porCamera(); if (boneco) boneco.visible = true;
       await esperarB("Sitting");
