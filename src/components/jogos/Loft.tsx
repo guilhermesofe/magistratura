@@ -253,13 +253,12 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     window.addEventListener("keydown", kd); window.addEventListener("keyup", ku);
     const portasAnimando = new Set<THREE.Object3D>();
     // --- a carta: flutua sobre a maior mesa do loft; ao clicar vira uma carta do baralho, mostra a face e abre o jogo
-    let mixer: THREE.AnimationMixer | null = null;
     let carta: THREE.Object3D | null = null, virando: { obj: THREE.Object3D; t0: number; olhar: THREE.Vector3 } | null = null;
     const cartaBase = new THREE.Vector3();
     const normaliza = (raiz: THREE.Object3D, maior: number) => {
       // embrulha o modelo num grupo, centrado, com o lado maior medindo "maior" metros
       raiz.updateMatrixWorld(true);
-      const b = new THREE.Box3().setFromObject(raiz), t = b.getSize(new THREE.Vector3()), c = b.getCenter(new THREE.Vector3());
+      const b = new THREE.Box3().setFromObject(raiz, true), t = b.getSize(new THREE.Vector3()), c = b.getCenter(new THREE.Vector3());
       const g = new THREE.Group(); raiz.position.sub(c); g.add(raiz);
       g.scale.setScalar(maior / Math.max(t.x, t.y, t.z, 1e-6));
       return g;
@@ -301,10 +300,22 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (!vivo) return;
       // em pé, com a animação do próprio modelo (as cartas voando)
       // a carta deitada no modelo: inclina ~65° para quem olha (verso e face aparecem enquanto gira)
-      g.scene.rotation.x = -1.15;
-      carta = normaliza(g.scene, 0.42); carta.name = "carta_mesa";
+      // a malha da carta direto (o esqueleto da animação do modelo achata a carta): proporção e textura originais
+      let malha: THREE.Mesh | null = null;
+      g.scene.traverse((o) => { if (!malha && (o as THREE.Mesh).isMesh) malha = o as THREE.Mesh; });
+      if (!malha) return;
+      const m0 = malha as THREE.Mesh;
+      const geo = m0.geometry.clone(); geo.deleteAttribute("skinIndex"); geo.deleteAttribute("skinWeight");
+      geo.computeBoundingBox(); const tb = geo.boundingBox!.getSize(new THREE.Vector3());
+      // deixa a carta em pé, com a face larga no plano XY
+      if (tb.y <= tb.x && tb.y <= tb.z) geo.rotateX(Math.PI / 2); else if (tb.x <= tb.z) geo.rotateY(Math.PI / 2);
+      geo.center();
+      const mat = (Array.isArray(m0.material) ? m0.material[0] : m0.material).clone() as THREE.MeshStandardMaterial;
+      mat.side = THREE.DoubleSide;
+      const peca = new THREE.Mesh(geo, mat);
+      carta = normaliza(peca, 0.36); carta.name = "carta_mesa";
       const brilho = new THREE.PointLight(0xffe2a8, 1.4, 1.6, 2); brilho.position.set(0, 0.35, 0.25); carta.add(brilho);
-      if (g.animations.length) { mixer = new THREE.AnimationMixer(g.scene); for (const a of g.animations) mixer.clipAction(a).play(); }
+
       cartaBase.copy(mesa).setY(mesa.y + 0.42); carta.position.copy(cartaBase);
       carta.traverse((o) => { if ((o as THREE.Mesh).isMesh) malhas.push(o); });
       cena.add(carta); desenhar();
@@ -345,8 +356,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       }
       if (carta && carta.visible) {
         // flutua e gira devagar
-        carta.position.y = cartaBase.y + Math.sin(agora / 600) * 0.05; carta.rotation.y += dt * 0.9;
-        mixer?.update(dt);
+        // sempre de frente para quem olha, balançando de leve (como no modelo original)
+        carta.position.y = cartaBase.y + Math.sin(agora / 600) * 0.05;
+        carta.rotation.y = Math.atan2(cam.position.x - carta.position.x, cam.position.z - carta.position.z) + Math.sin(agora / 1300) * 0.35;
+        // voo: inclina e ondula de leve
+        const fil = carta.children[0]; if (fil) { fil.rotation.x = Math.sin(agora / 800) * 0.25; fil.rotation.z = Math.sin(agora / 1100) * 0.12; }
         desenhar();
       }
       if (virando) {
