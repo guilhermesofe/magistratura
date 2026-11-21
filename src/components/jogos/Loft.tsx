@@ -115,12 +115,49 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     const malhas: THREE.Object3D[] = [];
     const rc = new THREE.Raycaster();
     const BAIXO = new THREE.Vector3(0, -1, 0), CIMA = new THREE.Vector3(0, 1, 0);
+    // --- índice espacial próprio: os triângulos do loft numa grade de 1 m; colisão só olha as células perto
+    let indice: Map<string, THREE.Mesh[]> | null = null;
+    const moveis: THREE.Object3D[] = []; // portas (se mexem): testadas à parte
+    const MAT_COL = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, visible: false });
+    const indexar = () => {
+      const cel = new Map<string, number[]>(), a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3();
+      for (const m of malhas as THREE.Mesh[]) {
+        let q: THREE.Object3D | null = m; while (q && !/^porta/.test(q.name)) q = q.parent;
+        if (q) { moveis.push(m); continue; }
+        if (ehVidro(m) || m.userData.doBoneco || !m.geometry) continue;
+        const pos = m.geometry.getAttribute("position"); if (!pos) continue;
+        const idx = m.geometry.index, n = idx ? idx.count : pos.count, M = m.matrixWorld;
+        for (let i = 0; i < n; i += 3) {
+          const i0 = idx ? idx.getX(i) : i, i1 = idx ? idx.getX(i + 1) : i + 1, i2 = idx ? idx.getX(i + 2) : i + 2;
+          a.fromBufferAttribute(pos, i0).applyMatrix4(M); b.fromBufferAttribute(pos, i1).applyMatrix4(M); c.fromBufferAttribute(pos, i2).applyMatrix4(M);
+          const x0 = Math.floor(Math.min(a.x, b.x, c.x)), x1 = Math.floor(Math.max(a.x, b.x, c.x)), z0 = Math.floor(Math.min(a.z, b.z, c.z)), z1 = Math.floor(Math.max(a.z, b.z, c.z));
+          if ((x1 - x0) * (z1 - z0) > 400) continue; // triângulo gigante (céu/terreno): fora
+          for (let x = x0; x <= x1; x++) for (let z = z0; z <= z1; z++) {
+            const k = x + "," + z; let arr = cel.get(k); if (!arr) cel.set(k, (arr = []));
+            arr.push(a.x, a.y, a.z, b.x, b.y, b.z, c.x, c.y, c.z);
+          }
+        }
+      }
+      indice = new Map();
+      for (const [k, arr] of cel) {
+        const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(arr, 3)); g.computeBoundingSphere(); g.computeBoundingBox();
+        const mm = new THREE.Mesh(g, MAT_COL); mm.updateMatrixWorld(true); indice.set(k, [mm]);
+      }
+    };
+    const perto = (p: THREE.Vector3, r = 1.6): THREE.Object3D[] => {
+      if (!indice) return malhas;
+      const out: THREE.Object3D[] = [...moveis];
+      for (let x = Math.floor(p.x - r); x <= Math.floor(p.x + r); x++) for (let z = Math.floor(p.z - r); z <= Math.floor(p.z + r); z++) {
+        const l = indice.get(x + "," + z); if (l) out.push(...l);
+      }
+      return out;
+    };
     const horizontal = (h: THREE.Intersection) => !h.face || Math.abs(h.face.normal.clone().transformDirection(h.object.matrixWorld).y) > 0.5;
     const piso = (x: number, z: number, deY: number) => {
       rc.set(new THREE.Vector3(x, deY, z), BAIXO); rc.far = 50;
-      return rc.intersectObjects(malhas, false).find(horizontal);
+      return rc.intersectObjects(perto(new THREE.Vector3(x, 0, z), 0.6), false).find(horizontal);
     };
-    const teto = (x: number, y: number, z: number) => { rc.set(new THREE.Vector3(x, y, z), CIMA); rc.far = 30; return rc.intersectObjects(malhas, false)[0]; };
+    const teto = (x: number, y: number, z: number) => { rc.set(new THREE.Vector3(x, y, z), CIMA); rc.far = 30; return rc.intersectObjects(perto(new THREE.Vector3(x, 0, z), 0.6), false)[0]; };
     // vidro (transparente) e porta aberta não bloqueiam o caminho
     const ehVidro = (o: THREE.Object3D) => {
       const m = (o as THREE.Mesh).material as THREE.MeshPhysicalMaterial | undefined;
@@ -131,7 +168,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       const lado = new THREE.Vector3(-dir.z, 0, dir.x).multiplyScalar(0.22);
       for (const h of [0.3, 0.9, 1.5]) for (const l of [0, 1, -1]) {
         rc.set(de.clone().setY(de.y + h).addScaledVector(lado, l), dir); rc.far = dist + 0.3;
-        if (rc.intersectObjects(malhas, false).some((q) => !ehVidro(q.object) && !q.object.userData.doBoneco)) return true;
+        if (rc.intersectObjects(perto(de, dist + 0.8), false).some((q) => !ehVidro(q.object) && !q.object.userData.doBoneco)) return true;
       }
       return false;
     };
@@ -208,11 +245,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         const desejada = cab.clone().addScaledVector(atras, 2.3 * Math.cos(pitch * 0.6)).add(new THREE.Vector3(0, 0.35 - Math.sin(pitch) * 1.4, 0));
         const dir = desejada.clone().sub(cab), dist = dir.length(); dir.normalize();
         rc.set(cab, dir); rc.far = dist;
-        const h = rc.intersectObjects(malhas, false).find((q) => !ehVidro(q.object));
+        const h = rc.intersectObjects(perto(cab, 3), false).find((q) => !ehVidro(q.object));
         cam.position.copy(h ? cab.clone().addScaledVector(dir, Math.max(0.3, h.distance - 0.2)) : desejada);
         cam.lookAt(cab.x - atras.x * 0.8, cab.y - 0.15 + Math.sin(pitch) * 0.8, cab.z - atras.z * 0.8);
       }
-      if (boneco) { boneco.visible = andando && !sentado && !noOculos; boneco.position.copy(pe); boneco.rotation.y = rumo; }
+      if (boneco) { boneco.visible = andando && !sentado && !noOculos; boneco.position.copy(ondeSentado ?? pe); boneco.rotation.y = rumo; }
       desenhar();
     };
     const mover = (dir: THREE.Vector3, dist: number) => {
@@ -229,7 +266,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         let livre = true;
         for (const [ox, oz] of [[0, 0], [0.22, 0], [-0.22, 0], [0, 0.22], [0, -0.22]]) {
           rc.set(new THREE.Vector3(novo.x + ox, h.point.y + 1.75, novo.z + oz), BAIXO); rc.far = 1.6;
-          const q = rc.intersectObjects(malhas, false).find((x) => !ehVidro(x.object) && !x.object.userData.doBoneco);
+          const q = rc.intersectObjects(perto(novo, 0.6), false).find((x) => !ehVidro(x.object) && !x.object.userData.doBoneco);
           if (q && q.point.y - h.point.y > 0.15) { livre = false; break; }
         }
         if (!livre) continue;
@@ -424,19 +461,38 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     const deslizando = new Set<THREE.Object3D>();
     let chegada: (() => void) | null = null;
     const irAte = (alvo: THREE.Vector3) => new Promise<void>((ok) => { destino = alvo.clone(); chegada = ok; });
+    // de que lado fica o encosto do assento (a parede/encosto mais perto, na altura das costas)
+    const encosto = (assento: THREE.Vector3) => {
+      let melhor: THREE.Vector3 | null = null, dm = 0.8;
+      for (let k = 0; k < 16; k++) {
+        const a = (k / 16) * Math.PI * 2, d = new THREE.Vector3(Math.sin(a), 0, Math.cos(a));
+        rc.set(assento.clone().setY(assento.y + 0.35), d); rc.far = 0.8;
+        const h = rc.intersectObjects(malhas, false).find((q) => !q.object.userData.doBoneco);
+        if (h && h.distance < dm) { dm = h.distance; melhor = d; }
+      }
+      return melhor;
+    };
+    let ondeSentado: THREE.Vector3 | null = null, antesDeSentar: THREE.Vector3 | null = null;
     async function sentar(assento: THREE.Vector3) {
       if (ocupado) return; ocupado = true;
-      // vai até a frente do assento, vira de costas para ele e senta
-      const dir = assento.clone().sub(pe).setY(0); const d = dir.length();
-      if (d > 0.7) { ocupado = false; await irAte(assento.clone().addScaledVector(dir.normalize(), -0.45)); ocupado = true; }
-      rumo = Math.atan2(pe.x - assento.x, pe.z - assento.z);
+      const costas = encosto(assento) ?? pe.clone().sub(assento).setY(0).normalize().negate();
+      const frente = costas.clone().negate();
+      // chega até a frente do assento (sem entrar no móvel)
+      ocupado = false; await irAte(assento.clone().addScaledVector(frente, 0.55).setY(pe.y)); ocupado = true;
+      antesDeSentar = pe.clone();
+      // o corpo fica sobre o assento, de costas para o encosto; aí senta
+      ondeSentado = assento.clone().addScaledVector(frente, 0.05).setY(pe.y);
+      rumo = Math.atan2(frente.x, frente.z);
+      sentado = assento; porCamera(); if (boneco) boneco.visible = true;
       await esperarB("Sitting");
-      sentado = assento; yaw = rumo + Math.PI; pitch = -0.1; tocarB("Sitting Idle"); porCamera();
+      yaw = rumo + Math.PI; pitch = -0.1; tocarB("Sitting Idle"); porCamera();
       ocupado = false;
     }
     async function levantar() {
       if (!sentado || ocupado) return; ocupado = true;
-      sentado = null; porCamera(); await esperarB("Sit To Stand"); tocarB("idle"); ocupado = false;
+      if (boneco) boneco.visible = true;
+      await esperarB("Sit To Stand");
+      sentado = null; ondeSentado = null; if (antesDeSentar) pe.copy(antesDeSentar); tocarB("idle"); porCamera(); ocupado = false;
     }
     const assentoPerto = (mesa: THREE.Vector3) => {
       // cadeira em volta da mesa: tampo plano entre 0,38 e 0,6 m do piso, até 1,4 m da mesa; a mais perto de quem joga
@@ -568,6 +624,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         malhas.push(o); caixaLoft.union(b);
       });
       if (caixaLoft.isEmpty()) caixaLoft.setFromObject(g.scene);
+      indexar();
       const alto = caixaLoft.max.y - caixaLoft.min.y;
       // apartamento de um andar: corta um pouco abaixo do teto; pé-direito alto ou dois andares: corta perto do topo
       corte.constant = caixaLoft.min.y + (CORTE[arquivo] ?? (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92));
