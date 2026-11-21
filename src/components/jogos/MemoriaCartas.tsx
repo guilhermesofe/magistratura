@@ -44,9 +44,13 @@ export default function MemoriaCartas({ pares, onFim, faseInicial = 0 }: { pares
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pares, fase, rodada, errosHoje.length]);
 
-  useEffect(() => { setAchadas(new Set()); setAbertas([]); setVistas(new Set()); setT0(Date.now()); }, [cartas]);
+  // cada tabuleiro começa com as cartas abertas por 10 s (para ver o conteúdo); depois viram e o relógio começa
+  const ESPIAR = 10_000;
+  const [espiarAte, setEspiarAte] = useState(0);
+  useEffect(() => { const fimEspiar = Date.now() + ESPIAR; setEspiarAte(fimEspiar); setAchadas(new Set()); setAbertas([]); setVistas(new Set()); setT0(fimEspiar); }, [cartas]);
+  const espiando = agora < espiarAte;
   useEffect(() => { const i = setInterval(() => setAgora(Date.now()), 250); return () => clearInterval(i); }, []);
-  const resta = Math.max(0, tab.seg - (agora - t0) / 1000);
+  const resta = Math.max(0, tab.seg - Math.max(0, agora - t0) / 1000);
   const total = cartas.length / 2;
 
   useEffect(() => {
@@ -56,11 +60,11 @@ export default function MemoriaCartas({ pares, onFim, faseInicial = 0 }: { pares
       tocar("nivel");
       if (fase + 1 < TABULEIROS.length && fase - faseInicial < 2) setTimeout(() => setFase((f) => f + 1), 900);
       else setFim(true);
-    } else if (resta <= 0) setFim(true);
-  }, [achadas, resta, total, fim, fase, faseInicial, cartas.length]);
+    } else if (resta <= 0 && !espiando) setFim(true);
+  }, [achadas, resta, total, fim, fase, faseInicial, cartas.length, espiando]);
 
   function clicar(c: Carta) {
-    if (trava.current || fim || achadas.has(c.par) || abertas.includes(c.id)) return;
+    if (espiando || trava.current || fim || achadas.has(c.par) || abertas.includes(c.id)) return;
     tocar("virar");
     const novas = [...abertas, c.id];
     setAbertas(novas);
@@ -92,12 +96,12 @@ export default function MemoriaCartas({ pares, onFim, faseInicial = 0 }: { pares
       total={total} feitas={achadas.size} onFim={onFim}
       onDeNovo={() => { setFim(false); setRitmo(RITMO_INICIAL(ritmo.nivel)); setFase(faseInicial); setRodada((r) => r + 1); }}>
       <div className="mb-3 flex items-center justify-between text-[12.5px] text-white/60">
-        <span>{achadas.size} de {total} pares · encontre o conceito e a definição</span>
-        <span className={`font-mono text-[15px] tabular-nums ${resta < 15 ? "jogo-pulsa text-[#ff7a6b]" : "text-[#f5d98f]"}`}>{Math.floor(resta / 60)}:{String(Math.floor(resta % 60)).padStart(2, "0")}</span>
+        <span>{espiando ? "Memorize: as cartas viram em instantes" : `${achadas.size} de ${total} pares · encontre o conceito e a definição`}</span>
+        {espiando ? <span className="jogo-pulsa font-mono text-[15px] tabular-nums text-[#5fd39a]">vira em {Math.ceil((espiarAte - agora) / 1000)}s</span> : <span className={`font-mono text-[15px] tabular-nums ${resta < 15 ? "jogo-pulsa text-[#ff7a6b]" : "text-[#f5d98f]"}`}>{Math.floor(resta / 60)}:{String(Math.floor(resta % 60)).padStart(2, "0")}</span>}
       </div>
       <div key={ret.chave} className={`grid gap-2 ${ret.classe}`} style={{ gridTemplateColumns: `repeat(${tab.cols}, minmax(0, 1fr))` }}>
         {cartas.map((c) => {
-          const aberta = abertas.includes(c.id) || achadas.has(c.par);
+          const aberta = espiando || abertas.includes(c.id) || achadas.has(c.par);
           return (
             <button key={c.id} onClick={() => clicar(c)} aria-label={aberta ? c.texto : "Carta virada"}
               className={`carta-3d ${aberta ? "virada" : ""} ${tab.cols >= 8 ? "h-[92px]" : "h-[118px]"} ${achadas.has(c.par) ? "opacity-60" : ""}`}>
