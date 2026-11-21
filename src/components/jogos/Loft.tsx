@@ -300,8 +300,10 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       const g = await new GLTFLoader().loadAsync("/modelos/cartas/voando.glb");
       if (!vivo) return;
       // em pé, com a animação do próprio modelo (as cartas voando)
-      g.scene.rotation.x = -Math.PI / 2;
-      carta = normaliza(g.scene, 0.34); carta.name = "carta_mesa";
+      // a carta deitada no modelo: inclina ~65° para quem olha (verso e face aparecem enquanto gira)
+      g.scene.rotation.x = -1.15;
+      carta = normaliza(g.scene, 0.42); carta.name = "carta_mesa";
+      const brilho = new THREE.PointLight(0xffe2a8, 1.4, 1.6, 2); brilho.position.set(0, 0.35, 0.25); carta.add(brilho);
       if (g.animations.length) { mixer = new THREE.AnimationMixer(g.scene); for (const a of g.animations) mixer.clipAction(a).play(); }
       cartaBase.copy(mesa).setY(mesa.y + 0.42); carta.position.copy(cartaBase);
       carta.traverse((o) => { if ((o as THREE.Mesh).isMesh) malhas.push(o); });
