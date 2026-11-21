@@ -108,6 +108,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         const x = c.x + (i / 7) * s.x * 0.47, z = c.z + (j / 7) * s.z * 0.47, y = pisoLivre(x, z);
         if (y !== null) cand.push(new THREE.Vector3(x, y, z));
       }
+      // começa sob um teto (dentro de casa), não no terraço ou no jardim, se houver pontos cobertos
+      const cobertos = cand.filter((q) => { const t = teto(q.x, q.y + 0.3, q.z); return !!t && t.distance < 4.5; });
+      if (cobertos.length >= 3) cand.splice(0, cand.length, ...cobertos);
       const conta = new Map<number, number>();
       for (const q of cand) { const k = Math.round(q.y * 5); conta.set(k, (conta.get(k) ?? 0) + 1); }
       const nivel = [...conta.entries()].sort((x, y) => y[1] - x[1])[0]?.[0] ?? 0;
