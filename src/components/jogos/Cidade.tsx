@@ -52,7 +52,7 @@ function faixa(texto: string) {
   return sp;
 }
 
-export default function Cidade(_: { m: Material; onFim?: (e: number, xp: number) => void }) {
+export default function Cidade({ m }: { m: Material; onFim?: (e: number, xp: number) => void }) {
   const caixa = useRef<HTMLDivElement>(null);
   const [carga, setCarga] = useState(0);
   const [pronta, setPronta] = useState(false);
@@ -195,7 +195,7 @@ export default function Cidade(_: { m: Material; onFim?: (e: number, xp: number)
           </div>
         </div>
       )}
-      {dentro?.loft && <Loft arquivo={dentro.loft} nome={dentro.nome} onSair={() => setDentro(null)} />}
+      {dentro?.loft && <Loft arquivo={dentro.loft} nome={dentro.nome} m={m} onSair={() => setDentro(null)} />}
       {erro && <p className="absolute inset-0 grid place-items-center p-6 text-center text-sm text-red-900">Não consegui abrir a cidade: {erro}</p>}
       {pronta && sobre && !escolhido && (
         <div className="pointer-events-none absolute rounded-lg bg-[#0f1f1a]/85 px-3 py-1.5 text-sm text-[#f5d98f]" style={{ left: sobre.x + 14, top: sobre.y + 10 }}>{sobre.nome}</div>

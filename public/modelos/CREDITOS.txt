@@ -1,3 +1,5 @@
 Créditos dos modelos 3D
 - Móveis e texturas: Poly Haven (https://polyhaven.com), CC0 1.0.
 - Cidade (public/modelos/cidade): "procedural-city-7" (CityGen, Blender) — licença a confirmar pelo usuário; texturas reduzidas a 1024 px e cores de vértice removidas
+- Carta voando (public/modelos/cartas/voando.glb): "Playing Cards", luccacatalan (https://sketchfab.com/luccacatalan), CC-BY 4.0 — https://sketchfab.com/3d-models/playing-cards-595ee4e1314448009204050d52fdc4cf
+- Baralho (public/modelos/cartas/baralho.glb): "52-Card Deck", Anthony Yanez (https://sketchfab.com/paulyanez), CC-BY 4.0 — https://sketchfab.com/3d-models/52-card-deck-dc2e1196295e45649d4471791ed23f5b
