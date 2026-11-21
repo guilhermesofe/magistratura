@@ -27,6 +27,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const api = useRef<{ modo: (m: "maquete" | "dentro") => void } | null>(null);
 
   const abrirRef = useRef<() => void>(() => {});
+  const sairRef = useRef<(estrelas: number | null) => void>(() => {});
+  const fecharJogo = (estrelas: number | null) => { setJogo(false); sairRef.current(estrelas); };
   abrirRef.current = () => setJogo(true);
   useEffect(() => {
     const abrirJogo = () => abrirRef.current();
@@ -58,6 +60,52 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     // --- caminhar: os pés em "pe", os olhos a "olho" metros do piso; arrastar olha, setas/WASD andam, clique no chão vai até lá
     let andando = false, yaw = 0, pitch = 0, olho = 1.6, agachado = false;
     let sentado: THREE.Vector3 | null = null; // o assento onde está sentado (cadeira, sofá, banco, cama...)
+    // --- o personagem (terceira pessoa ao andar; primeira pessoa sentado e no óculos)
+    let boneco: THREE.Object3D | null = null, mixerB: THREE.AnimationMixer | null = null, oculos: THREE.Object3D | null = null, cabeca: THREE.Object3D | null = null;
+    const acoes = new Map<string, THREE.AnimationAction>();
+    let atual: THREE.AnimationAction | null = null, rumo = 0, noOculos = false, ocupado = false;
+    const tocarB = (nome: string, vezes: "sempre" | "uma" = "sempre", fade = 0.3) => {
+      const a = acoes.get(nome); if (!a || a === atual) return a;
+      a.reset(); a.setLoop(vezes === "uma" ? THREE.LoopOnce : THREE.LoopRepeat, Infinity); a.clampWhenFinished = vezes === "uma";
+      a.enabled = true; a.setEffectiveWeight(1);
+      if (atual) a.crossFadeFrom(atual, fade, false); a.play(); atual = a;
+      return a;
+    };
+    const esperarB = (nome: string) => new Promise<void>((ok) => {
+      const a = tocarB(nome, "uma"); if (!a) return ok();
+      setTimeout(ok, Math.max(200, (a.getClip().duration - 0.2) * 1000));
+    });
+    const carregarBoneco = async () => {
+      // o personagem original (FBX do Mixamo) e os movimentos (convertidos dos FBX de animação)
+      const { FBXLoader } = await import("three/examples/jsm/loaders/FBXLoader.js");
+      const [modelo, movs] = await Promise.all([
+        new FBXLoader().setResourcePath("/modelos/personagem/").loadAsync("/modelos/personagem/personagem.fbx"),
+        fetch("/modelos/personagem/movimentos.json").then((r) => r.json()) as Promise<object[]>,
+      ]);
+      if (!vivo) return;
+      const g = { scene: modelo as THREE.Object3D, animations: movs.map((j) => THREE.AnimationClip.parse(j as THREE.AnimationClipJSON)) };
+      // fica parado no lugar: tira o deslocamento horizontal da raiz (quem anda pelo loft é o código)
+      for (const c of g.animations) for (const t of c.tracks) {
+        if (!/Hips\.position$/.test(t.name)) continue;
+        const v = t.values; for (let i = 0; i < v.length; i += 3) { v[i] = v[0]; v[i + 2] = v[2]; }
+      }
+      g.scene.updateMatrixWorld(true);
+      const b = new THREE.Box3().setFromObject(g.scene, true), alt = b.getSize(new THREE.Vector3()).y || 1;
+      g.scene.scale.multiplyScalar(1.75 / alt);
+      g.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh) { o.castShadow = false; (o as THREE.Mesh).frustumCulled = false; } if (/^Head$/.test(o.name)) cabeca = o; });
+      boneco = new THREE.Group(); boneco.add(g.scene); cena.add(boneco);
+      mixerB = new THREE.AnimationMixer(g.scene);
+      for (const c of g.animations) acoes.set(c.name, mixerB.clipAction(c));
+      tocarB("idle");
+      boneco.visible = andando && !sentado;
+      // o óculos, preso na cabeça (aparece só ao pôr)
+      try {
+        const go = await new GLTFLoader().loadAsync("/modelos/personagem/oculos.glb");
+        oculos = normaliza(go.scene, 0.15 / (1.75 / alt)); oculos.visible = false;
+        if (cabeca) { (cabeca as THREE.Object3D).add(oculos); oculos.position.set(0, 0.09 / (1.75 / alt), 0.09 / (1.75 / alt)); }
+      } catch { /* sem óculos: segue sem o objeto */ }
+      desenhar();
+    };
     const pe = new THREE.Vector3(), teclas = new Set<string>();
     let destino: THREE.Vector3 | null = null;
     const malhas: THREE.Object3D[] = [];
@@ -136,9 +184,24 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       }
     };
     const porCamera = () => {
-      if (sentado) cam.position.set(sentado.x, sentado.y + 0.75, sentado.z);
-      else cam.position.set(pe.x, pe.y + (agachado ? Math.min(olho, 1.0) : olho), pe.z);
-      cam.rotation.set(pitch, yaw, 0, "YXZ"); desenhar();
+      if (sentado || noOculos || !boneco) {
+        // primeira pessoa: os olhos do personagem
+        if (sentado) cam.position.set(sentado.x, sentado.y + 0.75, sentado.z);
+        else cam.position.set(pe.x, pe.y + (agachado ? Math.min(olho, 1.0) : olho), pe.z);
+        cam.rotation.set(pitch, yaw, 0, "YXZ");
+      } else {
+        // terceira pessoa: atrás e um pouco acima do personagem; não atravessa parede
+        const cab = new THREE.Vector3(pe.x, pe.y + 1.5, pe.z);
+        const atras = new THREE.Vector3(Math.sin(yaw), 0, Math.cos(yaw));
+        const desejada = cab.clone().addScaledVector(atras, 2.3 * Math.cos(pitch * 0.6)).add(new THREE.Vector3(0, 0.35 - Math.sin(pitch) * 1.4, 0));
+        const dir = desejada.clone().sub(cab), dist = dir.length(); dir.normalize();
+        rc.set(cab, dir); rc.far = dist;
+        const h = rc.intersectObjects(malhas, false).find((q) => !ehVidro(q.object));
+        cam.position.copy(h ? cab.clone().addScaledVector(dir, Math.max(0.3, h.distance - 0.2)) : desejada);
+        cam.lookAt(cab.x - atras.x * 0.8, cab.y - 0.15 + Math.sin(pitch) * 0.8, cab.z - atras.z * 0.8);
+      }
+      if (boneco) { boneco.visible = andando && !sentado && !noOculos; boneco.position.copy(pe); boneco.rotation.y = rumo; }
+      desenhar();
     };
     const mover = (dir: THREE.Vector3, dist: number) => {
       // tenta reto; se bater, desliza ao longo dos eixos
@@ -167,7 +230,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       } else {
         renderer.clippingPlanes = [];
         if (pe.lengthSq() === 0) partida();
-        pitch = 0; porCamera();
+        pitch = 0; rumo = yaw + Math.PI; porCamera();
+        if (!boneco) carregarBoneco().then(porCamera).catch(() => {});
       }
       desenhar();
     };
@@ -237,8 +301,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
           const n = h.face ? h.face.normal.clone().transformDirection(h.object.matrixWorld) : CIMA;
           const altura = h.point.y - pe.y, perto = h.point.clone().sub(pe).setY(0).length();
           // assento: superfície de cima, na altura de sentar (0,3 a 0,7 m do chão) e ao alcance
-          if (n.y > 0.7 && altura > 0.3 && altura < 0.7 && perto < 3.5) { sentado = h.point.clone(); destino = null; porCamera(); }
-          else if (!sentado) destino = h.point.clone();
+          if (n.y > 0.7 && altura > 0.3 && altura < 0.7 && perto < 4) { sentar(h.point.clone()); }
+          else if (!sentado && !ocupado) destino = h.point.clone();
         }
       }
       baixo = null;
@@ -249,7 +313,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (on && (k === "c" || k === "control")) { e.preventDefault(); agachado = !agachado; porCamera(); return; }
       if (["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright"].includes(k)) {
         e.preventDefault();
-        if (on) { teclas.add(k); destino = null; if (sentado && !k.startsWith("arrowl") && !k.startsWith("arrowr")) { sentado = null; porCamera(); } } else teclas.delete(k);
+        if (on) { teclas.add(k); destino = null; if (sentado && !ocupado && !k.startsWith("arrowl") && !k.startsWith("arrowr")) levantar(); } else teclas.delete(k);
       }
     };
     const kd = (e: KeyboardEvent) => tecla(e, true), ku = (e: KeyboardEvent) => tecla(e, false);
@@ -337,6 +401,54 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       virando = { obj: giro, t0: performance.now(), olhar: cam.position.clone() };
     };
     const deslizando = new Set<THREE.Object3D>();
+    let chegada: (() => void) | null = null;
+    const irAte = (alvo: THREE.Vector3) => new Promise<void>((ok) => { destino = alvo.clone(); chegada = ok; });
+    async function sentar(assento: THREE.Vector3) {
+      if (ocupado) return; ocupado = true;
+      // vai até a frente do assento, vira de costas para ele e senta
+      const dir = assento.clone().sub(pe).setY(0); const d = dir.length();
+      if (d > 0.7) { ocupado = false; await irAte(assento.clone().addScaledVector(dir.normalize(), -0.45)); ocupado = true; }
+      rumo = Math.atan2(pe.x - assento.x, pe.z - assento.z);
+      await esperarB("Sitting");
+      sentado = assento; yaw = rumo + Math.PI; pitch = -0.1; tocarB("Sitting Idle"); porCamera();
+      ocupado = false;
+    }
+    async function levantar() {
+      if (!sentado || ocupado) return; ocupado = true;
+      sentado = null; porCamera(); await esperarB("Sit To Stand"); tocarB("idle"); ocupado = false;
+    }
+    const assentoPerto = (mesa: THREE.Vector3) => {
+      // cadeira em volta da mesa: tampo plano entre 0,38 e 0,6 m do piso, até 1,4 m da mesa; a mais perto de quem joga
+      let melhor: THREE.Vector3 | null = null, dm = 1e9;
+      for (let i = -7; i <= 7; i++) for (let j = -7; j <= 7; j++) {
+        const x = mesa.x + i * 0.2, z = mesa.z + j * 0.2; if (Math.hypot(i * 0.2, j * 0.2) > 1.4) continue;
+        rc.set(new THREE.Vector3(x, pe.y + 0.65, z), BAIXO); rc.far = 0.5;
+        const h = rc.intersectObjects(malhas, false)[0];
+        if (!h || !h.face || h.face.normal.clone().transformDirection(h.object.matrixWorld).y < 0.9) continue;
+        const alt = h.point.y - pe.y; if (alt < 0.38 || alt > 0.6) continue;
+        const dd = h.point.distanceTo(pe); if (dd < dm) { dm = dd; melhor = h.point.clone(); }
+      }
+      return melhor;
+    };
+    async function porOculos() {
+      if (!andando || !boneco) { abrirJogo(); return; }
+      // senta numa cadeira da mesa, põe o óculos e entra na janela do jogo (primeira pessoa)
+      if (!sentado) { const a = assentoPerto(cartaBase.clone().setY(pe.y)); if (a) await sentar(a); }
+      ocupado = true; const sent = sentado; sentado = null; porCamera();
+      if (oculos) oculos.visible = true;
+      await esperarB("putting on glasses");
+      sentado = sent; noOculos = true; porCamera(); ocupado = false;
+      abrirJogo();
+    }
+    async function tirarOculos(estrelas: number | null) {
+      noOculos = false; ocupado = true; const sent = sentado; sentado = null; porCamera();
+      await esperarB("taking off the glasses");
+      if (oculos) oculos.visible = false;
+      // reação ao resultado
+      if (estrelas !== null) await esperarB(estrelas >= 2 ? (sent ? "Sitting Clap" : "Clapping") : "thoughtful head shake");
+      sentado = sent; if (sent) tocarB("Sitting Idle"); else tocarB("idle"); porCamera(); ocupado = false;
+    }
+    sairRef.current = (e) => { tirarOculos(e).catch(() => {}); };
     let ultimo = performance.now();
     const passo = () => {
       const agora = performance.now(), dt = Math.min(0.05, (agora - ultimo) / 1000); ultimo = agora;
@@ -377,7 +489,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (t > 1.4) {
           cena.remove(g); virando = null;
           if (carta) carta.visible = true;
-          abrirJogo();
+          porOculos().catch(() => abrirJogo());
         }
       }
       if (!andando) return;
@@ -398,9 +510,18 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
           v.copy(d.normalize());
         }
       }
-      if (v.lengthSq() > 0 && !sentado) {
-        if (!mover(v.normalize(), 1.5 * dt)) destino = null;
+      if (mixerB) { mixerB.update(dt); if (boneco?.visible || sentado || noOculos) desenhar(); }
+      if (v.lengthSq() > 0 && !sentado && !ocupado) {
+        const vn = v.clone().normalize();
+        if (!mover(vn, 1.4 * dt)) destino = null;
+        // o personagem vira suave para a direção em que anda
+        const alvoR = Math.atan2(vn.x, vn.z); let dr = alvoR - rumo; dr = Math.atan2(Math.sin(dr), Math.cos(dr)); rumo += dr * Math.min(1, dt * 10);
+        tocarB("walking");
+        if (chegada && destino === null) { const f = chegada; chegada = null; f(); }
         porCamera();
+      } else if (!sentado && !ocupado && boneco) {
+        tocarB("idle");
+        if (chegada) { const f = chegada; chegada = null; f(); }
       }
     };
     api.current = { modo: porModo };
@@ -431,7 +552,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       corte.constant = caixaLoft.min.y + (CORTE[arquivo] ?? (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92));
       porModo("maquete");
       setTimeout(() => { porCarta().catch(() => {}); }, 300);
-      if (import.meta.env.DEV) Object.assign(window, { __loft: { virarCarta, carta: () => carta, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
+      if (import.meta.env.DEV) Object.assign(window, { __loft: { virarCarta, carta: () => carta, boneco: () => boneco, oculos: () => oculos, porOculos, tirarOculos, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
       setPronto(true);
     }).catch((e) => setErro(String(e)));
 
@@ -468,16 +589,22 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         <span className="rounded-xl bg-[#0f1f1a]/85 px-3 py-2 font-serif font-semibold text-[#f5d98f]">{nome}</span>
       </div>
       {jogo && (
-        <div className="absolute inset-0 z-20 overflow-auto bg-[#0f1f1a]/92 p-4">
-          <div className="mb-3 flex items-center justify-between text-[#eef3ee]">
-            <span className="font-serif text-lg font-semibold text-[#f5d98f]">Cartas · {nome}</span>
-            <button onClick={() => setJogo(false)} className="flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm hover:bg-white/10"><X size={16} /> Voltar ao loft</button>
+        // a visão do óculos: o jogo numa janela com a moldura das lentes (realidade virtual)
+        <div className="absolute inset-0 z-20 grid place-items-center bg-black/70 p-3" style={{ backdropFilter: "blur(3px)" }}>
+          <div className="relative flex h-full max-h-[96%] w-full max-w-[1100px] flex-col overflow-hidden rounded-[48px] border-[10px] border-[#0b0f0d] bg-[#0f1f1a]/95 shadow-[0_0_0_2px_#e2b55355,inset_0_0_80px_rgba(0,0,0,.65)]">
+            <div className="flex items-center justify-between px-6 pt-4 text-[#eef3ee]">
+              <span className="font-serif text-lg font-semibold text-[#f5d98f]">Óculos · {nome}</span>
+              <button onClick={() => fecharJogo(null)} className="flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm hover:bg-white/10"><X size={16} /> Tirar o óculos</button>
+            </div>
+            <div className="flex-1 overflow-auto px-5 pb-5 pt-2">
+              {(() => {
+                const ps = paresMateria();
+                return ps.length >= 6 ? <MemoriaCartas pares={ps} onFim={(e) => fecharJogo(e)} />
+                  : <p className="p-6 text-center text-sm text-[#eef3ee]">Ainda não há conteúdo suficiente de {nome} nas aulas já vistas para montar o jogo (são precisos 6 pares).</p>;
+              })()}
+            </div>
+            <div className="pointer-events-none absolute inset-0 rounded-[38px] shadow-[inset_0_0_120px_40px_rgba(0,0,0,.55)]" />
           </div>
-          {(() => {
-            const ps = paresMateria();
-            return ps.length >= 6 ? <MemoriaCartas pares={ps} onFim={() => {}} />
-              : <p className="p-6 text-center text-sm text-[#eef3ee]">Ainda não há conteúdo suficiente de {nome} nas aulas já vistas para montar o jogo (são precisos 6 pares).</p>;
-          })()}
         </div>
       )}
       {pronto && (
