@@ -1,20 +1,20 @@
 import { useEffect, useMemo, useState } from "react";
-import { CaseSensitive, Castle, FileQuestion, Gavel, Hourglass, KeyRound, Landmark, Layers, PenLine, Swords } from "lucide-react";
+import { Building2, CaseSensitive, FileQuestion, Gavel, Hourglass, KeyRound, Landmark, Layers, PenLine, Swords } from "lucide-react";
 import { aulasVistas, conteudoDe, embaralhar, jurisVigentes, type AulaVista, type ConteudoAula, type JurisJogo } from "../../conteudo";
 import MemoriaCartas, { type Par } from "./MemoriaCartas";
 import Lacunas, { dispositivosDe, type Dispositivo } from "./Lacunas";
 import Pegadinha, { type Tese } from "./Pegadinha";
 import NumeroTese, { rotuloJuris } from "./NumeroTese";
-import Palacio from "./Palacio";
+import Cidade from "./Cidade";
 import Rodadas, { type Rodada } from "./Rodadas";
 import Forca from "./Forca";
 import Dosimetria from "./Dosimetria";
 import { ORGAOS, casoDeCompetencia, casoDePrazo, questoesVistas, type QuestaoJogo } from "../../conteudo";
 import { recorde } from "../../jogos/motor";
 
-type Jogo = "cartas" | "lacunas" | "pegadinha" | "numero" | "palacio" | "quem" | "prazos" | "forca" | "dosimetria" | "duelo";
+type Jogo = "cartas" | "lacunas" | "pegadinha" | "numero" | "cidade" | "quem" | "prazos" | "forca" | "dosimetria" | "duelo";
 export const JOGOS: { id: Jogo; nome: string; icone: typeof Layers; desc: string }[] = [
-  { id: "palacio", nome: "Palácio da memória", icone: Castle, desc: "Palácios 3D por área, cômodos por matéria, móveis por item, e a cidade da jurisprudência" },
+  { id: "cidade", nome: "Cidade da memória", icone: Building2, desc: "Uma cidade inteira: cada prédio é uma matéria, e dentro dele o seu loft" },
   { id: "cartas", nome: "Memória de cartas", icone: Layers, desc: "Conceito ↔ definição em tabuleiros de até 48 cartas" },
   { id: "lacunas", nome: "Lacunas da lei", icone: PenLine, desc: "O texto da lei com palavras-chave em branco" },
   { id: "pegadinha", nome: "Caça à pegadinha", icone: FileQuestion, desc: "Tese certa ou versão adulterada pela banca?" },
@@ -70,7 +70,7 @@ export function UmJogo({ jogo, m, onFim }: { jogo: Jogo; m: Material; onFim?: (e
   if (jogo === "forca") return <Forca pares={pares.filter((p) => !p.chave.startsWith("juris#"))} onFim={onFim} />;
   if (jogo === "dosimetria") return <Dosimetria onFim={onFim} />;
   if (jogo === "duelo") return <Duelo onFim={onFim} />;
-  return <Palacio m={m} onFim={onFim} />;
+  return <Cidade m={m} onFim={onFim} />;
 }
 
 export const quemJulga = (m: Material): Rodada[] => m.juris.flatMap((j) => {
@@ -144,8 +144,8 @@ export default function Arena({ itemIds, sorteio, onFim }: { itemIds?: number[];
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {JOGOS.map((j) => (
         <button key={j.id} onClick={() => setEscolhido(j.id)}
-          className={`jogo-palco group flex flex-col items-start gap-2 rounded-2xl p-5 text-left text-[#eef3ee] transition hover:-translate-y-0.5 ${j.id === "palacio" ? "sm:col-span-2 lg:col-span-1 lg:row-span-2" : ""}`}>
-          <j.icone size={j.id === "palacio" ? 44 : 30} className="text-[#e2b553] transition group-hover:scale-110" />
+          className={`jogo-palco group flex flex-col items-start gap-2 rounded-2xl p-5 text-left text-[#eef3ee] transition hover:-translate-y-0.5 ${j.id === "cidade" ? "sm:col-span-2 lg:col-span-1 lg:row-span-2" : ""}`}>
+          <j.icone size={j.id === "cidade" ? 44 : 30} className="text-[#e2b553] transition group-hover:scale-110" />
           <div className="font-display text-[19px] font-extrabold">{j.nome}</div>
           <div className="text-[13px] text-white/65">{j.desc}</div>
         </button>

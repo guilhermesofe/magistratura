@@ -9,7 +9,7 @@ import Treino from "./Treino";
 import PraticaSentenca from "./PraticaSentenca";
 import Arena, { useMaterial } from "./jogos/Arena";
 import NumeroTese, { rotuloJuris } from "./jogos/NumeroTese";
-import { jurisDaAula } from "./jogos/Palacio";
+import { jurisDaAula } from "./jogos/memoria";
 import { aulasVistas } from "../conteudo";
 
 const CHAVE_PERFIL = "trilha.perfil";

@@ -1,0 +1,192 @@
+import { useEffect, useRef, useState } from "react";
+import * as THREE from "three";
+import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
+import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
+import { Building2, DoorOpen, X } from "lucide-react";
+import type { Material } from "./Arena";
+
+/** O ambiente do VerLex: uma cidade pronta, vista de cima; cada prédio é uma área e dentro dele fica o loft. */
+
+interface Predio { id: number; x0: number; x1: number; z0: number; z1: number; h: number; area: number }
+interface Destino { nome: string; tipo: "materia" | "area" }
+
+// as matérias de mais peso ficam nos prédios mais altos (a lista de prédios vem do mais alto para o mais baixo)
+const DESTINOS: Destino[] = [
+  ...[
+    "Direito Constitucional", "Direito Civil", "Direito Processual Civil", "Direito Penal", "Direito Administrativo",
+    "Direito Processual Penal", "Direito Empresarial", "Direitos Humanos", "Formação Humanística", "Direito Tributário",
+    "Direito do Consumidor", "Direito da Criança e do Adolescente", "Direito Ambiental", "Direito Eleitoral",
+    "Direito Previdenciário", "Direito Financeiro", "Direito Econômico", "Direito Urbanístico", "Direito Internacional",
+    "Direito Penal Militar", "Direito Processual Penal Militar",
+  ].map((nome) => ({ nome, tipo: "materia" as const })),
+  ...["Jogos", "Cronograma", "Revisão", "Jurisprudência", "ENAM"].map((nome) => ({ nome, tipo: "area" as const })),
+];
+
+export default function Cidade(_: { m: Material; onFim?: (e: number, xp: number) => void }) {
+  const caixa = useRef<HTMLDivElement>(null);
+  const [carga, setCarga] = useState(0);
+  const [pronta, setPronta] = useState(false);
+  const [erro, setErro] = useState("");
+  const [sobre, setSobre] = useState<{ nome: string; x: number; y: number } | null>(null);
+  const [escolhido, setEscolhido] = useState<{ predio: Predio; destino: Destino | null } | null>(null);
+  const api = useRef<{ voltar: () => void } | null>(null);
+
+  useEffect(() => {
+    const el = caixa.current!;
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setPixelRatio(Math.min(2, window.devicePixelRatio));
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    el.appendChild(renderer.domElement);
+    const cena = new THREE.Scene();
+    cena.background = new THREE.Color(0xa9cbe6);
+    cena.fog = new THREE.Fog(0xa9cbe6, 500, 1400);
+    const pm = new THREE.PMREMGenerator(renderer);
+    cena.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+    // luz suave e quase uniforme: os prédios não ficam com um lado escuro, só um leve volume
+    cena.add(new THREE.HemisphereLight(0xffffff, 0x8a8f80, 1.1));
+    const sol = new THREE.DirectionalLight(0xfff4e0, 0.55); sol.position.set(0.6, 1, 0.4); cena.add(sol);
+    const cam = new THREE.PerspectiveCamera(42, 1, 1, 3000);
+    const ctl = new OrbitControls(cam, renderer.domElement);
+    ctl.enableDamping = true; ctl.maxPolarAngle = Math.PI * 0.42; ctl.minDistance = 60; ctl.maxDistance = 650; ctl.screenSpacePanning = false;
+
+    let precisa = true, vivo = true, voo: { a: THREE.Vector3; b: THREE.Vector3; ca: THREE.Vector3; cb: THREE.Vector3; t0: number } | null = null;
+    const desenhar = () => { precisa = true; };
+    ctl.addEventListener("change", desenhar);
+    const tam = () => { const w = el.clientWidth, h = el.clientHeight; renderer.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); desenhar(); };
+    tam(); const ro = new ResizeObserver(tam); ro.observe(el);
+
+    // caixas invisíveis dos prédios (o clique e o destaque usam elas, não a malha pesada da cidade)
+    const alvos: THREE.Mesh[] = [];
+    const realce = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshBasicMaterial({ color: 0xffd36b, transparent: true, opacity: 0.28, depthWrite: false }));
+    const contorno = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(1, 1, 1)), new THREE.LineBasicMaterial({ color: 0xffc23a }));
+    realce.add(contorno); realce.visible = false; realce.renderOrder = 2; cena.add(realce);
+    let inicio = { alvo: new THREE.Vector3(), cam: new THREE.Vector3() };
+
+    function voar(alvo: THREE.Vector3, camPara: THREE.Vector3) { voo = { a: ctl.target.clone(), b: alvo, ca: cam.position.clone(), cb: camPara, t0: performance.now() }; }
+    api.current = { voltar: () => voar(inicio.alvo.clone(), inicio.cam.clone()) };
+
+    const carregar = async () => {
+      const [lista, gltf] = await Promise.all([
+        fetch("/modelos/cidade/predios.json").then((r) => r.json()) as Promise<{ chao: number; predios: Predio[] }>,
+        new GLTFLoader().loadAsync("/modelos/cidade/cidade.glb", (e) => e.total && setCarga(e.loaded / e.total)),
+      ]);
+      if (!vivo) return;
+      gltf.scene.traverse((o) => { const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined; if (m && "envMapIntensity" in m) m.envMapIntensity = 0.6; });
+      cena.add(gltf.scene);
+      for (const p of lista.predios) {
+        const w = p.x1 - p.x0, d = p.z1 - p.z0;
+        const b = new THREE.Mesh(new THREE.BoxGeometry(w, p.h, d), new THREE.MeshBasicMaterial({ visible: false }));
+        b.position.set((p.x0 + p.x1) / 2, lista.chao + p.h / 2, (p.z0 + p.z1) / 2);
+        b.userData = { predio: p, destino: DESTINOS[p.id] ?? null };
+        cena.add(b); alvos.push(b);
+      }
+      const bb = new THREE.Box3().setFromObject(gltf.scene), c = bb.getCenter(new THREE.Vector3()), s = bb.getSize(new THREE.Vector3());
+      inicio = { alvo: c.clone().setY(lista.chao), cam: c.clone().add(new THREE.Vector3(s.x * 0.45, Math.max(s.x, s.z) * 0.55, s.z * 0.9)) };
+      ctl.target.copy(inicio.alvo); cam.position.copy(inicio.cam); ctl.update();
+      if (import.meta.env.DEV) Object.assign(window, { __cidade: { cena, cam, alvos, ctl, renderer } });
+      setPronta(true); desenhar();
+    };
+    carregar().catch((e) => setErro(String(e)));
+
+    const ray = new THREE.Raycaster(), pt = new THREE.Vector2();
+    const acerto = (ev: PointerEvent) => {
+      const r = renderer.domElement.getBoundingClientRect();
+      pt.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
+      ray.setFromCamera(pt, cam);
+      return ray.intersectObjects(alvos, false)[0]?.object as THREE.Mesh | undefined;
+    };
+    const mostrar = (o?: THREE.Mesh) => {
+      if (!o) { if (realce.visible) { realce.visible = false; desenhar(); } return; }
+      const p = o.userData.predio as Predio;
+      realce.visible = true; realce.position.copy(o.position); realce.scale.set(p.x1 - p.x0 + 1, p.h + 1, p.z1 - p.z0 + 1); desenhar();
+    };
+    let quadro = 0;
+    const mover = (ev: PointerEvent) => {
+      if (ev.buttons) return;
+      cancelAnimationFrame(quadro);
+      quadro = requestAnimationFrame(() => {
+        const o = acerto(ev); mostrar(o);
+        const r = el.getBoundingClientRect();
+        setSobre(o ? { nome: (o.userData.destino as Destino | null)?.nome ?? `Prédio ${o.userData.predio.id + 1} · livre`, x: ev.clientX - r.left, y: ev.clientY - r.top } : null);
+        renderer.domElement.style.cursor = o ? "pointer" : "";
+      });
+    };
+    let baixo = { x: 0, y: 0 };
+    const apertar = (ev: PointerEvent) => { baixo = { x: ev.clientX, y: ev.clientY }; };
+    const soltar = (ev: PointerEvent) => {
+      if (Math.hypot(ev.clientX - baixo.x, ev.clientY - baixo.y) > 5) return; // foi arrasto, não clique
+      const o = acerto(ev);
+      if (!o) return;
+      const p = o.userData.predio as Predio;
+      const alvo = o.position.clone(), lado = Math.max(p.x1 - p.x0, p.z1 - p.z0, p.h * 0.6);
+      const dir = cam.position.clone().sub(ctl.target).setY(0).normalize();
+      voar(alvo, alvo.clone().add(dir.multiplyScalar(lado * 1.6 + 40)).setY(o.position.y + p.h * 0.35 + 30));
+      setEscolhido({ predio: p, destino: o.userData.destino });
+    };
+    renderer.domElement.addEventListener("pointermove", mover);
+    renderer.domElement.addEventListener("pointerdown", apertar);
+    renderer.domElement.addEventListener("pointerup", soltar);
+    renderer.domElement.addEventListener("pointerleave", () => { mostrar(); setSobre(null); });
+
+    // desenha só quando algo muda (a cidade é pesada; parada, não gasta a placa de vídeo)
+    const laco = () => {
+      if (!vivo) return;
+      requestAnimationFrame(laco);
+      if (voo) {
+        const t = Math.min(1, (performance.now() - voo.t0) / 900), e = t * t * (3 - 2 * t);
+        ctl.target.lerpVectors(voo.a, voo.b, e); cam.position.lerpVectors(voo.ca, voo.cb, e);
+        if (t >= 1) voo = null;
+        precisa = true;
+      }
+      if (ctl.update()) precisa = true;
+      if (precisa) { precisa = false; renderer.render(cena, cam); }
+    };
+    laco();
+    return () => {
+      vivo = false; ro.disconnect(); ctl.dispose(); pm.dispose();
+      cena.traverse((o) => { const m = o as THREE.Mesh; m.geometry?.dispose(); const mt = m.material as THREE.Material | THREE.Material[] | undefined; (Array.isArray(mt) ? mt : mt ? [mt] : []).forEach((x) => { Object.values(x).forEach((v) => v instanceof THREE.Texture && v.dispose()); x.dispose(); }); });
+      renderer.dispose(); renderer.domElement.remove();
+    };
+  }, []);
+
+  return (
+    <div className="relative h-[72vh] min-h-[480px] w-full overflow-hidden rounded-2xl bg-[#a9cbe6]">
+      <div ref={caixa} className="absolute inset-0" />
+      {!pronta && !erro && (
+        <div className="absolute inset-0 grid place-items-center bg-[#0f1f1a]/80 text-[#eef3ee]">
+          <div className="flex w-72 flex-col items-center gap-3">
+            <Building2 size={36} className="text-[#e2b553]" />
+            <p className="text-sm">Construindo a cidade… {Math.round(carga * 100)}%</p>
+            <div className="h-2 w-full overflow-hidden rounded bg-white/15"><div className="h-full bg-[#e2b553] transition-all" style={{ width: `${carga * 100}%` }} /></div>
+          </div>
+        </div>
+      )}
+      {erro && <p className="absolute inset-0 grid place-items-center p-6 text-center text-sm text-red-900">Não consegui abrir a cidade: {erro}</p>}
+      {pronta && sobre && !escolhido && (
+        <div className="pointer-events-none absolute rounded-lg bg-[#0f1f1a]/85 px-3 py-1.5 text-sm text-[#f5d98f]" style={{ left: sobre.x + 14, top: sobre.y + 10 }}>{sobre.nome}</div>
+      )}
+      {pronta && (
+        <div className="absolute left-4 top-4 flex items-center gap-2 rounded-xl bg-[#0f1f1a]/80 px-3 py-2 text-[#eef3ee]">
+          <Building2 size={18} className="text-[#e2b553]" /><span className="font-serif font-semibold">Cidade da Magistratura</span>
+        </div>
+      )}
+      {escolhido && (
+        <div className="absolute bottom-4 left-1/2 flex w-[min(92%,420px)] -translate-x-1/2 flex-col gap-3 rounded-2xl bg-[#0f1f1a]/90 p-4 text-[#eef3ee]">
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <p className="text-xs uppercase tracking-wide text-[#e2b553]">{escolhido.destino?.tipo === "area" ? "Área do app" : escolhido.destino ? "Matéria" : "Prédio livre"}</p>
+              <p className="font-serif text-lg font-semibold">{escolhido.destino?.nome ?? `Prédio ${escolhido.predio.id + 1}`}</p>
+              <p className="text-xs text-white/60">{Math.round(escolhido.predio.h)} m de altura</p>
+            </div>
+            <button aria-label="Fechar" onClick={() => { setEscolhido(null); api.current?.voltar(); }} className="rounded p-1 hover:bg-white/10"><X size={18} /></button>
+          </div>
+          <button disabled className="flex items-center justify-center gap-2 rounded-xl bg-[#e2b553] px-4 py-2 font-semibold text-[#0f1f1a] opacity-60" title="O loft vem no próximo passo">
+            <DoorOpen size={18} /> Entrar no loft (em breve)
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
