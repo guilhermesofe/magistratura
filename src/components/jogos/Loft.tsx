@@ -67,6 +67,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     let andando = false, yaw = 0, pitch = 0, olho = 1.6, agachado = false;
     let sentado: THREE.Vector3 | null = null; // o assento onde está sentado (cadeira, sofá, banco, cama...)
     // --- o personagem (terceira pessoa ao andar; primeira pessoa sentado e no óculos)
+    let quadril: THREE.Object3D | null = null;
     let boneco: THREE.Object3D | null = null, mixerB: THREE.AnimationMixer | null = null, oculos: THREE.Object3D | null = null, cabeca: THREE.Object3D | null = null;
     const acoes = new Map<string, THREE.AnimationAction>();
     let atual: THREE.AnimationAction | null = null, rumo = 0, noOculos = false, ocupado = false, carregandoB = false;
@@ -103,7 +104,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       g.scene.traverse((o) => {
         if ((o as THREE.Mesh).isMesh) {
           o.castShadow = false; (o as THREE.Mesh).frustumCulled = false;
-        } if (/^Head$/.test(o.name)) cabeca = o; });
+        } if (/^Head$/.test(o.name)) cabeca = o; if (/^Hips$/.test(o.name)) quadril = o; });
       boneco = new THREE.Group(); boneco.add(g.scene); cena.add(boneco);
       boneco.traverse((o) => { o.userData.doBoneco = true; });
       mixerB = new THREE.AnimationMixer(g.scene);
@@ -484,6 +485,14 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       return melhor;
     };
     let ondeSentado: THREE.Vector3 | null = null, antesDeSentar: THREE.Vector3 | null = null;
+    // encaixa o corpo na cadeira: o quadril fica sobre o centro do assento, 10 cm acima dele
+    const encaixar = (assento: THREE.Vector3) => {
+      if (!boneco || !quadril || !ondeSentado || !mixerB) return;
+      mixerB.update(0); boneco.position.copy(ondeSentado); boneco.updateMatrixWorld(true);
+      const q = quadril.getWorldPosition(new THREE.Vector3());
+      ondeSentado.x += assento.x - q.x; ondeSentado.z += assento.z - q.z; ondeSentado.y += assento.y + 0.1 - q.y;
+      porCamera();
+    };
     async function sentar(assento: THREE.Vector3) {
       if (ocupado) return; ocupado = true;
       const costas = encosto(assento) ?? pe.clone().sub(assento).setY(0).normalize().negate();
@@ -509,6 +518,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         antesDeSentar = pe.clone();
         ondeSentado = assento.clone().addScaledVector(frente, 0.42).setY(pe.y); // pés sob a mesa, quadril no assento
         sentado = assento; yaw = rumo + Math.PI; pitch = -0.1; tocarB("Sitting Idle", "sempre", 0.01); porCamera();
+        setTimeout(() => encaixar(assento), 60);
         ocupado = false; return;
       }
       ocupado = false; await irAte(emPe); ocupado = true;
@@ -518,6 +528,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       sentado = assento; porCamera(); if (boneco) boneco.visible = true;
       await esperarB("Sitting");
       yaw = rumo + Math.PI; pitch = -0.1; tocarB("Sitting Idle"); porCamera();
+      setTimeout(() => encaixar(assento), 350);
       ocupado = false;
     }
     async function levantar() {
@@ -663,7 +674,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       corte.constant = caixaLoft.min.y + (CORTE[arquivo] ?? (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92));
       porModo("maquete");
       setTimeout(() => { porCarta().catch(() => {}); }, 300);
-      if (import.meta.env.DEV) Object.assign(window, { __loft: { virarCarta, carta: () => carta, boneco: () => boneco, oculos: () => oculos, porOculos, tirarOculos, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
+      if (import.meta.env.DEV) Object.assign(window, { __loft: { sentar, levantar, assentoPerto, mesa: () => cartaBase, virarCarta, carta: () => carta, boneco: () => boneco, oculos: () => oculos, porOculos, tirarOculos, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
       setPronto(true);
     }).catch((e) => setErro(String(e)));
 
