@@ -20,7 +20,7 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
   useEffect(() => {
     const el = caixa.current!;
     const renderer = new THREE.WebGLRenderer({ antialias: true });
-    renderer.setPixelRatio(Math.min(2, window.devicePixelRatio));
+    renderer.setPixelRatio(Math.min(2.5, window.devicePixelRatio));
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.localClippingEnabled = true;
@@ -216,7 +216,14 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
 
     new GLTFLoader().loadAsync(`/lofts/${arquivo}.glb`, (e) => e.total && setCarga(e.loaded / e.total)).then((g) => {
       if (!vivo) return;
-      g.scene.traverse((o) => { const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined; if (m && "envMapIntensity" in m) m.envMapIntensity = 0.5; });
+      // qualidade máxima: filtragem anisotrópica no máximo da placa em todas as texturas (nítidas vistas de lado)
+      const aniso = renderer.capabilities.getMaxAnisotropy();
+      g.scene.traverse((o) => {
+        const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined;
+        if (!m) return;
+        if ("envMapIntensity" in m) m.envMapIntensity = 0.5;
+        for (const t of [m.map, m.normalMap, m.roughnessMap, m.metalnessMap, m.aoMap, m.emissiveMap]) if (t) { t.anisotropy = aniso; t.needsUpdate = true; }
+      });
       cena.add(g.scene);
       // céu panorâmico e cenário gigante (esferas de 100 m, prédios em volta) ficam fora da conta do loft
       caixaLoft = new THREE.Box3();
