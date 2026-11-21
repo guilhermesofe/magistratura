@@ -5,6 +5,9 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { ArrowLeft, Eye, Home } from "lucide-react";
 
+// altura do corte da maquete (acima do piso mais baixo) para lofts em que o padrão deixa o telhado
+const CORTE: Record<string, number> = { "formacao-humanistica": 4.4 };
+
 /** Dentro do prédio: o loft da matéria, carregado só ao entrar. Visto como maquete (teto cortado) ou de dentro, na altura dos olhos. */
 export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome: string; onSair: () => void }) {
   const caixa = useRef<HTMLDivElement>(null);
@@ -40,22 +43,174 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
     tam(); const ro = new ResizeObserver(tam); ro.observe(el);
     let caixaLoft = new THREE.Box3();
 
+    // --- caminhar: os pés em "pe", os olhos a "olho" metros do piso; arrastar olha, setas/WASD andam, clique no chão vai até lá
+    let andando = false, yaw = 0, pitch = 0, olho = 1.6, agachado = false;
+    let sentado: THREE.Vector3 | null = null; // o assento onde está sentado (cadeira, sofá, banco, cama...)
+    const pe = new THREE.Vector3(), teclas = new Set<string>();
+    let destino: THREE.Vector3 | null = null;
+    const malhas: THREE.Object3D[] = [];
+    const rc = new THREE.Raycaster();
+    const BAIXO = new THREE.Vector3(0, -1, 0), CIMA = new THREE.Vector3(0, 1, 0);
+    const horizontal = (h: THREE.Intersection) => !h.face || Math.abs(h.face.normal.clone().transformDirection(h.object.matrixWorld).y) > 0.5;
+    const piso = (x: number, z: number, deY: number) => {
+      rc.set(new THREE.Vector3(x, deY, z), BAIXO); rc.far = 50;
+      return rc.intersectObjects(malhas, false).find(horizontal);
+    };
+    const teto = (x: number, y: number, z: number) => { rc.set(new THREE.Vector3(x, y, z), CIMA); rc.far = 30; return rc.intersectObjects(malhas, false)[0]; };
+    const bate = (de: THREE.Vector3, dir: THREE.Vector3, dist: number) => {
+      for (const h of [0.45, 1.1]) {
+        rc.set(de.clone().setY(de.y + h), dir); rc.far = dist + 0.3;
+        if (rc.intersectObjects(malhas, false).length) return true;
+      }
+      return false;
+    };
+    const ajustarOlho = () => {
+      const t = teto(pe.x, pe.y + 0.3, pe.z);
+      const livre = t ? t.distance + 0.3 : caixaLoft.max.y - pe.y;
+      olho = Math.max(0.9, Math.min(1.6, livre * 0.62));
+    };
+    // ponto de partida: perto do centro, num piso coberto (com teto em cima) e o mais baixo possível
+    // um piso de verdade: superfície virada para cima, com pelo menos 1,9 m livre em cima (não tampo de mesa nem cama)
+    const pisoLivre = (x: number, z: number) => {
+      let deY = caixaLoft.max.y + 1;
+      for (let n = 0; n < 8; n++) {
+        rc.set(new THREE.Vector3(x, deY, z), BAIXO); rc.far = 60;
+        const h = rc.intersectObjects(malhas, false).find((q) => q.face && q.face.normal.clone().transformDirection(q.object.matrixWorld).y > 0.5);
+        if (!h) return null;
+        rc.set(h.point.clone().setY(h.point.y + 0.05), CIMA); rc.far = 1.9;
+        if (!rc.intersectObjects(malhas, false).length) return h.point.y;
+        deY = h.point.y - 0.05;
+      }
+      return null;
+    };
+    // ponto de partida: no nível de piso mais comum, onde há mais espaço livre em volta (o meio do maior cômodo)
+    const partida = () => {
+      const c = caixaLoft.getCenter(new THREE.Vector3()), s = caixaLoft.getSize(new THREE.Vector3());
+      const cand: THREE.Vector3[] = [];
+      for (let i = -7; i <= 7; i++) for (let j = -7; j <= 7; j++) {
+        const x = c.x + (i / 7) * s.x * 0.47, z = c.z + (j / 7) * s.z * 0.47, y = pisoLivre(x, z);
+        if (y !== null) cand.push(new THREE.Vector3(x, y, z));
+      }
+      const conta = new Map<number, number>();
+      for (const q of cand) { const k = Math.round(q.y * 5); conta.set(k, (conta.get(k) ?? 0) + 1); }
+      const nivel = [...conta.entries()].sort((x, y) => y[1] - x[1])[0]?.[0] ?? 0;
+      let melhor: THREE.Vector3 | null = null, nota = -1;
+      for (const q of cand) {
+        if (Math.abs(Math.round(q.y * 5) - nivel) > 1) continue;
+        let soma = 0;
+        for (let k = 0; k < 8; k++) {
+          const ang = (k / 8) * Math.PI * 2; rc.set(q.clone().setY(q.y + 1.2), new THREE.Vector3(Math.sin(ang), 0, Math.cos(ang))); rc.far = 5;
+          soma += rc.intersectObjects(malhas, false)[0]?.distance ?? 5;
+        }
+        if (soma > nota) { nota = soma; melhor = q; }
+      }
+      pe.copy(melhor ?? new THREE.Vector3(c.x, caixaLoft.min.y, c.z));
+      ajustarOlho();
+      // olha para o lado mais aberto (o mais longe até a primeira parede)
+      let longe = -1;
+      for (let k = 0; k < 16; k++) {
+        const a = (k / 16) * Math.PI * 2, dir = new THREE.Vector3(-Math.sin(a), 0, -Math.cos(a));
+        rc.set(pe.clone().setY(pe.y + olho), dir); rc.far = 60;
+        const d = rc.intersectObjects(malhas, false)[0]?.distance ?? 60;
+        if (d > longe) { longe = d; yaw = a; }
+      }
+    };
+    const porCamera = () => {
+      if (sentado) cam.position.set(sentado.x, sentado.y + 0.75, sentado.z);
+      else cam.position.set(pe.x, pe.y + (agachado ? Math.min(olho, 1.0) : olho), pe.z);
+      cam.rotation.set(pitch, yaw, 0, "YXZ"); desenhar();
+    };
+    const mover = (dir: THREE.Vector3, dist: number) => {
+      // tenta reto; se bater, desliza ao longo dos eixos
+      for (const d of [dir, new THREE.Vector3(dir.x, 0, 0), new THREE.Vector3(0, 0, dir.z)]) {
+        if (d.lengthSq() < 1e-4) continue;
+        const u = d.clone().normalize(), passo = dist * d.length();
+        if (bate(pe, u, passo)) continue;
+        const novo = pe.clone().addScaledVector(u, passo);
+        const h = piso(novo.x, novo.z, pe.y + 0.5);
+        if (!h || pe.y - h.point.y > 0.6) continue; // sem chão (vão) ou degrau grande para baixo
+        novo.y = h.point.y; pe.copy(novo); ajustarOlho(); return true;
+      }
+      return false;
+    };
+
     const porModo = (m: "maquete" | "dentro") => {
       const c = caixaLoft.getCenter(new THREE.Vector3()), s = caixaLoft.getSize(new THREE.Vector3());
+      andando = m === "dentro"; ctl.enabled = !andando; destino = null;
       if (m === "maquete") {
         renderer.clippingPlanes = [corte];
         const r = Math.max(s.x, s.z);
         ctl.target.set(c.x, caixaLoft.min.y + 0.8, c.z);
         cam.position.set(c.x + r * 0.2, caixaLoft.min.y + r * 0.6 + 1.5, c.z + r * 0.45);
         ctl.minDistance = 2; ctl.maxDistance = r * 2.5; ctl.maxPolarAngle = Math.PI * 0.45; ctl.enablePan = true;
+        ctl.update();
       } else {
         renderer.clippingPlanes = [];
-        // na altura dos olhos, no meio do loft, girando a cabeça (a câmera quase em cima do alvo)
-        ctl.target.set(c.x, caixaLoft.min.y + 1.6, c.z);
-        cam.position.set(c.x + 0.01, caixaLoft.min.y + 1.6, c.z + 0.01);
-        ctl.minDistance = 0.01; ctl.maxDistance = 0.02; ctl.maxPolarAngle = Math.PI; ctl.enablePan = false;
+        if (pe.lengthSq() === 0) partida();
+        pitch = 0; porCamera();
       }
-      ctl.update(); desenhar();
+      desenhar();
+    };
+    const tela = renderer.domElement;
+    let baixo: { x: number; y: number } | null = null, arrastou = false;
+    tela.addEventListener("pointerdown", (e) => { if (!andando) return; baixo = { x: e.clientX, y: e.clientY }; arrastou = false; });
+    tela.addEventListener("pointermove", (e) => {
+      if (!andando || !baixo || !e.buttons) return;
+      const dx = e.clientX - baixo.x, dy = e.clientY - baixo.y; if (Math.hypot(dx, dy) > 4) arrastou = true;
+      yaw -= dx * 0.004; pitch = Math.max(-1.3, Math.min(1.3, pitch - dy * 0.004)); baixo = { x: e.clientX, y: e.clientY }; porCamera();
+    });
+    tela.addEventListener("pointerup", (e) => {
+      if (!andando) return;
+      if (baixo && !arrastou) {
+        const r = tela.getBoundingClientRect();
+        rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 60;
+        const h = rc.intersectObjects(malhas, false)[0];
+        if (h) {
+          const n = h.face ? h.face.normal.clone().transformDirection(h.object.matrixWorld) : CIMA;
+          const altura = h.point.y - pe.y, perto = h.point.clone().sub(pe).setY(0).length();
+          // assento: superfície de cima, na altura de sentar (0,3 a 0,7 m do chão) e ao alcance
+          if (n.y > 0.7 && altura > 0.3 && altura < 0.7 && perto < 3.5) { sentado = h.point.clone(); destino = null; porCamera(); }
+          else if (!sentado) destino = h.point.clone();
+        }
+      }
+      baixo = null;
+    });
+    const tecla = (e: KeyboardEvent, on: boolean) => {
+      if (!andando) return;
+      const k = e.key.toLowerCase();
+      if (on && (k === "c" || k === "control")) { e.preventDefault(); agachado = !agachado; porCamera(); return; }
+      if (["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright"].includes(k)) {
+        e.preventDefault();
+        if (on) { teclas.add(k); destino = null; if (sentado && !k.startsWith("arrowl") && !k.startsWith("arrowr")) { sentado = null; porCamera(); } } else teclas.delete(k);
+      }
+    };
+    const kd = (e: KeyboardEvent) => tecla(e, true), ku = (e: KeyboardEvent) => tecla(e, false);
+    window.addEventListener("keydown", kd); window.addEventListener("keyup", ku);
+    let ultimo = performance.now();
+    const passo = () => {
+      const agora = performance.now(), dt = Math.min(0.05, (agora - ultimo) / 1000); ultimo = agora;
+      if (!andando) return;
+      const frente = new THREE.Vector3(-Math.sin(yaw), 0, -Math.cos(yaw)), lado = new THREE.Vector3(-frente.z, 0, frente.x);
+      const v = new THREE.Vector3();
+      if (teclas.has("w") || teclas.has("arrowup")) v.add(frente);
+      if (teclas.has("s") || teclas.has("arrowdown")) v.sub(frente);
+      if (teclas.has("d")) v.add(lado);
+      if (teclas.has("a")) v.sub(lado);
+      if (teclas.has("arrowleft")) { yaw += 1.8 * dt; porCamera(); }
+      if (teclas.has("arrowright")) { yaw -= 1.8 * dt; porCamera(); }
+      if (destino) {
+        const d = destino.clone().sub(pe).setY(0);
+        if (d.length() < 0.3) destino = null;
+        else {
+          // vira devagar para onde vai
+          const alvoYaw = Math.atan2(-d.x, -d.z); let dif = alvoYaw - yaw; dif = Math.atan2(Math.sin(dif), Math.cos(dif)); yaw += dif * Math.min(1, dt * 6);
+          v.copy(d.normalize());
+        }
+      }
+      if (v.lengthSq() > 0 && !sentado) {
+        if (!mover(v.normalize(), 1.5 * dt)) destino = null;
+        porCamera();
+      }
     };
     api.current = { modo: porModo };
 
@@ -63,10 +218,11 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
       if (!vivo) return;
       g.scene.traverse((o) => { const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined; if (m && "envMapIntensity" in m) m.envMapIntensity = 0.5; });
       cena.add(g.scene);
+      g.scene.traverse((o) => { if ((o as THREE.Mesh).isMesh) malhas.push(o); });
       caixaLoft = new THREE.Box3().setFromObject(g.scene);
       const alto = caixaLoft.max.y - caixaLoft.min.y;
       // apartamento de um andar: corta um pouco abaixo do teto; pé-direito alto ou dois andares: corta perto do topo
-      corte.constant = caixaLoft.min.y + (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92);
+      corte.constant = caixaLoft.min.y + (CORTE[arquivo] ?? (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92));
       porModo("maquete");
       setPronto(true);
     }).catch((e) => setErro(String(e)));
@@ -74,12 +230,13 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
     const laco = () => {
       if (!vivo) return;
       requestAnimationFrame(laco);
-      if (ctl.update()) precisa = true;
+      passo();
+      if (ctl.enabled && ctl.update()) precisa = true;
       if (precisa) { precisa = false; renderer.render(cena, cam); }
     };
     laco();
     return () => {
-      vivo = false; ro.disconnect(); ctl.dispose(); pm.dispose();
+      vivo = false; window.removeEventListener("keydown", kd); window.removeEventListener("keyup", ku); ro.disconnect(); ctl.dispose(); pm.dispose();
       cena.traverse((o) => { const m = o as THREE.Mesh; m.geometry?.dispose(); const mt = m.material as THREE.Material | THREE.Material[] | undefined; (Array.isArray(mt) ? mt : mt ? [mt] : []).forEach((x) => { Object.values(x).forEach((v) => v instanceof THREE.Texture && v.dispose()); x.dispose(); }); });
       renderer.dispose(); renderer.domElement.remove();
     };
@@ -105,7 +262,7 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
       {pronto && (
         <div className="absolute right-4 top-4 flex gap-1 rounded-xl bg-[#0f1f1a]/85 p-1">
           <button onClick={() => trocar("maquete")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "maquete" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Home size={15} /> Maquete</button>
-          <button onClick={() => trocar("dentro")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "dentro" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Eye size={15} /> De dentro</button>
+          <button onClick={() => trocar("dentro")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "dentro" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Eye size={15} /> Caminhar</button>
         </div>
       )}
     </div>
