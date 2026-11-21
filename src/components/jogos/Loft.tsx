@@ -129,6 +129,20 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     const moveis: THREE.Object3D[] = []; // portas (se mexem): testadas à parte
     const MAT_COL = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, visible: false });
     const indexar = () => {
+      // "porta" sem espaço livre dos dois lados (ex.: porta de geladeira, de armário) não é passagem: fica fixa
+      const portasCand = new Set<THREE.Object3D>();
+      for (const m of malhas) { let q: THREE.Object3D | null = m; while (q && !/^porta/.test(q.name)) q = q.parent; if (q) portasCand.add(q); }
+      for (const pt of portasCand) {
+        const bx = new THREE.Box3().setFromObject(pt), c0 = bx.getCenter(new THREE.Vector3()), t = bx.getSize(new THREE.Vector3());
+        const nrm = t.x < t.z ? new THREE.Vector3(1, 0, 0) : new THREE.Vector3(0, 0, 1);
+        const livreLado = (s: number) => {
+          const q = c0.clone().addScaledVector(nrm, s * 0.5);
+          rc.set(new THREE.Vector3(q.x, bx.min.y + 1.75, q.z), BAIXO); rc.far = 1.65;
+          const h = rc.intersectObjects(malhas, false).find((x) => { let o: THREE.Object3D | null = x.object; while (o && o !== pt) o = o.parent; return !o && !x.object.userData.doBoneco; });
+          return !h || h.point.y - bx.min.y <= 0.15;
+        };
+        if (!(livreLado(1) && livreLado(-1))) pt.name = "fixo_" + pt.name;
+      }
       const cel = new Map<string, number[]>(), a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3();
       for (const m of malhas as THREE.Mesh[]) {
         let q: THREE.Object3D | null = m; while (q && !/^porta/.test(q.name)) q = q.parent;
@@ -174,9 +188,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     };
     const bate = (de: THREE.Vector3, dir: THREE.Vector3, dist: number) => {
       // o corpo tem largura: testa o centro e os dois ombros, nos pés, no quadril e na cabeça
-      const lado = new THREE.Vector3(-dir.z, 0, dir.x).multiplyScalar(0.22);
+      const lado = new THREE.Vector3(-dir.z, 0, dir.x).multiplyScalar(suave ? 0.08 : 0.18);
       for (const h of [0.3, 0.9, 1.5]) for (const l of [0, 1, -1]) {
-        rc.set(de.clone().setY(de.y + h).addScaledVector(lado, l), dir); rc.far = dist + 0.3;
+        rc.set(de.clone().setY(de.y + h).addScaledVector(lado, l), dir); rc.far = dist + (suave ? 0.08 : 0.3);
         if (rc.intersectObjects(perto(de, dist + 0.8), false).some((q) => !ehVidro(q.object) && !q.object.userData.doBoneco)) return true;
       }
       return false;
@@ -249,7 +263,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         cam.rotation.set(pitch, yaw, 0, "YXZ");
       } else {
         // terceira pessoa: atrás e um pouco acima do personagem; não atravessa parede
-        const base = ondeSentado ?? pe, cab = new THREE.Vector3(base.x, pe.y + (sentado ? 1.1 : 1.5), base.z);
+        const base = deitado && sentado ? sentado : (ondeSentado ?? pe), cab = new THREE.Vector3(base.x, deitado && sentado ? sentado.y + 0.9 : pe.y + (sentado ? 1.1 : 1.5), base.z);
         const atras = new THREE.Vector3(Math.sin(yaw), 0, Math.cos(yaw));
         const desejada = cab.clone().addScaledVector(atras, 2.3 * Math.cos(pitch * 0.6)).add(new THREE.Vector3(0, 0.35 - Math.sin(pitch) * 1.4, 0));
         const dir = desejada.clone().sub(cab), dist = dir.length(); dir.normalize();
@@ -261,6 +275,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (boneco) { boneco.visible = andando && !noOculos; boneco.position.copy(ondeSentado ?? pe); boneco.rotation.y = rumo; }
       desenhar();
     };
+    let suave = false; // seguindo uma rota já calculada (o mapa já tem a margem): colisão mais leve
     const mover = (dir: THREE.Vector3, dist: number) => {
       // tenta reto; se bater, desliza ao longo dos eixos
       for (const d of [dir, new THREE.Vector3(dir.x, 0, 0), new THREE.Vector3(0, 0, dir.z)]) {
@@ -273,8 +288,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (h.point.y - pe.y > 0.2) continue; // móvel (sofá, mesinha, cama): não sobe, contorna
         // o espaço do corpo (centro e 4 pontos a 22 cm): olhando de cima, não pode haver nada entre 15 cm e 1,75 m do chão
         let livre = true;
-        const fr = u.clone().multiplyScalar(0.4), la = new THREE.Vector3(-u.z, 0, u.x).multiplyScalar(0.2);
-        const pontos: [number, number][] = [[0, 0], [0.22, 0], [-0.22, 0], [0, 0.22], [0, -0.22], [fr.x, fr.z], [fr.x + la.x, fr.z + la.z], [fr.x - la.x, fr.z - la.z]];
+        const fr = u.clone().multiplyScalar(0.3), la = new THREE.Vector3(-u.z, 0, u.x).multiplyScalar(0.16);
+        const pontos: [number, number][] = suave ? [[0, 0], [u.x * 0.12, u.z * 0.12]] : [[0, 0], [0.18, 0], [-0.18, 0], [0, 0.18], [0, -0.18], [fr.x, fr.z], [fr.x + la.x, fr.z + la.z], [fr.x - la.x, fr.z - la.z]];
         for (const [ox, oz] of pontos) {
           rc.set(new THREE.Vector3(novo.x + ox, h.point.y + 1.75, novo.z + oz), BAIXO); rc.far = 1.6;
           const q = rc.intersectObjects(perto(novo, 0.6), false).find((x) => !ehVidro(x.object) && !x.object.userData.doBoneco);
@@ -354,25 +369,13 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         }
         let pt: THREE.Object3D | null = h ? h.object : null;
         while (pt && !/^porta_/.test(pt.name)) pt = pt.parent;
-        if (h && pt && h.distance < 3.5) {
-          const u = pt.userData as { base?: number; aberta?: boolean; alvo?: number };
-          if (u.base === undefined) u.base = pt.rotation.y;
-          if (u.aberta) { u.alvo = u.base; u.aberta = false; }
-          else {
-            // gira para o lado de lá (longe de quem abre)
-            const dob = pt.getWorldPosition(new THREE.Vector3()), meio = new THREE.Box3().setFromObject(pt).getCenter(new THREE.Vector3());
-            const d = meio.sub(dob).setY(0), q = pe.clone().sub(dob).setY(0);
-            const lado = Math.sign(d.x * q.z - d.z * q.x) || 1;
-            u.alvo = u.base + lado * Math.PI / 2; u.aberta = true;
-          }
-          (u as { t0?: number }).t0 = undefined; portasAnimando.add(pt); baixo = null; return;
-        }
+        if (h && pt && h.distance < 3.5) { alternarPorta(pt); baixo = null; return; }
         if (h) {
           const n = h.face ? h.face.normal.clone().transformDirection(h.object.matrixWorld) : CIMA;
           const altura = h.point.y - pe.y, perto = h.point.clone().sub(pe).setY(0).length();
           // assento: superfície de cima, na altura de sentar (0,3 a 0,7 m do chão) e ao alcance
-          if (n.y > 0.7 && altura > 0.3 && altura < 0.7 && perto < 4) { sentar(h.point.clone()); }
-          else if (!sentado && !ocupado) destino = h.point.clone();
+          if (n.y > 0.7 && altura > 0.3 && altura < 0.75 && perto < 4) { const cm = cama(h.point); if (cm) deitar(cm); else sentar(h.point.clone()); }
+          else if (!sentado && !ocupado) irAte(h.point.clone());
         }
       }
       baixo = null;
@@ -389,6 +392,18 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     const kd = (e: KeyboardEvent) => tecla(e, true), ku = (e: KeyboardEvent) => tecla(e, false);
     window.addEventListener("keydown", kd); window.addEventListener("keyup", ku);
     const portasAnimando = new Set<THREE.Object3D>();
+    function alternarPorta(pt: THREE.Object3D) {
+      const u = pt.userData as { base?: number; aberta?: boolean; alvo?: number; t0?: number };
+      if (u.base === undefined) u.base = pt.rotation.y;
+      if (u.aberta) { u.alvo = u.base; u.aberta = false; }
+      else {
+        // gira para o lado de lá: testa os dois sentidos e fica com o que deixa a folha mais longe de quem abre
+        const centroCom = (r: number) => { const ant = pt.rotation.y; pt.rotation.y = r; pt.updateMatrixWorld(true); const c = new THREE.Box3().setFromObject(pt).getCenter(new THREE.Vector3()); pt.rotation.y = ant; pt.updateMatrixWorld(true); return c.setY(pe.y); };
+        const a1 = u.base + Math.PI / 2, a2 = u.base - Math.PI / 2;
+        u.alvo = centroCom(a1).distanceTo(pe) >= centroCom(a2).distanceTo(pe) ? a1 : a2; u.aberta = true;
+      }
+      u.t0 = undefined; portasAnimando.add(pt);
+    }
     // --- a carta: flutua sobre a maior mesa do loft; ao clicar vira uma carta do baralho, mostra a face e abre o jogo
     let carta: THREE.Object3D | null = null, virando: { obj: THREE.Object3D; t0: number; olhar: THREE.Vector3 } | null = null;
     const cartaBase = new THREE.Vector3();
@@ -471,8 +486,104 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       virando = { obj: giro, t0: performance.now(), olhar: cam.position.clone() };
     };
     const deslizando = new Set<THREE.Object3D>();
-    let chegada: (() => void) | null = null;
-    const irAte = (alvo: THREE.Vector3) => new Promise<void>((ok) => { destino = alvo.clone(); chegada = ok; });
+    let chegada: ((ok: boolean) => void) | null = null;
+    // --- mapa de caminhada (grade de 10 cm): onde o corpo cabe; paredes e móveis bloqueiam; portas são passagem
+    const NAV = 0.1;
+    let nav: { x0: number; z0: number; nx: number; nz: number; livre: Uint8Array; porta: Uint8Array; y: number } | null = null;
+    const portasDoLoft = () => { const l = new Set<THREE.Object3D>(); for (const m of moveis) { let q: THREE.Object3D | null = m; while (q && !/^porta/.test(q.name)) q = q.parent; if (q) l.add(q); } return [...l]; };
+    const mapear = () => {
+      const x0 = caixaLoft.min.x, z0 = caixaLoft.min.z, nx = Math.ceil((caixaLoft.max.x - x0) / NAV), nz = Math.ceil((caixaLoft.max.z - z0) / NAV);
+      const bloq = new Uint8Array(nx * nz), porta = new Uint8Array(nx * nz), y = pe.y;
+      // porta fechada é passagem (ele abre); porta aberta é obstáculo onde a folha está
+      const ehPorta = (o: THREE.Object3D) => { if (!moveis.includes(o)) return false; let q: THREE.Object3D | null = o; while (q && !/^porta/.test(q.name)) q = q.parent; return !(q?.userData as { aberta?: boolean } | undefined)?.aberta; };
+      for (let i = 0; i < nx; i++) for (let j = 0; j < nz; j++) {
+        const x = x0 + (i + 0.5) * NAV, z = z0 + (j + 0.5) * NAV, p = new THREE.Vector3(x, y + 1.75, z);
+        rc.set(p, BAIXO); rc.far = 2.1;
+        const hs = rc.intersectObjects(perto(p, 0.3), false).filter((q) => !ehVidro(q.object) && !q.object.userData.doBoneco);
+        const obst = hs.find((q) => q.point.y - y > 0.15 && q.point.y - y < 1.75);
+        const chao = hs.find((q) => Math.abs(q.point.y - y) <= 0.25);
+        if (obst && ehPorta(obst.object)) porta[i * nz + j] = 1;
+        else if (obst || !chao) bloq[i * nz + j] = 1;
+      }
+      // margem do corpo: ~12 cm em volta de tudo que bloqueia (dá para circular perto dos móveis)
+      const livre = new Uint8Array(nx * nz), R = 1;
+      for (let i = 0; i < nx; i++) for (let j = 0; j < nz; j++) {
+        let ok = 1;
+        for (let a = -R; a <= R && ok; a++) for (let b = -R; b <= R; b++) {
+          const ii = i + a, jj = j + b;
+          if (a * a + b * b > R * R + 1) continue; // (R=1: a cruz e as diagonais)
+          if (ii < 0 || jj < 0 || ii >= nx || jj >= nz || bloq[ii * nz + jj]) { ok = 0; break; }
+        }
+        livre[i * nz + j] = ok || porta[i * nz + j] ? 1 : 0;
+      }
+      // vão das portas: um corredor reto atravessando cada porta (largura da folha, 60 cm para cada lado) é passagem
+      for (const pt of portasDoLoft()) {
+        const u = pt.userData as { aberta?: boolean; base?: number };
+        const rotAntes = pt.rotation.y; if (u.base !== undefined) { pt.rotation.y = u.base; pt.updateMatrixWorld(true); }
+        const bx = new THREE.Box3().setFromObject(pt); pt.rotation.y = rotAntes; pt.updateMatrixWorld(true);
+        const t = bx.getSize(new THREE.Vector3()), c0 = bx.getCenter(new THREE.Vector3()), aoX = t.x >= t.z;
+        const meia = Math.max(t.x, t.z) / 2 - 0.08;
+        for (let al = -meia; al <= meia; al += NAV / 2) for (let pr = -0.6; pr <= 0.6; pr += NAV / 2) {
+          const x = c0.x + (aoX ? al : pr), z = c0.z + (aoX ? pr : al);
+          const i = Math.floor((x - x0) / NAV), j = Math.floor((z - z0) / NAV);
+          if (i >= 0 && j >= 0 && i < nx && j < nz) { livre[i * nz + j] = 1; porta[i * nz + j] = porta[i * nz + j] || (Math.abs(pr) < 0.06 ? 1 : 0); }
+        }
+      }
+      nav = { x0, z0, nx, nz, livre, porta, y };
+    };
+    const celula = (p: THREE.Vector3) => nav ? [Math.floor((p.x - nav.x0) / NAV), Math.floor((p.z - nav.z0) / NAV)] as [number, number] : [0, 0] as [number, number];
+    const caminho = (de: THREE.Vector3, ate: THREE.Vector3): THREE.Vector3[] | null => {
+      if (!nav) mapear();
+      const N = nav!, { nx, nz, livre } = N;
+      const ok = (i: number, j: number) => i >= 0 && j >= 0 && i < nx && j < nz && livre[i * nz + j] === 1;
+      const maisPerto = (c: [number, number]) => {
+        if (ok(c[0], c[1])) return c;
+        for (let r = 1; r <= 8; r++) for (let a = -r; a <= r; a++) for (let b = -r; b <= r; b++) if (Math.max(Math.abs(a), Math.abs(b)) === r && ok(c[0] + a, c[1] + b)) return [c[0] + a, c[1] + b] as [number, number];
+        return null;
+      };
+      const ini = maisPerto(celula(de)), fim = maisPerto(celula(ate));
+      if (!ini || !fim) return null;
+      // A* em 8 direções
+      const id = (i: number, j: number) => i * nz + j, G = new Float32Array(nx * nz).fill(Infinity), veio = new Int32Array(nx * nz).fill(-1);
+      // fila de prioridade (heap binário) pelo custo estimado
+      const hf: number[] = [], hi: number[] = [];
+      const pushH = (f: number, c: number) => { hf.push(f); hi.push(c); let k = hf.length - 1; while (k > 0) { const pp = (k - 1) >> 1; if (hf[pp] <= hf[k]) break; [hf[pp], hf[k]] = [hf[k], hf[pp]]; [hi[pp], hi[k]] = [hi[k], hi[pp]]; k = pp; } };
+      const popH = () => { const c = hi[0]; const lf = hf.pop()!, li = hi.pop()!; if (hf.length) { hf[0] = lf; hi[0] = li; let k = 0; for (;;) { const l = 2 * k + 1, r = l + 1; let m = k; if (l < hf.length && hf[l] < hf[m]) m = l; if (r < hf.length && hf[r] < hf[m]) m = r; if (m === k) break; [hf[m], hf[k]] = [hf[k], hf[m]]; [hi[m], hi[k]] = [hi[k], hi[m]]; k = m; } } return c; };
+      G[id(ini[0], ini[1])] = 0; pushH(0, id(ini[0], ini[1]));
+      const H = (i: number, j: number) => Math.hypot(i - fim[0], j - fim[1]);
+      let achou = false, voltas = 0;
+      const fechado = new Uint8Array(nx * nz);
+      while (hf.length && voltas++ < 400000) {
+        const cc = popH(); if (fechado[cc]) continue; fechado[cc] = 1;
+        const i = Math.floor(cc / nz), j = cc % nz;
+        if (i === fim[0] && j === fim[1]) { achou = true; break; }
+        for (const [a, b] of [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]]) {
+          const ii = i + a, jj = j + b; if (!ok(ii, jj)) continue;
+          if (a && b && (!ok(i + a, j) || !ok(i, j + b))) continue; // não corta quina
+          const g = G[id(i, j)] + (a && b ? 1.414 : 1);
+          if (g < G[id(ii, jj)]) { G[id(ii, jj)] = g; veio[id(ii, jj)] = id(i, j); pushH(g + H(ii, jj), id(ii, jj)); }
+        }
+      }
+      if (!achou) return null;
+      const cel: [number, number][] = []; for (let c = id(fim[0], fim[1]); c !== -1; c = veio[c]) cel.push([Math.floor(c / nz), c % nz]);
+      cel.reverse();
+      // encurta: pula pontos enquanto a linha reta entre eles só passa por células livres
+      const reta = (a: [number, number], b: [number, number]) => {
+        const n = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) * 2);
+        for (let k = 0; k <= n; k++) { const t = k / Math.max(1, n); if (!ok(Math.round(a[0] + (b[0] - a[0]) * t), Math.round(a[1] + (b[1] - a[1]) * t))) return false; }
+        return true;
+      };
+      const pts: [number, number][] = [cel[0]]; let k = 0;
+      while (k < cel.length - 1) { let m = cel.length - 1; while (m > k + 1 && !reta(cel[k], cel[m])) m--; pts.push(cel[m]); k = m; }
+      return pts.slice(1).map(([i, j]) => new THREE.Vector3(N.x0 + (i + 0.5) * NAV, pe.y, N.z0 + (j + 0.5) * NAV));
+    };
+    let rota: THREE.Vector3[] = [];
+    const irAte = (alvo: THREE.Vector3) => new Promise<boolean>((ok) => {
+      const r = caminho(pe, alvo);
+      if (!r || !r.length) { ok(false); return; }
+      // o último ponto é o alvo de verdade, se ele estiver livre; senão, a célula livre mais perto
+      rota = r; destino = rota.shift()!; chegada = ok;
+    });
     // de que lado fica o encosto do assento (a parede/encosto mais perto, na altura das costas)
     const encosto = (assento: THREE.Vector3) => {
       let melhor: THREE.Vector3 | null = null, dm = 0.8;
@@ -485,6 +596,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       return melhor;
     };
     let ondeSentado: THREE.Vector3 | null = null, antesDeSentar: THREE.Vector3 | null = null;
+    let frenteLivre = true, frenteAssento = new THREE.Vector3(0, 0, 1), assentoAtual = new THREE.Vector3();
+    let cabeFn: ((q: THREE.Vector3) => boolean) | null = null;
     // encaixa o corpo na cadeira: o quadril fica sobre o centro do assento, 10 cm acima dele
     const encaixar = (assento: THREE.Vector3) => {
       if (!boneco || !quadril || !ondeSentado || !mixerB) return;
@@ -507,6 +620,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       let emPe: THREE.Vector3 | null = null;
       for (const d of [0.5, 0.45, 0.4, 0.35]) { const q = assento.clone().addScaledVector(frente, d).setY(pe.y); if (cabe(q)) { emPe = q; break; } }
       rumo = Math.atan2(frente.x, frente.z);
+      frenteLivre = !!emPe; frenteAssento = frente.clone(); assentoAtual = assento.clone(); cabeFn = cabe;
       if (!emPe) {
         // sem espaço na frente: chega pelo lado livre mais perto e senta direto (a vista sentado é em primeira pessoa)
         let lado: THREE.Vector3 | null = null, dm = 1e9;
@@ -514,14 +628,15 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
           const a = (k / 16) * Math.PI * 2, q = assento.clone().add(new THREE.Vector3(Math.sin(a) * r, 0, Math.cos(a) * r)).setY(pe.y);
           if (cabe(q)) { const dd = q.distanceTo(pe); if (dd < dm) { dm = dd; lado = q; } }
         }
-        if (lado) { ocupado = false; await irAte(lado); ocupado = true; }
+        if (lado) { ocupado = false; const foi = await irAte(lado); ocupado = true; if (!foi) { ocupado = false; return; } }
         antesDeSentar = pe.clone();
         ondeSentado = assento.clone().addScaledVector(frente, 0.42).setY(pe.y); // pés sob a mesa, quadril no assento
         sentado = assento; yaw = rumo + Math.PI; pitch = -0.1; tocarB("Sitting Idle", "sempre", 0.01); porCamera();
         setTimeout(() => encaixar(assento), 60);
         ocupado = false; return;
       }
-      ocupado = false; await irAte(emPe); ocupado = true;
+      ocupado = false; const chegou = await irAte(emPe); ocupado = true;
+      if (!chegou) { ocupado = false; return; } // sem caminho até a cadeira: não vai
       antesDeSentar = pe.clone();
       // em pé na frente do assento, de costas para o encosto; a animação leva o corpo até o assento
       ondeSentado = pe.clone();
@@ -531,10 +646,82 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       setTimeout(() => encaixar(assento), 350);
       ocupado = false;
     }
+    // --- cama: superfície longa e larga na altura de cama (só ali ele deita; cadeira, banco e poltrona: só senta)
+    let deitado = false;
+    const cama = (p: THREE.Vector3) => {
+      const alt = p.y, cel: [number, number][] = [];
+      for (let i = -12; i <= 12; i++) for (let j = -12; j <= 12; j++) {
+        const x = p.x + i * 0.1, z = p.z + j * 0.1;
+        rc.set(new THREE.Vector3(x, alt + 0.4, z), BAIXO); rc.far = 0.5;
+        const h = rc.intersectObjects(perto(new THREE.Vector3(x, 0, z), 0.5), false)[0];
+        if (h && Math.abs(h.point.y - alt) < 0.08) cel.push([x, z]);
+      }
+      if (cel.length < 100) return null;
+      // eixos principais da superfície (comprimento e largura)
+      const mx = cel.reduce((a, c) => a + c[0], 0) / cel.length, mz = cel.reduce((a, c) => a + c[1], 0) / cel.length;
+      let sxx = 0, szz = 0, sxz = 0; for (const [x, z] of cel) { sxx += (x - mx) ** 2; szz += (z - mz) ** 2; sxz += (x - mx) * (z - mz); }
+      const ang = 0.5 * Math.atan2(2 * sxz, sxx - szz), ax = new THREE.Vector3(Math.cos(ang), 0, Math.sin(ang)), lx = new THREE.Vector3(-ax.z, 0, ax.x);
+      let c0 = 1e9, c1 = -1e9, l0 = 1e9, l1 = -1e9;
+      for (const [x, z] of cel) { const c = (x - mx) * ax.x + (z - mz) * ax.z, l = (x - mx) * lx.x + (z - mz) * lx.z; c0 = Math.min(c0, c); c1 = Math.max(c1, c); l0 = Math.min(l0, l); l1 = Math.max(l1, l); }
+      const comp = c1 - c0, larg = l1 - l0;
+      if (comp < 1.7 || larg < 0.8) return null;
+      const centro = new THREE.Vector3(mx + ax.x * (c0 + c1) / 2 + lx.x * (l0 + l1) / 2, alt, mz + ax.z * (c0 + c1) / 2 + lx.z * (l0 + l1) / 2);
+      // cabeceira: das quatro direções das paredes, a que tem algo mais alto encostado mais perto (camas seguem as paredes)
+      let cabeceira = new THREE.Vector3(1, 0, 0), dmin = 1e9;
+      for (const d of [new THREE.Vector3(1, 0, 0), new THREE.Vector3(-1, 0, 0), new THREE.Vector3(0, 0, 1), new THREE.Vector3(0, 0, -1)]) {
+        rc.set(centro.clone().setY(alt + 0.35), d); rc.far = Math.max(comp, larg) / 2 + 0.4;
+        const h = rc.intersectObjects(perto(centro, 2), false)[0];
+        if (h && h.distance < dmin) { dmin = h.distance; cabeceira = d; }
+      }
+      return { centro, cabeceira };
+    };
+    async function deitar(c: { centro: THREE.Vector3; cabeceira: THREE.Vector3 }) {
+      if (ocupado) return; ocupado = true;
+      // chega ao lado da cama, num ponto onde o corpo cabe
+      const lado = new THREE.Vector3(-c.cabeceira.z, 0, c.cabeceira.x);
+      antesDeSentar = null;
+      for (const s of [1, -1]) for (const d of [0.75, 0.95, 1.15]) {
+        if (antesDeSentar) break;
+        const q = c.centro.clone().addScaledVector(lado, s * d).setY(pe.y);
+        rc.set(q.clone().setY(pe.y + 1.75), BAIXO); rc.far = 1.6;
+        const h = rc.intersectObjects(perto(q, 0.6), false)[0];
+        if (!h || h.point.y - pe.y <= 0.15) { ocupado = false; const foi = await irAte(q); ocupado = true; if (!foi) { ocupado = false; return; } antesDeSentar = pe.clone(); break; }
+      }
+      if (!antesDeSentar) { ocupado = false; return; } // não há como chegar à cama: não deita
+      await esperarB("Laying");
+      tocarB("Laying Idle");
+      ondeSentado = c.centro.clone().setY(pe.y); sentado = c.centro; deitado = true;
+      // encaixa: quadril no centro do colchão e a cabeça para a cabeceira
+      const encaixarDeitado = () => {
+        if (!boneco || !quadril || !cabeca || !ondeSentado || !mixerB || !deitado) return;
+        mixerB.update(0); boneco.position.copy(ondeSentado); boneco.updateMatrixWorld(true);
+        const q = quadril.getWorldPosition(new THREE.Vector3()), k = cabeca.getWorldPosition(new THREE.Vector3());
+        const atual = Math.atan2(k.x - q.x, k.z - q.z), quer = Math.atan2(c.cabeceira.x, c.cabeceira.z);
+        rumo += quer - atual; boneco.rotation.y = rumo; boneco.updateMatrixWorld(true);
+        const q2 = quadril.getWorldPosition(new THREE.Vector3());
+        ondeSentado.x += c.centro.x - q2.x; ondeSentado.z += c.centro.z - q2.z; ondeSentado.y += c.centro.y + 0.12 - q2.y;
+        porCamera();
+      };
+      setTimeout(encaixarDeitado, 600); setTimeout(encaixarDeitado, 1200);
+      porCamera(); ocupado = false;
+    }
     async function levantar() {
       if (!sentado || ocupado) return; ocupado = true;
       if (boneco) boneco.visible = true;
-      await esperarB("Sit To Stand");
+      if (deitado) { await esperarB("Getting Up"); deitado = false; }
+      else if (!frenteLivre && cabeFn) {
+        // algo na frente (mesa): levanta para o lugar livre mais perto, ao lado ou atrás da cadeira (nunca sobre a mesa)
+        let melhor: THREE.Vector3 | null = null, dm = 1e9;
+        for (let k = 0; k < 24; k++) for (const r of [0.55, 0.75, 0.95]) {
+          const a = (k / 24) * Math.PI * 2, d = new THREE.Vector3(Math.sin(a), 0, Math.cos(a));
+          if (d.dot(frenteAssento) > 0.5) continue; // não à frente
+          const q = assentoAtual.clone().addScaledVector(d, r).setY(pe.y);
+          if (cabeFn(q) && r < dm) { dm = r; melhor = q; }
+        }
+        sentado = null; ondeSentado = null; antesDeSentar = null;
+        if (melhor) pe.copy(melhor);
+        tocarB("idle", "sempre", 0.2); porCamera(); ocupado = false; return;
+      } else await esperarB("Sit To Stand");
       sentado = null; ondeSentado = null; if (antesDeSentar) pe.copy(antesDeSentar); tocarB("idle"); porCamera(); ocupado = false;
     }
     const assentoPerto = (mesa: THREE.Vector3) => {
@@ -569,6 +756,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       sentado = sent; if (sent) tocarB("Sitting Idle"); else tocarB("idle"); porCamera(); ocupado = false;
     }
     sairRef.current = (e) => { tirarOculos(e).catch(() => {}); };
+    let travadoDesde = 0;
     let ultimo = performance.now();
     const passo = () => {
       const agora = performance.now(), dt = Math.min(0.05, (agora - ultimo) / 1000); ultimo = agora;
@@ -623,7 +811,19 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (teclas.has("arrowright")) { yaw -= 1.8 * dt; porCamera(); }
       if (destino) {
         const d = destino.clone().sub(pe).setY(0);
-        if (d.length() < 0.3) destino = null;
+        if (d.length() < (rota.length ? 0.12 : 0.2)) destino = rota.length ? rota.shift()! : null;
+        // porta fechada no caminho: para, abre (animação) e segue
+        if (destino && boneco && !ocupado) for (const pt of portasDoLoft()) {
+          const u = pt.userData as { aberta?: boolean };
+          const c = new THREE.Box3().setFromObject(pt).getCenter(new THREE.Vector3()).setY(pe.y);
+          if (!u.aberta && c.distanceTo(pe) < 0.9 && c.clone().sub(pe).dot(destino.clone().sub(pe)) > 0) {
+            ocupado = true; rumo = Math.atan2(c.x - pe.x, c.z - pe.z);
+            esperarB(c.clone().sub(pe).dot(new THREE.Vector3(Math.sin(rumo), 0, Math.cos(rumo))) > 0 ? "Open Door Outwards" : "Opening Door Inwards").then(() => { ocupado = false; });
+            setTimeout(() => alternarPorta(pt), 500);
+            break;
+          }
+        }
+        if (destino && destino.clone().sub(pe).setY(0).length() < 0.05) destino = null;
         else {
           // vira devagar para onde vai
           const alvoYaw = Math.atan2(-d.x, -d.z); let dif = alvoYaw - yaw; dif = Math.atan2(Math.sin(dif), Math.cos(dif)); yaw += dif * Math.min(1, dt * 6);
@@ -633,16 +833,26 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (mixerB) { mixerB.update(dt); if (boneco?.visible || sentado || noOculos) desenhar(); }
       if (v.lengthSq() > 0 && !sentado && !ocupado) {
         const vn = v.clone().normalize();
+        suave = !!destino && teclas.size === 0;
         const andou = mover(vn, 1.4 * dt);
-        if (!andou) destino = null;
+        if (andou) travadoDesde = 0;
+        else if (destino && rota.length && teclas.size === 0) {
+          if (!travadoDesde) travadoDesde = agora;
+          else if (agora - travadoDesde > 1500) {
+            // travou (porta, objeto): recalcula o caminho até o fim da rota
+            travadoDesde = 0; const fim = rota[rota.length - 1]; mapear(); const r = caminho(pe, fim);
+            if (r && r.length) { rota = r; destino = rota.shift()!; } else { rota = []; destino = null; }
+          }
+        }
+        if (!andou && !rota.length) destino = null;
         // o personagem vira suave para a direção em que anda
         const alvoR = Math.atan2(vn.x, vn.z); let dr = alvoR - rumo; dr = Math.atan2(Math.sin(dr), Math.cos(dr)); rumo += dr * Math.min(1, dt * 10);
         tocarB(andou ? "walking" : "idle");
-        if (chegada && destino === null) { const f = chegada; chegada = null; f(); }
+        if (chegada && destino === null) { const f = chegada; chegada = null; rota = []; f(true); }
         porCamera();
       } else if (!sentado && !ocupado && boneco) {
         tocarB("idle");
-        if (chegada) { const f = chegada; chegada = null; f(); }
+        if (chegada && destino === null) { const f = chegada; chegada = null; rota = []; f(true); }
       }
     };
     api.current = { modo: porModo };
@@ -674,7 +884,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       corte.constant = caixaLoft.min.y + (CORTE[arquivo] ?? (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92));
       porModo("maquete");
       setTimeout(() => { porCarta().catch(() => {}); }, 300);
-      if (import.meta.env.DEV) Object.assign(window, { __loft: { sentar, levantar, assentoPerto, mesa: () => cartaBase, virarCarta, carta: () => carta, boneco: () => boneco, oculos: () => oculos, porOculos, tirarOculos, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
+      if (import.meta.env.DEV) Object.assign(window, { __loft: { caminho, mapear, nav: () => nav, sentar, levantar, cama, deitar, assentoPerto, mesa: () => cartaBase, virarCarta, carta: () => carta, boneco: () => boneco, oculos: () => oculos, porOculos, tirarOculos, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
       setPronto(true);
     }).catch((e) => setErro(String(e)));
 
