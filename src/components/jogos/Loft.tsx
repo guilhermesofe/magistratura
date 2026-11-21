@@ -57,10 +57,15 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
       return rc.intersectObjects(malhas, false).find(horizontal);
     };
     const teto = (x: number, y: number, z: number) => { rc.set(new THREE.Vector3(x, y, z), CIMA); rc.far = 30; return rc.intersectObjects(malhas, false)[0]; };
+    // vidro (transparente) e porta aberta não bloqueiam o caminho
+    const ehVidro = (o: THREE.Object3D) => {
+      const m = (o as THREE.Mesh).material as THREE.MeshPhysicalMaterial | undefined;
+      return !!m && ((m.transparent && m.opacity < 0.75) || (m.transmission ?? 0) > 0.3);
+    };
     const bate = (de: THREE.Vector3, dir: THREE.Vector3, dist: number) => {
       for (const h of [0.45, 1.1]) {
         rc.set(de.clone().setY(de.y + h), dir); rc.far = dist + 0.3;
-        if (rc.intersectObjects(malhas, false).length) return true;
+        if (rc.intersectObjects(malhas, false).some((q) => !ehVidro(q.object))) return true;
       }
       return false;
     };
@@ -166,6 +171,24 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
         rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 60;
         const h = rc.intersectObjects(malhas, false)[0];
         // porta: abre/fecha girando na dobradiça (o objeto "porta_N" tem a origem na dobradiça)
+        let pc: THREE.Object3D | null = h ? h.object : null;
+        while (pc && !/^portacorrer_/.test(pc.name)) pc = pc.parent;
+        const vidro = h && !pc && ehVidro(h.object) ? h.object : null;
+        const correr = pc ?? (vidro && (() => { const t = new THREE.Box3().setFromObject(vidro).getSize(new THREE.Vector3()); return t.y > 1.6 && Math.max(t.x, t.z) > 0.5 && Math.max(t.x, t.z) < 2.2 && Math.min(t.x, t.z) < 0.12; })() ? vidro : null);
+        if (h && correr && h.distance < 4) {
+          const u = correr.userData as { base?: THREE.Vector3; aberta?: boolean; mover?: THREE.Vector3; alvoP?: THREE.Vector3 };
+          if (!u.base) {
+            u.base = correr.position.clone();
+            const t = new THREE.Box3().setFromObject(correr).getSize(new THREE.Vector3());
+            // desliza ao longo do comprimento, quase a largura toda (no espaço do pai)
+            const dirMundo = t.x >= t.z ? new THREE.Vector3(1, 0, 0) : new THREE.Vector3(0, 0, 1);
+            const pai = correr.parent!; const q = pai.getWorldQuaternion(new THREE.Quaternion()).invert();
+            const esc = pai.getWorldScale(new THREE.Vector3());
+            u.mover = dirMundo.applyQuaternion(q).multiplyScalar((Math.max(t.x, t.z) * 0.92) / Math.max(1e-6, esc.x));
+          }
+          u.aberta = !u.aberta; u.alvoP = u.aberta ? u.base.clone().add(u.mover!) : u.base.clone();
+          (u as { t0?: number }).t0 = undefined; deslizando.add(correr); baixo = null; return;
+        }
         let pt: THREE.Object3D | null = h ? h.object : null;
         while (pt && !/^porta_/.test(pt.name)) pt = pt.parent;
         if (h && pt && h.distance < 3.5) {
@@ -203,6 +226,7 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
     const kd = (e: KeyboardEvent) => tecla(e, true), ku = (e: KeyboardEvent) => tecla(e, false);
     window.addEventListener("keydown", kd); window.addEventListener("keyup", ku);
     const portasAnimando = new Set<THREE.Object3D>();
+    const deslizando = new Set<THREE.Object3D>();
     let ultimo = performance.now();
     const passo = () => {
       const agora = performance.now(), dt = Math.min(0.05, (agora - ultimo) / 1000); ultimo = agora;
@@ -214,6 +238,14 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
         pt.rotation.y = u.de! + (u.alvo - u.de!) * e;
         if (t >= 1) { u.t0 = undefined; portasAnimando.delete(pt); }
         pt.updateMatrixWorld(true); desenhar();
+      }
+      for (const pc of deslizando) {
+        const u = pc.userData as { alvoP: THREE.Vector3; deP?: THREE.Vector3; t0?: number };
+        if (u.t0 === undefined) { u.t0 = agora; u.deP = pc.position.clone(); }
+        const t = Math.min(1, (agora - u.t0) / 1000), e = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        pc.position.lerpVectors(u.deP!, u.alvoP, e);
+        if (t >= 1) { u.t0 = undefined; deslizando.delete(pc); }
+        pc.updateMatrixWorld(true); desenhar();
       }
       if (!andando) return;
       const frente = new THREE.Vector3(-Math.sin(yaw), 0, -Math.cos(yaw)), lado = new THREE.Vector3(-frente.z, 0, frente.x);
