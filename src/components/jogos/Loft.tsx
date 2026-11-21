@@ -5,6 +5,12 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { ArrowLeft, Eye, Home, X } from "lucide-react";
 import MemoriaCartas from "./MemoriaCartas";
+import { acceleratedRaycast, computeBoundsTree, disposeBoundsTree } from "three-mesh-bvh";
+
+// árvore de busca (BVH) nos testes de raio: colisão e câmera olham só os triângulos certos
+THREE.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree;
+THREE.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
+THREE.Mesh.prototype.raycast = acceleratedRaycast;
 import { paresDe, type Material } from "./Arena";
 
 // altura do corte da maquete (acima do piso mais baixo) para lofts em que o padrão deixa o telhado
@@ -140,7 +146,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       }
       indice = new Map();
       for (const [k, arr] of cel) {
-        const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(arr, 3)); g.computeBoundingSphere(); g.computeBoundingBox();
+        const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(arr, 3)); g.computeBoundingSphere(); g.computeBoundingBox(); g.computeBoundsTree();
         const mm = new THREE.Mesh(g, MAT_COL); mm.updateMatrixWorld(true); indice.set(k, [mm]);
       }
     };
