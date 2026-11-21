@@ -165,6 +165,22 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
         const r = tela.getBoundingClientRect();
         rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 60;
         const h = rc.intersectObjects(malhas, false)[0];
+        // porta: abre/fecha girando na dobradiça (o objeto "porta_N" tem a origem na dobradiça)
+        let pt: THREE.Object3D | null = h ? h.object : null;
+        while (pt && !/^porta_/.test(pt.name)) pt = pt.parent;
+        if (h && pt && h.distance < 3.5) {
+          const u = pt.userData as { base?: number; aberta?: boolean; alvo?: number };
+          if (u.base === undefined) u.base = pt.rotation.y;
+          if (u.aberta) { u.alvo = u.base; u.aberta = false; }
+          else {
+            // gira para o lado de lá (longe de quem abre)
+            const dob = pt.getWorldPosition(new THREE.Vector3()), meio = new THREE.Box3().setFromObject(pt).getCenter(new THREE.Vector3());
+            const d = meio.sub(dob).setY(0), q = pe.clone().sub(dob).setY(0);
+            const lado = Math.sign(d.x * q.z - d.z * q.x) || 1;
+            u.alvo = u.base + lado * Math.PI / 2; u.aberta = true;
+          }
+          (u as { t0?: number }).t0 = undefined; portasAnimando.add(pt); baixo = null; return;
+        }
         if (h) {
           const n = h.face ? h.face.normal.clone().transformDirection(h.object.matrixWorld) : CIMA;
           const altura = h.point.y - pe.y, perto = h.point.clone().sub(pe).setY(0).length();
@@ -186,9 +202,19 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
     };
     const kd = (e: KeyboardEvent) => tecla(e, true), ku = (e: KeyboardEvent) => tecla(e, false);
     window.addEventListener("keydown", kd); window.addEventListener("keyup", ku);
+    const portasAnimando = new Set<THREE.Object3D>();
     let ultimo = performance.now();
     const passo = () => {
       const agora = performance.now(), dt = Math.min(0.05, (agora - ultimo) / 1000); ultimo = agora;
+      // porta abrindo/fechando: 0,9 s, acelera e freia suave (como uma porta de verdade)
+      for (const pt of portasAnimando) {
+        const u = pt.userData as { alvo: number; de?: number; t0?: number };
+        if (u.t0 === undefined) { u.t0 = agora; u.de = pt.rotation.y; }
+        const t = Math.min(1, (agora - u.t0) / 900), e = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        pt.rotation.y = u.de! + (u.alvo - u.de!) * e;
+        if (t >= 1) { u.t0 = undefined; portasAnimando.delete(pt); }
+        pt.updateMatrixWorld(true); desenhar();
+      }
       if (!andando) return;
       const frente = new THREE.Vector3(-Math.sin(yaw), 0, -Math.cos(yaw)), lado = new THREE.Vector3(-frente.z, 0, frente.x);
       const v = new THREE.Vector3();
@@ -239,7 +265,7 @@ export default function Loft({ arquivo, nome, onSair }: { arquivo: string; nome:
       // apartamento de um andar: corta um pouco abaixo do teto; pé-direito alto ou dois andares: corta perto do topo
       corte.constant = caixaLoft.min.y + (CORTE[arquivo] ?? (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92));
       porModo("maquete");
-      if (import.meta.env.DEV) Object.assign(window, { __loft: { cam, pe, malhas, porModo, desenhar, setYaw: (y: number) => { yaw = y; porCamera(); } } });
+      if (import.meta.env.DEV) Object.assign(window, { __loft: { cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
       setPronto(true);
     }).catch((e) => setErro(String(e)));
 
