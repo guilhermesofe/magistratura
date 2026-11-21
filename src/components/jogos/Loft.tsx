@@ -225,6 +225,14 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         const h = piso(novo.x, novo.z, pe.y + 0.5);
         if (!h || pe.y - h.point.y > 0.6) continue; // sem chão (vão) ou degrau grande para baixo
         if (h.point.y - pe.y > 0.2) continue; // móvel (sofá, mesinha, cama): não sobe, contorna
+        // o espaço do corpo (centro e 4 pontos a 22 cm): olhando de cima, não pode haver nada entre 15 cm e 1,75 m do chão
+        let livre = true;
+        for (const [ox, oz] of [[0, 0], [0.22, 0], [-0.22, 0], [0, 0.22], [0, -0.22]]) {
+          rc.set(new THREE.Vector3(novo.x + ox, h.point.y + 1.75, novo.z + oz), BAIXO); rc.far = 1.6;
+          const q = rc.intersectObjects(malhas, false).find((x) => !ehVidro(x.object) && !x.object.userData.doBoneco);
+          if (q && q.point.y - h.point.y > 0.15) { livre = false; break; }
+        }
+        if (!livre) continue;
         novo.y = h.point.y; pe.copy(novo); ajustarOlho(); return true;
       }
       return false;
