@@ -14,7 +14,7 @@ THREE.Mesh.prototype.raycast = acceleratedRaycast;
 import { paresDe, type Material } from "./Arena";
 
 // altura do corte da maquete (acima do piso mais baixo) para lofts em que o padrão deixa o telhado
-const CORTE: Record<string, number> = { "formacao-humanistica": 4.4 };
+const CORTE: Record<string, number> = { "formacao-humanistica": 4.4, constitucional: 5.3 };
 
 /** Dentro do prédio: o loft da matéria, carregado só ao entrar. Visto como maquete (teto cortado) ou de dentro, na altura dos olhos. */
 export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; nome: string; onSair: () => void; m?: Material }) {
