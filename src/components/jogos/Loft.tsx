@@ -204,19 +204,23 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       const livre = t ? t.distance + 0.3 : caixaLoft.max.y - pe.y;
       olho = Math.max(0.9, Math.min(1.6, livre * 0.62));
     };
-    // ponto de partida: perto do centro, num piso coberto (com teto em cima) e o mais baixo possível
-    // um piso de verdade: superfície virada para cima, com pelo menos 1,9 m livre em cima (não tampo de mesa nem cama)
     const pisoLivre = (x: number, z: number) => {
-      let deY = caixaLoft.max.y + 1;
-      for (let n = 0; n < 8; n++) {
+      // desce pelas superfícies viradas para cima com 1,9 m livres em cima; prefere a que tem teto (dentro de casa, não o telhado)
+      let deY = caixaLoft.max.y + 1, primeiro: number | null = null;
+      const ponto = new THREE.Vector3(x, 0, z);
+      for (let n = 0; n < 10; n++) {
         rc.set(new THREE.Vector3(x, deY, z), BAIXO); rc.far = 60;
-        const h = rc.intersectObjects(perto(new THREE.Vector3(x, 0, z), 0.5), false).find((q) => q.face && q.face.normal.clone().transformDirection(q.object.matrixWorld).y > 0.5);
-        if (!h) return null;
+        const h = rc.intersectObjects(perto(ponto, 0.5), false).find((q) => q.face && q.face.normal.clone().transformDirection(q.object.matrixWorld).y > 0.5);
+        if (!h) break;
         rc.set(h.point.clone().setY(h.point.y + 0.05), CIMA); rc.far = 1.9;
-        if (!rc.intersectObjects(perto(new THREE.Vector3(x, 0, z), 0.5), false).length) return h.point.y;
+        if (!rc.intersectObjects(perto(ponto, 0.5), false).length) {
+          if (primeiro === null) primeiro = h.point.y;
+          rc.set(h.point.clone().setY(h.point.y + 0.05), CIMA); rc.far = 4.5;
+          if (rc.intersectObjects(perto(ponto, 0.5), false).length) return h.point.y; // coberto
+        }
         deY = h.point.y - 0.05;
       }
-      return null;
+      return primeiro;
     };
     // ponto de partida: no nível de piso mais comum, onde há mais espaço livre em volta (o meio do maior cômodo)
     const partida = () => {
@@ -887,6 +891,20 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       const alto = caixaLoft.max.y - caixaLoft.min.y;
       // apartamento de um andar: corta um pouco abaixo do teto; pé-direito alto ou dois andares: corta perto do topo
       corte.constant = caixaLoft.min.y + (CORTE[arquivo] ?? (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92));
+      if (CORTE[arquivo] === undefined && alto >= 3.6) {
+        // telhado: a superfície mais alta que cobre boa parte da planta; o corte fica logo abaixo dele (andares e mezaninos ficam)
+        const c = caixaLoft.getCenter(new THREE.Vector3()), sz = caixaLoft.getSize(new THREE.Vector3()), topos: number[] = [];
+        for (let i = 0; i < 16; i++) for (let j = 0; j < 16; j++) {
+          const x = c.x - sz.x * 0.45 + (i / 15) * sz.x * 0.9, z = c.z - sz.z * 0.45 + (j / 15) * sz.z * 0.9;
+          rc.set(new THREE.Vector3(x, caixaLoft.max.y + 1, z), BAIXO); rc.far = sz.y + 2;
+          const h = rc.intersectObjects(perto(new THREE.Vector3(x, 0, z), 0.5), false)[0]; if (h) topos.push(h.point.y);
+        }
+        topos.sort((a, b) => b - a);
+        if (topos.length > 20) {
+          const alto25 = topos[Math.floor(topos.length * 0.25)];
+          if (alto25 - caixaLoft.min.y > 2.6) corte.constant = Math.min(corte.constant, alto25 - 0.25);
+        }
+      }
       parte("loft", 1); setEtapa("Preparando o personagem, os movimentos e as cartas");
       // tudo antes de entrar: personagem + movimentos + óculos, carta da mesa, baralho, ponto de partida e mapa de caminhada
       baralhoP = new GLTFLoader().loadAsync("/modelos/cartas/baralho.glb");
