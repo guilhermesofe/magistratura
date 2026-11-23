@@ -43,7 +43,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Placa (padrão fixo, igual à do Moisés)
 - Toda obra nova ganha a placa automaticamente, criada junto com a obra.
-- Posição: na parede atrás da obra, do lado direito de quem olha a obra de frente, a 12 cm da lateral da peça,
+- Posição: na parede atrás da obra, do lado esquerdo de quem olha a obra de frente, a 12 cm da lateral da peça,
   com o centro a 1,45 m do chão.
 - Tamanho 27 × 18 cm, fundo creme (#f4f1ea), borda cinza-clara, texto em serifa (Georgia), na ordem:
   1. Autor (negrito)
