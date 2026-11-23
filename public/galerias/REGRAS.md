@@ -54,3 +54,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
   6. Material, dimensões
   7. Original: onde está
   8. Reprodução digital
+
+## Qualidade das obras
+- A obra é sempre em excelente qualidade: nunca passa pelo bake (que reduziria a resolução).
+- Pinturas: a imagem original em até 8192 px no lado maior, iluminada em tempo real pelos spots dela.
+- Esculturas: a textura original em até 4096 px (8192 quando o original tiver), malha reduzida só até onde não se nota.
+- A arquitetura e a moldura podem ser assadas; a obra não.
