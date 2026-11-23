@@ -30,11 +30,13 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
   (Pavilhão I da Galeria Constitucional: Constitucionalismo Antigo, Aula 1 de Novelino).
 - O pavilhão atual aparece sempre no topo da janela.
 - Cada obra representa um tema do pavilhão. Na obra ficam números (anotações) presos em pontos da peça; o conteúdo de cada
-  número vem da apostila. Clicar num número (ou usar a barra ◀ ▶ embaixo) leva a câmera até ele e abre o balão.
-- Ao lado de cada obra, uma placa no padrão de legenda de museu: autor (local e anos de nascimento e morte), título no
+  número vem da apostila. Cada número vai no ponto da peça que melhor lembra visualmente aquele aspecto da matéria
+  (ex.: Estado hebreu nas Tábuas da Lei que o Moisés carrega) e a câmera daquele número enquadra esse detalhe. Clicar num número (ou usar a barra ◀ ▶ embaixo) leva a câmera até ele e abre o balão.
+- Logo ao lado de cada obra (encostada na lateral da peça), uma placa no padrão de legenda de museu: autor (local e anos de nascimento e morte), título no
   idioma original em itálico, tradução, data, material e dimensões, onde está o original, "Reprodução digital".
 
 ## Teste ao sair do pavilhão
 - Ao sair do pavilhão vem o teste com os jogos do próprio app, só com desafios do conteúdo daquele pavilhão, priorizando
   questões reais de concursos da magistratura.
 - Nota mínima de 80% para liberar o pavilhão seguinte.
+- A placa não tem câmera própria: para ler, o visitante chega perto andando ou dá zoom.
