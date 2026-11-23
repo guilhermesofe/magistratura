@@ -272,7 +272,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         const novo = pe.clone().addScaledVector(u, passo);
         const h = piso(novo.x, novo.z, pe.y + 0.5);
         if (!h || pe.y - h.point.y > 0.6) continue; // sem chão (vão) ou degrau grande para baixo
-        if (h.point.y - pe.y > 0.2) continue; // móvel (sofá, mesinha, cama): não sobe, contorna
+        if (h.point.y - pe.y > (galeria ? 0.5 : 0.2) + salto) continue; // móvel (sofá, mesinha, cama): não sobe, contorna; na galeria sobe o degrau do jardim (50 cm, mais o pulo)
         // o espaço do corpo (centro e 4 pontos a 22 cm): olhando de cima, não pode haver nada entre 15 cm e 1,75 m do chão
         let livre = true;
         const fr = u.clone().multiplyScalar(0.3), la = new THREE.Vector3(-u.z, 0, u.x).multiplyScalar(0.16);
@@ -289,6 +289,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     };
 
     let tampaCorte: THREE.Object3D | null = null;
+    const galeria = arquivo.startsWith("galerias/");
     const porModo = (m: "maquete" | "dentro") => {
       if (tampaCorte) { tampaCorte.visible = m === "maquete"; tampaCorte.position.y = corte.constant - 0.005; }
       const c = caixaLoft.getCenter(new THREE.Vector3()), s = caixaLoft.getSize(new THREE.Vector3());
@@ -873,6 +874,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       g.scene.traverse((o) => {
         if (!(o as THREE.Mesh).isMesh) return;
         // tampa do corte das galerias (o topo das paredes na maquete): não é chão nem parede
+        // plantas e pedras do canteiro (instâncias): aparecem, mas não são obstáculo nem chão
+        if ((o as THREE.InstancedMesh).isInstancedMesh) return;
         if (o.name === "tampa_corte") { tampaCorte = o; ((o as THREE.Mesh).material as THREE.Material).toneMapped = false; return; }
         const b = new THREE.Box3().setFromObject(o), t = b.getSize(new THREE.Vector3());
         if (Math.max(t.x, t.y, t.z) > 60) return;
