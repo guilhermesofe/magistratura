@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
+import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { ArrowLeft, Eye, Home, X } from "lucide-react";
@@ -855,7 +856,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     };
     api.current = { modo: porModo };
 
-    new GLTFLoader().loadAsync(arquivo.includes("/") ? `/${arquivo}.glb` : `/lofts/${arquivo}.glb`, (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
+    new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(arquivo.includes("/") ? `/${arquivo}.glb` : `/lofts/${arquivo}.glb`, (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
       if (!vivo) return;
       // qualidade máxima: filtragem anisotrópica no máximo da placa em todas as texturas (nítidas vistas de lado)
       const aniso = renderer.capabilities.getMaxAnisotropy();
