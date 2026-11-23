@@ -40,3 +40,17 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
   questões reais de concursos da magistratura.
 - Nota mínima de 80% para liberar o pavilhão seguinte.
 - A placa não tem câmera própria: para ler, o visitante chega perto andando ou dá zoom.
+
+## Placa (padrão fixo, igual à do Moisés)
+- Toda obra nova ganha a placa automaticamente, criada junto com a obra.
+- Posição: na parede atrás da obra, do lado direito de quem olha a obra de frente, a 12 cm da lateral da peça,
+  com o centro a 1,45 m do chão.
+- Tamanho 27 × 18 cm, fundo creme (#f4f1ea), borda cinza-clara, texto em serifa (Georgia), na ordem:
+  1. Autor (negrito)
+  2. (Local de nascimento, ano – Local de morte, ano)
+  3. Título no idioma original (itálico, negrito)
+  4. Tradução para o português
+  5. Data da obra
+  6. Material, dimensões
+  7. Original: onde está
+  8. Reprodução digital
