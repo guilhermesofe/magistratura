@@ -14,13 +14,11 @@ interface Destino { nome: string; tipo: "materia" | "area"; loft?: string }
 
 // o loft de cada matéria (public/lofts/*.glb): os maiores e mais bonitos para as matérias de mais peso
 const LOFT: Record<string, string> = {
-  "Direito Constitucional": "constitucional", "Direito Civil": "civil", "Direito Processual Civil": "processo-civil", "Direito Penal": "penal",
-  "Direito Administrativo": "administrativo", "Direito Processual Penal": "processo-penal", "Direito Empresarial": "empresarial",
+  "Direito Constitucional": "constitucional", "Direito Penal": "penal", "Direito Empresarial": "empresarial",
   "Direitos Humanos": "direitos-humanos", "Formação Humanística": "formacao-humanistica", "Direito Tributário": "tributario",
-  "Direito do Consumidor": "consumidor", "Direito da Criança e do Adolescente": "eca", "Direito Ambiental": "ambiental",
-  "Direito Eleitoral": "eleitoral", "Direito Previdenciário": "previdenciario", "Direito Financeiro": "financeiro",
+  "Direito da Criança e do Adolescente": "eca", "Direito Eleitoral": "eleitoral", "Direito Previdenciário": "previdenciario",
   "Direito Econômico": "economico", "Direito Urbanístico": "urbanistico", "Direito Internacional": "internacional",
-  "Direito Penal Militar": "penal-militar", "Direito Processual Penal Militar": "processo-penal-militar",
+  "Direito Penal Militar": "penal-militar",
 };
 
 // as matérias de mais peso ficam nos prédios mais altos (a lista de prédios vem do mais alto para o mais baixo)
@@ -32,7 +30,7 @@ const DESTINOS: Destino[] = [
     "Direito Previdenciário", "Direito Financeiro", "Direito Econômico", "Direito Urbanístico", "Direito Internacional",
     "Direito Penal Militar", "Direito Processual Penal Militar",
   ].map((nome) => ({ nome, tipo: "materia" as const, loft: LOFT[nome] })),
-  ...["Jogos", "Cronograma", "Revisão", "Jurisprudência", "ENAM"].map((nome) => ({ nome, tipo: "area" as const, loft: nome === "Jogos" ? "jogos" : undefined })),
+  ...["Jogos", "Cronograma", "Revisão", "Jurisprudência", "ENAM"].map((nome) => ({ nome, tipo: "area" as const, loft: undefined as string | undefined })),
 ];
 
 /** Faixa com o nome da matéria, flutuando sobre o prédio (sempre de frente para a câmera). */
