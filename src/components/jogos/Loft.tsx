@@ -874,6 +874,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined;
         if (!m) return;
         if ("envMapIntensity" in m) m.envMapIntensity = 0.5;
+        // galeria com a luz do Cycles assada na textura: mostra a cor como está, sem tone mapping
+        if ((m as unknown as THREE.MeshBasicMaterial).isMeshBasicMaterial) m.toneMapped = false;
         for (const t of [m.map, m.normalMap, m.roughnessMap, m.metalnessMap, m.aoMap, m.emissiveMap]) if (t) { t.anisotropy = aniso; t.needsUpdate = true; }
       });
       cena.add(g.scene);
