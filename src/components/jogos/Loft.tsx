@@ -14,6 +14,10 @@ THREE.Mesh.prototype.raycast = acceleratedRaycast;
 import { paresDe, type Material } from "./Arena";
 
 // altura do corte da maquete (acima do piso mais baixo) para lofts em que o padrão deixa o telhado
+// entrada fixa de cada galeria: onde o personagem começa (x, z) e para onde olha (x, z)
+const ENTRADA: Record<string, { pe: [number, number]; olha: [number, number] }> = {
+  "galerias/constitucional-1": { pe: [4.4, 8.5], olha: [-2, 8] },
+};
 const CORTE: Record<string, number> = { "formacao-humanistica": 4.4, "galerias/constitucional-1": 2.7 };
 
 /** Dentro do prédio: o loft da matéria, carregado só ao entrar. Visto como maquete (teto cortado) ou de dentro, na altura dos olhos. */
@@ -224,6 +228,16 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     };
     // ponto de partida: no nível de piso mais comum, onde há mais espaço livre em volta (o meio do maior cômodo)
     const partida = () => {
+      const ent = ENTRADA[arquivo];
+      if (ent) {
+        const y = pisoLivre(ent.pe[0], ent.pe[1]);
+        if (y !== null) {
+          pe.set(ent.pe[0], y, ent.pe[1]); ajustarOlho();
+          const dx = ent.olha[0] - ent.pe[0], dz = ent.olha[1] - ent.pe[1];
+          yaw = Math.atan2(-dx, -dz); // dir = (-sin yaw, 0, -cos yaw)
+          return;
+        }
+      }
       const c = caixaLoft.getCenter(new THREE.Vector3()), s = caixaLoft.getSize(new THREE.Vector3());
       const cand: THREE.Vector3[] = [];
       for (let i = -7; i <= 7; i++) for (let j = -7; j <= 7; j++) {
@@ -876,6 +890,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if ("envMapIntensity" in m) m.envMapIntensity = 0.5;
         // galeria com a luz do Cycles assada na textura: mostra a cor como está, sem tone mapping
         if ((m as unknown as THREE.MeshBasicMaterial).isMeshBasicMaterial) m.toneMapped = false;
+        // galeria: a parede é oca; onde o corte da maquete mostra o lado de dentro, pinta com concreto liso
+        if (arquivo.startsWith("galerias/") && !m.transparent) {
+          m.side = THREE.DoubleSide;
+          m.onBeforeCompile = (sh) => { sh.fragmentShader = sh.fragmentShader.replace(/}\s*$/, "  if (!gl_FrontFacing) gl_FragColor = vec4(0.53, 0.52, 0.5, 1.0);\n}"); };
+        }
         for (const t of [m.map, m.normalMap, m.roughnessMap, m.metalnessMap, m.aoMap, m.emissiveMap]) if (t) { t.anisotropy = aniso; t.needsUpdate = true; }
       });
       cena.add(g.scene);
