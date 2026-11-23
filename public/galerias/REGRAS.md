@@ -60,3 +60,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Pinturas: a imagem original em até 8192 px no lado maior, iluminada em tempo real pelos spots dela.
 - Esculturas: a textura original em até 4096 px (8192 quando o original tiver), malha reduzida só até onde não se nota.
 - A arquitetura e a moldura podem ser assadas; a obra não.
+
+## Spots
+- Os spots seguem as obras: luminária sem obra para iluminar sai da galeria.
+- Quando houver mais de um spot alinhado (mesma linha no teto), eles vão montados num trilho de alumínio, como o do salão.
