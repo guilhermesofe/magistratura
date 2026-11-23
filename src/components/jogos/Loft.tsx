@@ -74,11 +74,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     // --- caminhar: os pés em "pe", os olhos a "olho" metros do piso; arrastar olha, setas/WASD andam, clique no chão vai até lá
     let andando = false, yaw = 0, pitch = 0, olho = 1.6, agachado = false;
     let sentado: THREE.Vector3 | null = null; // o assento onde está sentado (cadeira, sofá, banco, cama...)
-    // --- o personagem (terceira pessoa ao andar; primeira pessoa sentado e no óculos)
-    let quadril: THREE.Object3D | null = null;
-    let boneco: THREE.Object3D | null = null, mixerB: THREE.AnimationMixer | null = null, oculos: THREE.Object3D | null = null, cabeca: THREE.Object3D | null = null;
+    // --- sem personagem: você anda em primeira pessoa. As referências ficam vazias (sentar e deitar só mexem a câmera)
+    let quadril = null as THREE.Object3D | null;
+    let boneco = null as THREE.Object3D | null, mixerB = null as THREE.AnimationMixer | null, oculos = null as THREE.Object3D | null, cabeca = null as THREE.Object3D | null;
     const acoes = new Map<string, THREE.AnimationAction>();
-    let atual: THREE.AnimationAction | null = null, rumo = 0, noOculos = false, ocupado = false, carregandoB = false;
+    let atual: THREE.AnimationAction | null = null, rumo = 0, noOculos = false, ocupado = false;
     const tocarB = (nome: string, vezes: "sempre" | "uma" = "sempre", fade = 0.3) => {
       const a = acoes.get(nome); if (!a || a === atual) return a;
       a.reset(); a.setLoop(vezes === "uma" ? THREE.LoopOnce : THREE.LoopRepeat, Infinity); a.clampWhenFinished = vezes === "uma";
@@ -90,43 +90,6 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       const a = tocarB(nome, "uma"); if (!a) return ok();
       setTimeout(ok, Math.max(200, (a.getClip().duration - 0.2) * 1000));
     });
-    const carregarBoneco = async () => {
-      // o personagem original (FBX do Mixamo) e os movimentos (convertidos dos FBX de animação)
-      const { FBXLoader } = await import("three/examples/jsm/loaders/FBXLoader.js");
-      const [modelo, movs] = await Promise.all([
-        new FBXLoader().setResourcePath("/modelos/personagem/").loadAsync("/modelos/personagem/personagem.fbx", (e) => e.total && parte("fbx", e.loaded / e.total)),
-        new THREE.FileLoader().setResponseType("json").loadAsync("/modelos/personagem/movimentos.json", (e) => e.total && parte("mov", e.loaded / e.total)) as Promise<unknown> as Promise<object[]>,
-      ]);
-      if (!vivo) return;
-      const g = { scene: modelo as THREE.Object3D, animations: movs.map((j) => THREE.AnimationClip.parse(j as THREE.AnimationClipJSON)) };
-      // fica parado no lugar: tira o deslocamento horizontal da raiz (quem anda pelo loft é o código)
-      // só a locomoção perde o deslocamento; sentar/levantar e gestos mantêm o movimento original (o corpo vai até o assento)
-      const LOCOMOCAO = /walk|run|strafe|turn|stairs|jump/i;
-      for (const c of g.animations) for (const t of c.tracks) {
-        if (!LOCOMOCAO.test(c.name) || !/Hips\.position$/.test(t.name)) continue;
-        const v = t.values; for (let i = 0; i < v.length; i += 3) { v[i] = v[0]; v[i + 2] = v[2]; }
-      }
-      g.scene.updateMatrixWorld(true);
-      const b = new THREE.Box3().setFromObject(g.scene, true), alt = b.getSize(new THREE.Vector3()).y || 1;
-      g.scene.scale.multiplyScalar(1.75 / alt);
-      g.scene.traverse((o) => {
-        if ((o as THREE.Mesh).isMesh) {
-          o.castShadow = false; (o as THREE.Mesh).frustumCulled = false;
-        } if (/^Head$/.test(o.name)) cabeca = o; if (/^Hips$/.test(o.name)) quadril = o; });
-      boneco = new THREE.Group(); boneco.add(g.scene); cena.add(boneco);
-      boneco.traverse((o) => { o.userData.doBoneco = true; });
-      mixerB = new THREE.AnimationMixer(g.scene);
-      for (const c of g.animations) acoes.set(c.name, mixerB.clipAction(c));
-      tocarB("idle");
-      boneco.visible = andando && !sentado;
-      // o óculos, preso na cabeça (aparece só ao pôr)
-      try {
-        const go = await new GLTFLoader().loadAsync("/modelos/personagem/oculos.glb");
-        oculos = normaliza(go.scene, 0.15 / (1.75 / alt)); oculos.visible = false;
-        if (cabeca) { (cabeca as THREE.Object3D).add(oculos); oculos.position.set(0, 0.09 / (1.75 / alt), 0.09 / (1.75 / alt)); }
-      } catch { /* sem óculos: segue sem o objeto */ }
-      desenhar();
-    };
     const pe = new THREE.Vector3(), teclas = new Set<string>();
     let destino: THREE.Vector3 | null = null;
     const malhas: THREE.Object3D[] = [];
@@ -340,7 +303,6 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (pe.lengthSq() === 0) partida();
         pitch = 0; rumo = yaw + Math.PI; porCamera();
         // carrega o personagem uma vez só (cliques repetidos enquanto carrega não criam outro)
-        if (!boneco && !carregandoB) { carregandoB = true; carregarBoneco().then(porCamera).catch(() => { carregandoB = false; }); }
       }
       desenhar();
     };
@@ -408,9 +370,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (!andando) return;
       const k = e.key.toLowerCase();
       if (on && (k === "c" || k === "control")) { e.preventDefault(); agachado = !agachado; porCamera(); return; }
+      // PgUp olha para cima, PgDn olha para baixo
+      if (e.key === "PageUp" || e.key === "PageDown") { e.preventDefault(); if (on) teclas.add(e.key); else teclas.delete(e.key); return; }
       if (["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright"].includes(k)) {
         e.preventDefault();
-        if (on) { teclas.add(k); destino = null; if (sentado && !ocupado && !k.startsWith("arrowl") && !k.startsWith("arrowr")) levantar(); } else teclas.delete(k);
+        if (on) { teclas.add(k); if (!k.startsWith("arrow")) destino = null; if (sentado && !ocupado && !k.startsWith("arrow")) levantar(); } else teclas.delete(k);
       }
     };
     const kd = (e: KeyboardEvent) => tecla(e, true), ku = (e: KeyboardEvent) => tecla(e, false);
@@ -828,12 +792,15 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (!andando) return;
       const frente = new THREE.Vector3(-Math.sin(yaw), 0, -Math.cos(yaw)), lado = new THREE.Vector3(-frente.z, 0, frente.x);
       const v = new THREE.Vector3();
-      if (teclas.has("w") || teclas.has("arrowup")) v.add(frente);
-      if (teclas.has("s") || teclas.has("arrowdown")) v.sub(frente);
+      if (teclas.has("w")) v.add(frente);
+      if (teclas.has("s")) v.sub(frente);
       if (teclas.has("d")) v.add(lado);
       if (teclas.has("a")) v.sub(lado);
       if (teclas.has("arrowleft")) { yaw += 1.8 * dt; porCamera(); }
       if (teclas.has("arrowright")) { yaw -= 1.8 * dt; porCamera(); }
+      // seta para cima (ou PgUp) olha para cima; seta para baixo (ou PgDn) olha para baixo
+      if (teclas.has("PageUp") || teclas.has("arrowup")) { pitch = Math.min(1.3, pitch + 1.2 * dt); porCamera(); }
+      if (teclas.has("PageDown") || teclas.has("arrowdown")) { pitch = Math.max(-1.3, pitch - 1.2 * dt); porCamera(); }
       if (destino) {
         const d = destino.clone().sub(pe).setY(0);
         if (d.length() < (rota.length ? 0.12 : 0.2)) destino = rota.length ? rota.shift()! : null;
@@ -925,12 +892,10 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
           if (alto25 - caixaLoft.min.y > 2.6) corte.constant = Math.min(corte.constant, alto25 - 0.25);
         }
       }
-      parte("loft", 1); setEtapa("Preparando o personagem, os movimentos e as cartas");
-      // tudo antes de entrar: personagem + movimentos + óculos, carta da mesa, baralho, ponto de partida e mapa de caminhada
+      parte("loft", 1); parte("fbx", 1); parte("mov", 1); setEtapa("Preparando as cartas e o caminho");
+      // sem personagem: você anda em primeira pessoa (os seus olhos). Antes de entrar: carta da mesa, baralho, ponto de partida e mapa de caminhada
       baralhoP = new GLTFLoader().loadAsync("/modelos/cartas/baralho.glb");
-      carregandoB = true;
       await Promise.all([
-        carregarBoneco().catch(() => { carregandoB = false; }),
         baralhoP.catch(() => null),
         (async () => { partida(); await porCarta().catch(() => {}); })(),
       ]);
