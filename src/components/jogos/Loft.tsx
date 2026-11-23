@@ -288,21 +288,21 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       return false;
     };
 
-    let tampaCorte: THREE.Object3D | null = null;
+    let tampaCorte: THREE.Object3D | null = null, corteMaquete = 2.4;
     const galeria = arquivo.startsWith("galerias/");
     const porModo = (m: "maquete" | "dentro") => {
-      if (tampaCorte) { tampaCorte.visible = m === "maquete"; tampaCorte.position.y = corte.constant - 0.005; }
+      if (tampaCorte) { tampaCorte.visible = m === "maquete"; tampaCorte.position.y = corteMaquete - 0.005; }
       const c = caixaLoft.getCenter(new THREE.Vector3()), s = caixaLoft.getSize(new THREE.Vector3());
       andando = m === "dentro"; ctl.enabled = !andando; destino = null;
       if (m === "maquete") {
-        renderer.clippingPlanes = [corte];
+        renderer.clippingPlanes = []; corte.constant = corteMaquete; // corte por material: as esculturas ficam inteiras
         const r = Math.max(s.x, s.z);
         ctl.target.set(c.x, caixaLoft.min.y + 0.8, c.z);
         cam.position.set(c.x + r * 0.2, caixaLoft.min.y + r * 0.6 + 1.5, c.z + r * 0.45);
         ctl.minDistance = 2; ctl.maxDistance = r * 2.5; ctl.maxPolarAngle = Math.PI * 0.45; ctl.enablePan = true;
         ctl.update();
       } else {
-        renderer.clippingPlanes = [];
+        renderer.clippingPlanes = []; corte.constant = 1e6; // por dentro: nada cortado
         if (pe.lengthSq() === 0) partida();
         pitch = 0; rumo = yaw + Math.PI; porCamera();
         // carrega o personagem uma vez só (cliques repetidos enquanto carrega não criam outro)
@@ -901,6 +901,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
           if (alto25 - caixaLoft.min.y > 2.6) corte.constant = Math.min(corte.constant, alto25 - 0.25);
         }
       }
+      corteMaquete = corte.constant;
+      g.scene.traverse((o) => {
+        if (!(o as THREE.Mesh).isMesh || /^sculpture/.test(o.name)) return;
+        for (const m of ([] as THREE.Material[]).concat((o as THREE.Mesh).material)) m.clippingPlanes = [corte];
+      });
       parte("loft", 1); parte("fbx", 1); parte("mov", 1); setEtapa("Preparando as cartas e o caminho");
       // sem personagem: você anda em primeira pessoa (os seus olhos). Antes de entrar: carta da mesa, baralho, ponto de partida e mapa de caminhada
       baralhoP = new GLTFLoader().loadAsync("/modelos/cartas/baralho.glb");
