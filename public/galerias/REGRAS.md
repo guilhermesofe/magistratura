@@ -1,0 +1,26 @@
+# Regras das galerias (valem para todas)
+
+Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
+
+## Ambiente
+- Sem personagem: a visita é em primeira pessoa, na altura dos olhos (1,65 m).
+- Sem quintal: nada de canteiro, gramado ou mato em volta. Os muros externos ficam na borda do terraço, colados no prédio.
+- A luz é a do Cycles, assada nas texturas (sol, sombras, luz rebatida e os spots).
+
+## Obras
+- Toda obra ganha um spot focado: montado no teto, à frente da obra, apontado para ela, com a luminária padrão
+  (`public/modelos/luminarias`). Cor padrão: luz quente (RGB 1,0 · 0,84 · 0,64). Só muda quando for pedido.
+- Toda obra tem uma câmera de frente: o mouse gira em volta dela, a distância depende do tamanho da obra, e a câmera
+  não passa para o lado de trás da parede.
+- Obras grandes entram reduzidas (cerca de 250 mil triângulos, texturas de 2048 px), no tamanho real.
+- Na maquete, as obras ficam inteiras (o corte é só da arquitetura).
+
+## Câmeras e movimento
+- Todas as câmeras de dentro deslizam rente à parede quando ela bloqueia o caminho e voltam à distância normal quando
+  ela sai do caminho. O limite que impede ir para trás da parede continua valendo.
+- Andar: W A S D (Shift corre); olhar: arrastar o mouse, setas, PgUp/PgDn; espaço pula; clique no chão vai até lá;
+  clique numa obra abre a câmera dela.
+- Degrau: sobe até 50 cm andando (mais com o pulo).
+
+## Maquete
+- Corte a 2,15 m acima do piso (abaixo das vigas dos vãos), com tampa cinza no topo das paredes.
