@@ -18,7 +18,9 @@ import { paresDe, type Material } from "./Arena";
 const ENTRADA: Record<string, { pe: [number, number]; olha: [number, number] }> = {
   "galerias/constitucional-1": { pe: [4.4, 8.5], olha: [-2, 8] },
 };
-const CORTE: Record<string, number> = { "formacao-humanistica": 4.4, "galerias/constitucional-1": 2.7 };
+const CORTE: Record<string, number> = { "formacao-humanistica": 4.4 };
+// galerias: corte da maquete em altura fixa (metros acima do piso), logo abaixo das vigas dos vãos
+const CORTE_GALERIA = 2.15;
 
 /** Dentro do prédio: o loft da matéria, carregado só ao entrar. Visto como maquete (teto cortado) ou de dentro, na altura dos olhos. */
 export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; nome: string; onSair: () => void; m?: Material }) {
@@ -72,7 +74,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     let caixaLoft = new THREE.Box3();
 
     // --- caminhar: os pés em "pe", os olhos a "olho" metros do piso; arrastar olha, setas/WASD andam, clique no chão vai até lá
-    let andando = false, yaw = 0, pitch = 0, olho = 1.6, agachado = false;
+    let andando = false, yaw = 0, pitch = 0, olho = 1.6, agachado = false, salto = 0, vSalto = 0; // salto: pulo (espaço)
     let sentado: THREE.Vector3 | null = null; // o assento onde está sentado (cadeira, sofá, banco, cama...)
     // --- sem personagem: você anda em primeira pessoa. As referências ficam vazias (sentar e deitar só mexem a câmera)
     let quadril = null as THREE.Object3D | null;
@@ -244,7 +246,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (noOculos || !boneco) {
         // primeira pessoa: os olhos do personagem
         if (sentado) cam.position.set(sentado.x, sentado.y + 0.75, sentado.z);
-        else cam.position.set(pe.x, pe.y + (agachado ? Math.min(olho, 1.0) : olho), pe.z);
+        else cam.position.set(pe.x, pe.y + (agachado ? Math.min(olho, 1.0) : olho) + salto, pe.z);
         cam.rotation.set(pitch, yaw, 0, "YXZ");
       } else {
         // terceira pessoa: atrás e um pouco acima do personagem; não atravessa parede
@@ -288,7 +290,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
 
     let tampaCorte: THREE.Object3D | null = null;
     const porModo = (m: "maquete" | "dentro") => {
-      if (tampaCorte) { tampaCorte.visible = m === "maquete"; tampaCorte.position.y = corte.constant - 0.005 - 2.25; }
+      if (tampaCorte) { tampaCorte.visible = m === "maquete"; tampaCorte.position.y = corte.constant - 0.005; }
       const c = caixaLoft.getCenter(new THREE.Vector3()), s = caixaLoft.getSize(new THREE.Vector3());
       andando = m === "dentro"; ctl.enabled = !andando; destino = null;
       if (m === "maquete") {
@@ -370,6 +372,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (!andando) return;
       const k = e.key.toLowerCase();
       if (on && (k === "c" || k === "control")) { e.preventDefault(); agachado = !agachado; porCamera(); return; }
+      // espaço: pula (só com os pés no chão)
+      if (e.code === "Space") { e.preventDefault(); if (on && !sentado && salto === 0) vSalto = 3.6; return; }
       // PgUp olha para cima, PgDn olha para baixo
       if (e.key === "PageUp" || e.key === "PageDown") { e.preventDefault(); if (on) teclas.add(e.key); else teclas.delete(e.key); return; }
       if (["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright"].includes(k)) {
@@ -799,6 +803,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (teclas.has("arrowleft")) { yaw += 1.8 * dt; porCamera(); }
       if (teclas.has("arrowright")) { yaw -= 1.8 * dt; porCamera(); }
       // seta para cima (ou PgUp) olha para cima; seta para baixo (ou PgDn) olha para baixo
+      if (vSalto || salto) { salto += vSalto * dt; vSalto -= 9.8 * dt; if (salto <= 0) { salto = 0; vSalto = 0; } porCamera(); }
       if (teclas.has("PageUp") || teclas.has("arrowup")) { pitch = Math.min(1.3, pitch + 1.2 * dt); porCamera(); }
       if (teclas.has("PageDown") || teclas.has("arrowdown")) { pitch = Math.max(-1.3, pitch - 1.2 * dt); porCamera(); }
       if (destino) {
@@ -878,7 +883,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       const alto = caixaLoft.max.y - caixaLoft.min.y;
       // apartamento de um andar: corta um pouco abaixo do teto; pé-direito alto ou dois andares: corta perto do topo
       corte.constant = caixaLoft.min.y + (CORTE[arquivo] ?? (alto < 3.6 ? Math.min(alto - 0.35, 2.4) : alto * 0.92));
-      if (CORTE[arquivo] === undefined && alto >= 3.6) {
+      if (arquivo.startsWith("galerias/")) corte.constant = CORTE_GALERIA;
+      else if (CORTE[arquivo] === undefined && alto >= 3.6) {
         // telhado: a superfície mais alta que cobre boa parte da planta; o corte fica logo abaixo dele (andares e mezaninos ficam)
         const c = caixaLoft.getCenter(new THREE.Vector3()), sz = caixaLoft.getSize(new THREE.Vector3()), topos: number[] = [];
         for (let i = 0; i < 16; i++) for (let j = 0; j < 16; j++) {
