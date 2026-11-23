@@ -12,9 +12,9 @@ import Loft from "./Loft";
 interface Predio { id: number; x0: number; x1: number; z0: number; z1: number; h: number; area: number }
 interface Destino { nome: string; tipo: "materia" | "area"; loft?: string }
 
-// o loft de cada matéria (public/lofts/*.glb): os maiores e mais bonitos para as matérias de mais peso
+// o loft de cada matéria (public/lofts/*.glb) ou a galeria (public/galerias/*.glb, um arquivo por andar)
 const LOFT: Record<string, string> = {
-  "Direito Constitucional": "constitucional", "Direito Penal": "penal", "Direito Empresarial": "empresarial",
+  "Direito Constitucional": "galerias/constitucional-1", "Direito Penal": "penal", "Direito Empresarial": "empresarial",
   "Direitos Humanos": "direitos-humanos", "Formação Humanística": "formacao-humanistica", "Direito Tributário": "tributario",
   "Direito da Criança e do Adolescente": "eca", "Direito Eleitoral": "eleitoral", "Direito Previdenciário": "previdenciario",
   "Direito Econômico": "economico", "Direito Urbanístico": "urbanistico", "Direito Internacional": "internacional",

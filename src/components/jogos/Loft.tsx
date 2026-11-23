@@ -14,7 +14,7 @@ THREE.Mesh.prototype.raycast = acceleratedRaycast;
 import { paresDe, type Material } from "./Arena";
 
 // altura do corte da maquete (acima do piso mais baixo) para lofts em que o padrão deixa o telhado
-const CORTE: Record<string, number> = { "formacao-humanistica": 4.4, constitucional: 5.3 };
+const CORTE: Record<string, number> = { "formacao-humanistica": 4.4, "galerias/constitucional-1": 2.7 };
 
 /** Dentro do prédio: o loft da matéria, carregado só ao entrar. Visto como maquete (teto cortado) ou de dentro, na altura dos olhos. */
 export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; nome: string; onSair: () => void; m?: Material }) {
@@ -866,7 +866,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     };
     api.current = { modo: porModo };
 
-    new GLTFLoader().loadAsync(`/lofts/${arquivo}.glb`, (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
+    new GLTFLoader().loadAsync(arquivo.includes("/") ? `/${arquivo}.glb` : `/lofts/${arquivo}.glb`, (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
       if (!vivo) return;
       // qualidade máxima: filtragem anisotrópica no máximo da placa em todas as texturas (nítidas vistas de lado)
       const aniso = renderer.capabilities.getMaxAnisotropy();
