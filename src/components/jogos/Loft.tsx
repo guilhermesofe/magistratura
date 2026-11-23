@@ -323,7 +323,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       return false;
     };
 
+    let tampaCorte: THREE.Object3D | null = null;
     const porModo = (m: "maquete" | "dentro") => {
+      if (tampaCorte) { tampaCorte.visible = m === "maquete"; tampaCorte.position.y = corte.constant - 0.005 - 2.25; }
       const c = caixaLoft.getCenter(new THREE.Vector3()), s = caixaLoft.getSize(new THREE.Vector3());
       andando = m === "dentro"; ctl.enabled = !andando; destino = null;
       if (m === "maquete") {
@@ -890,11 +892,6 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if ("envMapIntensity" in m) m.envMapIntensity = 0.5;
         // galeria com a luz do Cycles assada na textura: mostra a cor como está, sem tone mapping
         if ((m as unknown as THREE.MeshBasicMaterial).isMeshBasicMaterial) m.toneMapped = false;
-        // galeria: a parede é oca; onde o corte da maquete mostra o lado de dentro, pinta com concreto liso
-        if (arquivo.startsWith("galerias/") && !m.transparent) {
-          m.side = THREE.DoubleSide;
-          m.onBeforeCompile = (sh) => { sh.fragmentShader = sh.fragmentShader.replace(/}\s*$/, "  if (!gl_FrontFacing) gl_FragColor = vec4(0.53, 0.52, 0.5, 1.0);\n}"); };
-        }
         for (const t of [m.map, m.normalMap, m.roughnessMap, m.metalnessMap, m.aoMap, m.emissiveMap]) if (t) { t.anisotropy = aniso; t.needsUpdate = true; }
       });
       cena.add(g.scene);
@@ -903,6 +900,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       g.scene.updateMatrixWorld(true);
       g.scene.traverse((o) => {
         if (!(o as THREE.Mesh).isMesh) return;
+        // tampa do corte das galerias (o topo das paredes na maquete): não é chão nem parede
+        if (o.name === "tampa_corte") { tampaCorte = o; ((o as THREE.Mesh).material as THREE.Material).toneMapped = false; return; }
         const b = new THREE.Box3().setFromObject(o), t = b.getSize(new THREE.Vector3());
         if (Math.max(t.x, t.y, t.z) > 60) return;
         malhas.push(o); caixaLoft.union(b);
