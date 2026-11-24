@@ -9,3 +9,4 @@ public/modelos/obras/**/*.stl filter=lfs diff=lfs merge=lfs -text
 public/modelos/obras/**/*.jpg filter=lfs diff=lfs merge=lfs -text
 public/modelos/obras/**/*.glb filter=lfs diff=lfs merge=lfs -text
 public/modelos/molduras/** filter=lfs diff=lfs merge=lfs -text
+public/modelos/Galerias/** filter=lfs diff=lfs merge=lfs -text
