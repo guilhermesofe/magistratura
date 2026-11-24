@@ -7,3 +7,4 @@ src-tauri/gen
 public/ort/
 __pycache__/
 public/castelo-teste.glb
+acervo/
