@@ -57,6 +57,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
   6. Material, dimensões
   7. Original: onde está
   8. Reprodução digital
+- Nenhuma linha pode ser cortada: cada linha é medida e a letra diminui até caber, com 48 px de margem dos dois lados.
 
 ## Qualidade das obras
 - A obra é sempre em excelente qualidade: nunca passa pelo bake (que reduziria a resolução).
