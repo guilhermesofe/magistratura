@@ -29,6 +29,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Cada galeria é uma matéria (ex.: Galeria Constitucional) e tem vários Pavilhões; cada pavilhão é um tema da apostila
   (Pavilhão I da Galeria Constitucional: Constitucionalismo Antigo, Aula 1 de Novelino).
 - O pavilhão atual aparece sempre no topo da janela.
+- O motivo de cada obra estar ali é parte do conteúdo: o número 1 de toda obra começa com "Por que esta obra" e explica
+  a ligação entre a obra e o tema do pavilhão (ex.: o Moisés é o legislador que traz uma Lei acima de todos, inclusive do
+  governante — o poder limitado por lei superior). Só entra obra cujo motivo se explique assim.
 - Cada obra representa um tema do pavilhão. Na obra ficam números (anotações) presos em pontos da peça; o conteúdo de cada
   número vem da apostila. Cada número vai no ponto da peça que melhor lembra visualmente aquele aspecto da matéria
   (ex.: Estado hebreu nas Tábuas da Lei que o Moisés carrega) e a câmera daquele número enquadra esse detalhe. Clicar num número (ou usar a barra ◀ ▶ embaixo) leva a câmera até ele e abre o balão.
