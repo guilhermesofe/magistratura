@@ -5,3 +5,6 @@ public/galerias/*.glb filter=lfs diff=lfs merge=lfs -text
 public/modelos/obras/** filter=lfs diff=lfs merge=lfs -text
 public/modelos/vitrines/** filter=lfs diff=lfs merge=lfs -text
 public/modelos/pedestais/** filter=lfs diff=lfs merge=lfs -text
+public/modelos/obras/**/*.stl filter=lfs diff=lfs merge=lfs -text
+public/modelos/obras/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+public/modelos/obras/**/*.glb filter=lfs diff=lfs merge=lfs -text
