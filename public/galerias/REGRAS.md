@@ -67,3 +67,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 ## Spots
 - Os spots seguem as obras: luminária sem obra para iluminar sai da galeria.
 - Quando houver mais de um spot alinhado (mesma linha no teto), eles vão montados num trilho de alumínio, como o do salão.
+
+## Espaço das obras
+- Os pavilhões usam as duas paredes (e o centro, quando couber): não só um lado. Ao montar um pavilhão, distribuir as
+  obras pelos dois lados, alternando, para o visitante olhar para os dois lados ao percorrer.
