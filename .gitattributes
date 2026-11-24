@@ -16,3 +16,5 @@ public/modelos/galerias-referencia/** filter=lfs diff=lfs merge=lfs -text
 public/modelos/nichos/** filter=lfs diff=lfs merge=lfs -text
 public/modelos/arcos/** filter=lfs diff=lfs merge=lfs -text
 public/modelos/superfícies/** filter=lfs diff=lfs merge=lfs -text
+public/modelos/mastros/** filter=lfs diff=lfs merge=lfs -text
+public/modelos/vitrines/*.glb filter=lfs diff=lfs merge=lfs -text
