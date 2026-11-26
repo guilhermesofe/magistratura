@@ -1,0 +1,168 @@
+// Prova da saída do pavilhão, feita na prancheta:
+// 1) Lembrar no lugar (palácio da memória), 2) jogos do conteúdo do pavilhão, 3) questões reais de concurso.
+// Nota geral ≥ 80% → APROVADO (abre o próximo pavilhão/galeria); abaixo → REFAZER, com a lista do que rever.
+import { useMemo, useState } from "react";
+import Prancheta from "./Prancheta";
+import { UmJogo, type Jogo, type Material } from "./Arena";
+import { embaralhar, type QuestaoJogo } from "../../conteudo";
+
+export const NOTA_MINIMA = 0.8;
+
+/** Uma obra do pavilhão (um locus do percurso), com a nota numerada da apostila presa a ela. */
+export interface ObraProva { id: string; numero: number; titulo: string; imagem?: string; nota: string }
+
+type Parte = { tipo: "palacio" } | { tipo: "jogo"; jogo: Jogo } | { tipo: "questoes" };
+type Erro = { onde: string; certo: string };
+
+const tinta = "#1c1a17", verde = "#1f7a3e", vermelho = "#b3261e";
+
+export default function ProvaPavilhao({ galeria, pavilhao, obras, material, jogos, questoes, onFim, onFechar }: {
+  galeria: string; pavilhao: string; obras: ObraProva[]; material: Material; jogos: Jogo[]; questoes: QuestaoJogo[];
+  onFim?: (aprovado: boolean, nota: number) => void; onFechar?: () => void;
+}) {
+  const partes = useMemo<Parte[]>(() => [
+    ...(obras.length >= 2 ? [{ tipo: "palacio" } as Parte] : []),
+    ...embaralhar([...jogos]).slice(0, 2).map((jogo) => ({ tipo: "jogo", jogo }) as Parte),
+    ...(questoes.length ? [{ tipo: "questoes" } as Parte] : []),
+  ], [obras, jogos, questoes]);
+  const [i, setI] = useState(0);
+  const [notas, setNotas] = useState<number[]>([]);
+  const [erros, setErros] = useState<Erro[]>([]);
+  const [virando, setVirando] = useState(false);
+
+  const concluir = (nota: number, novos: Erro[] = []) => {
+    setErros((e) => [...e, ...novos]);
+    setVirando(true);
+    setTimeout(() => { setNotas((n) => [...n, nota]); setI((x) => x + 1); setVirando(false); }, 450);
+  };
+
+  const fim = i >= partes.length;
+  const geral = notas.length ? notas.reduce((a, b) => a + b, 0) / notas.length : 0;
+  const nome = (p: Parte) => p.tipo === "palacio" ? "Lembrar no lugar" : p.tipo === "questoes" ? "Questões de concurso" : `Jogo: ${p.jogo}`;
+
+  return (
+    <Prancheta onFechar={onFechar}>
+      <div style={{ color: tinta, fontFamily: "Georgia, 'Times New Roman', serif" }}>
+        {/* cabeçalho de prova impressa */}
+        <header style={{ borderBottom: `2px solid ${tinta}`, paddingBottom: "0.4em", marginBottom: "0.8em" }}>
+          <div style={{ fontSize: "1.25em", fontWeight: 700 }}>{galeria} · {pavilhao}</div>
+          <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.85em", opacity: 0.8 }}>
+            <span>Nota mínima: {Math.round(NOTA_MINIMA * 100)}%</span>
+            <span>{fim ? "Resultado" : `Parte ${i + 1} de ${partes.length} — ${nome(partes[i])}`}</span>
+          </div>
+          <div style={{ height: 4, background: "#0002", marginTop: 4 }}>
+            <div style={{ height: 4, width: `${(Math.min(i, partes.length) / Math.max(1, partes.length)) * 100}%`, background: tinta, transition: "width .4s" }} />
+          </div>
+        </header>
+
+        {/* a folha vira para cima ao trocar de parte */}
+        <div style={{ transformOrigin: "top center", transition: "transform .45s, opacity .45s", transform: virando ? "perspective(900px) rotateX(75deg)" : "none", opacity: virando ? 0 : 1 }}>
+          {!fim && partes[i].tipo === "palacio" && <Palacio obras={obras} onFim={concluir} />}
+          {!fim && partes[i].tipo === "jogo" && (
+            <UmJogo key={i} jogo={(partes[i] as { jogo: Jogo }).jogo} m={material}
+              onFim={(estrelas) => concluir(Math.max(0, Math.min(1, estrelas / 3)))} />
+          )}
+          {!fim && partes[i].tipo === "questoes" && <Questoes questoes={questoes} onFim={concluir} />}
+          {fim && <Resultado partes={partes.map(nome)} notas={notas} geral={geral} erros={erros}
+            onSair={() => onFim?.(geral >= NOTA_MINIMA, geral)} />}
+        </div>
+      </div>
+    </Prancheta>
+  );
+}
+
+/** Uma pergunta de múltipla escolha "à caneta": marca com X, corrige com ✓/✗ e mostra o certo. */
+function Pergunta({ enunciado, opcoes, certa, rodape, onResposta }: {
+  enunciado: React.ReactNode; opcoes: [string, string][]; certa: string; rodape?: string; onResposta: (acertou: boolean) => void;
+}) {
+  const [marcada, setMarcada] = useState<string | null>(null);
+  return (
+    <div>
+      <div style={{ marginBottom: "0.6em", lineHeight: 1.45 }}>{enunciado}</div>
+      {opcoes.map(([k, txt]) => {
+        const corrigida = marcada !== null, eCerta = k === certa, eMarcada = k === marcada;
+        return (
+          <button key={k} disabled={corrigida} onClick={() => setMarcada(k)}
+            style={{ display: "flex", gap: "0.6em", width: "100%", textAlign: "left", padding: "0.3em 0", background: "none", border: 0, color: tinta, cursor: corrigida ? "default" : "pointer", font: "inherit" }}>
+            <span style={{ width: "1.2em", height: "1.2em", flex: "none", border: `1.5px solid ${tinta}`, display: "grid", placeItems: "center", fontWeight: 700, fontFamily: "'Segoe Script', cursive", color: "#1d3d8f" }}>{eMarcada ? "X" : ""}</span>
+            <span><b>{k})</b> {txt}</span>
+            {corrigida && eCerta && <span style={{ color: verde, fontWeight: 700 }}>✓</span>}
+            {corrigida && eMarcada && !eCerta && <span style={{ color: vermelho, fontWeight: 700 }}>✗</span>}
+          </button>
+        );
+      })}
+      {marcada !== null && (
+        <div style={{ marginTop: "0.6em" }}>
+          {marcada !== certa && <p style={{ color: vermelho, fontFamily: "'Segoe Script', cursive" }}>Certo: {certa}){rodape ? ` — ${rodape}` : ""}</p>}
+          <button onClick={() => { onResposta(marcada === certa); setMarcada(null); }}
+            style={{ marginTop: "0.4em", border: `1.5px solid ${tinta}`, padding: "0.2em 0.9em", background: "none", color: tinta, font: "inherit", cursor: "pointer" }}>Próxima →</button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** Lembrar no lugar: obras na ordem do percurso; "o que estava aqui?" → a nota numerada daquela obra. */
+function Palacio({ obras, onFim }: { obras: ObraProva[]; onFim: (nota: number, erros: Erro[]) => void }) {
+  const ordem = useMemo(() => [...obras].sort((a, b) => a.numero - b.numero), [obras]);
+  const [k, setK] = useState(0), [acertos, setAcertos] = useState(0), [erros, setErros] = useState<Erro[]>([]);
+  const obra = ordem[k];
+  const opcoes = useMemo(() => {
+    const outras = embaralhar(ordem.filter((o) => o.id !== obra.id)).slice(0, 3);
+    return embaralhar([obra, ...outras]).map((o, j) => [String.fromCharCode(97 + j), o.nota] as [string, string]);
+  }, [obra, ordem]);
+  const certa = opcoes.find(([, n]) => n === obra.nota)![0];
+  return (
+    <Pergunta key={k} certa={certa} opcoes={opcoes} rodape={`nota ${obra.numero}`}
+      enunciado={<>
+        {obra.imagem && <img src={obra.imagem} alt="" style={{ maxHeight: "9em", display: "block", margin: "0 auto 0.5em", boxShadow: "0 1px 4px #0004" }} />}
+        <div style={{ fontSize: "0.85em", opacity: 0.7 }}>Obra {k + 1} de {ordem.length} no percurso</div>
+        <b>{obra.titulo}</b> — o que estava aqui?
+      </>}
+      onResposta={(ok) => {
+        const a = acertos + (ok ? 1 : 0), e = ok ? erros : [...erros, { onde: `${obra.titulo} (nota ${obra.numero})`, certo: obra.nota }];
+        if (k + 1 >= ordem.length) onFim(a / ordem.length, e); else { setAcertos(a); setErros(e); setK(k + 1); }
+      }} />
+  );
+}
+
+/** Questões reais de concurso da matéria (até 10), com banca/ano. */
+function Questoes({ questoes, onFim }: { questoes: QuestaoJogo[]; onFim: (nota: number, erros: Erro[]) => void }) {
+  const lista = useMemo(() => embaralhar([...questoes]).slice(0, 10), [questoes]);
+  const [k, setK] = useState(0), [acertos, setAcertos] = useState(0), [erros, setErros] = useState<Erro[]>([]);
+  const q = lista[k];
+  return (
+    <Pergunta key={k} certa={q.gabarito} opcoes={Object.entries(q.alternativas)}
+      enunciado={<>
+        <div style={{ fontSize: "0.85em", opacity: 0.7 }}>Questão {k + 1} de {lista.length} · {q.prova}</div>
+        {q.enunciado}
+      </>}
+      onResposta={(ok) => {
+        const a = acertos + (ok ? 1 : 0), e = ok ? erros : [...erros, { onde: `Questão (${q.prova})`, certo: `${q.gabarito}) ${q.alternativas[q.gabarito] ?? ""}` }];
+        if (k + 1 >= lista.length) onFim(a / lista.length, e); else { setAcertos(a); setErros(e); setK(k + 1); }
+      }} />
+  );
+}
+
+function Resultado({ partes, notas, geral, erros, onSair }: { partes: string[]; notas: number[]; geral: number; erros: Erro[]; onSair: () => void }) {
+  const ok = geral >= NOTA_MINIMA;
+  return (
+    <div style={{ position: "relative" }}>
+      <div style={{ fontSize: "2.4em", fontWeight: 700, textAlign: "center" }}>{Math.round(geral * 100)}%</div>
+      <table style={{ width: "100%", margin: "0.6em 0" }}><tbody>
+        {partes.map((p, j) => <tr key={j}><td>{p}</td><td style={{ textAlign: "right" }}>{Math.round((notas[j] ?? 0) * 100)}%</td></tr>)}
+      </tbody></table>
+      {erros.length > 0 && <>
+        <div style={{ fontWeight: 700, borderTop: `1px solid ${tinta}`, paddingTop: "0.4em" }}>Para rever</div>
+        <ul style={{ paddingLeft: "1.2em", fontSize: "0.9em" }}>{erros.map((e, j) => <li key={j}><b>{e.onde}:</b> {e.certo}</li>)}</ul>
+      </>}
+      {/* carimbo */}
+      <div style={{ position: "absolute", top: "0.2em", right: "0.4em", transform: "rotate(-14deg)", border: `4px double ${ok ? verde : vermelho}`, color: ok ? verde : vermelho, padding: "0.1em 0.5em", fontWeight: 900, fontSize: "1.4em", letterSpacing: "0.1em", opacity: 0.85, fontFamily: "Impact, sans-serif" }}>
+        {ok ? "APROVADO" : "REFAZER"}
+      </div>
+      <button onClick={onSair} style={{ marginTop: "0.8em", border: `1.5px solid ${tinta}`, padding: "0.3em 1em", background: "none", color: tinta, font: "inherit", cursor: "pointer" }}>
+        {ok ? "Abrir o próximo pavilhão →" : "Voltar ao pavilhão para rever"}
+      </button>
+    </div>
+  );
+}

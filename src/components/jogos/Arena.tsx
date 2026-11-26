@@ -9,7 +9,7 @@ import Rodadas, { type Rodada } from "./Rodadas";
 import Dosimetria from "./Dosimetria";
 import { ORGAOS, casoDeCompetencia, casoDePrazo } from "../../conteudo";
 
-type Jogo = "lacunas" | "pegadinha" | "numero" | "cidade" | "quem" | "prazos" | "dosimetria";
+export type Jogo = "lacunas" | "pegadinha" | "numero" | "cidade" | "quem" | "prazos" | "dosimetria";
 export const JOGOS: { id: Jogo; nome: string; icone: typeof Layers; desc: string }[] = [
   { id: "cidade", nome: "Cidade da memória", icone: Building2, desc: "Uma cidade inteira: cada prédio é uma matéria, e dentro dele o seu loft" },
   { id: "lacunas", nome: "Lacunas da lei", icone: PenLine, desc: "O texto da lei com palavras-chave em branco" },
