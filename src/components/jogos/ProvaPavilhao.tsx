@@ -16,10 +16,24 @@ type Erro = { onde: string; certo: string };
 
 const tinta = "#1c1a17", verde = "#1f7a3e", vermelho = "#b3261e";
 
-export default function ProvaPavilhao({ galeria, pavilhao, obras, material, jogos, questoes, onFim, onFechar }: {
-  galeria: string; pavilhao: string; obras: ObraProva[]; material: Material; jogos: Jogo[]; questoes: QuestaoJogo[];
+/** Estilos de folha da prova (opções de layout). */
+export type EstiloProva = "classica" | "caderno" | "ficha";
+const ESTILOS: Record<EstiloProva, { fonte: string; titulo: string; acento: string; margem: number; centro: boolean; fundo?: string; letra: "quadro" | "circulo" | "parenteses" }> = {
+  // prova impressa de concurso: serifa, cabeçalho centrado entre filetes duplos
+  classica: { fonte: "Georgia, 'Times New Roman', serif", titulo: "Georgia, serif", acento: "#1c1a17", margem: 34, centro: true, letra: "parenteses" },
+  // caderno pautado: margem vermelha, linhas azuis, títulos à mão
+  caderno: { fonte: "'Segoe Print', 'Comic Sans MS', cursive", titulo: "'Segoe Script', cursive", acento: "#1d3d8f", margem: 30, centro: false, letra: "circulo",
+    fundo: "linear-gradient(90deg, transparent 22px, #d9534f66 22px, #d9534f66 23.5px, transparent 23.5px), repeating-linear-gradient(transparent 0 25px, #8fb3e055 25px 26px)" },
+  // ficha moderna de museu: sem serifa, rótulos em versalete, faixa dourada
+  ficha: { fonte: "'Segoe UI', system-ui, sans-serif", titulo: "Georgia, serif", acento: "#8a6a1f", margem: 30, centro: false, letra: "quadro" },
+};
+let E = ESTILOS.classica;
+
+export default function ProvaPavilhao({ galeria, pavilhao, obras, material, jogos, questoes, onFim, onFechar, estilo = "classica" }: {
+  estilo?: EstiloProva; galeria: string; pavilhao: string; obras: ObraProva[]; material: Material; jogos: Jogo[]; questoes: QuestaoJogo[];
   onFim?: (aprovado: boolean, nota: number) => void; onFechar?: () => void;
 }) {
+  E = ESTILOS[estilo];
   const partes = useMemo<Parte[]>(() => [
     ...(obras.length >= 2 ? [{ tipo: "palacio" } as Parte] : []),
     ...embaralhar([...jogos]).slice(0, 2).map((jogo) => ({ tipo: "jogo", jogo }) as Parte),
@@ -42,16 +56,19 @@ export default function ProvaPavilhao({ galeria, pavilhao, obras, material, jogo
 
   return (
     <Prancheta onFechar={onFechar}>
-      <div style={{ color: tinta, fontFamily: "Georgia, 'Times New Roman', serif" }}>
-        {/* cabeçalho de prova impressa */}
-        <header style={{ borderBottom: `2px solid ${tinta}`, paddingBottom: "0.4em", marginBottom: "0.8em" }}>
-          <div style={{ fontSize: "1.25em", fontWeight: 700 }}>{galeria} · {pavilhao}</div>
-          <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.85em", opacity: 0.8 }}>
-            <span>Nota mínima: {Math.round(NOTA_MINIMA * 100)}%</span>
-            <span>{fim ? "Resultado" : `Parte ${i + 1} de ${partes.length} — ${nome(partes[i])}`}</span>
+      <div lang="pt-BR" style={{ textAlign: "justify", hyphens: "auto", color: tinta, fontFamily: E.fonte, lineHeight: estilo === "caderno" ? "26px" : 1.45, backgroundImage: E.fundo, padding: `0 ${E.margem / 2}px`, minHeight: "100%", paddingLeft: estilo === "caderno" ? 34 : undefined }}>
+        {/* cabeçalho */}
+        <header style={{ textAlign: E.centro ? "center" : "left", marginBottom: "1.1em",
+          ...(E.centro ? { borderTop: `3px double ${E.acento}`, borderBottom: `3px double ${E.acento}`, padding: "0.5em 0" } : estilo === "ficha" ? { borderLeft: `5px solid ${E.acento}`, paddingLeft: "0.7em" } : { paddingBottom: "0.3em" }) }}>
+          <div style={{ fontSize: "0.68em", letterSpacing: "0.18em", textTransform: "uppercase", color: E.acento, opacity: 0.9 }}>{estilo === "caderno" ? "Prova de saída" : "VerLex · Prova de saída do pavilhão"}</div>
+          <div style={{ fontFamily: E.titulo, fontSize: estilo === "caderno" ? "1.45em" : "1.3em", fontWeight: 700, lineHeight: 1.2, margin: "0.15em 0", color: estilo === "caderno" ? E.acento : tinta }}>{pavilhao.split(" · ")[1] ?? pavilhao}</div>
+          <div style={{ fontSize: "0.78em", opacity: 0.75 }}>{galeria} · {pavilhao.split(" · ")[0]}</div>
+          <div style={{ display: "flex", justifyContent: E.centro ? "center" : "space-between", gap: "1.5em", fontSize: "0.74em", marginTop: "0.45em", opacity: 0.8 }}>
+            <span>Nota mínima {Math.round(NOTA_MINIMA * 100)}%</span>
+            <span>{fim ? "Resultado" : `Parte ${i + 1}/${partes.length} · ${nome(partes[i])}`}</span>
           </div>
-          <div style={{ height: 4, background: "#0002", marginTop: 4 }}>
-            <div style={{ height: 4, width: `${(Math.min(i, partes.length) / Math.max(1, partes.length)) * 100}%`, background: tinta, transition: "width .4s" }} />
+          <div style={{ display: "flex", gap: 4, marginTop: "0.45em", justifyContent: E.centro ? "center" : "flex-start" }}>
+            {partes.map((_, k) => <span key={k} style={{ width: 28, height: 4, borderRadius: 2, background: k < i ? E.acento : `${E.acento}33` }} />)}
           </div>
         </header>
 
@@ -78,14 +95,15 @@ function Pergunta({ enunciado, opcoes, certa, rodape, onResposta }: {
   const [marcada, setMarcada] = useState<string | null>(null);
   return (
     <div>
-      <div style={{ marginBottom: "0.6em", lineHeight: 1.45 }}>{enunciado}</div>
+      <div style={{ marginBottom: "0.8em" }}>{enunciado}</div>
       {opcoes.map(([k, txt]) => {
         const corrigida = marcada !== null, eCerta = k === certa, eMarcada = k === marcada;
         return (
           <button key={k} disabled={corrigida} onClick={() => setMarcada(k)}
-            style={{ display: "flex", gap: "0.6em", width: "100%", textAlign: "left", padding: "0.3em 0", background: "none", border: 0, color: tinta, cursor: corrigida ? "default" : "pointer", font: "inherit" }}>
-            <span style={{ width: "1.2em", height: "1.2em", flex: "none", border: `1.5px solid ${tinta}`, display: "grid", placeItems: "center", fontWeight: 700, fontFamily: "'Segoe Script', cursive", color: "#1d3d8f" }}>{eMarcada ? "X" : ""}</span>
-            <span><b>{k})</b> {txt}</span>
+            style={{ display: "flex", gap: "0.7em", width: "100%", textAlign: "justify", padding: "0.35em 0.2em", borderBottom: E.centro ? "1px dotted #0002" : undefined, background: "none", border: 0, color: tinta, cursor: corrigida ? "default" : "pointer", font: "inherit" }}>
+            <span style={{ width: "1.25em", height: "1.25em", flex: "none", marginTop: "0.1em", border: `1.5px solid ${E.acento}`, borderRadius: E.letra === "circulo" ? "50%" : E.letra === "quadro" ? 4 : 0,
+              display: "grid", placeItems: "center", fontWeight: 700, fontSize: "0.8em", fontFamily: E.fonte, color: eMarcada ? "#fff" : E.acento, background: eMarcada ? E.acento : "transparent" }}>{E.letra === "parenteses" ? (eMarcada ? "X" : "") : k.toUpperCase()}</span>
+            <span>{E.letra === "parenteses" && <b>{k}) </b>}{txt}</span>
             {corrigida && eCerta && <span style={{ color: verde, fontWeight: 700 }}>✓</span>}
             {corrigida && eMarcada && !eCerta && <span style={{ color: vermelho, fontWeight: 700 }}>✗</span>}
           </button>
