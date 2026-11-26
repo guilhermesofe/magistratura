@@ -14,6 +14,8 @@ Documento para continuar o trabalho numa nova conversa. Leia inteiro antes de me
 
 ## Arquivos .blend que NÃO estão no repositório
 
+> **Situação em 26/11 (PC do usuário):** o `brutalist_A_final.blend` original e os `galeria-v3/v4.blend` **se perderam** (ficaram só na sessão da nuvem). No PC existem `acervo/concrete_B_final.blend`, `concrete_C_final.blend` e `concrete_D_final.blend`. Enquanto o A não aparecer, o teto é trabalhado direto no `.glb` final (o teto não é assado). Daqui em diante vale a regra "Onde ficam os arquivos" do `REGRAS.md`: fontes em `acervo/galerias/constitucional/fontes/`, trabalho em `acervo/galerias/constitucional/trabalho/`.
+
 A montagem parte de `galeria-v3.blend` (67 MB) e gera `galeria-v4.blend` (~330 MB). Eles ficavam no scratchpad e não foram para o GitHub (tamanho). Para remontar do zero, gere-os de novo com `prep.py` a partir do `.blend` original da galeria brutalista (que o usuário enviou no começo) ou peça o arquivo ao usuário. O `.glb` final no repositório está atualizado e pode ser usado diretamente no visualizador.
 
 ## Pipeline (ordem)

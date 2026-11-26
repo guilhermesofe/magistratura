@@ -72,3 +72,16 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 ## Espaço das obras
 - Os pavilhões usam as duas paredes (e o centro, quando couber): não só um lado. Ao montar um pavilhão, distribuir as
   obras pelos dois lados, alternando, para o visitante olhar para os dois lados ao percorrer.
+
+## Onde ficam os arquivos (para nada se perder)
+- **Fontes** (o `.blend` original de cada galeria, modelos baixados, fotos brutas): em `acervo/galerias/<galeria>/fontes/`,
+  no PC do usuário. A pasta `acervo/` fica fora do GitHub (tamanho), então **nada pode existir só no chat ou numa pasta
+  temporária**: todo arquivo enviado no chat vai primeiro para `acervo/` (ou para o projeto, se for pequeno).
+- **Arquivos de trabalho** (`galeria-v3.blend`, `galeria-v4.blend`, lightmaps de `bake/`): em
+  `acervo/galerias/<galeria>/trabalho/`. Nunca no scratchpad/`/tmp` da sessão.
+- **Scripts** (`ferramentas/galeria/`): só caminhos relativos à pasta `magistratura` (nada de `/tmp/...`, `/root/...`,
+  `C:\Users\...`).
+- **No GitHub** vai só o que o app usa e o que permite remontar: o `.glb` final (`public/galerias/`), os modelos e
+  fotos das obras (`public/modelos/obras/<pavilhão>/`), texturas e scripts.
+- Ao terminar uma sessão de trabalho: conferir que as fontes e o `.blend` de trabalho mais recente estão em `acervo/`
+  e anotar em `ferramentas/galeria/PASSAGEM.md` o que está onde.
