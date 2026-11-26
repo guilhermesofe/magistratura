@@ -1,0 +1,714 @@
+<title>Galerias VerLex</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: o 3D ocupa a tela; um painel flutuante (lateral no desktop, embaixo no celular) com andar, vista e medidas */
+:root {
+  --chao: #0f1f1a; --painel: rgba(15, 31, 26, 0.88); --linha: rgba(226, 181, 83, 0.35);
+  --ouro: #e2b553; --ouro-claro: #f5d98f; --texto: #eef3ee; --apagado: #9fb2a8;
+  --display: "Newsreader", Georgia, serif; --corpo: "Instrument Sans", system-ui, sans-serif;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body { background: var(--chao); color: var(--texto); font-family: var(--corpo); overflow: hidden; }
+#cena { position: fixed; inset: 0; }
+#cena canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.painel {
+  position: fixed; top: calc(16px + env(safe-area-inset-top, 0px)); left: max(16px, env(safe-area-inset-left, 0px));
+  width: max-content; max-width: calc(100% - 32px); background: var(--painel); border: 1px solid var(--linha); border-radius: 10px;
+  padding: 4px 8px; display: grid; gap: 6px; backdrop-filter: blur(6px);
+}
+/* recolhido: só o nome; abre ao passar o mouse (ou tocar) */
+.painel .extra { display: none; }
+.painel:hover .extra, .painel:focus-within .extra, .painel.aberto .extra { display: grid; gap: 5px; }
+.painel:hover, .painel:focus-within, .painel.aberto { padding: 6px 8px; }
+.painel h1 { margin: 0; font-family: var(--display); font-weight: 600; font-size: 0.78rem; color: var(--ouro-claro); line-height: 1.2; cursor: default; }
+.sub { margin: 2px 0 0; color: var(--apagado); font-size: 0.85rem; }
+.rot { font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--apagado); margin-bottom: 6px; }
+.andares, .vistas { display: flex; flex-wrap: wrap; gap: 4px; }
+button {
+  font: 500 0.66rem var(--corpo); color: var(--texto); background: transparent; border: 1px solid var(--linha);
+  border-radius: 5px; padding: 2px 6px; cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: var(--ouro); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--ouro); outline-offset: 2px; }
+button[aria-pressed="true"] { background: var(--ouro); color: var(--chao); border-color: var(--ouro); }
+button:disabled { opacity: 0.4; cursor: default; }
+.medidas { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 0.9rem; margin: 0; }
+.medidas dt { color: var(--apagado); }
+.medidas dd { margin: 0; font-variant-numeric: tabular-nums; }
+input[type=range] { width: 100%; accent-color: var(--ouro); }
+.dica { font-size: 0.78rem; color: var(--apagado); margin: 0; }
+#ajuda { position: fixed; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%); margin: 0; font: 0.7rem var(--corpo); color: var(--texto); background: var(--painel); padding: 4px 10px; border-radius: 6px; pointer-events: none; transition: opacity 0.6s; white-space: nowrap; max-width: calc(100% - 32px); overflow: hidden; text-overflow: ellipsis; }
+#barra[hidden], #balao[hidden], #carga[hidden] { display: none; }
+#pavilhao { position: fixed; top: calc(10px + env(safe-area-inset-top, 0px)); left: max(50%, 100px + 50vw - 50vw); transform: translateX(-50%); background: var(--painel); color: var(--texto); border: 1px solid var(--linha); border-radius: 8px; padding: 4px 12px; font: 0.8rem var(--corpo); white-space: nowrap; max-width: calc(100% - 32px); overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
+#pavilhao .obra-topo { display: block; text-align: center; color: var(--ouro-claro); font-family: var(--display); font-size: 0.95rem; margin-top: 2px; }
+#pavilhao .obra-topo i { font-style: italic; }
+@media (max-width: 900px) { #pavilhao { left: auto; right: max(12px, env(safe-area-inset-right, 0px)); transform: none; max-width: calc(100% - 110px); } }
+#pavilhao b { color: var(--ouro-claro); font-family: var(--display); }
+#marcas .marca { position: fixed; transform: translate(-50%, -50%); width: 26px; height: 26px; border-radius: 50%; padding: 0; font: 600 0.75rem var(--corpo); color: #fff; background: rgba(20,20,20,0.55); border: 1.5px solid rgba(255,255,255,0.9); }
+#marcas .marca.ativa, #marcas .marca:hover { background: var(--ouro); color: var(--chao); border-color: var(--ouro); }
+#balao { position: fixed; width: 280px; max-width: calc(100% - 32px); background: rgba(15,15,15,0.88); color: #eee; padding: 10px 12px; border-radius: 6px; font: 0.78rem/1.45 var(--corpo); }
+#balao b { display: block; font-size: 0.85rem; margin-bottom: 4px; color: #fff; }
+#balao p { margin: 0; }
+#barra { position: fixed; left: 50%; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); display: flex; align-items: center; gap: 8px; background: rgba(15,15,15,0.85); padding: 4px 8px; border-radius: 8px; max-width: calc(100% - 32px); }
+#barra span { color: #eee; font: 0.8rem var(--corpo); min-width: 200px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#barra button { border-color: transparent; color: #eee; }
+#carga { position: fixed; inset: 0; display: grid; place-items: center; font-family: var(--display); font-size: 1.1rem; color: var(--ouro-claro); pointer-events: none; background: #1d2620; z-index: 5; }
+#carga .caixa { width: min(360px, 80vw); text-align: center; display: grid; gap: 12px; }
+#carga .trilho { height: 6px; border-radius: 3px; background: rgba(255,255,255,.12); overflow: hidden; }
+#enche { height: 100%; width: 0; background: var(--ouro-claro); transition: width .2s; }
+#pct { font-size: .9rem; opacity: .8; }
+@media (max-width: 640px) {
+  .painel { left: max(12px, env(safe-area-inset-left, 0px)); }
+}
+</style>
+
+<div id="cena"></div>
+<div id="carga"><div class="caixa"><div id="etapa">Baixando a galeria…</div><div class="trilho"><div id="enche"></div></div><div id="pct">0%</div></div></div>
+
+<aside class="painel" id="painel" aria-label="Controles da galeria">
+  <h1 tabindex="0" aria-label="Menu da galeria">☰ Menu</h1>
+  <div class="extra">
+    <div class="andares" id="andares"></div>
+    <div class="vistas">
+      <button id="v-andar" aria-pressed="true">Caminhar</button>
+      <button id="v-maquete">Maquete</button>
+    </div>
+    <div class="vistas" id="atalhos" aria-label="Ir para"></div>
+    <div class="vistas" id="obras" aria-label="Obras" hidden></div>
+  </div>
+</aside>
+<header id="pavilhao">Galeria Constitucional · <b>Pavilhão I</b> · Constitucionalismo Antigo</header>
+<div id="marcas"></div>
+<div id="balao" hidden></div>
+<nav id="barra" hidden><button id="barra-ant" aria-label="Anterior">◀</button><span id="barra-txt"></span><button id="barra-prox" aria-label="Próxima">▶</button></nav>
+<p id="ajuda">Arraste ou setas para olhar · W A S D para andar · espaço pula · clique no chão para ir · clique numa obra para vê-la</p>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/","three-mesh-bvh":"https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.8.3/build/index.module.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { computeBoundsTree, acceleratedRaycast } from "three-mesh-bvh";
+THREE.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree;
+THREE.Mesh.prototype.raycast = acceleratedRaycast;
+
+// andares da galeria de Constitucional: os ainda sem modelo aparecem desabilitados
+// andares da Galeria Constitucional; cada andar tem os seus pavilhões (atalho = entrada do pavilhão: onde você fica e para onde olha)
+const ANDARES = [
+  { n: 1, nome: "1º andar", arquivo: ["constitucional-1-parte00.txt", "constitucional-1-parte01.txt", "constitucional-1-parte02.txt", "constitucional-1-parte03.txt", "constitucional-1-parte04.txt", "constitucional-1-parte05.txt", "constitucional-1-parte06.txt", "constitucional-1-parte07.txt", "constitucional-1-parte08.txt", "constitucional-1-parte09.txt", "constitucional-1-parte10.txt"],
+    pavilhoes: [
+      { nome: "Pavilhão I", tema: "Constitucionalismo Antigo",         pe: [4.7, 8.5],  olha: [-1, 7.6], inc: -0.05 },
+      { nome: "Pavilhão II", tema: "Constitucionalismo Moderno",       pe: [-2.7, 6.8], olha: [-5, 6.8], inc: -0.05 },
+      { nome: "Pavilhão III", tema: "Constitucionalismo Contemporâneo", pe: [9, 0],      olha: [4, 0],    inc: -0.05 },
+    ] },
+  { n: 2, nome: "2º andar", arquivo: null, pavilhoes: [] },
+  { n: 3, nome: "3º andar", arquivo: null, pavilhoes: [] },
+  { n: 4, nome: "4º andar", arquivo: null, pavilhoes: [] },
+];
+let andarAtual = ANDARES[0];
+const OLHO = 1.65, RAIO_CORPO = 0.3, PASSO_MAX = 0.5, CEU = "#dfe7ec";
+
+const caixa = document.getElementById("cena");
+const r = new THREE.WebGLRenderer({ antialias: true });
+r.setPixelRatio(Math.min(devicePixelRatio, 2)); r.localClippingEnabled = true;
+r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping;
+caixa.appendChild(r.domElement);
+const cena = new THREE.Scene(); cena.background = new THREE.Color(CEU);
+cena.add(new THREE.HemisphereLight(0xffffff, 0x3a4a40, 1.1));
+const sol = new THREE.DirectionalLight(0xfff4e0, 1.4); sol.position.set(-15, 6, 0); cena.add(sol);
+const cam = new THREE.PerspectiveCamera(60, 1, 0.05, 300);
+const ctl = new OrbitControls(cam, r.domElement); ctl.enableDamping = true; ctl.enabled = false;
+const plano = new THREE.Plane(new THREE.Vector3(0, -1, 0), 100);
+const rc = new THREE.Raycaster(), BAIXO = new THREE.Vector3(0, -1, 0);
+
+let suporte = null, modelo = null, centro = new THREE.Vector3(), raio = 10;
+let modo = "andar";                 // andar | maquete | obra
+let OBRAS = [], obraAtual = null, solidos = [], clicaveis = [], tampaCorte = null;
+// você: pés, direção (yaw) e inclinação do olhar (pitch)
+const pe = new THREE.Vector3(), alvoAndar = { p: null };
+let yaw = 0, pitch = 0, salto = 0, vSalto = 0; // pulo: altura acima do chão e velocidade
+const teclas = new Set();
+
+const ajustar = () => { const w = caixa.clientWidth, h = caixa.clientHeight; r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+addEventListener("resize", ajustar); ajustar();
+
+// ---------- chão e paredes ----------
+function chao(x, z, deY) {
+  rc.set(new THREE.Vector3(x, deY, z), BAIXO); rc.far = 4;
+  const h = rc.intersectObjects(solidos, false).find((h) => h.face && h.face.normal.clone().transformDirection(h.object.matrixWorld).y > 0.6);
+  return h ? h.point.y : null;
+}
+// anda deslizando rente às paredes; não sobe mais que um degrau nem cai em buraco
+function mover(d) {
+  for (let it = 0; it < 3 && d.lengthSq() > 1e-8; it++) {
+    const len = d.length(), dir = d.clone().normalize();
+    let pior = null;
+    // paredes: testa acima do degrau (o degrau é tratado pelo chão logo abaixo)
+    for (const h of [PASSO_MAX + 0.05, 1.0, 1.6]) {
+      rc.set(pe.clone().setY(pe.y + h), dir); rc.far = len + RAIO_CORPO;
+      const x = rc.intersectObjects(solidos, false)[0];
+      if (x && (!pior || x.distance < pior.distance)) pior = x;
+    }
+    if (!pior) break;
+    const n = pior.face.normal.clone().transformDirection(pior.object.matrixWorld).setY(0);
+    if (n.lengthSq() < 1e-4) break;
+    n.normalize(); if (n.dot(dir) > 0) n.negate();
+    d.addScaledVector(n, -d.dot(n));              // tira a parte que entra na parede: desliza
+  }
+  if (d.lengthSq() < 1e-8) return false;
+  // degrau: sobe até 50 cm andando; pulando, até a altura do pulo + 50 cm (e mantém a altura do olho no ar)
+  const sobe = PASSO_MAX + salto, nx = pe.x + d.x, nz = pe.z + d.z, y = chao(nx, nz, pe.y + sobe + 0.05);
+  if (y === null || y - pe.y > sobe || pe.y - y > 1.2) return false;
+  if (y > pe.y && salto > 0) salto = Math.max(0, salto - (y - pe.y));
+  pe.set(nx, y, nz); return true;
+}
+function irPara(x, z, ox, oz, inc = -0.1) {
+  const y = chao(x, z, 3) ?? 0; pe.set(x, y, z);
+  yaw = Math.atan2(-(ox - x), -(oz - z)); pitch = inc; alvoAndar.p = null;
+}
+
+// ---------- modos ----------
+function marcar() {
+  document.getElementById("v-andar").setAttribute("aria-pressed", modo === "andar");
+  document.getElementById("v-maquete").setAttribute("aria-pressed", modo === "maquete");
+  OBRAS.forEach((o, i) => document.getElementById("o-" + i).setAttribute("aria-pressed", obraAtual === o));
+}
+function porModo(m) {
+  modo = m; obraAtual = null; ctl.enabled = m !== "andar"; voo = null; if (typeof mostraConteudo === "function") mostraConteudo(null);
+  const ph = document.getElementById("pavilhao"); if (ph && ph.querySelector(".obra-topo")) { ph.querySelector(".obra-topo").remove(); window._p2 = undefined; }
+  ctl.minAzimuthAngle = -Infinity; ctl.maxAzimuthAngle = Infinity; ctl.minPolarAngle = 0; ctl.maxPolarAngle = Math.PI; ctl.minDistance = 0; ctl.maxDistance = Infinity;
+  if (m === "maquete") {
+    cam.fov = 40; plano.constant = 2.15; cena.background.set("#0f1f1a");
+    cam.position.set(centro.x + raio * 0.8, raio * 1.1, centro.z + raio * 1.0); ctl.target.set(centro.x, 0.5, centro.z); ctl.update();
+  } else { cam.fov = 60; plano.constant = 100; cena.background.set(CEU); }
+  // tampa do corte (o topo das paredes): só na maquete, logo abaixo do plano de corte
+  if (tampaCorte) { tampaCorte.visible = m === "maquete"; tampaCorte.position.y = plano.constant - 0.005; }
+  cam.updateProjectionMatrix(); marcar();
+}
+function verObra(o) {
+  porModo("obra"); obraAtual = o;
+  const a0 = Math.atan2(o.frente.x, o.frente.z);
+  ctl.target.copy(o.centro); cam.fov = 40; cam.updateProjectionMatrix();
+  cam.position.copy(o.centro).addScaledVector(o.frente, o.dist).add(new THREE.Vector3(0, o.raio * 0.25, 0));
+  if (o.parede) { ctl.minAzimuthAngle = a0 - 1.35; ctl.maxAzimuthAngle = a0 + 1.35; }
+  ctl.minPolarAngle = 0.35; ctl.maxPolarAngle = 1.8; ctl.minDistance = o.min; ctl.maxDistance = o.max;
+  ctl.update(); marcar(); mostraConteudo(o);
+}
+// sai da obra para andar de onde estava olhando para ela
+function voltarAAndar() {
+  if (modo === "obra" && obraAtual) {
+    const p = obraAtual.centro.clone().addScaledVector(obraAtual.frente, Math.max(1.2, obraAtual.dist));
+    irPara(p.x, p.z, obraAtual.centro.x, obraAtual.centro.z, -0.15);
+  }
+  porModo("andar");
+}
+document.getElementById("v-andar").onclick = voltarAAndar;
+document.getElementById("v-maquete").onclick = () => porModo("maquete");
+// atalhos: os pavilhões do andar atual
+function mostraPavilhoes() {
+  const at = document.getElementById("atalhos"); at.innerHTML = "";
+  for (const pv of andarAtual.pavilhoes) {
+    const b = document.createElement("button"); b.textContent = pv.nome; b.title = pv.tema;
+    b.onclick = () => { irPara(pv.pe[0], pv.pe[1], pv.olha[0], pv.olha[1], pv.inc); porModo("andar"); };
+    at.appendChild(b);
+  }
+}
+const painel = document.getElementById("painel");
+painel.querySelector("h1").addEventListener("click", () => { if (!matchMedia("(hover: hover)").matches) painel.classList.toggle("aberto"); });
+const lista = document.getElementById("andares");
+for (const a of ANDARES) {
+  const b = document.createElement("button"); b.textContent = a.nome; b.id = "andar-" + a.n;
+  if (!a.arquivo) { b.disabled = true; b.title = "Ainda sem modelo"; }
+  b.onclick = () => abrir(a); lista.appendChild(b);
+}
+
+// ---------- mouse, toque e teclado ----------
+let arrasto = null;
+r.domElement.addEventListener("pointerdown", (e) => { arrasto = { x: e.clientX, y: e.clientY, mov: 0 }; });
+addEventListener("pointermove", (e) => {
+  if (!arrasto) { if (modo === "andar") r.domElement.style.cursor = obraSob(e) ? "pointer" : "grab"; return; }
+  const dx = e.clientX - arrasto.x, dy = e.clientY - arrasto.y; arrasto.mov += Math.abs(dx) + Math.abs(dy); arrasto.x = e.clientX; arrasto.y = e.clientY;
+  if (modo === "andar") { yaw -= dx * 0.004; pitch = Math.max(-1.3, Math.min(1.3, pitch - dy * 0.004)); }
+});
+addEventListener("pointerup", (e) => {
+  const a = arrasto; arrasto = null;
+  if (!a || a.mov > 6 || e.target !== r.domElement) return;
+  // clique: numa obra abre a obra; no chão, vai até lá
+  const o = obraSob(e); if (o) return obraAtual === o ? null : verObra(o);
+  // clique fora da obra em foco: sai do foco
+  if (modo === "obra" && !(obraAtual && obraAtual.placa && raioTela(e, [obraAtual.placa]).length)) return voltarAAndar();
+  if (modo !== "andar") return;
+  const h = raioTela(e, clicaveis)[0];
+  if (h && h.face && h.face.normal.clone().transformDirection(h.object.matrixWorld).y > 0.6) alvoAndar.p = h.point.clone();
+});
+function raioTela(e, objs) {
+  const b = r.domElement.getBoundingClientRect();
+  rc.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam); rc.far = 60;
+  return rc.intersectObjects(objs, false);
+}
+function obraSob(e) {
+  if (!modelo || modo === "maquete") return null;
+  const h = raioTela(e, clicaveis)[0]; if (!h) return null;
+  return OBRAS.find((o) => o.partes.includes(h.object) || (o.caixas || []).includes(h.object)) || null;
+}
+addEventListener("keydown", (e) => {
+  if (e.key === "Escape") { if (modo === "obra") voltarAAndar(); return; }
+  if (e.key === "PageUp" || e.key === "PageDown") { if (modo === "andar") { teclas.add(e.key); e.preventDefault(); } return; }
+  // espaço: pula (só com os pés no chão)
+  if (e.code === "Space") { e.preventDefault(); if (modo === "andar" && salto === 0) vSalto = 3.6; return; }
+  const k = e.key.toLowerCase(); if (["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright", "shift"].includes(k)) { teclas.add(k); if (k.startsWith("arrow")) e.preventDefault(); else if (k !== "shift") alvoAndar.p = null; }
+});
+addEventListener("keyup", (e) => { teclas.delete(e.key.toLowerCase()); teclas.delete(e.key); });
+addEventListener("blur", () => teclas.clear());
+
+// ---------- obras ----------
+// cada escultura, com o lado da frente achado pela parede mais próxima (se houver)
+function achaObras(malhas) {
+  const esc = {}; modelo.traverse((o) => { const m = o.name.match(/^sculpture\.?(\d+)/); if (m && o.isMesh) (esc[m[1]] ||= []).push(o); });
+  OBRAS = [];
+  for (const [, partes] of Object.entries(esc).sort()) {
+    const b = new THREE.Box3(); partes.forEach((p) => b.expandByObject(p)); const c = b.getCenter(new THREE.Vector3());
+    const outros = malhas.filter((m) => !partes.includes(m) && !/^stand/.test(m.name)); // pedestal não é parede
+    const dist = (d) => { rc.set(c, d); rc.far = 30; const h = rc.intersectObjects(outros, false)[0]; return h ? h.distance : 30; };
+    let perto = null, dmin = Infinity;
+    for (let k = 0; k < 16; k++) { const d = new THREE.Vector3(Math.cos(k * Math.PI / 8), 0, Math.sin(k * Math.PI / 8)); const x = dist(d); if (x < dmin) { dmin = x; perto = d; } }
+    const parede = dmin < 1.6, frente = parede ? perto.clone().negate() : new THREE.Vector3(1, 0, 0), espaco = dist(frente);
+    // distância pelo tamanho da obra: cabe inteira na tela com folga, sem passar da parede da frente
+    const rr = b.getSize(new THREE.Vector3()).length() / 2, ideal = rr / Math.sin(THREE.MathUtils.degToRad(20)) * 1.15, teto = Math.max(rr * 1.3, espaco - 0.3);
+    OBRAS.push({ partes, centro: c, frente, parede, raio: rr, dist: Math.min(ideal, teto), min: rr * 1.2, max: Math.min(ideal * 2, teto) });
+  }
+  const cx = document.getElementById("obras"); cx.innerHTML = "";
+  OBRAS.forEach((o, i) => { const b = document.createElement("button"); b.id = "o-" + i; b.textContent = o.info ? o.info.placa[3].replace(/ \(.*\)$/, "") : "Obra " + (i + 1); b.onclick = () => verObra(o); cx.appendChild(b); });
+}
+
+async function abrir(a) {
+  for (const x of ANDARES) document.getElementById("andar-" + x.n).setAttribute("aria-pressed", x === a);
+  const carga = document.getElementById("carga"); carga.hidden = false;
+  if (modelo) { cena.remove(modelo); modelo = null; }
+  // o modelo vem como texto base64 (o servidor de páginas não serve .glb)
+  // cada parte é base64 independente (tamanho múltiplo de 4): decodifica uma por vez, direto em bytes (leve para a memória)
+  const T = new Uint8Array(128); "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".split("").forEach((c, i) => (T[c.charCodeAt(0)] = i));
+  const decod = (u8) => {
+    let n = u8.length; while (n && (u8[n - 1] === 10 || u8[n - 1] === 13 || u8[n - 1] === 32)) n--;
+    const pad = (u8[n - 1] === 61 ? 1 : 0) + (u8[n - 2] === 61 ? 1 : 0), out = new Uint8Array((n / 4) * 3 - pad);
+    for (let i = 0, j = 0; i < n; i += 4) {
+      const v = (T[u8[i]] << 18) | (T[u8[i + 1]] << 12) | (T[u8[i + 2]] << 6) | T[u8[i + 3]];
+      out[j++] = v >> 16; if (j < out.length) out[j++] = (v >> 8) & 255; if (j < out.length) out[j++] = v & 255;
+    }
+    return out;
+  };
+  const pedacos = []; let feitos = 0, totalBytes = 0;
+  for (const nome of a.arquivo) {
+    const resp = await fetch(nome); const total = +resp.headers.get("content-length") || 0;
+    const leitor = resp.body.getReader(); let lido = 0; const blocos = [];
+    for (;;) { const { done, value } = await leitor.read(); if (done) break; blocos.push(value); lido += value.length;
+      { const esp = total || (feitos === a.arquivo.length - 1 ? Math.max(lido, 3554496) : 12000000);   // sem content-length: tamanho conhecido das partes
+        const f = Math.min(1, (feitos + Math.min(1, lido / esp)) / a.arquivo.length); mostraCarga("Baixando a galeria…", f * 0.85); } }
+    const txt = new Uint8Array(lido); let o = 0; for (const b of blocos) { txt.set(b, o); o += b.length; }
+    const bytes = decod(txt); pedacos.push(bytes); totalBytes += bytes.length; feitos++;
+    await new Promise((r) => setTimeout(r, 0));   // deixa a página respirar entre as partes
+  }
+  const binU8 = new Uint8Array(totalBytes); { let o = 0; for (const b of pedacos) { binU8.set(b, o); o += b.length; } }
+  const bin = binU8.buffer;
+  mostraCarga("Montando salas e obras…", 0.88); await new Promise((r) => setTimeout(r, 30));
+  modelo = (await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parseAsync(bin, "")).scene;
+  // a luz do Cycles já está assada nas texturas: mostra a cor como está
+  const malhas = [];
+  modelo.traverse((o) => {
+    if (!o.isMesh) return;
+    if (o.name === "tampa_corte") { tampaCorte = o; o.material.toneMapped = false; return; }
+    // esculturas ficam inteiras na maquete (o corte é só da arquitetura)
+    for (const m of [].concat(o.material)) { if (!/^sculpture/.test(o.name)) m.clippingPlanes = [plano]; if (m.isMeshBasicMaterial) m.toneMapped = false; }
+    if (!o.isInstancedMesh) { if (!pesada(o)) o.geometry.computeBoundsTree(); malhas.push(o); }
+  });
+  cena.add(modelo); modelo.updateMatrixWorld(true);
+  // colisão só com a arquitetura e os móveis: mato, pedras (instâncias) e vidro ficam de fora
+  solidos = malhas.filter((m) => !m.name.startsWith("mato") && !(m.material && m.material.transparent));
+  clicaveis = malhas.filter((m) => !(m.material && m.material.transparent));
+  const b = new THREE.Box3(); solidos.forEach((m) => b.expandByObject(m)); b.getCenter(centro); raio = Math.max(b.max.x - b.min.x, b.max.z - b.min.z) * 0.75;
+  // placa de Marbury: UV refeita pela posição (a imagem inteira, sem espelhar), na face que dá para a sala
+  modelo.traverse((o) => {
+    if (!o.isMesh || !/marbury/.test(o.name) || /marmore/.test(o.name)) return;
+    const g = o.geometry, pos = g.attributes.position, uv = g.attributes.uv; if (!uv) return;
+    o.updateMatrixWorld(true); const bb = new THREE.Box3().setFromObject(o), v = new THREE.Vector3();
+    for (let i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i).applyMatrix4(o.matrixWorld);
+      uv.setXY(i, (bb.max.x - v.x) / (bb.max.x - bb.min.x), (bb.max.y - v.y) / (bb.max.y - bb.min.y));
+    }
+    uv.needsUpdate = true;
+  });
+  // suporte de placa (tablet_display_stands.glb, da pasta vitrines) para obras soltas no salão
+  try { const t = await (await fetch("suporte-placa.txt")).text(); const b = Uint8Array.from(atob(t.trim()), (c) => c.charCodeAt(0));
+    suporte = (await new GLTFLoader().parseAsync(b.buffer, "")).scene; } catch (e) { console.warn("suporte", e); }
+  mostraCarga("Colocando as placas…", 0.97); await new Promise((r) => setTimeout(r, 30));
+  achaObras(malhas); preparaConteudo();
+  // colisão e clique das esculturas pesadas: uma caixa invisível por peça, no lugar dos milhares de triângulos
+  for (const o of OBRAS) {
+    o.caixas = [];
+    for (const p of o.partes) {
+      if (!pesada(p)) continue;
+      const bb = new THREE.Box3().setFromObject(p), t = bb.getSize(new THREE.Vector3());
+      const cx = new THREE.Mesh(new THREE.BoxGeometry(t.x, t.y, t.z), new THREE.MeshBasicMaterial());
+      cx.position.copy(bb.getCenter(new THREE.Vector3())); cx.visible = false; cx.name = "caixa_" + p.name; cena.add(cx); cx.updateMatrixWorld(true);
+      o.caixas.push(cx);
+      solidos = solidos.filter((m) => m !== p); clicaveis = clicaveis.filter((m) => m !== p);
+      solidos.push(cx); clicaveis.push(cx);
+    }
+  }
+  andarAtual = a; mostraPavilhoes(); const e = a.pavilhoes[0]; irPara(e.pe[0], e.pe[1], e.olha[0], e.olha[1], e.inc);
+  carga.hidden = true; porModo("andar");
+  setTimeout(() => { document.getElementById("ajuda").style.opacity = 0; }, 9000);
+}
+function mostraCarga(txt, f) { document.getElementById("etapa").textContent = txt; document.getElementById("enche").style.width = (f * 100).toFixed(1) + "%"; document.getElementById("pct").textContent = Math.round(f * 100) + "%"; }
+function pesada(m) { return /^sculpture/.test(m.name) && m.geometry && (m.geometry.index ? m.geometry.index.count : m.geometry.attributes.position.count) / 3 > 1e12; }
+abrir(ANDARES[0]).catch((err) => { console.error(err); document.getElementById("carga").textContent = "Não foi possível abrir o modelo desta galeria."; });
+
+// ---------- conteúdo das obras: números (anotações), balão, barra ◀ ▶ e placa de museu ----------
+// u, v: ponto na frente da obra, nas medidas do modelo original (u para o lado, v altura); o número vai onde o raio de frente toca a peça
+const CONTEUDO = {
+  "100": {
+    pavilhao: "Pavilhão I · Constitucionalismo Antigo",
+    placa: ["Michelangelo Buonarroti", "(Caprese, 1475 – Roma, 1564)", "*Mosè*", "Moisés", "c. 1513–1515", "Mármore, 235 cm", "Original: Basílica de San Pietro in Vincoli, Roma", "Reprodução digital"],
+    anotacoes: [
+      { u: 0.05, v: 3.45, titulo: "Constitucionalismo antigo", texto: "Por que o Moisés: ele é o legislador que desce do Sinai com a Lei, uma norma acima de todos, inclusive dos governantes. É a imagem da primeira ideia do constitucionalismo: o poder limitado por uma lei superior. Da Antiguidade ao século XVIII. Em sentido estrito, o constitucionalismo tem duas ideias centrais: garantia de direitos e limitação do poder. Para Loewenstein, sua história é “a busca pelo homem político das limitações do poder absoluto exercido pelos detentores do poder”." },
+      { u: -0.42, v: 2.5, vista: [-0.65, 0.1, 0.75], titulo: "Estado hebreu", texto: "As Tábuas da Lei, com os Dez Mandamentos. Para muitos autores, a primeira experiência constitucional: um Estado teocrático em que os dogmas religiosos limitavam não apenas os súditos, mas também o soberano. Havia limitação do poder feita pelos dogmas religiosos." },
+      { u: -0.05, v: 2.75, titulo: "Sem constituição escrita", texto: "Não havia constituição escrita: as constituições eram costumeiras ou consuetudinárias, baseadas nos costumes, em precedentes judiciais ou até em documentos escritos esparsos. Não existia um documento formal e sistematizado como conhecemos hoje." },
+      { u: 0.33, v: 2.25, titulo: "Supremacia do parlamento", texto: "A supremacia não era da constituição, mas do parlamento, e o guardião da constituição era o Poder Legislativo. A Constituição imperial brasileira de 1824 seguiu esse modelo francês." },
+      { u: 0.0, v: 0.65, titulo: "Inglaterra", texto: "Constituição consuetudinária, mas com documentos escritos importantes que a integram: Magna Charta (1215), outorgada por João Sem Terra; Petition of Rights (1628), entre o parlamento e Carlos I; Habeas Corpus Act (1679); Bill of Rights (1689); Act of Settlement (1701). Depois do Human Rights Act (2000), autores como Virgílio Afonso da Silva questionam se ainda é flexível e consuetudinária." },
+    ],
+  },
+};
+CONTEUDO["300"] = {
+  pavilhao: "Pavilhão I · Constitucionalismo Antigo",
+  placa: ["Crítios e Nesiotes", "(Atenas, ativos c. 490–460 a.C.) · cópia romana", "*Τυραννοκτόνοι*", "Os Tiranicidas (Harmódio e Aristogíton)", "Original em bronze, 477–476 a.C.; cópia, séc. II d.C.", "Mármore, 195 cm", "Original: Museo Archeologico Nazionale di Napoli", "Reprodução digital"],
+  // w: [lado (m, à direita de quem olha), altura (m, desde o chão)] na frente da obra
+  anotacoes: [
+    { w: [-0.25, 2.05], titulo: "Grécia", texto: "Por que os Tiranicidas: em 514 a.C., Harmódio e Aristogíton mataram Hiparco, irmão do tirano Hípias, e Atenas os honrou com estátuas e culto oficial como libertadores. Viraram o principal símbolo da identidade democrática ateniense. Atenção: não foi a Grécia inteira nem o tempo todo. Foram dois séculos — a Atenas democrática dos séculos V e IV a.C., depois de Clístenes —, quando a pólis foi um Estado plenamente constitucional, com a forma mais avançada de governo da época: a democracia constitucional. Antes houve tiranias, e mesmo depois a democracia foi interrompida, como na Tirania dos Trinta (404–403 a.C.), apoiada por Esparta." },
+    { w: [0.3, 1.45], titulo: "Limitação do poder", texto: "A ideia central do constitucionalismo já aparece aqui: a recusa ao poder absoluto. A tirania era a referência negativa; a democracia, a liberdade. Ninguém acima da lei." },
+    { w: [0.05, 1.0], titulo: "Símbolo, não só fato", texto: "Pelas fontes (Heródoto, Tucídides e Aristóteles, na Constituição de Atenas), o ato teve motivo pessoal e a tirania durou mais quatro anos: Hípias só caiu em 510 a.C., com os espartanos e os alcmeônidas, e a democracia veio com Clístenes (508/7 a.C.). Ainda assim, os dois viraram o símbolo: o juramento ateniense prometia, a quem matasse um aspirante a tirano, as mesmas honras dadas a Harmódio e Aristogíton." },
+  ],
+};
+CONTEUDO["400"] = {
+  pavilhao: "Pavilhão II · Constitucionalismo Moderno",
+  placa: ["Suprema Corte dos Estados Unidos", "(Washington, D.C.) · inscrição", "*Marbury v. Madison*", "Marbury contra Madison", "1803 · 5 U.S. (1 Cranch) 137", "Mármore com letras douradas", "Original: edifício da Suprema Corte, Washington", "Reprodução digital"],
+  focoFixo: true,   // a câmera enquadra a placa inteira; os números só trocam o balão
+  semPlaca: true,   // a própria parede é a obra: sem etiqueta ao lado
+  foco: { altura: 1.654, largura: 1.344, alturaPlaca: 0.4725 },   // as duas placas gravadas (67 x 47 cm cada: inglês e português) no centro da parede de mármore
+  anotacoes: [
+    { img: [0.25, 0.14], titulo: "Por que esta inscrição", texto: "“É enfaticamente a competência e o dever do Poder Judiciário dizer o que é o direito” (no original: “It is emphatically the province and duty of the judicial department to say what the law is”) — John Marshall, no voto de Marbury v. Madison (1803). A frase está gravada no edifício da Suprema Corte dos EUA e resume a experiência estadunidense: a Constituição é norma suprema e o juiz a aplica acima da lei comum." },
+    { img: [0.25, 0.41], titulo: "O caso", texto: "No fim do governo John Adams, William Marbury foi nomeado juiz de paz do Distrito de Columbia; a nomeação foi assinada e selada, mas o ato não foi entregue. O novo Secretário de Estado, James Madison, por ordem de Jefferson, não o entregou. Marbury pediu diretamente à Suprema Corte um writ of mandamus, com base no art. 13 do Judiciary Act de 1789." },
+    { img: [0.25, 0.76], titulo: "A decisão", texto: "Marshall respondeu a três perguntas: Marbury tinha direito à nomeação; a lei lhe dava remédio; mas a Suprema Corte não podia concedê-lo originariamente. O art. III da Constituição fixa a competência originária da Corte, e o Congresso não pode ampliá-la por lei. O art. 13, nessa parte, era contrário à Constituição — e “a lei contrária à Constituição é nula”." },
+    { img: [0.25, 0.89], titulo: "Supremacia e controle difuso", texto: "Na experiência estadunidense há rigidez e supremacia da constituição, e o controle difuso de constitucionalidade, cujo marco é Marbury v. Madison (juiz John Marshall). Qualquer juiz, ao decidir o caso concreto, deixa de aplicar a lei que contraria a Constituição." },
+  ],
+};
+CONTEUDO["900"] = {
+  pavilhao: "Pavilhão II · Constitucionalismo Moderno",
+  placaAbaixo: true,
+  placa: ["Convenção Constitucional da Filadélfia", "(assinada por 39 delegados)", "*We the People*", "Constituição dos Estados Unidos da América", "17 de setembro de 1787", "Tinta sobre pergaminho · página 1 de 4", "Original: National Archives, Washington, D.C.", "Reprodução digital · imagem do National Archives (domínio público)"],
+  anotacoes: [
+    { img: [0.22, 0.05], titulo: "Por que esta obra", texto: "É a primeira constituição escrita: havia documentos escritos antes — como na Inglaterra —, mas nenhum documento formal, rígido e dotado de supremacia como o dos EUA, de 1787. É a constituição nacional escrita mais antiga ainda em vigor." },
+    { img: [0.5, 0.11], titulo: "Constituição escrita", texto: "O que marca o constitucionalismo moderno é o surgimento das constituições escritas: até então elas não eram escritas. A Constituição dos EUA é o marco desse momento, no século XVIII, com as revoluções liberais." },
+    { img: [0.5, 0.35], titulo: "Rígida", texto: "Rigidez constitucional: alterar a constituição exige um processo mais dificultoso do que o da lei ordinária. Essa ideia vem do direito norte-americano." },
+    { img: [0.5, 0.6], titulo: "Dotada de supremacia", texto: "A supremacia decorre de um raciocínio lógico: a constituição determina quem manda, como manda e até onde manda; por isso, tem de estar acima desses poderes e dos atos que eles praticam, como as leis do parlamento. Da supremacia nasce o controle de constitucionalidade — ao lado, Marbury v. Madison (1803)." },
+  ],
+};
+CONTEUDO["500"] = {
+  pavilhao: "Pavilhão I · Constitucionalismo Antigo",
+  placa: ["Autor desconhecido · arte romana", "(retrato de Caio Júlio César, 100–44 a.C.)", "*Caius Iulius Caesar*", "Busto de Júlio César", "Modelo de retrato romano", "Mármore, 68 cm", "Original: não identificado no modelo digital", "Reprodução digital"],
+  w: true,
+  anotacoes: [
+    { w: [0.0, 0.75], titulo: "Por que César: Roma", texto: "A democracia romana foi uma espécie de retrospecto da experiência grega. A República tinha limites ao poder — magistraturas anuais e colegiadas, o Senado. César, ditador perpétuo em 44 a.C., marca o rompimento desses limites: lembra que, no constitucionalismo antigo, a limitação do poder ainda era frágil." },
+    { w: [0.0, -0.25], titulo: "Coluna partida", texto: "A coluna quebrada que sustenta o busto: a República que ruiu. Depois dela, o Império — o poder concentrado em uma pessoa, o oposto do que o constitucionalismo busca." },
+  ],
+};
+CONTEUDO["700"] = {
+  pavilhao: "Pavilhão I · Constitucionalismo Antigo",
+  placa: ["João Sem Terra, rei da Inglaterra", "(Oxford, 1166 – Newark, 1216) · selada em Runnymede", "*Magna Carta Libertatum*", "Magna Charta", "15 de junho de 1215", "Pergaminho com o Grande Selo de cera", "Original: British Library, Londres (Cotton MS Augustus II.106)", "Reprodução digital"],
+  anotacoes: [
+    { img: [0.5, 0.12], titulo: "Por que esta obra", texto: "A Magna Charta de 1215 é o grande marco da limitação do poder do rei: pela primeira vez o monarca se obriga, por escrito, a respeitar direitos dos súditos (barões, Igreja, homens livres). É a semente do constitucionalismo: o poder passa a ter limites que não dependem da vontade de quem governa." },
+    { img: [0.35, 0.5], titulo: "O devido processo legal", texto: "Na cláusula 39, o rei promete que nenhum homem livre será preso, despojado de seus bens ou exilado senão pelo julgamento legal de seus pares ou pela lei da terra (“law of the land”). É a raiz do devido processo legal — hoje no art. 5º, LIV, da CF/88: “ninguém será privado da liberdade ou de seus bens sem o devido processo legal”." },
+    { img: [0.7, 0.75], titulo: "Um pacto escrito", texto: "Diante da revolta dos barões, João Sem Terra aceitou a carta em Runnymede, às margens do Tâmisa. Existem quatro exemplares originais de 1215; este é o Cotton MS Augustus II.106, da British Library." },
+    { img: [0.5, 1.45], titulo: "O Grande Selo", texto: "Cartas reais não eram assinadas: valiam pelo selo de cera do rei, preso ao pergaminho por cordões. O Grande Selo de João mostra o rei em majestade, sentado no trono, com espada e cetro — o próprio poder que a carta passou a limitar." },
+  ],
+};
+CONTEUDO["600"] = {
+  pavilhao: "Pavilhão II · Constitucionalismo Moderno",
+  placa: ["Joseph Chinard", "(Lyon, 1756 – Lyon, 1813)", "*La Liberté et l’Égalité*", "A Liberdade e a Igualdade · projeto de frontão para o Hôtel de Ville de Lyon", "1793", "Baixo-relevo em gesso, 63,5 × 53,5 cm", "Original: Musée des Beaux-Arts de Lyon (inv. B 1359)", "Reprodução digital · modelo 3D de gussbronze (CC BY-NC-SA 4.0)"],
+  anotacoes: [
+    { img: [0.5, 0.08], titulo: "Por que esta obra", texto: "Um escultor da Revolução Francesa resume em pedra o ideário de 1789: a Liberdade e a Igualdade, de mãos dadas, sustentam juntas a República. É o constitucionalismo moderno francês — direitos do homem e lei republicana como fundamentos do poder." },
+    { img: [0.3, 0.17], titulo: "Droits de l’Homme", texto: "A tábua da esquerda lembra a Declaração dos Direitos do Homem e do Cidadão (26 de agosto de 1789). Art. 1º: “Os homens nascem e permanecem livres e iguais em direitos”. Art. 16: “Toda sociedade em que a garantia dos direitos não está assegurada, nem a separação dos poderes determinada, não tem Constituição”." },
+    { img: [0.71, 0.17], titulo: "Loix républicaines", texto: "A tábua da direita: as leis republicanas. Na Declaração, a lei é “a expressão da vontade geral” (art. 6º) — feita pelos cidadãos ou por seus representantes, e igual para todos." },
+    { img: [0.53, 0.65], titulo: "O feixe (fasces)", texto: "As duas figuras seguram juntas o feixe de varas amarradas, símbolo da unidade: a República “una e indivisível”, como proclamou a Constituição francesa de 1793." },
+    { img: [0.5, 0.45], titulo: "Uma obra destruída", texto: "Em 1793, Chinard propôs à municipalidade de Lyon trocar a estátua de Luís XIV do frontão da prefeitura por este relevo; a ideia foi aprovada em 11 de abril e a obra inaugurada em setembro, durante o cerco de Lyon. Em 1810, já sob o Império, o prefeito Bondy mandou destruí-la para “acabar com os últimos vestígios de anarquia”. Resta este modelo, no Musée des Beaux-Arts de Lyon." },
+    { img: [0.3, 0.93], titulo: "Liberté · Égalité", texto: "Os nomes gravados na base identificam as figuras: à esquerda a Liberdade, com a coroa de louros; à direita a Igualdade. São dois dos três termos do lema da República francesa." },
+  ],
+};
+CONTEUDO["800"] = {
+  pavilhao: "Pavilhão III · Constitucionalismo Contemporâneo",
+  placa: ["Pablo Picasso", "(Málaga, 1881 – Mougins, 1973)", "*Guernica*", "Guernica", "1937", "Óleo sobre tela, 349,3 × 776,6 cm (aqui em relevo)", "Original: Museo Reina Sofía, Madri", "Reprodução digital"],
+  anotacoes: [
+    { img: [0.5, 0.1], titulo: "Por que esta obra", texto: "Em 26 de abril de 1937, durante a Guerra Civil Espanhola, a cidade basca de Guernica foi bombardeada pela Legião Condor da Alemanha nazista, com a aviação fascista italiana, em apoio a Franco. Civis foram o alvo. Picasso respondeu com este painel: o horror que o constitucionalismo contemporâneo promete nunca mais tolerar." },
+    { img: [0.12, 0.45], titulo: "A mãe e o filho morto", texto: "À esquerda, sob o touro, uma mãe grita com o filho morto nos braços. É a pessoa humana reduzida a nada — exatamente o que, depois da guerra, as constituições passam a proteger como valor supremo." },
+    { img: [0.5, 0.35], titulo: "A dignidade como núcleo", texto: "Após a 2ª Guerra Mundial, em razão das atrocidades do nazismo, a dignidade da pessoa humana passa a ser consagrada como valor constitucional supremo, núcleo axiológico das constituições. Não é um direito atribuído pelo ordenamento, mas qualidade intrínseca de todo ser humano. Na CF/88: art. 1º, III." },
+    { img: [0.88, 0.5], titulo: "Estado Democrático de Direito", texto: "A força normativa da Constituição. Na Europa, as declarações de direitos eram vistas como algo político, normas programáticas que não vinculavam o legislador. Mas a experiência mostrou que muitas vezes a violação dos direitos fundamentais vinha do próprio parlamento. Depois da guerra, tudo o que está na Constituição (salvo o preâmbulo) passa a ser norma jurídica, vinculante inclusive para o legislador. Destaque para Konrad Hesse, “A força normativa da Constituição”." },
+  ],
+};
+CONTEUDO["810"] = {
+  pavilhao: "Pavilhão III · Constitucionalismo Contemporâneo",
+  placa: ["Ievguêni Vutchetitch (escultor) e Nikolai Nikitin (engenheiro)", "(Ekaterinoslav, 1908 – Moscou, 1974)", "*Родина-мать зовёт!*", "A Pátria-Mãe Chama", "1959–1967", "Concreto armado, 85 m com a espada", "Original: Mamayev Kurgan, Volgogrado (antiga Stalingrado)", "Reprodução digital"],
+  w: true,
+  anotacoes: [
+    { w: [0.0, 2.2], titulo: "Por que esta obra", texto: "Ergue-se sobre o campo da Batalha de Stalingrado (1942–1943), virada decisiva contra o exército nazista. A figura chama o povo a resistir: diante dela, o Guernica lembra o horror que se combatia." },
+    { w: [0.0, 0.5], titulo: "O fim da guerra e o novo constitucionalismo", texto: "Com o fim da 2ª Guerra Mundial surgem novos modelos de constituição, especialmente na Europa — é o constitucionalismo contemporâneo. No Brasil e na América Latina esse modelo demora a chegar: só vem com o fim das ditaduras militares (no Brasil, com a CF/88)." },
+  ],
+};
+CONTEUDO["820"] = {
+  pavilhao: "Pavilhão III · Constitucionalismo Contemporâneo",
+  placa: ["Ievguêni Vutchetitch (escultor) e Iakov Belopolski (arquiteto)", "(Ekaterinoslav, 1908 – Moscou, 1974)", "*Sowjetisches Ehrenmal im Treptower Park*", "Memorial Soviético de Treptow", "1949", "Bronze, 12 m", "Original: Treptower Park, Berlim", "Reprodução digital"],
+  w: true,
+  anotacoes: [
+    { w: [0.0, 2.6], titulo: "Por que esta obra", texto: "O soldado soviético carrega uma criança resgatada e, com a espada, parte a suástica sob seus pés: o nazismo esmagado. Homenageia os soldados mortos na Batalha de Berlim, em 1945." },
+    { w: [0.0, 0.25], titulo: "A suástica partida", texto: "Aos pés do soldado, a suástica despedaçada: a derrota do nazismo em 1945. É a experiência das atrocidades nazistas que leva as constituições do mundo inteiro a consagrar a dignidade da pessoa humana como valor constitucional supremo, núcleo axiológico da ordem constitucional." },
+  ],
+};
+CONTEUDO["200"] = {
+  pavilhao: "Pavilhão II · Constitucionalismo Moderno",
+  placa: ["Eugène Delacroix", "(Charenton-Saint-Maurice, 1798 – Paris, 1863)", "*La Liberté guidant le peuple*", "A Liberdade guiando o povo", "1830", "Óleo sobre tela, 260 × 325 cm", "Original: Musée du Louvre, Paris", "Reprodução digital"],
+  // img: posição no quadro (0 a 1, da esquerda e de cima)
+  anotacoes: [
+    { img: [0.55, 0.22], titulo: "Constitucionalismo moderno", texto: "Por que este quadro: Delacroix pinta o povo em armas guiado pela Liberdade, o valor central das revoluções liberais que deram origem às constituições escritas. Do século XVIII à 2ª Guerra Mundial. Marca: o surgimento das constituições escritas, formais e rígidas, com as revoluções liberais feitas pela burguesia (francesa e norte-americana). O documento constitucional como conhecemos surge a partir daqui." },
+    { img: [0.47, 0.08], titulo: "Experiência francesa", texto: "Declaração dos Direitos do Homem e do Cidadão (1789), art. 16: “Toda sociedade na qual não é assegurada a garantia dos direitos, nem determinada a separação dos poderes, não possui Constituição”. Constituição prolixa, vista mais como documento político; a supremacia era do parlamento." },
+    { img: [0.34, 0.47], titulo: "Direitos de 1ª geração", texto: "Constituições liberais: direitos da burguesia — vida, liberdade, propriedade e igualdade meramente formal. Valor central: a liberdade. Direitos civis (de defesa, caráter negativo: exigem abstenção do Estado) e direitos políticos (votar e ser votado, no início restritos)." },
+    { img: [0.66, 0.5], titulo: "Poder constituinte (Sieyès)", texto: "Em “O que é o Terceiro Estado?”, Sieyès distingue poder constituinte originário e derivado. A titularidade pertence ao povo e à nação e é inalienável; o exercício pode ser usurpado por minorias — daí constituições legítimas e ilegítimas." },
+    { img: [0.15, 0.55], titulo: "Experiência estadunidense", texto: "Constituição dos EUA (1787): a primeira escrita, em vigor até hoje. Rigidez e supremacia da constituição; controle difuso de constitucionalidade (Marbury v. Madison, 1803, juiz John Marshall); sistema presidencialista; forma federativa difundida." },
+    { img: [0.86, 0.42], titulo: "Estado de Direito (liberal)", texto: "Premissa: o império da lei. Rule of Law, Rechtsstaat, État légal. Características: abstencionista (não intervém na economia), direitos fundamentais da burguesia, limitação do soberano pelo direito e princípio da legalidade." },
+    { img: [0.45, 0.86], titulo: "Crise e constituições sociais", texto: "Com a 1ª Guerra e as crises econômicas, o liberalismo não responde às demandas sociais. Surgem as constituições sociais — México (1917) e Weimar (1919) — e o Estado social, intervencionista, com os direitos de 2ª geração (sociais, econômicos e culturais) e garantias institucionais." },
+  ],
+};
+const marcas = document.getElementById("marcas"), balao = document.getElementById("balao"), barra = document.getElementById("barra");
+let anotAtual = -1, voo = null, naPlaca = false; // voo: transição suave da câmera {de, ate, alvoDe, alvoAte, t}
+function preparaConteudo() {
+  for (const o of OBRAS) {
+    const n = o.partes[0].name.match(/^sculpture\.?(\d+)/)[1], info = CONTEUDO[n]; if (!info) continue;
+    o.info = info;
+    // referencial da obra: o nó pai do modelo (escala e giro da peça)
+    let no = o.partes[0]; while (no.parent && no.parent !== modelo && /^sculpture/.test(no.parent.name)) no = no.parent;
+    const m = no.matrixWorld, frenteLocal = new THREE.Vector3(0, 0, -1).transformDirection(m);
+    const tela = o.partes.find((p) => /tela|marbury/.test(p.name));
+    if (tela) {
+      const bt = new THREE.Box3().setFromObject(tela); let tc = bt.getCenter(new THREE.Vector3()), ts = bt.getSize(new THREE.Vector3());
+      const lado = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), o.frente).normalize(); // esquerda→direita de quem olha
+      let larg = Math.abs(lado.x) * ts.x + Math.abs(lado.z) * ts.z;
+      if (info.foco) {   // a obra é uma placa gravada dentro de uma parede de mármore: números e câmera vão para essa placa
+        tc = new THREE.Vector3(tc.x, info.foco.altura, tc.z).addScaledVector(lado, info.foco.desloc || 0); larg = info.foco.largura; ts = new THREE.Vector3(0, info.foco.alturaPlaca, 0);
+        o.centro = tc.clone(); o.raio = Math.hypot(larg, ts.y) / 2; o.dist = o.raio / Math.sin(THREE.MathUtils.degToRad(20)) * 1.15; o.min = o.raio * 1.2; o.max = Math.max(o.dist * 2.5, 3);
+      }
+      o.pontos = info.anotacoes.map((a) => ({ p: tc.clone().addScaledVector(lado, (a.img[0] - 0.5) * larg).add(new THREE.Vector3(0, (0.5 - a.img[1]) * ts.y, 0)).addScaledVector(o.frente, 0.01), n: o.frente.clone() }));
+      if (!info.semPlaca) criaPlaca(o, info.placa); continue;
+    }
+    if (info.anotacoes[0].w) {
+      const lado = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), o.frente).normalize();
+      const chao = new THREE.Box3(); o.partes.forEach((q) => chao.expandByObject(q));
+      o.pontos = info.anotacoes.map((a) => {
+        for (const d of [0, 0.06, -0.06, 0.12, -0.12]) {
+          const de = o.centro.clone().addScaledVector(o.frente, 4).addScaledVector(lado, a.w[0] + d).setY(a.w[1] + chao.min.y - 0.3);
+          rc.set(de, o.frente.clone().negate()); rc.far = 8; const h = rc.intersectObjects(o.partes, false)[0];
+          if (h) return { p: h.point.clone(), n: o.frente.clone() };
+        }
+        // sem peça no raio (ex.: o pedestal): o ponto fica na frente da base, na mesma referência de altura
+        const base = o.centro.clone().addScaledVector(lado, a.w[0]).setY(a.w[1] + chao.min.y - 0.3);
+        rc.set(base.clone().addScaledVector(o.frente, 2), o.frente.clone().negate()); rc.far = 4;
+        const hs = rc.intersectObjects(solidos, false)[0];
+        return { p: hs ? hs.point.clone() : base, n: o.frente.clone() };
+      });
+      criaPlaca(o, info.placa); continue;
+    }
+    o.pontos = info.anotacoes.map((a) => {
+      for (const [du, dv] of [[0, 0], [0.05, 0], [-0.05, 0], [0, 0.05], [0, -0.05], [0.1, 0], [-0.1, 0]]) {
+        const de = new THREE.Vector3(a.u + du, a.v + dv, 4).applyMatrix4(m);
+        rc.set(de, frenteLocal); rc.far = 10;
+        const h = rc.intersectObjects(o.partes, false)[0];
+        if (h) return { p: h.point.clone(), n: a.vista ? new THREE.Vector3(...a.vista).transformDirection(m) : frenteLocal.clone().negate() };
+      }
+      return { p: new THREE.Vector3(a.u, a.v, 0).applyMatrix4(m), n: frenteLocal.clone().negate() };
+    });
+    criaPlaca(o, info.placa);
+  }
+}
+// placa de museu: na parede, ao lado direito de quem olha a obra, a 1,45 m do chão
+function criaPlaca(o, linhas) {
+  const cv = document.createElement("canvas"); cv.width = 720; cv.height = 480; const g = cv.getContext("2d");
+  g.fillStyle = "#f4f1ea"; g.fillRect(0, 0, 720, 480);
+  let y = 70;
+  // cada linha mede a própria largura e a fonte diminui até caber (margem de 48 px dos dois lados)
+  const MAXW = 720 - 96;
+  linhas.forEach((l, i) => {
+    const it = l.startsWith("*"); const txt = l.replace(/\*/g, "");
+    let tam = i === 0 || it ? 40 : i === 1 || i >= 6 ? 26 : 30;
+    const peso = i === 0 ? "600 " : it ? "italic 600 " : "";
+    do { g.font = `${peso}${tam}px Georgia, serif`; tam -= 1; } while (g.measureText(txt).width > MAXW && tam > 12);
+    g.fillStyle = "#1d1d1b"; g.fillText(txt, 48, y);
+    y += i === 1 ? 64 : i === 0 ? 40 : i >= 5 ? 36 : 44;
+  });
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  const placa = new THREE.Mesh(new THREE.BoxGeometry(0.27, 0.18, 0.006), [0, 0, 0, 0, 0, 0].map((_, i) => i === 4 ? new THREE.MeshBasicMaterial({ map: tex, toneMapped: false }) : new THREE.MeshBasicMaterial({ color: "#d9d4c8", toneMapped: false })));
+  // lado direito de quem olha: frente × cima
+  const lado = new THREE.Vector3().crossVectors(o.frente, new THREE.Vector3(0, 1, 0)).normalize();
+  // logo ao lado da peça: meia largura da obra (na direção do lado) + 12 cm + meia placa
+  const caixaO = new THREE.Box3(); o.partes.forEach((p) => caixaO.expandByObject(p)); const tam = caixaO.getSize(new THREE.Vector3());
+  const meia = (Math.abs(lado.x) * tam.x + Math.abs(lado.z) * tam.z) / 2;
+  // obra em nicho (busto): a placa sai do nicho, para a parede ao lado
+  const nicho = o.partes.some((q) => /^sculpture\.?500/.test(q.name));
+  // busto de César: a placa fica no corredor, na face do pilar do arco (centro do pilar a 0,99 m do eixo)
+  // placaAbaixo: sem espaço dos lados (canto, inscrições): a placa vai logo abaixo da obra, centralizada
+  const abaixo = !!(o.info && o.info.placaAbaixo);
+  const base = abaixo ? o.centro.clone() : o.centro.clone().addScaledVector(lado, nicho ? 0.99 : meia + 0.12 + 0.135);
+  rc.set(base.clone().setY(abaixo ? caixaO.min.y - 0.15 : 1.45).addScaledVector(o.frente, nicho ? 5.0 : 1.0), o.frente.clone().negate()); rc.far = nicho ? 8 : 5; rc.firstHitOnly = false;
+  const h = rc.intersectObjects(solidos.filter((s) => !o.partes.includes(s)), false)[0];
+  let pos;
+  // parede atrás da obra a até ~1,3 m do centro dela: a placa vai na parede, ao lado da peça; só obra no meio do espaço ganha o suporte
+  if (h && h.distance < 2.3) { pos = h.point.clone().addScaledVector(o.frente, 0.006); placa.position.copy(pos); placa.lookAt(pos.clone().add(o.frente)); }
+  else {
+    // obra solta no salão: a placa vai num pequeno púlpito de bronze no chão, ao lado da obra, inclinada para quem lê
+    pos = o.centro.clone().addScaledVector(lado, meia + 0.35).addScaledVector(o.frente, 0.3).setY(caixaO.min.y + 1.0);
+    placa.position.copy(pos); placa.lookAt(pos.clone().add(o.frente)); placa.rotateX(-0.55);
+    if (suporte) {
+      // o tampo do suporte (a 1,204 m, com o centro 3,6 cm à frente da coluna) inclinado 54° para cima, de frente para quem lê
+      const k = 0.9, su = suporte.clone(true); su.scale.setScalar(k); su.rotation.y = Math.atan2(o.frente.x, o.frente.z);
+      const ch = new THREE.Vector3(-0.007, 1.204, 0.036).multiplyScalar(k).applyAxisAngle(new THREE.Vector3(0, 1, 0), su.rotation.y);
+      // acha o chão de verdade: raio de cima para baixo; se bater num móvel (pedestal, degrau), anda mais para o lado
+      const baixo = new THREE.Vector3(0, -1, 0), nrm = new THREE.Vector3(), cands = [];
+      // recua até perto da parede de trás da obra (35 cm dela), ao lado da peça
+      rc.set(o.centro.clone().setY(caixaO.min.y + 1.0).addScaledVector(lado, meia + 0.3), o.frente.clone().negate()); rc.far = 6;
+      const hp = rc.intersectObjects(solidos.filter((q) => !o.partes.includes(q) && q.name !== "placa"), false)[0];
+      const recuo = hp ? Math.min(0, -(hp.distance - 0.35)) : 0;
+      for (let k = 0; k < 8; k++) {
+        const c = o.centro.clone().addScaledVector(lado, meia + 0.3 + 0.2 * k).addScaledVector(o.frente, recuo);
+        // o pé do suporte (~40 cm): centro e 4 cantos; guarda a 1ª superfície voltada para cima em cada ponto
+        const ys = [[0, 0], [0.2, 0.2], [-0.2, 0.2], [0.2, -0.2], [-0.2, -0.2]].map(([dx, dz]) => {
+          rc.set(new THREE.Vector3(c.x + dx, 2.2, c.z + dz), baixo); rc.far = 4;
+          const h = rc.intersectObjects(solidos.filter((q) => !o.partes.includes(q) && q.name !== "placa"), false)
+            .find((h) => h.face && nrm.copy(h.face.normal).transformDirection(h.object.matrixWorld).y > 0.7);
+          return h ? h.point.y : null; });
+        cands.push({ c, ys });
+      }
+      // o chão é a superfície mais baixa encontrada; vale o 1º lugar em que os 5 pontos estão nele (nada em cima: pedestal, degrau)
+      const todos = cands.flatMap((q) => q.ys).filter((y) => y !== null);
+      const piso = todos.length ? Math.min(...todos) : caixaO.min.y;
+      const ok = cands.find((q) => q.ys.every((y) => y !== null && Math.abs(y - piso) < 0.04));
+      let chao = ok ? piso : null, xz = ok ? ok.c : null;
+      if (!chao) { chao = caixaO.min.y; xz = pos; }
+      su.position.set(xz.x - ch.x, chao, xz.z - ch.z); cena.add(su);
+      su.traverse((m) => { if (m.isMesh) solidos.push(m); });
+      pos.copy(su.position).add(ch); placa.position.copy(pos); placa.lookAt(pos.clone().add(o.frente)); placa.rotateX(-0.94); placa.translateZ(0.005);
+    } else {
+      const haste = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.03, 0.94, 16), new THREE.MeshStandardMaterial({ color: "#5a4a32", metalness: 0.8, roughness: 0.35 }));
+      haste.position.copy(pos).setY(caixaO.min.y + 0.47); cena.add(haste); solidos.push(haste);
+    }
+  }
+  placa.name = "placa";
+  cena.add(placa); o.placa = placa; clicaveis.push(placa);
+}
+function voar(pos, alvo) { voo = { de: cam.position.clone(), ate: pos, alvoDe: ctl.target.clone(), alvoAte: alvo, t: 0 }; }
+function irAnotacao(i) {
+  const o = obraAtual; if (!o || !o.info) return;
+  naPlaca = false; anotAtual = (i + o.pontos.length) % o.pontos.length;
+  if (o.info.focoFixo) { mostraBalao(); return; }   // não aproxima: segue enquadrando a obra inteira ctl.minDistance = 0.3; ctl.maxDistance = o.max;
+  const pt = o.pontos[anotAtual], dist = Math.max(0.9, o.raio * 0.7);
+  const pos = pt.p.clone().addScaledVector(pt.n, dist).add(new THREE.Vector3(0, 0.15, 0));
+  voar(pos, pt.p.clone()); mostraBalao();
+}
+function verPlaca() {
+  const o = obraAtual; if (!o || !o.placa) return;
+  anotAtual = -1; balao.hidden = true; atualizaBarra("Placa da obra");
+  ctl.minDistance = 0.2; ctl.maxDistance = 3; ctl.minAzimuthAngle = -Infinity; ctl.maxAzimuthAngle = Infinity; naPlaca = true;
+  voar(o.placa.position.clone().addScaledVector(o.frente, 0.55), o.placa.position.clone());
+}
+function mostraBalao() {
+  const a = obraAtual.info.anotacoes[anotAtual];
+  balao.innerHTML = `<b>${anotAtual + 1}. ${a.titulo}</b><p>${a.texto}</p>`; balao.hidden = false;
+  atualizaBarra(`${anotAtual + 1}. ${a.titulo}`);
+}
+function atualizaBarra(txt) { document.getElementById("barra-txt").textContent = txt; }
+function mostraConteudo(o) {
+  marcas.innerHTML = ""; balao.hidden = true; anotAtual = -1;
+  if (!o || !o.info) { barra.hidden = true; return; }
+  o.pontos.forEach((p, i) => { const b = document.createElement("button"); b.className = "marca"; b.textContent = i + 1; b.onclick = () => irAnotacao(i); marcas.appendChild(b); });
+  barra.hidden = false; atualizaBarra(o.info.pavilhao);
+  const [, num, tema] = o.info.pavilhao.match(/^(Pavilhão [IVX]+) · (.*)$/) || [];
+  if (num) {
+    // obra aberta: pavilhão + nome da obra (em português) e autor, da placa
+    const pl = o.info.placa, autor = pl[0], nome = pl[3];
+    document.getElementById("pavilhao").innerHTML = `Galeria Constitucional · <b>${num}</b> · ${tema}<span class="obra-topo"><i>${nome}</i> · ${autor}</span>`;
+    window._p2 = undefined;
+  }
+}
+document.getElementById("barra-ant").onclick = () => irAnotacao(anotAtual - 1);
+document.getElementById("barra-prox").onclick = () => irAnotacao(anotAtual + 1);
+// números presos na peça: acompanham a câmera; somem quando ficam de costas ou atrás de outra coisa
+const tmp = new THREE.Vector3();
+function posicionaMarcas(camera) {
+  if (!obraAtual || !obraAtual.info) return;
+  const b = r.domElement.getBoundingClientRect();
+  obraAtual.pontos.forEach((pt, i) => {
+    const el = marcas.children[i]; if (!el) return;
+    tmp.copy(pt.p).project(camera);
+    const ve = camera.position.clone().sub(pt.p).normalize().dot(pt.n) > -0.2 && tmp.z < 1;
+    el.style.display = ve ? "" : "none";
+    el.style.left = ((tmp.x + 1) / 2) * b.width + "px"; el.style.top = ((1 - tmp.y) / 2) * b.height + "px";
+    el.classList.toggle("ativa", i === anotAtual);
+    if (i === anotAtual) { balao.style.left = Math.min(b.width - 300, ((tmp.x + 1) / 2) * b.width + 22) + "px"; balao.style.top = Math.max(50, Math.min(b.height - balao.offsetHeight - 70, ((1 - tmp.y) / 2) * b.height - 20)) + "px"; }
+  });
+}
+
+// ---------- quadro a quadro ----------
+const vis = new THREE.PerspectiveCamera(), relogio = new THREE.Clock();
+const passo = () => {
+  const dt = Math.min(0.05, relogio.getDelta());
+  if (modelo && modo === "andar") {
+    const vel = (teclas.has("shift") ? 3.2 : 1.6) * dt;
+    const frente = new THREE.Vector3(-Math.sin(yaw), 0, -Math.cos(yaw)), lado = new THREE.Vector3(Math.cos(yaw), 0, -Math.sin(yaw));
+    const d = new THREE.Vector3();
+    if (teclas.has("w")) d.add(frente);
+    if (teclas.has("s")) d.sub(frente);
+    if (teclas.has("d")) d.add(lado);
+    if (teclas.has("a")) d.sub(lado);
+    if (teclas.has("arrowleft")) yaw += 1.8 * dt;
+    if (teclas.has("arrowright")) yaw -= 1.8 * dt;
+    // seta para cima (ou PgUp) olha para cima; seta para baixo (ou PgDn) olha para baixo
+    if (teclas.has("PageUp") || teclas.has("arrowup")) pitch = Math.min(1.3, pitch + 1.2 * dt);
+    if (teclas.has("PageDown") || teclas.has("arrowdown")) pitch = Math.max(-1.3, pitch - 1.2 * dt);
+    if (alvoAndar.p) {
+      const falta = alvoAndar.p.clone().sub(pe).setY(0);
+      if (falta.length() < 0.15) alvoAndar.p = null;
+      else { d.copy(falta.normalize()); yaw += Math.atan2(Math.sin(Math.atan2(-falta.x, -falta.z) - yaw), Math.cos(Math.atan2(-falta.x, -falta.z) - yaw)) * Math.min(1, dt * 4); }
+    }
+    if (d.lengthSq()) { if (!mover(d.normalize().multiplyScalar(vel)) && alvoAndar.p) alvoAndar.p = null; }
+    if (vSalto || salto) { salto += vSalto * dt; vSalto -= 9.8 * dt; if (salto <= 0) { salto = 0; vSalto = 0; } }
+    cam.position.set(pe.x, pe.y + OLHO + salto, pe.z); cam.rotation.set(pitch, yaw, 0, "YXZ");
+    const pav = pe.x < -2.31 && pe.x > -5.6 && pe.z > -6.4 && pe.z < 12.3 ? 2 : (pe.z > 3.6 ? 1 : 3);
+    if (pav !== window._p2) { window._p2 = pav; document.getElementById("pavilhao").innerHTML = "Galeria Constitucional · " + ({ 1: "<b>Pavilhão I</b> · Constitucionalismo Antigo", 2: "<b>Pavilhão II</b> · Constitucionalismo Moderno", 3: "<b>Pavilhão III</b> · Constitucionalismo Contemporâneo" })[pav]; }
+    r.render(cena, cam);
+  } else {
+    // transição suave até a anotação (ou a placa)
+    if (voo) { voo.t = Math.min(1, voo.t + dt / 0.9); const k = voo.t * voo.t * (3 - 2 * voo.t);
+      cam.position.lerpVectors(voo.de, voo.ate, k); ctl.target.lerpVectors(voo.alvoDe, voo.alvoAte, k); if (voo.t >= 1) voo = null; }
+    ctl.update(); vis.copy(cam);
+    // colisão da câmera da obra: fica antes da parede (desliza rente a ela) e volta à distância pedida quando o caminho abre
+    if (modo === "obra" && obraAtual && !naPlaca) {
+      const dir = cam.position.clone().sub(ctl.target), dd = dir.length(); dir.normalize();
+      rc.set(ctl.target, dir); rc.far = dd;
+      const h = rc.intersectObjects(solidos.filter((m) => !obraAtual.partes.includes(m)), false)[0];
+      if (h) vis.position.copy(ctl.target).addScaledVector(dir, Math.max(0.15, h.distance - 0.18));
+    }
+    r.render(cena, vis); posicionaMarcas(vis);
+  }
+  requestAnimationFrame(passo);
+};
+passo();
+</script>
+

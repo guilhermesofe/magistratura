@@ -1,0 +1,55 @@
+# Galeria Constitucional — passagem de trabalho
+
+Documento para continuar o trabalho numa nova conversa. Leia inteiro antes de mexer.
+
+## Onde está cada coisa
+
+- **Galeria publicada (visualizador):** https://claude.ai/artifact/7LRpFik6xU1AZDtjdBPHb2
+- **Modelo final da galeria:** `public/galerias/constitucional-1.glb` (Git LFS, ~80–90 MB)
+- **Visualizador (three.js):** `ferramentas/galeria/galerias.html`. O artifact usa este arquivo e recebe o `.glb` em partes base64 de 12 MB (`constitucional-1-parteNN.txt`). A lista `arquivo: [...]` precisa ter o número certo de partes.
+- **Scripts de montagem:** `ferramentas/galeria/` (cópias). Na sessão original eles rodavam em uma pasta temporária (scratchpad). Os caminhos absolutos `D = ".../scratchpad/"` dentro dos scripts precisam ser trocados pela pasta nova.
+- **Modelos-fonte:** `public/modelos/...`. O teto do Pavilhão II é `public/modelos/obras/pavilhao-2/galerie_dapollon_-_musee_du_louvre.glb` (não alterar o original).
+- **Fotos de referência do usuário:** `public/modelos/obras/pavilhao-2/cornija/` (subidas pelo usuário) e `ferramentas/galeria/referencias/` (enviadas no chat). As que têm marca d'água "dreamstime" servem só como referência, nunca como textura.
+- **Regras do usuário:** `public/galerias/REGRAS.md`.
+
+## Arquivos .blend que NÃO estão no repositório
+
+A montagem parte de `galeria-v3.blend` (67 MB) e gera `galeria-v4.blend` (~330 MB). Eles ficavam no scratchpad e não foram para o GitHub (tamanho). Para remontar do zero, gere-os de novo com `prep.py` a partir do `.blend` original da galeria brutalista (que o usuário enviou no começo) ou peça o arquivo ao usuário. O `.glb` final no repositório está atualizado e pode ser usado diretamente no visualizador.
+
+## Pipeline (ordem)
+
+1. `prep.py` → `galeria-v3.blend`
+2. `extras.py` (abre v3, adiciona tudo, executa `teto_apollon.py`, salva `galeria-v4.blend`)
+3. `anexo.py` (Concrete D + corredor, salva v4)
+4. `bake.py` (Cycles, lightmaps). Variáveis: `PXM=70 SAMPLES=32 MAXP=12`. **Montagem por partes:** `SO='regex'` assa só os objetos cujo nome casa; o resto reutiliza `bake/obj/<nome>.jpg`. Objetos com nome começando por `portal_`, `sculpture.` (exceto 100), `stand.500`, `vitrine`, `cavalete` etc. **não** são assados.
+5. `gt/unlit.mjs` → `gt/troca.mjs` (Moisés HQ) → `cap.cjs` (precisa de `node serv.mjs <pasta>` na porta 8765) → `gt/tampa.mjs` → `gt/comprime.mjs` → `gt/luzes.mjs` → `gt/reduz.mjs` → `gt/texmax.mjs`
+6. base64 + `split -b 12000000` em partes para o visualizador.
+
+`parte.sh` faz 2→6 de uma vez (usa a variável `SO`). `veloc.cjs` abre a galeria num Chromium sem tela (bibliotecas do CDN servidas localmente) e tira uma foto: `node veloc.cjs t-ver.html "irPara(x, z, olhaX, olhaZ, inclinação)"` (coordenadas do visualizador: x = x do Blender, z = −y do Blender).
+
+Atenção: mudar a malha de um objeto assado exige assá-lo de novo (incluir no `SO`), senão a textura reaproveitada não casa com a UV nova.
+
+## Pavilhão II — estado atual (publicado)
+
+- **Sala:** ampliada para dentro do salão (o salão ficou 2,7 m mais estreito) e para o norte/sul. Interior: x −4,998 a −2,311; y −12,15 a 6,25 (Blender); 2,69 × 18,4 m. Paredes internas todas em mármore (placas da parede de Marbury). Parede de Marbury, Constituição dos EUA e bandeira foram para o novo fundo sul.
+- **Porta para o salão:** 4 m, centrada no salão. **Entradas de vidro:** oeste (no eixo da porta do salão) e norte (no fim da sala).
+- **Teto:** Galerie d'Apollon **inteira, sem emendas**, escala 0,4433 uniforme, textura 8K. O teto foi subido para as duas pontas curvas aparecerem inteiras (o pé das pontas, z=5,0 da galeria, assenta no topo das paredes, 2,85 m). Nas laterais a abóbada começa em z=6,55 da galeria (abaixo disso o escaneamento é falho). Tudo em `teto_apollon.py`.
+- **Cornija 3D:** perfil em degraus com 63 mísulas por lado; textura `cornija-tile.jpg` (recortada da foto "Detail of the Galerie d'Apollon (23)", cores igualadas à foto do friso com a urna); fileira de óvulos `cornija-ovulos.jpg` (da foto do friso, sem marca d'água); faixa de fundo escura acima. Materiais `portal_cornija*` ficam sem iluminação (unlit) via `gt/unlit.mjs`.
+- **Luz:** refletores PAR no chão (`public/modelos/iluminacao/refletor-par-chao.glb`), luz de baixo para cima; sem trilho no teto.
+- **Letreiro:** a área do Pavilhão II no visualizador foi atualizada para a sala nova.
+
+## Pendências (na ordem combinada com o usuário — uma montagem por vez, mostrando imagens antes de publicar)
+
+1. Tirar os pontinhos escuros (sobras do escaneamento) que ainda aparecem logo acima dos óvulos em poucos pontos.
+2. Fazer a cornija dar a volta também nas paredes das pontas (sob as pinturas curvas), como no Louvre.
+3. Bases dos grupos do zodíaco (cornucópias, anjinhos, leão, escorpião…): **não existem no escaneamento**. Combinado: relevo a partir das fotos sem marca d'água (começar por Libra, mostrar ao usuário antes de seguir). Dizer ao usuário exatamente quais fotos faltarem.
+4. Comparação lado a lado com as fotos do usuário (mesmo enquadramento), mostrando as folhas.
+5. Pendências antigas: manchas pretas externas/entradas; Chinard pequeno; Guernica (direitos autorais — usuário decide); objetos novos subidos (vitrines, escadas, mosaicos soviéticos, selo de Casimiro, Tabula Hebana, estela romana) aguardam onde colocar; teto da capela Fort St. Philip guardado em `public/modelos/tetos/`; divisão Estado de Direito / Social / Democrático e "fios" entre obras.
+
+## Como o usuário gosta de trabalhar
+
+- Português, explicações curtas e claras; mostrar imagens do progresso antes de publicar.
+- Máxima qualidade gráfica; nunca reduzir modelos/texturas originais sem avisar.
+- Não jogar trabalho fora: melhorar em cima do que existe e guardar versões boas.
+- Fontes confiáveis; não afirmar fatos jurídicos/históricos sem base. Não escrever "para a apostila" nos textos.
+- Salvar no GitHub (branch `ccr-b5a87aa4-n1fyc3`) só versões conferidas.
