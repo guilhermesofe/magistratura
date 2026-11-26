@@ -26,6 +26,18 @@ const CORTE: Record<string, number> = { "formacao-humanistica": 4.4 };
 const CORTE_GALERIA = 2.15;
 
 /** Dentro do prédio: o loft da matéria, carregado só ao entrar. Visto como maquete (teto cortado) ou de dentro, na altura dos olhos. */
+// tema das questões reais mais ligado a cada pavilhão (se faltar, vale a matéria inteira)
+const TEMAS_PAVILHAO: Record<string, string[]> = {
+  "Pavilhão I": ["Poderes", "Organização do Estado"],
+  "Pavilhão II": ["Controle de constitucionalidade"],
+  "Pavilhão III": ["Direitos fundamentais"],
+};
+const questoesDoPavilhao = (qs: (QuestaoJogo & { tema?: string | null })[], pav: string) => {
+  const temas = TEMAS_PAVILHAO[pav.split(" · ")[0]] ?? [];
+  const l = qs.filter((q) => q.tema && temas.includes(q.tema));
+  return l.length >= 10 ? l : qs;
+};
+
 export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; nome: string; onSair: () => void; m?: Material }) {
   // os jogos com o conteúdo só desta matéria (aulas vistas + jurisprudência vigente dela)
   const [jogo, setJogo] = useState(false);
@@ -37,7 +49,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   useEffect(() => {
     if (!arquivo.startsWith("galerias/")) return;
     fetch(`/${arquivo}.obras.json`).then((r) => r.json()).then(setObras).catch(() => setObras([]));
-    questoesVistas().then((q) => setQuestoes(q.filter((x) => x.materia === nome))).catch(() => setQuestoes([]));
+    // questões reais (FGV/Cebraspe, gabarito oficial, sem anuladas) da matéria desta galeria
+    fetch(`/${arquivo}.questoes.json`).then((r) => r.json()).then(setQuestoes)
+      .catch(() => questoesVistas().then((q) => setQuestoes(q.filter((x) => x.materia === nome))).catch(() => setQuestoes([])));
   }, [arquivo, nome]);
   const pavilhoes = [...new Set(obras.map((o) => o.pavilhao))];
   const materialDaMateria = (): Material | null => m ? ({ aulas: m.aulas.filter((a) => a.materia === nome), juris: m.juris.filter((j) => j.materia === nome) } as Material) : null;
@@ -882,7 +896,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         return (
           <div className="absolute inset-0 z-30">
             <ProvaPavilhao galeria={nome} pavilhao={prova} obras={obras.filter((o) => o.pavilhao === prova)}
-              material={mm} jogos={jogosDaProva(mm)} questoes={questoes}
+              material={mm} jogos={jogosDaProva(mm)} questoes={questoesDoPavilhao(questoes, prova)}
               onFim={(ok) => fimDaProva(prova, ok)} onFechar={() => setProva(null)} />
           </div>
         );

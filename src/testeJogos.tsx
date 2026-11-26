@@ -35,10 +35,12 @@ function Bancada() {
 }
 function ProvaPavilhaoTeste({ m }: { m: Material }) {
   const [obras, setObras] = useState<never[]>([]);
+  const [questoes, setQuestoes] = useState<never[]>([]);
+  useEffect(() => { fetch("/galerias/constitucional-1.questoes.json").then((r) => r.json()).then((q) => setQuestoes(q.filter((x: { tema: string }) => x.tema === "Controle de constitucionalidade"))); }, []);
   useEffect(() => { fetch("/galerias/constitucional-1.obras.json").then((r) => r.json()).then((o) => setObras(o.filter((x: { pavilhao: string }) => x.pavilhao.startsWith("Pavilhão II ")))); }, []);
   if (!obras.length) return <p>Carregando obras…</p>;
   return <div className="h-screen"><ProvaPavilhao estilo={(new URLSearchParams(location.search).get("estilo") as never) || "classica"} galeria="Direito Constitucional" pavilhao="Pavilhão II · Constitucionalismo Moderno" obras={obras} material={m} jogos={["pegadinha"]}
-    questoes={[{ id: 1, prova: "TJSP 2023 · Vunesp", materia: "Direito Constitucional", enunciado: "Exemplo de questão (bancada).", alternativas: { a: "Certa", b: "Errada" }, gabarito: "a" }]}
+    questoes={questoes}
     onFim={(ok, n) => console.log("prova", ok, n)} /></div>;
 }
 createRoot(document.getElementById("raiz")!).render(<Bancada />);

@@ -35,8 +35,9 @@ export default function ProvaPavilhao({ galeria, pavilhao, obras, material, jogo
 }) {
   E = ESTILOS[estilo];
   const partes = useMemo<Parte[]>(() => [
-    ...(obras.length >= 2 ? [{ tipo: "palacio" } as Parte] : []),
-    ...embaralhar([...jogos]).slice(0, 2).map((jogo) => ({ tipo: "jogo", jogo }) as Parte),
+    // duas partes: lembrar no lugar e, o foco, questões reais de concurso (os jogos só entram se não houver questões)
+    ...(nomesDeObras(obras).length >= 2 ? [{ tipo: "palacio" } as Parte] : []),
+    ...(questoes.length ? [] : embaralhar([...jogos]).slice(0, 1).map((jogo) => ({ tipo: "jogo", jogo }) as Parte)),
     ...(questoes.length ? [{ tipo: "questoes" } as Parte] : []),
   ], [obras, jogos, questoes]);
   const [i, setI] = useState(0);
@@ -51,8 +52,10 @@ export default function ProvaPavilhao({ galeria, pavilhao, obras, material, jogo
   };
 
   const fim = i >= partes.length;
-  const geral = notas.length ? notas.reduce((a, b) => a + b, 0) / notas.length : 0;
-  const nome = (p: Parte) => p.tipo === "palacio" ? "Lembrar no lugar" : p.tipo === "questoes" ? "Questões de concurso" : `Jogo: ${p.jogo}`;
+  const peso = (k: number) => partes[k]?.tipo === "questoes" ? 2 : 1;
+  const geral = notas.length ? notas.reduce((a, b, k) => a + b * peso(k), 0) / notas.reduce((a, _, k) => a + peso(k), 0) : 0;
+  const nome = (p: Parte) => ({ palacio: "Lembrar no lugar", questoes: "Questões de concurso" } as Record<string, string>)[p.tipo]
+    ?? `Jogo · ${({ pegadinha: "Caça à pegadinha", lacunas: "Lacunas da lei", numero: "Número ↔ tese", quem: "Quem julga?", prazos: "Prazos relâmpago", dosimetria: "Dosimetria" } as Record<string, string>)[(p as { jogo: string }).jogo] ?? ""}`;
 
   return (
     <Prancheta onFechar={onFechar}>
@@ -74,12 +77,12 @@ export default function ProvaPavilhao({ galeria, pavilhao, obras, material, jogo
 
         {/* a folha vira para cima ao trocar de parte */}
         <div style={{ transformOrigin: "top center", transition: "transform .45s, opacity .45s", transform: virando ? "perspective(900px) rotateX(75deg)" : "none", opacity: virando ? 0 : 1 }}>
-          {!fim && partes[i].tipo === "palacio" && <Palacio obras={obras} onFim={concluir} />}
+          {!fim && partes[i].tipo === "palacio" && <Serie key={i} itens={itensPalacio(obras)} onFim={concluir} />}
           {!fim && partes[i].tipo === "jogo" && (
             <UmJogo key={i} jogo={(partes[i] as { jogo: Jogo }).jogo} m={material}
               onFim={(estrelas) => concluir(Math.max(0, Math.min(1, estrelas / 3)))} />
           )}
-          {!fim && partes[i].tipo === "questoes" && <Questoes questoes={questoes} onFim={concluir} />}
+          {!fim && partes[i].tipo === "questoes" && <Serie key={i} itens={itensQuestoes(questoes)} onFim={concluir} />}
           {fim && <Resultado partes={partes.map(nome)} notas={notas} geral={geral} erros={erros}
             onSair={() => onFim?.(geral >= NOTA_MINIMA, geral)} />}
         </div>
@@ -120,46 +123,50 @@ function Pergunta({ enunciado, opcoes, certa, rodape, onResposta }: {
   );
 }
 
-/** Lembrar no lugar: obras na ordem do percurso; "o que estava aqui?" → a nota numerada daquela obra. */
-function Palacio({ obras, onFim }: { obras: ObraProva[]; onFim: (nota: number, erros: Erro[]) => void }) {
-  const ordem = useMemo(() => [...obras].sort((a, b) => a.numero - b.numero), [obras]);
+/** Um item de prova: enunciado, alternativas, a certa e o que anotar em "Para rever" se errar. */
+interface Item { enunciado: React.ReactNode; opcoes: [string, string][]; certa: string; onde: string; certo: string; rodape?: string }
+
+/** Uma série de itens na folha, um por vez; no fim devolve a nota (0–1) e os erros. */
+function Serie({ itens, onFim }: { itens: Item[]; onFim: (nota: number, erros: Erro[]) => void }) {
   const [k, setK] = useState(0), [acertos, setAcertos] = useState(0), [erros, setErros] = useState<Erro[]>([]);
-  const obra = ordem[k];
-  const opcoes = useMemo(() => {
-    const outras = embaralhar(ordem.filter((o) => o.id !== obra.id)).slice(0, 3);
-    return embaralhar([obra, ...outras]).map((o, j) => [String.fromCharCode(97 + j), o.nota] as [string, string]);
-  }, [obra, ordem]);
-  const certa = opcoes.find(([, n]) => n === obra.nota)![0];
+  if (!itens.length) { setTimeout(() => onFim(1, []), 0); return null; }
+  const it = itens[k];
   return (
-    <Pergunta key={k} certa={certa} opcoes={opcoes} rodape={`nota ${obra.numero}`}
-      enunciado={<>
-        {obra.imagem && <img src={obra.imagem} alt="" style={{ maxHeight: "9em", display: "block", margin: "0 auto 0.5em", boxShadow: "0 1px 4px #0004" }} />}
-        <div style={{ fontSize: "0.85em", opacity: 0.7 }}>Obra {k + 1} de {ordem.length} no percurso</div>
-        <b>{obra.titulo}</b> — o que estava aqui?
-      </>}
+    <Pergunta key={k} certa={it.certa} opcoes={it.opcoes} rodape={it.rodape}
+      enunciado={<><div style={{ fontSize: "0.8em", opacity: 0.65, marginBottom: "0.2em" }}>{k + 1} de {itens.length}</div>{it.enunciado}</>}
       onResposta={(ok) => {
-        const a = acertos + (ok ? 1 : 0), e = ok ? erros : [...erros, { onde: `${obra.titulo} (nota ${obra.numero})`, certo: obra.nota }];
-        if (k + 1 >= ordem.length) onFim(a / ordem.length, e); else { setAcertos(a); setErros(e); setK(k + 1); }
+        const a = acertos + (ok ? 1 : 0), e = ok ? erros : [...erros, { onde: it.onde, certo: it.certo }];
+        if (k + 1 >= itens.length) onFim(a / itens.length, e); else { setAcertos(a); setErros(e); setK(k + 1); }
       }} />
   );
 }
 
-/** Questões reais de concurso da matéria (até 10), com banca/ano. */
-function Questoes({ questoes, onFim }: { questoes: QuestaoJogo[]; onFim: (nota: number, erros: Erro[]) => void }) {
-  const lista = useMemo(() => embaralhar([...questoes]).slice(0, 10), [questoes]);
-  const [k, setK] = useState(0), [acertos, setAcertos] = useState(0), [erros, setErros] = useState<Erro[]>([]);
-  const q = lista[k];
-  return (
-    <Pergunta key={k} certa={q.gabarito} opcoes={Object.entries(q.alternativas)}
-      enunciado={<>
-        <div style={{ fontSize: "0.85em", opacity: 0.7 }}>Questão {k + 1} de {lista.length} · {q.prova}</div>
-        {q.enunciado}
-      </>}
-      onResposta={(ok) => {
-        const a = acertos + (ok ? 1 : 0), e = ok ? erros : [...erros, { onde: `Questão (${q.prova})`, certo: `${q.gabarito}) ${q.alternativas[q.gabarito] ?? ""}` }];
-        if (k + 1 >= lista.length) onFim(a / lista.length, e); else { setAcertos(a); setErros(e); setK(k + 1); }
-      }} />
-  );
+const LETRAS = "abcde";
+const obraDe = (o: ObraProva) => o.titulo.split(" · ")[0];
+const nomesDeObras = (obras: ObraProva[]) => [...new Set(obras.map(obraDe))];
+const naOrdem = (obras: ObraProva[]) => [...obras].sort((a, b) => a.numero - b.numero);
+
+/** Lembrar no lugar: diante da obra, qual anotação estava nela? As erradas vêm sempre de OUTRAS obras (uma só resposta certa). */
+function itensPalacio(obras: ObraProva[]): Item[] {
+  const umPorObra = nomesDeObras(naOrdem(obras)).map((n) => embaralhar(obras.filter((o) => obraDe(o) === n))[0]);
+  return umPorObra.slice(0, 6).map((o) => {
+    const outras = embaralhar(obras.filter((x) => obraDe(x) !== obraDe(o))).slice(0, 3);
+    const ops = embaralhar([o, ...outras]);
+    return {
+      enunciado: <>Você está diante da obra <b>{obraDe(o)}</b>. Qual destas anotações estava presa a ela?</>,
+      opcoes: ops.map((x, j) => [LETRAS[j], x.nota] as [string, string]), certa: LETRAS[ops.indexOf(o)],
+      onde: `${obraDe(o)} (nota ${o.numero})`, certo: o.nota, rodape: `nota ${o.numero}`,
+    };
+  });
+}
+
+/** Questões reais de concurso (até 10), com banca, prova e ano. */
+function itensQuestoes(questoes: QuestaoJogo[]): Item[] {
+  return embaralhar([...questoes]).slice(0, 10).map((q) => ({
+    enunciado: <><div style={{ fontSize: "0.8em", fontWeight: 700, letterSpacing: "0.04em" }}>{q.prova}</div>{q.enunciado}</>,
+    opcoes: Object.entries(q.alternativas), certa: q.gabarito,
+    onde: `Questão (${q.prova})`, certo: `${q.gabarito}) ${q.alternativas[q.gabarito] ?? ""}`,
+  }));
 }
 
 function Resultado({ partes, notas, geral, erros, onSair }: { partes: string[]; notas: number[]; geral: number; erros: Erro[]; onSair: () => void }) {
