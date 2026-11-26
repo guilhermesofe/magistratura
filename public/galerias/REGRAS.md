@@ -1,0 +1,74 @@
+# Regras das galerias (valem para todas)
+
+Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
+
+## Ambiente
+- Sem personagem: a visita é em primeira pessoa, na altura dos olhos (1,65 m).
+- Sem quintal: nada de canteiro, gramado ou mato em volta. Os muros externos ficam na borda do terraço, colados no prédio.
+- A luz é a do Cycles, assada nas texturas (sol, sombras, luz rebatida e os spots).
+
+## Obras
+- Toda obra ganha um spot focado: montado no teto, à frente da obra, apontado para ela, com a luminária padrão
+  (`public/modelos/luminarias`). Cor padrão: luz quente (RGB 1,0 · 0,84 · 0,64). Só muda quando for pedido.
+- Toda obra tem uma câmera de frente: o mouse gira em volta dela, a distância depende do tamanho da obra, e a câmera
+  não passa para o lado de trás da parede.
+- Obras grandes entram reduzidas (cerca de 250 mil triângulos, texturas de 2048 px), no tamanho real.
+- Na maquete, as obras ficam inteiras (o corte é só da arquitetura).
+
+## Câmeras e movimento
+- Todas as câmeras de dentro deslizam rente à parede quando ela bloqueia o caminho e voltam à distância normal quando
+  ela sai do caminho. O limite que impede ir para trás da parede continua valendo.
+- Andar: W A S D (Shift corre); olhar: arrastar o mouse, setas, PgUp/PgDn; espaço pula; clique no chão vai até lá;
+  clique numa obra abre a câmera dela.
+- Degrau: sobe até 50 cm andando (mais com o pulo).
+
+## Maquete
+- Corte a 2,15 m acima do piso (abaixo das vigas dos vãos), com tampa cinza no topo das paredes.
+
+## Estrutura e conteúdo
+- Cada galeria é uma matéria (ex.: Galeria Constitucional) e tem vários Pavilhões; cada pavilhão é um tema da apostila
+  (Pavilhão I da Galeria Constitucional: Constitucionalismo Antigo, Aula 1 de Novelino).
+- O pavilhão atual aparece sempre no topo da janela.
+- O motivo de cada obra estar ali é parte do conteúdo: o número 1 de toda obra começa com "Por que esta obra" e explica
+  a ligação entre a obra e o tema do pavilhão (ex.: o Moisés é o legislador que traz uma Lei acima de todos, inclusive do
+  governante — o poder limitado por lei superior). Só entra obra cujo motivo se explique assim.
+- Cada obra representa um tema do pavilhão. Na obra ficam números (anotações) presos em pontos da peça; o conteúdo de cada
+  número vem da apostila. Cada número vai no ponto da peça que melhor lembra visualmente aquele aspecto da matéria
+  (ex.: Estado hebreu nas Tábuas da Lei que o Moisés carrega) e a câmera daquele número enquadra esse detalhe. Clicar num número (ou usar a barra ◀ ▶ embaixo) leva a câmera até ele e abre o balão.
+- Logo ao lado de cada obra (encostada na lateral da peça), uma placa no padrão de legenda de museu: autor (local e anos de nascimento e morte), título no
+  idioma original em itálico, tradução, data, material e dimensões, onde está o original, "Reprodução digital".
+
+## Teste ao sair do pavilhão
+- Ao sair do pavilhão vem o teste com os jogos do próprio app, só com desafios do conteúdo daquele pavilhão, priorizando
+  questões reais de concursos da magistratura.
+- Nota mínima de 80% para liberar o pavilhão seguinte.
+- A placa não tem câmera própria: para ler, o visitante chega perto andando ou dá zoom.
+
+## Placa (padrão fixo, igual à do Moisés)
+- Toda obra nova ganha a placa automaticamente, criada junto com a obra.
+- Posição: na parede atrás da obra, do lado esquerdo de quem olha a obra de frente, a 12 cm da lateral da peça,
+  com o centro a 1,45 m do chão.
+- Tamanho 27 × 18 cm, fundo creme (#f4f1ea), borda cinza-clara, texto em serifa (Georgia), na ordem:
+  1. Autor (negrito)
+  2. (Local de nascimento, ano – Local de morte, ano)
+  3. Título no idioma original (itálico, negrito)
+  4. Tradução para o português
+  5. Data da obra
+  6. Material, dimensões
+  7. Original: onde está
+  8. Reprodução digital
+- Nenhuma linha pode ser cortada: cada linha é medida e a letra diminui até caber, com 48 px de margem dos dois lados.
+
+## Qualidade das obras
+- A obra é sempre em excelente qualidade: nunca passa pelo bake (que reduziria a resolução).
+- Pinturas: a imagem original em até 8192 px no lado maior, iluminada em tempo real pelos spots dela.
+- Esculturas: a textura original em até 4096 px (8192 quando o original tiver), malha reduzida só até onde não se nota.
+- A arquitetura e a moldura podem ser assadas; a obra não.
+
+## Spots
+- Os spots seguem as obras: luminária sem obra para iluminar sai da galeria.
+- Quando houver mais de um spot alinhado (mesma linha no teto), eles vão montados num trilho de alumínio, como o do salão.
+
+## Espaço das obras
+- Os pavilhões usam as duas paredes (e o centro, quando couber): não só um lado. Ao montar um pavilhão, distribuir as
+  obras pelos dois lados, alternando, para o visitante olhar para os dois lados ao percorrer.

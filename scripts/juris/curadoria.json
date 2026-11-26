@@ -1,0 +1,2586 @@
+{
+ "stf-cc-adi-6707": {
+  "assunto": "Partidos e mandato"
+ },
+ "stf-cc-adpf-620": {
+  "assunto": "Organização administrativa e agências"
+ },
+ "stf-cc-adpf-789": {
+  "assunto": "Organização administrativa e agências"
+ },
+ "stf-outro-re-1616922": {
+  "assunto": "Remédios constitucionais"
+ },
+ "stf-sumula-100": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-102": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-103": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-104": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-105": {
+  "superada_por": [
+   "stj-sumula-610"
+  ],
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito). Ver stj-sumula-610."
+ },
+ "stf-sumula-106": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-107": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-108": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-109": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Locação"
+ },
+ "stf-sumula-11": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-111": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-113": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-116": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-117": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-118": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-119": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-12": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Servidores públicos"
+ },
+ "stf-sumula-123": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-124": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-125": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-126": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-127": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-128": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-129": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-13": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-130": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-131": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-132": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-133": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-134": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-135": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-136": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-137": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-138": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-139": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-14": {
+  "situacao": "cancelada",
+  "nota": "Cancelada (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-140": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-141": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-142": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-143": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-144": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-145": {
+  "assunto": "Crime impossível"
+ },
+ "stf-sumula-147": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-148": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-151": {
+  "assunto": "Contrato de transporte"
+ },
+ "stf-sumula-152": {
+  "superada_por": [
+   "stf-sumula-494"
+  ]
+ },
+ "stf-sumula-153": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-158": {
+  "assunto": "Locação"
+ },
+ "stf-sumula-159": {
+  "assunto": "Obrigações"
+ },
+ "stf-sumula-163": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-165": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-169": {
+  "assunto": "Enfiteuse"
+ },
+ "stf-sumula-170": {
+  "assunto": "Enfiteuse"
+ },
+ "stf-sumula-171": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-172": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-173": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-174": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Locação"
+ },
+ "stf-sumula-175": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Locação"
+ },
+ "stf-sumula-176": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Locação"
+ },
+ "stf-sumula-177": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Locação"
+ },
+ "stf-sumula-178": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-179": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Locação"
+ },
+ "stf-sumula-180": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Locação"
+ },
+ "stf-sumula-181": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-182": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-183": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-184": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-185": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Obrigações"
+ },
+ "stf-sumula-186": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-187": {
+  "assunto": "Contrato de transporte"
+ },
+ "stf-sumula-189": {
+  "assunto": "Títulos de crédito"
+ },
+ "stf-sumula-190": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-191": {
+  "situacao": "cancelada",
+  "nota": "Cancelada (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-192": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-2": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Extradição"
+ },
+ "stf-sumula-208": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-211": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-216": {
+  "assunto": "Abandono da causa pelo autor"
+ },
+ "stf-sumula-217": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-218": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Competência da justiça federal"
+ },
+ "stf-sumula-226": {
+  "assunto": "Alimentos"
+ },
+ "stf-sumula-228": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-231": {
+  "assunto": "Revelia e produção de provas"
+ },
+ "stf-sumula-233": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-236": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Súmulas superadas"
+ },
+ "stf-sumula-239": {
+  "assunto": "Coisa julgada"
+ },
+ "stf-sumula-24": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-242": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-244": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-246": {
+  "assunto": "Estelionato"
+ },
+ "stf-sumula-247": {
+  "assunto": "Embargos de divergência"
+ },
+ "stf-sumula-25": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-250": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Competência da justiça federal"
+ },
+ "stf-sumula-251": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-253": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-254": {
+  "assunto": "Juros e correção monetária"
+ },
+ "stf-sumula-255": {
+  "situacao": "cancelada",
+  "nota": "Cancelada (conferido no Buscador Dizer o Direito).",
+  "assunto": "Juros e correção monetária"
+ },
+ "stf-sumula-256": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-258": {
+  "assunto": "Reconvenção"
+ },
+ "stf-sumula-259": {
+  "assunto": "Documentos de procedência estrangeira"
+ },
+ "stf-sumula-26": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-260": {
+  "assunto": "Livros comerciais"
+ },
+ "stf-sumula-261": {
+  "assunto": "Responsabilidade civil"
+ },
+ "stf-sumula-262": {
+  "assunto": "Liberação alfandegária"
+ },
+ "stf-sumula-263": {
+  "assunto": "Usucapião"
+ },
+ "stf-sumula-27": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-273": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-275": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-276": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-277": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Execução fiscal"
+ },
+ "stf-sumula-278": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Execução fiscal"
+ },
+ "stf-sumula-28": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-285": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-286": {
+  "superada_por": [
+   "stj-sumula-83"
+  ],
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito). Ver stj-sumula-83."
+ },
+ "stf-sumula-288": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-29": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-290": {
+  "assunto": "Embargos de divergência"
+ },
+ "stf-sumula-291": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-293": {
+  "assunto": "Embargos infrigentes"
+ },
+ "stf-sumula-294": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-295": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-296": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-297": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-298": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-3": {
+  "assunto": "Poder legislativo"
+ },
+ "stf-sumula-30": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-301": {
+  "assunto": "Crimes de responsabilidade dos prefeitos"
+ },
+ "stf-sumula-302": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-303": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Imunidades"
+ },
+ "stf-sumula-305": {
+  "assunto": "Casamento e divórcio"
+ },
+ "stf-sumula-306": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-308": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-309": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-31": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-317": {
+  "assunto": "Embargos de declaração"
+ },
+ "stf-sumula-318": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-319": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-32": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-321": {
+  "situacao": "cancelada",
+  "nota": "Cancelada (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-323": {
+  "assunto": "Cobrança do tributo por vias oblíquas (Sanções políticas)"
+ },
+ "stf-sumula-324": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-326": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-328": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-329": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-33": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-332": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-333": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-334": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-338": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-34": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Servidores públicos"
+ },
+ "stf-sumula-341": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Responsabilidade civil"
+ },
+ "stf-sumula-342": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-345": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-346": {
+  "assunto": "Princípios administrativos"
+ },
+ "stf-sumula-348": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-35": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Acidente do trabalho"
+ },
+ "stf-sumula-350": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-352": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Nulidades"
+ },
+ "stf-sumula-353": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Embargos de divergência"
+ },
+ "stf-sumula-354": {
+  "assunto": "Embargos infrigentes"
+ },
+ "stf-sumula-357": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-358": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-360": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-361": {
+  "assunto": "Nulidades"
+ },
+ "stf-sumula-362": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-363": {
+  "assunto": "Competência pelo foro da situação da coisa"
+ },
+ "stf-sumula-364": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-367": {
+  "assunto": "Extradição"
+ },
+ "stf-sumula-368": {
+  "assunto": "Embargos infrigentes"
+ },
+ "stf-sumula-369": {
+  "superada_por": [
+   "stj-sumula-13"
+  ],
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito). Ver stj-sumula-13."
+ },
+ "stf-sumula-37": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-370": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-373": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-374": {
+  "assunto": "Locação"
+ },
+ "stf-sumula-375": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-376": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-379": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-38": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-381": {
+  "assunto": "Homologação de sentença estrangeira"
+ },
+ "stf-sumula-382": {
+  "assunto": "União estável"
+ },
+ "stf-sumula-383": {
+  "assunto": "Prescrição"
+ },
+ "stf-sumula-384": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-385": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-386": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Direito autoral"
+ },
+ "stf-sumula-39": {
+  "assunto": "Servidores públicos"
+ },
+ "stf-sumula-390": {
+  "assunto": "Livros comerciais"
+ },
+ "stf-sumula-391": {
+  "assunto": "Usucapião"
+ },
+ "stf-sumula-396": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-398": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Competência"
+ },
+ "stf-sumula-404": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-406": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-408": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-409": {
+  "assunto": "Locação"
+ },
+ "stf-sumula-41": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-410": {
+  "assunto": "Locação"
+ },
+ "stf-sumula-414": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Direitos de vizinhança"
+ },
+ "stf-sumula-418": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-419": {
+  "assunto": "Competências legislativas"
+ },
+ "stf-sumula-42": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-420": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-422": {
+  "assunto": "Medida de segurança"
+ },
+ "stf-sumula-426": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-427": {
+  "situacao": "cancelada",
+  "nota": "Cancelada (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-43": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-434": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-435": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-436": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-437": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-438": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-44": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Servidores públicos"
+ },
+ "stf-sumula-440": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-441": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-443": {
+  "assunto": "Prescrição"
+ },
+ "stf-sumula-444": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-445": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-446": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-447": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Sucessões"
+ },
+ "stf-sumula-448": {
+  "assunto": "Assistente de acusação"
+ },
+ "stf-sumula-449": {
+  "assunto": "Valor da causa"
+ },
+ "stf-sumula-45": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-452": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-455": {
+  "assunto": "Embargos infrigentes"
+ },
+ "stf-sumula-46": {
+  "assunto": "Poder judiciário"
+ },
+ "stf-sumula-460": {
+  "assunto": "Insalubridade"
+ },
+ "stf-sumula-468": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-469": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-471": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-472": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-473": {
+  "assunto": "Princípios administrativos"
+ },
+ "stf-sumula-475": {
+  "assunto": "Desapropriação"
+ },
+ "stf-sumula-477": {
+  "assunto": "Bens públicos"
+ },
+ "stf-sumula-478": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-479": {
+  "assunto": "Bens públicos"
+ },
+ "stf-sumula-48": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Servidores públicos"
+ },
+ "stf-sumula-481": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-482": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-483": {
+  "assunto": "Locação"
+ },
+ "stf-sumula-484": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Locação"
+ },
+ "stf-sumula-485": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-486": {
+  "assunto": "Locação"
+ },
+ "stf-sumula-487": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-488": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Locação"
+ },
+ "stf-sumula-49": {
+  "assunto": "Sucessões"
+ },
+ "stf-sumula-490": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-491": {
+  "assunto": "Responsabilidade civil"
+ },
+ "stf-sumula-492": {
+  "assunto": "Responsabilidade civil"
+ },
+ "stf-sumula-493": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Dano moral"
+ },
+ "stf-sumula-494": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Compra e venda"
+ },
+ "stf-sumula-498": {
+  "assunto": "Competência da justiça estadual"
+ },
+ "stf-sumula-5": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-50": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-500": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Processo cautelar"
+ },
+ "stf-sumula-502": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Valor da causa"
+ },
+ "stf-sumula-504": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-506": {
+  "situacao": "cancelada",
+  "nota": "Cancelada (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-507": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-509": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-51": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-511": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-518": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-519": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Execução fiscal"
+ },
+ "stf-sumula-52": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-520": {
+  "assunto": "Medida de segurança"
+ },
+ "stf-sumula-521": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-525": {
+  "assunto": "Medida de segurança"
+ },
+ "stf-sumula-526": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-527": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-53": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-531": {
+  "assunto": "Salário"
+ },
+ "stf-sumula-532": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-533": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-534": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-535": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-536": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-537": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-538": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-539": {
+  "assunto": "IPTU"
+ },
+ "stf-sumula-54": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-540": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-541": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-542": {
+  "assunto": "Sucessões"
+ },
+ "stf-sumula-543": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-544": {
+  "assunto": "Isenções"
+ },
+ "stf-sumula-545": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-547": {
+  "assunto": "Cobrança do tributo por vias oblíquas (Sanções políticas)"
+ },
+ "stf-sumula-548": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-550": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-551": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-552": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-553": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-556": {
+  "assunto": "Competência da justiça federal"
+ },
+ "stf-sumula-557": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-558": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-559": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-56": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-560": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-563": {
+  "assunto": "Execução fiscal"
+ },
+ "stf-sumula-564": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-565": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-566": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-568": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Inquérito policial"
+ },
+ "stf-sumula-569": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "ICMS"
+ },
+ "stf-sumula-570": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-571": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-572": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-573": {
+  "assunto": "ICMS"
+ },
+ "stf-sumula-574": {
+  "assunto": "ICMS"
+ },
+ "stf-sumula-575": {
+  "assunto": "GATT"
+ },
+ "stf-sumula-576": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-577": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "ICMS"
+ },
+ "stf-sumula-578": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-579": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-58": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-580": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-581": {
+  "assunto": "Isenções"
+ },
+ "stf-sumula-582": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-583": {
+  "assunto": "IPTU"
+ },
+ "stf-sumula-585": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-589": {
+  "assunto": "IPTU"
+ },
+ "stf-sumula-59": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Extradição e estrangeiros"
+ },
+ "stf-sumula-597": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-60": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-601": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-602": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-604": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-605": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Crime continuado"
+ },
+ "stf-sumula-607": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-61": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-611": {
+  "assunto": "Lei nova favorável"
+ },
+ "stf-sumula-612": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Súmulas superadas"
+ },
+ "stf-sumula-615": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-618": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-619": {
+  "assunto": "Direitos e garantias fundamentais"
+ },
+ "stf-sumula-62": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-620": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-621": {
+  "superada_por": [
+   "stj-sumula-84"
+  ],
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito). Ver stj-sumula-84."
+ },
+ "stf-sumula-622": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-628": {
+  "assunto": "Poder judiciário"
+ },
+ "stf-sumula-63": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Extradição e estrangeiros"
+ },
+ "stf-sumula-639": {
+  "superada_por": [
+   "stf-sumula-288"
+  ],
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito). Ver stf-sumula-288."
+ },
+ "stf-sumula-64": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-644": {
+  "assunto": "Prerrogativas Processuais da fazenda pública"
+ },
+ "stf-sumula-645": {
+  "assunto": "Competências legislativas"
+ },
+ "stf-sumula-648": {
+  "assunto": "Juros e correção monetária"
+ },
+ "stf-sumula-649": {
+  "assunto": "Poder judiciário"
+ },
+ "stf-sumula-65": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-650": {
+  "superada_por": [
+   "stf-tema_rg-1031"
+  ],
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito). Ver stf-tema_rg-1031.",
+  "assunto": "Bens públicos"
+ },
+ "stf-sumula-654": {
+  "assunto": "Direitos e garantias fundamentais"
+ },
+ "stf-sumula-660": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-663": {
+  "assunto": "ISS"
+ },
+ "stf-sumula-667": {
+  "assunto": "Direitos e garantias fundamentais"
+ },
+ "stf-sumula-67": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-68": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-689": {
+  "assunto": "Competência da justiça federal"
+ },
+ "stf-sumula-69": {
+  "assunto": "Competências tributárias"
+ },
+ "stf-sumula-690": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-697": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-698": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-699": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Recursos"
+ },
+ "stf-sumula-7": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-70": {
+  "assunto": "Cobrança do tributo por vias oblíquas (Sanções políticas)"
+ },
+ "stf-sumula-701": {
+  "assunto": "Mandado de segurança"
+ },
+ "stf-sumula-703": {
+  "assunto": "Crimes de responsabilidade dos prefeitos"
+ },
+ "stf-sumula-71": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-710": {
+  "assunto": "Prazos"
+ },
+ "stf-sumula-718": {
+  "assunto": "Fixação do regime prisional"
+ },
+ "stf-sumula-72": {
+  "assunto": "Impedimentos"
+ },
+ "stf-sumula-722": {
+  "assunto": "Competências legislativas"
+ },
+ "stf-sumula-724": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-726": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-729": {
+  "assunto": "Tutela provisória"
+ },
+ "stf-sumula-73": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-734": {
+  "assunto": "Reclamação constitucional"
+ },
+ "stf-sumula-74": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-76": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-77": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Imposto de Renda e IPI"
+ },
+ "stf-sumula-78": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-79": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-80": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Locação"
+ },
+ "stf-sumula-81": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-82": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-83": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-84": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Imposto de Renda e IPI"
+ },
+ "stf-sumula-85": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-86": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Taxas e contribuição de melhoria"
+ },
+ "stf-sumula-87": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-88": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-89": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Taxas e contribuição de melhoria"
+ },
+ "stf-sumula-9": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-90": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-91": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-92": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-94": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-95": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-96": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-97": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contribuições"
+ },
+ "stf-sumula-98": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sumula-99": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stf-sv-1": {
+  "assunto": "Organização do Estado e federação"
+ },
+ "stf-sv-10": {
+  "assunto": "Recursos"
+ },
+ "stf-sv-21": {
+  "assunto": "Organização do Estado e federação"
+ },
+ "stf-sv-28": {
+  "assunto": "Organização do Estado e federação"
+ },
+ "stf-sv-38": {
+  "assunto": "Competências legislativas"
+ },
+ "stf-sv-39": {
+  "assunto": "Competências legislativas"
+ },
+ "stf-tema_rg-1017": {
+  "assunto": "Pena: aplicação, regimes e execução"
+ },
+ "stf-tema_rg-1042": {
+  "assunto": "Taxas e contribuição de melhoria"
+ },
+ "stf-tema_rg-1170": {
+  "assunto": "Taxas e contribuição de melhoria"
+ },
+ "stf-tema_rg-425": {
+  "assunto": "Servidores públicos"
+ },
+ "stf-tema_rg-458": {
+  "assunto": "Serviços públicos e transporte"
+ },
+ "stf-tema_rg-464": {
+  "assunto": "Contribuições"
+ },
+ "stf-tema_rg-675": {
+  "assunto": "Contratos"
+ },
+ "stf-tema_rg-732": {
+  "assunto": "Execução fiscal e processo tributário"
+ },
+ "stj-repetitivo-1000": {
+  "assunto": "Processo cautelar"
+ },
+ "stj-repetitivo-101": {
+  "assunto": "Imposto de Renda e IPI"
+ },
+ "stj-repetitivo-1014": {
+  "assunto": "Imposto de Renda e IPI"
+ },
+ "stj-repetitivo-1053": {
+  "assunto": "Benefícios do RGPS"
+ },
+ "stj-repetitivo-1058": {
+  "relacionadas": [
+   "stj-repetitivo-1094",
+   "stj-repetitivo-1127",
+   "stj-repetitivo-1308",
+   "stj-repetitivo-1326",
+   "stj-repetitivo-322",
+   "stj-repetitivo-584",
+   "stj-repetitivo-599",
+   "stj-repetitivo-615",
+   "stj-repetitivo-647",
+   "stj-sumula-570",
+   "stj-sumula-595"
+  ]
+ },
+ "stj-repetitivo-109": {
+  "assunto": "FGTS"
+ },
+ "stj-repetitivo-1090": {
+  "assunto": "Benefícios do RGPS"
+ },
+ "stj-repetitivo-1094": {
+  "relacionadas": [
+   "stj-repetitivo-1127",
+   "stj-repetitivo-1308",
+   "stj-repetitivo-1326",
+   "stj-repetitivo-322",
+   "stj-repetitivo-584",
+   "stj-repetitivo-599",
+   "stj-repetitivo-615",
+   "stj-repetitivo-647",
+   "stj-sumula-570",
+   "stj-sumula-595"
+  ]
+ },
+ "stj-repetitivo-1095": {
+  "assunto": "Contratos bancários"
+ },
+ "stj-repetitivo-1097": {
+  "assunto": "Processo administrativo"
+ },
+ "stj-repetitivo-110": {
+  "assunto": "FGTS"
+ },
+ "stj-repetitivo-111": {
+  "assunto": "FGTS"
+ },
+ "stj-repetitivo-1127": {
+  "assunto": "Direito do consumidor",
+  "relacionadas": [
+   "stj-repetitivo-1308",
+   "stj-repetitivo-1326",
+   "stj-repetitivo-322",
+   "stj-repetitivo-584",
+   "stj-repetitivo-599",
+   "stj-repetitivo-615",
+   "stj-repetitivo-647",
+   "stj-sumula-570",
+   "stj-sumula-595"
+  ]
+ },
+ "stj-repetitivo-1199": {
+  "assunto": "Bens públicos e intervenção na propriedade"
+ },
+ "stj-repetitivo-123": {
+  "assunto": "Processo administrativo"
+ },
+ "stj-repetitivo-124": {
+  "assunto": "Processo administrativo"
+ },
+ "stj-repetitivo-1255": {
+  "assunto": "Pena: aplicação, regimes e execução"
+ },
+ "stj-repetitivo-1291": {
+  "assunto": "Benefícios do RGPS"
+ },
+ "stj-repetitivo-1308": {
+  "assunto": "Direito do consumidor",
+  "relacionadas": [
+   "stj-repetitivo-1326",
+   "stj-repetitivo-322",
+   "stj-repetitivo-584",
+   "stj-repetitivo-599",
+   "stj-repetitivo-615",
+   "stj-repetitivo-647",
+   "stj-sumula-570",
+   "stj-sumula-595"
+  ]
+ },
+ "stj-repetitivo-1326": {
+  "relacionadas": [
+   "stj-repetitivo-322",
+   "stj-repetitivo-584",
+   "stj-repetitivo-599",
+   "stj-repetitivo-615",
+   "stj-repetitivo-647",
+   "stj-sumula-570",
+   "stj-sumula-595"
+  ]
+ },
+ "stj-repetitivo-1340": {
+  "assunto": "Ordem social: saúde, educação, cultura"
+ },
+ "stj-repetitivo-1398": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-140": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-1438": {
+  "assunto": "Ação penal e investigação"
+ },
+ "stj-repetitivo-1439": {
+  "assunto": "Ação penal e investigação"
+ },
+ "stj-repetitivo-145": {
+  "assunto": "Ação rescisória e coisa julgada"
+ },
+ "stj-repetitivo-146": {
+  "assunto": "Poderes e atos administrativos"
+ },
+ "stj-repetitivo-149": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-152": {
+  "assunto": "Partes, litisconsórcio e intervenção"
+ },
+ "stj-repetitivo-153": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-154": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-155": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-165": {
+  "assunto": "DRAWBACK"
+ },
+ "stj-repetitivo-17": {
+  "assunto": "Reexame necessário"
+ },
+ "stj-repetitivo-181": {
+  "assunto": "Conselhos profissionais"
+ },
+ "stj-repetitivo-203": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-207": {
+  "assunto": "FGTS"
+ },
+ "stj-repetitivo-208": {
+  "assunto": "FGTS"
+ },
+ "stj-repetitivo-223": {
+  "assunto": "FGTS"
+ },
+ "stj-repetitivo-224": {
+  "assunto": "FGTS"
+ },
+ "stj-repetitivo-238": {
+  "assunto": "Simples"
+ },
+ "stj-repetitivo-244": {
+  "assunto": "Bens públicos e intervenção na propriedade"
+ },
+ "stj-repetitivo-257": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-291": {
+  "assunto": "Prazos, atos e custas"
+ },
+ "stj-repetitivo-322": {
+  "assunto": "Direito do consumidor",
+  "relacionadas": [
+   "stj-repetitivo-584",
+   "stj-repetitivo-599",
+   "stj-repetitivo-615",
+   "stj-repetitivo-647",
+   "stj-sumula-570",
+   "stj-sumula-595"
+  ]
+ },
+ "stj-repetitivo-33": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-333": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-34": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-369": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-37": {
+  "assunto": "Bancos de dados e cadastros de consumidores"
+ },
+ "stj-repetitivo-38": {
+  "assunto": "Bancos de dados e cadastros de consumidores"
+ },
+ "stj-repetitivo-406": {
+  "assunto": "FGTS"
+ },
+ "stj-repetitivo-41": {
+  "assunto": "Bancos de dados e cadastros de consumidores"
+ },
+ "stj-repetitivo-417": {
+  "assunto": "Bens públicos e intervenção na propriedade"
+ },
+ "stj-repetitivo-42": {
+  "assunto": "Recursos"
+ },
+ "stj-repetitivo-441": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-47": {
+  "assunto": "Processo cautelar"
+ },
+ "stj-repetitivo-493": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-494": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-495": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-549": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-564": {
+  "assunto": "Títulos de crédito"
+ },
+ "stj-repetitivo-565": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-584": {
+  "assunto": "Direito do consumidor",
+  "relacionadas": [
+   "stj-repetitivo-599",
+   "stj-repetitivo-615",
+   "stj-repetitivo-647",
+   "stj-sumula-595"
+  ]
+ },
+ "stj-repetitivo-599": {
+  "assunto": "Direito do consumidor",
+  "relacionadas": [
+   "stj-repetitivo-615",
+   "stj-repetitivo-647",
+   "stj-sumula-570",
+   "stj-sumula-595"
+  ]
+ },
+ "stj-repetitivo-612": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-615": {
+  "assunto": "Direito do consumidor",
+  "relacionadas": [
+   "stj-repetitivo-647",
+   "stj-sumula-570",
+   "stj-sumula-595"
+  ]
+ },
+ "stj-repetitivo-636": {
+  "assunto": "Execução e cumprimento de sentença"
+ },
+ "stj-repetitivo-638": {
+  "assunto": "Comprovação de atividade rural"
+ },
+ "stj-repetitivo-647": {
+  "assunto": "Direito do consumidor",
+  "relacionadas": [
+   "stj-sumula-570",
+   "stj-sumula-595"
+  ]
+ },
+ "stj-repetitivo-65": {
+  "assunto": "Bens públicos e intervenção na propriedade"
+ },
+ "stj-repetitivo-66": {
+  "assunto": "Bens públicos e intervenção na propriedade"
+ },
+ "stj-repetitivo-67": {
+  "assunto": "Bens públicos e intervenção na propriedade"
+ },
+ "stj-repetitivo-69": {
+  "assunto": "Bens públicos e intervenção na propriedade"
+ },
+ "stj-repetitivo-71": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-711": {
+  "assunto": "FGTS"
+ },
+ "stj-repetitivo-714": {
+  "assunto": "Execução fiscal e processo tributário"
+ },
+ "stj-repetitivo-715": {
+  "assunto": "Conselhos profissionais"
+ },
+ "stj-repetitivo-72": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-727": {
+  "assunto": "Conselhos profissionais"
+ },
+ "stj-repetitivo-736": {
+  "assunto": "Responsabilidade civil"
+ },
+ "stj-repetitivo-74": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-75": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-77": {
+  "assunto": "Cobrança de tarifas de serviços"
+ },
+ "stj-repetitivo-78": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-922": {
+  "assunto": "Dano moral"
+ },
+ "stj-repetitivo-932": {
+  "assunto": "Servidores públicos"
+ },
+ "stj-repetitivo-945": {
+  "assunto": "Prescrição e decadência"
+ },
+ "stj-repetitivo-963": {
+  "assunto": "Competência de justiça estadual"
+ },
+ "stj-repetitivo-983": {
+  "assunto": "Pena: aplicação, regimes e execução"
+ },
+ "stj-sumula-100": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Imunidades"
+ },
+ "stj-sumula-102": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-11": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-110": {
+  "assunto": "Processo judicial previdenciário"
+ },
+ "stj-sumula-111": {
+  "assunto": "Processo judicial previdenciário"
+ },
+ "stj-sumula-119": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-12": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-120": {
+  "assunto": "Conselhos profissionais"
+ },
+ "stj-sumula-127": {
+  "assunto": "Cobrança do tributo por vias oblíquas (Sanções políticas)"
+ },
+ "stj-sumula-144": {
+  "assunto": "Precatórios"
+ },
+ "stj-sumula-15": {
+  "assunto": "Competência de justiça estadual"
+ },
+ "stj-sumula-154": {
+  "assunto": "FGTS"
+ },
+ "stj-sumula-159": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-161": {
+  "assunto": "Competência de justiça estadual"
+ },
+ "stj-sumula-164": {
+  "assunto": "Crimes de responsabilidade dos prefeitos"
+ },
+ "stj-sumula-168": {
+  "assunto": "Embargos de divergência"
+ },
+ "stj-sumula-169": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-172": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-181": {
+  "assunto": "Ação declaratória"
+ },
+ "stj-sumula-184": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-186": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-187": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-194": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-195": {
+  "assunto": "Embargos de terceiro"
+ },
+ "stj-sumula-2": {
+  "assunto": "Direitos e garantias fundamentais"
+ },
+ "stj-sumula-207": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-210": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "FGTS"
+ },
+ "stj-sumula-216": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-219": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-22": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-222": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-226": {
+  "assunto": "Recursos"
+ },
+ "stj-sumula-228": {
+  "assunto": "Direito autoral"
+ },
+ "stj-sumula-235": {
+  "assunto": "Conexão"
+ },
+ "stj-sumula-239": {
+  "assunto": "Compromisso de compra e venda"
+ },
+ "stj-sumula-240": {
+  "assunto": "Abandono da causa pelo autor"
+ },
+ "stj-sumula-242": {
+  "assunto": "Processo judicial previdenciário"
+ },
+ "stj-sumula-244": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-245": {
+  "assunto": "Obrigações"
+ },
+ "stj-sumula-247": {
+  "assunto": "Contratos bancários"
+ },
+ "stj-sumula-249": {
+  "assunto": "FGTS"
+ },
+ "stj-sumula-250": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-252": {
+  "assunto": "FGTS"
+ },
+ "stj-sumula-255": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-261": {
+  "assunto": "Direito autoral"
+ },
+ "stj-sumula-263": {
+  "assunto": "Alienação fiduciária"
+ },
+ "stj-sumula-267": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-271": {
+  "assunto": "Partes, litisconsórcio e intervenção"
+ },
+ "stj-sumula-273": {
+  "assunto": "Carta precatória"
+ },
+ "stj-sumula-275": {
+  "assunto": "Conselhos profissionais"
+ },
+ "stj-sumula-276": {
+  "superada_por": [
+   "stj-sumula-508"
+  ]
+ },
+ "stj-sumula-28": {
+  "assunto": "Contratos bancários"
+ },
+ "stj-sumula-284": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Contratos bancários"
+ },
+ "stj-sumula-289": {
+  "assunto": "Previdência privada"
+ },
+ "stj-sumula-292": {
+  "assunto": "Ação monitória"
+ },
+ "stj-sumula-293": {
+  "assunto": "Alienação fiduciária"
+ },
+ "stj-sumula-294": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-299": {
+  "assunto": "Títulos de crédito"
+ },
+ "stj-sumula-30": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-304": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Direitos e garantias fundamentais"
+ },
+ "stj-sumula-305": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-306": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-308": {
+  "assunto": "Hipoteca"
+ },
+ "stj-sumula-311": {
+  "assunto": "Precatórios"
+ },
+ "stj-sumula-313": {
+  "assunto": "Dano moral"
+ },
+ "stj-sumula-318": {
+  "assunto": "Liquidez da sentença"
+ },
+ "stj-sumula-32": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-320": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-321": {
+  "superada_por": [
+   "stj-sumula-563"
+  ],
+  "assunto": "Aplicação do CDC"
+ },
+ "stj-sumula-323": {
+  "assunto": "Bancos de dados e cadastros de consumidores"
+ },
+ "stj-sumula-33": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-339": {
+  "assunto": "Ação monitória"
+ },
+ "stj-sumula-343": {
+  "superada_por": [
+   "stf-sv-5"
+  ]
+ },
+ "stj-sumula-348": {
+  "superada_por": [
+   "stj-sumula-428"
+  ]
+ },
+ "stj-sumula-349": {
+  "assunto": "Competência da justiça federal"
+ },
+ "stj-sumula-35": {
+  "assunto": "Contrato de consórcio"
+ },
+ "stj-sumula-353": {
+  "assunto": "FGTS"
+ },
+ "stj-sumula-355": {
+  "assunto": "Refis"
+ },
+ "stj-sumula-356": {
+  "assunto": "Cobrança de tarifas de serviços"
+ },
+ "stj-sumula-357": {
+  "situacao": "cancelada",
+  "nota": "Cancelada (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-359": {
+  "assunto": "Bancos de dados e cadastros de consumidores"
+ },
+ "stj-sumula-369": {
+  "assunto": "Alienação fiduciária"
+ },
+ "stj-sumula-372": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Processo cautelar"
+ },
+ "stj-sumula-384": {
+  "assunto": "Ação monitória"
+ },
+ "stj-sumula-385": {
+  "assunto": "Dano moral"
+ },
+ "stj-sumula-39": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-390": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito).",
+  "assunto": "Reexame necessário"
+ },
+ "stj-sumula-398": {
+  "assunto": "FGTS"
+ },
+ "stj-sumula-4": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-407": {
+  "assunto": "Cobrança de tarifas de serviços"
+ },
+ "stj-sumula-408": {
+  "superada_por": [
+   "stj-sumula-618",
+   "stf-cc-adi-2332"
+  ]
+ },
+ "stj-sumula-412": {
+  "assunto": "Cobrança de tarifas de serviços"
+ },
+ "stj-sumula-413": {
+  "assunto": "Conselhos profissionais"
+ },
+ "stj-sumula-419": {
+  "assunto": "Direitos e garantias fundamentais"
+ },
+ "stj-sumula-420": {
+  "assunto": "Embargos de divergência"
+ },
+ "stj-sumula-422": {
+  "assunto": "Bancos e planos de saúde"
+ },
+ "stj-sumula-445": {
+  "assunto": "FGTS"
+ },
+ "stj-sumula-446": {
+  "assunto": "Certidão negativa"
+ },
+ "stj-sumula-448": {
+  "assunto": "Simples"
+ },
+ "stj-sumula-45": {
+  "assunto": "Reexame necessário"
+ },
+ "stj-sumula-452": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-453": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-454": {
+  "assunto": "Bancos e planos de saúde"
+ },
+ "stj-sumula-459": {
+  "assunto": "FGTS"
+ },
+ "stj-sumula-462": {
+  "assunto": "Honorários advocáticos e despesas processuais"
+ },
+ "stj-sumula-467": {
+  "assunto": "Prescrição e decadência"
+ },
+ "stj-sumula-469": {
+  "superada_por": [
+   "stj-sumula-608"
+  ]
+ },
+ "stj-sumula-47": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-472": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-479": {
+  "assunto": "Contratos bancários"
+ },
+ "stj-sumula-485": {
+  "assunto": "Arbitragem"
+ },
+ "stj-sumula-49": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-490": {
+  "assunto": "Reexame necessário"
+ },
+ "stj-sumula-50": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-502": {
+  "assunto": "Violação de direito autoral"
+ },
+ "stj-sumula-505": {
+  "assunto": "Competência de justiça estadual"
+ },
+ "stj-sumula-506": {
+  "assunto": "Competência de justiça estadual"
+ },
+ "stj-sumula-514": {
+  "assunto": "FGTS"
+ },
+ "stj-sumula-519": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-52": {
+  "assunto": "Prisão"
+ },
+ "stj-sumula-521": {
+  "superada_por": [
+   "stf-cc-adi-3150"
+  ],
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito). Ver stf-cc-adi-3150.",
+  "assunto": "Execução da pena de multa"
+ },
+ "stj-sumula-522": {
+  "assunto": "Falsa identidade"
+ },
+ "stj-sumula-525": {
+  "assunto": "Organização administrativa"
+ },
+ "stj-sumula-531": {
+  "assunto": "Títulos de crédito"
+ },
+ "stj-sumula-533": {
+  "superada_por": [
+   "stj-repetitivo-941"
+  ],
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito). Ver stj-repetitivo-941."
+ },
+ "stj-sumula-543": {
+  "assunto": "Proteção contratual"
+ },
+ "stj-sumula-548": {
+  "assunto": "Bancos de dados e cadastros de consumidores"
+ },
+ "stj-sumula-553": {
+  "assunto": "Competência de justiça estadual"
+ },
+ "stj-sumula-557": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-561": {
+  "assunto": "Conselhos profissionais"
+ },
+ "stj-sumula-563": {
+  "assunto": "Aplicação do CDC"
+ },
+ "stj-sumula-564": {
+  "assunto": "Alienação fiduciária"
+ },
+ "stj-sumula-569": {
+  "assunto": "DRAWBACK"
+ },
+ "stj-sumula-57": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-570": {
+  "assunto": "Competência da justiça federal",
+  "relacionadas": [
+   "stj-sumula-595"
+  ]
+ },
+ "stj-sumula-571": {
+  "assunto": "FGTS"
+ },
+ "stj-sumula-572": {
+  "assunto": "Bancos de dados e cadastros de consumidores"
+ },
+ "stj-sumula-574": {
+  "assunto": "Violação de direito autoral"
+ },
+ "stj-sumula-575": {
+  "assunto": "Código de transito brasileiro"
+ },
+ "stj-sumula-577": {
+  "assunto": "Comprovação de atividade rural"
+ },
+ "stj-sumula-578": {
+  "assunto": "FGTS"
+ },
+ "stj-sumula-594": {
+  "assunto": "Alimentos"
+ },
+ "stj-sumula-6": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-60": {
+  "assunto": "Títulos de crédito"
+ },
+ "stj-sumula-602": {
+  "assunto": "Aplicação do CDC"
+ },
+ "stj-sumula-61": {
+  "superada_por": [
+   "stj-sumula-610"
+  ]
+ },
+ "stj-sumula-63": {
+  "assunto": "Direito autoral"
+ },
+ "stj-sumula-633": {
+  "assunto": "Princípios administrativos"
+ },
+ "stj-sumula-64": {
+  "assunto": "Prisão"
+ },
+ "stj-sumula-640": {
+  "assunto": "Direito Aduaneiro"
+ },
+ "stj-sumula-645": {
+  "assunto": "Crimes contra a Administração Pública"
+ },
+ "stj-sumula-646": {
+  "assunto": "Contribuições"
+ },
+ "stj-sumula-647": {
+  "assunto": "Prescrição"
+ },
+ "stj-sumula-664": {
+  "assunto": "Código de transito brasileiro"
+ },
+ "stj-sumula-669": {
+  "assunto": "Crimes do ECA"
+ },
+ "stj-sumula-70": {
+  "situacao": "superada",
+  "nota": "Superada em parte pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-71": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-72": {
+  "assunto": "Contratos bancários"
+ },
+ "stj-sumula-75": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-76": {
+  "assunto": "Compromisso de compra e venda"
+ },
+ "stj-sumula-8": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-80": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-81": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-82": {
+  "assunto": "Competência da justiça federal"
+ },
+ "stj-sumula-84": {
+  "assunto": "Embargos de terceiro"
+ },
+ "stj-sumula-85": {
+  "assunto": "Prescrição"
+ },
+ "stj-sumula-87": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-88": {
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito)."
+ },
+ "stj-sumula-9": {
+  "superada_por": [
+   "stj-sumula-347"
+  ],
+  "situacao": "superada",
+  "nota": "Superada pela jurisprudência posterior ou por mudança legislativa (conferido no Buscador Dizer o Direito). Ver stj-sumula-347."
+ },
+ "stj-sumula-92": {
+  "assunto": "Contratos bancários"
+ }
+}

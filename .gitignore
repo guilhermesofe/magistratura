@@ -1,0 +1,10 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/gen
+*.db
+*.tsbuildinfo
+public/ort/
+__pycache__/
+public/castelo-teste.glb
+acervo/

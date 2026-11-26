@@ -1,0 +1,730 @@
+import { BotoesPaineis, Quadro, alternar, grade, type IdPainel } from "./TelaDividida";
+import { Fragment, useCallback, useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import * as pdfjs from "pdfjs-dist";
+import type { PDFDocumentProxy } from "pdfjs-dist";
+import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
+import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRightClose, PanelRightOpen, Search, Tags, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
+import type { Arquivo, Marcacao, NotaPdf } from "../db";
+import { citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
+import InfoInstrumento from "./InfoInstrumento";
+import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
+import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
+import { ancorar, type Ancora, type PaginaTexto } from "../ancoras";
+import { MATERIAL } from "../materiais";
+
+pdfjs.GlobalWorkerOptions.workerSrc = workerUrl;
+
+const ZOOM = [0.6, 0.8, 1, 1.25, 1.5, 2];
+
+/** Cores do marca-texto (com transparência, para o texto continuar legível por baixo), cada uma com uma função. */
+const CORES: Record<string, { nome: string; fundo: string; funcao: string }> = {
+  amarelo: { nome: "Amarelo", fundo: "rgba(255, 221, 0, 0.42)", funcao: "Conceito / ideia central" },
+  verde: { nome: "Verde", fundo: "rgba(80, 220, 100, 0.38)", funcao: "Lei / artigo" },
+  rosa: { nome: "Rosa", fundo: "rgba(255, 105, 180, 0.36)", funcao: "Jurisprudência / súmula" },
+  azul: { nome: "Azul", fundo: "rgba(80, 170, 255, 0.36)", funcao: "Exceção, prazo ou pegadinha" },
+};
+type Ferramenta = { tipo: "nenhuma" } | { tipo: "marcar"; cor: string } | { tipo: "apagar" } | { tipo: "nota" } | { tipo: "seta"; cor: string };
+/**
+ * Setas ficam na tabela de marcações com cor "seta" (vermelha, a original) ou "seta:<cor>":
+ * (x, y) é a ponta de saída e (w, h) o deslocamento até a ponta da flecha.
+ */
+const SETA = "seta";
+const CORES_SETA: Record<string, { nome: string; tinta: string }> = {
+  vermelho: { nome: "Vermelha", tinta: "#c0392b" },
+  azul: { nome: "Azul", tinta: "#1f6fd1" },
+  verde: { nome: "Verde", tinta: "#1e8e4e" },
+  laranja: { nome: "Laranja", tinta: "#e67e22" },
+  preto: { nome: "Preta", tinta: "#222222" },
+};
+const ehSeta = (cor: string) => cor === SETA || cor.startsWith(`${SETA}:`);
+const tintaDaSeta = (cor: string) => CORES_SETA[cor.slice(SETA.length + 1)]?.tinta ?? CORES_SETA.vermelho.tinta;
+const corDeSeta = (c: string) => (c === "vermelho" ? SETA : `${SETA}:${c}`);
+
+/** Preferências do leitor guardadas neste computador. */
+function lerLocal<T>(chave: string, padrao: T): T {
+  try { const v = localStorage.getItem(chave); return v ? (JSON.parse(v) as T) : padrao; } catch { return padrao; }
+}
+function gravarLocal(chave: string, valor: unknown) {
+  try { localStorage.setItem(chave, JSON.stringify(valor)); } catch { /* sem armazenamento */ }
+}
+
+const ESTILO_EXTRA = {
+  curiosidade: { rotulo: "Curiosidade", Icone: Lightbulb, cor: "border-brass bg-brass/10" },
+  mnemonico: { rotulo: "Mnemônico", Icone: Sparkles, cor: "border-q4 bg-q4/10" },
+  termo: { rotulo: "Termo", Icone: BookA, cor: "border-ink-3 bg-sunken" },
+  jurisprudencia: { rotulo: "Jurisprudência", Icone: Scale, cor: "border-q4 bg-q4/10" },
+} as const;
+
+/** Estilo da caixa; decisão superada ou cancelada fica em vermelho, com o aviso no rótulo. */
+function estiloDe(extra: Ancora["extra"]) {
+  const e = ESTILO_EXTRA[extra.tipo];
+  const d = extra.decisao;
+  if (!d) return e;
+  const rotulo = `${d.tribunal} · ${ROTULO_TIPO[d.tipo]}${superada(d.situacao) ? ` · ${ROTULO_SITUACAO[d.situacao].toUpperCase()}` : ""}`;
+  return { ...e, rotulo, cor: superada(d.situacao) ? "border-q1 bg-q1/10" : e.cor };
+}
+
+/**
+ * Leitor embutido: renderiza cada página só quando ela entra na tela.
+ * Abre num portal no <body> para cobrir a janela inteira, mesmo quando chamado
+ * de dentro de um elemento animado (que prenderia o position: fixed).
+ */
+export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFechar }: {
+  arquivo: Arquivo;
+  titulo: string;
+  carregar: () => Promise<ArrayBuffer>;
+  onAbrirFora: () => void;
+  onFechar: () => void;
+}) {
+  // Apostilas abertas a partir desta (biblioteca ou citação): a última da pilha é a que aparece; "Voltar" desempilha
+  const [pilha, setPilha] = useState<{ arquivo: Arquivo; titulo: string; pagina: number }[]>([]);
+  const topo = pilha[pilha.length - 1];
+  const [paginaBase, setPaginaBase] = useState(1);
+  const carregarOutra = useCallback(() => lerArquivo(topo!.arquivo), [topo?.arquivo.arquivo]);
+  async function abrir(arquivoId: number, pagina = 1) {
+    if (arquivoId === (topo?.arquivo ?? arquivo).id) {
+      if (topo) setPilha((l) => [...l.slice(0, -1), { ...topo, pagina }]); else setPaginaBase(pagina);
+      return;
+    }
+    if (arquivoId === arquivo.id) { setPilha([]); setPaginaBase(pagina); return; }
+    const a = await pdfPorId(arquivoId);
+    if (!a) { window.alert("Essa apostila não está mais na biblioteca."); return; }
+    setPilha((l) => [...l, { arquivo: a, titulo: tituloDoPdf(a), pagina }]);
+  }
+  const anterior = pilha.length > 1 ? pilha[pilha.length - 2].titulo : pilha.length ? titulo : null;
+  return topo
+    ? <LeitorPdf key={`${topo.arquivo.id}-${pilha.length}`} arquivo={topo.arquivo} titulo={topo.titulo} carregar={carregarOutra} paginaInicial={topo.pagina}
+        onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} voltarPara={anterior} onVoltar={() => setPilha((l) => l.slice(0, -1))} />
+    : <LeitorPdf key={arquivo.id} arquivo={arquivo} titulo={titulo} carregar={carregar} paginaInicial={paginaBase}
+        onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} voltarPara={null} onVoltar={() => {}} />;
+}
+
+const tituloDoPdf = (a: PdfDaBiblioteca) => [a.materia, a.curso, a.aula != null ? `Aula ${a.aula}` : null, a.titulo].filter(Boolean).join(" · ");
+
+function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, onAbrirFora, onFechar, onAbrir, voltarPara, onVoltar }: {
+  arquivo: Arquivo;
+  titulo: string;
+  carregar: () => Promise<ArrayBuffer>;
+  paginaInicial: number;
+  onAbrirFora: () => void;
+  onFechar: () => void;
+  onAbrir: (arquivoId: number, pagina?: number) => void;
+  voltarPara: string | null;
+  onVoltar: () => void;
+}) {
+  const [doc, setDoc] = useState<PDFDocumentProxy | null>(null);
+  const [erro, setErro] = useState<string | null>(null);
+  const [nivel, setNivel] = useState(2);
+  // Termos e curiosidades ao lado da página: em cartões ou recolhidos em ícones (preferência lembrada)
+  const [recolhidos, setRecolhidos] = useState(() => { try { return localStorage.getItem("leitor.extras") === "recolhidos"; } catch { return false; } });
+  function alternarExtras() {
+    setRecolhidos((r) => { try { localStorage.setItem("leitor.extras", r ? "abertos" : "recolhidos"); } catch { /* sem armazenamento */ } return !r; });
+  }
+  // Função de cada cor do marca-texto: o padrão pode ser renomeado na legenda
+  const [funcoes, setFuncoes] = useState<Record<string, string>>(() => lerLocal("leitor.funcoes", {}));
+  const funcao = (cor: string) => funcoes[cor]?.trim() || CORES[cor]?.funcao || "";
+  const [legenda, setLegenda] = useState(false);
+  const [corSeta, setCorSeta] = useState<string>(() => lerLocal("leitor.corSeta", "vermelho"));
+  // Anotações: sempre abertas sobre a página, ou só o ícone (preferência lembrada)
+  const [notasVisiveis, setNotasVisiveis] = useState<boolean>(() => lerLocal("leitor.notasVisiveis", false));
+  // Biblioteca dentro da apostila: abrir outra (ou escolher a página a citar numa anotação)
+  const [escolhendo, setEscolhendo] = useState<null | { modo: "abrir" } | { modo: "citar"; inserir: (t: string) => void }>(null);
+  const [citadaEm, setCitadaEm] = useState<(NotaPdf & { arquivo_id: number })[]>([]);
+  const [nomes, setNomes] = useState<Record<number, string>>({});
+  useEffect(() => {
+    citacoesDe(arquivo.id).then(async (l) => {
+      setCitadaEm(l);
+      const n: Record<number, string> = {};
+      for (const id of new Set(l.map((c) => c.arquivo_id))) { const a = await pdfPorId(id); if (a) n[id] = tituloDoPdf(a); }
+      setNomes(n);
+    }).catch(() => setCitadaEm([]));
+  }, [arquivo.id]);
+  const [pagina, setPagina] = useState(paginaInicial);
+  const rolagem = useRef<HTMLDivElement>(null);
+  const [marcas, setMarcas] = useState<Marcacao[]>([]);
+  const [ferramenta, setFerramenta] = useState<Ferramenta>({ tipo: "nenhuma" });
+  // Tela dividida: Vade Mecum, G7, Dizer o Direito e Qconcursos ao lado da apostila (até 4 quadros)
+  const [paineis, setPaineis] = useState<IdPainel[]>([]);
+  const alternarPainel = (p: IdPainel) => setPaineis((l) => alternar(l, p));
+
+  // Marcações salvas deste arquivo (reaparecem toda vez que ele for aberto)
+  useEffect(() => {
+    listarMarcacoes(arquivo.arquivo).then(setMarcas).catch(() => setMarcas([]));
+  }, [arquivo.arquivo]);
+
+  async function marcar(m: Omit<Marcacao, "id" | "arquivo">) {
+    const nova = { ...m, arquivo: arquivo.arquivo };
+    const id = await salvarMarcacao(nova);
+    setMarcas((l) => [...l, { ...nova, id }]);
+  }
+  async function apagar(id: number) {
+    await excluirMarcacao(id);
+    setMarcas((l) => l.filter((x) => x.id !== id));
+  }
+  const [notas, setNotas] = useState<NotaPdf[]>([]);
+  const [ancoras, setAncoras] = useState<Ancora[]>([]);
+  useEffect(() => {
+    listarNotasPdf(arquivo.arquivo).then(setNotas).catch(() => setNotas([]));
+  }, [arquivo.arquivo]);
+  async function gravarNota(n: { id?: number; pagina: number; x: number; y: number; texto: string }) {
+    const id = await salvarNotaPdf({ ...n, arquivo: arquivo.arquivo });
+    const agora = new Date().toISOString().slice(0, 19).replace("T", " ");
+    setNotas((l) => (n.id ? l.map((x) => (x.id === n.id ? { ...x, texto: n.texto, alterado_em: agora } : x)) : [...l, { ...n, id, arquivo: arquivo.arquivo, alterado_em: agora }]));
+  }
+  async function apagarNota(id: number) {
+    await excluirNotaPdf(id);
+    setNotas((l) => l.filter((x) => x.id !== id));
+  }
+
+  // Curiosidades, mnemônicos e termos da aula, presos ao trecho da página que fala deles
+  useEffect(() => {
+    if (!doc) return;
+    let vivo = true;
+    (async () => {
+      const extras = await extrasDoItem(arquivo.item_id);
+      if (!extras.length) return;
+      const paginas: PaginaTexto[] = [];
+      for (let n = 1; n <= doc.numPages && vivo; n++) {
+        const p = await doc.getPage(n);
+        const altura = p.getViewport({ scale: 1 }).height;
+        const conteudo = await p.getTextContent();
+        const porY = new Map<number, string[]>();
+        for (const it of conteudo.items) {
+          if (!("str" in it) || !it.str.trim()) continue;
+          const y = Math.round(it.transform[5] / 3) * 3;
+          porY.set(y, [...(porY.get(y) ?? []), it.str]);
+        }
+        const linhas = [...porY.entries()].sort((a, b) => b[0] - a[0]).map(([y, t]) => ({ y: Math.min(0.97, Math.max(0, 1 - y / altura - 0.012)), texto: t.join(" ") }));
+        paginas.push({ pagina: n, linhas });
+      }
+      if (!vivo) return;
+      const achadas = ancorar(paginas, extras);
+      setAncoras(achadas);
+      // Guarda onde cada decisão aparece, para o grafo de jurisprudência levar até esta página
+      registrarJurisNaApostila(arquivo.id, achadas.flatMap((a) => (a.extra.decisao ? [{ jurisId: a.extra.decisao.id, pagina: a.pagina }] : []))).catch(() => {});
+    })().catch(() => {});
+    return () => { vivo = false; };
+  }, [doc, arquivo.item_id]);
+
+  // Aberta por uma citação: vai direto à página citada
+  useEffect(() => {
+    if (!doc) return;
+    const t = window.setTimeout(() => rolagem.current?.querySelector(`[data-pagina="${paginaInicial}"]`)?.scrollIntoView({ block: "start" }), 150);
+    return () => window.clearTimeout(t);
+  }, [doc, paginaInicial]);
+
+  const paginaAtual = useRef(1);
+  paginaAtual.current = pagina;
+  const paginasMarcadas = [...new Set([...marcas.map((m) => m.pagina), ...notas.map((n) => n.pagina)])].sort((a, b) => a - b);
+  function irPara(n: number) {
+    rolagem.current?.querySelector(`[data-pagina="${n}"]`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  useEffect(() => {
+    let vivo = true;
+    let carregado: PDFDocumentProxy | null = null;
+    carregar()
+      .then((bytes) => pdfjs.getDocument({ data: new Uint8Array(bytes) }).promise)
+      .then((d) => {
+        carregado = d;
+        if (vivo) setDoc(d);
+      })
+      .catch((e) => vivo && setErro(String(e)));
+    return () => {
+      vivo = false;
+      carregado?.destroy();
+    };
+  }, [arquivo.arquivo, carregar]);
+
+  useEffect(() => {
+    const antes = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = "hidden";
+    return () => { document.documentElement.style.overflow = antes; };
+  }, []);
+  useEffect(() => {
+    function tecla(ev: KeyboardEvent) {
+      if (ev.key === "Escape") onFechar();
+      if (ev.key === "F2") { ev.preventDefault(); alternarPainel("vademecum"); }
+      // Setas ← → trocam de página (fora de campos de texto)
+      const alvo = ev.target as HTMLElement;
+      if (!/INPUT|TEXTAREA/.test(alvo.tagName) && !alvo.isContentEditable && !alvo.closest?.("[data-quadro]") && (ev.key === "ArrowRight" || ev.key === "ArrowLeft")) {
+        ev.preventDefault();
+        irPara(paginaAtual.current + (ev.key === "ArrowRight" ? 1 : -1));
+      }
+      if ((ev.ctrlKey || ev.metaKey) && (ev.key === "=" || ev.key === "+")) { ev.preventDefault(); setNivel((n) => Math.min(ZOOM.length - 1, n + 1)); }
+      if ((ev.ctrlKey || ev.metaKey) && ev.key === "-") { ev.preventDefault(); setNivel((n) => Math.max(0, n - 1)); }
+    }
+    window.addEventListener("keydown", tecla);
+    return () => window.removeEventListener("keydown", tecla);
+  }, [onFechar]);
+
+  const escala = ZOOM[nivel];
+
+  return createPortal(
+    <div data-leitor className="fixed inset-0 z-50 flex flex-col bg-sunken" role="dialog" aria-modal="true" aria-label={`${MATERIAL[arquivo.tipo].rotulo}: ${titulo}`}>
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line bg-paper px-5 py-3">
+        {voltarPara && (
+          <button onClick={onVoltar} title={`Voltar para ${voltarPara}`}
+            className="flex max-w-[220px] items-center gap-1.5 rounded-md border border-line px-2.5 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
+            <ArrowLeft size={13} /> <span className="truncate">Voltar</span>
+          </button>
+        )}
+        <span className="eyebrow text-brass">{MATERIAL[arquivo.tipo].rotulo}</span>
+        <span className="min-w-0 flex-1 truncate text-[13.5px] font-medium">{titulo}</span>
+        {doc && (
+          <span className="num text-[12.5px] text-ink-3">
+            {pagina} / {doc.numPages}
+          </span>
+        )}
+        <div className="flex items-center rounded-md border border-line">
+          <button onClick={() => setNivel((n) => Math.max(0, n - 1))} className="grid h-8 w-8 place-items-center text-ink-2 hover:text-ink" aria-label="Diminuir zoom">
+            <Minus size={14} />
+          </button>
+          <span className="num w-12 text-center text-[12px] text-ink-2">{Math.round(escala * 100)}%</span>
+          <button onClick={() => setNivel((n) => Math.min(ZOOM.length - 1, n + 1))} className="grid h-8 w-8 place-items-center text-ink-2 hover:text-ink" aria-label="Aumentar zoom">
+            <Plus size={14} />
+          </button>
+        </div>
+        <div className="flex items-center gap-1 rounded-md border border-line px-1.5 py-1" title="Marca-texto: escolha a cor e arraste sobre o trecho">
+          <Highlighter size={14} className="mx-1 text-ink-3" />
+          {Object.entries(CORES).map(([id, c]) => {
+            const ativa = ferramenta.tipo === "marcar" && ferramenta.cor === id;
+            return (
+              <button key={id} onClick={() => setFerramenta(ativa ? { tipo: "nenhuma" } : { tipo: "marcar", cor: id })}
+                aria-label={`Marca-texto ${c.nome}: ${funcao(id)}`} title={`${c.nome}: ${funcao(id)}`}
+                className={`h-6 w-6 rounded-full border-2 ${ativa ? "border-ink" : "border-transparent"}`}
+                style={{ background: c.fundo.replace(/[\d.]+\)$/, "0.9)") }} />
+            );
+          })}
+          <button onClick={() => setLegenda((v) => !v)} aria-label="Legenda das cores" title="Legenda: o que cada cor marca (dá para renomear)"
+            className={`grid h-6 w-6 place-items-center rounded ${legenda ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
+            <Tags size={13} />
+          </button>
+          <button onClick={() => setFerramenta(ferramenta.tipo === "apagar" ? { tipo: "nenhuma" } : { tipo: "apagar" })}
+            aria-label="Apagar marcação" title="Borracha: clique numa marcação para apagar"
+            className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "apagar" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
+            <Eraser size={13} />
+          </button>
+          <button onClick={() => setFerramenta(ferramenta.tipo === "seta" ? { tipo: "nenhuma" } : { tipo: "seta", cor: corSeta })}
+            aria-label="Desenhar seta" title="Seta: arraste do ponto de saída até onde a flecha deve apontar"
+            className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "seta" ? "bg-ink text-paper" : "hover:opacity-70"}`}
+            style={ferramenta.tipo === "seta" ? undefined : { color: CORES_SETA[corSeta].tinta }}>
+            <MoveUpRight size={13} />
+          </button>
+          {ferramenta.tipo === "seta" && Object.entries(CORES_SETA).map(([id, c]) => (
+            <button key={id} onClick={() => { setCorSeta(id); gravarLocal("leitor.corSeta", id); setFerramenta({ tipo: "seta", cor: id }); }}
+              aria-label={`Seta ${c.nome}`} title={`Seta ${c.nome.toLowerCase()}`}
+              className={`h-4 w-4 rounded-full border-2 ${corSeta === id ? "border-ink" : "border-transparent"}`} style={{ background: c.tinta }} />
+          ))}
+          <button onClick={() => setFerramenta(ferramenta.tipo === "nota" ? { tipo: "nenhuma" } : { tipo: "nota" })}
+            aria-label="Anotar na página" title="Anotação: clique no ponto da página onde quer escrever"
+            className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "nota" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
+            <StickyNote size={13} />
+          </button>
+          <button onClick={() => setNotasVisiveis((v) => { gravarLocal("leitor.notasVisiveis", !v); return !v; })}
+            aria-label={notasVisiveis ? "Mostrar só o ícone das anotações" : "Deixar as anotações abertas na página"}
+            title={notasVisiveis ? "Anotações abertas na página (clique para mostrar só o ícone)" : "Anotações só no ícone (clique para deixá-las abertas na página)"}
+            className={`grid h-6 w-6 place-items-center rounded ${notasVisiveis ? "bg-brass/20 text-ink" : "text-ink-3 hover:text-ink"}`}>
+            {notasVisiveis ? <Eye size={13} /> : <EyeOff size={13} />}
+          </button>
+        </div>
+        <button onClick={() => setEscolhendo({ modo: "abrir" })} title="Biblioteca: abrir outra apostila aqui (Voltar retorna a esta)"
+          className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
+          <Library size={13} /> Biblioteca
+        </button>
+        {ancoras.length > 0 && (
+          <button onClick={alternarExtras} title={recolhidos ? "Mostrar termos e curiosidades em cartões" : "Recolher termos e curiosidades em ícones"}
+            className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
+            {recolhidos ? <PanelRightOpen size={13} /> : <PanelRightClose size={13} />} Termos
+          </button>
+        )}
+        <BotoesPaineis abertos={paineis} onAlternar={alternarPainel} />
+        <button onClick={onAbrirFora} className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
+          <ExternalLink size={13} /> Abrir fora
+        </button>
+        <button onClick={onFechar} className="grid h-8 w-8 place-items-center rounded-md text-ink-3 hover:bg-line/60 hover:text-ink" aria-label="Fechar leitor">
+          <X size={17} />
+        </button>
+      </div>
+
+      {legenda && (
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-line bg-paper px-5 py-2 text-[12px]">
+          <span className="text-ink-3">O que cada cor marca:</span>
+          {Object.entries(CORES).map(([id, c]) => (
+            <label key={id} className="flex items-center gap-1.5">
+              <span className="h-4 w-4 shrink-0 rounded-full" style={{ background: c.fundo.replace(/[\d.]+\)$/, "0.9)") }} />
+              <input value={funcoes[id] ?? c.funcao} onChange={(e) => { const f = { ...funcoes, [id]: e.target.value }; setFuncoes(f); gravarLocal("leitor.funcoes", f); }}
+                aria-label={`Função da cor ${c.nome}`} className="w-48 rounded border border-line bg-surface px-2 py-1 outline-none focus:border-brass" />
+            </label>
+          ))}
+        </div>
+      )}
+      {citadaEm.length > 0 && (
+        <div className="flex flex-wrap items-center gap-1.5 border-b border-line bg-paper px-5 py-1.5 text-[12px] text-ink-3">
+          <Link2 size={13} /> <span>Citada em:</span>
+          {citadaEm.map((c) => {
+            const alvo = partesDaNota(c.texto).find((p): p is Citacao => typeof p !== "string" && p.arquivoId === arquivo.id);
+            return (
+              <button key={c.id} onClick={() => onAbrir(c.arquivo_id, c.pagina)} title={textoSimples(c.texto)}
+                className="max-w-[320px] truncate rounded border border-line px-1.5 py-0.5 text-ink-2 hover:border-brass hover:text-ink">
+                {nomes[c.arquivo_id] ?? "Outra apostila"}, p. {c.pagina}{alvo ? ` → p. ${alvo.pagina} daqui` : ""}
+              </button>
+            );
+          })}
+        </div>
+      )}
+      {escolhendo && (
+        <SeletorApostila atual={arquivo.id} citar={escolhendo.modo === "citar"} onFechar={() => setEscolhendo(null)}
+          onEscolher={(a, pag) => {
+            if (escolhendo.modo === "citar") escolhendo.inserir(citacao(a.id, pag, tituloDoPdf(a)));
+            else onAbrir(a.id, pag);
+            setEscolhendo(null);
+          }} />
+      )}
+
+      <div className="grid min-h-0 flex-1 gap-px bg-line" style={grade(paineis.length + 1)}>
+      <div className="flex min-h-0 min-w-0 flex-col bg-sunken" style={paineis.length === 2 ? { gridRow: "1 / span 2" } : undefined}>
+      {paginasMarcadas.length > 0 && (
+        <div className="flex flex-wrap items-center gap-1.5 border-b border-line bg-paper px-5 py-1.5 text-[12px] text-ink-3">
+          <span>Marcações e anotações nas páginas:</span>
+          {paginasMarcadas.map((n) => {
+            const cor = marcas.find((m) => m.pagina === n)?.cor ?? "";
+            return (
+              <button key={n} onClick={() => irPara(n)} className="num rounded px-1.5 py-0.5 text-ink hover:outline hover:outline-1 hover:outline-brass"
+                style={{ background: CORES[cor]?.fundo }}>{n}{notas.some((x) => x.pagina === n) ? " ✎" : ""}</button>
+            );
+          })}
+        </div>
+      )}
+      <div ref={rolagem} className="flex-1 overflow-auto">
+        {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
+        {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
+        {doc && (
+          <div className={`flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${ancoras.length ? (recolhidos ? "lg:pr-[52px]" : "lg:pr-[300px]") : ""}`}>
+            {Array.from({ length: doc.numPages }, (_, i) => (
+              <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
+                marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
+                notas={notas.filter((n) => n.pagina === i + 1)} onNota={gravarNota} onApagarNota={apagarNota}
+                ancoras={ancoras.filter((a) => a.pagina === i + 1)} recolhidos={recolhidos}
+                notasVisiveis={notasVisiveis} onCitar={(inserir) => setEscolhendo({ modo: "citar", inserir })} onAbrirCitacao={onAbrir} />
+            ))}
+          </div>
+        )}
+      </div>
+      </div>
+      {paineis.map((p) => <Quadro key={p} id={p} itemId={arquivo.item_id} onFechar={() => alternarPainel(p)} />)}
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
+function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, ancoras, recolhidos, notasVisiveis, onCitar, onAbrirCitacao }: {
+  doc: PDFDocumentProxy;
+  numero: number;
+  escala: number;
+  raiz: React.RefObject<HTMLDivElement | null>;
+  onVisivel: (n: number) => void;
+  marcas: Marcacao[];
+  ferramenta: Ferramenta;
+  onMarcar: (m: Omit<Marcacao, "id" | "arquivo">) => void;
+  onApagar: (id: number) => void;
+  notas: NotaPdf[];
+  onNota: (n: { id?: number; pagina: number; x: number; y: number; texto: string }) => Promise<void>;
+  onApagarNota: (id: number) => void;
+  ancoras: Ancora[];
+  recolhidos: boolean;
+  notasVisiveis: boolean;
+  onCitar: (inserir: (t: string) => void) => void;
+  onAbrirCitacao: (arquivoId: number, pagina: number) => void;
+}) {
+  const [rascunho, setRascunho] = useState<{ x: number; y: number } | null>(null);
+  const [arraste, setArraste] = useState<{ x0: number; y0: number; x1: number; y1: number } | null>(null);
+  const relativo = (ev: React.PointerEvent) => {
+    const r = caixa.current!.getBoundingClientRect();
+    return { x: Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width)), y: Math.min(1, Math.max(0, (ev.clientY - r.top) / r.height)) };
+  };
+  const ret = arraste && { x: Math.min(arraste.x0, arraste.x1), y: Math.min(arraste.y0, arraste.y1), w: Math.abs(arraste.x1 - arraste.x0), h: Math.abs(arraste.y1 - arraste.y0) };
+  const caixa = useRef<HTMLDivElement>(null);
+  const tela = useRef<HTMLCanvasElement>(null);
+  const [tamanho, setTamanho] = useState<{ w: number; h: number } | null>(null);
+  const [perto, setPerto] = useState(false);
+
+  // Tamanho real da página (barato) para reservar o espaço antes de desenhar
+  useEffect(() => {
+    let vivo = true;
+    doc.getPage(numero).then((p) => {
+      const v = p.getViewport({ scale: escala });
+      if (vivo) setTamanho({ w: v.width, h: v.height });
+    });
+    return () => { vivo = false; };
+  }, [doc, numero, escala]);
+
+  useEffect(() => {
+    const el = caixa.current;
+    if (!el) return;
+    // Um observador com folga decide quando desenhar; outro, sem folga, qual página está à vista
+    const desenhar = new IntersectionObserver(([e]) => setPerto(e.isIntersecting), {
+      root: raiz.current,
+      rootMargin: "800px 0px",
+    });
+    const vista = new IntersectionObserver(([e]) => e.isIntersecting && onVisivel(numero), {
+      root: raiz.current,
+      rootMargin: "-45% 0px -45% 0px",
+    });
+    desenhar.observe(el);
+    vista.observe(el);
+    return () => {
+      desenhar.disconnect();
+      vista.disconnect();
+    };
+  }, [numero, raiz, onVisivel]);
+
+  useEffect(() => {
+    if (!perto || !tamanho) return;
+    let tarefa: ReturnType<Awaited<ReturnType<PDFDocumentProxy["getPage"]>>["render"]> | null = null;
+    let vivo = true;
+    doc.getPage(numero).then((p) => {
+      const canvas = tela.current;
+      if (!vivo || !canvas) return;
+      const dpr = window.devicePixelRatio || 1;
+      const v = p.getViewport({ scale: escala * dpr });
+      canvas.width = v.width;
+      canvas.height = v.height;
+      tarefa = p.render({ canvasContext: canvas.getContext("2d")!, viewport: v });
+      tarefa.promise.catch(() => {});
+    });
+    return () => {
+      vivo = false;
+      tarefa?.cancel();
+    };
+  }, [doc, numero, escala, perto, tamanho]);
+
+  return (
+    <div
+      ref={caixa}
+      data-pagina={numero}
+      className={`relative shrink-0 bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] ${ferramenta.tipo === "marcar" || ferramenta.tipo === "seta" ? "cursor-crosshair select-none" : ferramenta.tipo === "nota" ? "cursor-copy" : ""}`}
+      onPointerDown={(ev) => {
+        if (ferramenta.tipo === "nota" && ev.target === ev.currentTarget || (ferramenta.tipo === "nota" && (ev.target as HTMLElement).tagName === "CANVAS")) {
+          const p = relativo(ev); setRascunho({ x: p.x, y: p.y }); return;
+        }
+        if (ferramenta.tipo !== "marcar" && ferramenta.tipo !== "seta") return;
+        ev.currentTarget.setPointerCapture(ev.pointerId);
+        const p = relativo(ev); setArraste({ x0: p.x, y0: p.y, x1: p.x, y1: p.y });
+      }}
+      onPointerMove={(ev) => { if (arraste) { const p = relativo(ev); setArraste({ ...arraste, x1: p.x, y1: p.y }); } }}
+      onPointerUp={() => {
+        if (ret && ferramenta.tipo === "marcar" && ret.w > 0.005 && ret.h > 0.004) onMarcar({ pagina: numero, ...ret, cor: ferramenta.cor });
+        if (arraste && ferramenta.tipo === "seta" && Math.hypot(arraste.x1 - arraste.x0, arraste.y1 - arraste.y0) > 0.015)
+          onMarcar({ pagina: numero, x: arraste.x0, y: arraste.y0, w: arraste.x1 - arraste.x0, h: arraste.y1 - arraste.y0, cor: corDeSeta(ferramenta.cor) });
+        setArraste(null);
+      }}
+      style={tamanho ? { width: tamanho.w, aspectRatio: `${tamanho.w} / ${tamanho.h}` } : { width: 600, height: 800 }}
+    >
+      {perto && <canvas ref={tela} className="block h-full w-full" />}
+      <Setas setas={[...marcas.filter((m) => ehSeta(m.cor)), ...(arraste && ferramenta.tipo === "seta" ? [{ id: -1, arquivo: "", pagina: numero, x: arraste.x0, y: arraste.y0, w: arraste.x1 - arraste.x0, h: arraste.y1 - arraste.y0, cor: corDeSeta(ferramenta.cor) }] : [])]}
+        apagando={ferramenta.tipo === "apagar"} onApagar={onApagar} />
+      {marcas.filter((m) => !ehSeta(m.cor)).map((m) => (
+        <div key={m.id} onClick={() => ferramenta.tipo === "apagar" && onApagar(m.id)}
+          className={`absolute rounded-[2px] mix-blend-multiply ${ferramenta.tipo === "apagar" ? "cursor-pointer hover:outline hover:outline-2 hover:outline-q1" : "pointer-events-none"}`}
+          style={{ left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100}%`, height: `${m.h * 100}%`, background: CORES[m.cor]?.fundo }} />
+      ))}
+      {notas.map((n) => <NotaNaPagina key={n.id} nota={n} visivel={notasVisiveis} onCitar={onCitar} onAbrirCitacao={onAbrirCitacao}
+        onSalvar={(texto) => onNota({ ...n, texto })} onApagar={() => onApagarNota(n.id)} />)}
+      {rascunho && (
+        <NotaNaPagina nota={{ id: 0, arquivo: "", pagina: numero, x: rascunho.x, y: rascunho.y, texto: "", alterado_em: "" }} novo
+          visivel={notasVisiveis} onCitar={onCitar} onAbrirCitacao={onAbrirCitacao}
+          onSalvar={async (texto) => { await onNota({ pagina: numero, x: rascunho.x, y: rascunho.y, texto }); setRascunho(null); }}
+          onApagar={() => setRascunho(null)} />
+      )}
+      {espalhar(ancoras, tamanho ? 74 / tamanho.h : 0.08).map((a, k) => <CaixaExtra key={k} ancora={a} recolhida={recolhidos} />)}
+      {ret && ferramenta.tipo === "marcar" && (
+        <div className="pointer-events-none absolute mix-blend-multiply"
+          style={{ left: `${ret.x * 100}%`, top: `${ret.y * 100}%`, width: `${ret.w * 100}%`, height: `${ret.h * 100}%`, background: CORES[ferramenta.cor].fundo }} />
+      )}
+    </div>
+  );
+}
+
+/** Setas desenhadas sobre a página (em %, acompanham o zoom). Com a borracha, clique numa seta para apagar. */
+function Setas({ setas, apagando, onApagar }: { setas: Marcacao[]; apagando: boolean; onApagar: (id: number) => void }) {
+  if (!setas.length) return null;
+  const pct = (v: number) => `${v * 100}%`;
+  return (
+    <svg className="pointer-events-none absolute inset-0 h-full w-full overflow-visible">
+      <defs>
+        {Object.entries(CORES_SETA).map(([id, c]) => (
+          <marker key={id} id={`ponta-seta-${id}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill={c.tinta} />
+          </marker>
+        ))}
+      </defs>
+      {setas.map((m) => (
+        <line key={m.id} x1={pct(m.x)} y1={pct(m.y)} x2={pct(m.x + m.w)} y2={pct(m.y + m.h)}
+          stroke={tintaDaSeta(m.cor)} strokeWidth={3} strokeLinecap="round" markerEnd={`url(#ponta-seta-${m.cor === SETA ? "vermelho" : m.cor.slice(SETA.length + 1)})`} opacity={m.id < 0 ? 0.6 : 0.9}
+          className={apagando && m.id > 0 ? "pointer-events-auto cursor-pointer hover:opacity-50" : ""}
+          onClick={() => apagando && m.id > 0 && onApagar(m.id)} />
+      ))}
+    </svg>
+  );
+}
+
+/** Anotação presa a um ponto da página: ícone que abre para ler, editar ou excluir. Salva no banco. */
+function NotaNaPagina({ nota, novo = false, visivel, onCitar, onAbrirCitacao, onSalvar, onApagar }: {
+  nota: NotaPdf; novo?: boolean; visivel: boolean;
+  onCitar: (inserir: (t: string) => void) => void;
+  onAbrirCitacao: (arquivoId: number, pagina: number) => void;
+  onSalvar: (t: string) => Promise<void> | void; onApagar: () => void;
+}) {
+  const [aberta, setAberta] = useState(novo);
+  const [texto, setTexto] = useState(nota.texto);
+  const [confirmar, setConfirmar] = useState(false);
+  return (
+    <div className="absolute z-20" style={{ left: `${nota.x * 100}%`, top: `${nota.y * 100}%` }} onPointerDown={(e) => e.stopPropagation()}>
+      <button onClick={() => setAberta((a) => !a)} title={textoSimples(nota.texto) || "Nova anotação"} aria-label="Anotação"
+        className="-translate-x-1/2 -translate-y-1/2 grid h-6 w-6 place-items-center rounded-full border border-brass bg-brass text-white shadow">
+        <StickyNote size={12} />
+      </button>
+      {visivel && !aberta && nota.texto && (
+        <div className="absolute left-3 top-0 w-max max-w-[240px] -translate-y-1/2 rounded-md border border-brass/50 bg-[#fff8dc] px-2 py-1 text-left text-[11.5px] leading-snug text-ink shadow-sm">
+          <TextoDaNota texto={nota.texto} onAbrirCitacao={onAbrirCitacao} />
+        </div>
+      )}
+      {aberta && (
+        <div className="surgir absolute left-3 top-3 w-[280px] rounded-md border border-line bg-surface p-3 text-left shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]">
+          <textarea autoFocus value={texto} onChange={(e) => setTexto(e.target.value)} rows={4} placeholder="Escreva sua anotação sobre este trecho…"
+            className="w-full resize-y rounded border border-line bg-paper p-2 text-[13.5px] leading-relaxed outline-none focus:border-brass" />
+          {partesDaNota(texto).some((p) => typeof p !== "string") && (
+            <div className="mt-1.5 text-[12px] text-ink-2"><TextoDaNota texto={texto} onAbrirCitacao={onAbrirCitacao} /></div>
+          )}
+          <button onClick={() => onCitar((t) => setTexto((x) => `${x}${x && !x.endsWith(" ") ? " " : ""}${t} `))}
+            className="mt-1.5 flex items-center gap-1 text-[12px] text-ink-2 hover:text-ink">
+            <Link2 size={12} /> Citar outra apostila
+          </button>
+          <div className="mt-2 flex items-center gap-2 text-[12px]">
+            {!novo && nota.alterado_em && <span className="text-ink-3">{nota.alterado_em.slice(0, 10).split("-").reverse().join("/")}</span>}
+            {!novo && (confirmar
+              ? <button onClick={onApagar} className="text-q1">Confirmar exclusão</button>
+              : <button onClick={() => setConfirmar(true)} className="flex items-center gap-1 text-ink-3 hover:text-q1"><Trash2 size={12} /> Excluir</button>)}
+            <button onClick={() => (novo ? onApagar() : (setTexto(nota.texto), setAberta(false)))} className="ml-auto text-ink-3 hover:text-ink">{novo ? "Cancelar" : "Fechar"}</button>
+            <button disabled={!texto.trim()} onClick={async () => { await onSalvar(texto.trim()); setAberta(false); }}
+              className="rounded bg-brand px-2.5 py-1 font-semibold text-brand-ink disabled:opacity-40">Salvar</button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** Caixas muito próximas na mesma página descem um pouco, para não ficarem uma sobre a outra. */
+function espalhar(ancoras: Ancora[], passo: number): Ancora[] {
+  let ultimo = -1;
+  return [...ancoras].sort((a, b) => a.y - b.y).map((a) => {
+    const y = Math.max(a.y, ultimo + passo);
+    ultimo = y;
+    return { ...a, y };
+  });
+}
+
+/** Caixa de curiosidade, mnemônico ou termo ao lado do trecho da página que fala dele. */
+function CaixaExtra({ ancora, recolhida }: { ancora: Ancora; recolhida: boolean }) {
+  const [aberta, setAberta] = useState(false);
+  const e = estiloDe(ancora.extra);
+  // Recolhida: só o ícone ao lado da página; o clique abre o cartão por cima, sem ocupar espaço fixo
+  if (recolhida) return (
+    <div className={`absolute left-full ml-2 hidden lg:block ${aberta ? "z-30" : "z-10"}`} style={{ top: `${ancora.y * 100}%` }} onPointerDown={(ev) => ev.stopPropagation()}>
+      <button onClick={() => setAberta((a) => !a)} title={`${e.rotulo}: ${ancora.extra.titulo}`} aria-label={`${e.rotulo}: ${ancora.extra.titulo}`}
+        className={`grid h-7 w-7 place-items-center rounded-md border-l-2 bg-surface text-ink-3 shadow-sm hover:text-ink ${e.cor}`}>
+        <e.Icone size={13} />
+      </button>
+      {aberta && (
+        <button onClick={() => setAberta(false)} className="absolute right-0 top-8 block w-[270px] overflow-hidden rounded-md bg-surface text-left text-[12.5px] shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]">
+          <span className={`block border-l-2 px-3 py-2 ${e.cor}`}>
+            <span className="flex items-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-wide text-ink-3"><e.Icone size={12} /> {e.rotulo}{ancora.extra.decisao && <span className="ml-auto"><InfoInstrumento decisao={ancora.extra.decisao} /></span>}</span>
+            <span className="mt-0.5 block font-medium text-ink">{ancora.extra.titulo}</span>
+            <span className="mt-1.5 block whitespace-pre-wrap leading-relaxed text-ink-2">{ancora.extra.texto.slice(0, 1600)}</span>
+          </span>
+        </button>
+      )}
+    </div>
+  );
+  return (
+    <div className={`absolute left-full ml-3 hidden w-[270px] lg:block ${aberta ? "z-30" : "z-10"}`} style={{ top: `${ancora.y * 100}%` }} onPointerDown={(ev) => ev.stopPropagation()}>
+      <button onClick={() => setAberta((a) => !a)} className={`block w-full overflow-hidden rounded-md bg-surface text-left text-[12.5px] ${aberta ? "shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]" : "shadow-sm"}`}>
+        <span className={`block border-l-2 px-3 py-2 ${e.cor}`}>
+        <span className="flex items-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-wide text-ink-3"><e.Icone size={12} /> {e.rotulo}{ancora.extra.decisao && <span className="ml-auto"><InfoInstrumento decisao={ancora.extra.decisao} /></span>}</span>
+        <span className={`mt-0.5 block font-medium text-ink ${aberta ? "" : "line-clamp-2"}`}>{ancora.extra.titulo}</span>
+        {aberta && <span className="mt-1.5 block whitespace-pre-wrap leading-relaxed text-ink-2">{ancora.extra.texto.slice(0, 1600)}</span>}
+        </span>
+      </button>
+    </div>
+  );
+}
+
+/** Texto da anotação com as citações viradas em links que abrem a outra apostila na página citada. */
+function TextoDaNota({ texto, onAbrirCitacao }: { texto: string; onAbrirCitacao: (arquivoId: number, pagina: number) => void }) {
+  return (
+    <span className="whitespace-pre-wrap">
+      {partesDaNota(texto).map((p, i) => typeof p === "string" ? <Fragment key={i}>{p}</Fragment> : (
+        <button key={i} onClick={() => onAbrirCitacao(p.arquivoId, p.pagina)} title="Abrir a apostila citada nesta página"
+          className="inline-flex items-center gap-0.5 rounded bg-brass/15 px-1 font-medium text-ink underline decoration-brass underline-offset-2 hover:bg-brass/30">
+          <Link2 size={11} /> {p.rotulo}, p. {p.pagina}
+        </button>
+      ))}
+    </span>
+  );
+}
+
+/** Biblioteca dentro da apostila: busca pelas apostilas guardadas e escolhe a página (para abrir ou citar). */
+function SeletorApostila({ atual, citar, onEscolher, onFechar }: {
+  atual: number; citar: boolean;
+  onEscolher: (a: PdfDaBiblioteca, pagina: number) => void; onFechar: () => void;
+}) {
+  const [lista, setLista] = useState<PdfDaBiblioteca[] | null>(null);
+  const [filtro, setFiltro] = useState("");
+  const [escolhida, setEscolhida] = useState<PdfDaBiblioteca | null>(null);
+  const [pagina, setPagina] = useState("1");
+  useEffect(() => { listarPdfsDaBiblioteca().then(setLista).catch(() => setLista([])); }, []);
+  const sem = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const termos = sem(filtro).split(/\s+/).filter(Boolean);
+  const achadas = (lista ?? []).filter((a) => (citar || a.id !== atual) && termos.every((t) => sem(`${tituloDoPdf(a)} ${a.nome_original}`).includes(t)));
+  return (
+    <div className="fixed inset-0 z-[60] grid place-items-center bg-black/30 p-4" onClick={onFechar}>
+      <div className="surgir flex max-h-[80vh] w-full max-w-[620px] flex-col rounded-lg border border-line bg-surface shadow-xl" onClick={(e) => e.stopPropagation()}>
+        <div className="flex items-center gap-2 border-b border-line px-4 py-3">
+          <Library size={16} className="text-brass" />
+          <span className="flex-1 font-medium">{citar ? "Citar outra apostila" : "Abrir outra apostila"}</span>
+          <button onClick={onFechar} aria-label="Fechar" className="grid h-7 w-7 place-items-center rounded text-ink-3 hover:bg-sunken hover:text-ink"><X size={15} /></button>
+        </div>
+        <label className="relative mx-4 mt-3">
+          <Search size={14} className="absolute left-3 top-2.5 text-ink-3" />
+          <input autoFocus value={filtro} onChange={(e) => setFiltro(e.target.value)} placeholder="Matéria, curso, aula ou tema"
+            className="w-full rounded-md border border-line bg-paper py-2 pl-9 pr-3 text-[13px] outline-none focus:border-brass" />
+        </label>
+        <ul className="mt-2 min-h-0 flex-1 overflow-y-auto px-2 pb-2">
+          {lista === null && <li className="px-3 py-4 text-[13px] text-ink-3">Carregando a biblioteca…</li>}
+          {lista && !achadas.length && <li className="px-3 py-4 text-[13px] text-ink-3">Nenhuma apostila encontrada.</li>}
+          {achadas.slice(0, 200).map((a) => (
+            <li key={a.id}>
+              <button onClick={() => { setEscolhida(a); setPagina("1"); }}
+                className={`block w-full rounded-md px-3 py-2 text-left ${escolhida?.id === a.id ? "bg-brass/15" : "hover:bg-sunken"}`}>
+                <span className="block text-[13px] font-medium">{tituloDoPdf(a)}{a.id === atual ? " (esta)" : ""}</span>
+                <span className="block truncate text-[11.5px] text-ink-3">{MATERIAL[a.tipo]?.rotulo ?? a.tipo} · {a.nome_original}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+        <form className="flex items-center gap-2 border-t border-line px-4 py-3 text-[13px]"
+          onSubmit={(e) => { e.preventDefault(); if (escolhida) onEscolher(escolhida, Math.max(1, Number(pagina) || 1)); }}>
+          <span className="text-ink-3">Página</span>
+          <input value={pagina} onChange={(e) => setPagina(e.target.value.replace(/\D/g, ""))} inputMode="numeric"
+            className="w-16 rounded border border-line bg-paper px-2 py-1 outline-none focus:border-brass" />
+          <span className="min-w-0 flex-1 truncate text-ink-3">{escolhida ? tituloDoPdf(escolhida) : "Escolha uma apostila na lista"}</span>
+          <button disabled={!escolhida} className="rounded bg-brand px-3 py-1.5 font-semibold text-brand-ink disabled:opacity-40">{citar ? "Inserir citação" : "Abrir"}</button>
+        </form>
+      </div>
+    </div>
+  );
+}

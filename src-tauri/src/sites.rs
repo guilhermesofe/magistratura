@@ -1,0 +1,210 @@
+//! Janelas do VerLex para o Buscador Dizer o Direito, o Qconcursos e o G7 Jurídico.
+//!
+//! Cada site abre numa janela própria do app (no Windows, o motor é o Edge/WebView2),
+//! que guarda a sessão como um navegador. A senha fica no cofre do sistema
+//! (Gerenciador de Credenciais do Windows) e só é usada para preencher a tela de login;
+//! nada é enviado ou clicado sozinho.
+
+use serde::{Deserialize, Serialize};
+use tauri::{AppHandle, LogicalPosition, LogicalSize, Manager, WebviewUrl, WebviewWindowBuilder};
+
+const SERVICO: &str = "VerLex";
+
+struct Site {
+    rotulo: &'static str,
+    titulo: &'static str,
+    dominio: &'static str,
+}
+
+fn site(id: &str) -> Result<Site, String> {
+    match id {
+        "dizer" => Ok(Site { rotulo: "site-dizer", titulo: "Buscador Dizer o Direito", dominio: "dizerodireito.com.br" }),
+        "qconcursos" => Ok(Site { rotulo: "site-qconcursos", titulo: "Qconcursos", dominio: "qconcursos.com" }),
+        "g7" => Ok(Site { rotulo: "site-g7", titulo: "G7 Jurídico", dominio: "g7juridico.com.br" }),
+        _ => Err(format!("site desconhecido: {id}")),
+    }
+}
+
+#[derive(Serialize, Deserialize)]
+struct Credencial {
+    usuario: String,
+    senha: String,
+}
+
+fn cofre(id: &str) -> Result<keyring::Entry, String> {
+    keyring::Entry::new(SERVICO, id).map_err(|e| e.to_string())
+}
+
+fn ler_credencial(id: &str) -> Option<Credencial> {
+    let texto = cofre(id).ok()?.get_password().ok()?;
+    serde_json::from_str(&texto).ok()
+}
+
+/// Script que preenche usuário e senha quando a tela de login aparece.
+/// Só age no domínio do próprio site e nunca envia o formulário.
+fn script_de_login(dominio: &str, c: &Credencial) -> String {
+    let dados = serde_json::json!({ "dominio": dominio, "usuario": c.usuario, "senha": c.senha });
+    format!(
+        r#"(() => {{
+  const d = {dados};
+  if (!location.hostname.endsWith(d.dominio)) return;
+  const definir = (el, v) => {{
+    const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set;
+    setter.call(el, v);
+    el.dispatchEvent(new Event("input", {{ bubbles: true }}));
+    el.dispatchEvent(new Event("change", {{ bubbles: true }}));
+  }};
+  const preencher = () => {{
+    const senha = document.querySelector('input[type="password"]');
+    if (!senha || senha.value) return;
+    const form = senha.form || document;
+    const usuario = form.querySelector('input[type="email"], input[autocomplete="username"], input[name*="mail" i], input[name*="login" i], input[name*="user" i], input[type="text"]');
+    if (usuario && !usuario.value) definir(usuario, d.usuario);
+    definir(senha, d.senha);
+  }};
+  new MutationObserver(preencher).observe(document.documentElement, {{ childList: true, subtree: true }});
+  document.addEventListener("DOMContentLoaded", preencher);
+}})();"#
+    )
+}
+
+/// Abre (ou reaproveita) a janela do site no endereço indicado.
+#[tauri::command]
+pub async fn abrir_site(app: AppHandle, id: String, url: String) -> Result<(), String> {
+    let s = site(&id)?;
+    let destino: url::Url = url.parse().map_err(|e| format!("endereço inválido: {e}"))?;
+    if !destino.host_str().is_some_and(|h| h.ends_with(s.dominio)) {
+        return Err(format!("o endereço precisa ser do {}", s.titulo));
+    }
+    if let Some(janela) = app.get_webview_window(s.rotulo) {
+        janela.navigate(destino).map_err(|e| e.to_string())?;
+        let _ = janela.unminimize();
+        return janela.set_focus().map_err(|e| e.to_string());
+    }
+    let mut construtor = WebviewWindowBuilder::new(&app, s.rotulo, WebviewUrl::External(destino))
+        .title(format!("{} · VerLex", s.titulo))
+        .inner_size(1280.0, 860.0)
+        .min_inner_size(800.0, 600.0);
+    if let Some(c) = ler_credencial(&id) {
+        construtor = construtor.initialization_script(&script_de_login(s.dominio, &c));
+    }
+    construtor.build().map(|_| ()).map_err(|e| e.to_string())
+}
+
+/// Site dentro da janela principal, num quadro ao lado da apostila (tela dividida).
+/// Cria o painel na primeira vez; depois só muda o tamanho e a posição (em pixels lógicos).
+#[tauri::command]
+pub async fn painel_site(app: AppHandle, id: String, url: String, x: f64, y: f64, largura: f64, altura: f64) -> Result<(), String> {
+    let s = site(&id)?;
+    let rotulo = format!("painel-{id}");
+    let posicao = LogicalPosition::new(x, y);
+    let tamanho = LogicalSize::new(largura.max(50.0), altura.max(50.0));
+    if let Some(painel) = app.get_webview(&rotulo) {
+        painel.set_position(posicao).map_err(|e| e.to_string())?;
+        return painel.set_size(tamanho).map_err(|e| e.to_string());
+    }
+    let destino: url::Url = url.parse().map_err(|e| format!("endereço inválido: {e}"))?;
+    if !destino.host_str().is_some_and(|h| h.ends_with(s.dominio)) {
+        return Err(format!("o endereço precisa ser do {}", s.titulo));
+    }
+    let janela = app.get_window("main").ok_or("janela principal não encontrada")?;
+    let mut construtor = tauri::webview::WebviewBuilder::new(&rotulo, WebviewUrl::External(destino));
+    if let Some(c) = ler_credencial(&id) {
+        construtor = construtor.initialization_script(&script_de_login(s.dominio, &c));
+    }
+    janela.add_child(construtor, posicao, tamanho).map(|_| ()).map_err(|e| e.to_string())
+}
+
+/// Fecha o quadro do site (ao tirá-lo da tela dividida ou fechar a apostila).
+#[tauri::command]
+pub fn fechar_painel_site(app: AppHandle, id: String) -> Result<(), String> {
+    site(&id)?;
+    match app.get_webview(&format!("painel-{id}")) {
+        Some(painel) => painel.close().map_err(|e| e.to_string()),
+        None => Ok(()),
+    }
+}
+
+/// Endereço que está aberto na janela do site, para guardar um filtro montado à mão.
+#[tauri::command]
+pub fn endereco_do_site(app: AppHandle, id: String) -> Result<Option<String>, String> {
+    let s = site(&id)?;
+    match app.get_webview_window(s.rotulo) {
+        Some(janela) => janela.url().map(|u| Some(u.to_string())).map_err(|e| e.to_string()),
+        None => Ok(None),
+    }
+}
+
+#[tauri::command]
+pub fn salvar_credencial(id: String, usuario: String, senha: String) -> Result<(), String> {
+    site(&id)?;
+    let texto = serde_json::to_string(&Credencial { usuario, senha }).map_err(|e| e.to_string())?;
+    cofre(&id)?.set_password(&texto).map_err(|e| e.to_string())
+}
+
+#[tauri::command]
+pub fn apagar_credencial(id: String) -> Result<(), String> {
+    site(&id)?;
+    match cofre(&id)?.delete_credential() {
+        Ok(()) | Err(keyring::Error::NoEntry) => Ok(()),
+        Err(e) => Err(e.to_string()),
+    }
+}
+
+/// Usuário salvo (nunca a senha), para mostrar na tela de contas.
+#[tauri::command]
+pub fn usuario_salvo(id: String) -> Result<Option<String>, String> {
+    site(&id)?;
+    Ok(ler_credencial(&id).map(|c| c.usuario))
+}
+
+#[cfg(test)]
+mod testes {
+    use super::*;
+
+    #[test]
+    fn script_escapa_aspas_e_restringe_dominio() {
+        let c = Credencial { usuario: "g@x.com".into(), senha: "a\"b'c</script>".into() };
+        let s = script_de_login("qconcursos.com", &c);
+        assert!(s.contains(r#""senha":"a\"b'c</script>""#));
+        assert!(s.contains("location.hostname.endsWith(d.dominio)"));
+        assert!(!s.contains(".submit("));
+    }
+
+    #[test]
+    fn rejeita_site_desconhecido() {
+        assert!(site("google").is_err());
+    }
+}
+
+/// Abre o YouTube Music como aplicativo (janela própria, sem barra do navegador), usando o
+/// Chrome ou o Edge do computador: assim vale o login do Google que já está salvo no navegador,
+/// e o Google não bloqueia a entrada como faz com janelas embutidas.
+#[tauri::command]
+pub async fn abrir_como_app(app: AppHandle, url: String) -> Result<(), String> {
+    let destino: url::Url = url.parse().map_err(|e| format!("endereço inválido: {e}"))?;
+    if !destino.host_str().is_some_and(|h| h == "music.youtube.com" || h.ends_with("youtube.com")) {
+        return Err("só o YouTube Music abre como aplicativo".into());
+    }
+    let mut candidatos: Vec<std::path::PathBuf> = Vec::new();
+    for var in ["ProgramFiles", "ProgramFiles(x86)", "LOCALAPPDATA"] {
+        if let Ok(base) = std::env::var(var) {
+            candidatos.push(std::path::Path::new(&base).join(r"Google\Chrome\Application\chrome.exe"));
+        }
+    }
+    for var in ["ProgramFiles(x86)", "ProgramFiles"] {
+        if let Ok(base) = std::env::var(var) {
+            candidatos.push(std::path::Path::new(&base).join(r"Microsoft\Edge\Application\msedge.exe"));
+        }
+    }
+    if let Some(exe) = candidatos.into_iter().find(|p| p.exists()) {
+        return std::process::Command::new(exe)
+            .arg(format!("--app={destino}"))
+            .spawn()
+            .map(|_| ())
+            .map_err(|e| e.to_string());
+    }
+    // Sem Chrome nem Edge: abre no navegador padrão
+    use tauri_plugin_opener::OpenerExt;
+    app.opener().open_url(destino.as_str(), None::<&str>).map_err(|e| e.to_string())
+}

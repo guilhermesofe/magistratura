@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+/*
+ * Identidade VerLex (Vertex + Lex): azul-tribunal e latão, geometria reta,
+ * capitulares de inscrição romana. Um único fio dourado como detalhe.
+ * Todas as cores são tokens; o modo escuro redefine só os valores.
+ */
+@theme {
+  --font-display: "Newsreader Variable", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-brass: var(--brass);
+
+  --color-teoria: var(--teoria);
+  --color-flash: var(--flash);
+  --color-qc: var(--qc);
+  --color-oral: var(--oral);
+
+  --color-q1: var(--q1);
+  --color-q2: var(--q2);
+  --color-q3: var(--q3);
+  --color-q4: var(--q4);
+}
+
+:root {
+  --paper: #f5f5f2;
+  --surface: #ffffff;
+  --sunken: #eeeee9;
+  --line: #e2e1db;
+  --ink: #171a21;
+  --ink-2: #4c5160;
+  --ink-3: #8a8e99;
+  --brand: #1a2440;
+  --brand-ink: #ffffff;
+  --brass: #a8823f;
+
+  --teoria: #3557a6;
+  --flash: #3f7d5c;
+  --qc: #b0731f;
+  --oral: #7a4b8f;
+
+  --q1: #b4433b;
+  --q2: #b5791f;
+  --q3: #3557a6;
+  --q4: #3f7d5c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1115;
+    --surface: #161920;
+    --sunken: #1c2029;
+    --line: #272b35;
+    --ink: #eceae4;
+    --ink-2: #b0b3bc;
+    --ink-3: #6f7480;
+    --brand: #d9c49a;
+    --brand-ink: #14161b;
+    --brass: #c9a463;
+
+    --teoria: #86a3e6;
+    --flash: #7fbf9a;
+    --qc: #e0a85a;
+    --oral: #b996cc;
+
+    --q1: #e2786f;
+    --q2: #e0a85a;
+    --q3: #86a3e6;
+    --q4: #7fbf9a;
+    color-scheme: dark;
+  }
+}
+
+html {
+  font-feature-settings: "ss01", "cv11";
+}
+body {
+  @apply bg-paper font-sans text-ink antialiased;
+  font-size: 14.5px;
+}
+.eyebrow {
+  @apply text-[10.5px] font-semibold uppercase tracking-[0.14em] text-ink-3;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
+
+@keyframes respirar {
+  0%, 100% { transform: scale(1); opacity: 0.55; }
+  50% { transform: scale(1.12); opacity: 0.15; }
+}
+@keyframes surgir {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.respirar { animation: respirar 5s ease-in-out infinite; }
+.surgir { animation: surgir 0.35s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .respirar, .surgir { animation: none; }
+}
+
+/* Contos e resumos (.docx) convertidos para leitura dentro do app */
+.documento {
+  @apply text-[16px] leading-[1.75] text-ink-2;
+}
+.documento h1,
+.documento h2,
+.documento h3 {
+  @apply mb-4 font-display font-normal text-ink;
+}
+.documento h1 { @apply text-[30px]; }
+.documento h2 { @apply mt-8 text-[22px]; }
+.documento p { @apply mb-4; }
+.documento p:first-child strong:only-child,
+.documento > p:first-child { @apply font-display text-[26px] leading-tight text-ink; }
+.documento ul, .documento ol { @apply mb-4 pl-6; }
+.documento ul { @apply list-disc; }
+.documento ol { @apply list-decimal; }
+.documento strong { @apply text-ink; }
+.documento img { @apply my-4 rounded-sm; }
+
+/* ---------- Jogos ---------- */
+.jogo-palco { background: radial-gradient(120% 90% at 50% 0%, #21423a 0%, #0f1f1a 70%); box-shadow: inset 0 0 0 1px rgba(255,255,255,.06), 0 18px 40px -20px rgba(0,0,0,.6); }
+.jogo-palco[data-cenario="tribunal"] { background: radial-gradient(120% 90% at 50% 0%, #3a2a1c 0%, #140e09 75%); }
+.jogo-palco[data-cenario="biblioteca"] { background: radial-gradient(120% 90% at 50% 0%, #2a2440 0%, #0f0d1a 75%); }
+.jogo-palco[data-cenario="cofre"] { background: radial-gradient(120% 90% at 50% 0%, #1d2a3a 0%, #0a1018 75%); }
+.jogo-palco[data-cenario="noite"] { background: radial-gradient(120% 90% at 50% 0%, #3a1d2a 0%, #12080d 75%); }
+@keyframes jogo-pulsa { 50% { transform: scale(1.08); } }
+.jogo-pulsa { animation: jogo-pulsa .9s ease-in-out infinite; }
+@keyframes jogo-ganho { 0% { opacity: 0; transform: translateY(10px) scale(.8); } 20% { opacity: 1; transform: translateY(0) scale(1.15); } 100% { opacity: 0; transform: translateY(-40px) scale(1); } }
+.jogo-ganho { animation: jogo-ganho 1s ease-out forwards; }
+@keyframes jogo-sacode { 20%, 60% { transform: translateX(-7px); } 40%, 80% { transform: translateX(7px); } }
+.jogo-sacode { animation: jogo-sacode .35s; }
+@keyframes jogo-brilha { 0% { box-shadow: 0 0 0 0 rgba(95,211,154,.7); } 100% { box-shadow: 0 0 0 18px rgba(95,211,154,0); } }
+.jogo-brilha { animation: jogo-brilha .6s; }
+@keyframes jogo-entra { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
+.jogo-entra { animation: jogo-entra .35s ease-out; }
+@keyframes jogo-estrela { 0% { transform: scale(0) rotate(-90deg); } 70% { transform: scale(1.3) rotate(10deg); } 100% { transform: scale(1); } }
+.jogo-estrela { animation: jogo-estrela .5s backwards; }
+@keyframes jogo-confete { from { transform: translateY(-20px) rotate(0); opacity: 1; } to { transform: translateY(520px) rotate(720deg); opacity: 0; } }
+.jogo-confete { animation: jogo-confete 2s ease-in forwards; }
+.carta-3d { perspective: 900px; }
+.carta-3d > .miolo { position: relative; width: 100%; height: 100%; transition: transform .45s cubic-bezier(.2,.8,.2,1); transform-style: preserve-3d; }
+.carta-3d.virada > .miolo { transform: rotateY(180deg); }
+.carta-3d .face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 10px; }
+.carta-3d .verso { transform: rotateY(180deg); }
+@media (prefers-reduced-motion: reduce) { .jogo-pulsa, .jogo-ganho, .jogo-sacode, .jogo-brilha, .jogo-confete, .jogo-estrela { animation: none; } .carta-3d > .miolo { transition: none; } }
