@@ -854,7 +854,6 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       )}
       {pronto && (
         <div className="absolute right-4 top-4 flex gap-1 rounded-xl bg-[#0f1f1a]/85 p-1">
-          <button onClick={() => setJogo(true)} className="flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm text-[#eef3ee] hover:bg-white/10">Jogos da matéria</button>
           <button onClick={() => trocar("maquete")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "maquete" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Home size={15} /> Maquete</button>
           <button onClick={() => trocar("dentro")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "dentro" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Eye size={15} /> Caminhar</button>
         </div>

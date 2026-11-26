@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import { useEffect, useState } from "react";
 import "./index.css";
 import { UmJogo, type Material } from "./components/jogos/Arena";
+import Prancheta from "./components/jogos/Prancheta";
 
 function Bancada() {
   const [m, setM] = useState<Material | null>(null);
@@ -24,7 +25,9 @@ function Bancada() {
   return (
     <div className="flex flex-col gap-3">
       <div className="flex gap-2">{(["lacunas", "pegadinha", "numero", "quem", "prazos", "dosimetria", "cidade"] as const).map((j) => <button key={j} onClick={() => { setJogo(j); location.hash = j; }} className={`rounded px-3 py-1 ${j === jogo ? "bg-ink text-paper" : "border"}`}>{j}</button>)}</div>
-      <UmJogo key={jogo} jogo={jogo} m={m} onFim={(e, xp) => console.log("fim", e, xp)} />
+      <div className="h-[85vh]"><Prancheta>
+  <UmJogo key={jogo} jogo={jogo} m={m} onFim={(e, xp) => console.log("fim", e, xp)} />
+      </Prancheta></div>
     </div>
   );
 }
