@@ -1,0 +1,11 @@
+import { NodeIO } from "@gltf-transform/core";
+import { ALL_EXTENSIONS, EXTMeshoptCompression } from "@gltf-transform/extensions";
+import { dedup, reorder, quantize, prune } from "@gltf-transform/functions";
+import { MeshoptEncoder, MeshoptDecoder } from "meshoptimizer";
+await MeshoptEncoder.ready; await MeshoptDecoder.ready;
+const [,, f, sai] = process.argv;
+const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ "meshopt.encoder": MeshoptEncoder, "meshopt.decoder": MeshoptDecoder });
+const doc = await io.read(f);
+await doc.transform(dedup(), prune(), reorder({ encoder: MeshoptEncoder }), quantize());
+doc.createExtension(EXTMeshoptCompression).setRequired(true).setEncoderOptions({ method: EXTMeshoptCompression.EncoderMethod.FILTER });
+await io.write(sai, doc); console.log("ok");
