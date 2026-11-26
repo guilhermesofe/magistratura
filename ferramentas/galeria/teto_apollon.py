@@ -68,6 +68,7 @@ _cx("pav2_ext_base_s", -5.45, -2.011, PY0 - 0.45, -9.55, -0.6, -0.02, _mc)
 corta(PAREDES, PX0 + 0.01, PX1 - 0.01, -3.70, -2.95, 2.80, 5.3)
 # vigas e caixotões do forro do salão que ficavam na faixa: saem (a abóbada ocupa esse espaço)
 corta(PAREDES, PX0 + 0.012, PX1 - 0.012, -2.95, PY1 - 0.012, 2.88, 5.3)
+corta(["windows.001"], -5.6, -2.0, -3.2, 3.6, 2.9, 5.0)      # janelas altas do salão que caíam dentro da sala
 for n in ("passagem_social_teto",):
     if n in bpy.data.objects: bpy.data.objects.remove(bpy.data.objects[n], do_unlink=True)
 # trilho de luz do salão: tira o trecho que entra na sala
@@ -193,8 +194,13 @@ for p_ in fu.data.polygons: p_.flip()
 
 # cornija dourada nas duas laterais: do mármore até a beirada da abóbada, com moldura em degraus por baixo
 mou = bpy.data.materials.new("portal_cornija_ouro"); mou.use_nodes = True; po = mou.node_tree.nodes["Principled BSDF"]
-po.inputs["Base Color"].default_value = (0.62, 0.45, 0.20, 1); po.inputs["Metallic"].default_value = 1.0; po.inputs["Roughness"].default_value = 0.33
+po.inputs["Base Color"].default_value = (0.58, 0.40, 0.12, 1); po.inputs["Metallic"].default_value = 1.0; po.inputs["Roughness"].default_value = 0.33
 cj = (PX1 - PX0 - WV) / 2 + 0.01
+movo = bpy.data.materials.new("portal_cornija_ovulos"); movo.use_nodes = True; _n = movo.node_tree
+_t = _n.nodes.new("ShaderNodeTexImage"); _t.image = bpy.data.images.load(D + "cornija-ovulos.jpg"); _t.extension = "REPEAT"
+_n.links.new(_t.outputs[0], _n.nodes["Principled BSDF"].inputs["Base Color"])
+mfun = bpy.data.materials.new("portal_cornija_fundo"); mfun.use_nodes = True
+mfun.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.20, 0.13, 0.04, 1)
 ZV = ZF + (ZE - ZP) * s           # nascença nas laterais, depois de subir o teto
 # cornija lateral em 3D a partir das fotos da Galerie d'Apollon (friso com consoles, medalhões com flor-de-lis e "L" coroado,
 # óvulos em cima e dentículos embaixo), textura recortada das fotos e igualada ao dourado da abóbada
@@ -237,5 +243,16 @@ def friso(nome, xw, sx):
         y += PER
     print("cornija", nome, "consoles", nb)
 friso("portal_cornija_o", PX0, 1); friso("portal_cornija_l", PX1, -1)
+# cimalha: faixa dourada logo acima da cornija, da parede até a beirada da abóbada, cobrindo a borda irregular do escaneamento
+for lado, xw, sx in (("o", PX0, 1), ("l", PX1, -1)):
+    xa, xb = sorted((xw, xw + sx * (cj + 0.05)))
+    # fileira de óvulos dourados (foto do friso, sem marca d'água): 51 óvulos a cada 2,87 m, 8 cm de altura
+    ob = caixa(f"portal_cornija_ovulos_{lado}", xa, xb, PY0, PY1, ZV, ZV + 0.08, movo, uv=False)
+    me = ob.data; uvl = me.uv_layers.active.data
+    for pol in me.polygons:
+        for li in pol.loop_indices:
+            co = me.vertices[me.loops[li].vertex_index].co
+            uvl[li].uv = ((co.y - PY0) / 2.87, (co.z - ZV) / 0.08 if abs(pol.normal.x) > 0.5 else 0.5)
+    caixa(f"portal_cornija_cimalha_{lado}", xa, xb, PY0, PY1, ZV + 0.08, ZV + 0.16, mfun, uv=False)
 for lado, y0 in (("s", PY0), ("n", PY1 - 0.03)):
     caixa(f"portal_cornija_{lado}_1", PX0, PX1, y0, y0 + 0.03, ZF - 0.025, ZF + 0.012, mou, uv=False)

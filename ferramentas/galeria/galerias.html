@@ -306,7 +306,7 @@ async function abrir(a) {
     const resp = await fetch(nome); const total = +resp.headers.get("content-length") || 0;
     const leitor = resp.body.getReader(); let lido = 0; const blocos = [];
     for (;;) { const { done, value } = await leitor.read(); if (done) break; blocos.push(value); lido += value.length;
-      { const esp = total || (feitos === a.arquivo.length - 1 ? Math.max(lido, 3686236) : 12000000);   // sem content-length: tamanho conhecido das partes
+      { const esp = total || (feitos === a.arquivo.length - 1 ? Math.max(lido, 3554496) : 12000000);   // sem content-length: tamanho conhecido das partes
         const f = Math.min(1, (feitos + Math.min(1, lido / esp)) / a.arquivo.length); mostraCarga("Baixando a galeria…", f * 0.85); } }
     const txt = new Uint8Array(lido); let o = 0; for (const b of blocos) { txt.set(b, o); o += b.length; }
     const bytes = decod(txt); pedacos.push(bytes); totalBytes += bytes.length; feitos++;
@@ -690,7 +690,7 @@ const passo = () => {
     if (d.lengthSq()) { if (!mover(d.normalize().multiplyScalar(vel)) && alvoAndar.p) alvoAndar.p = null; }
     if (vSalto || salto) { salto += vSalto * dt; vSalto -= 9.8 * dt; if (salto <= 0) { salto = 0; vSalto = 0; } }
     cam.position.set(pe.x, pe.y + OLHO + salto, pe.z); cam.rotation.set(pitch, yaw, 0, "YXZ");
-    const pav = pe.x < -2.31 && pe.z > 3.6 && pe.z < 9.7 ? 2 : (pe.z > 3.6 ? 1 : 3);
+    const pav = pe.x < -2.31 && pe.x > -5.6 && pe.z > -6.4 && pe.z < 12.3 ? 2 : (pe.z > 3.6 ? 1 : 3);
     if (pav !== window._p2) { window._p2 = pav; document.getElementById("pavilhao").innerHTML = "Galeria Constitucional · " + ({ 1: "<b>Pavilhão I</b> · Constitucionalismo Antigo", 2: "<b>Pavilhão II</b> · Constitucionalismo Moderno", 3: "<b>Pavilhão III</b> · Constitucionalismo Contemporâneo" })[pav]; }
     r.render(cena, cam);
   } else {
