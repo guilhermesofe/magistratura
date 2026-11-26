@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import "./index.css";
 import { UmJogo, type Material } from "./components/jogos/Arena";
 import Prancheta from "./components/jogos/Prancheta";
+import ProvaPavilhao from "./components/jogos/ProvaPavilhao";
 
 function Bancada() {
   const [m, setM] = useState<Material | null>(null);
@@ -22,6 +23,7 @@ function Bancada() {
     });
   }, []);
   if (!m) return <p>Carregando…</p>;
+  if (location.hash === "#prova") return <ProvaPavilhaoTeste m={m} />;
   return (
     <div className="flex flex-col gap-3">
       <div className="flex gap-2">{(["lacunas", "pegadinha", "numero", "quem", "prazos", "dosimetria", "cidade"] as const).map((j) => <button key={j} onClick={() => { setJogo(j); location.hash = j; }} className={`rounded px-3 py-1 ${j === jogo ? "bg-ink text-paper" : "border"}`}>{j}</button>)}</div>
@@ -30,5 +32,13 @@ function Bancada() {
       </Prancheta></div>
     </div>
   );
+}
+function ProvaPavilhaoTeste({ m }: { m: Material }) {
+  const [obras, setObras] = useState<never[]>([]);
+  useEffect(() => { fetch("/galerias/constitucional-1.obras.json").then((r) => r.json()).then((o) => setObras(o.filter((x: { pavilhao: string }) => x.pavilhao.startsWith("Pavilhão II ")))); }, []);
+  if (!obras.length) return <p>Carregando obras…</p>;
+  return <div className="h-screen"><ProvaPavilhao galeria="Direito Constitucional" pavilhao="Pavilhão II · Constitucionalismo Moderno" obras={obras} material={m} jogos={["pegadinha"]}
+    questoes={[{ id: 1, prova: "TJSP 2023 · Vunesp", materia: "Direito Constitucional", enunciado: "Exemplo de questão (bancada).", alternativas: { a: "Certa", b: "Errada" }, gabarito: "a" }]}
+    onFim={(ok, n) => console.log("prova", ok, n)} /></div>;
 }
 createRoot(document.getElementById("raiz")!).render(<Bancada />);

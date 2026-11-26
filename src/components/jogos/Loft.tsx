@@ -6,13 +6,15 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { ArrowLeft, Eye, Home, X } from "lucide-react";
 import Pegadinha from "./Pegadinha";
+import ProvaPavilhao, { type ObraProva } from "./ProvaPavilhao";
+import { questoesVistas, type QuestaoJogo } from "../../conteudo";
 import { acceleratedRaycast, computeBoundsTree, disposeBoundsTree } from "three-mesh-bvh";
 
 // árvore de busca (BVH) nos testes de raio: colisão e câmera olham só os triângulos certos
 THREE.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree;
 THREE.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
 THREE.Mesh.prototype.raycast = acceleratedRaycast;
-import { tesesDe, type Material } from "./Arena";
+import { dispositivosDeMaterial, tesesDe, type Jogo, type Material } from "./Arena";
 
 // altura do corte da maquete (acima do piso mais baixo) para lofts em que o padrão deixa o telhado
 // entrada fixa de cada galeria: onde o personagem começa (x, z) e para onde olha (x, z)
@@ -27,6 +29,29 @@ const CORTE_GALERIA = 2.15;
 export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; nome: string; onSair: () => void; m?: Material }) {
   // os jogos com o conteúdo só desta matéria (aulas vistas + jurisprudência vigente dela)
   const [jogo, setJogo] = useState(false);
+  // galerias: a prova da saída de cada pavilhão (na prancheta)
+  const [obras, setObras] = useState<(ObraProva & { pavilhao: string })[]>([]);
+  const [questoes, setQuestoes] = useState<QuestaoJogo[]>([]);
+  const [prova, setProva] = useState<string | null>(null);
+  const [aprovados, setAprovados] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem("verlex-pavilhoes-aprovados") || "[]"); } catch { return []; } });
+  useEffect(() => {
+    if (!arquivo.startsWith("galerias/")) return;
+    fetch(`/${arquivo}.obras.json`).then((r) => r.json()).then(setObras).catch(() => setObras([]));
+    questoesVistas().then((q) => setQuestoes(q.filter((x) => x.materia === nome))).catch(() => setQuestoes([]));
+  }, [arquivo, nome]);
+  const pavilhoes = [...new Set(obras.map((o) => o.pavilhao))];
+  const materialDaMateria = (): Material | null => m ? ({ aulas: m.aulas.filter((a) => a.materia === nome), juris: m.juris.filter((j) => j.materia === nome) } as Material) : null;
+  const jogosDaProva = (mm: Material): Jogo[] => [
+    ...(tesesDe(mm).length >= 4 ? ["pegadinha" as Jogo] : []),
+    ...(dispositivosDeMaterial(mm).length >= 3 ? ["lacunas" as Jogo] : []),
+  ];
+  const fimDaProva = (pav: string, aprovado: boolean) => {
+    if (aprovado && !aprovados.includes(`${arquivo}|${pav}`)) {
+      const l = [...aprovados, `${arquivo}|${pav}`]; setAprovados(l);
+      try { localStorage.setItem("verlex-pavilhoes-aprovados", JSON.stringify(l)); } catch { /* sem armazenamento */ }
+    }
+    setProva(null);
+  };
   const tesesMateria = () => {
     if (!m) return [];
     const so = { aulas: m.aulas.filter((a) => a.materia === nome), juris: m.juris.filter((j) => j.materia === nome) };
@@ -850,6 +875,29 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
             </div>
             <div className="pointer-events-none absolute inset-0 rounded-[38px] shadow-[inset_0_0_120px_40px_rgba(0,0,0,.55)]" />
           </div>
+        </div>
+      )}
+      {prova && (() => {
+        const mm = materialDaMateria() ?? ({ aulas: [], juris: [] } as unknown as Material);
+        return (
+          <div className="absolute inset-0 z-30">
+            <ProvaPavilhao galeria={nome} pavilhao={prova} obras={obras.filter((o) => o.pavilhao === prova)}
+              material={mm} jogos={jogosDaProva(mm)} questoes={questoes}
+              onFim={(ok) => fimDaProva(prova, ok)} onFechar={() => setProva(null)} />
+          </div>
+        );
+      })()}
+      {pronto && pavilhoes.length > 0 && (
+        <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 flex-wrap justify-center gap-1 rounded-xl bg-[#0f1f1a]/85 p-1">
+          {pavilhoes.map((p, k) => {
+            const ok = aprovados.includes(`${arquivo}|${p}`), aberto = k === 0 || aprovados.includes(`${arquivo}|${pavilhoes[k - 1]}`);
+            return (
+              <button key={p} disabled={!aberto} onClick={() => setProva(p)} title={aberto ? "Sair do pavilhão: fazer a prova" : "Passe na prova do pavilhão anterior"}
+                className={`rounded-lg px-3 py-1.5 text-sm ${ok ? "text-[#5fd39a]" : aberto ? "text-[#eef3ee] hover:bg-white/10" : "text-[#eef3ee]/35"}`}>
+                {ok ? "✓ " : aberto ? "" : "🔒 "}Prova · {p.split(" · ")[0]}
+              </button>
+            );
+          })}
         </div>
       )}
       {pronto && (
