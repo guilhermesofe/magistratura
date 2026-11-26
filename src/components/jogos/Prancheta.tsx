@@ -5,13 +5,13 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 
-const MODELO = "/modelos/jogos/clipboard_7mb.glb";
+const MODELO = "/modelos/jogos/clipboard-novo.glb";
 // a folha, em frações da prancha (x da esquerda; y de baixo para cima): fica abaixo do prendedor
-const FOLHA = { x0: 0.07, x1: 0.93, y0: 0.04, y1: 0.77 };
+const FOLHA = { x0: 0.12, x1: 0.88, y0: 0.05, y1: 0.84 };
 
 export default function Prancheta({ children, onFechar }: { children: ReactNode; onFechar?: () => void }) {
   const caixa = useRef<HTMLDivElement>(null);
-  const [folha, setFolha] = useState<{ x: number; y: number; w: number; h: number } | null>(null);
+  const [folha, setFolha] = useState<number[][] | null>(null); // 4 cantos na tela: sup-esq, sup-dir, inf-esq, inf-dir
 
   useEffect(() => {
     const el = caixa.current!;
@@ -26,7 +26,7 @@ export default function Prancheta({ children, onFechar }: { children: ReactNode;
     const sol = new THREE.DirectionalLight(0xffffff, 1.4); sol.position.set(0.4, 1, 1.5); cena.add(sol);
     const cam = new THREE.PerspectiveCamera(30, 1, 0.01, 50);
     const grupo = new THREE.Group(); cena.add(grupo);
-    let folhaBox: THREE.Box3 | null = null, vivo = true, quadro = 0;
+    let folhaBox: THREE.Box3 | null = null, zFolha = 0, vivo = true, quadro = 0;
 
     new GLTFLoader().loadAsync(MODELO).then((g) => {
       if (!vivo) return;
@@ -58,7 +58,13 @@ export default function Prancheta({ children, onFechar }: { children: ReactNode;
       grupo.scale.setScalar(1 / bt.y); // prancheta com 1 unidade de altura
       grupo.position.y = -0.02;
       grupo.updateMatrixWorld(true);
-      folhaBox = new THREE.Box3().setFromObject(grupo);
+      const sem = grupo.matrixWorld.clone().invert();
+      folhaBox = new THREE.Box3().setFromObject(grupo).applyMatrix4(sem);
+      { const zs: number[] = []; const fb = folhaBox; m.traverse((o) => { const ms = o as THREE.Mesh; if (!ms.isMesh) return; ms.updateMatrixWorld(true);
+          const pos = ms.geometry.attributes.position, mm = sem.clone().multiply(ms.matrixWorld);
+          for (let k = 0; k < pos.count; k += Math.max(1, Math.floor(pos.count / 5000))) { const v = new THREE.Vector3().fromBufferAttribute(pos, k).applyMatrix4(mm);
+            if (Math.abs(v.x - (fb.min.x + fb.max.x) / 2) < (fb.max.x - fb.min.x) * 0.3 && Math.abs(v.y - (fb.min.y + fb.max.y) / 2) < (fb.max.y - fb.min.y) * 0.3) zs.push(v.z); } });
+        zFolha = zs.length ? Math.max(...zs) : fb.max.z; }
       ajustar();
     });
 
@@ -77,18 +83,21 @@ export default function Prancheta({ children, onFechar }: { children: ReactNode;
       quadro = requestAnimationFrame(laço);
       const t = (performance.now() - t0) / 1000;
       // leve respiração das mãos, sem atrapalhar a leitura
-      grupo.rotation.z = Math.sin(t * 0.5) * 0.002;
+      // um pouco de lado, como quem segura para ler: topo inclinado para trás, leve giro
+      grupo.rotation.set(-0.32, 0.2 + Math.sin(t * 0.5) * 0.004, 0.06);
       r.render(cena, cam);
       if (folhaBox) {
         const b = folhaBox, p: THREE.Vector3[] = [];
         for (const x of [b.min.x, b.max.x]) for (const y of [b.min.y, b.max.y]) p.push(new THREE.Vector3(x, y, b.max.z).project(cam));
         void p;
-        const W = b.max.x - b.min.x, H = b.max.y - b.min.y, q: THREE.Vector3[] = [];
-        for (const fx of [FOLHA.x0, FOLHA.x1]) for (const fy of [FOLHA.y0, FOLHA.y1]) q.push(new THREE.Vector3(b.min.x + fx * W, b.min.y + fy * H, b.max.z).project(cam));
-        p.splice(0, p.length, ...q);
-        const xs = p.map((v) => (v.x + 1) / 2 * el.clientWidth), ys = p.map((v) => (1 - v.y) / 2 * el.clientHeight);
-        const nova = { x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) };
-        setFolha((f) => f && Math.abs(f.x - nova.x) + Math.abs(f.y - nova.y) + Math.abs(f.w - nova.w) + Math.abs(f.h - nova.h) < 1 ? f : nova);
+        grupo.updateMatrixWorld(true);
+        const W = b.max.x - b.min.x, H = b.max.y - b.min.y;
+        const canto = (fx: number, fy: number) => {
+          const v = new THREE.Vector3(b.min.x + fx * W, b.min.y + fy * H, zFolha).applyMatrix4(grupo.matrixWorld).project(cam);
+          return [(v.x + 1) / 2 * el.clientWidth, (1 - v.y) / 2 * el.clientHeight];
+        };
+        const nova = [canto(FOLHA.x0, FOLHA.y1), canto(FOLHA.x1, FOLHA.y1), canto(FOLHA.x0, FOLHA.y0), canto(FOLHA.x1, FOLHA.y0)];
+        setFolha((f) => f && f.flat().every((v, k) => Math.abs(v - nova.flat()[k]) < 0.5) ? f : nova);
       }
     };
     laço();
@@ -97,13 +106,29 @@ export default function Prancheta({ children, onFechar }: { children: ReactNode;
 
   return (
     <div ref={caixa} className="relative h-full min-h-[600px] w-full overflow-hidden" style={{ background: "radial-gradient(#3a3430, #141210)" }}>
-      {folha && (
-        <div className="absolute overflow-y-auto text-[#1c1a17]"
-          style={{ left: folha.x, top: folha.y, width: folha.w, height: folha.h, background: "#f8f6f0", boxShadow: "0 1px 3px #0003", padding: `${folha.w * 0.05}px`, fontSize: Math.max(11, folha.w / 38) }}>
-          {children}
-        </div>
-      )}
+      {folha && (() => {
+        const BW = 520, BH = BW * Math.hypot(folha[2][0] - folha[0][0], folha[2][1] - folha[0][1]) / Math.hypot(folha[1][0] - folha[0][0], folha[1][1] - folha[0][1]);
+        return (
+          <div className="absolute left-0 top-0 overflow-y-auto text-[#1c1a17]"
+            style={{ width: BW, height: BH, padding: 26, fontSize: 14, transformOrigin: "0 0", transform: homografia(BW, BH, folha) }}>
+            {children}
+          </div>
+        );
+      })()}
       {onFechar && <button onClick={onFechar} className="absolute right-3 top-3 rounded-lg bg-black/50 px-3 py-1 text-sm text-white hover:bg-black/70">Fechar</button>}
     </div>
   );
+}
+
+/** matrix3d CSS que leva o retângulo (0,0)-(w,h) aos 4 cantos na tela (sup-esq, sup-dir, inf-esq, inf-dir). */
+function homografia(w: number, h: number, c: number[][]): string {
+  const [[x0, y0], [x1, y1], [x2, y2], [x3, y3]] = c;
+  // quadrado unitário → quadrilátero (Heckbert)
+  const dx1 = x1 - x3, dx2 = x2 - x3, dx3 = x0 - x1 + x3 - x2, dy1 = y1 - y3, dy2 = y2 - y3, dy3 = y0 - y1 + y3 - y2;
+  const den = dx1 * dy2 - dx2 * dy1;
+  const g = (dx3 * dy2 - dx2 * dy3) / den, hh = (dx1 * dy3 - dx3 * dy1) / den;
+  const a = x1 - x0 + g * x1, b = x2 - x0 + hh * x2, d = y1 - y0 + g * y1, e = y2 - y0 + hh * y2;
+  // escala do retângulo para o quadrado unitário
+  const A = a / w, B = b / h, D = d / w, E = e / h, G = g / w, H = hh / h;
+  return `matrix3d(${A},${D},0,${G}, ${B},${E},0,${H}, 0,0,1,0, ${x0},${y0},0,1)`;
 }
