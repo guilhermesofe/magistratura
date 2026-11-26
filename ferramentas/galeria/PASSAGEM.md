@@ -42,7 +42,7 @@ Atenção: mudar a malha de um objeto assado exige assá-lo de novo (incluir no 
 
 ## Pendências (na ordem combinada com o usuário — uma montagem por vez, mostrando imagens antes de publicar)
 
-1. Tirar os pontinhos escuros (sobras do escaneamento) que ainda aparecem logo acima dos óvulos em poucos pontos.
+1. ~~Tirar os pontinhos escuros~~ **Feito (26/11):** eram buracos do escaneamento mostrando a casca de fundo marrom; o fundo agora usa a mesma textura do teto (82% de brilho), direto no `.glb`.
 2. Fazer a cornija dar a volta também nas paredes das pontas (sob as pinturas curvas), como no Louvre.
 3. Bases dos grupos do zodíaco (cornucópias, anjinhos, leão, escorpião…): **não existem no escaneamento**. Combinado: relevo a partir das fotos sem marca d'água (começar por Libra, mostrar ao usuário antes de seguir). Dizer ao usuário exatamente quais fotos faltarem.
 4. Comparação lado a lado com as fotos do usuário (mesmo enquadramento), mostrando as folhas.
