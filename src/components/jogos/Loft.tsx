@@ -5,14 +5,14 @@ import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.j
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { ArrowLeft, Eye, Home, X } from "lucide-react";
-import MemoriaCartas from "./MemoriaCartas";
+import Pegadinha from "./Pegadinha";
 import { acceleratedRaycast, computeBoundsTree, disposeBoundsTree } from "three-mesh-bvh";
 
 // árvore de busca (BVH) nos testes de raio: colisão e câmera olham só os triângulos certos
 THREE.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree;
 THREE.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
 THREE.Mesh.prototype.raycast = acceleratedRaycast;
-import { paresDe, type Material } from "./Arena";
+import { tesesDe, type Material } from "./Arena";
 
 // altura do corte da maquete (acima do piso mais baixo) para lofts em que o padrão deixa o telhado
 // entrada fixa de cada galeria: onde o personagem começa (x, z) e para onde olha (x, z)
@@ -25,12 +25,12 @@ const CORTE_GALERIA = 2.15;
 
 /** Dentro do prédio: o loft da matéria, carregado só ao entrar. Visto como maquete (teto cortado) ou de dentro, na altura dos olhos. */
 export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; nome: string; onSair: () => void; m?: Material }) {
-  // o jogo de cartas com o conteúdo só desta matéria (aulas vistas + jurisprudência vigente dela)
+  // os jogos com o conteúdo só desta matéria (aulas vistas + jurisprudência vigente dela)
   const [jogo, setJogo] = useState(false);
-  const paresMateria = () => {
+  const tesesMateria = () => {
     if (!m) return [];
     const so = { aulas: m.aulas.filter((a) => a.materia === nome), juris: m.juris.filter((j) => j.materia === nome) };
-    return paresDe(so as Material);
+    return tesesDe(so as Material);
   };
   const caixa = useRef<HTMLDivElement>(null);
   const [carga, setCarga] = useState(0);
@@ -46,7 +46,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   abrirRef.current = () => setJogo(true);
   useEffect(() => {
     const abrirJogo = () => abrirRef.current();
-    // barra de carregamento: tudo do loft carrega antes de entrar (loft, personagem, movimentos, cartas, mapas)
+    // barra de carregamento: tudo do loft carrega antes de entrar (loft, mapas)
     const pesos: Record<string, number> = { loft: 0.5, fbx: 0.17, mov: 0.2, resto: 0.13 }, feito: Record<string, number> = {};
     const parte = (k: string, f: number) => { feito[k] = Math.max(feito[k] ?? 0, Math.min(1, f)); setCarga(Object.entries(pesos).reduce((a, [n, w]) => a + w * (feito[n] ?? 0), 0)); };
     const el = caixa.current!;
@@ -318,22 +318,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       const dx = e.clientX - baixo.x, dy = e.clientY - baixo.y; if (Math.hypot(dx, dy) > 4) arrastou = true;
       yaw -= dx * 0.004; pitch = Math.max(-1.3, Math.min(1.3, pitch - dy * 0.004)); baixo = { x: e.clientX, y: e.clientY }; porCamera();
     });
-    const naCarta = (e: PointerEvent) => {
-      if (!carta || !carta.visible) return false;
-      const r = tela.getBoundingClientRect();
-      rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 80;
-      const h = rc.intersectObject(carta, true)[0];
-      if (h) { virarCarta(); return true; }
-      return false;
-    };
-    let baixoM: { x: number; y: number } | null = null;
-    tela.addEventListener("pointerdown", (e) => { baixoM = { x: e.clientX, y: e.clientY }; });
-    tela.addEventListener("pointerup", (e) => {
-      if (!andando && baixoM && Math.hypot(e.clientX - baixoM.x, e.clientY - baixoM.y) < 5) naCarta(e);
-    });
     tela.addEventListener("pointerup", (e) => {
       if (!andando) return;
-      if (baixo && !arrastou && naCarta(e)) { baixo = null; return; }
       if (baixo && !arrastou) {
         const r = tela.getBoundingClientRect();
         rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 60;
@@ -398,88 +384,6 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       }
       u.t0 = undefined; portasAnimando.add(pt);
     }
-    // --- a carta: flutua sobre a maior mesa do loft; ao clicar vira uma carta do baralho, mostra a face e abre o jogo
-    let carta: THREE.Object3D | null = null, virando: { obj: THREE.Object3D; t0: number; olhar: THREE.Vector3 } | null = null;
-    const cartaBase = new THREE.Vector3();
-    const normaliza = (raiz: THREE.Object3D, maior: number) => {
-      // embrulha o modelo num grupo, centrado, com o lado maior medindo "maior" metros
-      raiz.updateMatrixWorld(true);
-      const b = new THREE.Box3().setFromObject(raiz, true), t = b.getSize(new THREE.Vector3()), c = b.getCenter(new THREE.Vector3());
-      const g = new THREE.Group(); raiz.position.sub(c); g.add(raiz);
-      g.scale.setScalar(maior / Math.max(t.x, t.y, t.z, 1e-6));
-      return g;
-    };
-    const maiorMesa = () => {
-      // tampos planos, virados para cima, entre 0,62 e 0,85 m acima do piso onde estou; o maior grupo de pontos vence
-      const c = caixaLoft.getCenter(new THREE.Vector3()), sz = caixaLoft.getSize(new THREE.Vector3()), P = 0.2;
-      const nx = Math.min(70, Math.ceil(sz.x / P)), nz = Math.min(70, Math.ceil(sz.z / P));
-      const cel = new Map<string, number>();
-      for (let i = 0; i < nx; i++) for (let j = 0; j < nz; j++) {
-        const x = c.x - sz.x / 2 + (i + 0.5) * (sz.x / nx), z = c.z - sz.z / 2 + (j + 0.5) * (sz.z / nz);
-        rc.set(new THREE.Vector3(x, pe.y + 1.5, z), BAIXO); rc.far = 1.4;
-        const h = rc.intersectObjects(malhas, false)[0];
-        if (!h || !h.face) continue;
-        const ny = h.face.normal.clone().transformDirection(h.object.matrixWorld).y, alt = h.point.y - pe.y;
-        if (ny > 0.9 && alt > 0.62 && alt < 0.85) cel.set(i + "," + j, h.point.y);
-      }
-      let melhor: { n: number; x: number; y: number; z: number } | null = null; const visto = new Set<string>();
-      for (const [k, y0] of cel) {
-        if (visto.has(k)) continue;
-        const fila = [k]; visto.add(k); let n = 0, sx = 0, sz2 = 0, sy = 0;
-        while (fila.length) {
-          const q = fila.pop()!; const [i, j] = q.split(",").map(Number); const y = cel.get(q)!;
-          n++; sx += c.x - sz.x / 2 + (i + 0.5) * (sz.x / nx); sz2 += c.z - sz.z / 2 + (j + 0.5) * (sz.z / nz); sy += y;
-          for (const [a, b] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
-            const kk = (i + a) + "," + (j + b), yy = cel.get(kk);
-            if (yy !== undefined && !visto.has(kk) && Math.abs(yy - y0) < 0.03) { visto.add(kk); fila.push(kk); }
-          }
-        }
-        if (!melhor || n > melhor.n) melhor = { n, x: sx / n, y: sy / n, z: sz2 / n };
-      }
-      return melhor && melhor.n >= 4 ? new THREE.Vector3(melhor.x, melhor.y, melhor.z) : null;
-    };
-    const porCarta = async () => {
-      if (pe.lengthSq() === 0) partida();
-      const mesa = maiorMesa();
-      if (!mesa || !vivo) return;
-      const g = await new GLTFLoader().loadAsync("/modelos/cartas/voando.glb");
-      if (!vivo) return;
-      // em pé, com a animação do próprio modelo (as cartas voando)
-      // a carta deitada no modelo: inclina ~65° para quem olha (verso e face aparecem enquanto gira)
-      // a malha da carta direto (o esqueleto da animação do modelo achata a carta): proporção e textura originais
-      let malha: THREE.Mesh | null = null;
-      g.scene.traverse((o) => { if (!malha && (o as THREE.Mesh).isMesh) malha = o as THREE.Mesh; });
-      if (!malha) return;
-      const m0 = malha as THREE.Mesh;
-      const geo = m0.geometry.clone(); geo.deleteAttribute("skinIndex"); geo.deleteAttribute("skinWeight");
-      geo.computeBoundingBox(); const tb = geo.boundingBox!.getSize(new THREE.Vector3());
-      // deixa a carta em pé, com a face larga no plano XY
-      if (tb.y <= tb.x && tb.y <= tb.z) geo.rotateX(Math.PI / 2); else if (tb.x <= tb.z) geo.rotateY(Math.PI / 2);
-      geo.center();
-      const mat = (Array.isArray(m0.material) ? m0.material[0] : m0.material).clone() as THREE.MeshStandardMaterial;
-      mat.side = THREE.DoubleSide;
-      const peca = new THREE.Mesh(geo, mat);
-      carta = normaliza(peca, 0.36); carta.name = "carta_mesa";
-      const brilho = new THREE.PointLight(0xffe2a8, 1.4, 1.6, 2); brilho.position.set(0, 0.35, 0.25); carta.add(brilho);
-
-      cartaBase.copy(mesa).setY(mesa.y + 0.42); carta.position.copy(cartaBase);
-      carta.traverse((o) => { if ((o as THREE.Mesh).isMesh) malhas.push(o); });
-      cena.add(carta); desenhar();
-    };
-    let baralhoP: Promise<{ scene: THREE.Object3D }> = Promise.resolve({ scene: new THREE.Group() });
-    const virarCarta = async () => {
-      if (!carta || virando) return;
-      const g = await baralhoP;
-      g.scene.updateMatrixWorld(true);
-      const nomes: THREE.Object3D[] = [];
-      g.scene.traverse((o) => { if (/[ _]of[ _](Spades|Hearts|Diamonds|Clubs)$/.test(o.name)) nomes.push(o); });
-      const escolhida = nomes[Math.floor(Math.random() * nomes.length)];
-      const copia = escolhida.clone(true); escolhida.matrixWorld.decompose(copia.position, copia.quaternion, copia.scale);
-      const face = normaliza(copia, 0.3);
-      const giro = new THREE.Group(); giro.add(face); giro.position.copy(carta.position);
-      cena.add(giro); carta.visible = false;
-      virando = { obj: giro, t0: performance.now(), olhar: cam.position.clone() };
-    };
     const deslizando = new Set<THREE.Object3D>();
     let chegada: ((ok: boolean) => void) | null = null;
     // --- mapa de caminhada (grade de 10 cm): onde o corpo cabe; paredes e móveis bloqueiam; portas são passagem
@@ -735,7 +639,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     async function porOculos() {
       if (!andando || !boneco) { abrirJogo(); return; }
       // senta numa cadeira da mesa, põe o óculos e entra na janela do jogo (primeira pessoa)
-      if (!sentado) { const a = assentoPerto(cartaBase.clone().setY(pe.y)); if (a) await sentar(a); }
+      if (!sentado) { const a = assentoPerto(pe.clone()); if (a) await sentar(a); }
       ocupado = true; const sent = sentado; sentado = null; porCamera();
       if (oculos) oculos.visible = true;
       await esperarB("putting on glasses");
@@ -771,29 +675,6 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         pc.position.lerpVectors(u.deP!, u.alvoP, e);
         if (t >= 1) { u.t0 = undefined; deslizando.delete(pc); }
         pc.updateMatrixWorld(true); desenhar();
-      }
-      if (carta && carta.visible) {
-        // flutua e gira devagar
-        // sempre de frente para quem olha, balançando de leve (como no modelo original)
-        carta.position.y = cartaBase.y + Math.sin(agora / 600) * 0.05;
-        carta.rotation.y = Math.atan2(cam.position.x - carta.position.x, cam.position.z - carta.position.z) + Math.sin(agora / 1300) * 0.35;
-        // voo: inclina e ondula de leve
-        const fil = carta.children[0]; if (fil) { fil.rotation.x = Math.sin(agora / 800) * 0.25; fil.rotation.z = Math.sin(agora / 1100) * 0.12; }
-        desenhar();
-      }
-      if (virando) {
-        const t = (agora - virando.t0) / 1000, g = virando.obj;
-        g.lookAt(virando.olhar); g.rotateY(Math.PI); // a face para quem olha
-        if (t < 0.25) g.scale.setScalar(0.3 + (t / 0.25) * 0.7);
-        else if (t < 0.85) g.scale.setScalar(1);
-        else g.rotateY(Math.min(1, (t - 0.85) / 0.45) * Math.PI); // vira
-        g.position.y = cartaBase.y + 0.08 * Math.min(1, t);
-        desenhar();
-        if (t > 1.4) {
-          cena.remove(g); virando = null;
-          if (carta) carta.visible = true;
-          porOculos().catch(() => abrirJogo());
-        }
       }
       if (!andando) return;
       const frente = new THREE.Vector3(-Math.sin(yaw), 0, -Math.cos(yaw)), lado = new THREE.Vector3(-frente.z, 0, frente.x);
@@ -907,19 +788,15 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (!(o as THREE.Mesh).isMesh || /^sculpture/.test(o.name)) return;
         for (const m of ([] as THREE.Material[]).concat((o as THREE.Mesh).material)) m.clippingPlanes = [corte];
       });
-      parte("loft", 1); parte("fbx", 1); parte("mov", 1); setEtapa("Preparando as cartas e o caminho");
-      // sem personagem: você anda em primeira pessoa (os seus olhos). Antes de entrar: carta da mesa, baralho, ponto de partida e mapa de caminhada
-      baralhoP = new GLTFLoader().loadAsync("/modelos/cartas/baralho.glb");
-      await Promise.all([
-        baralhoP.catch(() => null),
-        (async () => { partida(); await porCarta().catch(() => {}); })(),
-      ]);
+      parte("loft", 1); parte("fbx", 1); parte("mov", 1); setEtapa("Preparando o caminho");
+      // sem personagem: você anda em primeira pessoa (os seus olhos). Antes de entrar: ponto de partida e mapa de caminhada
+      partida();
       if (!vivo) return;
       setEtapa("Montando o mapa de caminhada"); await new Promise((r) => setTimeout(r, 30));
       mapear(); parte("resto", 1);
       if (boneco) boneco.visible = false;
       porModo("maquete");
-      if (import.meta.env.DEV) Object.assign(window, { __loft: { caminho, mapear, nav: () => nav, sentar, levantar, cama, deitar, assentoPerto, mesa: () => cartaBase, virarCarta, carta: () => carta, boneco: () => boneco, oculos: () => oculos, porOculos, tirarOculos, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
+      if (import.meta.env.DEV) Object.assign(window, { __loft: { caminho, mapear, nav: () => nav, sentar, levantar, cama, deitar, assentoPerto, boneco: () => boneco, oculos: () => oculos, porOculos, tirarOculos, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
       setPronto(true);
     }).catch((e) => setErro(String(e)));
 
@@ -966,9 +843,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
             </div>
             <div className="flex-1 overflow-auto px-5 pb-5 pt-2">
               {(() => {
-                const ps = paresMateria();
-                return ps.length >= 6 ? <MemoriaCartas pares={ps} onFim={(e) => fecharJogo(e)} />
-                  : <p className="p-6 text-center text-sm text-[#eef3ee]">Ainda não há conteúdo suficiente de {nome} nas aulas já vistas para montar o jogo (são precisos 6 pares).</p>;
+                const ts = tesesMateria();
+                return ts.length >= 4 ? <Pegadinha teses={ts} onFim={(e) => fecharJogo(e)} />
+                  : <p className="p-6 text-center text-sm text-[#eef3ee]">Ainda não há conteúdo suficiente de {nome} nas aulas já vistas para montar o jogo.</p>;
               })()}
             </div>
             <div className="pointer-events-none absolute inset-0 rounded-[38px] shadow-[inset_0_0_120px_40px_rgba(0,0,0,.55)]" />
@@ -977,6 +854,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       )}
       {pronto && (
         <div className="absolute right-4 top-4 flex gap-1 rounded-xl bg-[#0f1f1a]/85 p-1">
+          <button onClick={() => setJogo(true)} className="flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm text-[#eef3ee] hover:bg-white/10">Jogos da matéria</button>
           <button onClick={() => trocar("maquete")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "maquete" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Home size={15} /> Maquete</button>
           <button onClick={() => trocar("dentro")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "dentro" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Eye size={15} /> Caminhar</button>
         </div>

@@ -1,29 +1,23 @@
 import { useEffect, useMemo, useState } from "react";
-import { Building2, CaseSensitive, FileQuestion, Gavel, Hourglass, KeyRound, Landmark, Layers, PenLine, Swords } from "lucide-react";
+import { Building2, FileQuestion, Gavel, Hourglass, KeyRound, Landmark, Layers, PenLine } from "lucide-react";
 import { aulasVistas, conteudoDe, embaralhar, jurisVigentes, type AulaVista, type ConteudoAula, type JurisJogo } from "../../conteudo";
-import MemoriaCartas, { type Par } from "./MemoriaCartas";
 import Lacunas, { dispositivosDe, type Dispositivo } from "./Lacunas";
 import Pegadinha, { type Tese } from "./Pegadinha";
 import NumeroTese, { rotuloJuris } from "./NumeroTese";
 import Cidade from "./Cidade";
 import Rodadas, { type Rodada } from "./Rodadas";
-import Forca from "./Forca";
 import Dosimetria from "./Dosimetria";
-import { ORGAOS, casoDeCompetencia, casoDePrazo, questoesVistas, type QuestaoJogo } from "../../conteudo";
-import { recorde } from "../../jogos/motor";
+import { ORGAOS, casoDeCompetencia, casoDePrazo } from "../../conteudo";
 
-type Jogo = "cartas" | "lacunas" | "pegadinha" | "numero" | "cidade" | "quem" | "prazos" | "forca" | "dosimetria" | "duelo";
+type Jogo = "lacunas" | "pegadinha" | "numero" | "cidade" | "quem" | "prazos" | "dosimetria";
 export const JOGOS: { id: Jogo; nome: string; icone: typeof Layers; desc: string }[] = [
   { id: "cidade", nome: "Cidade da memória", icone: Building2, desc: "Uma cidade inteira: cada prédio é uma matéria, e dentro dele o seu loft" },
-  { id: "cartas", nome: "Memória de cartas", icone: Layers, desc: "Conceito ↔ definição em tabuleiros de até 48 cartas" },
   { id: "lacunas", nome: "Lacunas da lei", icone: PenLine, desc: "O texto da lei com palavras-chave em branco" },
   { id: "pegadinha", nome: "Caça à pegadinha", icone: FileQuestion, desc: "Tese certa ou versão adulterada pela banca?" },
   { id: "numero", nome: "Número ↔ tese", icone: KeyRound, desc: "Abra o cofre com o número da súmula ou do tema" },
   { id: "quem", nome: "Quem julga?", icone: Landmark, desc: "A competência escondida na tese vigente" },
   { id: "prazos", nome: "Prazos relâmpago", icone: Hourglass, desc: "O prazo some do dispositivo: quantos dias?" },
   { id: "dosimetria", nome: "Dosimetria relâmpago", icone: Gavel, desc: "Pena-base, intermediária e definitiva contra o relógio" },
-  { id: "forca", nome: "Forca do instituto", icone: CaseSensitive, desc: "A definição é a dica; soletre o instituto" },
-  { id: "duelo", nome: "Duelo contra o recorde", icone: Swords, desc: "Questões oficiais das aulas vistas contra o seu melhor dia" },
 ];
 
 export interface Material { aulas: (AulaVista & { c: ConteudoAula })[]; juris: JurisJogo[] }
@@ -44,12 +38,6 @@ export function useMaterial(itemIds?: number[]) {
   return m;
 }
 
-export function paresDe(m: Material): Par[] {
-  const ps: Par[] = m.aulas.flatMap((a) => a.c.conceitos.filter(([, d]) => d.length >= 20).map(([t, d], i) => ({ chave: `${a.id}#c${i}`, a: t, b: d, origem: `${a.materia.replace("Direito ", "")} · Aula ${a.aula}` })));
-  // jurisprudência vigente entra como par número ↔ tese
-  const js = m.juris.filter((j) => j.enunciado.length <= 220).map((j) => ({ chave: `juris#${j.id}`, a: rotuloJuris(j), b: j.enunciado, origem: j.materia }));
-  return [...ps, ...embaralhar(js).slice(0, Math.max(6, Math.round(ps.length / 4)))];
-}
 export const dispositivosDeMaterial = (m: Material): Dispositivo[] =>
   m.aulas.flatMap((a) => dispositivosDe(a.c.leis, `${a.materia.replace("Direito ", "")} · Aula ${a.aula}`, String(a.id)));
 export const tesesDe = (m: Material): Tese[] => [
@@ -58,18 +46,14 @@ export const tesesDe = (m: Material): Tese[] => [
 ];
 
 export function UmJogo({ jogo, m, onFim }: { jogo: Jogo; m: Material; onFim?: (e: number, xp: number) => void }) {
-  const pares = useMemo(() => paresDe(m), [m]);
   const disp = useMemo(() => dispositivosDeMaterial(m), [m]);
   const teses = useMemo(() => tesesDe(m), [m]);
-  if (jogo === "cartas") return <MemoriaCartas pares={pares} onFim={onFim} />;
   if (jogo === "lacunas") return <Lacunas itens={disp} onFim={onFim} />;
   if (jogo === "pegadinha") return <Pegadinha teses={teses} onFim={onFim} />;
   if (jogo === "numero") return <NumeroTese decisoes={m.juris} onFim={onFim} />;
   if (jogo === "quem") return <Rodadas jogo="quem" titulo="Quem julga?" cenario="tribunal" rodadas={quemJulga(m)} digitarDoNivel={7} onFim={onFim} vazio="Poucas teses vigentes de competência nas matérias já vistas." />;
   if (jogo === "prazos") return <Rodadas jogo="prazos" titulo="Prazos relâmpago" cenario="cofre" rodadas={prazos(m)} onFim={onFim} vazio="Poucos prazos nas apostilas das aulas já vistas." />;
-  if (jogo === "forca") return <Forca pares={pares.filter((p) => !p.chave.startsWith("juris#"))} onFim={onFim} />;
   if (jogo === "dosimetria") return <Dosimetria onFim={onFim} />;
-  if (jogo === "duelo") return <Duelo onFim={onFim} />;
   return <Cidade m={m} onFim={onFim} />;
 }
 
@@ -83,17 +67,6 @@ export const prazos = (m: Material): Rodada[] => dispositivosDeMaterial(m).flatM
   const c = casoDePrazo(d.texto);
   return c ? [{ chave: d.chave + "#prazo", rotulo: `${d.ref} · ${d.origem} · quantos ${c.unidade}?`, texto: c.texto, certa: c.numero }] : [];
 });
-function Duelo({ onFim }: { onFim?: (e: number, xp: number) => void }) {
-  const [qs, setQs] = useState<QuestaoJogo[] | null>(null);
-  const [rec, setRec] = useState(0);
-  useEffect(() => { questoesVistas().then(setQs).catch(() => setQs([])); recorde("duelo").then(setRec); }, []);
-  if (!qs) return null;
-  const rodadas: Rodada[] = qs.filter((q) => q.enunciado.length < 1400).map((q) => ({
-    chave: `questao#${q.id}`, rotulo: `${q.prova} · ${q.materia ?? ""}`, texto: q.enunciado,
-    certa: `${q.gabarito}) ${q.alternativas[q.gabarito]}`, opcoes: Object.entries(q.alternativas).map(([l, t]) => `${l}) ${t}`),
-  }));
-  return <Rodadas jogo="duelo" titulo="Duelo contra o recorde" cenario="noite" rodadas={rodadas} n={10} extraSeg={60} recordeFantasma={rec} ordemFixa onFim={onFim} vazio="Ainda não há questões oficiais ligadas às aulas que você já viu." />;
-}
 
 /** Arena: escolha o jogo. Na revisão, 3 jogos sorteados em sequência com o conteúdo da aula revisada. */
 export default function Arena({ itemIds, sorteio, onFim }: { itemIds?: number[]; sorteio?: number; onFim?: (estrelas: number) => void }) {
@@ -102,12 +75,12 @@ export default function Arena({ itemIds, sorteio, onFim }: { itemIds?: number[];
   // Sorteia só jogos que têm conteúdo suficiente nas aulas já vistas (nenhum fica travado sem material)
   const sequencia = useMemo(() => {
     if (!sorteio || !m) return [];
-    const p = paresDe(m), d = dispositivosDeMaterial(m);
+    const d = dispositivosDeMaterial(m);
     const tem: Record<string, boolean> = {
-      cartas: p.length >= 6, lacunas: d.length >= 3, pegadinha: tesesDe(m).length >= 4, numero: m.juris.length >= 8,
-      quem: quemJulga(m).length >= 4, prazos: prazos(m).length >= 4, forca: p.filter((x) => !x.chave.startsWith("juris#")).length >= 4,
+      lacunas: d.length >= 3, pegadinha: tesesDe(m).length >= 4, numero: m.juris.length >= 8,
+      quem: quemJulga(m).length >= 4, prazos: prazos(m).length >= 4,
     };
-    const ok = embaralhar<Jogo>(["cartas", "lacunas", "pegadinha", "numero", "quem", "prazos", "forca"]).filter((j) => tem[j]);
+    const ok = embaralhar<Jogo>(["lacunas", "pegadinha", "numero", "quem", "prazos"]).filter((j) => tem[j]);
     return (ok.length ? ok : ["dosimetria" as Jogo]).slice(0, sorteio);
   }, [sorteio, m]);
   const [passo, setPasso] = useState(0);

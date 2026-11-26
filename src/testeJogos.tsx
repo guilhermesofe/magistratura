@@ -6,7 +6,7 @@ import { UmJogo, type Material } from "./components/jogos/Arena";
 
 function Bancada() {
   const [m, setM] = useState<Material | null>(null);
-  const [jogo, setJogo] = useState<"cartas" | "lacunas" | "pegadinha" | "numero" | "quem" | "prazos" | "forca" | "dosimetria" | "cidade">((location.hash.slice(1) as never) || "cartas");
+  const [jogo, setJogo] = useState<"lacunas" | "pegadinha" | "numero" | "quem" | "prazos" | "dosimetria" | "cidade">((location.hash.slice(1) as never) || "lacunas");
   useEffect(() => {
     Promise.all([fetch("/verlex-conteudo.json").then((r) => r.json()), fetch("/pacotes/verlex-juris.json").then((r) => r.json())]).then(([c, j]) => {
       // bancada: Intensivo I e as 3 primeiras aulas das complementares, como se já vistas
@@ -23,7 +23,7 @@ function Bancada() {
   if (!m) return <p>Carregando…</p>;
   return (
     <div className="flex flex-col gap-3">
-      <div className="flex gap-2">{(["cartas", "lacunas", "pegadinha", "numero", "quem", "prazos", "forca", "dosimetria", "cidade"] as const).map((j) => <button key={j} onClick={() => { setJogo(j); location.hash = j; }} className={`rounded px-3 py-1 ${j === jogo ? "bg-ink text-paper" : "border"}`}>{j}</button>)}</div>
+      <div className="flex gap-2">{(["lacunas", "pegadinha", "numero", "quem", "prazos", "dosimetria", "cidade"] as const).map((j) => <button key={j} onClick={() => { setJogo(j); location.hash = j; }} className={`rounded px-3 py-1 ${j === jogo ? "bg-ink text-paper" : "border"}`}>{j}</button>)}</div>
       <UmJogo key={jogo} jogo={jogo} m={m} onFim={(e, xp) => console.log("fim", e, xp)} />
     </div>
   );
