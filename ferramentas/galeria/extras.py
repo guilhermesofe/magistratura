@@ -1,7 +1,10 @@
+import os as _os
+R = _os.path.abspath(_os.path.join(_os.path.dirname(__file__), "..", "..")).replace("\\", "/")   # pasta magistratura
+D = R + "/acervo/galerias/constitucional/trabalho/"   # arquivos de trabalho (REGRAS.md: onde ficam os arquivos)
 # extras da Galeria Constitucional: nomes nos portais, placa de Marbury (Pavilhão II), nicho com Júlio César (Pavilhão I)
 import bpy, bmesh, math
+PXO = -2.311 - (7.33 - 0.98) * 0.4433 - 2 * 0.28   # face interna da parede oeste do Pavilhão II (antes -4,998)
 from mathutils import Vector, Matrix
-D = "/tmp/claude-0/-home-user-magistratura/06ca01e3-56d9-51a6-b592-f467c1841e33/scratchpad/"
 bpy.ops.wm.open_mainfile(filepath=D + "galeria-v3.blend")
 col = bpy.data.collections["main"]
 fixture_src = None
@@ -11,7 +14,7 @@ def mat(nome, cor, metal=0.0, rug=0.5):
     m = bpy.data.materials.new(nome); m.use_nodes = True; p = m.node_tree.nodes["Principled BSDF"]
     p.inputs["Base Color"].default_value = (*cor, 1); p.inputs["Metallic"].default_value = metal; p.inputs["Roughness"].default_value = rug; return m
 ouro = mat("letras_ouro", (0.86, 0.62, 0.26), 1.0, 0.25)
-FONTE = bpy.data.fonts.load("/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf")
+FONTE = bpy.data.fonts.load("C:/Windows/Fonts/times.ttf")
 def letreiro(nome, linhas, centro, normal, larg_max):
     # letras douradas em relevo (versal, espaçadas), coladas na parede, viradas para "normal"
     objs = []
@@ -41,7 +44,7 @@ bpy.ops.mesh.primitive_cube_add(size=1, location=(5.08, -8.6, 2.6)); lintel = bp
 lintel.scale = (0.08, 2.0, 0.5); lintel.name = "portal_1_verga"; lintel.data.materials.append(bpy.data.materials["concrete_procedural.walls"])
 marmore_preto = bpy.data.materials.new("marmore_preto_placa"); marmore_preto.use_nodes = True
 _mp = marmore_preto.node_tree; _tp = _mp.nodes.new("ShaderNodeTexImage")
-_tp.image = bpy.data.images.load("/home/user/magistratura/public/modelos/superfícies/marmores/marmore-preto-4k.jpg")
+_tp.image = bpy.data.images.load(R + "/public/modelos/superfícies/marmores/marmore-preto-4k.jpg")
 _mp.links.new(_tp.outputs[0], _mp.nodes["Principled BSDF"].inputs["Base Color"]); _mp.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.18
 def placa_portal(nome, img_arq, centro, normal, L=1.9):
     A = L / 4.0
@@ -99,7 +102,7 @@ for p in me.polygons:
 bpy.ops.mesh.primitive_cube_add(size=1, location=((-4.975 - 2.05) / 2, -3.34, 1.43)); cp_ = bpy.context.object
 cp_.scale = (4.975 - 2.05, 0.58, 2.86)
 # sem boolean (estragava as normais do resto da parede): corta com planos e apaga só as faces dentro da caixa
-X0_, X1_, Y0_, Y1_, Z1_ = -4.975, -2.05, -3.63, -3.05, 2.86
+X0_, X1_, Y0_, Y1_, Z1_ = PXO + 0.023, -2.05, -3.63, -3.05, 2.86
 for nome in ("walls.001", "walls.panels.001"):
     o = bpy.data.objects[nome]; bmw = bmesh.new(); bmw.from_mesh(o.data); mw_ = o.matrix_world; mi_ = mw_.inverted()
     for co, no in [((X0_, 0, 0), (1, 0, 0)), ((X1_, 0, 0), (1, 0, 0)), ((0, Y0_, 0), (0, 1, 0)), ((0, Y1_, 0), (0, 1, 0)), ((0, 0, Z1_), (0, 0, 1))]:
@@ -109,14 +112,14 @@ for nome in ("walls.001", "walls.panels.001"):
     bmesh.ops.delete(bmw, geom=fora, context="FACES"); bmw.to_mesh(o.data); bmw.free(); print("passagem social", nome, len(fora))
 bpy.data.objects.remove(cp_)
 # teto da passagem no pé-direito do Pavilhão II (fecha o miolo da verga cortada)
-bpy.ops.mesh.primitive_cube_add(size=1, location=((-4.98 - 2.04) / 2, -3.36, 2.875)); tp_ = bpy.context.object
-tp_.scale = (4.98 - 2.04, 0.62, 0.05); tp_.name = "passagem_social_teto"; bpy.ops.object.transform_apply(scale=True)
+bpy.ops.mesh.primitive_cube_add(size=1, location=((PXO + 0.018 - 2.04) / 2, -3.36, 2.875)); tp_ = bpy.context.object
+tp_.scale = (-PXO - 0.018 - 2.04, 0.62, 0.05); tp_.name = "passagem_social_teto"; bpy.ops.object.transform_apply(scale=True)
 tp_.data.materials.append(bpy.data.materials["concrete_procedural.walls"])
 # fecha as bordas cortadas: faces laterais da passagem e o piso
 mfl_ = bpy.data.objects["floor_tiles"].active_material
-for nome_, loc_, esc_, m_ in [("passagem_social_lado_o", (-4.985, -3.34, 1.43), (0.03, 0.62, 2.86), "concrete_procedural.walls"),
+for nome_, loc_, esc_, m_ in [("passagem_social_lado_o", (PXO + 0.013, -3.34, 1.43), (0.03, 0.62, 2.86), "concrete_procedural.walls"),
                               ("passagem_social_lado_l", ((-2.323 - 2.03) / 2, -3.34, 1.43), (2.323 - 2.03, 0.62, 2.86), "concrete_procedural.walls"),
-                              ("passagem_social_piso", ((-5.0 - 2.03) / 2, -3.34, -0.0095), (5.0 - 2.03, 0.70, 0.02), None)]:
+                              ("passagem_social_piso", ((PXO - 2.03) / 2, -3.34, -0.0095), (-PXO - 2.03, 0.70, 0.02), None)]:
     bpy.ops.mesh.primitive_cube_add(size=1, location=loc_); o_ = bpy.context.object; o_.name = nome_; o_.scale = esc_
     bpy.ops.object.transform_apply(scale=True); o_.data.materials.append(bpy.data.materials[m_] if m_ else mfl_)
     bpy.ops.object.mode_set(mode="EDIT"); bpy.ops.mesh.select_all(action="SELECT"); bpy.ops.uv.cube_project(cube_size=1.0); bpy.ops.object.mode_set(mode="OBJECT")
@@ -144,7 +147,7 @@ def reveste(nome, x, y0, y1, z0, z1, face):
                 v = o.matrix_world @ me.vertices[me.loops[li].vertex_index].co
                 t_ = (v.y - a_) / 2.687 if face < 0 else (b_ - v.y) / 2.687
                 uvl[li].uv = (t_, (v.z - 0.015) / 2.835)
-reveste("portal_marmore_marbury_o", -5.0, -9.6 + 0.024, -3.6, 0.015, 2.85, 1)
+reveste("portal_marmore_marbury_o", PXO, -9.6 + 0.024, -3.6, 0.015, 2.85, 1)
 reveste("portal_marmore_marbury_l1", -2.311, -9.6 + 0.024, -7.35, 0.015, 2.85, -1)
 reveste("portal_marmore_marbury_l2", -2.311, -6.15, -3.6, 0.015, 2.85, -1)
 if topo < 2.84: reveste("portal_marmore_marbury_l3", -2.311, -7.35, -6.15, topo, 2.85, -1)
@@ -176,7 +179,7 @@ def importa(arq, nome):
 # sala romana no "dente" (recorte externo de 3 x 4 m entre o corredor e o salão): casca de concreto + escaneamento da sala romana dentro
 RX0, RX1, RY0, RY1, RH = 1.895, 4.755, -7.30, -3.70, 2.85   # sala centrada na parede do corredor
 # sem casca: a própria sala romana escaneada é a sala, com a boca encostada no corredor
-ni, dn = importa("/home/user/magistratura/public/modelos/nichos/typical_roman_plasterwork_detail_arch.glb", "nicho_romano")
+ni, dn = importa(R + "/public/modelos/nichos/typical_roman_plasterwork_detail_arch.glb", "nicho_romano")
 # sem redução de malha: a redução deixava a parede "estilhaçada"; fica o escaneamento completo
 # a alcova escaneada está girada 38° e abre para +x: gira -52° (abertura para o corredor, -y), escala uniforme (sem distorcer o afresco)
 ni.rotation_mode = "XYZ"; ni.rotation_euler = (0, 0, math.radians(38 + 90))
@@ -200,7 +203,7 @@ for mm in ni.data.materials:
 NX, NYC = (RX0+RX1)/2, (AY0 + AY1) / 2          # a coluna e o busto no fundo da sala, centralizados
 col_, d = importa(D + "z-283bc8af/source/Middle Stone Pillar.glb", "stand.500")
 s = 0.40 / max(d.x, d.y); col_.scale = (s, s, s); col_.location = (NX, NYC, 0)   # coluna proporcional ao busto (40 cm de diâmetro)
-bu, db = importa("/root/.claude/uploads/06ca01e3-56d9-51a6-b592-f467c1841e33/94ef9d5a-julius_caesar_marble_bust.glb", "sculpture.500")
+bu, db = importa(R + "/public/modelos/obras/pavilhao-1/julio-cesar-busto.glb", "sculpture.500")
 sb = 0.68 / db.z; bu.scale = (sb, sb, sb)                                              # busto de 68 cm (escala real)
 # o busto vai no centro do topo da coluna partida (não no centro da caixa dela)
 bpy.context.view_layer.update(); mwc = col_.matrix_world
@@ -240,7 +243,7 @@ if t:
     p2.inputs["Base Color"].default_value = (0.84, 0.79, 0.70, 1); p2.inputs["Roughness"].default_value = 0.45
     t.data.materials.clear(); t.data.materials.append(mm2)
 # arco triunfal romano emoldurando a boca da sala romana (de frente para o corredor)
-ar, da = importa("/home/user/magistratura/public/modelos/arcos/roman_arch.glb", "portal_arco_romano")
+ar, da = importa(R + "/public/modelos/arcos/roman_arch.glb", "portal_arco_romano")
 # o escaneamento do arco está girado 21°: endireita, escala uniforme para 2,84 m de altura
 k = 2.84 / da.z
 ar.rotation_mode = "XYZ"; ar.rotation_euler = (0, 0, math.radians(21)); ar.scale = (k, k, k); ar.location = (0, 0, 0)
@@ -269,7 +272,7 @@ bmn = bmesh.new(); bmn.from_mesh(ni.data); mwn = ni.matrix_world
 baixo_ = [f for f in bmn.faces if (mwn @ f.calc_center_median()).z < 0.07]
 bmesh.ops.delete(bmn, geom=baixo_, context="FACES"); bmn.to_mesh(ni.data); bmn.free()
 mpd = bpy.data.materials.new("portal_piso_romano"); mpd.use_nodes = True; tpd = mpd.node_tree.nodes.new("ShaderNodeTexImage")
-tpd.image = bpy.data.images.load("/home/user/magistratura/public/modelos/superfícies/marmores/marmore-cinza-2k.jpg")
+tpd.image = bpy.data.images.load(R + "/public/modelos/superfícies/marmores/marmore-cinza-2k.jpg")
 mpd.node_tree.links.new(tpd.outputs[0], mpd.node_tree.nodes["Principled BSDF"].inputs["Base Color"]); mpd.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.4
 def bloco_pedra(nome, x0, x1, y0, y1, z0, z1, uvt):
     bpy.ops.mesh.primitive_cube_add(size=1, location=((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2)); o = bpy.context.object
@@ -281,7 +284,7 @@ for i_, (x0, x1, y0, y1) in enumerate(caixas):
 print("arco: vão", round(2 * vao, 2), "chão removido", len(chao), "pilares", [[round(v,2) for v in c] for c in caixas], "zmin", round(zmin_,3))
 print("arco x", round(min(p.x for p in pw), 2), round(max(p.x for p in pw), 2), "y", round(min(p.y for p in pw), 2), round(max(p.y for p in pw), 2))
 # Joseph Chinard: baixo-relevo da Liberdade e da Igualdade (Pavilhão II), na parede leste de mármore, de frente para a Liberdade de Delacroix
-ch, dch = importa("/home/user/magistratura/public/modelos/obras/pavilhao-2/joseph_chinard.glb", "sculpture.600.tela")
+ch, dch = importa(R + "/public/modelos/obras/pavilhao-2/joseph_chinard.glb", "sculpture.600.tela")
 ch.rotation_mode = "XYZ"; ch.rotation_euler = (0, 0, math.radians(-90))   # a frente do escaneamento (-y) passa a olhar para -x (para dentro da sala)
 bpy.context.view_layer.update()
 pw = [ch.matrix_world @ v.co for v in ch.data.vertices]
@@ -318,7 +321,7 @@ print("chinard", [round(min(p[i] for p in pw), 2) for i in range(3)], [round(max
 # ---------- Pavilhão I: vitrine da Magna Charta (1215) com o Grande Selo de João Sem Terra ----------
 # vitrine pequena: pedestal de madeira (Museum Plinthe da pasta de pedestais) + caixa de vidro em cima
 VX, VY, PZ = 1.6 - 0.40 - 0.03, -5.55, 0.95
-antes_ = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath="/home/user/magistratura/public/modelos/pedestais/pedestais-variados.glb")
+antes_ = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=R + "/public/modelos/pedestais/pedestais-variados.glb")
 nov_ = [o for o in bpy.data.objects if o not in antes_]
 pl_ = [o for o in nov_ if o.type == "MESH" and o.name in ("Object_4", "Object_5")]
 for o in nov_:
@@ -339,7 +342,7 @@ bv.inputs["Base Color"].default_value = (0.04, 0.06, 0.11, 1); bv.inputs["Roughn
 bv.inputs["Sheen Weight"].default_value = 0.6
 def madeira_nobre(nome):
     m = bpy.data.materials.new(nome); m.use_nodes = True; nt_ = m.node_tree; p_ = nt_.nodes["Principled BSDF"]
-    W_ = "/home/user/magistratura/public/modelos/superfícies/madeiras/"
+    W_ = R + "/public/modelos/superfícies/madeiras/"
     t1 = nt_.nodes.new("ShaderNodeTexImage"); t1.image = bpy.data.images.load(W_ + "madeira-nobre-escura-2k.jpg"); nt_.links.new(t1.outputs[0], p_.inputs["Base Color"])
     t2 = nt_.nodes.new("ShaderNodeTexImage"); t2.image = bpy.data.images.load(W_ + "madeira-nobre-escura-normal-2k.jpg"); t2.image.colorspace_settings.name = "Non-Color"
     nn = nt_.nodes.new("ShaderNodeNormalMap"); nt_.links.new(t2.outputs[0], nn.inputs["Color"]); nt_.links.new(nn.outputs[0], p_.inputs["Normal"])
@@ -359,7 +362,7 @@ def bloco(nome, loc, esc, mat, rot=(0, 0, 0)):
     if mat is mmad: projeta_uv(o, 0.6)
     return o
 # cavalete simples (modelo enviado), virado para a sala; a carta vai sobre a tela dele
-antes_ = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath="/home/user/magistratura/public/modelos/vitrines/cavalete-simples.glb")
+antes_ = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=R + "/public/modelos/vitrines/cavalete-simples.glb")
 cv_ = [o for o in bpy.data.objects if o not in antes_ and o.type == "MESH"][0]
 for o in [o for o in bpy.data.objects if o not in antes_ and o is not cv_]: bpy.data.objects.remove(o)
 cv_.data.transform(cv_.matrix_world); cv_.parent = None; cv_.matrix_world = Matrix(); cv_.name = "cavalete_vitrine"
@@ -383,7 +386,7 @@ tela_ = [f for f in bmv.faces if all(min(xs_) - 0.03 < v.co.x < max(xs_) + 0.05 
 bmesh.ops.delete(bmv, geom=tela_, context="FACES"); bmv.to_mesh(cv_.data); bmv.free(); print("tela do cavalete removida", len(tela_))
 print("cavalete: inclinação", round(math.degrees(TIL), 1), "tela", round(larg_, 2), "carta", round(CW_, 2), "x", round(CH_, 2))
 # a carta: pergaminho de 66 x 44 cm, apoiada no cavalete
-img_mc = bpy.data.images.load("/home/user/magistratura/public/modelos/obras/pavilhao-1/magna-carta-1215.jpg")
+img_mc = bpy.data.images.load(R + "/public/modelos/obras/pavilhao-1/magna-carta-1215.jpg")
 mmc = bpy.data.materials.new("sculpture.700.pergaminho"); mmc.use_nodes = True; nmc = mmc.node_tree; pmc = nmc.nodes["Principled BSDF"]
 tmc = nmc.nodes.new("ShaderNodeTexImage"); tmc.image = img_mc; nmc.links.new(tmc.outputs[0], pmc.inputs["Base Color"]); pmc.inputs["Roughness"].default_value = 0.8
 bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 0, 0)); mc = bpy.context.object; mc.name = "sculpture.700.tela"
@@ -425,7 +428,7 @@ lvi = bpy.data.lights.new("luz_vitrine_magna", "AREA"); lvi.energy = 6; lvi.size
 ovi = bpy.data.objects.new("luz_vitrine_magna", lvi); col.objects.link(ovi); ovi.location = (VX, VY, PZ + 0.70)   # luz discreta no teto da vitrine
 lmc.rotation_euler = (Vector((BX, VY, BZ + 0.1)) - lmc.location).to_track_quat("-Z", "Y").to_euler()
 # ---------- Pavilhão II: bandeira dos EUA no mastro, no canto ao lado da parede de Marbury ----------
-fl_antes = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath="/home/user/magistratura/public/modelos/obras/pavilhao-2/flag_of_the_usa.glb")
+fl_antes = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=R + "/public/modelos/obras/pavilhao-2/flag_of_the_usa.glb")
 fls = [o for o in bpy.data.objects if o not in fl_antes and o.type == "MESH"]
 mmast = madeira_nobre("mastro_madeira")
 for o in fls:
@@ -452,7 +455,7 @@ for nome_, loc_, esc_ in [("dente_parede_leste", (5.05 + 0.15, -5.375, 1.65), (0
     bpy.ops.mesh.primitive_cube_add(size=1, location=loc_); o_ = bpy.context.object; o_.name = nome_; o_.scale = esc_
     bpy.ops.object.transform_apply(scale=True); o_.data.materials.append(mwc_)
 # ---------- Pavilhão III: Guernica, A Pátria-Mãe Chama e o Memorial Soviético ----------
-P3 = "/home/user/magistratura/public/modelos/obras/pavilhao-3/"
+P3 = R + "/public/modelos/obras/pavilhao-3/"
 def obra3(arq, nome, alt, dec, giro, centro, prof=None):
     o_, d_ = importa(arq, nome)
     bmx = bmesh.new(); bmx.from_mesh(o_.data); bmesh.ops.remove_doubles(bmx, verts=bmx.verts, dist=d_.length * 1e-5); bmx.to_mesh(o_.data); bmx.free()   # junta os pontos soltos do escaneamento
@@ -469,10 +472,20 @@ def obra3(arq, nome, alt, dec, giro, centro, prof=None):
 # Guernica (Picasso, 1937): parede norte do salão, centralizado, 3 m de altura, relevo achatado a 22 cm
 gu = obra3(D + "p3/guernica/source/Guernica .glb", "sculpture.800.tela", 3.0, 0.6, 0, (6.75, 3.13 - 0.13, 0.32), prof=0.22)
 # A Pátria-Mãe Chama (Volgogrado): em frente ao Guernica, olhando para o memorial (leste)
-mc_ = obra3(P3 + "the_motherland_calls.glb", "sculpture.810", 3.05, 0.32, 180, (6.75, 0.75, 0.0))   # virada para o Guernica, mais perto
+# 26/11: modelo esculpido (rodina_volgograd.stl), bem mais nítido que o escaneamento da réplica; em concreto claro, como o original
+_an = set(bpy.data.objects); bpy.ops.wm.stl_import(filepath=P3 + "rodina_volgograd.stl")
+mc_ = [o for o in bpy.data.objects if o not in _an][0]; mc_.name = "sculpture.810"
+_mcc = bpy.data.materials.new("sculpture.810.concreto"); _mcc.use_nodes = True; _pc = _mcc.node_tree.nodes["Principled BSDF"]
+_pc.inputs["Base Color"].default_value = (0.62, 0.60, 0.56, 1); _pc.inputs["Roughness"].default_value = 0.85
+mc_.data.materials.clear(); mc_.data.materials.append(_mcc)
+bpy.ops.object.select_all(action="DESELECT"); mc_.select_set(True); bpy.context.view_layer.objects.active = mc_; bpy.ops.object.shade_smooth()
+_d = mc_.dimensions.copy(); _k = 3.05 / _d.z; mc_.scale = (_k, _k, _k); mc_.rotation_euler = (0, 0, math.radians(270)); mc_.location = (0, 0, 0)   # o braço estendido aponta para o Guernica (norte)
+bpy.context.view_layer.update(); _pw = [mc_.matrix_world @ v.co for v in mc_.data.vertices]
+mc_.location = (4.3 - (min(p.x for p in _pw) + max(p.x for p in _pw)) / 2, 1.85 - (min(p.y for p in _pw) + max(p.y for p in _pw)) / 2, -min(p.z for p in _pw))
+print("sculpture.810 (stl)", len(mc_.data.polygons))
 # Memorial Soviético (Treptow, Berlim): o maior, na frente do corredor do anexo, olhando para a Pátria-Mãe (oeste)
 sw_ = obra3(D + "p3/soviet-war-memorial/source/21050400.glb", "sculpture.820", 3.45, 0.09, -90, (10.2, 0.0, 0.0))
-for nome_, alvo_, pos_ in [("spot_obra_guernica", (6.75, 3.0, 1.8), (6.75, 0.5, 3.5)), ("spot_obra_patria", (6.75, 0.75, 2.0), (6.75, -1.2, 3.5)), ("spot_obra_memorial", (10.2, 0, 2.0), (8.4, 0.0, 3.5))]:
+for nome_, alvo_, pos_ in [("spot_obra_guernica", (6.75, 3.0, 1.8), (6.75, 0.5, 3.5)), ("spot_obra_patria", (4.3, 1.85, 2.0), (4.3, -0.4, 3.5)), ("spot_obra_memorial", (10.2, 0, 2.0), (8.4, 0.0, 3.5))]:
     lz_ = bpy.data.lights.new(nome_, "SPOT"); lz_.energy = 90; lz_.color = (1.0, 0.96, 0.9); lz_.spot_size = math.radians(70); lz_.spot_blend = 0.7
     lo_ = bpy.data.objects.new(nome_, lz_); col.objects.link(lo_); lo_.location = pos_
     lo_.rotation_euler = (Vector(alvo_) - Vector(pos_)).to_track_quat("-Z", "Y").to_euler()
@@ -492,21 +505,21 @@ for p in co_.data.polygons:
 for o_ in [o for o in bpy.data.objects if o.name.startswith(("portal_arco", "nicho_romano", "portal_plinto", "dente_", "portal_piso_romano", "sala_romana_luz", "spot_obra_cesar", "sculpture.500", "stand.500"))]:
     bpy.data.objects.remove(o_, do_unlink=True)
 # Pavilhão II definitivo: sala cresce para dentro do salão, teto da Galerie d'Apollon, porta de 4 m para o salão e duas entradas externas (teto_apollon.py)
-exec(open(D + "teto_apollon.py").read())
+exec(open(R + "/ferramentas/galeria/teto_apollon.py", encoding="utf-8").read())
 # luz de baixo para cima: sai o trilho com as luminárias do teto; os spots vão para o chão, cada um num refletor PAR (modelos/iluminacao)
 for o in list(bpy.data.objects):
     if o.name.startswith(("trilho_quadro", "spot_quadro_0.luminaria", "spot_quadro_1.luminaria", "spot_quadro_2.luminaria")): bpy.data.objects.remove(o, do_unlink=True)
-for i_, o in enumerate([o for o in bpy.data.objects if o.type == "LIGHT" and o.data.type == "SPOT" and -5.0 < o.location.x < -2.3 and -9.6 < o.location.y < -3.6]):
+for i_, o in enumerate([o for o in bpy.data.objects if o.type == "LIGHT" and o.data.type == "SPOT" and PXO - 0.1 < o.location.x < -2.3 and -9.6 < o.location.y < -3.6]):
     d_ = o.matrix_world.to_3x3() @ Vector((0, 0, -1)); alvo_ = o.location + d_ * 2.0
-    o.location = Vector((alvo_.x + (0.7 if alvo_.x < -3.6545 else -0.7), alvo_.y + (0.7 if alvo_.y < -9.0 else 0), 0.16))
+    o.location = Vector((alvo_.x + (0.7 if alvo_.x < (PXO - 2.311) / 2 else -0.7), alvo_.y + (0.7 if alvo_.y < -9.0 else 0), 0.16))
     o.rotation_euler = (alvo_ - o.location).to_track_quat("-Z", "Y").to_euler()
-    an_ = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath="/home/user/magistratura/public/modelos/iluminacao/refletor-par-chao.glb")
+    an_ = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=R + "/public/modelos/iluminacao/refletor-par-chao.glb")
     for q in [q for q in bpy.data.objects if q not in an_ and q.parent is None]:
         q.name = f"portal_refletor_{i_}"; q.location = (o.location.x, o.location.y, 0.0)
         q.rotation_euler = (0, 0, math.atan2(alvo_.y - o.location.y, alvo_.x - o.location.x) - math.pi / 2)
     for q in [q for q in bpy.data.objects if q not in an_ and q.type == "MESH"]: q.name = f"portal_refletor_{i_}_malha"
 # luz rosada do Pavilhão II: spot_quadro_2 vinha avermelhado; mesma cor neutra do spot_quadro_1
-bpy.data.objects["spot_quadro_2"].data.color = bpy.data.objects["spot_quadro_1"].data.color[:]
+if "spot_quadro_2" in bpy.data.objects and "spot_quadro_1" in bpy.data.objects: bpy.data.objects["spot_quadro_2"].data.color = bpy.data.objects["spot_quadro_1"].data.color[:]
 print("extras ok", round(s, 3), round(sb, 3))
 bpy.ops.wm.save_as_mainfile(filepath=D + "galeria-v4.blend")
 

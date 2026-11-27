@@ -1,10 +1,13 @@
+import os as _os
+R = _os.path.abspath(_os.path.join(_os.path.dirname(__file__), "..", "..")).replace("\\", "/")   # pasta magistratura
+D = R + "/acervo/galerias/constitucional/trabalho/"   # arquivos de trabalho (REGRAS.md: onde ficam os arquivos)
 # Teto do Pavilhão II: "blue ceiling" (Louvre) — 1 coluna x 3 caixotes, cortes nos eixos de simetria dos octógonos,
 # moldura verdadeira nos quatro lados, emendas costuradas, tom igualado ponto a ponto ao longo de cada emenda.
 # Uso: exec(open(...).read()) com bpy já carregado e a cena aberta; cria o objeto "portal_teto_azul".
 import bpy, bmesh, math, numpy as np
 from mathutils import Vector, kdtree
-_D = "/tmp/claude-0/-home-user-magistratura/06ca01e3-56d9-51a6-b592-f467c1841e33/scratchpad/"
-_antes = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath="/home/user/magistratura/public/modelos/obras/pavilhao-2/blue_ceiling.glb")
+_D = D
+_antes = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=R + "/public/modelos/obras/pavilhao-2/blue_ceiling.glb")
 _ms = [o for o in bpy.data.objects if o not in _antes and o.type == "MESH"]
 bpy.ops.object.select_all(action="DESELECT")
 for o in _ms: o.select_set(True)

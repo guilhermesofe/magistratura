@@ -1,3 +1,6 @@
+import os as _os
+R = _os.path.abspath(_os.path.join(_os.path.dirname(__file__), "..", "..")).replace("\\", "/")   # pasta magistratura
+D = R + "/acervo/galerias/constitucional/trabalho/"   # arquivos de trabalho (REGRAS.md: onde ficam os arquivos)
 # Pavilhão II definitivo: a sala cresce para dentro do salão (faixa oeste) e fica com 2,69 x 12,75 m;
 # teto = Galerie d'Apollon (Louvre) sem os dois trechos marcados pelo usuário: ponta curva + 4,5 m | 19,3 m com Apolo no centro | 5,0 m + ponta curva,
 # 2 emendas sobre as faixas douradas, costuradas e com o tom igualado. Malha e textura originais (sem redução).
@@ -6,12 +9,17 @@
 import numpy as np
 from mathutils import kdtree
 ZF = 2.85
-PX0, PX1 = -4.998, -2.311
+PX1 = -2.311
+YA, YB = 0.98, 7.33                                              # largura do escaneamento na cornija (paredes do Louvre), em metros da galeria
+BAL = 0.28                                                       # 26/11: balanço da cornija (caixotões quadrados entre as mísulas, como nas fotos)
+PX0 = PX1 - (YB - YA) * 0.4433 - 2 * BAL                                   # 26/11: sala alargada (3,65 m) para o teto entrar inteiro, sem cortes
+XO = PX0 - 0.452                                                 # face externa da parede oeste
+DXO = PX0 - (-4.998)                                             # quanto a parede oeste andou
 LG = 41.52 * 0.4433                                             # galeria inteira (sem emenda) na escala de 2,69 m de largura
 PY1 = 6.25                                                      # norte: até a borda do prédio (ocupa o corredor externo)
 PY0 = PY1 - LG                                                  # sul: 2,55 m além da antiga parede de Marbury
 DYS = PY0 - (-9.6)                                              # a parede de Marbury (e o que está nela) desce para o novo fundo
-ZT = 4.45                                                       # topo do volume que abriga a abóbada
+ZT = 4.65                                                       # topo do volume que abriga a abóbada
 YS0, YS1 = -3.15, 3.15                                          # salão (faces internas sul/norte)
 YD = (YS0 + YS1) / 2; LD = 4.0                                  # porta para o salão: centrada, 4 m
 def corta(nomes, x0, x1, y0, y1, z0, z1, filtro=None):
@@ -46,12 +54,18 @@ def marmore(n, eixo, fixo, a0, a1, z0, z1, face):
                 v = o.matrix_world @ me.vertices[me.loops[li].vertex_index].co
                 t = ((v.y if eixo == "x" else v.x) - a) / 2.687
                 uvl[li].uv = (t, (v.z - 0.015) / 2.835)
+for o in [o for o in bpy.data.objects if o.type in ("MESH", "LIGHT", "EMPTY", "CURVE") and -5.2 < o.matrix_world.translation.x < -4.3
+          and -12.5 < o.matrix_world.translation.y < 6.5 and not o.name.startswith(("walls", "floor", "terraco", "Plane", "windows", "portal_marmore_marbury_o"))]:
+    if o.parent is None: o.location.x += DXO; print("parede oeste: move", o.name)
 # 1) abre o forro/laje do Pavilhão II e da faixa do salão, e a parede antiga entre os dois (acima da passagem)
 corta(PAREDES, PX0 + 0.01, PX1 - 0.01, -9.59, 3.14, 2.80, 5.3, filtro=lambda n: abs(n.z) > 0.7)
 # extensões norte (corredor externo) e sul (além de Marbury): tira tudo o que estiver no volume novo, inclusive a parede sul antiga e o lintel do vão norte
 TODOS = [o.name for o in bpy.data.objects if o.type == "MESH" and o.name.startswith(("walls", "terraco", "floor.001", "Plane"))]
-corta(TODOS, -5.0, -2.31, PY0 - 0.5, -9.57, 0.02, 6.5)
-corta(TODOS, -5.0, -2.31, 3.14, PY1 + 0.5, 0.02, 6.5)
+corta(TODOS, XO - 0.01, -2.31, PY0 - 0.5, -9.57, 0.02, 6.5)
+corta(TODOS, XO - 0.01, -2.31, 3.14, PY1 + 0.5, 0.02, 6.5)
+# faixa nova a oeste (parede antiga e o que houver até a parede nova), no comprimento do salão
+corta(TODOS + ["walls.002", "windows.001"], XO - 0.01, -4.96, -9.57, 3.14, 0.02, 6.5)   # inclui a parede antiga inteira (sobrava uma faixa dela dentro da sala)
+corta(PAREDES, PX0 + 0.01, -4.99, -9.59, 3.14, 0.02, 2.80)
 for o in [o for o in bpy.data.objects if o.name.startswith(("sculpture.400.marbury", "sculpture.900", "portal_bandeira_eua", "spot_obra_marbury"))]:
     o.location.y += DYS
 mpiso_ = bpy.data.objects["floor_tiles"].active_material
@@ -61,14 +75,14 @@ def _cx(n, x0, x1, y0, y1, z0, z1, m):
     bpy.ops.object.mode_set(mode="EDIT"); bpy.ops.mesh.select_all(action="SELECT"); bpy.ops.uv.cube_project(cube_size=1.0); bpy.ops.object.mode_set(mode="OBJECT")
 _mc = bpy.data.materials["concrete_procedural.walls"]
 _cx("pav2_ext_piso_s", PX0, PX1, PY0, -9.55, -0.02, 0.0, mpiso_); _cx("pav2_ext_piso_n", PX0, PX1, 3.1, PY1, -0.02, 0.0, mpiso_)
-_cx("pav2_ext_par_o_s", -5.45, -5.0, PY0 - 0.45, -9.55, -0.6, ZF, _mc); _cx("pav2_ext_par_l_s", -2.311, -2.011, PY0 - 0.45, -9.55, -0.6, ZF, _mc)
-_cx("pav2_ext_par_s", -5.45, -2.011, PY0 - 0.45, PY0, -0.6, ZF, _mc)
-_cx("pav2_ext_par_o_n", -5.45, -5.0, 3.1, PY1 + 0.45, -0.6, ZF, _mc); _cx("pav2_ext_par_l_n", -2.311, -2.011, 3.6, PY1 + 0.45, -0.6, ZF, _mc)
-_cx("pav2_ext_base_s", -5.45, -2.011, PY0 - 0.45, -9.55, -0.6, -0.02, _mc)
+_cx("pav2_ext_par_o_s", XO, PX0, PY0 - 0.45, -9.55, -0.6, ZF, _mc); _cx("pav2_ext_par_l_s", -2.311, -2.011, PY0 - 0.45, -9.55, -0.6, ZF, _mc)
+_cx("pav2_ext_par_s", XO, -2.011, PY0 - 0.45, PY0, -0.6, ZF, _mc)
+_cx("pav2_ext_par_o_n", XO, PX0, 3.1, PY1 + 0.45, -0.6, ZF, _mc); _cx("pav2_ext_par_l_n", -2.311, -2.011, 3.6, PY1 + 0.45, -0.6, ZF, _mc)
+_cx("pav2_ext_base_s", XO, -2.011, PY0 - 0.45, -9.55, -0.6, -0.02, _mc)
 corta(PAREDES, PX0 + 0.01, PX1 - 0.01, -3.70, -2.95, 2.80, 5.3)
 # vigas e caixotões do forro do salão que ficavam na faixa: saem (a abóbada ocupa esse espaço)
 corta(PAREDES, PX0 + 0.012, PX1 - 0.012, -2.95, PY1 - 0.012, 2.88, 5.3)
-corta(["windows.001"], -5.6, -2.0, -3.2, 3.6, 2.9, 5.0)      # janelas altas do salão que caíam dentro da sala
+corta(["windows.001"], XO - 0.2, -2.0, -3.2, 3.6, 2.9, 5.0)      # janelas altas do salão que caíam dentro da sala
 for n in ("passagem_social_teto",):
     if n in bpy.data.objects: bpy.data.objects.remove(bpy.data.objects[n], do_unlink=True)
 # trilho de luz do salão: tira o trecho que entra na sala
@@ -77,21 +91,24 @@ if "ceiling_lights_rail" in bpy.data.objects:
     bmesh.ops.delete(b, geom=[v for v in b.verts if (mw @ v.co).x < PX1 + 0.35], context="VERTS"); b.to_mesh(o.data); b.free()
 # 2) portas externas: oeste (no eixo da porta do salão) e norte (no eixo da sala), vidro do prédio
 WD, HD = 2.0, 2.60
-corta(PAREDES, -5.47, -4.98, YD - WD / 2, YD + WD / 2, 0.02, HD)
+corta(PAREDES, XO - 0.02, PX0 + 0.02, YD - WD / 2, YD + WD / 2, 0.02, HD)
 # ao norte já existe um vão aberto (x -5,0 a -2,3) para o corredor externo: fecha com parede e deixa a porta de vidro de 1,6 m no eixo da sala
 _cx = (PX0 + PX1) / 2
 caixa("parede_norte_a", PX0, _cx - 0.8, PY1, PY1 + 0.45, -0.6, ZF + 0.06, mcon); caixa("parede_norte_b", _cx + 0.8, PX1 + 0.02, PY1, PY1 + 0.45, -0.6, ZF + 0.06, mcon)
 caixa("parede_norte_verga", _cx - 0.8, _cx + 0.8, PY1, PY1 + 0.45, HD + 0.03, ZF + 0.06, mcon)
-for n, (x0, x1, y0, y1) in {"oeste": (-5.45, -5.0, YD - WD / 2, YD + WD / 2), "norte": ((PX0 + PX1) / 2 - 0.8, (PX0 + PX1) / 2 + 0.8, PY1, PY1 + 0.45)}.items():
+for n, (x0, x1, y0, y1) in {"oeste": (XO, PX0, YD - WD / 2, YD + WD / 2), "norte": ((PX0 + PX1) / 2 - 0.8, (PX0 + PX1) / 2 + 0.8, PY1, PY1 + 0.45)}.items():
     caixa(f"porta_ext_{n}_piso", x0, x1, y0, y1, -0.02, 0.0, mpiso)
     caixa(f"porta_ext_{n}_verga", x0, x1, y0, y1, HD, HD + 0.03, mcon)
     if n == "oeste":
         caixa(f"porta_ext_{n}_lado_a", x0, x1, y0 - 0.02, y0, 0, HD, mcon); caixa(f"porta_ext_{n}_lado_b", x0, x1, y1, y1 + 0.02, 0, HD, mcon)
-        v = caixa(f"porta_ext_{n}_vidro", -5.235, -5.215, y0, y1, 0.0, HD, mvid, uv=False)
+        v = caixa(f"porta_ext_{n}_vidro", PX0 - 0.237, PX0 - 0.217, y0, y1, 0.0, HD, mvid, uv=False)
     else:
         caixa(f"porta_ext_{n}_lado_a", x0 - 0.02, x0, y0, y1, 0, HD, mcon); caixa(f"porta_ext_{n}_lado_b", x1, x1 + 0.02, y0, y1, 0, HD, mcon)
         v = caixa(f"porta_ext_{n}_vidro", x0, x1, PY1 + 0.215, PY1 + 0.235, 0.0, HD, mvid, uv=False)
     v.name = f"glass_porta_{n}"
+caixa("pav2_par_o_a", XO, PX0, -9.55, YD - WD / 2, -0.6, ZF, mcon); caixa("pav2_par_o_b", XO, PX0, YD + WD / 2, 3.1, -0.6, ZF, mcon)
+caixa("pav2_par_o_verga", XO, PX0, YD - WD / 2, YD + WD / 2, HD + 0.03, ZF, mcon)
+caixa("pav2_piso_oeste", PX0, -4.99, -9.55, 3.1, -0.02, 0.0, mpiso)
 # 3) parede nova entre a sala e o salão (x -2,311 a -2,011), com a porta de 4 m centrada no salão; sobe até o volume da abóbada
 EX0, EX1 = PX1, PX1 + 0.30
 # é a nova parede oeste do salão (o salão é "empurrado" 2,7 m para dentro): mesma espessura e concreto, sobe até a cobertura do salão
@@ -99,10 +116,10 @@ ZS = 5.15
 caixa("parede_salao_a", EX0, EX1, -3.15, YD - LD / 2, 0, ZS, mcon); caixa("parede_salao_b", EX0, EX1, YD + LD / 2, YS1 + 0.45, 0, ZS, mcon)
 caixa("parede_salao_verga", EX0, EX1, YD - LD / 2, YD + LD / 2, ZF, ZS, mcon)
 # 4) volume externo da abóbada (sem fundo): laterais e tampa de concreto, de 2,85 a 4,30 m
-ext = [("vol_o", -5.45, -5.0, PY0 - 0.45, PY1 + 0.45), ("vol_l", EX0, EX1, PY0 - 0.45, -3.15), ("vol_l2", EX0, EX1, YS1 + 0.45, PY1 + 0.45),
-       ("vol_s", -5.45, EX1, PY0 - 0.45, PY0), ("vol_n", -5.45, EX1, PY1, PY1 + 0.45)]
+ext = [("vol_o", XO, PX0, PY0 - 0.45, PY1 + 0.45), ("vol_l", EX0, EX1, PY0 - 0.45, -3.15), ("vol_l2", EX0, EX1, YS1 + 0.45, PY1 + 0.45),
+       ("vol_s", XO, EX1, PY0 - 0.45, PY0), ("vol_n", XO, EX1, PY1, PY1 + 0.45)]
 for n, x0, x1, y0, y1 in ext: caixa("teto_" + n, x0, x1, y0, y1, ZF, ZT, mcon)
-caixa("teto_tampa", -5.45, EX1, PY0 - 0.45, PY1 + 0.45, ZT, ZT + 0.12, mcon)
+caixa("teto_tampa", XO, EX1, PY0 - 0.45, PY1 + 0.45, ZT, ZT + 0.12, mcon)
 # 5) mármore: todas as paredes da sala até a abóbada (as novas também), recortando as portas
 marmore("pav2_mar_o_s", "x", PX0, PY0, -9.576, 0.015, ZF, 1); marmore("pav2_mar_l_s", "x", PX1, PY0, -9.576, 0.015, ZF, -1)
 marmore("pav2_mar_o_n1", "x", PX0, -3.6, YD - WD / 2, 0.015, ZF, 1); marmore("pav2_mar_o_n2", "x", PX0, YD + WD / 2, PY1, 0.015, ZF, 1)
@@ -115,14 +132,15 @@ marmore("pav2_mar_faixa_o", "x", PX0, PY0, PY1, ZF, ZT, 1); marmore("pav2_mar_fa
 marmore("pav2_mar_faixa_s", "y", PY0, PX0, PX1, ZF, ZT, 1); marmore("pav2_mar_faixa_n", "y", PY1, PX0, PX1, ZF, ZT, -1)
 marmore("pav2_mar_passagem_o", "x", PX0, -3.6, -3.15, 0.015, ZF, 1)
 # 6) o teto
-_antes = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath="/home/user/magistratura/public/modelos/obras/pavilhao-2/galerie_dapollon_-_musee_du_louvre.glb")
+_antes = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=R + "/public/modelos/obras/pavilhao-2/galerie_dapollon_-_musee_du_louvre.glb")
 _ms = [o for o in bpy.data.objects if o not in _antes and o.type == "MESH"]
 bpy.ops.object.select_all(action="DESELECT")
 for o in _ms: o.select_set(True)
 bpy.context.view_layer.objects.active = _ms[0]; bpy.ops.object.parent_clear(type="CLEAR_KEEP_TRANSFORM"); bpy.ops.object.join()
 g = bpy.context.object; bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
 for o in [o for o in bpy.data.objects if o not in _antes and o != g]: bpy.data.objects.remove(o)
-YA, YB, ZC, ZE = 1.42, 6.98, 6.55, 6.55                    # laterais: o escaneamento é falho abaixo de 6,55 (bases das esculturas não existem no arquivo); a cornija 3D fica logo abaixo
+ZC = ZE = 5.25                                           # 26/11: o teto entra inteiro a partir da cornija do Louvre (cornija e grupos de estuque originais, em 3D)
+#                   # laterais: o escaneamento é falho abaixo de 6,55 (bases das esculturas não existem no arquivo); a cornija 3D fica logo abaixo
 SEG = [(-20.47, 21.05)]                                    # a galeria inteira, sem emenda
 Lg = sum(b - a for a, b in SEG); s = (PY1 - PY0) / Lg; fL = 1.0          # escala pelo comprimento: nada esticado
 WV = (YB - YA) * s; CXr = (PX0 + PX1) / 2; YCg = (YA + YB) / 2           # largura da abóbada; sobra de cada lado vira a cornija dourada
@@ -137,7 +155,7 @@ def sg(x):
         if a - 1e-4 <= x <= b + 1e-4: return i
     return None
 # nas duas pontas curvas a abóbada desce inteira até a cornija (como no original): ali vale ZP em vez de ZC
-ZP, PONTA = 5.0, 2.2
+ZP, PONTA = 5.25, 2.2
 def _ponta(x): return x < SEG[0][0] + PONTA or x > SEG[-1][1] - PONTA
 bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, ZP), plane_no=(0, 0, 1))
 bmesh.ops.delete(bm, geom=[f for f in bm.faces if (lambda c: c.y < YA or c.y > YB or c.z < (ZP if _ponta(c.x) else ZC) or sg(c.x) is None)(f.calc_center_median())], context="FACES")
@@ -187,72 +205,56 @@ for v in fu.data.vertices: v.co.z += 0.04
 im1 = bpy.data.images.new("apollon_fundo", 4, 4); im1.pixels[:] = [0.16, 0.11, 0.05, 1.0] * 16; im1.pack()
 mf = g.data.materials[0].copy(); mf.name = "apollon_fundo"
 for n in mf.node_tree.nodes:
-    if n.bl_idname == "ShaderNodeTexImage": n.image = im1
+    if n.bl_idname == "ShaderNodeTexImage": n.image = im1      # fundo liso escuro: com a pintura, a casca deslocada aparecia como cópia
     if n.bl_idname == "ShaderNodeVertexColor": mf.node_tree.nodes.remove(n)
 fu.data.materials.clear(); fu.data.materials.append(mf)
 for p_ in fu.data.polygons: p_.flip()
 
-# cornija dourada nas duas laterais: do mármore até a beirada da abóbada, com moldura em degraus por baixo
-mou = bpy.data.materials.new("portal_cornija_ouro"); mou.use_nodes = True; po = mou.node_tree.nodes["Principled BSDF"]
-po.inputs["Base Color"].default_value = (0.58, 0.40, 0.12, 1); po.inputs["Metallic"].default_value = 1.0; po.inputs["Roughness"].default_value = 0.33
-cj = (PX1 - PX0 - WV) / 2 + 0.01
-movo = bpy.data.materials.new("portal_cornija_ovulos"); movo.use_nodes = True; _n = movo.node_tree
-_t = _n.nodes.new("ShaderNodeTexImage"); _t.image = bpy.data.images.load(D + "cornija-ovulos.jpg"); _t.extension = "REPEAT"
-_n.links.new(_t.outputs[0], _n.nodes["Principled BSDF"].inputs["Base Color"])
-mfun = bpy.data.materials.new("portal_cornija_fundo"); mfun.use_nodes = True
-mfun.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.20, 0.13, 0.04, 1)
-ZV = ZF + (ZE - ZP) * s           # nascença nas laterais, depois de subir o teto
-# cornija lateral em 3D a partir das fotos da Galerie d'Apollon (friso com consoles, medalhões com flor-de-lis e "L" coroado,
-# óvulos em cima e dentículos embaixo), textura recortada das fotos e igualada ao dourado da abóbada
-HC = 0.42; PER = HC * 639 / 460
-itx = bpy.data.images.load(D + "cornija-tile.jpg")
-mcj = bpy.data.materials.new("portal_cornija_friso"); mcj.use_nodes = True; ntc = mcj.node_tree; pc = ntc.nodes["Principled BSDF"]
-tt = ntc.nodes.new("ShaderNodeTexImage"); tt.image = itx; tt.extension = "REPEAT"; ntc.links.new(tt.outputs[0], pc.inputs["Base Color"])
-pc.inputs["Metallic"].default_value = 0.15; pc.inputs["Roughness"].default_value = 0.45
-# perfil (v de cima para baixo no friso, profundidade a partir da parede)
-PERFIL = [(0.00, 0.112), (0.13, 0.112), (0.13, 0.100), (0.27, 0.100), (0.27, 0.080), (0.52, 0.080), (0.52, 0.052), (0.88, 0.052), (0.88, 0.064), (1.00, 0.064)]
-CONSOLES = (0.383, 0.884)
-def friso(nome, xw, sx):
-    vs, fs, uvs = [], [], []
-    n = len(PERFIL); ny = 2
-    for k, y in enumerate((PY0, PY1)):
-        for v, d in PERFIL: vs.append((xw + sx * d, y, ZV - v * HC))
-    for i in range(n - 1):
-        a, b = i, i + 1; fs.append((a, b, n + b, n + a) if sx > 0 else (a, n + a, n + b, b))
-    # face de baixo e de cima (fechamento até a parede)
-    me = bpy.data.meshes.new(nome); me.from_pydata(vs, [], fs); me.update()
-    ob = bpy.data.objects.new(nome, me); bpy.context.scene.collection.objects.link(ob); me.materials.append(mcj)
-    uv = me.uv_layers.new().data
+# (cornija de imitação retirada em 26/11: a cornija e os grupos de estuque originais do escaneamento entram inteiros)
+
+# 26/11: atrás das falhas do escaneamento, dourado escuro em vez de mármore branco (faixas acima das paredes)
+mfx = bpy.data.materials.new("pav2_faixa_ouro_escuro"); mfx.use_nodes = True
+mfx.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.20, 0.13, 0.05, 1); mfx.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.8
+# atrás dos buracos: a faixa real logo acima da cornija (folhas de acanto douradas, cordão e base creme),
+# recortada da foto PA00085992-2015-002 (pasta cornija); por cima, dourado escuro
+mfx = bpy.data.materials.new("pav2_faixa_cornija_foto"); mfx.use_nodes = True; _nf = mfx.node_tree; _pf = _nf.nodes["Principled BSDF"]
+_tf = _nf.nodes.new("ShaderNodeTexImage"); _tf.image = bpy.data.images.load(D + "faixa-cornija.jpg"); _tf.extension = "REPEAT"
+_nf.links.new(_tf.outputs[0], _pf.inputs["Base Color"]); _pf.inputs["Roughness"].default_value = 0.6
+Z0F = 0.20                                                 # a faixa começa onde termina a cornija do escaneamento
+HF = 0.25 * 10; LF = 0.25 * 2048 / 559                     # a faixa da foto tem 25 cm de altura; a imagem inteira, 2,5 m
+for o in [o for o in bpy.data.objects if o.name.startswith("pav2_mar_faixa_")]:
+    o.data.materials.clear(); o.data.materials.append(mfx)
+    me = o.data; uvl = me.uv_layers.active.data
     for pol in me.polygons:
+        lado_x = abs(pol.normal.x) > 0.5
         for li in pol.loop_indices:
-            co = me.vertices[me.loops[li].vertex_index].co
-            uv[li].uv = ((co.y - PY0) / PER * (1 if sx > 0 else -1), 1 - (ZV - co.z) / HC)
-    # consoles: blocos salientes nos pontos das mísulas, com a mesma textura projetada de frente
-    y = PY0; nb = 0
-    while y < PY1:
-        for cu in CONSOLES:
-            yc = y + cu * PER
-            if PY0 + 0.04 < yc < PY1 - 0.04:
-                bpy.ops.mesh.primitive_cube_add(size=1, location=(xw + sx * 0.0975, yc, ZV - 0.46 * HC)); cb = bpy.context.object
-                cb.scale = (0.035, 0.06 * PER, 0.32 * HC); bpy.ops.object.transform_apply(scale=True); cb.data.materials.append(mcj); cb.name = f"{nome}_console_{nb}"; nb += 1
-                cu_ = cb.data.uv_layers.active.data
-                for pol in cb.data.polygons:
-                    for li in pol.loop_indices:
-                        co = cb.data.vertices[cb.data.loops[li].vertex_index].co
-                        cu_[li].uv = ((co.y - PY0) / PER * (1 if sx > 0 else -1), 1 - (ZV - co.z) / HC)
-        y += PER
-    print("cornija", nome, "consoles", nb)
-friso("portal_cornija_o", PX0, 1); friso("portal_cornija_l", PX1, -1)
-# cimalha: faixa dourada logo acima da cornija, da parede até a beirada da abóbada, cobrindo a borda irregular do escaneamento
-for lado, xw, sx in (("o", PX0, 1), ("l", PX1, -1)):
-    xa, xb = sorted((xw, xw + sx * (cj + 0.05)))
-    # fileira de óvulos dourados (foto do friso, sem marca d'água): 51 óvulos a cada 2,87 m, 8 cm de altura
-    ob = caixa(f"portal_cornija_ovulos_{lado}", xa, xb, PY0, PY1, ZV, ZV + 0.08, movo, uv=False)
-    me = ob.data; uvl = me.uv_layers.active.data
-    for pol in me.polygons:
-        for li in pol.loop_indices:
-            co = me.vertices[me.loops[li].vertex_index].co
-            uvl[li].uv = ((co.y - PY0) / 2.87, (co.z - ZV) / 0.08 if abs(pol.normal.x) > 0.5 else 0.5)
-    caixa(f"portal_cornija_cimalha_{lado}", xa, xb, PY0, PY1, ZV + 0.08, ZV + 0.16, mfun, uv=False)
-for lado, y0 in (("s", PY0), ("n", PY1 - 0.03)):
-    caixa(f"portal_cornija_{lado}_1", PX0, PX1, y0, y0 + 0.03, ZF - 0.025, ZF + 0.012, mou, uv=False)
+            v = o.matrix_world @ me.vertices[me.loops[li].vertex_index].co
+            uvl[li].uv = (((v.y if lado_x else v.x)) / LF, (v.z - ZF - Z0F) / HF)
+# luminárias antigas penduradas dentro da abóbada saem (o Pavilhão II usa refletores no chão)
+for o in list(bpy.data.objects):
+    t = o.matrix_world.translation
+    if o.type == "MESH" and ("luminaria" in o.name.lower() or o.name.startswith("ceiling_light")) and PX0 - 0.1 < t.x < PX1 + 0.1 and PY0 < t.y < PY1 and t.z > 2.5:
+        print("tira luminária", o.name); bpy.data.objects.remove(o, do_unlink=True)
+
+# relevo 3D da faixa acima da cornija (fotos do usuário)
+exec(open(R + "/ferramentas/galeria/relevo_faixa.py", encoding="utf-8").read())
+
+# 26/11: a casca de fundo sai (ficava 4 cm atrás do escaneamento e tapava, em escuro, o relevo e a grade nas falhas da base);
+# a faixa lisa das paredes vira o degrau creme onde os grupos se apoiam (como nas fotos), atrás de tudo
+if "portal_teto_apollon_fundo" in bpy.data.objects: bpy.data.objects.remove(bpy.data.objects["portal_teto_apollon_fundo"], do_unlink=True)
+_pf.inputs["Base Color"].default_value = (0.10, 0.07, 0.035, 1)   # atrás das mísulas: sombra funda (como nas fotos), não creme
+for _l in list(_nf.links):
+    if _l.to_socket == _pf.inputs["Base Color"]: _nf.links.remove(_l)
+_nf.nodes.remove(_tf)                       # sem a imagem (a prévia e o assado usariam a foto escura da faixa)
+
+# 26/11: sob as mísulas, o que há no Louvre (foto "Detail of the Galerie d'Apollon (25)"): friso com medalhões alternando
+# flor-de-lis e "L" coroado, pingentes entre eles e a fileira de blocos embaixo; em relevo 3D, nas quatro paredes
+exec(open(R + "/ferramentas/galeria/relevo_base.py", encoding="utf-8").read())
+
+# (clareamento do estuque retirado: a cor medida no escaneamento já bate com a foto de Melpômene e Tália)
+
+# pintura central em alta resolução
+exec(open(R + "/ferramentas/galeria/delacroix.py", encoding="utf-8").read())
+
+# pinturas das laterais e pontas em alta resolução
+exec(open(R + "/ferramentas/galeria/pinturas.py", encoding="utf-8").read())

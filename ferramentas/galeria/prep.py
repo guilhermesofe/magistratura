@@ -1,3 +1,6 @@
+import os as _os
+R = _os.path.abspath(_os.path.join(_os.path.dirname(__file__), "..", "..")).replace("\\", "/")   # pasta magistratura
+D = R + "/acervo/galerias/constitucional/trabalho/"   # arquivos de trabalho (REGRAS.md: onde ficam os arquivos)
 # Monta a galeria v2 a partir do .blend original:
 # - tira o quintal verde (canteiro, terra, mato, pedras)
 # - traz os muros externos para a borda do terraço
@@ -6,9 +9,9 @@
 import bpy, bmesh, math, os
 from mathutils import Vector
 
-ORIG = "/root/.claude/uploads/06ca01e3-56d9-51a6-b592-f467c1841e33/5fe2bb5a-brutalist_A_final.blend"
-SAI = os.environ.get("SAI", "/tmp/claude-0/-home-user-magistratura/06ca01e3-56d9-51a6-b592-f467c1841e33/scratchpad/galeria-v2.blend")
-MOISES = "/tmp/claude-0/-home-user-magistratura/06ca01e3-56d9-51a6-b592-f467c1841e33/scratchpad/moises.glb"
+ORIG = R + "/acervo/galerias/constitucional/fontes/brutalist_A_final.blend"
+SAI = os.environ.get("SAI", D + "galeria-v2.blend")
+MOISES = R + "/public/modelos/obras/pavilhao-1/Moisés de Michelangelo.glb"
 COR_SPOT = tuple(float(v) for v in os.environ.get("COR_SPOT", "1.0,0.66,0.36").split(","))
 POT_SPOT = float(os.environ.get("POT_SPOT", "260"))
 
@@ -102,7 +105,7 @@ for o in novos:
 bpy.context.view_layer.update()
 
 # ---------- Os Tiranicidas (Harmódio e Aristogíton): símbolo da Grécia, no Pavilhão I ----------
-bpy.ops.import_scene.gltf(filepath="/tmp/claude-0/-home-user-magistratura/06ca01e3-56d9-51a6-b592-f467c1841e33/scratchpad/tiranicidas.glb")
+bpy.ops.import_scene.gltf(filepath=R + "/public/modelos/obras/pavilhao-1/tiranicidas.glb")
 tir = [o for o in bpy.context.selected_objects if o.type == "MESH"][0]
 for c in tir.users_collection: c.objects.unlink(tir)
 col.objects.link(tir); tir.name = "sculpture.300"

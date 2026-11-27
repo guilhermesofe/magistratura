@@ -55,3 +55,12 @@ Atenção: mudar a malha de um objeto assado exige assá-lo de novo (incluir no 
 - Não jogar trabalho fora: melhorar em cima do que existe e guardar versões boas.
 - Fontes confiáveis; não afirmar fatos jurídicos/históricos sem base. Não escrever "para a apostila" nos textos.
 - Salvar no GitHub (branch `ccr-b5a87aa4-n1fyc3`) só versões conferidas.
+
+
+## 27/11 — Pavilhão II remontado no PC do usuário (sessão local)
+
+- Scripts com caminhos relativos (R = pasta magistratura). Fontes em `acervo/galerias/constitucional/fontes/` (brutalist_A_final.blend); trabalho e texturas geradas em `acervo/galerias/constitucional/trabalho/` (fora do GitHub).
+- Sala alargada para 3,38 m: teto da Galerie d'Apollon inteiro, cortado logo abaixo das mísulas (as "gomas"), cornija com balanço de 28 cm.
+- Novos scripts: `relevo_faixa.py` (acanto + grade flor-de-lis em relevo 3D, foto `grade-flordelis-hd.jpg`), `relevo_base.py` (friso de medalhões + sofito com rosetas — PROVISÓRIO: o usuário está fazendo um modelo 3D da parte de baixo da cornija), `delacroix.py` e `pinturas.py` (pinturas em alta resolução encaixadas por SIFT: Delacroix, Primavera, Outono, ponta de Cibele), `previa.py`, `vistoria.py`, `vistas_teto.py`.
+- Mãe-Pátria trocada pelo `rodina_volgograd.stl` (concreto claro), junto ao início do Guernica, braço apontando para ele.
+- Falta: assar a luz (Cycles), gerar o `.glb` e trocar no visualizador; Inverno, Verão e Netuno (encaixe fraco); medalhões dos meses.

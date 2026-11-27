@@ -1,9 +1,12 @@
+import os as _os
+R = _os.path.abspath(_os.path.join(_os.path.dirname(__file__), "..", "..")).replace("\\", "/")   # pasta magistratura
+D = R + "/acervo/galerias/constitucional/trabalho/"   # arquivos de trabalho (REGRAS.md: onde ficam os arquivos)
 import bpy, bmesh, math, time, sys, os
-D = "/tmp/claude-0/-home-user-magistratura/06ca01e3-56d9-51a6-b592-f467c1841e33/scratchpad/bake"
+D = D + "bake"
 PXM = float(os.environ.get("PXM", "60"))      # texels por metro
 SO = os.environ.get("SO", "")
 SAMPLES = int(os.environ.get("SAMPLES", "64"))
-bpy.ops.wm.open_mainfile(filepath=os.environ.get("BLEND", "/root/.claude/uploads/06ca01e3-56d9-51a6-b592-f467c1841e33/5fe2bb5a-brutalist_A_final.blend"))
+bpy.ops.wm.open_mainfile(filepath=os.environ.get("BLEND", R + "/acervo/galerias/constitucional/fontes/brutalist_A_final.blend"))
 s = bpy.context.scene
 s.cycles.device = "CPU"; s.cycles.samples = SAMPLES; s.render.bake.margin = 8
 s.render.image_settings.file_format = "JPEG"; s.render.image_settings.quality = 88

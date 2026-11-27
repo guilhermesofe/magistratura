@@ -85,3 +85,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
   fotos das obras (`public/modelos/obras/<pavilhão>/`), texturas e scripts.
 - Ao terminar uma sessão de trabalho: conferir que as fontes e o `.blend` de trabalho mais recente estão em `acervo/`
   e anotar em `ferramentas/galeria/PASSAGEM.md` o que está onde.
+- **Sempre 3D:** escultura, relevo e ornamento (cornija, mísulas, acanto, estuque) são sempre em 3D. Foto só entra como textura sobre uma forma 3D; o que faltar no escaneamento é modelado em relevo a partir das fotos.

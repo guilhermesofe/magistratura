@@ -1,9 +1,11 @@
+import os as _os
+R = _os.path.abspath(_os.path.join(_os.path.dirname(__file__), "..", "..")).replace("\\", "/")   # pasta magistratura
+D = R + "/acervo/galerias/constitucional/trabalho/"   # arquivos de trabalho (REGRAS.md: onde ficam os arquivos)
 import bpy, math, bmesh
 from mathutils import Vector
-D="/tmp/claude-0/-home-user-magistratura/06ca01e3-56d9-51a6-b592-f467c1841e33/scratchpad/"
 bpy.ops.wm.open_mainfile(filepath=D+"galeria-v4.blend")
 s=bpy.context.scene; col=bpy.data.collections["main"]
-with bpy.data.libraries.load("/home/user/magistratura/public/modelos/galerias-referencia/concrete_D_final.blend") as (a,b):
+with bpy.data.libraries.load(R + "/public/modelos/galerias-referencia/concrete_D_final.blend") as (a,b):
     b.objects=[n for n in a.objects]
 ms=[o for o in b.objects if o and o.type=="MESH"]
 grp=bpy.data.objects.new("concreteD",None); col.objects.link(grp)
