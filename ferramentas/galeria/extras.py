@@ -3,7 +3,7 @@ R = _os.path.abspath(_os.path.join(_os.path.dirname(__file__), "..", "..")).repl
 D = R + "/acervo/galerias/constitucional/trabalho/"   # arquivos de trabalho (REGRAS.md: onde ficam os arquivos)
 # extras da Galeria Constitucional: nomes nos portais, placa de Marbury (Pavilhão II), nicho com Júlio César (Pavilhão I)
 import bpy, bmesh, math
-PXO = -2.311 - (7.33 - 0.98) * 0.4433 - 2 * 0.28   # face interna da parede oeste do Pavilhão II (antes -4,998)
+PXO = -2.311 - (0.3616 * (6 + 1.81) + 0.027)   # face interna da parede oeste do Pavilhão II (antes -4,998)
 from mathutils import Vector, Matrix
 bpy.ops.wm.open_mainfile(filepath=D + "galeria-v3.blend")
 col = bpy.data.collections["main"]
@@ -469,8 +469,56 @@ def obra3(arq, nome, alt, dec, giro, centro, prof=None):
     bpy.context.view_layer.update(); pw_ = [o_.matrix_world @ v.co for v in o_.data.vertices]
     print(nome, [round(min(p[i] for p in pw_), 2) for i in range(3)], [round(max(p[i] for p in pw_), 2) for i in range(3)], len(o_.data.polygons))
     return o_
-# Guernica (Picasso, 1937): parede norte do salão, centralizado, 3 m de altura, relevo achatado a 22 cm
-gu = obra3(D + "p3/guernica/source/Guernica .glb", "sculpture.800.tela", 3.0, 0.6, 0, (6.75, 3.13 - 0.13, 0.32), prof=0.22)
+# 27/11: o Guernica saiu (pedido do usuário). No lugar dele, junto à parede norte do salão: uma Pátria-Mãe pequena, em concreto
+# gasto (manchas de umidade, escorridos, bordas mais claras e poros), dentro de uma vitrine de vidro sobre pedestal escuro.
+VMX, VMY, VPZ, VAL = 6.75, 3.13 - 0.62, 0.964, 1.18          # centro, altura do pedestal, altura da estatueta
+# vitrine alta de museu do projeto (public/modelos/vitrines/vitrine.glb, em mm): sem o busto de exemplo; pedestal interno a 0,964 m
+_an = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=R + "/public/modelos/vitrines/vitrine.glb")
+_nv = [o for o in bpy.data.objects if o not in _an]
+for o in [o for o in _nv if o.type == "MESH" and o.name in ("Object_38", "Object_39", "Object_40", "Object_41", "Object_42")]: bpy.data.objects.remove(o)
+_nv = [o for o in bpy.data.objects if o not in _an]
+_rz = [o for o in _nv if o.parent is None]
+for o in _rz: o.scale = (o.scale[0] * 0.001, o.scale[1] * 0.001, o.scale[2] * 0.001)
+bpy.context.view_layer.update()
+_cs = [o.matrix_world @ Vector(c) for o in _nv if o.type == "MESH" for c in o.bound_box]
+_dx = VMX - (min(c.x for c in _cs) + max(c.x for c in _cs)) / 2; _dy = VMY - (min(c.y for c in _cs) + max(c.y for c in _cs)) / 2; _dz = -min(c.z for c in _cs)
+for o in _rz: o.location = (o.location[0] + _dx, o.location[1] + _dy, o.location[2] + _dz)
+for o in _nv:
+    if o.type == "MESH": o.name = "vitrine_patria_" + o.name
+VPZ = 0.964
+# concreto gasto
+_mcg = bpy.data.materials.new("sculpture.800.concreto_gasto"); _mcg.use_nodes = True; _n = _mcg.node_tree; _pc = _n.nodes["Principled BSDF"]
+_co_ = _n.nodes.new("ShaderNodeTexCoord"); _nz = _n.nodes.new("ShaderNodeTexNoise"); _nz.inputs["Scale"].default_value = 35; _nz.inputs["Detail"].default_value = 12
+_mz = _n.nodes.new("ShaderNodeTexNoise"); _mz.inputs["Scale"].default_value = 4; _mz.inputs["Detail"].default_value = 6
+_rp = _n.nodes.new("ShaderNodeValToRGB"); _rp.color_ramp.elements[0].color = (0.30, 0.29, 0.27, 1); _rp.color_ramp.elements[1].color = (0.66, 0.64, 0.60, 1)
+_rm = _n.nodes.new("ShaderNodeValToRGB"); _rm.color_ramp.elements[0].position = 0.45; _rm.color_ramp.elements[0].color = (0.62, 0.60, 0.55, 1)
+_rm.color_ramp.elements[1].position = 0.62; _rm.color_ramp.elements[1].color = (0.36, 0.34, 0.30, 1)          # manchas de umidade
+_mx = _n.nodes.new("ShaderNodeMix"); _mx.data_type = "RGBA"; _mx.blend_type = "MULTIPLY"; _mx.inputs[0].default_value = 0.85
+_ao = _n.nodes.new("ShaderNodeAmbientOcclusion"); _ao.inputs["Distance"].default_value = 0.03                   # sujeira nas dobras
+_ma = _n.nodes.new("ShaderNodeMix"); _ma.data_type = "RGBA"; _ma.blend_type = "MULTIPLY"; _ma.inputs[0].default_value = 0.7
+_bp = _n.nodes.new("ShaderNodeBump"); _bp.inputs["Strength"].default_value = 0.9; _bp.inputs["Distance"].default_value = 0.004
+# textura de concreto moldado: grão fino + poros (voronoi) + marcas grossas; fosco, sem brilho
+_gr = _n.nodes.new("ShaderNodeTexNoise"); _gr.inputs["Scale"].default_value = 260; _gr.inputs["Detail"].default_value = 15; _gr.inputs["Roughness"].default_value = 0.75
+_vo = _n.nodes.new("ShaderNodeTexVoronoi"); _vo.feature = "F1"; _vo.inputs["Scale"].default_value = 90
+_vr = _n.nodes.new("ShaderNodeMapRange"); _vr.inputs[1].default_value = 0.0; _vr.inputs[2].default_value = 0.06; _vr.inputs[3].default_value = -1.0; _vr.inputs[4].default_value = 0.0
+_ad = _n.nodes.new("ShaderNodeMath"); _ad.operation = "ADD"; _ad2 = _n.nodes.new("ShaderNodeMath"); _ad2.operation = "MULTIPLY_ADD"; _ad2.inputs[1].default_value = 0.6
+L = _n.links.new
+L(_co_.outputs["Object"], _nz.inputs["Vector"]); L(_co_.outputs["Object"], _mz.inputs["Vector"]); L(_co_.outputs["Object"], _gr.inputs["Vector"]); L(_co_.outputs["Object"], _vo.inputs["Vector"])
+L(_nz.outputs["Fac"], _rp.inputs["Fac"]); L(_mz.outputs["Fac"], _rm.inputs["Fac"])
+L(_rp.outputs["Color"], _mx.inputs[6]); L(_rm.outputs["Color"], _mx.inputs[7])
+L(_mx.outputs[2], _ma.inputs[6]); L(_ao.outputs["Color"], _ma.inputs[7]); L(_ma.outputs[2], _pc.inputs["Base Color"])
+L(_vo.outputs["Distance"], _vr.inputs[0]); L(_gr.outputs["Fac"], _ad.inputs[0]); L(_vr.outputs[0], _ad.inputs[1])
+L(_nz.outputs["Fac"], _ad2.inputs[0]); L(_ad.outputs[0], _ad2.inputs[2]); L(_ad2.outputs[0], _bp.inputs["Height"]); L(_bp.outputs["Normal"], _pc.inputs["Normal"])
+_pc.inputs["Roughness"].default_value = 1.0; _pc.inputs["Specular IOR Level"].default_value = 0.15
+_an = set(bpy.data.objects); bpy.ops.wm.stl_import(filepath=P3 + "rodina_volgograd.stl")
+gu = [o for o in bpy.data.objects if o not in _an][0]; gu.name = "sculpture.800"
+gu.data.materials.clear(); gu.data.materials.append(_mcg)
+bpy.ops.object.select_all(action="DESELECT"); gu.select_set(True); bpy.context.view_layer.objects.active = gu; bpy.ops.object.shade_smooth()
+_dg = gu.dimensions.copy(); _kg = VAL / _dg.z; gu.scale = (_kg, _kg, _kg); gu.rotation_euler = (0, 0, math.radians(180)); gu.location = (0, 0, 0)   # de frente para o salão
+bpy.context.view_layer.update(); _pw = [gu.matrix_world @ v.co for v in gu.data.vertices]
+gu.location = (VMX - (min(p.x for p in _pw) + max(p.x for p in _pw)) / 2, VMY - (min(p.y for p in _pw) + max(p.y for p in _pw)) / 2, VPZ - min(p.z for p in _pw))
+_lv = bpy.data.lights.new("luz_vitrine_patria", "AREA"); _lv.energy = 45; _lv.size = 0.5; _lv.color = (1.0, 0.9, 0.75)
+_ol = bpy.data.objects.new("luz_vitrine_patria", _lv); bpy.context.scene.collection.objects.link(_ol); _ol.location = (VMX, VMY, 2.30)
 # A Pátria-Mãe Chama (Volgogrado): em frente ao Guernica, olhando para o memorial (leste)
 # 26/11: modelo esculpido (rodina_volgograd.stl), bem mais nítido que o escaneamento da réplica; em concreto claro, como o original
 _an = set(bpy.data.objects); bpy.ops.wm.stl_import(filepath=P3 + "rodina_volgograd.stl")
@@ -485,7 +533,7 @@ mc_.location = (4.3 - (min(p.x for p in _pw) + max(p.x for p in _pw)) / 2, 1.85 
 print("sculpture.810 (stl)", len(mc_.data.polygons))
 # Memorial Soviético (Treptow, Berlim): o maior, na frente do corredor do anexo, olhando para a Pátria-Mãe (oeste)
 sw_ = obra3(D + "p3/soviet-war-memorial/source/21050400.glb", "sculpture.820", 3.45, 0.09, -90, (10.2, 0.0, 0.0))
-for nome_, alvo_, pos_ in [("spot_obra_guernica", (6.75, 3.0, 1.8), (6.75, 0.5, 3.5)), ("spot_obra_patria", (4.3, 1.85, 2.0), (4.3, -0.4, 3.5)), ("spot_obra_memorial", (10.2, 0, 2.0), (8.4, 0.0, 3.5))]:
+for nome_, alvo_, pos_ in [("spot_obra_guernica", (VMX, VMY, VPZ + 0.4), (VMX, VMY - 2.0, 3.5)), ("spot_obra_patria", (4.3, 1.85, 2.0), (4.3, -0.4, 3.5)), ("spot_obra_memorial", (10.2, 0, 2.0), (8.4, 0.0, 3.5))]:
     lz_ = bpy.data.lights.new(nome_, "SPOT"); lz_.energy = 90; lz_.color = (1.0, 0.96, 0.9); lz_.spot_size = math.radians(70); lz_.spot_blend = 0.7
     lo_ = bpy.data.objects.new(nome_, lz_); col.objects.link(lo_); lo_.location = pos_
     lo_.rotation_euler = (Vector(alvo_) - Vector(pos_)).to_track_quat("-Z", "Y").to_euler()

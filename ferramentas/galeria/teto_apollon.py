@@ -10,8 +10,8 @@ import numpy as np
 from mathutils import kdtree
 ZF = 2.85
 PX1 = -2.311
-YA, YB = 0.98, 7.33                                              # largura do escaneamento na cornija (paredes do Louvre), em metros da galeria
-BAL = 0.28                                                       # 26/11: balanço da cornija (caixotões quadrados entre as mísulas, como nas fotos)
+YA, YB = 0.96, 7.35                                              # largura do escaneamento na cornija (paredes do Louvre), em metros da galeria
+BAL = (0.3616 * (6 + 1.81) + 0.027 - (7.35 - 0.96) * 0.4433) / 2   # 27/11: paredes no plano do friso do Louvre; pontas com 6 módulos exatos
 PX0 = PX1 - (YB - YA) * 0.4433 - 2 * BAL                                   # 26/11: sala alargada (3,65 m) para o teto entrar inteiro, sem cortes
 XO = PX0 - 0.452                                                 # face externa da parede oeste
 DXO = PX0 - (-4.998)                                             # quanto a parede oeste andou
@@ -139,7 +139,7 @@ for o in _ms: o.select_set(True)
 bpy.context.view_layer.objects.active = _ms[0]; bpy.ops.object.parent_clear(type="CLEAR_KEEP_TRANSFORM"); bpy.ops.object.join()
 g = bpy.context.object; bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
 for o in [o for o in bpy.data.objects if o not in _antes and o != g]: bpy.data.objects.remove(o)
-ZC = ZE = 5.25                                           # 26/11: o teto entra inteiro a partir da cornija do Louvre (cornija e grupos de estuque originais, em 3D)
+ZC = ZE = 5.48                                           # 26/11: o teto entra inteiro a partir da cornija do Louvre (cornija e grupos de estuque originais, em 3D)
 #                   # laterais: o escaneamento é falho abaixo de 6,55 (bases das esculturas não existem no arquivo); a cornija 3D fica logo abaixo
 SEG = [(-20.47, 21.05)]                                    # a galeria inteira, sem emenda
 Lg = sum(b - a for a, b in SEG); s = (PY1 - PY0) / Lg; fL = 1.0          # escala pelo comprimento: nada esticado
@@ -155,7 +155,7 @@ def sg(x):
         if a - 1e-4 <= x <= b + 1e-4: return i
     return None
 # nas duas pontas curvas a abóbada desce inteira até a cornija (como no original): ali vale ZP em vez de ZC
-ZP, PONTA = 5.25, 2.2
+ZP, PONTA = 5.48, 2.2
 def _ponta(x): return x < SEG[0][0] + PONTA or x > SEG[-1][1] - PONTA
 bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, ZP), plane_no=(0, 0, 1))
 bmesh.ops.delete(bm, geom=[f for f in bm.faces if (lambda c: c.y < YA or c.y > YB or c.z < (ZP if _ponta(c.x) else ZC) or sg(c.x) is None)(f.calc_center_median())], context="FACES")
@@ -249,7 +249,8 @@ _nf.nodes.remove(_tf)                       # sem a imagem (a prévia e o assado
 
 # 26/11: sob as mísulas, o que há no Louvre (foto "Detail of the Galerie d'Apollon (25)"): friso com medalhões alternando
 # flor-de-lis e "L" coroado, pingentes entre eles e a fileira de blocos embaixo; em relevo 3D, nas quatro paredes
-exec(open(R + "/ferramentas/galeria/relevo_base.py", encoding="utf-8").read())
+# relevo_base.py (friso e sofito provisórios) substituído pela cornija 3D do usuário
+exec(open(R + "/ferramentas/galeria/cornija_usuario.py", encoding="utf-8").read())
 
 # (clareamento do estuque retirado: a cor medida no escaneamento já bate com a foto de Melpômene e Tália)
 
