@@ -80,6 +80,8 @@ objetos ainda sem lugar: vitrines/expositores, escadas, mosaicos soviéticos, se
   encaixe fraco; medalhões dos meses; bases dos grupos do zodíaco (não existem no escaneamento; modelar em relevo 3D
   a partir das fotos, começando por Libra); comparação lado a lado com as fotos de referência.
 
+- **Iluminação padrão:** refletor LED com suporte em U, nosso modelo (ver `public/galerias/REGRAS.md`).
+
 ## 5. Como montar a galeria
 
 Ver `ferramentas/galeria/PASSAGEM.md` (pipeline completo: Blender → bake Cycles por partes → glTF-transform →

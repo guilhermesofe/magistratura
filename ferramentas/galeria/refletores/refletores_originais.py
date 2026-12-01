@@ -9,8 +9,8 @@
 #   - um logo depois da plaquinha do mês (+0,31 diâmetro),
 #   - um entre as esculturas dos cativos (+1,32 diâmetro), para o lado em que estão os cativos.
 # Diâmetro do medalhão no modelo ≈ 0,43 m (medido no modelo de 01/12).
-# Refletor (public/modelos/iluminacao/refletor-led/refletor-led-branco-5cm.glb, feito por refletor_em_pe.py): branco, 5 cm,
-# base do U inteira sobre a beirada, braços retos, tela de LED inclinada 35° para a sala/abóbada (aprovado pelo usuário).
+# Refletor: public/modelos/iluminacao/refletor-led/refletor-led-u-branco-5cm-{deitado|em-pe}.glb (ver LEIAME.md lá):
+# base do U inteira sobre a beirada, braços retos nas laterais, tela de LED em báscula no eixo dos parafusos.
 #
 # MEDALHOES: (lado, y do centro do medalhão, sentido dos cativos +1/−1). Valores estimados na nuvem pelos furos que
 # ficavam embaixo de cada medalhão (o 1º, oeste y=1,56, é o de junho, conferido com a foto). CONFIRA no 3D e ajuste.
@@ -38,15 +38,9 @@ for o in list(bpy.data.objects):
     if o.name.startswith(("portal_refletor_cornija", "luz_portal_refletor_cornija", "refletor_cornija")):
         bpy.data.objects.remove(o, do_unlink=True)
 
-antes = set(bpy.data.objects)
-bpy.ops.import_scene.gltf(filepath=R + "/public/modelos/iluminacao/refletor-led/refletor-led-branco-5cm.glb")
-pecas = {o.name.split(".")[0]: o for o in bpy.data.objects if o not in antes and o.type == "MESH"}
-sup0, corpo0 = pecas["refletor_suporte"], pecas["refletor_corpo"]   # suporte em U fixo; corpo com a tela, origem na dobradiça
-for o in [o for o in bpy.data.objects if o not in antes and o not in (sup0, corpo0)]: bpy.data.objects.remove(o, do_unlink=True)
-corpo0.parent = None
-HINGE = corpo0.matrix_world.translation.copy()             # dobradiça no sistema do refletor (base em z=0, tela para +X)
-sup0.matrix_world = Matrix.Identity(4); corpo0.matrix_world = Matrix.Translation(HINGE)
-for o in (sup0, corpo0): o.hide_render = True; o.hide_viewport = True
+import sys; sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+from refletor_lib import colocar, limpar_modelos           # refletor padrão do projeto (ver public/galerias/REGRAS.md)
+FORMATO = os.environ.get("FORMATO", "deitado")          # deitado = luz mais larga; em-pe = luz mais estreita
 bpy.context.view_layer.update()
 dg = bpy.context.evaluated_depsgraph_get(); sc = bpy.context.scene
 
@@ -86,42 +80,29 @@ def mira_elev(pos, s, y):
     d = alvo - pos; hor = d.x * s
     return max(math.radians(5), min(math.radians(85), math.atan2(d.z, max(hor, 1e-3))))
 
+def alvo_de(pos, s, y):
+    if MIRA == "abobada":
+        cx = -3.7365; alto, _, _ = ray(Vector((cx, y, 2.6)), Vector((0, 0, 1)))
+        return Vector((cx, y, alto.z if alto else 4.4))
+    if MIRA == "oposto": return Vector((-2.32 if s > 0 else -5.153, y, 2.879 + 1.0))
+    if MIRA.replace(".", "", 1).isdigit():
+        e = math.radians(float(MIRA)); return pos + Vector((s * math.cos(e), 0, math.sin(e)))
+    return Vector(tuple(float(v) for v in MIRA.split(",")))
+
 novos = []; faltou = []
 for lado, ym, sent in MEDALHOES:
     xp, s = PAREDE[lado]
-    Rm = Matrix.Rotation(0 if s > 0 else math.pi, 4, "Z")   # tela para a sala: +x no oeste, −x no leste
     for k, off in enumerate(OFFSETS):
         y0 = ym + sent * off * DIAM; achou = None
         for dy in [0, 0.03, -0.03, 0.06, -0.06, 0.1, -0.1]:
             r = beirada(xp, s, y0 + dy)
             if r: achou = (r[0], y0 + dy, r[1]); break
         if not achou: faltou.append((lado, round(ym, 2), k)); continue
-        x, y, z = achou
+        x, y, z = achou; pos = Vector((x, y, z + 0.001))
         nome = f"portal_refletor_cornija_{lado}_{ym:+.2f}_{k}"
-        T = Matrix.Translation(Vector((x, y, z + 0.001))) @ Rm
-        su = sup0.copy(); su.name = nome + "_suporte"; sc.collection.objects.link(su); su.matrix_world = T
-        co = corpo0.copy(); co.name = nome + "_corpo"; sc.collection.objects.link(co)
-        h_mundo = T @ HINGE
-        e = mira_elev(h_mundo, s, y)
-        # báscula: gira só em volta do eixo da dobradiça (Y do refletor); +X sobe para +Z com ângulo negativo em Y
-        co.matrix_world = T @ Matrix.Translation(HINGE) @ Matrix.Rotation(-(e - ELEV_MODELO), 4, "Y")
-        for o in (su, co): o.hide_render = False; o.hide_viewport = False
-        novos.append(co); novos_sup = novos  # luzes saem do corpo (tela)
-        print(f"{nome}: báscula {math.degrees(e):.0f}°")
-bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get()
-# uma luz spot fraca por refletor, na lente, na direção do vidro
-for o in novos:
-    me = o.evaluated_get(dg).to_mesh(); mw = o.matrix_world; c = Vector(); d = Vector(); a = 0
-    for p in me.polygons:
-        if o.material_slots and "glass" in o.material_slots[p.material_index].material.name:
-            c += (mw @ p.center) * p.area; d += (mw.to_3x3() @ p.normal) * p.area; a += p.area
-    if a == 0: continue
-    c /= a; d.normalize()
-    luz = bpy.data.lights.new("luz_" + o.name, "SPOT"); luz.energy = ENERGIA_W; luz.spot_size = math.radians(75); luz.spot_blend = 0.6
-    luz.color = (1.0, 0.88, 0.72); luz.shadow_soft_size = 0.02
-    ol = bpy.data.objects.new("luz_" + o.name, luz); sc.collection.objects.link(ol)
-    ol.location = c + d * 0.01; ol.rotation_euler = (-d).to_track_quat("Z", "Y").to_euler()
-bpy.data.objects.remove(sup0, do_unlink=True); bpy.data.objects.remove(corpo0, do_unlink=True)
+        su, co, luz, e = colocar(pos, (0, 0, 1), alvo_de(pos, s, y), FORMATO, "branco", "5cm", ENERGIA_W, nome)
+        novos.append(co); print(f"{nome}: báscula {e:.0f}°")
+limpar_modelos()
 print(f"refletores: {len(novos)} | sem apoio livre: {faltou}")
 if bpy.data.filepath:
     saida = bpy.data.filepath[:-6] + "-refletores.blend"

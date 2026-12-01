@@ -26,25 +26,23 @@ O bake de 30/11→01/12 (2h48) foi feito em `acervo/galerias/constitucional/trab
   (ou assar a cor dela) para não depender do pós-processo.
 - **Liberdade de volta**: tirada do `.glb` anterior e encostada na parede oeste nova (x −4,988 → −5,15), em
   `public/modelos/obras/pavilhao-2/acrescimos-pav2.glb`.
-- **Refletores como os originais do Louvre** (aprovados pelo usuário): modelo `public/modelos/iluminacao/refletor-led/`
-  (original + versão branca de 5 cm feita por `ferramentas/galeria/refletores/refletor_em_pe.py`): **base do U inteira
-  sobre a beirada, braços retos, tela de LED inclinada 35° para a sala/abóbada**. O movimento da tela sobre o U é
-  **em báscula**: ela só gira em volta do parafuso da dobradiça (eixo horizontal, ao longo da parede); a base e os braços
-  não se mexem. O ângulo depende de **para onde o usuário quer a luz**: o modelo tem duas peças (`refletor_suporte`, fixo, e
-  `refletor_corpo`, com origem na dobradiça) e `refletores_originais.py` calcula a báscula de cada um pela variável
-  `MIRA`: `abobada` (padrão, centro da abóbada acima), `oposto` (parede da frente, 1 m acima da cornija), um ângulo
-  (ex.: `MIRA=40`) ou um ponto `x,y,z`. Pergunte ao usuário onde ele quer a luz antes do bake.
-  Foto: `ferramentas/galeria/refletores/2026-12-01-bascula.jpg` (15°, 35°, 70°). Ficam na beirada em cima da cornija,
-  na frente da base marfim, 3 por medalhão (lado de fora do medalhão, logo depois da plaquinha do mês, e entre os
-  cativos), como na foto `public/modelos/obras/pavilhao-2/cornija/Medalhão_junho_Galeria_de_Apolo_Gervaise_Jacques.jpg`.
-  Luz spot **fraca** (1,5 W cada, `REFLETOR_W`), o usuário pediu que não atrapalhe.
-  Fotos: `ferramentas/galeria/refletores/2026-12-01-refletor-em-pe.jpg` e `...-refletores-no-lugar-dos-originais.jpg`.
+- **Refletor padrão do projeto** (decisão do usuário, ver `public/galerias/REGRAS.md` › Iluminação padrão): refletor LED
+  com **suporte em U** modelado por nós (`public/modelos/iluminacao/refletor-led/`, branco/preto, 5/30 cm). Base do U
+  inteira na superfície, braços nas laterais com o parafuso no meio da lateral, tela em **báscula**. **Deitado** = luz
+  mais larga; **em pé** = luz mais estreita. Vai em qualquer lugar (chão, parede, teto, rampa):
+  `ferramentas/galeria/refletores/refletor_lib.py` → `colocar(ponto, normal, alvo, formato, cor, tamanho, luz_w)`
+  assenta a base, vira o conjunto e calcula a báscula para o alvo (testado: erro de mira 0,1°).
+- **No Pavilhão II, no lugar dos originais do Louvre**: na beirada em cima da cornija, na frente da base marfim, 3 por
+  medalhão (lado de fora do medalhão, logo depois da plaquinha do mês, entre os cativos), como na foto
+  `public/modelos/obras/pavilhao-2/cornija/Medalhão_junho_Galeria_de_Apolo_Gervaise_Jacques.jpg`. Deitado (luz larga
+  ao longo da abóbada), luz fraca (1,5 W). Fotos em `ferramentas/galeria/refletores/2026-12-01-*.jpg`.
 
 ## 3. O que precisa ser feito no PC (nesta ordem)
 1. Abrir o `.blend` **com os furos já tampados** (ver item 1). Conferir as frestas dos batentes e o fundo do teto.
 2. `blender -b <esse>.blend -P ferramentas/galeria/refletores/aplicar_no_blend.py` → põe a Liberdade (salva `...-v5.blend`).
 3. `blender -b <...-v5>.blend -P ferramentas/galeria/refletores/refletores_originais.py` → tira os refletores
-   anteriores e põe os 3 por medalhão com luz fraca (salva `...-refletores.blend`). **Confira no 3D** a lista
+   anteriores e põe os 3 por medalhão com luz fraca (salva `...-refletores.blend`). Variáveis: `MIRA` (abobada |
+   oposto | graus | x,y,z) — **pergunte ao usuário para onde ele quer a luz** —, `FORMATO` (deitado | em-pe), `REFLETOR_W`. **Confira no 3D** a lista
    `MEDALHOES` (y dos 12 medalhões e o lado dos cativos): foram estimados na nuvem pelos furos; o de junho (oeste
    y = 1,56) foi conferido com a foto. Na nuvem, 2 pontos do oeste ficaram sem apoio livre (o script avisa).
 4. Rodar `extras.py`/`anexo.py` se ainda faltar o que eles põem (`sculpture.800.tela`, `spot_quadro_*`, refletores

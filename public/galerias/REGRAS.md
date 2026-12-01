@@ -86,3 +86,13 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Ao terminar uma sessão de trabalho: conferir que as fontes e o `.blend` de trabalho mais recente estão em `acervo/`
   e anotar em `ferramentas/galeria/PASSAGEM.md` o que está onde.
 - **Sempre 3D:** escultura, relevo e ornamento (cornija, mísulas, acanto, estuque) são sempre em 3D. Foto só entra como textura sobre uma forma 3D; o que faltar no escaneamento é modelado em relevo a partir das fotos.
+
+
+## Iluminação padrão (01/12)
+- Refletor padrão do projeto: **refletor LED com suporte em U** (`public/modelos/iluminacao/refletor-led/`, ver LEIAME),
+  em branco ou preto, 5 cm ou 30 cm.
+- Base do U inteira apoiada na superfície; braços nas laterais (parafuso no meio da lateral); a tela gira **em báscula**.
+- **Deitado** (braços nas laterais curtas) = luz mais larga; **em pé** (braços nas laterais compridas) = luz mais estreita.
+- Pode ficar em qualquer lugar: chão, parede, teto ou superfície inclinada. A posição e o ângulo dependem do que se quer
+  iluminar e do lugar. Colocar com `ferramentas/galeria/refletores/refletor_lib.py` (`colocar(ponto, normal, alvo, ...)`).
+- Luz fraca, que não atrapalhe; no Pavilhão II, nos mesmos lugares dos refletores da Galerie d'Apollon (beirada da cornija).
