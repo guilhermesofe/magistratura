@@ -45,7 +45,6 @@ button:focus-visible, input:focus-visible, label:focus-within { outline: 2px sol
 svg.i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
 .app { display: grid; grid-template-columns: 76px minmax(0, 1fr); min-height: 100vh; }
-@media (max-width: 760px) { .app { grid-template-columns: minmax(0, 1fr); } .side { display: none; } }
 .side { position: sticky; top: 0; height: 100vh; background: var(--surface); border-right: 1px solid var(--line); display: grid; grid-template-rows: auto 1fr auto; justify-items: center; padding: 18px 0; }
 .marca { display: grid; justify-items: center; gap: 6px; color: var(--brass); }
 .marca b { font: 500 .62rem var(--f-sans); letter-spacing: .32em; text-transform: uppercase; color: var(--ink); padding-left: .32em; }
@@ -55,6 +54,16 @@ svg.i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-widt
 .nav button.on { background: var(--brand); color: var(--brand-ink); }
 .nav button .dica { position: absolute; left: 58px; white-space: nowrap; background: var(--ink); color: var(--paper); font-size: .78rem; padding: 4px 9px; border-radius: 7px; opacity: 0; pointer-events: none; transition: opacity .15s; z-index: 5; }
 .nav button:hover .dica { opacity: 1; }
+/* Celular: o menu lateral vira uma barra embaixo */
+@media (max-width: 760px) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .side { position: fixed; top: auto; left: 0; right: 0; bottom: 0; height: auto; z-index: 20; display: block; padding: 6px max(10px, env(safe-area-inset-right, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)) max(10px, env(safe-area-inset-left, 0px)); border-right: 0; border-top: 1px solid var(--line); }
+  .side .marca, .side > .exemplo { display: none; }
+  .nav { margin: 0; display: flex; justify-content: space-around; gap: 2px; }
+  .nav button { width: 44px; height: 44px; border-radius: 12px; }
+  .nav button .dica { display: none; }
+  main { padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px)); }
+}
 
 main { padding-block: 28px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 .miolo { max-width: 1160px; margin: 0 auto; display: grid; gap: 26px; }
