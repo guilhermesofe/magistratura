@@ -53,3 +53,9 @@
 - `conferir_teto.py` rodado no PC → `ferramentas/galeria/conferencia/RELATORIO-TETO.md`.
 - **Nenhum .blend do PC tem os furos tampados**: os únicos com o teto (`trabalho/galeria-v4.blend`, 30/11 22:13, e `trabalho/bake/assado.blend`) têm os mesmos 50 furos (27 grandes) do .glb de 01/12. Os outros .blend são só a cornija ou a galeria sem o teto.
 - O que tampava os furos no .glb publicado era a peça `portal_teto_apollon_fundo` (e `tampa_corte`), feita na sessão da nuvem; ela não existe em nenhum .blend do PC. Próximo passo: recriar o fundo/tampa no `galeria-v4.blend` (aguardando decisão do usuário). Bake não rodado.
+
+## 01/12 (PC): Furo 1 — decisão do usuário
+- **Não recriar** `portal_teto_apollon_fundo` (retirado de propósito em 26/11). Furos resolvidos um por um, com aprovação do usuário a cada um.
+- **Furo 1** (oeste, y ≈ 1,69, sob o medalhão de Junho, 124 × 32 cm): o usuário escolheu fechar **como no Louvre**. A versão 1 da nuvem (`buracos/furo01/antes-depois-v1.jpg`, placa marrom manchada) foi recusada.
+- Como é no Louvre (foto `public/modelos/obras/pavilhao-2/cornija/Medalhão_junho_Galeria_de_Apolo_Gervaise_Jacques.jpg`, faixa nas linhas ~380–500): embaixo do painel escuro do medalhão, a plaquinha JVNIVS (verde, moldura dourada) encostada no pé do painel; abaixo, um degrau marfim liso (~14 cm), uma fileira de contas douradas (~9 cm) e então a cornija. Escala aproximada da foto: 1 px ≈ 4,7 mm.
+- Próximo passo: refazer `buracos/furo01/textura.py` (degrau marfim + contas tiradas da própria foto, repetidas na horizontal, sem emendas; plaquinha 18 × 7,5 cm centrada em y = 1,56) e o relevo (degrau +1 cm, contas em meia-esfera); gerar a peça com `buracos/peca_furo.py` sobre o teto de `acervo/.../trabalho/galeria-v4.blend` (o script ainda aponta para `vis/novo-d.glb` e caminhos da nuvem); mostrar antes × depois da mesma câmera e só passar ao Furo 2 com aprovação. Bake só quando o usuário mandar.
