@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
+const W=1280,H=800; const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); r.setSize(W,H);
+r.outputColorSpace=THREE.SRGBColorSpace; r.toneMapping=THREE.ACESFilmicToneMapping; document.body.appendChild(r.domElement);
+const cena=new THREE.Scene(); cena.background=new THREE.Color(new URLSearchParams(location.search).get("bg")||"#dfe7ec");
+cena.add(new THREE.HemisphereLight(0xffffff,0x3a4a40,1.1)); const sol=new THREE.DirectionalLight(0xfff4e0,1.4); sol.position.set(-15,6,0); cena.add(sol);
+const cam=new THREE.PerspectiveCamera(70,W/H,0.05,300);
+const l=new GLTFLoader(); l.setMeshoptDecoder(MeshoptDecoder);
+l.load(new URLSearchParams(location.search).get("f")||"/public/galerias/constitucional-1.glb",(g)=>{cena.add(g.scene); window.cena=cena; const so=new URLSearchParams(location.search).get('so'); if(so){const re=new RegExp(so); g.scene.traverse(o=>{if(o.isMesh&&!re.test(o.name)&&!re.test(o.parent?.name||''))o.visible=false;});}
+  const rc=new THREE.Raycaster();
+  window.vista=(x,z,yaw,pitch,fov=70,yy=null)=>{rc.set(new THREE.Vector3(x,3,z),new THREE.Vector3(0,-1,0)); const h=rc.intersectObject(g.scene,true); const y=yy??((h[0]?.point.y??0)+1.65);
+    cam.fov=fov; cam.updateProjectionMatrix(); cam.position.set(x,y,z); cam.rotation.set(pitch,yaw,0,"YXZ"); r.render(cena,cam); return y;};
+  const b=new THREE.Box3().setFromObject(g.scene); window.caixa=[b.min.toArray(),b.max.toArray()]; window.ok=true;},undefined,(e)=>{window.erro=String(e)});
+</script></body></html>
