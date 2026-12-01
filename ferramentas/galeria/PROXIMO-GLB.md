@@ -21,6 +21,7 @@ cp $P $T/constitucional-1-anterior.glb                         # guarda o atual 
 node unlit.mjs $T/bake/galeria.glb $T/g-unlit.glb              # materiais portal_* sem luz
 node comprime.mjs $T/g-unlit.glb $P                            # compacta (meshopt)
 node luzes.mjs $P 0.0009 && node reduz.mjs $P && node texmax.mjs $P
+node cornija_fosca.mjs $P $P                                    # cornija dourada/marfim (a cor procedural se perde na exportação)
 ```
 
 Passos do pipeline antigo (`parte.sh`) que NÃO dá para fazer agora, porque os arquivos não existem no PC:
@@ -50,3 +51,10 @@ também usa esse branch: fazer `git pull --rebase` antes do `git push`).
 - Canto preto à direita do painel de Maio (vista lado_oeste_+1.6): procurar foto que cubra.
 - Grades A/B/C por vão, faixa de losangos real, demais medalhões, quinas sul, painel branco da parede oeste.
 - Composições: `bash ferramentas/galeria/primavera.sh` e `bash ferramentas/galeria/outono.sh` refazem Primavera e Outono.
+
+## 01/12: antes do próximo bake
+1. `blender -b <trabalho>/galeria-v4.blend -P ferramentas/galeria/refletores/aplicar_no_blend.py` → `galeria-v5.blend`
+   (Liberdade de volta + 19 refletores escondidos na cornija com luz fraca; `REFLETOR_W` ajusta a força, padrão 1,5 W).
+2. Ainda faltam no .blend: tampar os furos da beirada do teto (o fundo `portal_teto_apollon_fundo` sumiu), as frestas ao lado
+   dos batentes e `sculpture.800.tela`. Ver `ferramentas/galeria/buracos/LEIAME.md`.
+3. Bake com `BLEND=...galeria-v5.blend` e depois os passos acima (incluindo `cornija_fosca.mjs`).
