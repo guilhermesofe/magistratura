@@ -20,6 +20,8 @@
 - A fazer (nesta ordem): telas React no visual da prévia — Hoje (Agora + linha do tempo + widgets), Vida (contas, compromissos, tarefas, rotina, triagem), modo foco, caixa rápida Ctrl+Espaço; renomear a marca para Prumo **sem mudar** `identifier` (br.verlex.app) nem `verlex.db` (são a pasta de dados do usuário).
 - Não testado no app real (a nuvem não roda o Tauri): conferir no PC com `npm run tauri dev`.
 
+- **Mensagem para o Claude do PC (01/12):** `docs/PARA-O-CLAUDE-DO-PC.md` — teto do bake provavelmente anterior às correções de furos; refletores nos lugares dos originais (`refletores_originais.py`); cornija no tom do dourado do teto; Liberdade de volta.
+
 ## Como trabalhamos
 - Revezamento conforme os créditos: **um Claude por vez**, na mesma branch `ccr-b5a87aa4-n1fyc3` (não na `main`). Isto substitui a ideia de branches separadas.
 - Ao começar: conferir se não há trabalho local pendente, buscar a versão mais recente e ler `docs/PROJETO.md` e este arquivo.
