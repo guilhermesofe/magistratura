@@ -1,385 +1,533 @@
-<title>VerLex Hoje</title>
+<title>Prumo Hoje</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: barra lateral do VerLex + aba Hoje. Coluna principal = "Agora" (uma coisa só) e a linha do tempo do dia; coluna lateral = caixa de entrada, contas e constância. Empilha no celular. */
+/* Layout: barra lateral estreita (Prumo) + dia em duas colunas. Esquerda: "Agora" grande e a linha do tempo no estilo
+   Structured (ícones redondos ligados por um fio de prumo, blocos com altura = duração). Direita: caixa de entrada, contas,
+   constância e rotina em cartões leves. Modo foco cobre a tela. */
 :root {
-  --paper: #f5f5f2; --surface: #ffffff; --sunken: #eeeee9; --line: #e2e1db;
-  --ink: #171a21; --ink-2: #4c5160; --ink-3: #8a8e99;
-  --brand: #1a2440; --brand-ink: #ffffff; --brass: #a8823f;
-  --teoria: #3557a6; --flash: #3f7d5c; --qc: #b0731f; --oral: #7a4b8f;
-  --vida: #b4433b; --rotina: #6b7280;
-  --teoria-soft: #e4eaf6; --flash-soft: #e2efe7; --qc-soft: #f6ebdb; --vida-soft: #f6e1df; --rotina-soft: #ececef; --brass-soft: #f2ead9;
+  --paper: #f4f3ef; --surface: #ffffff; --sunken: #ecebe6; --line: #e3e1da;
+  --ink: #161922; --ink-2: #4a4f5c; --ink-3: #8b8f99;
+  --brand: #1b2540; --brand-ink: #ffffff; --brass: #a8823f; --brass-2: #c9a463;
+  --teoria: #3d5fb0; --teoria-bg: #e8edf8;
+  --revisao: #3f7d5c; --revisao-bg: #e3f0e8;
+  --questoes: #b4741d; --questoes-bg: #f7ecdb;
+  --vida: #c0453c; --vida-bg: #f8e4e1;
+  --rotina: #6c5ba8; --rotina-bg: #ece8f6;
+  --trabalho: #6b7280; --trabalho-bg: #eeeef0;
+  --sombra: 0 1px 2px rgba(22, 25, 34, .04), 0 8px 24px -12px rgba(22, 25, 34, .12);
   --f-display: "Newsreader", "Iowan Old Style", Georgia, serif;
   --f-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
-  --r: 10px;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --paper: #0f1115; --surface: #161920; --sunken: #1c2029; --line: #272b35;
-  --ink: #eceae4; --ink-2: #b0b3bc; --ink-3: #6f7480;
-  --brand: #d9c49a; --brand-ink: #14161b; --brass: #c9a463;
-  --teoria: #86a3e6; --flash: #7fbf9a; --qc: #e0a85a; --oral: #b996cc; --vida: #e2786f; --rotina: #9ca3af;
-  --teoria-soft: #1d2840; --flash-soft: #17291f; --qc-soft: #33260f; --vida-soft: #3a1c1a; --rotina-soft: #23262d; --brass-soft: #2e2617;
+  --paper: #0e1014; --surface: #161920; --sunken: #1d212a; --line: #282c36;
+  --ink: #eceae4; --ink-2: #b1b4bd; --ink-3: #737885;
+  --brand: #d9c49a; --brand-ink: #15171c; --brass: #c9a463; --brass-2: #e2c48a;
+  --teoria: #8aa6ea; --teoria-bg: #1b2440; --revisao: #7fc29c; --revisao-bg: #16291f; --questoes: #e5ac5c; --questoes-bg: #33250f;
+  --vida: #ec8a80; --vida-bg: #3b1d1a; --rotina: #b3a5e8; --rotina-bg: #262040; --trabalho: #a0a6b2; --trabalho-bg: #22252c;
+  --sombra: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 28px -14px rgba(0, 0, 0, .6);
   color-scheme: dark } }
 :root[data-theme="dark"] {
-  --paper: #0f1115; --surface: #161920; --sunken: #1c2029; --line: #272b35;
-  --ink: #eceae4; --ink-2: #b0b3bc; --ink-3: #6f7480;
-  --brand: #d9c49a; --brand-ink: #14161b; --brass: #c9a463;
-  --teoria: #86a3e6; --flash: #7fbf9a; --qc: #e0a85a; --oral: #b996cc; --vida: #e2786f; --rotina: #9ca3af;
-  --teoria-soft: #1d2840; --flash-soft: #17291f; --qc-soft: #33260f; --vida-soft: #3a1c1a; --rotina-soft: #23262d; --brass-soft: #2e2617;
+  --paper: #0e1014; --surface: #161920; --sunken: #1d212a; --line: #282c36;
+  --ink: #eceae4; --ink-2: #b1b4bd; --ink-3: #737885;
+  --brand: #d9c49a; --brand-ink: #15171c; --brass: #c9a463; --brass-2: #e2c48a;
+  --teoria: #8aa6ea; --teoria-bg: #1b2440; --revisao: #7fc29c; --revisao-bg: #16291f; --questoes: #e5ac5c; --questoes-bg: #33250f;
+  --vida: #ec8a80; --vida-bg: #3b1d1a; --rotina: #b3a5e8; --rotina-bg: #262040; --trabalho: #a0a6b2; --trabalho-bg: #22252c;
+  --sombra: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 28px -14px rgba(0, 0, 0, .6);
   color-scheme: dark }
 
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 var(--f-sans); }
-button { font: inherit; color: inherit; cursor: pointer; }
-button:focus-visible, input:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 var(--f-sans); -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
+button:focus-visible, input:focus-visible, label:focus-within { outline: 2px solid var(--brass); outline-offset: 2px; border-radius: 8px; }
+svg.i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
-.app { display: grid; grid-template-columns: 220px minmax(0, 1fr); min-height: 100vh; }
-@media (max-width: 860px) { .app { grid-template-columns: minmax(0, 1fr); } .side { display: none; } }
+.app { display: grid; grid-template-columns: 76px minmax(0, 1fr); min-height: 100vh; }
+@media (max-width: 760px) { .app { grid-template-columns: minmax(0, 1fr); } .side { display: none; } }
+.side { position: sticky; top: 0; height: 100vh; background: var(--surface); border-right: 1px solid var(--line); display: grid; grid-template-rows: auto 1fr auto; justify-items: center; padding: 18px 0; }
+.marca { display: grid; justify-items: center; gap: 6px; color: var(--brass); }
+.marca b { font: 500 .62rem var(--f-sans); letter-spacing: .32em; text-transform: uppercase; color: var(--ink); padding-left: .32em; }
+.nav { display: grid; align-content: start; gap: 6px; margin-top: 26px; }
+.nav button { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; color: var(--ink-3); position: relative; }
+.nav button:hover { background: var(--sunken); color: var(--ink); }
+.nav button.on { background: var(--brand); color: var(--brand-ink); }
+.nav button .dica { position: absolute; left: 58px; white-space: nowrap; background: var(--ink); color: var(--paper); font-size: .78rem; padding: 4px 9px; border-radius: 7px; opacity: 0; pointer-events: none; transition: opacity .15s; z-index: 5; }
+.nav button:hover .dica { opacity: 1; }
 
-.side { background: var(--surface); border-right: 1px solid var(--line); padding: 20px 14px; display: grid; align-content: start; gap: 18px; }
-.logo { font: 600 1.35rem var(--f-display); letter-spacing: .01em; padding-left: 8px; }
-.logo span { color: var(--brass); }
-.nav { display: grid; gap: 2px; }
-.nav a { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 7px; color: var(--ink-2); text-decoration: none; font-size: .92rem; }
-.nav a.on { background: var(--sunken); color: var(--ink); font-weight: 500; }
-.nav a.on::before { background: var(--brass); }
-.nav a::before { content: ""; width: 7px; height: 7px; border-radius: 2px; background: var(--line); }
-.nav .novo { margin-left: auto; font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--brass); }
+main { padding-block: 28px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.miolo { max-width: 1160px; margin: 0 auto; display: grid; gap: 26px; }
 
-main { padding-block: 22px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 18px; align-content: start; max-width: 1180px; width: 100%; margin: 0 auto; }
+/* Cabeçalho */
+.topo { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.data { font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--brass); }
+.topo h1 { margin: 6px 0 0; font: 400 clamp(2rem, 4vw, 2.7rem)/1.05 var(--f-display); letter-spacing: -.01em; text-wrap: balance; }
+.topo h1 em { color: var(--ink-2); }
+.resumo { margin-top: 8px; color: var(--ink-2); font-size: .95rem; }
+.resumo strong { color: var(--ink); font-weight: 600; }
+.topo-dir { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { display: inline-flex; align-items: center; gap: 7px; border-radius: 999px; padding: 7px 13px; font-size: .84rem; font-weight: 500; background: var(--surface); box-shadow: var(--sombra); color: var(--ink-2); }
+.chip.ok { color: var(--revisao); }
+.exemplo { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); border: 1px dashed var(--line); border-radius: 999px; padding: 5px 11px; }
 
-.topo { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; }
-.topo h1 { margin: 0; font: 600 1.9rem/1.1 var(--f-display); text-wrap: balance; }
-.topo .sub { color: var(--ink-2); font-size: .92rem; margin-top: 4px; }
-.exemplo { font-size: .74rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); border: 1px dashed var(--line); border-radius: 999px; padding: 3px 10px; }
-.ritual { display: flex; gap: 8px; flex-wrap: wrap; }
-.pill { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 4px 11px; font-size: .82rem; font-weight: 500; border: 1px solid var(--line); background: var(--surface); }
-.pill.ok { background: var(--flash-soft); color: var(--flash); border-color: transparent; }
-.pill.warn { background: var(--qc-soft); color: var(--qc); border-color: transparent; }
+/* Ritual da manhã */
+.ritual { background: var(--surface); border-radius: 18px; box-shadow: var(--sombra); padding: 16px 18px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; align-items: center; }
+@media (max-width: 760px) { .ritual { grid-template-columns: minmax(0, 1fr); } }
+.ritual .sol { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: var(--questoes-bg); color: var(--questoes); }
+.ritual h2 { margin: 0; font: 500 1.08rem var(--f-display); }
+.ritual ol { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .88rem; color: var(--ink-2); }
+.ritual li { display: flex; gap: 7px; align-items: center; }
+.ritual li .bola { width: 18px; height: 18px; border-radius: 50%; border: 1.6px solid var(--line); display: grid; place-items: center; }
+.ritual li.feito { color: var(--ink-3); }
+.ritual li.feito .bola { background: var(--revisao); border-color: var(--revisao); color: #fff; }
+.ritual li.feito .bola svg { width: 11px; height: 11px; stroke-width: 3; }
 
-.grade { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 18px; align-items: start; }
-@media (max-width: 1000px) { .grade { grid-template-columns: minmax(0, 1fr); } }
-.col { display: grid; gap: 18px; min-width: 0; }
-
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: grid; gap: 12px; min-width: 0; }
-.rotulo { font-size: .74rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-3); margin: 0; display: flex; justify-content: space-between; gap: 8px; }
+.grade { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+@media (max-width: 1040px) { .grade { grid-template-columns: minmax(0, 1fr); } }
+.col { display: grid; gap: 24px; min-width: 0; }
 
 /* Agora */
-.agora { border: 1.5px solid var(--teoria); padding: 20px; gap: 16px; }
-.agora-corpo { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 22px; align-items: center; }
-@media (max-width: 520px) { .agora-corpo { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; } }
-.anel { position: relative; width: 148px; height: 148px; }
+.agora { position: relative; overflow: hidden; border-radius: 24px; padding: 26px; background:
+  radial-gradient(120% 140% at 100% 0%, var(--teoria-bg) 0%, transparent 55%), var(--surface); box-shadow: var(--sombra); display: grid; gap: 20px; }
+.agora::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 1.5px solid color-mix(in srgb, var(--teoria) 35%, transparent); pointer-events: none; }
+.agora-topo { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+.rot { font-size: .74rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); display: inline-flex; gap: 8px; align-items: center; }
+.vivo { width: 8px; height: 8px; border-radius: 50%; background: var(--vida); box-shadow: 0 0 0 0 var(--vida); animation: pulso 2s infinite; }
+@keyframes pulso { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--vida) 50%, transparent); } 70% { box-shadow: 0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+.agora-corpo { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 26px; align-items: center; }
+@media (max-width: 560px) { .agora-corpo { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; } }
+.anel { position: relative; width: 168px; height: 168px; flex: none; }
 .anel svg { width: 100%; height: 100%; transform: rotate(-90deg); }
 .anel .fundo { stroke: var(--sunken); }
-.anel .frente { stroke: var(--teoria); transition: stroke-dashoffset .9s linear; }
+.anel .frente { stroke: var(--teoria); transition: stroke-dashoffset 1s linear; }
 .anel .num { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
-.anel .num strong { font: 600 2rem/1 var(--f-display); font-variant-numeric: tabular-nums; }
-.anel .num span { font-size: .76rem; color: var(--ink-3); margin-top: 4px; }
-.tag { display: inline-block; font-size: .76rem; font-weight: 600; border-radius: 999px; padding: 2px 9px; background: var(--teoria-soft); color: var(--teoria); }
-.agora h2 { margin: 6px 0 2px; font: 600 1.45rem/1.2 var(--f-display); text-wrap: balance; }
-.agora .onde { color: var(--ink-2); font-size: .92rem; }
-.passos { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
-.passos li { display: flex; gap: 10px; align-items: center; font-size: .93rem; }
-.passos input { width: 17px; height: 17px; accent-color: var(--teoria); }
-.passos li.feito span { color: var(--ink-3); text-decoration: line-through; }
-.acoes { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.btn { border-radius: 8px; padding: 10px 16px; font-weight: 600; border: 1px solid var(--line); background: var(--surface); }
-.btn.principal { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); font-size: 1rem; padding: 12px 20px; }
-.btn.leve { background: none; color: var(--ink-2); font-weight: 500; }
-.msg { font-size: .9rem; color: var(--ink-2); min-height: 1.4em; }
-.msg.ok { color: var(--flash); font-weight: 500; }
+.anel .num strong { font: 400 2.5rem/1 var(--f-display); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.anel .num span { font-size: .76rem; color: var(--ink-3); margin-top: 6px; }
+.tipo { display: inline-flex; align-items: center; gap: 7px; font-size: .8rem; font-weight: 600; border-radius: 999px; padding: 4px 11px 4px 8px; background: var(--teoria-bg); color: var(--teoria); }
+.tipo svg { width: 15px; height: 15px; }
+.agora h2 { margin: 10px 0 4px; font: 400 1.85rem/1.12 var(--f-display); letter-spacing: -.01em; text-wrap: balance; }
+.agora .onde { color: var(--ink-2); font-size: .93rem; }
+.passos { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.passos label { display: flex; gap: 12px; align-items: center; padding: 8px 10px; border-radius: 12px; cursor: pointer; font-size: .95rem; }
+.passos label:hover { background: color-mix(in srgb, var(--sunken) 70%, transparent); }
+.caixinha { appearance: none; width: 22px; height: 22px; border-radius: 50%; border: 1.8px solid var(--ink-3); margin: 0; display: grid; place-items: center; cursor: pointer; flex: none; transition: background .15s, border-color .15s; }
+.caixinha::after { content: ""; width: 9px; height: 5px; border: 2.4px solid var(--surface); border-top: 0; border-right: 0; transform: rotate(-45deg) translate(1px, -1px); opacity: 0; }
+.caixinha:checked { background: var(--revisao); border-color: var(--revisao); }
+.caixinha:checked::after { opacity: 1; }
+.caixinha:checked + span { color: var(--ink-3); text-decoration: line-through; text-decoration-color: var(--line); }
+.acoes { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 12px 20px; font-weight: 600; font-size: .95rem; }
+.btn.principal { background: var(--brand); color: var(--brand-ink); padding: 15px 26px; font-size: 1.02rem; box-shadow: 0 8px 20px -10px color-mix(in srgb, var(--brand) 80%, transparent); }
+.btn.principal:hover { transform: translateY(-1px); }
+.btn.leve { color: var(--ink-2); }
+.btn.leve:hover { background: var(--sunken); }
+.dica-txt { font-size: .86rem; color: var(--ink-3); }
 
 /* Linha do tempo */
-.tempo { display: grid; gap: 0; }
-.bloco { display: grid; grid-template-columns: 52px 12px minmax(0, 1fr); gap: 10px; align-items: stretch; }
-.bloco .h { font-size: .8rem; color: var(--ink-3); font-variant-numeric: tabular-nums; padding-top: 10px; text-align: right; }
-.bloco .trilho { position: relative; display: flex; justify-content: center; }
-.bloco .trilho::before { content: ""; position: absolute; top: 0; bottom: 0; width: 2px; background: var(--line); }
-.bloco .ponto { position: relative; margin-top: 14px; width: 10px; height: 10px; border-radius: 50%; background: var(--c); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--c); }
-.bloco .caixa { margin: 4px 0; border-radius: 8px; padding: 8px 12px; background: var(--cs); border-left: 4px solid var(--c); display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; justify-content: space-between; min-width: 0; }
-.bloco .caixa strong { font-weight: 600; font-size: .94rem; overflow-wrap: anywhere; }
-.bloco .caixa small { color: var(--ink-2); font-size: .82rem; }
-.bloco.passado .caixa { opacity: .55; }
-.bloco.passado .caixa strong { text-decoration: line-through; }
-.bloco.atual .caixa { outline: 2px solid var(--c); outline-offset: 1px; }
-.linha-agora { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 10px; align-items: center; margin: 2px 0; }
-.linha-agora span { font-size: .74rem; font-weight: 700; color: var(--vida); text-align: right; letter-spacing: .04em; }
-.linha-agora i { height: 2px; background: var(--vida); border-radius: 2px; }
-.teoria { --c: var(--teoria); --cs: var(--teoria-soft); }
-.flash { --c: var(--flash); --cs: var(--flash-soft); }
-.qc { --c: var(--qc); --cs: var(--qc-soft); }
-.vida { --c: var(--vida); --cs: var(--vida-soft); }
-.rotina { --c: var(--rotina); --cs: var(--rotina-soft); }
+.cartao { background: var(--surface); border-radius: 20px; box-shadow: var(--sombra); padding: 20px; display: grid; gap: 14px; min-width: 0; }
+.cab { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.cab h3 { margin: 0; font: 500 1.2rem var(--f-display); }
+.cab small { color: var(--ink-3); font-size: .84rem; }
+.aviso { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; background: var(--questoes-bg); color: var(--questoes); border-radius: 14px; padding: 11px 14px; font-size: .9rem; }
+.aviso button { border: 1.5px solid currentColor; border-radius: 999px; padding: 5px 12px; font-size: .84rem; font-weight: 600; color: inherit; }
+.aviso.ok { background: var(--revisao-bg); color: var(--revisao); }
+.dia { position: relative; display: grid; gap: 6px; }
+.b { display: grid; grid-template-columns: 50px 40px minmax(0, 1fr); gap: 12px; align-items: stretch; position: relative; }
+.b .h { font-size: .8rem; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; padding-top: 11px; }
+.b .fio { position: relative; display: flex; justify-content: center; }
+.b .fio::before { content: ""; position: absolute; top: 0; bottom: -6px; width: 2px; background: var(--line); }
+.b:last-child .fio::before { bottom: 50%; }
+.b .ic { position: relative; z-index: 1; width: 40px; height: var(--alt, 40px); min-height: 40px; border-radius: 20px; display: grid; place-items: start center; padding-top: 10px; background: var(--cor); color: #fff; box-shadow: 0 0 0 4px var(--surface); }
+.b .ic svg { width: 19px; height: 19px; stroke-width: 2; }
+.b .corpo { padding: 9px 0 9px; display: grid; gap: 2px; align-content: start; min-height: var(--alt, 40px); }
+.b .corpo strong { font-weight: 600; font-size: .97rem; overflow-wrap: anywhere; }
+.b .corpo small { color: var(--ink-2); font-size: .84rem; }
+.b .corpo .alerta { color: var(--vida); font-weight: 600; font-size: .8rem; }
+.b.passado .ic { background: var(--sunken); color: var(--ink-3); }
+.b.passado .corpo strong { color: var(--ink-3); text-decoration: line-through; text-decoration-color: var(--line); }
+.b.atual .corpo { background: var(--fundo); border-radius: 14px; padding: 9px 14px; margin-left: -4px; }
+.b.trabalho .ic { background: repeating-linear-gradient(-45deg, var(--trabalho) 0 6px, color-mix(in srgb, var(--trabalho) 75%, transparent) 6px 12px); }
+.agora-linha { display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 12px; align-items: center; margin: -2px 0; position: relative; z-index: 2; }
+.agora-linha span { justify-self: end; font-size: .72rem; font-weight: 700; color: #fff; background: var(--vida); border-radius: 999px; padding: 1px 7px; font-variant-numeric: tabular-nums; }
+.agora-linha i { height: 2px; background: var(--vida); border-radius: 2px; }
+.c-teoria { --cor: var(--teoria); --fundo: var(--teoria-bg); }
+.c-revisao { --cor: var(--revisao); --fundo: var(--revisao-bg); }
+.c-questoes { --cor: var(--questoes); --fundo: var(--questoes-bg); }
+.c-vida { --cor: var(--vida); --fundo: var(--vida-bg); }
+.c-rotina { --cor: var(--rotina); --fundo: var(--rotina-bg); }
+.c-trabalho { --cor: var(--trabalho); --fundo: var(--trabalho-bg); }
+.rodape-dia { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); padding-top: 14px; }
 .legenda { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .8rem; color: var(--ink-2); }
 .legenda span { display: inline-flex; align-items: center; gap: 6px; }
-.legenda span::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--c); }
-.aviso-cabe { background: var(--qc-soft); color: var(--qc); border-radius: 8px; padding: 9px 12px; font-size: .9rem; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; justify-content: space-between; }
-.aviso-cabe button { background: none; border: 1px solid currentColor; color: inherit; border-radius: 6px; padding: 4px 10px; font-size: .84rem; font-weight: 600; }
+.legenda span::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--cor); }
+.btn.contorno { border: 1.5px solid var(--line); padding: 9px 16px; font-size: .9rem; }
+.btn.contorno:hover { border-color: var(--brass); }
 
 /* Caixa de entrada */
-.entrada form { display: flex; gap: 8px; }
-.entrada input { flex: 1; min-width: 0; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
-.atalho { font-size: .78rem; color: var(--ink-3); }
-.atalho kbd { font: 600 .74rem var(--f-sans); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: var(--sunken); }
-.lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-.item { display: grid; gap: 6px; padding: 8px 10px; border-radius: 8px; background: var(--sunken); }
-.item .txt { font-size: .93rem; overflow-wrap: anywhere; }
-.triar { display: flex; flex-wrap: wrap; gap: 4px; }
-.triar button { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 2px 9px; font-size: .76rem; color: var(--ink-2); }
-.triar button:hover { border-color: var(--brass); color: var(--ink); }
-.vazio { font-size: .88rem; color: var(--ink-3); }
+.entrada form { position: relative; }
+.entrada input { width: 100%; font: inherit; font-size: 1rem; color: var(--ink); background: var(--sunken); border: 1.5px solid transparent; border-radius: 14px; padding: 13px 14px 13px 44px; }
+.entrada input:focus { outline: none; border-color: var(--brass); background: var(--surface); }
+.entrada form svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--ink-3); }
+.leitura { font-size: .82rem; color: var(--ink-3); min-height: 1.3em; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.leitura b { font-weight: 600; border-radius: 999px; padding: 1px 9px; background: var(--fundo); color: var(--cor); }
+kbd { font: 600 .72rem var(--f-sans); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 0 5px; background: var(--surface); color: var(--ink-2); }
+.itens { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.itens li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 9px 10px; border-radius: 12px; }
+.itens li:hover { background: var(--sunken); }
+.itens .pt { width: 8px; height: 8px; border-radius: 50%; background: var(--cor); }
+.itens .txt { font-size: .93rem; overflow-wrap: anywhere; }
+.itens .txt small { display: block; color: var(--ink-3); font-size: .78rem; }
+.itens .ir { font-size: .8rem; font-weight: 600; color: var(--ink-2); border-radius: 999px; padding: 4px 10px; background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--line); }
+.itens .ir:hover { box-shadow: inset 0 0 0 1.5px var(--brass); color: var(--ink); }
 
 /* Contas */
-.conta { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
-.conta:last-child { border-bottom: 0; }
-.conta strong { font-weight: 600; font-size: .94rem; }
-.conta small { color: var(--ink-2); font-size: .82rem; font-variant-numeric: tabular-nums; }
-.conta .dias { font-size: .76rem; font-weight: 600; border-radius: 999px; padding: 2px 8px; justify-self: start; }
-.dias.urg { background: var(--vida-soft); color: var(--vida); }
-.dias.perto { background: var(--qc-soft); color: var(--qc); }
-.dias.paga { background: var(--flash-soft); color: var(--flash); }
-.conta button { border: 1px solid var(--line); background: var(--surface); border-radius: 7px; padding: 6px 11px; font-size: .84rem; font-weight: 600; }
+.conta { display: grid; grid-template-columns: 46px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 8px 0; }
+.conta + .conta { border-top: 1px solid var(--line); }
+.prazo { width: 46px; height: 46px; border-radius: 14px; display: grid; place-content: center; text-align: center; background: var(--sunken); line-height: 1; }
+.prazo b { font: 500 1.15rem var(--f-display); }
+.prazo span { font-size: .62rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); margin-top: 2px; }
+.prazo.urg { background: var(--vida); color: #fff; } .prazo.urg span { color: #fff; opacity: .85; }
+.prazo.perto { background: var(--questoes-bg); color: var(--questoes); } .prazo.perto span { color: var(--questoes); }
+.prazo.paga { background: var(--revisao-bg); color: var(--revisao); }
+.conta strong { font-weight: 600; font-size: .95rem; display: block; }
+.conta small { color: var(--ink-3); font-size: .82rem; font-variant-numeric: tabular-nums; }
+.conta .pagar { border-radius: 999px; padding: 7px 13px; font-size: .84rem; font-weight: 600; box-shadow: inset 0 0 0 1.5px var(--line); }
+.conta .pagar:hover { box-shadow: inset 0 0 0 1.5px var(--revisao); color: var(--revisao); }
 .conta.pago strong { color: var(--ink-3); text-decoration: line-through; }
+.total { display: flex; justify-content: space-between; font-size: .86rem; color: var(--ink-2); border-top: 1px dashed var(--line); padding-top: 10px; }
+.total b { font-variant-numeric: tabular-nums; color: var(--ink); }
 
 /* Constância */
-.semana { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; text-align: center; }
-.dia { display: grid; gap: 4px; justify-items: center; font-size: .74rem; color: var(--ink-3); }
-.dia b { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; font-size: .8rem; font-weight: 600; background: var(--sunken); color: var(--ink-3); }
-.dia.cheio b { background: var(--flash); color: var(--surface); }
-.dia.minimo b { background: var(--flash-soft); color: var(--flash); border: 1.5px solid var(--flash); }
-.dia.folga b { background: var(--brass-soft); color: var(--brass); }
-.dia.hoje b { outline: 2px solid var(--ink); outline-offset: 1px; }
-.seq { font: 600 1.6rem/1 var(--f-display); }
-.seq small { font: 400 .88rem var(--f-sans); color: var(--ink-2); margin-left: 6px; }
-.chaves { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .78rem; color: var(--ink-2); }
+.seq { display: flex; align-items: baseline; gap: 10px; }
+.seq b { font: 400 2.6rem/1 var(--f-display); letter-spacing: -.02em; }
+.seq span { color: var(--ink-2); font-size: .9rem; }
+.semana { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+.d { display: grid; gap: 6px; justify-items: center; font-size: .72rem; color: var(--ink-3); text-transform: lowercase; }
+.d i { width: 100%; max-width: 38px; aspect-ratio: 1; border-radius: 11px; background: var(--sunken); display: grid; place-items: center; font-style: normal; font-weight: 700; font-size: .78rem; }
+.d.cheio i { background: var(--revisao); color: #fff; }
+.d.minimo i { background: linear-gradient(to top, var(--revisao) 0 45%, var(--revisao-bg) 45%); color: #fff; }
+.d.folga i { background: var(--sunken); color: var(--brass); box-shadow: inset 0 0 0 1.5px var(--brass-2); }
+.d.hoje i { background: var(--surface); box-shadow: inset 0 0 0 2px var(--ink); color: var(--ink); }
+.d.hoje { color: var(--ink); font-weight: 600; }
+.chaves { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .78rem; color: var(--ink-3); }
 
 /* Rotina */
-.rot { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
-.rot label { display: flex; gap: 10px; align-items: center; font-size: .93rem; padding: 4px 0; cursor: pointer; }
-.rot input { width: 17px; height: 17px; accent-color: var(--flash); }
-.rot input:checked + span { color: var(--ink-3); text-decoration: line-through; }
+.rotina-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.rotina-l label { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 8px 6px; border-radius: 12px; cursor: pointer; font-size: .94rem; }
+.rotina-l label:hover { background: var(--sunken); }
+.rotina-l small { color: var(--ink-3); font-size: .8rem; font-variant-numeric: tabular-nums; }
+.barra { height: 6px; border-radius: 99px; background: var(--sunken); overflow: hidden; }
+.barra i { display: block; height: 100%; background: var(--rotina); border-radius: 99px; transition: width .3s; }
 
-.nota { font-size: .84rem; color: var(--ink-3); max-width: 75ch; }
-@media (prefers-reduced-motion: reduce) { .anel .frente { transition: none; } }
+/* Modo foco */
+.foco { position: fixed; inset: 0; z-index: 50; background: radial-gradient(90% 80% at 50% 35%, #1c2747 0%, #0b0e16 70%); color: #eef0f5; display: grid; place-items: center; padding: max(24px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(24px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.foco[hidden] { display: none; }
+.foco-miolo { display: grid; gap: 22px; justify-items: center; text-align: center; max-width: 560px; width: 100%; }
+.foco .rot { color: #9aa3b8; }
+.foco h2 { margin: 0; font: 400 clamp(1.6rem, 4vw, 2.2rem)/1.15 var(--f-display); text-wrap: balance; }
+.foco .anel { width: min(300px, 70vw); height: min(300px, 70vw); }
+.foco .anel .fundo { stroke: rgba(255,255,255,.08); }
+.foco .anel .frente { stroke: #e2c48a; }
+.foco .anel .num strong { font-size: clamp(3rem, 9vw, 4.4rem); }
+.foco .anel .num span { color: #9aa3b8; font-size: .9rem; }
+.foco .passo { font-size: 1.05rem; color: #cfd5e3; }
+.foco .btn.principal { background: #e2c48a; color: #15171c; }
+.foco .btn.leve { color: #9aa3b8; }
+.foco .btn.leve:hover { background: rgba(255,255,255,.06); }
+.foco form { width: 100%; display: flex; gap: 8px; }
+.foco input { flex: 1; min-width: 0; font: inherit; color: #eef0f5; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 999px; padding: 11px 16px; }
+.foco input::placeholder { color: #7f889c; }
+.foco .ok { color: #9fd8b5; font-size: .9rem; min-height: 1.3em; }
+
+.nota { font-size: .84rem; color: var(--ink-3); max-width: 80ch; }
+@media (prefers-reduced-motion: reduce) { .vivo { animation: none; } .anel .frente, .barra i { transition: none; } }
 </style>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-livro" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-revisao" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></symbol>
+  <symbol id="i-questoes" viewBox="0 0 24 24"><path d="M10 6h11M10 12h11M10 18h11"/><path d="m3 6 1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></symbol>
+  <symbol id="i-carteira" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="14" rx="3"/><path d="M2 10h20"/><path d="M16 15h2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></symbol>
+  <symbol id="i-pasta" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M2 13h20"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-lua" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-pilula" viewBox="0 0 24 24"><path d="M10.5 20.5a5 5 0 0 1-7-7l10-10a5 5 0 0 1 7 7z"/><path d="m8.5 8.5 7 7"/></symbol>
+  <symbol id="i-cafe" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M7 2v2M11 2v2M15 2v2"/></symbol>
+  <symbol id="i-pausa" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></symbol>
+  <symbol id="i-dente" viewBox="0 0 24 24"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4 2 7s1 6.5 2.5 6.5S9.5 17 12 17s3 4 4.5 4S18.5 17.5 19 14.5s2-4 2-7C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-hoje" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-casa" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-alvo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-jogo" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15.5 12h.01M18 13.5h.01"/></symbol>
+  <symbol id="i-balanca" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+</svg>
+
 <div class="app">
-  <aside class="side" aria-label="Menu do VerLex">
-    <div class="logo">Ver<span>Lex</span></div>
+  <aside class="side" aria-label="Menu do Prumo">
+    <div class="marca">
+      <svg width="30" height="40" viewBox="0 0 30 40" aria-hidden="true"><path d="M15 1v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M8 13h14l-2.5 6L15 38l-4.5-19z" fill="currentColor"/><path d="M8 13h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <b>Prumo</b>
+    </div>
     <nav class="nav">
-      <a class="on" href="#">Hoje</a>
-      <a href="#">Vida <span class="novo">novo</span></a>
-      <a href="#">Desafio do dia</a>
-      <a href="#">Biblioteca</a>
-      <a href="#">Questões</a>
-      <a href="#">Treino</a>
-      <a href="#">Edital</a>
-      <a href="#">Jurisprudência</a>
-      <a href="#">Jogos</a>
+      <button class="on" type="button" aria-label="Hoje"><svg class="i"><use href="#i-hoje"/></svg><span class="dica">Hoje</span></button>
+      <button type="button" aria-label="Vida"><svg class="i"><use href="#i-casa"/></svg><span class="dica">Vida: contas, compromissos, tarefas</span></button>
+      <button type="button" aria-label="Estudo"><svg class="i"><use href="#i-livro"/></svg><span class="dica">Programação de estudo</span></button>
+      <button type="button" aria-label="Questões"><svg class="i"><use href="#i-questoes"/></svg><span class="dica">Questões</span></button>
+      <button type="button" aria-label="Meta do Dia"><svg class="i"><use href="#i-alvo"/></svg><span class="dica">Meta do Dia</span></button>
+      <button type="button" aria-label="Jurisprudência"><svg class="i"><use href="#i-balanca"/></svg><span class="dica">Jurisprudência</span></button>
+      <button type="button" aria-label="Jogos"><svg class="i"><use href="#i-jogo"/></svg><span class="dica">Jogos e galerias</span></button>
     </nav>
+    <span class="exemplo" style="writing-mode:vertical-rl;transform:rotate(180deg);padding:10px 4px">prévia</span>
   </aside>
 
   <main>
-    <div class="topo">
-      <div>
-        <h1>Terça, 1 de dezembro</h1>
-        <div class="sub">Dia 13 do Cronograma do Sucesso · TJMG + TJBA</div>
-      </div>
-      <div class="ritual">
-        <span class="pill ok">✓ Planejamento da manhã · 5 min</span>
-        <span class="exemplo">Prévia com dados de exemplo</span>
-      </div>
-    </div>
+    <div class="miolo">
+      <header class="topo">
+        <div>
+          <div class="data">Terça · 1 de dezembro</div>
+          <h1>Bom dia, <em>Doutor.</em></h1>
+          <div class="resumo">Hoje: <strong>3 blocos de estudo</strong>, trabalho das 12h às 16h, <strong>1 compromisso</strong> e <strong>1 conta</strong> vencendo.</div>
+        </div>
+        <div class="topo-dir">
+          <span class="chip ok"><svg class="i"><use href="#i-check"/></svg>12 dias seguidos</span>
+          <span class="exemplo">dados de exemplo</span>
+        </div>
+      </header>
 
-    <div class="grade">
-      <div class="col">
-        <section class="card agora" aria-labelledby="agora-t">
-          <p class="rotulo"><span>Agora</span><span id="agora-hora">14:10 – 15:00</span></p>
-          <div class="agora-corpo">
-            <div class="anel" aria-live="polite">
-              <svg viewBox="0 0 120 120" aria-hidden="true">
-                <circle class="fundo" cx="60" cy="60" r="52" fill="none" stroke-width="10"/>
-                <circle class="frente" id="arco" cx="60" cy="60" r="52" fill="none" stroke-width="10" stroke-linecap="round"/>
-              </svg>
-              <div class="num"><strong id="relogio">50:00</strong><span id="relogio-sub">para este bloco</span></div>
-            </div>
-            <div>
-              <span class="tag">Teoria · Constitucional</span>
-              <h2 id="agora-t">Aula 2 — Poder Constituinte</h2>
-              <div class="onde">Novelino (g7jurídico) · continuar da pág. 14</div>
-            </div>
-          </div>
-          <ol class="passos" id="passos">
-            <li><input type="checkbox" id="p1"><span>Abrir a Aula 2 na pág. 14</span></li>
-            <li><input type="checkbox" id="p2"><span>Ler até o fim de "Poder Constituinte Originário"</span></li>
-            <li><input type="checkbox" id="p3"><span>Criar 5 flashcards do que leu</span></li>
+      <section class="ritual" aria-labelledby="rit-t">
+        <div class="sol"><svg class="i"><use href="#i-sol"/></svg></div>
+        <div>
+          <h2 id="rit-t">Planejamento da manhã · 3 minutos</h2>
+          <ol id="ritual">
+            <li class="feito"><span class="bola"><svg class="i"><use href="#i-check"/></svg></span>Esvaziar a caixa de entrada</li>
+            <li><span class="bola"></span>Ver as contas da semana</li>
+            <li><span class="bola"></span>Confirmar se o dia cabe</li>
           </ol>
-          <div class="acoes">
-            <button class="btn principal" id="comecar" type="button">Começar — só 5 minutos</button>
-            <button class="btn leve" id="adiar" type="button">Não dá agora</button>
-          </div>
-          <div class="msg" id="msg">Depois dos 5 minutos você decide se continua.</div>
-        </section>
+        </div>
+        <button class="btn contorno" type="button" id="ritual-ok">Pronto, vamos</button>
+      </section>
 
-        <section class="card" aria-labelledby="dia-t">
-          <p class="rotulo" id="dia-t"><span>Seu dia</span><span>6h10 planejadas</span></p>
-          <div class="aviso-cabe" id="aviso">
-            <span>Seu dia não cabe: sobram 5h30 livres para 6h10 planejadas.</span>
-            <button type="button" id="aliviar">Passar "Questões FGV" para amanhã</button>
-          </div>
-          <div class="tempo" id="tempo"></div>
-          <div class="legenda">
-            <span class="teoria">Teoria</span><span class="flash">Revisão</span><span class="qc">Questões</span><span class="vida">Contas e compromissos</span><span class="rotina">Rotina</span>
-          </div>
-          <div class="acoes"><button class="btn" type="button" id="encerrar">Encerrar o dia</button><span class="msg" id="msg-enc"></span></div>
-        </section>
+      <div class="grade">
+        <div class="col">
+          <section class="agora" aria-labelledby="agora-t">
+            <div class="agora-topo">
+              <span class="rot"><span class="vivo"></span>Agora · 09:00 – 11:30</span>
+              <button class="btn leve" type="button" id="adiar" style="padding:6px 12px;font-size:.85rem">Não dá agora</button>
+            </div>
+            <div class="agora-corpo">
+              <div class="anel" aria-hidden="true">
+                <svg viewBox="0 0 120 120"><circle class="fundo" cx="60" cy="60" r="53" fill="none" stroke-width="7"/><circle class="frente" id="arco" cx="60" cy="60" r="53" fill="none" stroke-width="7" stroke-linecap="round"/></svg>
+                <div class="num"><strong id="relogio">1:50</strong><span>restantes no bloco</span></div>
+              </div>
+              <div>
+                <span class="tipo"><svg class="i"><use href="#i-livro"/></svg>Aula nova · Constitucional</span>
+                <h2 id="agora-t">Poder Constituinte, bloco 3 de 5</h2>
+                <div class="onde">Novelino · g7jurídico · retomar em 41:20 do vídeo</div>
+              </div>
+            </div>
+            <ul class="passos">
+              <li><label><input class="caixinha" type="checkbox" id="p1"><span>Abrir o vídeo no ponto em que parou</span></label></li>
+              <li><label><input class="caixinha" type="checkbox" id="p2"><span>Assistir só o primeiro tópico</span></label></li>
+              <li><label><input class="caixinha" type="checkbox" id="p3"><span>Anotar 3 ideias com as suas palavras</span></label></li>
+            </ul>
+            <div class="acoes">
+              <button class="btn principal" type="button" id="comecar"><svg class="i"><use href="#i-hoje"/></svg>Começar — só 5 minutos</button>
+              <span class="dica-txt">Depois dos 5 minutos, você decide se continua.</span>
+            </div>
+          </section>
+
+          <section class="cartao" aria-labelledby="dia-t">
+            <div class="cab"><h3 id="dia-t">Seu dia</h3><small>6h40 planejadas · livre até 22:30</small></div>
+            <div class="aviso" id="aviso">
+              <span>O dia não cabe: faltam 40 min. Que tal passar as questões FGV para amanhã?</span>
+              <button type="button" id="aliviar">Passar para amanhã</button>
+            </div>
+            <div class="dia" id="dia"></div>
+            <div class="rodape-dia">
+              <div class="legenda">
+                <span class="c-teoria">Aula nova</span><span class="c-revisao">Revisão</span><span class="c-questoes">Questões</span><span class="c-vida">Contas e compromissos</span><span class="c-rotina">Rotina</span><span class="c-trabalho">Trabalho</span>
+              </div>
+              <button class="btn contorno" type="button" id="encerrar"><svg class="i"><use href="#i-lua"/></svg>Encerrar o dia</button>
+            </div>
+            <div class="dica-txt" id="msg-enc" aria-live="polite"></div>
+          </section>
+        </div>
+
+        <div class="col">
+          <section class="cartao entrada" aria-labelledby="ent-t">
+            <div class="cab"><h3 id="ent-t">Caixa de entrada</h3><small><kbd>Ctrl</kbd> <kbd>Espaço</kbd> em qualquer tela</small></div>
+            <form id="form-ent">
+              <svg class="i"><use href="#i-mais"/></svg>
+              <input id="ent" placeholder="Lembrou de algo? Ex.: pagar IPVA dia 15 R$ 480" autocomplete="off" aria-label="Anotar pendência">
+            </form>
+            <div class="leitura" id="leitura" aria-live="polite"></div>
+            <ul class="itens" id="itens"></ul>
+          </section>
+
+          <section class="cartao" aria-labelledby="ct-t">
+            <div class="cab"><h3 id="ct-t">Contas</h3><small>próximos 10 dias</small></div>
+            <div id="contas"></div>
+            <div class="total"><span>Falta pagar em dezembro</span><b id="total">R$ 1.600,45</b></div>
+          </section>
+
+          <section class="cartao" aria-labelledby="cs-t">
+            <div class="cab"><h3 id="cs-t">Constância</h3><small>sem culpa: 1 folga por semana</small></div>
+            <div class="seq"><b>12</b><span>dias seguidos estudando<br>1 folga usada esta semana</span></div>
+            <div class="semana" id="semana"></div>
+            <div class="chaves"><span>cheio = meta do dia</span><span>meio = dia mínimo (5 min já contam)</span></div>
+          </section>
+
+          <section class="cartao" aria-labelledby="rt-t">
+            <div class="cab"><h3 id="rt-t">Rotina</h3><small id="rot-cont"></small></div>
+            <div class="barra"><i id="rot-barra"></i></div>
+            <ul class="rotina-l" id="rotina"></ul>
+          </section>
+        </div>
       </div>
 
-      <div class="col">
-        <section class="card entrada" aria-labelledby="ent-t">
-          <p class="rotulo" id="ent-t"><span>Caixa de entrada</span><span class="atalho"><kbd>Ctrl</kbd> + <kbd>Espaço</kbd> em qualquer tela</span></p>
-          <form id="form-ent">
-            <label for="ent" class="vh" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Anotar pendência</label>
-            <input id="ent" placeholder="Lembrou de algo? Escreva e aperte Enter" autocomplete="off">
-          </form>
-          <ul class="lista" id="lista"></ul>
-        </section>
-
-        <section class="card" aria-labelledby="ct-t">
-          <p class="rotulo" id="ct-t"><span>Contas</span><span>próximos 10 dias</span></p>
-          <div id="contas"></div>
-        </section>
-
-        <section class="card" aria-labelledby="cs-t">
-          <p class="rotulo" id="cs-t"><span>Constância</span><span>esta semana</span></p>
-          <div class="seq">12 dias <small>de sequência · 1 folga usada</small></div>
-          <div class="semana" id="semana"></div>
-          <div class="chaves"><span>■ dia cheio</span><span>□ dia mínimo (1 bloco)</span><span>folga não quebra a sequência</span></div>
-        </section>
-
-        <section class="card" aria-labelledby="rt-t">
-          <p class="rotulo" id="rt-t"><span>Rotina</span><span id="rot-cont">2 de 5</span></p>
-          <ul class="rot" id="rot"></ul>
-        </section>
-      </div>
+      <p class="nota">Prévia para aprovar o visual. Nada aqui grava dados; os horários seguem a sua rotina (acordar 8h30 com o remédio, estudo das 9h às 11h30, trabalho das 12h às 16h).</p>
     </div>
-
-    <p class="nota">Prévia para conversar sobre o desenho: nada aqui grava dados. As cores dos blocos seguem as do VerLex (teoria, revisão, questões); vermelho fica para o que tem data de vencimento.</p>
   </main>
+</div>
+
+<div class="foco" id="foco" hidden role="dialog" aria-modal="true" aria-labelledby="foco-t">
+  <div class="foco-miolo">
+    <span class="rot" id="foco-rot">Modo foco · só 5 minutos</span>
+    <h2 id="foco-t">Poder Constituinte, bloco 3 de 5</h2>
+    <div class="anel">
+      <svg viewBox="0 0 120 120"><circle class="fundo" cx="60" cy="60" r="53" fill="none" stroke-width="5"/><circle class="frente" id="arco-f" cx="60" cy="60" r="53" fill="none" stroke-width="5" stroke-linecap="round"/></svg>
+      <div class="num"><strong id="relogio-f">05:00</strong><span id="foco-sub">primeiro passo: abrir o vídeo</span></div>
+    </div>
+    <div class="acoes" id="foco-acoes" style="justify-content:center"></div>
+    <form id="form-foco"><input id="foco-ent" placeholder="Lembrou de algo? Anote aqui e volte ao estudo" autocomplete="off" aria-label="Anotar na caixa de entrada"></form>
+    <div class="ok" id="foco-ok" aria-live="polite"></div>
+  </div>
 </div>
 
 <script>
 (() => {
   const $ = (s) => document.querySelector(s);
-  const el = (t, a = {}, ...k) => { const n = document.createElement(t); for (const [x, v] of Object.entries(a)) { if (x === "class") n.className = v; else if (x.startsWith("on")) n.addEventListener(x.slice(2), v); else n.setAttribute(x, v); } n.append(...k); return n; };
+  const el = (t, a = {}, ...k) => { const n = document.createElement(t); for (const [x, v] of Object.entries(a)) { if (x === "class") n.className = v; else if (x === "style") n.style.cssText = v; else if (x.startsWith("on")) n.addEventListener(x.slice(2), v); else n.setAttribute(x, v); } n.append(...k); return n; };
+  const icone = (id) => { const s = document.createElementNS("http://www.w3.org/2000/svg", "svg"); s.setAttribute("class", "i"); const u = document.createElementNS("http://www.w3.org/2000/svg", "use"); u.setAttribute("href", `#i-${id}`); s.append(u); return s; };
 
-  // Linha do tempo (exemplo)
+  // ---- Linha do tempo (exemplo: terça, agora 09:40)
   const dia = [
-    ["07:30", "Remédio + café", "rotina", "10 min", "passado"],
-    ["08:00", "Revisão de flashcards", "flash", "20 cartões · 25 min", "passado"],
-    ["12:00", "Pagar Cemig (luz)", "vida", "vence hoje", "passado"],
-    ["14:10", "Aula 2 — Poder Constituinte", "teoria", "50 min", "atual"],
-    ["15:10", "Pausa", "rotina", "10 min", ""],
-    ["15:20", "Questões Cebraspe — Constitucional", "qc", "15 questões · 45 min", ""],
-    ["16:30", "Consulta — dentista", "vida", "Centro · sair 16:10", ""],
-    ["19:00", "Questões FGV — TJMG", "qc", "10 questões · 40 min", "", "fgv"],
-    ["20:00", "Revisão rápida do dia", "flash", "folha em branco · 15 min", ""],
-    ["22:30", "Desligar telas", "rotina", "sono", ""],
+    { h: "08:30", t: "Acordar e tomar o remédio", d: "Venvanse e Atentah", c: "rotina", i: "pilula", min: 15, est: "passado" },
+    { h: "08:45", t: "Café da manhã", d: "e um copo d'água", c: "rotina", i: "cafe", min: 15, est: "passado" },
+    { h: "09:00", t: "Aula nova — Poder Constituinte", d: "Constitucional · blocos 3 a 5 · 2h30", c: "teoria", i: "livro", min: 150, est: "atual" },
+    { h: "11:30", t: "Almoço e deslocamento", d: "30 min", c: "rotina", i: "cafe", min: 30 },
+    { h: "12:00", t: "Trabalho — Prefeitura", d: "até 16:00", c: "trabalho", i: "pasta", min: 240 },
+    { h: "16:00", t: "Pagar Cemig (luz)", d: "vence hoje · R$ 186,40", c: "vida", i: "carteira", min: 10, alerta: "vence hoje" },
+    { h: "16:30", t: "Dentista", d: "Centro · sair 16:10", c: "vida", i: "dente", min: 60 },
+    { h: "19:30", t: "Revisões do dia", d: "4 aulas · folha em branco", c: "revisao", i: "revisao", min: 70 },
+    { h: "20:40", t: "Questões Cebraspe — Constitucional", d: "15 questões · 45 min", c: "questoes", i: "questoes", min: 45 },
+    { h: "21:30", t: "Questões FGV — TJMG", d: "10 questões · 40 min", c: "questoes", i: "questoes", min: 40, id: "fgv" },
+    { h: "22:30", t: "Desligar as telas", d: "sono", c: "rotina", i: "lua", min: 15 },
   ];
-  const tempo = $("#tempo");
+  const altura = (m) => Math.round(Math.min(150, Math.max(40, 40 + Math.log2(Math.max(1, m / 15)) * 26)));
   function desenharDia() {
-    tempo.textContent = "";
-    for (const [h, t, c, d, est, id] of dia) {
-      if (est === "atual") tempo.append(el("div", { class: "linha-agora", "aria-hidden": "true" }, el("span", {}, "AGORA"), el("i")));
-      tempo.append(el("div", { class: `bloco ${c} ${est}`, ...(id ? { id } : {}) },
-        el("div", { class: "h" }, h),
-        el("div", { class: "trilho" }, el("span", { class: "ponto" })),
-        el("div", { class: "caixa" }, el("strong", {}, t), el("small", {}, d))));
+    const raiz = $("#dia"); raiz.textContent = "";
+    for (const b of dia) {
+      if (b.est === "atual") raiz.append(el("div", { class: "agora-linha", "aria-hidden": "true" }, el("span", {}, "09:40"), el("i")));
+      const corpo = el("div", { class: "corpo" }, el("strong", {}, b.t), el("small", {}, b.d));
+      if (b.alerta) corpo.append(el("span", { class: "alerta" }, b.alerta));
+      raiz.append(el("div", { class: `b c-${b.c} ${b.est || ""} ${b.c === "trabalho" ? "trabalho" : ""}`, style: `--alt:${altura(b.min)}px` },
+        el("div", { class: "h" }, b.h), el("div", { class: "fio" }, el("div", { class: "ic" }, icone(b.i))), corpo));
     }
   }
   desenharDia();
   $("#aliviar").addEventListener("click", () => {
-    const i = dia.findIndex((b) => b[5] === "fgv"); if (i >= 0) dia.splice(i, 1);
+    const i = dia.findIndex((b) => b.id === "fgv"); if (i >= 0) dia.splice(i, 1);
     desenharDia();
-    $("#aviso").replaceChildren(el("span", {}, "Pronto: o dia agora cabe. \"Questões FGV\" foi para amanhã, 19:00."));
-    $("#aviso").style.background = "var(--flash-soft)"; $("#aviso").style.color = "var(--flash)";
+    const a = $("#aviso"); a.className = "aviso ok"; a.replaceChildren(el("span", {}, "Pronto: o dia cabe. As questões FGV ficaram para amanhã, 21:30."));
   });
-  $("#encerrar").addEventListener("click", () => { $("#msg-enc").textContent = "Resumo: 3 de 9 blocos feitos. O que sobrou vai para o planejamento de amanhã."; });
+  $("#encerrar").addEventListener("click", () => { $("#msg-enc").textContent = "Fechamento: 3 de 10 itens feitos. O que sobrou entra no planejamento de amanhã, sem acumular."; });
+  $("#ritual-ok").addEventListener("click", (e) => { document.querySelectorAll("#ritual li").forEach((li) => { li.className = "feito"; li.querySelector(".bola").replaceChildren(icone("check")); }); e.currentTarget.textContent = "Feito"; });
 
-  // Anel e "5 minutos"
-  const C = 2 * Math.PI * 52, arco = $("#arco");
-  arco.style.strokeDasharray = C;
-  const mostrar = (seg, total, sub) => {
-    $("#relogio").textContent = `${String(Math.floor(seg / 60)).padStart(2, "0")}:${String(seg % 60).padStart(2, "0")}`;
-    $("#relogio-sub").textContent = sub;
-    arco.style.strokeDashoffset = C * (1 - seg / total);
-  };
-  mostrar(50 * 60, 50 * 60, "para este bloco");
+  // ---- Anéis
+  const C = 2 * Math.PI * 53;
+  for (const id of ["arco", "arco-f"]) $(`#${id}`).style.strokeDasharray = C;
+  $("#arco").style.strokeDashoffset = C * (1 - 110 / 150);
   let tid = null;
-  const iniciar = (min, sub, fim) => {
-    clearInterval(tid); let s = min * 60; mostrar(s, min * 60, sub);
-    tid = setInterval(() => { s--; mostrar(Math.max(s, 0), min * 60, sub); if (s <= 0) { clearInterval(tid); fim(); } }, 1000);
-  };
-  const acoes = $(".agora .acoes"), msg = $("#msg");
-  function botoesDepois() {
-    msg.className = "msg ok"; msg.textContent = "5 minutos feitos. O dia mínimo já está garantido.";
+  const fmt = (s) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+  function cronometro(min, sub, fim) {
+    clearInterval(tid); let s = min * 60;
+    const pinta = () => { $("#relogio-f").textContent = fmt(Math.max(0, s)); $("#arco-f").style.strokeDashoffset = C * (1 - s / (min * 60)); };
+    $("#foco-sub").textContent = sub; pinta();
+    tid = setInterval(() => { s--; pinta(); if (s <= 0) { clearInterval(tid); fim(); } }, 1000);
+  }
+  const acoes = $("#foco-acoes");
+  const fechar = () => { clearInterval(tid); $("#foco").hidden = true; };
+  function depoisDos5() {
+    $("#foco-rot").textContent = "5 minutos feitos";
+    $("#foco-sub").textContent = "o dia mínimo já está garantido";
     acoes.replaceChildren(
-      el("button", { class: "btn principal", type: "button", onclick: () => { msg.className = "msg"; msg.textContent = "Modo foco: 25 minutos. Lembrou de algo? Anote na caixa de entrada."; acoes.replaceChildren(el("button", { class: "btn leve", type: "button", onclick: () => location.reload() }, "Recomeçar a prévia")); iniciar(25, "foco", () => { msg.className = "msg ok"; msg.textContent = "Bloco concluído. Pausa de 5 minutos."; }); } }, "Continuar — 25 min"),
-      el("button", { class: "btn leve", type: "button", onclick: () => { clearInterval(tid); msg.textContent = "Tudo bem. Parar aqui também conta."; } }, "Parar aqui"));
+      el("button", { class: "btn principal", type: "button", onclick: () => { $("#foco-rot").textContent = "Modo foco · 25 minutos"; acoes.replaceChildren(el("button", { class: "btn leve", type: "button", onclick: fechar }, "Sair do foco")); cronometro(25, "continue no mesmo tópico", () => { $("#foco-rot").textContent = "Bloco concluído · pausa de 5 min"; }); } }, "Continuar 25 minutos"),
+      el("button", { class: "btn leve", type: "button", onclick: fechar }, "Parar aqui (também conta)"));
   }
   $("#comecar").addEventListener("click", () => {
-    acoes.replaceChildren(
-      el("button", { class: "btn leve", type: "button", onclick: () => { clearInterval(tid); botoesDepois(); } }, "Pular para o fim (prévia)"));
-    msg.className = "msg"; msg.textContent = "Só 5 minutos. Primeiro passo: abrir a Aula 2 na pág. 14.";
-    iniciar(5, "só 5 minutos", botoesDepois);
+    $("#foco").hidden = false; $("#foco-rot").textContent = "Modo foco · só 5 minutos"; $("#foco-ok").textContent = "";
+    acoes.replaceChildren(el("button", { class: "btn leve", type: "button", onclick: () => { clearInterval(tid); depoisDos5(); } }, "Pular para o fim (prévia)"), el("button", { class: "btn leve", type: "button", onclick: fechar }, "Sair"));
+    cronometro(5, "primeiro passo: abrir o vídeo", depoisDos5);
   });
-  $("#adiar").addEventListener("click", () => { msg.className = "msg"; msg.textContent = "Sem problema. Vou mostrar \"Questões Cebraspe\" (15:20) e devolver a aula para as 19:00."; });
-  $("#passos").addEventListener("change", (e) => e.target.closest("li").classList.toggle("feito", e.target.checked));
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#foco").hidden) fechar(); });
+  $("#form-foco").addEventListener("submit", (e) => { e.preventDefault(); const v = $("#foco-ent").value.trim(); if (!v) return; itens.unshift(ler(v)); desenharItens(); $("#foco-ent").value = ""; $("#foco-ok").textContent = "Anotado na caixa de entrada. Volte ao estudo."; });
+  $("#adiar").addEventListener("click", (e) => { e.currentTarget.textContent = "Ok: aula às 19:30, revisões às 20:40"; });
 
-  // Caixa de entrada
-  const itens = ["Renovar a CNH", "Ligar para o contador sobre o IR", "Comprar ração"];
-  const lista = $("#lista");
-  function desenharLista() {
-    lista.textContent = "";
-    if (!itens.length) { lista.append(el("li", { class: "vazio" }, "Caixa vazia. Tudo organizado.")); return; }
-    itens.forEach((t, i) => lista.append(el("li", { class: "item" },
-      el("span", { class: "txt" }, t),
-      el("div", { class: "triar" }, ...["Conta", "Compromisso", "Tarefa", "Estudo", "Apagar"].map((r) => el("button", { type: "button", onclick: () => { itens.splice(i, 1); desenharLista(); } }, r))))));
+  // ---- Caixa de entrada com leitura automática (como o Todoist)
+  const COR = { conta: "vida", compromisso: "vida", tarefa: "rotina", estudo: "teoria" };
+  function ler(t) {
+    const b = t.toLowerCase();
+    const valor = (t.match(/R\$\s*([\d.,]+)/i) || [])[1];
+    const dia = (b.match(/dia (\d{1,2})/) || [])[1] || (b.match(/(\d{1,2}\/\d{1,2})/) || [])[1];
+    const hora = (b.match(/(\d{1,2})h(\d{2})?/) || []);
+    const tipo = valor || /pagar|boleto|fatura|ipva|iptu/.test(b) ? "conta" : hora[0] ? "compromisso" : /aula|revis|quest|estudar/.test(b) ? "estudo" : "tarefa";
+    const det = [dia && (dia.includes("/") ? dia : `dia ${dia}`), hora[0], valor && `R$ ${valor}`, /todo m[eê]s/.test(b) && "todo mês", /amanh/.test(b) && "amanhã"].filter(Boolean).join(" · ");
+    return { t, tipo, det };
   }
-  desenharLista();
-  $("#form-ent").addEventListener("submit", (e) => { e.preventDefault(); const v = $("#ent").value.trim(); if (v) { itens.unshift(v); $("#ent").value = ""; desenharLista(); } });
+  const itens = [ler("Renovar a CNH"), ler("Ligar para o contador sobre o IR amanhã"), ler("Pagar IPVA dia 15 R$ 480,00")];
+  function desenharItens() {
+    const ul = $("#itens"); ul.textContent = "";
+    if (!itens.length) { ul.append(el("li", { style: "color:var(--ink-3);font-size:.9rem" }, "Caixa vazia. Cabeça leve.")); return; }
+    itens.forEach((x, i) => ul.append(el("li", { class: `c-${COR[x.tipo]}` },
+      el("span", { class: "pt" }),
+      el("span", { class: "txt" }, x.t, el("small", {}, `vira ${x.tipo}${x.det ? " · " + x.det : ""}`)),
+      el("button", { class: "ir", type: "button", onclick: () => { itens.splice(i, 1); desenharItens(); } }, "Organizar"))));
+  }
+  desenharItens();
+  $("#ent").addEventListener("input", (e) => {
+    const v = e.target.value.trim(), l = $("#leitura"); l.textContent = "";
+    if (!v) return; const x = ler(v);
+    l.append("Vai virar", el("b", { class: `c-${COR[x.tipo]}` }, x.tipo), x.det ? `· ${x.det}` : "", "· Enter para anotar");
+  });
+  $("#form-ent").addEventListener("submit", (e) => { e.preventDefault(); const v = $("#ent").value.trim(); if (!v) return; itens.unshift(ler(v)); $("#ent").value = ""; $("#leitura").textContent = ""; desenharItens(); });
 
-  // Contas
-  const contas = [
-    ["Cemig (luz)", "R$ 186,40", 0, "todo dia 1"],
-    ["Internet", "R$ 99,90", 2, "todo dia 3"],
-    ["Cartão de crédito", "R$ 1.240,15", 6, "todo dia 7"],
-    ["IPTU — parcela 11/12", "R$ 74,00", 9, "mensal até dez."],
-  ];
-  const ct = $("#contas");
+  // ---- Contas
+  const contas = [["Cemig (luz)", 18640, 0, "todo dia 1"], ["Internet", 9990, 2, "todo dia 3"], ["Cartão de crédito", 124015, 6, "todo dia 7"], ["IPTU 11/12", 7400, 9, "mensal até dez."]];
+  const brl = (c) => (c / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+  let falta = contas.reduce((s, c) => s + c[1], 0);
   contas.forEach(([n, v, d, r]) => {
-    const dias = el("span", { class: `dias ${d === 0 ? "urg" : d <= 3 ? "perto" : ""}` }, d === 0 ? "vence hoje" : `em ${d} dias`);
-    const b = el("button", { type: "button" }, "Paguei");
-    const linha = el("div", { class: "conta" }, el("div", {}, el("strong", {}, n), el("br"), el("small", {}, `${v} · ${r}`)), el("div", { style: "display:grid;gap:4px;justify-items:end" }, dias, b));
-    b.addEventListener("click", () => { linha.classList.add("pago"); dias.className = "dias paga"; dias.textContent = "paga · próxima criada"; b.remove(); });
-    ct.append(linha);
+    const p = el("div", { class: `prazo ${d === 0 ? "urg" : d <= 3 ? "perto" : ""}` }, el("b", {}, d === 0 ? "!" : String(d)), el("span", {}, d === 0 ? "hoje" : d === 1 ? "dia" : "dias"));
+    const bt = el("button", { class: "pagar", type: "button" }, "Paguei");
+    const linha = el("div", { class: "conta" }, p, el("div", {}, el("strong", {}, n), el("small", {}, `${brl(v)} · ${r}`)), bt);
+    bt.addEventListener("click", () => { linha.classList.add("pago"); p.className = "prazo paga"; p.replaceChildren(icone("check")); bt.replaceWith(el("small", {}, "próxima criada")); falta -= v; $("#total").textContent = brl(falta); });
+    $("#contas").append(linha);
   });
 
-  // Constância
-  const sem = [["S", "cheio"], ["T", "minimo"], ["Q", "folga"], ["Q", "cheio"], ["S", "cheio"], ["S", "minimo"], ["D", "cheio hoje"]];
-  const nomes = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"];
-  sem.forEach(([l, c], i) => $("#semana").append(el("div", { class: `dia ${c}` }, el("b", {}, c.includes("folga") ? "F" : c.includes("minimo") ? "½" : "✓"), nomes[i])));
-  $("#semana").lastChild.querySelector("b").textContent = "·";
-  $("#semana").lastChild.className = "dia hoje";
+  // ---- Constância
+  [["seg", "cheio", "✓"], ["ter", "minimo", "½"], ["qua", "folga", "F"], ["qui", "cheio", "✓"], ["sex", "cheio", "✓"], ["sáb", "minimo", "½"], ["dom", "cheio", "✓"]]
+    .forEach(([n, c, s]) => $("#semana").append(el("div", { class: `d ${c}` }, el("i", {}, s), n)));
+  const hoje = $("#semana").children[1]; hoje.className = "d hoje"; hoje.firstChild.textContent = "·";
 
-  // Rotina
-  const rot = [["Remédio", true], ["Água — 2 L", true], ["30 min de caminhada", false], ["Louça", false], ["Desligar telas 22:30", false]];
-  const atualizar = () => { const n = [...document.querySelectorAll("#rot input")].filter((x) => x.checked).length; $("#rot-cont").textContent = `${n} de ${rot.length}`; };
-  rot.forEach(([t, ok], i) => { const cb = el("input", { type: "checkbox", id: `r${i}` }); cb.checked = ok; cb.addEventListener("change", atualizar);
-    $("#rot").append(el("li", {}, el("label", { for: `r${i}` }, cb, el("span", {}, t)))); });
-  atualizar();
+  // ---- Rotina
+  const rot = [["Acordar e tomar o remédio (Venvanse e Atentah)", "08:30", true], ["Café da manhã e água", "08:45", true], ["30 min de caminhada", "", false], ["Arrumar a casa (15 min)", "", false], ["Desligar as telas", "22:30", false]];
+  const atual = () => { const n = [...document.querySelectorAll("#rotina input")].filter((x) => x.checked).length; $("#rot-cont").textContent = `${n} de ${rot.length}`; $("#rot-barra").style.width = `${(n / rot.length) * 100}%`; };
+  rot.forEach(([t, h, ok], i) => { const cb = el("input", { class: "caixinha", type: "checkbox", id: `r${i}` }); cb.checked = ok; cb.addEventListener("change", atual);
+    $("#rotina").append(el("li", {}, el("label", { for: `r${i}` }, cb, el("span", {}, t), el("small", {}, h)))); });
+  atual();
 })();
 </script>

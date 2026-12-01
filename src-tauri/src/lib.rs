@@ -830,6 +830,18 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/137_aulas_novas_intensivo_ii_e_complementares.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 138,
+            description: "vida: caixa de entrada, contas, compromissos, tarefas, rotina e constancia",
+            sql: include_str!("../migrations/138_vida.sql"),
+            kind: MigrationKind::Up,
+        },
+        Migration {
+            version: 139,
+            description: "manha de estudo dos dias uteis das 9h as 11h30",
+            sql: include_str!("../migrations/139_manha_9_as_11h30.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

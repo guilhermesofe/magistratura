@@ -7,10 +7,13 @@
 - Incompleto: conferir no 3D a cornija encostando reta no corte do teto; canto preto à direita do painel de Maio; grades A/B/C, faixa de losangos, demais medalhões, quinas sul, painel branco oeste.
 - Decisões do usuário: foto sempre cobre até a moldura; encaixe pela geometria e continuidade dos padrões (sem degraus/duplicações); mármores num tom só; uma fonte por parte; mostrar as duas vistas lado a lado; mostrar obra por obra antes de aplicar.
 
-## Novo rumo (01/12)
-- O app vira assistente de vida + estudo para TDAH (o usuário tem TDAH). O Painel da Controladoria (artefato) é só do trabalho na prefeitura.
-- Prévia da nova aba Hoje: `docs/prototipos/hoje-tdah.html` (publicada em https://claude.ai/artifact/6tTFjXvYT1whdYn966BXB1). Ideias de Sunsama (ritual manhã/noite, "seu dia não cabe"), Tiimo (só o hoje, blocos coloridos, contagem regressiva, passos pequenos) e Motion (reorganizar sem culpa).
-- Ainda decidindo: novo nome do app (trocar "VerLex") e o que mais entra. Não programar antes do aval.
+## Novo rumo (01/12): Prumo
+- O app passa a se chamar **Prumo** (ex-VerLex) e vira assistente de vida + estudo para TDAH. O Painel da Controladoria (artefato) é só do trabalho na prefeitura.
+- Rotina do usuário: acorda 8h30 e toma o remédio do TDAH (Venvanse e Atentah); trabalha 12h–16h nos dias úteis; estudo da manhã nos dias úteis 9h–11h30 (migração 139, escada de carga cresce à noite).
+- Prévia aprovada em ideia, visual v2 (inspirado em Structured, Tiimo e Things 3): `docs/prototipos/hoje-tdah.html` → https://claude.ai/artifact/6tTFjXvYT1whdYn966BXB1
+- Feito: migração 138 (`vida_*`: caixa de entrada, contas recorrentes, compromissos, tarefas com passos, rotina, constância; prefs `vida.trabalho`, `vida.parar`, `vida.meta_foco`), `src/vida.ts` (regras + leitura da caixa de entrada) com testes, `src/vidaDb.ts`.
+- A fazer (nesta ordem): telas React no visual da prévia — Hoje (Agora + linha do tempo + widgets), Vida (contas, compromissos, tarefas, rotina, triagem), modo foco, caixa rápida Ctrl+Espaço; renomear a marca para Prumo **sem mudar** `identifier` (br.verlex.app) nem `verlex.db` (são a pasta de dados do usuário).
+- Não testado no app real (a nuvem não roda o Tauri): conferir no PC com `npm run tauri dev`.
 
 ## Como trabalhamos
 - Revezamento conforme os créditos: **um Claude por vez**, na mesma branch `ccr-b5a87aa4-n1fyc3` (não na `main`). Isto substitui a ideia de branches separadas.
