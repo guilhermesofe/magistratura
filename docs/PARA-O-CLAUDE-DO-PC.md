@@ -60,8 +60,10 @@ O bake de 30/11→01/12 (2h48) foi feito em `acervo/galerias/constitucional/trab
 6. Bake com o `.blend` final, depois os passos do `PROXIMO-GLB.md` (inclui `cornija_fosca.mjs`).
    **Para não levar 3 horas de novo**: o `bake.py` já reaproveita o que não mudou — rode com `SO="<regex>"` só com as
    peças que mudaram (ex.: `SO="pav2_|portal_|teto|cornija"`); as outras usam a textura guardada em `bake/obj/`.
-   Os 34 refletores com luz fraca quase não pesam no tempo. Se o notebook tiver placa NVIDIA, usar GPU no Cycles
-   (hoje está fixo em CPU no `bake.py`).
+   Os 34 refletores com luz fraca quase não pesam no tempo. O notebook tem Intel Iris Xe (integrada): o Cycles não
+   costuma usar essa placa (o suporte Intel do Cycles é para as Arc), então o bake continua na CPU — confira em
+   Preferências › Sistema do Blender; se aparecer a placa em oneAPI, teste, senão fique na CPU. Notebook na tomada e no
+   modo de desempenho máximo ajuda.
 7. Conferir com `ferramentas/galeria/buracos/` (magenta) e comparar lado a lado com o anterior antes de subir.
 8. Atualizar `docs/PASSAGEM.md`, commit e push na mesma branch, sem force push.
 
