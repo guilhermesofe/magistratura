@@ -2,7 +2,11 @@
 
 - Feito: pinturas recompostas com fotos de alta (Primavera, Verão, Outono, Inverno, Cibele) via `ferramentas/galeria/pinturas_compor.py`; `primavera.sh` e `outono.sh` refazem as duas.
 - Feito: medalhões de Fevereiro, Abril e Maio de frente; pescoço da Fama direita do Outono; `galeria-v4.blend` remontado com as pinturas.
-- **Bake concluído** em 01/12 (reiniciado 23:05 de 30/11, levou 10.103 s ≈ 2h48; log termina com EXPORTADO/FIM). Falta gerar o `.glb` no PC seguindo `ferramentas/galeria/PROXIMO-GLB.md` e conferir antes de publicar.
+- **Bake concluído** em 01/12 (2h48). O `.glb` foi gerado no PC e enviado (commit 6f9afad, 95,7 MB), mas **não passou na conferência** e o anterior voltou para `public/galerias/` (o novo segue no histórico, commit 6f9afad).
+  - Ganhou: cornija 3D nas quatro paredes, esculturas do teto, grades e faixa de relevo, vitrine da Mãe-Pátria, mais spots.
+  - **Perdeu**: a Liberdade de Delacroix com a moldura (`sculpture.200.tela/.moldura`), `sculpture.800.tela`, os refletores PAR do chão (`portal_refletor_2/3`), `spot_quadro_0-2`, `portal_teto_apollon_fundo` e a tampa do corte. Provável causa: o `galeria-v4.blend` foi assado sem `extras.py`/`anexo.py` e sem `troca.mjs`/`tampa.mjs` (ver `parte.sh`).
+  - Defeitos visíveis: cornija em preto e branco (sem o dourado), paredes e piso escuros no fim norte da sala.
+  - Fotos lado a lado (anterior × novo) foram tiradas na nuvem com three.js; repetir com `ferramentas/galeria/galerias.html` no PC.
 - Próximo passo: quando existir `acervo/galerias/constitucional/trabalho/bake/galeria.glb`, seguir `ferramentas/galeria/PROXIMO-GLB.md` (unlit, comprime, luzes, reduz, texmax, partes do visor, push).
 - Incompleto: conferir no 3D a cornija encostando reta no corte do teto; canto preto à direita do painel de Maio; grades A/B/C, faixa de losangos, demais medalhões, quinas sul, painel branco oeste.
 - Decisões do usuário: foto sempre cobre até a moldura; encaixe pela geometria e continuidade dos padrões (sem degraus/duplicações); mármores num tom só; uma fonte por parte; mostrar as duas vistas lado a lado; mostrar obra por obra antes de aplicar.
