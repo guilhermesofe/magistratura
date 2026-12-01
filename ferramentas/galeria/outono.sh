@@ -7,3 +7,4 @@ python -I ferramentas/galeria/medalhao_colocar.py $W/comp-outono_b.jpg "$C/Medal
 python -I ferramentas/galeria/medalhao_colocar.py $W/comp-outono.jpg "$C/Medalhão_maio_Galeria_de_Apolo_Gervaise_Jacques.jpg" 1204 1476 1704 1976 >/dev/null
 python -I ferramentas/galeria/outono_aguia.py >/dev/null
 python -I ferramentas/galeria/outono_faixas.py
+python -I ferramentas/galeria/outono_pescoco.py
