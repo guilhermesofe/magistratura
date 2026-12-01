@@ -12,8 +12,8 @@
 - Ao começar: conferir se não há trabalho local pendente, buscar a versão mais recente e ler `docs/PROJETO.md` e este arquivo.
 - A cada etapa: atualizar este arquivo, commit e push, sem force push. Não esperar o crédito acabar.
 - **Na nuvem:** código, textos, questões e jogos.
-- Nuvem: usar o ambiente **"GitHub"** (libera `lfs.github.com`). No "Default" os arquivos grandes (LFS) não baixam nem sobem.
-- Pendente: `ferramentas/galeria/cornija-ovulos.jpg` e `cornija-tile.jpg` estão fora do LFS, mas o `.gitattributes` manda pôr no LFS; por isso aparecem como alteradas. Fazer o commit delas onde o LFS funcionar (PC ou ambiente "GitHub").
+- Nuvem: `lfs.github.com` liberado também no ambiente "Default" (01/12); arquivos grandes (LFS) funcionam nos dois.
+- 01/12: `cornija-ovulos.jpg` e `cornija-tile.jpg` passaram para o LFS (mesmo conteúdo). No PC, se aparecerem alteradas após o pull, rodar `git lfs pull`.
 - **Só no PC:** modelagem, bake, `.glb` e texturas. A pasta `acervo/` não vai para o GitHub.
 
 ## Regras das galerias (ver também `public/galerias/REGRAS.md`)
