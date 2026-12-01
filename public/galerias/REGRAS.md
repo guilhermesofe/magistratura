@@ -96,3 +96,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Pode ficar em qualquer lugar: chão, parede, teto ou superfície inclinada. A posição e o ângulo dependem do que se quer
   iluminar e do lugar. Colocar com `ferramentas/galeria/refletores/refletor_lib.py` (`colocar(ponto, normal, alvo, ...)`).
 - Luz fraca, que não atrapalhe; no Pavilhão II, nos mesmos lugares dos refletores da Galerie d'Apollon (beirada da cornija).
+
+## Teto do Pavilhão II pode ser pintura (01/12, decisão do usuário)
+- No teto da Galerie d'Apollon (Pavilhão II), o que faltar no escaneamento **pode ser preenchido com pintura/foto** (textura
+  plana), sem modelar em 3D — inclusive esculturas e ornamentos. Fotos em boa qualidade (a de maior resolução disponível),
+  na escala certa, sem emendas nem duplicações com o que já está no escaneamento. Fora do teto vale a regra geral (3D).

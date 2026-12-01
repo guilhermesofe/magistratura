@@ -71,7 +71,7 @@ z_top=P[:,1].min()+H/1000.0
 def amostra(y,z):
     c=np.clip(((y-y0t)*1000).astype(int),0,W-1); r=np.clip(((z_top-z)*1000).astype(int),0,H-1); return tex_alt[r,c]
 A=amostra(Y,Z)/1000.0
-base=xs+lado*0.043                  # fundo pintado 4,3 cm à frente do plano do escaneamento (na frente da faixa de acanto)
+base=xs+lado*float(os.environ.get('RECUO','0.045'))  # 4,5 cm à frente do escaneamento: na frente da faixa de acanto e da faixa cinza, que ficavam no lugar do furo
 X=base+lado*A
 me=bpy.data.meshes.new(nome); bm2=bmesh.new(); uv=bm2.loops.layers.uv.new("UV")
 idx=-np.ones(Y.shape,int); vv=[]
