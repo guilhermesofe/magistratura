@@ -14,7 +14,7 @@ A = np.asarray(F, np.float32)
 
 Y0, Y1, Z0, Z1 = 1.091, 2.331, 2.995, 3.315            # retângulo que cobre o furo (com folga)
 W, H = int(round((Y1 - Y0) * 1000)), int(round((Z1 - Z0) * 1000))
-H_CONTAS, H_DEGRAU = 32, 55                               # mm
+H_CONTAS, H_DEGRAU = 0, 55                                # mm (sem contas: a cornija 3D já tem a fileira de óvulos; com elas parecia cornija dupla)
 PLACA_W, PLACA_H, PLACA_Y = 180, 75, 1.56                 # mm, mm, centro em y (m)
 
 def sem_emenda(tira, largura):
@@ -33,9 +33,9 @@ def periodo(linha):
 # --- contas: faixa y 466–481 da foto, cortada num número inteiro de contas (sem emenda)
 faixa_c = A[466:481, 40:700]; per = periodo(faixa_c[7, :, 1])
 n = (faixa_c.shape[1] // per) - 1; contas = Image.fromarray(faixa_c[:, : n * per].astype(np.uint8))
-esc = H_CONTAS / contas.height; contas = contas.resize((int(contas.width * esc), H_CONTAS), Image.LANCZOS)
+esc = 32 / contas.height; contas = contas.resize((int(contas.width * esc), 32), Image.LANCZOS)   # (contas desligadas: H_CONTAS = 0)
 per_mm = per * esc
-tira_contas = np.concatenate([np.asarray(contas, np.float32)] * (W // contas.width + 2), axis=1)[:, :W]
+tira_contas = np.concatenate([np.asarray(contas, np.float32)] * (W // contas.width + 2), axis=1)[:, :W][:H_CONTAS]
 
 # --- degrau marfim liso: trecho limpo da foto (sem as luminárias), repetido sem emenda; leve sombra no alto
 deg = F.crop((80, 436, 160, 458)).resize((int(80 * H_DEGRAU / 22), H_DEGRAU), Image.LANCZOS)
@@ -57,7 +57,7 @@ painel *= np.linspace(1.0, 0.85, H_PAINEL)[:, None, None]  # escurece um pouco p
 #     estátua): entra o mesmo galo espelhado, virado para o medalhão, como no Louvre.
 HD = Image.open(R + "/public/modelos/obras/pavilhao-2/cornija/vao-cancer-painel-grades-hd.jpg").convert("RGB")
 MMPX_HD = 0.43
-HX0, HX1, HY0, HY1 = 1272, 1508, 985, 1540            # recorte: flores + galo (sem o aro do medalhão, as folhas de pedra e os refletores)
+HX0, HX1, HY0, HY1 = 1180, 1488, 940, 1525            # bloco: folhagem + flores + galo (da borda dourada até o medalhão, sem os refletores)
 galo = HD.crop((HX0, HY0, HX1, HY1))
 gw, gh = int((HX1 - HX0) * MMPX_HD), H_PAINEL
 galo = np.asarray(galo.resize((gw, gh), Image.LANCZOS), np.float32)
@@ -66,9 +66,15 @@ fundo_hd = np.median(np.asarray(HD.crop((1300, 1420, 1370, 1500)), np.float32).r
 fundo_jun = np.median(A[388:424, 262:290].reshape(-1, 3), 0)
 ganho = np.clip(fundo_jun / np.maximum(fundo_hd, 1), 0.8, 2.5)
 galo = np.clip(galo * ganho[None, None, :], 0, 255)
+# folhas de pedra da escultura vizinha (canto de baixo, à esquerda do galo): somem no escuro
+fy = np.linspace(HY0, HY1, galo.shape[0])[:, None]; fx = np.linspace(HX0, HX1, galo.shape[1])[None, :]
+pedra = np.clip(((fy - 1415) / 40), 0, 1) * np.clip(((1310 - fx) / 40), 0, 1)
+galo = galo * (1 - pedra[..., None]) + np.median(galo[:40, :40].reshape(-1, 3), 0)[None, None, :] * pedra[..., None]
 cor = fundo_jun
-painel = cor[None, None, :] * (0.93 + 0.14 * grao[:H_PAINEL, :, None])
-painel *= np.linspace(1.0, 0.88, H_PAINEL)[:, None, None]
+# fundo do painel no tom escuro da própria pintura em alta (assim as bordas dos recortes somem)
+cor = np.median(np.asarray(HD.crop((1190, 1300, 1290, 1420)), np.float32).reshape(-1, 3), 0) * ganho
+painel = cor[None, None, :] * (0.94 + 0.12 * grao[:H_PAINEL, :, None])
+painel *= np.linspace(1.05, 0.85, H_PAINEL)[:, None, None]
 RAIO_MED = 0.215                                          # medalhão de ~43 cm, centro y = 1,56
 FUS = 25                                                  # mm de fusão (bordas sem emenda)
 def cola(img, y_borda_medalhao, espelhar):
@@ -76,7 +82,7 @@ def cola(img, y_borda_medalhao, espelhar):
     h, w, _ = g.shape
     x0 = int(round((y_borda_medalhao - Y0) * 1000)) - (0 if espelhar else w) + (-10 if espelhar else 10)   # quase encosta no medalhão
     al = np.ones((h, w), np.float32)                                              # funde os quatro lados no escuro
-    al[:, :FUS] *= np.linspace(0, 1, FUS)[None, :]; al[:, -FUS:] *= np.linspace(1, 0, FUS)[None, :]
+    al[:, :FUS*2] *= np.linspace(0, 1, FUS*2)[None, :]; al[:, -FUS:] *= np.linspace(1, 0, FUS)[None, :]
     al[:FUS, :] *= np.linspace(0, 1, FUS)[:, None]; al[-8:, :] *= np.linspace(1, 0.6, 8)[:, None]
     xa, xb = max(0, x0), min(W, x0 + w)
     painel[:, xa:xb] = painel[:, xa:xb] * (1 - al[:, xa - x0:xb - x0, None]) + g[:, xa - x0:xb - x0] * al[:, xa - x0:xb - x0, None]
@@ -102,7 +108,7 @@ yy = np.arange(H_CONTAS)[:, None] - H_CONTAS / 2 + 0.5
 xx = np.arange(W)[None, :]
 cx = (np.floor(xx / per_mm) + 0.5) * per_mm
 d2 = (xx - cx) ** 2 + yy ** 2
-alt[yc0:] = 10.0 + np.sqrt(np.clip(r * r - d2, 0, None))
+if H_CONTAS: alt[yc0:] = 10.0 + np.sqrt(np.clip(r * r - d2, 0, None))
 m = Image.new("L", (W, H), 0); ImageDraw.Draw(m).rounded_rectangle([px0, py0, px0 + PLACA_W, py1], radius=10, fill=255)
 alt = np.maximum(alt, 8.0 * np.asarray(m.filter(ImageFilter.GaussianBlur(2.5)), np.float32) / 255)
 
