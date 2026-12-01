@@ -51,6 +51,38 @@ H_PAINEL = H - H_CONTAS - H_DEGRAU
 painel = cor[None, None, :] * (0.92 + 0.16 * grao[:H_PAINEL, :, None])
 painel *= np.linspace(1.0, 0.85, H_PAINEL)[:, None, None]  # escurece um pouco para baixo (sombra da plaquinha/degrau)
 
+# --- galos e flores pintados, EM ALTA (pedido do usuário: boa qualidade). Foto vao-cancer-painel-grades-hd.jpg
+#     (1536 × 1679): o galo da esquerda do medalhão de Junho, virado para ele, com as flores pintadas em cima.
+#     Escala ~0,43 mm/px (galo de ~21 cm, como na foto de Junho). O da direita não tem foto em alta (fica atrás da
+#     estátua): entra o mesmo galo espelhado, virado para o medalhão, como no Louvre.
+HD = Image.open(R + "/public/modelos/obras/pavilhao-2/cornija/vao-cancer-painel-grades-hd.jpg").convert("RGB")
+MMPX_HD = 0.43
+HX0, HX1, HY0, HY1 = 1272, 1508, 985, 1540            # recorte: flores + galo (sem o aro do medalhão, as folhas de pedra e os refletores)
+galo = HD.crop((HX0, HY0, HX1, HY1))
+gw, gh = int((HX1 - HX0) * MMPX_HD), H_PAINEL
+galo = np.asarray(galo.resize((gw, gh), Image.LANCZOS), np.float32)
+# a foto em alta é mais escura: acerta o tom pelo fundo pintado da foto de Junho (mesmo painel, outra exposição)
+fundo_hd = np.median(np.asarray(HD.crop((1300, 1420, 1370, 1500)), np.float32).reshape(-1, 3), 0)
+fundo_jun = np.median(A[388:424, 262:290].reshape(-1, 3), 0)
+ganho = np.clip(fundo_jun / np.maximum(fundo_hd, 1), 0.8, 2.5)
+galo = np.clip(galo * ganho[None, None, :], 0, 255)
+cor = fundo_jun
+painel = cor[None, None, :] * (0.93 + 0.14 * grao[:H_PAINEL, :, None])
+painel *= np.linspace(1.0, 0.88, H_PAINEL)[:, None, None]
+RAIO_MED = 0.215                                          # medalhão de ~43 cm, centro y = 1,56
+FUS = 25                                                  # mm de fusão (bordas sem emenda)
+def cola(img, y_borda_medalhao, espelhar):
+    g = img[:, ::-1] if espelhar else img
+    h, w, _ = g.shape
+    x0 = int(round((y_borda_medalhao - Y0) * 1000)) - (0 if espelhar else w) + (-10 if espelhar else 10)   # quase encosta no medalhão
+    al = np.ones((h, w), np.float32)                                              # funde os quatro lados no escuro
+    al[:, :FUS] *= np.linspace(0, 1, FUS)[None, :]; al[:, -FUS:] *= np.linspace(1, 0, FUS)[None, :]
+    al[:FUS, :] *= np.linspace(0, 1, FUS)[:, None]; al[-8:, :] *= np.linspace(1, 0.6, 8)[:, None]
+    xa, xb = max(0, x0), min(W, x0 + w)
+    painel[:, xa:xb] = painel[:, xa:xb] * (1 - al[:, xa - x0:xb - x0, None]) + g[:, xa - x0:xb - x0] * al[:, xa - x0:xb - x0, None]
+cola(galo, PLACA_Y - RAIO_MED, espelhar=False)            # galo da esquerda (foto em alta)
+cola(galo, PLACA_Y + RAIO_MED, espelhar=True)             # galo da direita (o mesmo, espelhado)
+
 T = np.concatenate([painel, tira_deg, tira_contas], axis=0)
 tex = Image.fromarray(np.clip(T, 0, 255).astype(np.uint8))
 
