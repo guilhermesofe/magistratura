@@ -13,5 +13,7 @@ for (const m of doc.getRoot().listMaterials()) if (m.getName().startsWith("glass
 }
 // cornija do Pavilhão II: textura é foto (já tem a luz), fica sem iluminação como o teto escaneado
 for (const m of doc.getRoot().listMaterials()) if (/^portal_cornija/.test(m.getName())) { m.setExtension("KHR_materials_unlit", ext.createUnlit()); m.setMetallicFactor(0); n++; }
+// peças que tampam os furos do teto (textura é foto, como o escaneamento)
+for (const m of doc.getRoot().listMaterials()) if (/^portal_furo/.test(m.getName())) { m.setExtension("KHR_materials_unlit", ext.createUnlit()); m.setMetallicFactor(0); n++; }
 // esculturas a 30 m fora do prédio (já estão fora no .blend)
 await io.write(sai, doc); console.log("unlit", n);
