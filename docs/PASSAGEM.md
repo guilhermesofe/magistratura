@@ -48,3 +48,8 @@
 - Início em 19/11/2026; editais TJMG + TJBA (união).
 - Se não couber uma aula por dia, a baixa incidência fica por último.
 - Simulado (chefão) no 1º sábado de cada mês.
+
+## 01/12 (PC): conferência do teto
+- `conferir_teto.py` rodado no PC → `ferramentas/galeria/conferencia/RELATORIO-TETO.md`.
+- **Nenhum .blend do PC tem os furos tampados**: os únicos com o teto (`trabalho/galeria-v4.blend`, 30/11 22:13, e `trabalho/bake/assado.blend`) têm os mesmos 50 furos (27 grandes) do .glb de 01/12. Os outros .blend são só a cornija ou a galeria sem o teto.
+- O que tampava os furos no .glb publicado era a peça `portal_teto_apollon_fundo` (e `tampa_corte`), feita na sessão da nuvem; ela não existe em nenhum .blend do PC. Próximo passo: recriar o fundo/tampa no `galeria-v4.blend` (aguardando decisão do usuário). Bake não rodado.
