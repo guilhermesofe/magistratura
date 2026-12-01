@@ -2,7 +2,32 @@
 
 - Feito: pinturas recompostas com fotos de alta (Primavera, Verão, Outono, Inverno, Cibele) via `ferramentas/galeria/pinturas_compor.py`; `primavera.sh` e `outono.sh` refazem as duas.
 - Feito: medalhões de Fevereiro, Abril e Maio de frente; pescoço da Fama direita do Outono; `galeria-v4.blend` remontado com as pinturas.
-- Em andamento: bake da luz rodando sozinho no Blender do PC (log em `acervo/.../trabalho/bake.log`).
+- **Bake parado (só no PC):** em 30/11, às 22:57, não havia Blender rodando; `bake.log` parou às 22:18, após abrir o modelo, e a pasta `bake/` não existia. Causa desconhecida. Refazer no computador, com ele ligado e sem suspender.
 - Próximo passo: quando existir `acervo/galerias/constitucional/trabalho/bake/galeria.glb`, seguir `ferramentas/galeria/PROXIMO-GLB.md` (unlit, comprime, luzes, reduz, texmax, partes do visor, push).
 - Incompleto: conferir no 3D a cornija encostando reta no corte do teto; canto preto à direita do painel de Maio; grades A/B/C, faixa de losangos, demais medalhões, quinas sul, painel branco oeste.
 - Decisões do usuário: foto sempre cobre até a moldura; encaixe pela geometria e continuidade dos padrões (sem degraus/duplicações); mármores num tom só; uma fonte por parte; mostrar as duas vistas lado a lado; mostrar obra por obra antes de aplicar.
+
+## Como trabalhamos
+- Revezamento conforme os créditos: **um Claude por vez**, na mesma branch `ccr-b5a87aa4-n1fyc3` (não na `main`). Isto substitui a ideia de branches separadas.
+- Ao começar: conferir se não há trabalho local pendente, buscar a versão mais recente e ler `docs/PROJETO.md` e este arquivo.
+- A cada etapa: atualizar este arquivo, commit e push, sem force push. Não esperar o crédito acabar.
+- **Na nuvem:** código, textos, questões e jogos.
+- **Só no PC:** modelagem, bake, `.glb` e texturas. A pasta `acervo/` não vai para o GitHub.
+
+## Regras das galerias (ver também `public/galerias/REGRAS.md`)
+- VerLex é um game de galerias de arte por matéria; a cidade é o mapa. Para avançar de galeria: nossos jogos + questões reais de concurso da matéria.
+- Escultura, relevo e ornamento sempre em 3D; foto só como textura sobre volume. O que faltar no escaneamento é modelado em relevo pelas fotos.
+- Ornamento repetido: uma só fonte em toda a galeria.
+- Grade de flor-de-lis minúscula, como no original; não ampliar padrões para ficarem legíveis.
+- Cada escultura numa cor só.
+- Pavilhão II: terminar a sala inteira, fazendo as correções necessárias, sem pressa.
+
+## Personagem e jogos
+- 3ª pessoa ao andar; 1ª pessoa nas atividades.
+- Para jogar: sentar, pôr os óculos VR e abrir uma janela com os nossos jogos da matéria.
+- Usar as animações Mixamo quando couberem (originais só no PC). Trocar o personagem base, que é avatar de pessoa real, antes de publicar.
+
+## Cronograma do Sucesso (12 meses)
+- Início em 19/11/2026; editais TJMG + TJBA (união).
+- Se não couber uma aula por dia, a baixa incidência fica por último.
+- Simulado (chefão) no 1º sábado de cada mês.
