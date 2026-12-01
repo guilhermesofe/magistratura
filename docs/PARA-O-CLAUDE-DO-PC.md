@@ -2,6 +2,15 @@
 
 Leia antes `docs/PASSAGEM.md` e `ferramentas/galeria/PROXIMO-GLB.md`. Branch `ccr-b5a87aa4-n1fyc3`. Faça `git pull` e `git lfs pull`.
 
+## 0. Primeiro passo (antes de tudo)
+Rode na pasta magistratura e mostre o relatório ao usuário:
+```
+blender -b --factory-startup -P ferramentas/galeria/conferencia/conferir_teto.py
+```
+Ele abre **todos** os `.blend` de `acervo/galerias/constitucional/`, conta os furos do teto escaneado em cada um e lista
+o que cada `.blend` tem e o `.glb` do bake de 01/12 (6f9afad) **não** tem — ou seja, o que o usuário corrigiu aí e não
+entrou no teto. Resultado em `ferramentas/galeria/conferencia/RELATORIO-TETO.md` (no .glb de 01/12: 50 furos, 27 grandes).
+
 ## 1. Atenção: provavelmente o bake usou o teto ANTIGO
 O bake de 30/11→01/12 (2h48) foi feito em `acervo/galerias/constitucional/trabalho/galeria-v4.blend`. O `.glb` gerado
 (commit 6f9afad) **voltou a ter os furos do teto** que vocês já tinham resolvido aí no PC. O usuário acha que esse
@@ -49,6 +58,10 @@ O bake de 30/11→01/12 (2h48) foi feito em `acervo/galerias/constitucional/trab
    do Moisés etc.) — sem duplicar o que já existe.
 5. Mostrar ao usuário as fotos de cada mudança **antes** do bake (regra dele: obra por obra, lado a lado).
 6. Bake com o `.blend` final, depois os passos do `PROXIMO-GLB.md` (inclui `cornija_fosca.mjs`).
+   **Para não levar 3 horas de novo**: o `bake.py` já reaproveita o que não mudou — rode com `SO="<regex>"` só com as
+   peças que mudaram (ex.: `SO="pav2_|portal_|teto|cornija"`); as outras usam a textura guardada em `bake/obj/`.
+   Os 34 refletores com luz fraca quase não pesam no tempo. Se o notebook tiver placa NVIDIA, usar GPU no Cycles
+   (hoje está fixo em CPU no `bake.py`).
 7. Conferir com `ferramentas/galeria/buracos/` (magenta) e comparar lado a lado com o anterior antes de subir.
 8. Atualizar `docs/PASSAGEM.md`, commit e push na mesma branch, sem force push.
 
