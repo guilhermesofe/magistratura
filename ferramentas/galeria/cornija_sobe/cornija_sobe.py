@@ -1,11 +1,12 @@
 # A cornija 3D do Pavilhão II sobe até encostar embaixo da fileira de contas do teto (z ≈ 3,035; ela terminava em 2,879).
 # A faixa rasgada entre as duas (sobra da cornija original do escaneamento) é apagada, e o alto das paredes sobe junto.
 # Decisão do usuário (01/12): "essa parte todinha é onde a cornija entra". Rodar no .blend do PC antes do bake:
-#   blender -b <galeria>.blend -P ferramentas/galeria/cornija_sobe/cornija_sobe.py   (ZC=3.035 por padrão)
+#   blender -b <galeria>.blend -P ferramentas/galeria/cornija_sobe/cornija_sobe.py   (ZC=3.09 por padrão)
 # Na nuvem foi testado sobre o .glb de 01/12 (vis/novo-d.glb), exportando só as peças mexidas.
 import bpy, bmesh, os
 from mathutils import Vector
-ZC=float(os.environ.get("ZC","3.035")); DZ=ZC-2.879
+ZC=float(os.environ.get("ZC","3.09"))   # topo das contas do escaneamento: a fileira de cima da cornija (ovais) toma o lugar delas
+DZ=ZC-2.879
 if not bpy.data.filepath:
     bpy.ops.wm.read_factory_settings(use_empty=True); bpy.ops.import_scene.gltf(filepath="vis/novo-d.glb")
 t=bpy.data.objects["portal_teto_apollon"]; mw=t.matrix_world; mi=mw.inverted()
@@ -32,6 +33,7 @@ for o in bpy.data.objects:
             if w.z>2.5: w.z+=DZ; v.co=mi@w
         par.append(o)
 print("paredes que subiram:",len(par),[o.name for o in par][:12])
+CONTAS_EXTRA = os.environ.get('CONTAS_EXTRA') == '1'   # desligado: a fileira de cima da cornija já são as contas (usuário, 01/12)
 # fileira de CONTAS (como no Louvre, logo acima da cornija, nas quatro paredes): meias-esferas douradas de 2,2 cm a cada
 # 2,6 cm sobre um filete de 4,5 cm, na frente do plano do escaneamento (cobre também a colagem dos furos). Uma fonte só.
 import math
@@ -64,6 +66,7 @@ for (x0,y0,x1,y1,nx,ny) in lados:
     for k in range(n):
         f=(k+0.5)/n; esfera(x0+(x1-x0)*f+nx*FR,y0+(y1-y0)*f+ny*FR,Z0C+HF/2,nx,ny)
 mc=bpy.data.meshes.new("portal_cornija_contas"); bm.to_mesh(mc); bm.free()
+if not CONTAS_EXTRA: mc.clear_geometry()
 oc=bpy.data.objects.new("portal_cornija_contas",mc); bpy.context.scene.collection.objects.link(oc)
 mat=next((m for m in bpy.data.materials if m.name.startswith("Ouro_fosco_bolo")),None)
 if mat is None:
@@ -72,7 +75,7 @@ if mat is None:
 mc.materials.append(mat)
 for p_ in mc.polygons: p_.use_smooth=True
 print("contas:",len(mc.polygons)//50,"aprox. |",len(mc.polygons),"faces")
-keep=[t]+cor+par+[oc]
+keep=[t]+cor+par+([oc] if CONTAS_EXTRA else [])
 for o in list(bpy.data.objects):
     if o.type=="MESH" and o not in keep: o.select_set(False)
 bpy.ops.object.select_all(action="DESELECT")
