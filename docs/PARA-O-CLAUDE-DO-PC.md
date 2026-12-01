@@ -28,7 +28,9 @@ O bake de 30/11→01/12 (2h48) foi feito em `acervo/galerias/constitucional/trab
   `public/modelos/obras/pavilhao-2/acrescimos-pav2.glb`.
 - **Refletores como os originais do Louvre** (aprovados pelo usuário): modelo `public/modelos/iluminacao/refletor-led/`
   (original + versão branca de 5 cm feita por `ferramentas/galeria/refletores/refletor_em_pe.py`): **base do U inteira
-  sobre a beirada, braços retos, tela de LED inclinada 35° para a sala/abóbada**. Ficam na beirada em cima da cornija,
+  sobre a beirada, braços retos, tela de LED inclinada 35° para a sala/abóbada**. O movimento da tela sobre o U é
+  **em báscula**: ela só gira em volta do parafuso da dobradiça (eixo horizontal, ao longo da parede); a base e os braços
+  não se mexem. Para ajustar a mira, mude só esse giro (`ELEV_TELA` em `refletor_em_pe.py`). Ficam na beirada em cima da cornija,
   na frente da base marfim, 3 por medalhão (lado de fora do medalhão, logo depois da plaquinha do mês, e entre os
   cativos), como na foto `public/modelos/obras/pavilhao-2/cornija/Medalhão_junho_Galeria_de_Apolo_Gervaise_Jacques.jpg`.
   Luz spot **fraca** (1,5 W cada, `REFLETOR_W`), o usuário pediu que não atrapalhe.

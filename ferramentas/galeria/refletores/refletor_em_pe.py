@@ -1,5 +1,5 @@
 # Refletor LED branco de 5 cm, em pé como um refletor de chão: base do U deitada (Z = 0), braços para cima (+Z),
-# tela de LED girada na dobradiça para ficar ELEV graus acima do horizonte, virada para +X (a sala). Dobradiça ao longo de Y.
+# tela de LED girada EM BÁSCULA na dobradiça (só gira em volta do parafuso; base e braços fixos) para ficar ELEV graus acima do horizonte, virada para +X (a sala). Dobradiça ao longo de Y.
 import bpy, math, os
 from mathutils import Vector, Matrix
 ELEV=math.radians(float(os.environ.get("ELEV_TELA","35")))
