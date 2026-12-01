@@ -7,6 +7,11 @@
 - Incompleto: conferir no 3D a cornija encostando reta no corte do teto; canto preto à direita do painel de Maio; grades A/B/C, faixa de losangos, demais medalhões, quinas sul, painel branco oeste.
 - Decisões do usuário: foto sempre cobre até a moldura; encaixe pela geometria e continuidade dos padrões (sem degraus/duplicações); mármores num tom só; uma fonte por parte; mostrar as duas vistas lado a lado; mostrar obra por obra antes de aplicar.
 
+## Novo rumo (01/12)
+- O app vira assistente de vida + estudo para TDAH (o usuário tem TDAH). O Painel da Controladoria (artefato) é só do trabalho na prefeitura.
+- Prévia da nova aba Hoje: `docs/prototipos/hoje-tdah.html` (publicada em https://claude.ai/artifact/6tTFjXvYT1whdYn966BXB1). Ideias de Sunsama (ritual manhã/noite, "seu dia não cabe"), Tiimo (só o hoje, blocos coloridos, contagem regressiva, passos pequenos) e Motion (reorganizar sem culpa).
+- Ainda decidindo: novo nome do app (trocar "VerLex") e o que mais entra. Não programar antes do aval.
+
 ## Como trabalhamos
 - Revezamento conforme os créditos: **um Claude por vez**, na mesma branch `ccr-b5a87aa4-n1fyc3` (não na `main`). Isto substitui a ideia de branches separadas.
 - Ao começar: conferir se não há trabalho local pendente, buscar a versão mais recente e ler `docs/PROJETO.md` e este arquivo.
