@@ -2,7 +2,7 @@
 
 - Feito: pinturas recompostas com fotos de alta (Primavera, Verão, Outono, Inverno, Cibele) via `ferramentas/galeria/pinturas_compor.py`; `primavera.sh` e `outono.sh` refazem as duas.
 - Feito: medalhões de Fevereiro, Abril e Maio de frente; pescoço da Fama direita do Outono; `galeria-v4.blend` remontado com as pinturas.
-- **Bake parado (só no PC):** em 30/11, às 22:57, não havia Blender rodando; `bake.log` parou às 22:18, após abrir o modelo, e a pasta `bake/` não existia. Causa desconhecida. Refazer no computador, com ele ligado e sem suspender.
+- **Bake (só no PC):** o de 22:18 morreu junto com a sessão do Claude que o abriu. O usuário reiniciou às 23:05 de 30/11, numa janela própria do PowerShell (não fechar; suspensão desligada na tomada). São 451 peças; as 2 maiores (paredes e piso, 2048 px) levaram ~5 min cada. Estimativa: 5 a 9 horas. Ver progresso: `Get-Content acervo\galerias\constitucional\trabalho\bake.log -Tail 5`.
 - Próximo passo: quando existir `acervo/galerias/constitucional/trabalho/bake/galeria.glb`, seguir `ferramentas/galeria/PROXIMO-GLB.md` (unlit, comprime, luzes, reduz, texmax, partes do visor, push).
 - Incompleto: conferir no 3D a cornija encostando reta no corte do teto; canto preto à direita do painel de Maio; grades A/B/C, faixa de losangos, demais medalhões, quinas sul, painel branco oeste.
 - Decisões do usuário: foto sempre cobre até a moldura; encaixe pela geometria e continuidade dos padrões (sem degraus/duplicações); mármores num tom só; uma fonte por parte; mostrar as duas vistas lado a lado; mostrar obra por obra antes de aplicar.
