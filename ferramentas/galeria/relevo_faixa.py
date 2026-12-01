@@ -38,12 +38,12 @@ _faixa("portal_faixa_relevo_n", "y", PY1, PX0, PX1, -1)
 # 26/11: acima do acanto, o fundo atrás dos grupos de estuque: grade dourada de losangos com flor-de-lis (como na foto do vão de
 # TAURUS, redesenhada nítida), também em relevo 3D. Vai do topo do acanto até 0,35 m acima, cobrindo o resto dos buracos.
 _mg = bpy.data.materials.new("pav2_grade_flordelis"); _mg.use_nodes = True; _ng = _mg.node_tree; _pg = _ng.nodes["Principled BSDF"]
-_tg = _ng.nodes.new("ShaderNodeTexImage"); _tg.image = bpy.data.images.load(D + "grade-cor.jpg"); _tg.extension = "REPEAT"
+_tg = _ng.nodes.new("ShaderNodeTexImage"); _tg.image = bpy.data.images.load(D + "gradeA-cor.jpg"); _tg.extension = "REPEAT"
 _ng.links.new(_tg.outputs[0], _pg.inputs["Base Color"]); _pg.inputs["Metallic"].default_value = 0.4; _pg.inputs["Roughness"].default_value = 0.45
-_ga = bpy.data.images.load(D + "grade-altura.png"); _ga.colorspace_settings.name = "Non-Color"
+_ga = bpy.data.images.load(D + "gradeA-altura.png"); _ga.colorspace_settings.name = "Non-Color"
 _GW, _GH = _ga.size; _G = np.array(_ga.pixels[:], dtype=np.float32).reshape(_GH, _GW, 4)[..., 0]
-TGU, TGV = 0.18, 0.18 * 768 / 1208   # foto HD grade-flordelis-hd.jpg: 4 x 2 motivos por ladrilho (~2,5 cm cada)
-ZG0, HG, PG = Z0F + HR, 0.35, 0.004
+TGU, TGV = 0.036, 0.036 * 708 / 476   # 27/11: motivos de ~9 mm, tão miúdos quanto no original (de longe vira textura; só de muito perto se vê a flor-de-lis)
+ZG0, HG, PG = Z0F + HR, 0.35, 0.0015
 def _grade(nome, eixo, fixo, a0, a1, face):
     nc = max(2, int((a1 - a0) / PASSO)); nr = int(HG / PASSO)
     A, Z = np.meshgrid(np.linspace(a0, a1, nc), np.linspace(0, HG, nr))

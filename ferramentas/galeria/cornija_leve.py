@@ -9,11 +9,28 @@ D = R + "/acervo/galerias/constitucional/trabalho/"
 ARQ = R + "/acervo/galerias/constitucional/fontes/cornija_90/cornija_conjunto_v3.blend"
 ALVO = {"mod": 18000, "rem": 6000, "qui": 22000}
 bpy.ops.wm.read_factory_settings(use_empty=True)
-cols = {"Modulo_repetivel_1m": "mod", "Remate_final": "rem", "Peca_de_quina": "qui"}
+cols = {"Modulo_repetivel_1m": "mod"}            # quina e remate entram pesados (só 4 de cada na sala)
 with bpy.data.libraries.load(ARQ, link=False) as (de, para):
     para.collections = [c for c in de.collections if c in cols]
 cena = bpy.context.scene
 cena.render.engine = "CYCLES"; cena.cycles.device = "CPU"; cena.cycles.samples = 8
+SIMPLES = ("01_", "02_", "04_", "05_", "07_", "09_", "14_", "15_")
+def junta_leve(col, tipo):
+    objs = [o for o in bpy.data.objects if o.name.endswith("_av") and o.get("_tipo") == tipo]
+    pecas = []
+    for o in objs:
+        p = o.copy(); p.data = o.data.copy(); cena.collection.objects.link(p)
+        if not any(o.name.split("_av")[0].endswith(x) or x in o.name for x in SIMPLES):
+            dm = p.modifiers.new("dec", "DECIMATE"); dm.ratio = 0.12; dm.use_collapse_triangulate = True
+            bpy.ops.object.select_all(action="DESELECT"); p.select_set(True); bpy.context.view_layer.objects.active = p
+            bpy.ops.object.modifier_apply(modifier="dec")
+        pecas.append(p)
+    bpy.ops.object.select_all(action="DESELECT")
+    for p in pecas: p.select_set(True)
+    bpy.context.view_layer.objects.active = pecas[0]; bpy.ops.object.join()
+    b = bpy.context.object; b.name = "CORNIJA_LEVE_" + tipo
+    for o in objs: bpy.data.objects.remove(o)
+    return b
 def junta(objs, nome):
     for o in objs:
         cena.collection.objects.link(o)
@@ -24,19 +41,18 @@ def junta(objs, nome):
     dg = bpy.context.evaluated_depsgraph_get(); partes = []
     for o in objs:
         me = bpy.data.meshes.new_from_object(o.evaluated_get(dg)); me.transform(o.matrix_world)
-        p = bpy.data.objects.new(o.name + "_av", me); cena.collection.objects.link(p); partes.append(p)
+        p = bpy.data.objects.new(o.name + "_av", me); cena.collection.objects.link(p); partes.append(p); p["_tipo"] = nome
+        p2 = bpy.data.objects.new(o.name + "_av", me.copy()); cena.collection.objects.link(p2); p2["_tipo"] = nome   # cópia por parte, para a versão leve
     for o in objs: bpy.data.objects.remove(o)
     bpy.ops.object.select_all(action="DESELECT")
     for p in partes: p.select_set(True)
     bpy.context.view_layer.objects.active = partes[0]; bpy.ops.object.join()
-    alto = bpy.context.object; alto.name = nome + "_ALTO"; return alto
+    alto = bpy.context.object; alto.name = nome + "_ALTO"; del alto["_tipo"]; return alto
 for c in para.collections:
     tipo = cols[c.name]; alto = junta(list(c.objects), tipo)
     nf = len(alto.data.polygons)
-    baixo = alto.copy(); baixo.data = alto.data.copy(); cena.collection.objects.link(baixo); baixo.name = "CORNIJA_LEVE_" + tipo
-    dm = baixo.modifiers.new("dec", "DECIMATE"); dm.ratio = min(1.0, ALVO[tipo] / max(1, nf)); dm.use_collapse_triangulate = True
-    bpy.ops.object.select_all(action="DESELECT"); baixo.select_set(True); bpy.context.view_layer.objects.active = baixo
-    bpy.ops.object.modifier_apply(modifier="dec")
+    # só as partes miúdas são simplificadas; perfis retos, óvulos, consolos, núcleo e gotas ficam inteiros (bordas limpas)
+    baixo = junta_leve(c, tipo)
     # UV própria para o mapa de normais
     while baixo.data.uv_layers: baixo.data.uv_layers.remove(baixo.data.uv_layers[0])
     baixo.data.uv_layers.new(name="UVMap")

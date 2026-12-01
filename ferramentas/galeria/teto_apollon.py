@@ -259,3 +259,6 @@ exec(open(R + "/ferramentas/galeria/delacroix.py", encoding="utf-8").read())
 
 # pinturas das laterais e pontas em alta resolução
 exec(open(R + "/ferramentas/galeria/pinturas.py", encoding="utf-8").read())
+
+# faixa de losangos real: desligada (o plano medido errou e abriu buracos) — refazer pela UV da textura do teto
+# exec(open(R + "/ferramentas/galeria/faixa_losangos.py", encoding="utf-8").read())

@@ -1,0 +1,5 @@
+cd /c/Users/guilh/magistratura && PYTHONIOENCODING=utf-8 python ferramentas/galeria/pinturas_compor.py primavera_b primavera_moldura primavera_esq primavera_famas_d primavera_fama_g primavera_pe primavera_anjo primavera_aguia >/dev/null; python -I ferramentas/galeria/medalhao_colocar.py acervo/galerias/constitucional/trabalho/comp-primavera_b.jpg public/modelos/obras/pavilhao-2/cornija/medalhao-februarius-frente-800.webp 1078 1363 1578 1883 >/dev/null; python -c "
+import json;p='acervo/galerias/constitucional/trabalho/pinturas.json';j=[x for x in json.load(open(p)) if not x['nome'].startswith('primavera') or x['nome']=='primavera_b'];json.dump(j,open(p,'w'),indent=1)"; cd acervo/galerias/constitucional/trabalho && python -c "
+import cv2;c=cv2.imread('comp-primavera_b.jpg');y0,x0=967,1478
+cv2.imwrite('ver-braco.jpg',c[y0-200:y0+330,x0+100:x0+520])"
+cd /c/Users/guilh/magistratura && python -I ferramentas/galeria/preencher_buracos.py acervo/galerias/constitucional/trabalho/comp-primavera_b.jpg public/modelos/obras/pavilhao-2/cornija/vao-pisces-februarius.jpg 1000 1300 1700 2000 acervo/galerias/constitucional/trabalho/dbg-primavera_anjo.png >/dev/null
