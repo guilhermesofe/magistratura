@@ -1,0 +1,46 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Planner diário</title>
+<style>
+@page{size:A4 landscape;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DejaVu Sans",Arial,sans-serif;color:#222;font-size:9.5pt}
+.folha{width:297mm;height:210mm;display:flex;page-break-after:always}
+.dia{width:148.5mm;height:210mm;padding:9mm 10mm;display:flex;flex-direction:column;gap:3.2mm}
+.dia+.dia{border-left:.3mm dashed #bbb}
+h1{font-size:15pt;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
+h1 small{font-size:8.5pt;font-weight:400;letter-spacing:1.5pt;color:#555}
+h2{font-size:8pt;letter-spacing:1.2pt;text-transform:uppercase;color:#8a6d3b;border-bottom:.3mm solid #8a6d3b;padding-bottom:.8mm;margin-bottom:1.5mm;display:flex;justify-content:space-between}
+h2 span{color:#888;letter-spacing:0;text-transform:none}
+.cx{display:inline-block;width:3.4mm;height:3.4mm;border:.3mm solid #555;border-radius:.6mm;vertical-align:-.6mm;margin-right:1.5mm}
+.li{border-bottom:.2mm solid #ccc;height:6.2mm;display:flex;align-items:flex-end;padding-bottom:.6mm}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm 4mm}
+.bol{display:inline-block;width:3.2mm;height:3.2mm;border:.3mm solid #555;border-radius:50%;margin-right:.8mm;vertical-align:-.6mm}
+.n{font-weight:700;color:#8a6d3b;width:5mm;display:inline-block}
+.campo{display:flex;gap:2mm;align-items:flex-end}
+.campo b{font-weight:400;color:#555;white-space:nowrap}
+.campo i{flex:1;border-bottom:.2mm solid #ccc;height:5mm}
+.sec{flex:none}.cresce{flex:1;display:flex;flex-direction:column}
+</style></head><body>
+<script>
+const dia=`<div class="dia">
+<h1>____/____ <small>SEG · TER · QUA · QUI · SEX · SÁB · DOM</small></h1>
+<div class="campo"><b>Dormi às</b><i></i><b>acordei às</b><i></i><b>energia</b> <span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span></div>
+<div class="sec"><h2>Rotina <span>acordar 8h30</span></h2><div class="grade">
+<div><span class="cx"></span>Venvanse e Atentah</div><div><span class="cx"></span>Café da manhã</div>
+<div><span class="cx"></span>Exercício / caminhada</div><div><span class="cx"></span>Dormir até 22h30</div>
+<div style="grid-column:span 2">Água: <span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span></div></div></div>
+<div class="sec"><h2>3 coisas mais importantes <span>a 1ª primeiro</span></h2>
+<div class="li"><span class="cx"></span><span class="n">1</span></div><div class="li"><span class="cx"></span><span class="n">2</span></div><div class="li"><span class="cx"></span><span class="n">3</span></div></div>
+<div class="sec"><h2>Estudo <span>9h – 11h30</span></h2>
+<div class="li"><span class="cx"></span>Revisões de hoje: ____ cartões &nbsp;(máx. 35 min)</div>
+<div class="li"><span class="cx"></span>G7: ____ questões · ____ acertos · erros revisados ____</div>
+<div class="li"><span class="cx"></span>Aula / tema:</div>
+<div class="li">Parei em:</div></div>
+<div class="sec"><h2>Trabalho <span>12h – 16h</span></h2>
+<div class="li"><span class="cx"></span></div><div class="li"><span class="cx"></span></div><div class="li"><span class="cx"></span></div></div>
+<div class="cresce"><h2>Tarde e noite <span>compromissos, recados</span></h2>
+<div class="li"></div><div class="li"></div><div class="li"></div><div class="li"></div><div class="li"></div></div>
+<div class="sec"><h2>Fim do dia</h2>
+<div class="li">Uma coisa boa:</div><div class="li">Amanhã começo por:</div></div>
+</div>`;
+document.write(`<div class="folha">${dia}${dia}</div>`.repeat(1));
+</script></body></html>
