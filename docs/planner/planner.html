@@ -24,7 +24,7 @@ h2 span{color:#888;letter-spacing:0;text-transform:none}
 <script>
 const L=(t="")=>`<div class="li"><span class="cx"></span>${t}</div>`;
 const T=(t,h)=>`<h2>${t} <span>${h}</span></h2>`;
-const dia=(nome,casa,util)=>`<div class="dia">
+const dia=(nome,casa,util,q)=>`<div class="dia">
 <h1>${nome} <small>____/____</small></h1>
 <div class="campo"><b>Dormi às</b><i></i><b>acordei às</b><i></i><b>energia</b> <span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span></div>
 <div class="sec">${T("3 coisas mais importantes","a 1ª primeiro")}
@@ -35,7 +35,7 @@ const dia=(nome,casa,util)=>`<div class="dia">
 ${L("9h Revisões: ____ cartões (máx. 35 min)")}${L("G7: ____ questões · ____ acertos · erros revisados ____")}${L("Aula / tema:")}<div class="li">Parei em:</div></div>
 <div class="sec">${T("Tarde","12h – 18h")}
 <div class="grade"><div><span class="cx"></span>Almoço</div><div>Água: <span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span></div></div>
-${util?L("Trabalho:")+L()+L():L("Descanso / lazer:")+L()+L()}${L("<b>Casa:</b>&nbsp;"+casa)}</div>
+${util?L("Trabalho:")+L()+(q?"":L()):L("Descanso / lazer:")+L()+(q?"":L())}${L("<b>Casa:</b>&nbsp;"+casa)}${q?L("<b>A cada 15 dias:</b>&nbsp;"+q):""}</div>
 <div class="cresce">${T("Noite","18h – 22h30")}
 <div class="grade"><div><span class="cx"></span>Jantar</div><div><span class="cx"></span>Jimmy: água e ração</div>
 <div><span class="cx"></span>Deixar pronto o de amanhã</div><div><span class="cx"></span>Dormir até 22h30</div></div>
@@ -46,18 +46,17 @@ const Q=(t,n)=>`<div class="tk"><span>${t}</span>${'<span class="cx"></span>'.re
 const bloco=(tit,sub,cols,itens,n)=>`<div class="sec">${T(tit,sub)}<div class="tk cab"><span></span>${cols.map(c=>`<b>${c}</b>`).join("")}</div>${itens.map(i=>Q(i,n)).join("")}</div>`;
 const S=["s1","s2","s3","s4","s5"], M=["J","F","M","A","M","J","J","A","S","O","N","D"];
 const casa=`<div class="folha"><div class="dia">
-<h1>Casa: 15 dias e mês <small>MÊS ________</small></h1>
-${bloco("A cada 15 dias","",["1ª","2ª"],["Tirar o pó dos móveis","Limpar fogão e micro-ondas","Lavar panos de prato e tapetes","Jimmy: banho","Limpar espelhos e pias com calma"],2)}
+<h1>Casa: mês, 3 meses e ano <small>MÊS ________</small></h1>
 </div><div class="dia">
 <h1>&nbsp;<small>ANO ________</small></h1>
 ${bloco("Todo mês","marque o mês",M,["Geladeira por dentro","Janelas e vidros","Ralos e caixa de gordura","Lixeiras (lavar)","Jimmy: antipulgas","Validade: remédios e despensa"],12)}
 ${bloco("A cada 3 meses","",["1º","2º","3º","4º"],["Virar o colchão, lavar travesseiros","Ventiladores / ar-condicionado (filtro)","Trocar refil do filtro de água","Jimmy: vermífugo","Armários: tirar o que não usa"],4)}
 ${bloco("Uma vez por ano","",["ok"],["Jimmy: vacinas","Caixa d'água","Dedetização"],1)}
 </div></div>`;
-const D=[["Segunda","lavar roupa",1],["Terça","limpar o banheiro",1],["Quarta","varrer / aspirar e passar pano",1],["Quinta","trocar roupa de cama e toalhas",1],["Sexta","geladeira: jogar fora o vencido",1],["Sábado","Jimmy: limpeza pesada da área dele",0],["Domingo","lixo reciclável e compras",0]].map(d=>dia(...d));
+const D=[["Segunda","lavar roupa",1,"tirar o pó dos móveis"],["Terça","limpar o banheiro",1,"espelhos e pias com calma"],["Quarta","varrer / aspirar e passar pano",1,"fogão e micro-ondas"],["Quinta","trocar roupa de cama e toalhas",1,"lavar panos de prato e tapetes"],["Sexta","geladeira: jogar fora o vencido",1],["Sábado","Jimmy: limpeza pesada da área dele",0,"Jimmy: banho"],["Domingo","lixo reciclável e compras",0]].map(d=>dia(...d));
 const semana=`<div class="dia"><h1>Planejar a semana <small>domingo à noite</small></h1>
 <div class="sec">${T("Compromissos da semana","")}${L()+L()+L()+L()+L()}</div>
 <div class="sec">${T("Estudo","meta da semana")}${L("Aulas:")}${L("Simulado G7:")}${L("Revisões atrasadas:")}</div>
-<div class="sec">${T("Casa e Jimmy","15 dias / mês: veja a última folha")}${L()+L()+L()}</div>
+<div class="sec">${T("Casa e Jimmy","mês e 3 meses: veja a última folha")}${L()+L()+L()}</div>
 <div class="cresce">${T("Anotações","")}${L()+L()+L()+L()}</div></div>`;
 document.write(`<div class="folha">${D[0]}${D[1]}</div><div class="folha">${D[2]}${D[3]}</div><div class="folha">${D[4]}${D[5]}</div><div class="folha">${D[6]}${semana}</div>`+casa);</script></body></html>
