@@ -22,13 +22,14 @@ import Edital from "./components/Edital";
 import Treino from "./components/Treino";
 import PraticaSentenca from "./components/PraticaSentenca";
 import DesafioDoDia from "./components/DesafioDoDia";
+import { openUrl } from "@tauri-apps/plugin-opener";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
 type Aba = "desafio" | "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital" | "treino" | "jurisprudencia" | "jogos";
 const ABAS = [
+  { id: "hoje", rotulo: "Revisões de hoje", Icone: LayoutDashboard },
   { id: "desafio", rotulo: "Meta do Dia", Icone: Target },
-  { id: "hoje", rotulo: "Programação", Icone: LayoutDashboard },
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
   { id: "treino", rotulo: "Treino escrito e oral", Icone: Mic },
   { id: "edital", rotulo: "Editais TJMG e TJBA", Icone: MapaIcone },
@@ -40,6 +41,9 @@ const ABAS = [
   { id: "materias", rotulo: "Matérias e gatilhos", Icone: BookMarked },
   { id: "sites", rotulo: "Sites e contas", Icone: Globe },
 ] as const;
+// O G7 já tem questões, simulados, informativos e o roteiro: essas abas ficam escondidas (nada é apagado).
+// O VerLex fica focado em revisões. "Mostrar mais" no fim do menu traz as abas de volta.
+const NO_G7 = new Set<string>(["questoes", "jurisprudencia", "edital", "curiosidades"]);
 
 export interface Painel {
   fila: ItemFila[];
@@ -50,6 +54,8 @@ export interface Painel {
 
 export default function App() {
   const [aba, setAba] = useState<Aba>("hoje");
+  const [verTudo, setVerTudo] = useState(false);
+  const abas = ABAS.filter(({ id }) => verTudo || !NO_G7.has(id));
   const [painel, setPainel] = useState<Painel>({ fila: [], agendadas: 0, concluidos: 0, carga: [] });
   const [materias, setMaterias] = useState<Materia[]>([]);
   const [erro, setErro] = useState<string | null>(null);
@@ -139,7 +145,7 @@ export default function App() {
         </div>
 
         <nav className="mt-9 flex flex-col gap-0.5">
-          {ABAS.map(({ id, rotulo, Icone }) => (
+          {abas.map(({ id, rotulo, Icone }) => (
             <button
               key={id}
               onClick={() => { setAba(id); setPedidoQuestoes(null); }}
@@ -156,11 +162,22 @@ export default function App() {
               )}
             </button>
           ))}
+          <button onClick={() => setVerTudo(!verTudo)} className="mt-1 px-2.5 py-1 text-left text-[12px] text-ink-3 hover:text-ink">
+            {verTudo ? "Mostrar menos" : "Mostrar mais (questões, informativos…)"}
+          </button>
         </nav>
 
         <button
+          onClick={() => openUrl("https://g7juridico.com.br").catch((e) => setErro(String(e)))}
+          className="mt-5 flex items-center gap-2.5 rounded-lg border border-line px-2.5 py-2 text-[13.5px] font-medium text-ink-2 hover:border-brass hover:text-ink"
+        >
+          <ListChecks size={16} strokeWidth={1.75} className="text-brass" /> Abrir o G7
+          <span className="ml-auto text-[10.5px] text-ink-3">questões</span>
+        </button>
+
+        <button
           onClick={() => invoke("abrir_vade_mecum").catch((e) => setErro(String(e)))}
-          className="mt-5 flex items-center gap-2.5 rounded-lg border border-brass/40 px-2.5 py-2 text-left text-[13.5px] font-medium text-ink-2 transition-colors hover:border-brass hover:text-ink"
+          className="mt-2 flex items-center gap-2.5 rounded-lg border border-brass/40 px-2.5 py-2 text-left text-[13.5px] font-medium text-ink-2 transition-colors hover:border-brass hover:text-ink"
         >
           <Scale size={16} strokeWidth={1.75} className="text-brass" /> Vade Mecum
           <span className="ml-auto text-[10.5px] text-ink-3">nova janela</span>
@@ -200,7 +217,7 @@ export default function App() {
           </div>
           {/* Navegação compacta para janelas estreitas */}
           <nav className="flex gap-1 px-6 pb-2 md:hidden">
-            {ABAS.map(({ id, rotulo }) => (
+            {abas.map(({ id, rotulo }) => (
               <button
                 key={id}
                 onClick={() => { setAba(id); setPedidoQuestoes(null); }}
