@@ -19,28 +19,40 @@ h2 span{color:#888;letter-spacing:0;text-transform:none}
 .campo b{font-weight:400;color:#555;white-space:nowrap}
 .campo i{flex:1;border-bottom:.2mm solid #ccc;height:5mm}
 .sec{flex:none}.cresce{flex:1;display:flex;flex-direction:column}
+.tk{display:flex;align-items:center;border-bottom:.2mm solid #ddd;height:5.6mm}.tk>span:first-child{flex:1}.tk .cx,.tk b{width:5.2mm;margin:0 0 0 .6mm;text-align:center;font-size:7pt;color:#888;font-weight:400}.tk .cx{width:3.4mm;margin-left:2.4mm}.cab{border:0;height:4mm}
 </style></head><body>
 <script>
+const L=(t="")=>`<div class="li"><span class="cx"></span>${t}</div>`;
+const T=(t,h)=>`<h2>${t} <span>${h}</span></h2>`;
 const dia=`<div class="dia">
 <h1>____/____ <small>SEG · TER · QUA · QUI · SEX · SÁB · DOM</small></h1>
 <div class="campo"><b>Dormi às</b><i></i><b>acordei às</b><i></i><b>energia</b> <span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span></div>
-<div class="sec"><h2>Rotina <span>acordar 8h30</span></h2><div class="grade">
-<div><span class="cx"></span>Venvanse e Atentah</div><div><span class="cx"></span>Café da manhã</div>
-<div><span class="cx"></span>Jimmy: limpar a sujeira, água e ração</div><div><span class="cx"></span>Dormir até 22h30</div>
-<div style="grid-column:span 2">Água: <span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span></div></div></div>
-<div class="sec"><h2>3 coisas mais importantes <span>a 1ª primeiro</span></h2>
+<div class="sec">${T("3 coisas mais importantes","a 1ª primeiro")}
 <div class="li"><span class="cx"></span><span class="n">1</span></div><div class="li"><span class="cx"></span><span class="n">2</span></div><div class="li"><span class="cx"></span><span class="n">3</span></div></div>
-<div class="sec"><h2>Estudo <span>9h – 11h30</span></h2>
-<div class="li"><span class="cx"></span>Revisões de hoje: ____ cartões &nbsp;(máx. 35 min)</div>
-<div class="li"><span class="cx"></span>G7: ____ questões · ____ acertos · erros revisados ____</div>
-<div class="li"><span class="cx"></span>Aula / tema:</div>
-<div class="li">Parei em:</div></div>
-<div class="sec"><h2>Trabalho <span>12h – 16h</span></h2>
-<div class="li"><span class="cx"></span></div><div class="li"><span class="cx"></span></div><div class="li"><span class="cx"></span></div></div>
-<div class="cresce"><h2>Tarde e noite <span>compromissos, recados</span></h2>
-<div class="li"></div><div class="li"></div><div class="li"></div><div class="li"></div><div class="li"></div></div>
-<div class="sec"><h2>Fim do dia</h2>
-<div class="li">Uma coisa boa:</div><div class="li">Amanhã começo por:</div></div>
+<div class="sec">${T("Manhã","8h30 – 12h")}<div class="grade">
+<div><span class="cx"></span>8h30 Venvanse e Atentah</div><div><span class="cx"></span>Café da manhã</div>
+<div style="grid-column:span 2"><span class="cx"></span>Jimmy: limpar a sujeira, água e ração</div></div>
+${L("9h Revisões: ____ cartões (máx. 35 min)")}${L("G7: ____ questões · ____ acertos · erros revisados ____")}${L("Aula / tema:")}<div class="li">Parei em:</div></div>
+<div class="sec">${T("Tarde","12h – 18h")}
+<div class="grade"><div><span class="cx"></span>Almoço</div><div>Água: <span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="bol"></span></div></div>
+${L("Trabalho:")}${L()}${L()}${L("Casa hoje:")}</div>
+<div class="cresce">${T("Noite","18h – 22h30")}
+<div class="grade"><div><span class="cx"></span>Jantar</div><div><span class="cx"></span>Jimmy: água e ração</div>
+<div><span class="cx"></span>Deixar pronto o de amanhã</div><div><span class="cx"></span>Dormir até 22h30</div></div>
+${L()}${L()}</div>
+<div class="sec">${T("Fim do dia","")}<div class="li">Uma coisa boa:</div><div class="li">Amanhã começo por:</div></div>
 </div>`;
-document.write(`<div class="folha">${dia}${dia}</div>`.repeat(1));
-</script></body></html>
+const Q=(t,n)=>`<div class="tk"><span>${t}</span>${'<span class="cx"></span>'.repeat(n)}</div>`;
+const bloco=(tit,sub,cols,itens,n)=>`<div class="sec">${T(tit,sub)}<div class="tk cab"><span></span>${cols.map(c=>`<b>${c}</b>`).join("")}</div>${itens.map(i=>Q(i,n)).join("")}</div>`;
+const S=["s1","s2","s3","s4","s5"], M=["J","F","M","A","M","J","J","A","S","O","N","D"];
+const casa=`<div class="folha"><div class="dia">
+<h1>Cuidados com a casa <small>MÊS ________</small></h1>
+${bloco("Toda semana","dia sugerido · marque a semana",S,["Seg: lavar roupa","Ter: limpar o banheiro","Qua: varrer / aspirar e passar pano","Qui: trocar roupa de cama e toalhas","Sex: geladeira, jogar fora o vencido","Sáb: Jimmy, limpeza pesada da área dele","Dom: lixo reciclável, compras, planejar a semana"],5)}
+${bloco("A cada 15 dias","",["1ª","2ª"],["Tirar o pó dos móveis","Limpar fogão e micro-ondas","Lavar panos de prato e tapetes","Jimmy: banho","Limpar espelhos e pias com calma"],2)}
+</div><div class="dia">
+<h1>&nbsp;<small>ANO ________</small></h1>
+${bloco("Todo mês","marque o mês",M,["Geladeira por dentro","Janelas e vidros","Ralos e caixa de gordura","Lixeiras (lavar)","Jimmy: antipulgas","Validade: remédios e despensa"],12)}
+${bloco("A cada 3 meses","",["1º","2º","3º","4º"],["Virar o colchão, lavar travesseiros","Ventiladores / ar-condicionado (filtro)","Trocar refil do filtro de água","Jimmy: vermífugo","Armários: tirar o que não usa"],4)}
+${bloco("Uma vez por ano","",["ok"],["Jimmy: vacinas","Caixa d'água","Dedetização"],1)}
+</div></div>`;
+document.write(`<div class="folha">${dia}${dia}</div>`+casa);</script></body></html>
