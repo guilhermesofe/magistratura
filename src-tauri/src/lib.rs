@@ -866,6 +866,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/143_aulas_que_faltavam_do_g7.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 144,
+            description: "titulos de Constitucional 13 e 15 e Processual Civil 12 (Intensivo II)",
+            sql: include_str!("../migrations/144_titulos_const_13_15_e_proc_civil_12.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
