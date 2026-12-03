@@ -58,8 +58,7 @@ export interface Painel {
 
 export default function App() {
   const [aba, setAba] = useState<Aba>("hoje");
-  const [verTudo, setVerTudo] = useState(false);
-  const abas = ABAS.filter(({ id }) => verTudo || !NO_G7.has(id));
+  const abas = ABAS.filter(({ id }) => !NO_G7.has(id));
   const [painel, setPainel] = useState<Painel>({ fila: [], agendadas: 0, concluidos: 0, carga: [] });
   const [materias, setMaterias] = useState<Materia[]>([]);
   const [erro, setErro] = useState<string | null>(null);
@@ -166,9 +165,6 @@ export default function App() {
               )}
             </button>
           ))}
-          <button onClick={() => setVerTudo(!verTudo)} className="mt-1 px-2.5 py-1 text-left text-[12px] text-ink-3 hover:text-ink">
-            {verTudo ? "Mostrar menos" : "Mostrar mais (questões, informativos…)"}
-          </button>
         </nav>
 
         <button
