@@ -1,0 +1,44 @@
+import { useEffect, useState } from "react";
+import { CheckCircle2, Hammer } from "lucide-react";
+import { db } from "../db";
+import { PRONTOS, separar } from "../palacio";
+
+interface AulaVista { materia: string; curso: string | null; aula: number | null; titulo: string; proxima_revisao: string | null }
+
+/** Topo da aba Palácio: o que já dá para percorrer e a fila do que vamos construir (aulas já vistas, pela próxima revisão). */
+export default function MapaPalacio() {
+  const [aulas, setAulas] = useState<AulaVista[]>([]);
+  useEffect(() => {
+    db().then((d) => d.select<AulaVista[]>(
+      `SELECT m.nome AS materia, i.curso, i.aula, i.titulo, s.proxima_revisao
+         FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
+        WHERE (i.data_zero IS NOT NULL OR s.status = 'revisao') AND i.aula IS NOT NULL
+        ORDER BY s.proxima_revisao IS NULL, s.proxima_revisao, m.nome, i.aula`)).then(setAulas).catch(() => setAulas([]));
+  }, []);
+  const { construir } = separar(aulas);
+
+  return (
+    <section className="mb-6 grid gap-4 rounded-lg border border-line bg-surface p-5 lg:grid-cols-2">
+      <div>
+        <div className="flex items-center gap-1.5 font-display text-[18px]"><CheckCircle2 size={17} className="text-brass" /> Pronto para percorrer</div>
+        {PRONTOS.map((p) => (
+          <div key={p.galeria} className="mt-2 text-[13.5px]">
+            <b>{p.materia}</b> <span className="text-ink-3">· {p.curso} · aula {p.aula}</span>
+            <ul className="mt-1 list-disc pl-5 text-[13px] text-ink-2">{p.pavilhoes.map((v) => <li key={v}>{v}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+      <div>
+        <div className="flex items-center gap-1.5 font-display text-[18px]"><Hammer size={16} className="text-ink-3" /> Fila de construção <span className="text-[12px] text-ink-3">{construir.length} aulas</span></div>
+        <p className="mt-1 text-[12px] text-ink-3">Aulas que você já viu e ainda não têm pavilhão, na ordem da próxima revisão. A primeira é a próxima que vamos montar.</p>
+        <ol className="mt-2 grid gap-1 text-[13px]">
+          {construir.slice(0, 8).map((a, i) => (
+            <li key={`${a.materia}${a.curso}${a.aula}`} className={i === 0 ? "font-semibold text-ink" : "text-ink-2"}>
+              {i + 1}. {a.materia} <span className="text-ink-3">· {a.curso} · aula {a.aula}{a.proxima_revisao ? ` · revisão ${a.proxima_revisao.split("-").reverse().slice(0, 2).join("/")}` : ""}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}

@@ -1,17 +1,19 @@
 import { useEffect, useState } from "react";
-import { Building2, Timer } from "lucide-react";
+import { Building2, Hammer, Timer } from "lucide-react";
 import type { ItemFila } from "../db";
+import { PRONTOS, separar } from "../palacio";
 
 const MINUTOS = 30;
+const rotulo = (i: ItemFila) => (i.aula != null ? `${i.curso ? `${i.curso} · ` : ""}aula ${i.aula}` : i.titulo);
 
-/** Revisões de hoje: 30 min no palácio da memória com as mesmas aulas que estão em revisão no dia. */
+/** Revisões de hoje (19h): percorrer no palácio as aulas da revisão que já têm pavilhão; o resto entra na fila de construção. */
 export default function PalacioDoDia({ fila, onAbrir }: { fila: ItemFila[]; onAbrir: (ids: number[]) => void }) {
   const aulas = fila.filter((i) => i.aula != null || i.curso);
-  const porMateria = new Map<string, ItemFila[]>();
-  for (const i of aulas) porMateria.set(i.materia, [...(porMateria.get(i.materia) ?? []), i]);
+  const { prontas, construir } = separar(aulas);
   const [hora, setHora] = useState(new Date().getHours() * 60 + new Date().getMinutes());
   useEffect(() => { const t = setInterval(() => setHora(new Date().getHours() * 60 + new Date().getMinutes()), 60000); return () => clearInterval(t); }, []);
   const naHora = hora >= 19 * 60 && hora < 19 * 60 + 30;
+  const totalPavilhoes = PRONTOS.reduce((s, p) => s + p.pavilhoes.length, 0);
 
   return (
     <section className="mb-8 rounded-lg border border-line bg-surface p-5">
@@ -20,26 +22,33 @@ export default function PalacioDoDia({ fila, onAbrir }: { fila: ItemFila[]; onAb
         <div className="min-w-0 flex-1">
           <div className="eyebrow">Palácio da memória · 19h00–19h30</div>
           <h2 className="mt-1 font-display text-[22px]">
-            {aulas.length ? <>Hoje: percorrer <span className="text-brass">{aulas.length}</span> {aulas.length === 1 ? "aula" : "aulas"} da revisão</> : "Sem aulas em revisão hoje"}
+            {prontas.length
+              ? <>Hoje: percorrer <span className="text-brass">{prontas.length}</span> {prontas.length === 1 ? "aula" : "aulas"} da revisão</>
+              : "Hoje: nenhuma aula da revisão tem palácio pronto"}
           </h2>
           <p className="mt-0.5 text-[12.5px] text-ink-3">
-            {aulas.length
-              ? "As mesmas aulas que você revisou: construir (máx. 7 lugares novos), percorrer e consertar o que esqueceu."
-              : "Dia livre no palácio: faça só um passeio curto (5 min) pela cidade."}
+            {prontas.length
+              ? "Percorra, faça a prova do pavilhão e conserte as imagens que esqueceu."
+              : `Use os 30 min para percorrer o que já está pronto (${totalPavilhoes} pavilhões) e manter as imagens vivas.`}
           </p>
         </div>
-        <button onClick={() => onAbrir(aulas.map((i) => i.id))}
+        <button onClick={() => onAbrir(prontas.map((i) => i.id))}
           className={`flex items-center gap-1.5 rounded-md px-3.5 py-2 text-[13px] font-semibold ${naHora ? "bg-brand text-brand-ink" : "border border-line text-ink-2 hover:border-brass"}`}>
-          <Timer size={14} /> Abrir palácio ({MINUTOS} min)
+          <Timer size={14} /> {prontas.length ? `Abrir palácio (${MINUTOS} min)` : "Percorrer o que está pronto"}
         </button>
       </div>
-      {porMateria.size > 0 && (
+
+      {prontas.length > 0 && (
         <div className="mt-4 flex flex-wrap gap-2">
-          {[...porMateria].map(([materia, itens]) => (
-            <span key={materia} className="rounded-full border border-line px-3 py-1 text-[12.5px]">
-              {materia} <span className="text-ink-3">· {itens.map((i) => (i.aula != null ? `aula ${i.aula}` : i.titulo)).join(", ")}</span>
-            </span>
-          ))}
+          {prontas.map((i) => <span key={i.id} className="rounded-full border border-brass px-3 py-1 text-[12.5px]">{i.materia} <span className="text-ink-3">· {rotulo(i)}</span></span>)}
+        </div>
+      )}
+      {construir.length > 0 && (
+        <div className="mt-4">
+          <div className="flex items-center gap-1.5 text-[11.5px] uppercase tracking-wide text-ink-3"><Hammer size={12} /> Ainda sem palácio · entram na fila de construção</div>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {construir.map((i) => <span key={i.id} className="rounded-full border border-dashed border-line px-3 py-1 text-[12.5px] text-ink-3">{i.materia} · {rotulo(i)}</span>)}
+          </div>
         </div>
       )}
     </section>

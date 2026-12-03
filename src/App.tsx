@@ -29,6 +29,7 @@ import DiaADia from "./components/DiaADia";
 import { sincronizarApostilas } from "./apostilasAuto";
 import PalacioDoDia from "./components/PalacioDoDia";
 import BlocosAula from "./components/BlocosAula";
+import MapaPalacio from "./components/MapaPalacio";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
@@ -261,6 +262,7 @@ export default function App() {
             {aba === "edital" && <Edital onErro={setErro} />}
             {aba === "questoes" && <Questoes onErro={setErro} pedido={pedidoQuestoes} />}
             {aba === "jurisprudencia" && <Jurisprudencia />}
+            {aba === "jogos" && !palacioIds && <MapaPalacio />}
             {aba === "jogos" && (palacioIds ? <Arena key="palacio-hoje" itemIds={palacioIds.length ? palacioIds : undefined} inicial="cidade" onFim={() => setPalacioIds(null)} /> : <Arena key="todos" />)}
             {aba === "curiosidades" && <Curiosidades onErro={setErro} />}
             {aba === "sites" && <SitesContas materias={materias} onSalvo={salvo} onErro={setErro} />}
