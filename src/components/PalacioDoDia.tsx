@@ -11,14 +11,14 @@ export default function PalacioDoDia({ fila, onAbrir }: { fila: ItemFila[]; onAb
   for (const i of aulas) porMateria.set(i.materia, [...(porMateria.get(i.materia) ?? []), i]);
   const [hora, setHora] = useState(new Date().getHours() * 60 + new Date().getMinutes());
   useEffect(() => { const t = setInterval(() => setHora(new Date().getHours() * 60 + new Date().getMinutes()), 60000); return () => clearInterval(t); }, []);
-  const naHora = hora >= 11 * 60 && hora < 11 * 60 + 30;
+  const naHora = hora >= 19 * 60 && hora < 19 * 60 + 30;
 
   return (
     <section className="mb-8 rounded-lg border border-line bg-surface p-5">
       <div className="flex flex-wrap items-center gap-3">
         <Building2 size={26} className="shrink-0 text-brass" />
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">Palácio da memória · 11h00–11h30</div>
+          <div className="eyebrow">Palácio da memória · 19h00–19h30</div>
           <h2 className="mt-1 font-display text-[22px]">
             {aulas.length ? <>Hoje: percorrer <span className="text-brass">{aulas.length}</span> {aulas.length === 1 ? "aula" : "aulas"} da revisão</> : "Sem aulas em revisão hoje"}
           </h2>
