@@ -11,7 +11,7 @@ import { ORGAOS, casoDeCompetencia, casoDePrazo } from "../../conteudo";
 
 export type Jogo = "lacunas" | "pegadinha" | "numero" | "cidade" | "quem" | "prazos" | "dosimetria";
 export const JOGOS: { id: Jogo; nome: string; icone: typeof Layers; desc: string }[] = [
-  { id: "cidade", nome: "Cidade da memória", icone: Building2, desc: "Uma cidade inteira: cada prédio é uma matéria, e dentro dele o seu loft" },
+  { id: "cidade", nome: "Palácio da memória", icone: Building2, desc: "Seu método principal: cada prédio é uma matéria e, dentro dele, o loft com as notas da apostila" },
   { id: "lacunas", nome: "Lacunas da lei", icone: PenLine, desc: "O texto da lei com palavras-chave em branco" },
   { id: "pegadinha", nome: "Caça à pegadinha", icone: FileQuestion, desc: "Tese certa ou versão adulterada pela banca?" },
   { id: "quem", nome: "Quem julga?", icone: Landmark, desc: "A competência escondida na tese vigente" },
@@ -117,6 +117,7 @@ export default function Arena({ itemIds, sorteio, onFim }: { itemIds?: number[];
       {JOGOS.map((j) => (
         <button key={j.id} onClick={() => setEscolhido(j.id)}
           className={`jogo-palco group flex flex-col items-start gap-2 rounded-2xl p-5 text-left text-[#eef3ee] transition hover:-translate-y-0.5 ${j.id === "cidade" ? "sm:col-span-2 lg:col-span-1 lg:row-span-2" : ""}`}>
+          {j.id === "cidade" && <span className="rounded-full bg-[#e2b553] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#1d241f]">Método principal</span>}
           <j.icone size={j.id === "cidade" ? 44 : 30} className="text-[#e2b553] transition group-hover:scale-110" />
           <div className="font-display text-[19px] font-extrabold">{j.nome}</div>
           <div className="text-[13px] text-white/65">{j.desc}</div>

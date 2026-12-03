@@ -88,3 +88,4 @@
 - Nova aba **Dia a dia** (primeira do menu): anotar em uma linha (vira tarefa, compromisso ou conta), rotina com check, compromissos de hoje/amanhã (com hora de sair), tarefas de hoje com passos, contas dos próximos 10 dias (Paguei), caixa de entrada e sequência de dias. Prévia: docs/prototipos/previa-dia-a-dia.png.
 - 03/12: tiradas do menu (o G7 já oferece): Editais, Questões comentadas, Jurisprudência e Curiosidades; botão "Mostrar mais" removido. Código e dados ficam (lista NO_G7 em src/App.tsx) — para reativar, tirar o id da lista.
 - 03/12: jogo "Número ↔ tese" tirado da Arena e do sorteio da revisão (arquivo NumeroTese.tsx mantido).
+- 03/12: Palácio da memória como método principal: aba renomeada ("Palácio da memória") e selo "Método principal" no card; demais jogos continuam como apoio.

@@ -38,7 +38,7 @@ const ABAS = [
   { id: "treino", rotulo: "Treino escrito e oral", Icone: Mic },
   { id: "edital", rotulo: "Editais TJMG e TJBA", Icone: MapaIcone },
   { id: "questoes", rotulo: "Questões comentadas", Icone: ListChecks },
-  { id: "jogos", rotulo: "Jogos e palácios", Icone: Gamepad2 },
+  { id: "jogos", rotulo: "Palácio da memória", Icone: Gamepad2 },
   { id: "jurisprudencia", rotulo: "Jurisprudência STF/STJ", Icone: Scale },
   { id: "curiosidades", rotulo: "Curiosidades", Icone: Lightbulb },
   { id: "cadastro", rotulo: "Cadastrar", Icone: PlusCircle },
