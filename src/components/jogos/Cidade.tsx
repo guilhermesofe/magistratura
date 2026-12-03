@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
-import { Building2, DoorOpen, X } from "lucide-react";
+import { Building2, DoorOpen, Minus, Plus, X } from "lucide-react";
 import type { Material } from "./Arena";
 import Loft from "./Loft";
 import { galeriaPronta } from "../../palacio";
@@ -58,7 +58,7 @@ export default function Cidade({ m }: { m: Material; onFim?: (e: number, xp: num
   const [erro, setErro] = useState("");
   const [sobre, setSobre] = useState<{ nome: string; x: number; y: number } | null>(null);
   const [escolhido, setEscolhido] = useState<{ predio: Predio; destino: Destino | null } | null>(null);
-  const api = useRef<{ voltar: () => void } | null>(null);
+  const api = useRef<{ voltar: () => void; zoom: (fator: number) => void } | null>(null);
   const [dentro, setDentro] = useState<Destino | null>(null);
 
   useEffect(() => {
@@ -78,7 +78,7 @@ export default function Cidade({ m }: { m: Material; onFim?: (e: number, xp: num
     const sol = new THREE.DirectionalLight(0xfff4e0, 0.55); sol.position.set(0.6, 1, 0.4); cena.add(sol);
     const cam = new THREE.PerspectiveCamera(42, 1, 1, 3000);
     const ctl = new OrbitControls(cam, renderer.domElement);
-    ctl.enableDamping = true; ctl.maxPolarAngle = Math.PI * 0.42; ctl.minDistance = 60; ctl.maxDistance = 650; ctl.screenSpacePanning = false;
+    ctl.enableDamping = true; ctl.maxPolarAngle = Math.PI * 0.42; ctl.minDistance = 25; ctl.maxDistance = 1000; ctl.zoomSpeed = 1.3; ctl.screenSpacePanning = false;
 
     let precisa = true, vivo = true, voo: { a: THREE.Vector3; b: THREE.Vector3; ca: THREE.Vector3; cb: THREE.Vector3; t0: number } | null = null;
     const desenhar = () => { precisa = true; };
@@ -94,7 +94,13 @@ export default function Cidade({ m }: { m: Material; onFim?: (e: number, xp: num
     let inicio = { alvo: new THREE.Vector3(), cam: new THREE.Vector3() };
 
     function voar(alvo: THREE.Vector3, camPara: THREE.Vector3) { voo = { a: ctl.target.clone(), b: alvo, ca: cam.position.clone(), cb: camPara, t0: performance.now() }; }
-    api.current = { voltar: () => voar(inicio.alvo.clone(), inicio.cam.clone()) };
+    // Zoom pelos botões + e −: aproxima/afasta a câmera do ponto que está olhando, dentro dos limites.
+    const zoom = (fator: number) => {
+      const v = cam.position.clone().sub(ctl.target);
+      const d = THREE.MathUtils.clamp(v.length() * fator, ctl.minDistance, ctl.maxDistance);
+      voar(ctl.target.clone(), ctl.target.clone().add(v.setLength(d)));
+    };
+    api.current = { voltar: () => voar(inicio.alvo.clone(), inicio.cam.clone()), zoom };
 
     const carregar = async () => {
       const [lista, gltf] = await Promise.all([
@@ -202,6 +208,12 @@ export default function Cidade({ m }: { m: Material; onFim?: (e: number, xp: num
       {pronta && (
         <div className="absolute left-4 top-4 flex items-center gap-2 rounded-xl bg-[#0f1f1a]/80 px-3 py-2 text-[#eef3ee]">
           <Building2 size={18} className="text-[#e2b553]" /><span className="font-serif font-semibold">Cidade da Magistratura</span>
+        </div>
+      )}
+      {pronta && (
+        <div className="absolute right-4 top-4 flex flex-col overflow-hidden rounded-xl bg-[#0f1f1a]/80 text-[#eef3ee]">
+          <button title="Aproximar (ou role o mouse)" onClick={() => api.current?.zoom(0.7)} className="p-2.5 hover:bg-white/10"><Plus size={18} /></button>
+          <button title="Afastar" onClick={() => api.current?.zoom(1.4)} className="border-t border-white/15 p-2.5 hover:bg-white/10"><Minus size={18} /></button>
         </div>
       )}
       {escolhido && (
