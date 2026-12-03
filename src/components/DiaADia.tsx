@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { Check, ChevronDown, ChevronRight, Flame, Inbox, Plus, Trash2 } from "lucide-react";
 import { dataLocal } from "../sm2";
+import { casaDoDia } from "../casa";
+import { lerPreferencia, salvarPreferencia } from "../db";
 import { diasAte, duracao, inicioDaSemana, interpretar, minutos, passosPara, reais, sequencia, somarDias, deIso, cabeNoDia, type Sugestao } from "../vida";
 import {
   anotarEntrada, compromissosDe, concluirTarefa, contasAbertas, estadosDosDias, excluirTarefa, lerHoraParar, lerMetaFoco, listarEntrada,
@@ -73,6 +75,8 @@ export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
             return fazer(salvarItemRotina({ titulo: m ? m[2] : t, hora: m ? m[1].replace("h", ":").padStart(5, "0") : null, ordem: rotina.length + 1 }));
           }} />
         </Bloco>
+
+        <CasaHoje hoje={hoje} onErro={onErro} />
 
         <Bloco titulo="Compromissos" extra="hoje e amanhã">
           {comps.length === 0 && <Vazio>Nenhum compromisso.</Vazio>}
@@ -220,3 +224,21 @@ function NovoItem({ placeholder, onAdd }: { placeholder: string; onAdd: (t: stri
 }
 
 const Vazio = ({ children }: { children: React.ReactNode }) => <p className="py-2 text-[13px] text-ink-3">{children}</p>;
+
+/** Casa hoje (19h30): exatamente o que fazer no dia, do plano do planner. Marcas salvas por dia. */
+function CasaHoje({ hoje, onErro }: { hoje: string; onErro: (e: string) => void }) {
+  const lista = casaDoDia(hoje);
+  const chave = `casa.${hoje}`;
+  const [feitos, setFeitos] = useState<string[]>([]);
+  useEffect(() => { lerPreferencia(chave).then((v) => setFeitos(v ? JSON.parse(v) : [])).catch(() => {}); }, [chave]);
+  const marcar = (t: string) => {
+    const novo = feitos.includes(t) ? feitos.filter((x) => x !== t) : [...feitos, t];
+    setFeitos(novo);
+    salvarPreferencia(chave, JSON.stringify(novo)).catch((e) => onErro(String(e)));
+  };
+  return (
+    <Bloco titulo="Casa hoje" extra={`19h30 · ${feitos.filter((f) => lista.includes(f)).length}/${lista.length}`}>
+      {lista.map((t) => <Linha key={t} feito={feitos.includes(t)} onMarcar={() => marcar(t)}>{t}</Linha>)}
+    </Bloco>
+  );
+}
