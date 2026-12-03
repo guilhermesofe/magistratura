@@ -79,3 +79,4 @@
 - Migração **141**: marca como estudadas (Data Zero hoje, 1ª revisão amanhã) Penal I e II, Proc. Civil I, Constitucional IV (Intensivo II) e Defesa do Patrimônio Público 1–3 (= Improbidade I–III do G7), só se ainda sem Data Zero; inclui aulas novas Proc. Civil 12, Proc. Penal 13 e 14, Eleitoral 3 e 4 (títulos a conferir; Agrário não existe como matéria no VerLex); grava `g7.ritmo`.
 - `src/ritmo.ts` (+4 testes) e `components/RitmoG7.tsx`: faixa no topo de "Revisões de hoje" com a meta de horas por semana (em 1,5x), semanas restantes e adiantado/atrasado; botão para atualizar as horas que faltam (copiar do G7).
 - Todas as migrações aplicadas em SQLite limpo sem erro; tsc ok; 114 testes.
+- Migração **142**: matéria **Direito Agrário** (fragrância Vetiver) com as 4 aulas do G7 (curso "Direito Agrário"; títulos a conferir). Não está nos editais TJMG/TJBA, então `prioridadeComplementar` = 99 e ela não entra sozinha na aula do dia (regra de `agenda.ts`).
