@@ -15,7 +15,9 @@ export default function RitmoG7({ onErro }: { onErro: (e: string) => void }) {
   if (!c) return null;
 
   const r = calcularRitmo(c, dataLocal());
-  const atrasado = r.folga < -1;
+  // Folga de até uma semana de meta conta como "no ritmo" (as horas só são atualizadas uma vez por semana).
+  const tolerancia = r.porSemana * c.velocidade;
+  const atrasado = r.folga < -tolerancia;
   const salvar = async () => {
     const h = Number(texto.replace(",", "."));
     if (!(h >= 0)) return;
@@ -33,7 +35,7 @@ export default function RitmoG7({ onErro }: { onErro: (e: string) => void }) {
         </div>
         <div className={`mt-0.5 text-[12.5px] ${atrasado ? "font-semibold text-brass" : "text-ink-3"}`}>
           Faltam {Math.round(c.horasRestantes)} h de vídeo · {r.semanas} semanas ·{" "}
-          {Math.abs(r.folga) <= 1 ? "no ritmo" : r.folga > 0 ? `adiantado ${formatarHoras(r.folga)}` : `atrasado ${formatarHoras(-r.folga)}`}
+          {Math.abs(r.folga) <= tolerancia ? "no ritmo" : r.folga > 0 ? `adiantado ${formatarHoras(r.folga)}` : `atrasado ${formatarHoras(-r.folga)}`}
         </div>
       </div>
       {editando ? (
