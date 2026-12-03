@@ -1,0 +1,88 @@
+import { useEffect, useState } from "react";
+import { Check, Coffee, Pause, Play, PlayCircle } from "lucide-react";
+import { openUrl } from "@tauri-apps/plugin-opener";
+import { lerPreferencia, salvarPreferencia } from "../db";
+import { registrarFoco } from "../vidaDb";
+import { dataLocal } from "../sm2";
+
+export const BLOCOS = 5;
+export const MIN_BLOCO = 20; // 30 min de vídeo em 1,5x
+export const MIN_PAUSA = 5;
+export const MINIMO = 2;
+
+type Fase = { tipo: "parado" } | { tipo: "bloco" | "pausa"; fim: number; restante?: number };
+
+/** Aula do G7 de manhã: 5 blocos de 20 min (30 min de vídeo em 1,5x) com pausas de 5 min. */
+export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) {
+  const chave = `aula.blocos.${dataLocal()}`;
+  const [feitos, setFeitos] = useState(0);
+  const [fase, setFase] = useState<Fase>({ tipo: "parado" });
+  const [agora, setAgora] = useState(Date.now());
+
+  useEffect(() => { lerPreferencia(chave).then((v) => setFeitos(Number(v) || 0)).catch((e) => onErro(String(e))); }, [chave]);
+  useEffect(() => { const t = setInterval(() => setAgora(Date.now()), 1000); return () => clearInterval(t); }, []);
+
+  const salvar = async (n: number) => {
+    setFeitos(n);
+    try { await salvarPreferencia(chave, String(n)); } catch (e) { onErro(String(e)); }
+  };
+  const concluirBloco = async () => {
+    const n = Math.min(BLOCOS, feitos + 1);
+    await salvar(n);
+    registrarFoco(MIN_BLOCO).catch(() => {});
+    setFase(n < BLOCOS ? { tipo: "pausa", fim: Date.now() + MIN_PAUSA * 60000 } : { tipo: "parado" });
+  };
+
+  // Tempo acabou
+  const rodando = fase.tipo !== "parado" && fase.restante == null;
+  const seg = fase.tipo === "parado" ? 0 : Math.max(0, Math.round(((fase.restante ?? fase.fim - agora)) / 1000));
+  useEffect(() => {
+    if (!rodando || seg > 0) return;
+    if (fase.tipo === "bloco") concluirBloco();
+    else setFase({ tipo: "parado" });
+  }, [rodando, seg]);
+
+  const comecar = () => setFase({ tipo: "bloco", fim: Date.now() + MIN_BLOCO * 60000 });
+  const pausar = () => fase.tipo !== "parado" && setFase(fase.restante == null ? { ...fase, restante: fase.fim - Date.now() } : { tipo: fase.tipo, fim: Date.now() + fase.restante });
+  const mmss = `${String(Math.floor(seg / 60)).padStart(2, "0")}:${String(seg % 60).padStart(2, "0")}`;
+  const terminou = feitos >= BLOCOS;
+
+  return (
+    <section className="mb-8 rounded-lg border border-line bg-surface p-5">
+      <div className="flex flex-wrap items-center gap-3">
+        <PlayCircle size={26} className="shrink-0 text-brass" />
+        <div className="min-w-0 flex-1">
+          <div className="eyebrow">Aula do G7 · 09h20–11h20 · {MIN_BLOCO} min por bloco em 1,5x</div>
+          <h2 className="mt-1 font-display text-[22px]">
+            {terminou ? "Aula completa. Às 11h30: anotar 3 ideias." : <>Bloco <span className="text-brass">{Math.min(feitos + 1, BLOCOS)}</span> de {BLOCOS}</>}
+          </h2>
+          <p className="mt-0.5 text-[12.5px] text-ink-3">
+            {feitos >= MINIMO || terminou ? "O dia já conta na sequência." : `Dia ruim? ${MINIMO} blocos já contam.`}
+          </p>
+        </div>
+        {fase.tipo !== "parado" ? (
+          <div className="flex items-center gap-2">
+            <span className={`flex items-center gap-1.5 font-display text-[28px] tabular-nums ${fase.tipo === "pausa" ? "text-ink-3" : ""}`}>
+              {fase.tipo === "pausa" && <Coffee size={18} />}{mmss}
+            </span>
+            <button onClick={pausar} title={fase.restante == null ? "Pausar" : "Continuar"} className="rounded-md border border-line p-2">{fase.restante == null ? <Pause size={15} /> : <Play size={15} />}</button>
+            {fase.tipo === "bloco"
+              ? <button onClick={concluirBloco} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-2 text-[13px] font-semibold text-brand-ink"><Check size={14} /> Terminei o bloco</button>
+              : <button onClick={comecar} className="rounded-md bg-brand px-3 py-2 text-[13px] font-semibold text-brand-ink">Pular pausa</button>}
+          </div>
+        ) : !terminou && (
+          <div className="flex gap-2">
+            <button onClick={() => openUrl("https://g7juridico.com.br").catch(() => {})} className="rounded-md border border-line px-3 py-2 text-[13px] text-ink-2 hover:border-brass">Abrir o G7</button>
+            <button onClick={comecar} className="flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink"><Play size={14} /> Começar bloco {feitos + 1}</button>
+          </div>
+        )}
+      </div>
+      <div className="mt-4 flex gap-2">
+        {Array.from({ length: BLOCOS }, (_, i) => (
+          <button key={i} title={i < feitos ? "Desmarcar" : "Marcar como feito"} onClick={() => salvar(i < feitos ? i : i + 1)}
+            className={`h-2.5 flex-1 rounded-full ${i < feitos ? "bg-brass" : i === feitos && fase.tipo === "bloco" ? "bg-brass/40" : "bg-sunken"}`} />
+        ))}
+      </div>
+    </section>
+  );
+}

@@ -28,6 +28,7 @@ import CadernoErros from "./components/CadernoErros";
 import DiaADia from "./components/DiaADia";
 import { sincronizarApostilas } from "./apostilasAuto";
 import PalacioDoDia from "./components/PalacioDoDia";
+import BlocosAula from "./components/BlocosAula";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
@@ -247,6 +248,7 @@ export default function App() {
           )}
           <div key={aba} className="surgir">
             {aba === "dia" && <DiaADia onErro={setErro} />}
+            {aba === "hoje" && <BlocosAula onErro={setErro} />}
             {aba === "hoje" && <RitmoG7 onErro={setErro} />}
             {aba === "hoje" && <PalacioDoDia fila={painel.fila} onAbrir={(ids) => { setPalacioIds(ids); setAba("jogos"); }} />}
             {aba === "hoje" && <CadernoErros onErro={setErro} />}

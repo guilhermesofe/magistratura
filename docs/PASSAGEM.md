@@ -94,3 +94,4 @@
 - 03/12: Biblioteca fora do menu; apostilas ligadas sozinhas ao abrir (1x/dia): comando Rust `listar_apostilas` (padrão %USERPROFILE%\magistratura\verlex\apostilas, ou pref `apostilas.pasta`) + src/apostilasAuto.ts (curso pelo nome do arquivo ou único curso com a aula). scripts/ao-vivo.bat: tauri dev + git pull a cada 30 s para o usuário ver as mudanças ao vivo.
 - 03/12: novo horário (migração 147): erros 9h, aula G7 9h20 (5 blocos), anotar 11h30, trabalho 12h, revisões 18h, palácio 19h (cartão PalacioDoDia 19h–19h30), tarefas Jimmy e casa 19h30, telas 22h30.
 - 03/12: tempo livre 16h–18h (leituras etc.) na Rotina (migração 148).
+- 03/12: contador de blocos da aula (BlocosAula, topo de Revisões de hoje): 5 blocos de 20 min + pausa de 5, salva por dia em pref `aula.blocos.AAAA-MM-DD`, registra 20 min de foco por bloco; mínimo de 2 em dia ruim.
