@@ -67,3 +67,9 @@
 - Usuário: estudo começa às 9h; o VerLex é para **revisões**. O G7 agora tem banco de questões, simulados, caderno de erros, informativos e roteiro.
 - `src/App.tsx`: aba "Programação" virou **"Revisões de hoje"** (primeira e padrão). Abas Questões, Jurisprudência, Editais e Curiosidades ficam **escondidas** (`NO_G7`), sem apagar nada; "Mostrar mais" traz de volta. Botão **"Abrir o G7"** no menu.
 - Apostilas do curso: `verlex/apostilas/` na main (449 PDFs, 15 disciplinas). Ideia seguinte: cartão de revisão a partir de cada erro do G7, com a regra tirada da apostila da aula.
+
+## 03/12/2026 — Caderno de erros do G7 (revisão 1/7/30 dias)
+- Migração **140_erros_g7.sql** (tabela `erros_g7`), registrada em `lib.rs`.
+- `src/erros.ts` (+ `erros.test.ts`, 5 testes): lembrou → 1 → 7 → 30 dias → fixado; esqueceu → volta e revê amanhã; máx. 5 cartões novos/dia; só "não sabia a regra" vira cartão (desatenção/chute ficam só anotados).
+- `src/errosDb.ts` e `src/components/CadernoErros.tsx`: no topo de "Revisões de hoje" — "Hoje: revisar X cartões", cronômetro de 35 min, frente → vira → Lembrei/Esqueci, botão "Anotar erro".
+- Conferir no PC: `cargo check`/`tauri dev` (aqui na nuvem faltam as bibliotecas GTK; tsc e 110 testes passam).

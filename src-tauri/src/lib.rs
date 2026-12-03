@@ -842,6 +842,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/139_manha_9_as_11h30.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 140,
+            description: "caderno de erros do G7 com revisao em 1, 7 e 30 dias",
+            sql: include_str!("../migrations/140_erros_g7.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

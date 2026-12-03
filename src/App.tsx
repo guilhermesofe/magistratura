@@ -23,6 +23,7 @@ import Treino from "./components/Treino";
 import PraticaSentenca from "./components/PraticaSentenca";
 import DesafioDoDia from "./components/DesafioDoDia";
 import { openUrl } from "@tauri-apps/plugin-opener";
+import CadernoErros from "./components/CadernoErros";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
@@ -241,6 +242,7 @@ export default function App() {
             </div>
           )}
           <div key={aba} className="surgir">
+            {aba === "hoje" && <CadernoErros onErro={setErro} />}
             {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} onAtualizar={recarregar}
               onQuestoes={(p) => { setPedidoQuestoes(p); setAba("questoes"); }} onAviso={setAviso} />}
             {aba === "desafio" && <DesafioDoDia onErro={setErro} />}
