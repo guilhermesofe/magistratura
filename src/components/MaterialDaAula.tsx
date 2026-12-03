@@ -7,7 +7,7 @@ import { MATERIAL } from "../materiais";
 import { EXTENSOES } from "../nomes";
 import Visualizador from "./Visualizador";
 
-/** Apostila, slide, contos, músicas e imagens guardados no VerLex para uma aula. */
+/** Apostila, slide, contos, músicas e imagens guardados no Prumo para uma aula. */
 export default function MaterialDaAula({ itemId, titulo, onErro, abrirPrimeiro = false }: {
   itemId: number; titulo: string; onErro: (e: string) => void; abrirPrimeiro?: boolean;
 }) {
@@ -71,7 +71,7 @@ export default function MaterialDaAula({ itemId, titulo, onErro, abrirPrimeiro =
               </button>
               {confirmar === a.id ? (
                 <span className="flex items-center gap-2 text-[12.5px]">
-                  <span className="text-ink-3">Remover do VerLex?</span>
+                  <span className="text-ink-3">Remover do Prumo?</span>
                   <button onClick={() => remover(a)} className="font-semibold text-q1">Remover</button>
                   <button onClick={() => setConfirmar(null)} className="text-ink-3 hover:text-ink">Cancelar</button>
                 </span>

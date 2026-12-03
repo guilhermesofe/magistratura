@@ -63,7 +63,7 @@ export default function ProvaPavilhao({ galeria, pavilhao, obras, material, jogo
         {/* cabeçalho */}
         <header style={{ textAlign: E.centro ? "center" : "left", marginBottom: "1.1em",
           ...(E.centro ? { borderTop: `3px double ${E.acento}`, borderBottom: `3px double ${E.acento}`, padding: "0.5em 0" } : estilo === "ficha" ? { borderLeft: `5px solid ${E.acento}`, paddingLeft: "0.7em" } : { paddingBottom: "0.3em" }) }}>
-          <div style={{ fontSize: "0.68em", letterSpacing: "0.18em", textTransform: "uppercase", color: E.acento, opacity: 0.9 }}>{estilo === "caderno" ? "Prova de saída" : "VerLex · Prova de saída do pavilhão"}</div>
+          <div style={{ fontSize: "0.68em", letterSpacing: "0.18em", textTransform: "uppercase", color: E.acento, opacity: 0.9 }}>{estilo === "caderno" ? "Prova de saída" : "Prumo · Prova de saída do pavilhão"}</div>
           <div style={{ fontFamily: E.titulo, fontSize: estilo === "caderno" ? "1.45em" : "1.3em", fontWeight: 700, lineHeight: 1.2, margin: "0.15em 0", color: estilo === "caderno" ? E.acento : tinta }}>{pavilhao.split(" · ")[1] ?? pavilhao}</div>
           <div style={{ fontSize: "0.78em", opacity: 0.75 }}>{galeria} · {pavilhao.split(" · ")[0]}</div>
           <div style={{ display: "flex", justifyContent: E.centro ? "center" : "space-between", gap: "1.5em", fontSize: "0.74em", marginTop: "0.45em", opacity: 0.8 }}>

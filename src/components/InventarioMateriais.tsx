@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { CheckCircle2, FileText, Presentation, XCircle } from "lucide-react";
 import { inventarioMateriais, type LinhaInventario } from "../db";
 
-/** Quais aulas de cada curso já têm apostila e slide no VerLex e quais ainda estão sem. */
+/** Quais aulas de cada curso já têm apostila e slide no Prumo e quais ainda estão sem. */
 export default function InventarioMateriais({ onErro }: { onErro: (e: string) => void }) {
   const [linhas, setLinhas] = useState<LinhaInventario[] | null>(null);
   const [curso, setCurso] = useState("");

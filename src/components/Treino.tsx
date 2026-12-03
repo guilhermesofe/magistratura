@@ -44,7 +44,7 @@ export default function Treino({ onErro }: { onErro: (e: string) => void }) {
       <h1 className="mt-1 font-display text-[30px] font-normal tracking-tight">Treino de prova escrita e oral</h1>
       <p className="mt-1 max-w-2xl text-[13.5px] leading-relaxed text-ink-3">
         Uma questão discursiva e um ponto oral com três perguntas, das aulas que você já viu, girando as matérias.
-        A banca do VerLex corrige comparando sua resposta com o espelho da apostila: pontos-chave (aceita sinônimos e
+        A banca do Prumo corrige comparando sua resposta com o espelho da apostila: pontos-chave (aceita sinônimos e
         outras palavras), fundamento legal, jurisprudência, estrutura, linguagem e tempo, e explica cada erro.
       </p>
       <div className="mt-3 flex flex-wrap gap-2 text-[12.5px]">
@@ -54,7 +54,7 @@ export default function Treino({ onErro }: { onErro: (e: string) => void }) {
       </div>
 
       {!dia ? null : !dia.escrita && !dia.oral.length ? (
-        <p className="mt-10 text-[14px] text-ink-3">Nenhuma pergunta ainda. Coloque o arquivo <b>verlex-treino-v2.json</b> na pasta Downloads e abra o VerLex de novo.</p>
+        <p className="mt-10 text-[14px] text-ink-3">Nenhuma pergunta ainda. Coloque o arquivo <b>verlex-treino-v2.json</b> na pasta Downloads e abra o Prumo de novo.</p>
       ) : (
         <div className="mt-8 flex flex-col gap-12">
           {dia.escrita && <Escrita q={dia.escrita} hoje={hoje} onFeito={carregar} onErro={onErro} />}
@@ -114,7 +114,7 @@ function Escrita({ q, hoje, onFeito, onErro }: { q: QuestaoTreino; hoje: string;
     <section>
       <div className="eyebrow mb-2 flex items-center gap-1.5"><PenLine size={12} className="text-brass" /> Questão discursiva do dia · {q.materia} · vale 2,5</div>
       <p className="font-display text-[19px] leading-relaxed">{q.enunciado}</p>
-      <p className="mt-1.5 text-[12px] text-ink-3">Na prova: cerca de 1 hora por questão, só com legislação sem anotação. Use o Vade Mecum do VerLex.</p>
+      <p className="mt-1.5 text-[12px] text-ink-3">Na prova: cerca de 1 hora por questão, só com legislação sem anotação. Use o Vade Mecum do Prumo.</p>
       <div className="mt-2 flex flex-wrap items-center gap-3 text-[12px] text-ink-3">
         <span>Folha de resposta:</span>
         <label>linhas <select value={folha.linhas} onChange={(e) => mudarFolha({ ...folha, linhas: Number(e.target.value) })} className="rounded border border-line bg-surface px-1">{[15, 20, 25, 30, 40, 60].map((n) => <option key={n}>{n}</option>)}</select></label>

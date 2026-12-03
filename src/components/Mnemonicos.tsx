@@ -7,7 +7,7 @@ export function CartaoMnemonico({ m }: { m: Mnemonico }) {
     <div className="rounded-md border border-line bg-surface p-3.5">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <span className="text-[12.5px] text-ink-3">{m.tema}</span>
-        <span className="text-[10.5px] uppercase tracking-wide text-ink-3">{m.origem === "C" ? "consagrado" : "sugestão do VerLex"}</span>
+        <span className="text-[10.5px] uppercase tracking-wide text-ink-3">{m.origem === "C" ? "consagrado" : "sugestão do Prumo"}</span>
       </div>
       <div className="mt-1 font-display text-[22px] leading-tight text-brass">{m.sigla}</div>
       <p className="mt-1.5 text-[13.5px] leading-relaxed text-ink-2">{m.significado}</p>

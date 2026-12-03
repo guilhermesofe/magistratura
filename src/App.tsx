@@ -1,6 +1,6 @@
 import { abrirVadeMecum } from "./components/BotaoVadeMecum";
 import { useCallback, useEffect, useState } from "react";
-import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Mic, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2 } from "lucide-react";
+import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Mic, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import {
@@ -25,11 +25,13 @@ import DesafioDoDia from "./components/DesafioDoDia";
 import { openUrl } from "@tauri-apps/plugin-opener";
 import RitmoG7 from "./components/RitmoG7";
 import CadernoErros from "./components/CadernoErros";
+import DiaADia from "./components/DiaADia";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
-type Aba = "desafio" | "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital" | "treino" | "jurisprudencia" | "jogos";
+type Aba = "dia" | "desafio" | "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital" | "treino" | "jurisprudencia" | "jogos";
 const ABAS = [
+  { id: "dia", rotulo: "Dia a dia", Icone: Sun },
   { id: "hoje", rotulo: "Revisões de hoje", Icone: LayoutDashboard },
   { id: "desafio", rotulo: "Meta do Dia", Icone: Target },
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
@@ -44,7 +46,7 @@ const ABAS = [
   { id: "sites", rotulo: "Sites e contas", Icone: Globe },
 ] as const;
 // O G7 já tem questões, simulados, informativos e o roteiro: essas abas ficam escondidas (nada é apagado).
-// O VerLex fica focado em revisões. "Mostrar mais" no fim do menu traz as abas de volta.
+// O Prumo fica focado em revisões. "Mostrar mais" no fim do menu traz as abas de volta.
 const NO_G7 = new Set<string>(["questoes", "jurisprudencia", "edital", "curiosidades"]);
 
 export interface Painel {
@@ -243,6 +245,7 @@ export default function App() {
             </div>
           )}
           <div key={aba} className="surgir">
+            {aba === "dia" && <DiaADia onErro={setErro} />}
             {aba === "hoje" && <RitmoG7 onErro={setErro} />}
             {aba === "hoje" && <CadernoErros onErro={setErro} />}
             {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} onAtualizar={recarregar}

@@ -82,3 +82,7 @@
 - Migração **142**: matéria **Direito Agrário** (fragrância Vetiver) com as 4 aulas do G7 (curso "Direito Agrário"; títulos a conferir). Não está nos editais TJMG/TJBA, então `prioridadeComplementar` = 99 e ela não entra sozinha na aula do dia (regra de `agenda.ts`).
 - Migração **143**: aulas do G7 que faltavam — Constitucional 12–15 e Proc. Civil 11 (Intensivo II), Ambiental 8, Eleitoral 1–2, Pessoa com Deficiência e Pessoa Idosa (cursos de Direitos Humanos). Trabalho e Processo do Trabalho ficam fora por decisão do usuário. Confirmado pelo usuário: Improbidade (Intensivo II do G7) e Defesa do Patrimônio Público são o mesmo conteúdo — no VerLex fica um só curso de 7 aulas.
 - Migração **144**: títulos de Constitucional 13 e 15 e Proc. Civil 12 (Intensivo II). PDFs (roteiros e slides) em `verlex/apostilas/` neste ramo — anexar no app pela aula.
+
+## 03/12/2026 — Nome Prumo e tela "Dia a dia"
+- App renomeado para **Prumo** (logo de fio de prumo, título, textos). Identificador `br.verlex.app` e banco `verlex.db` mantidos para não perder dados.
+- Nova aba **Dia a dia** (primeira do menu): anotar em uma linha (vira tarefa, compromisso ou conta), rotina com check, compromissos de hoje/amanhã (com hora de sair), tarefas de hoje com passos, contas dos próximos 10 dias (Paguei), caixa de entrada e sequência de dias. Prévia: docs/prototipos/previa-dia-a-dia.png.

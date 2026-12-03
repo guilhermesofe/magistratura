@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "VerLex",
+  "productName": "Prumo",
   "version": "0.1.0",
   "identifier": "br.verlex.app",
   "build": {
@@ -11,7 +11,7 @@
   },
   "app": {
     "windows": [
-      { "title": "VerLex · Software Jurídico", "width": 1280, "height": 860, "minWidth": 900, "minHeight": 640 }
+      { "title": "Prumo", "width": 1280, "height": 860, "minWidth": 900, "minHeight": 640 }
     ],
     "security": { "csp": null }
   },

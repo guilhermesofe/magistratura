@@ -58,7 +58,7 @@ export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
       const r = await importarLote(materiaId, curso, escolhidos);
       setRelatorio(r);
       recarregarAulas();
-      onSalvo(`${r.ligados.length} ${r.ligados.length === 1 ? "arquivo guardado" : "arquivos guardados"} no VerLex.`);
+      onSalvo(`${r.ligados.length} ${r.ligados.length === 1 ? "arquivo guardado" : "arquivos guardados"} no Prumo.`);
     } catch (e) {
       onErro(String(e));
     } finally {
@@ -78,7 +78,7 @@ export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
       {inventario && <div className="mt-4"><InventarioMateriais onErro={onErro} /></div>}
       {!inventario && <>
       <p className="mb-8 mt-2 max-w-xl text-[14px] leading-relaxed text-ink-2">
-        Os arquivos são copiados para dentro do VerLex e abrem no próprio programa, mesmo sem internet.
+        Os arquivos são copiados para dentro do Prumo e abrem no próprio programa, mesmo sem internet.
         Selecione vários de uma vez: cada <span className="font-medium text-ink">Aula_N.pdf</span> e{" "}
         <span className="font-medium text-ink">Slide_N.pdf</span> vai para a aula N do curso escolhido. Contos, músicas
         e mapas mentais sem número no nome são adicionados pela própria aula, em <span className="font-medium text-ink">Material da aula</span>.

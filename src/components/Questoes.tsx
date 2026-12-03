@@ -24,7 +24,7 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
   useEffect(() => { carregar(); }, []);
 
   async function importar() {
-    const caminho = await open({ multiple: false, filters: [{ name: "Pacote VerLex", extensions: ["json"] }] });
+    const caminho = await open({ multiple: false, filters: [{ name: "Pacote Prumo", extensions: ["json"] }] });
     if (typeof caminho !== "string") return;
     setImportando(true);
     try {

@@ -7,7 +7,7 @@ import { Building2, DoorOpen, X } from "lucide-react";
 import type { Material } from "./Arena";
 import Loft from "./Loft";
 
-/** O ambiente do VerLex: uma cidade pronta, vista de cima; cada prédio é uma área e dentro dele fica o loft. */
+/** O ambiente do Prumo: uma cidade pronta, vista de cima; cada prédio é uma área e dentro dele fica o loft. */
 
 interface Predio { id: number; x0: number; x1: number; z0: number; z1: number; h: number; area: number }
 interface Destino { nome: string; tipo: "materia" | "area"; loft?: string }

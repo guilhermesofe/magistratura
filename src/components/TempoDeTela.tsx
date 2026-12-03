@@ -3,7 +3,7 @@ import { Pause, Play, RotateCcw } from "lucide-react";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { dataLocal } from "../sm2";
 
-// Relógio de estudo: só soma com a janela do VerLex visível E em foco (minimizado ou com outro
+// Relógio de estudo: só soma com a janela do Prumo visível E em foco (minimizado ou com outro
 // programa na frente, para sozinho) e pode ser pausado/continuado à mão. Fica sempre à vista.
 const PREFIXO = "tempo_tela:";
 const CHAVE_PAUSA = "tempo_tela_pausado";
@@ -113,7 +113,7 @@ export default function TempoDeTela() {
   return (
     <div
       className="fixed bottom-5 right-5 z-[60] flex select-none items-center gap-3 rounded-2xl border border-brass/40 bg-ink/90 py-2 pl-4 pr-2 text-paper shadow-[0_10px_30px_rgba(0,0,0,0.35)] backdrop-blur-md"
-      title={`Tempo com o VerLex na tela hoje. Só conta com a janela visível e em foco. Total: ${horas(total)}`}
+      title={`Tempo com o Prumo na tela hoje. Só conta com a janela visível e em foco. Total: ${horas(total)}`}
     >
       <span className="relative flex h-2.5 w-2.5">
         {contando && <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brass opacity-60" />}

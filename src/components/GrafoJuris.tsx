@@ -374,7 +374,7 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
   }
 
   async function importar() {
-    const c = await open({ multiple: false, filters: [{ name: "Pacote de jurisprudência do VerLex", extensions: ["json"] }] });
+    const c = await open({ multiple: false, filters: [{ name: "Pacote de jurisprudência do Prumo", extensions: ["json"] }] });
     if (!c) return;
     try {
       const r = await importarJuris(c as string);

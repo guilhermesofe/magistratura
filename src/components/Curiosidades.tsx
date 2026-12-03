@@ -20,7 +20,7 @@ export default function Curiosidades({ onErro }: { onErro: (e: string) => void }
   useEffect(() => { carregar(); }, []);
 
   async function importar() {
-    const caminho = await open({ multiple: false, filters: [{ name: "Pacote VerLex", extensions: ["json"] }] });
+    const caminho = await open({ multiple: false, filters: [{ name: "Pacote Prumo", extensions: ["json"] }] });
     if (typeof caminho !== "string") return;
     setImportando(true);
     try {

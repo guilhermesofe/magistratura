@@ -3,7 +3,7 @@ import { MonitorPlay } from "lucide-react";
 import { salvarLinkG7, type ItemFila } from "../db";
 import { SITES, abrirSite, enderecoDoSite } from "../sites";
 
-/** Videoaula da aula no G7 Jurídico, aberta na janela do VerLex. */
+/** Videoaula da aula no G7 Jurídico, aberta na janela do Prumo. */
 export default function VideoaulaG7({ item, onErro }: { item: ItemFila; onErro: (e: string) => void }) {
   const [link, setLink] = useState(item.link_g7);
   const [aviso, setAviso] = useState<string | null>(null);

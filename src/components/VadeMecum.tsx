@@ -114,7 +114,7 @@ export default function VadeMecum({ embutido = false }: { embutido?: boolean } =
           <Simbolo size={28} className="text-brass" />
           <div className="leading-none">
             <div className="font-display text-[17px] uppercase tracking-[0.22em]">Vade Mecum</div>
-            <div className="mt-1 text-[8.5px] font-semibold uppercase tracking-[0.28em] text-brass">VerLex · Software Jurídico</div>
+            <div className="mt-1 text-[8.5px] font-semibold uppercase tracking-[0.28em] text-brass">Prumo · Estudo e vida</div>
           </div>
         </div>
         <label className="relative mx-4 mt-4">
@@ -263,7 +263,7 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
     }
   }, [lei.id, lei.url]);
 
-  /** Site oficial fora do ar ou que monta o texto só no navegador: usa a cópia que vem com o VerLex, se houver. */
+  /** Site oficial fora do ar ou que monta o texto só no navegador: usa a cópia que vem com o Prumo, se houver. */
   async function usarCopiaDoVerLex(): Promise<boolean> {
     try {
       const r = await fetch(`/leis/${lei.id}.html`);
