@@ -848,6 +848,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/140_erros_g7.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 141,
+            description: "G7: aulas ja assistidas, aulas novas e ritmo ate 25/05/2027",
+            sql: include_str!("../migrations/141_g7_aulas_vistas_e_novas.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

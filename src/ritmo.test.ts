@@ -1,0 +1,26 @@
+import { describe, expect, it } from "vitest";
+import { calcularRitmo, formatarHoras } from "./ritmo";
+
+const base = { fim: "2027-05-25", base: "2026-12-02", horasBase: 343, horasRestantes: 343, velocidade: 1.5 };
+
+describe("ritmo até o fim do G7", () => {
+  it("no dia do levantamento: ~25 semanas, ~9h por semana em 1,5x", () => {
+    const r = calcularRitmo(base, "2026-12-02");
+    expect(r.semanas).toBe(25);
+    expect(r.porSemana).toBeCloseTo(343 / 1.5 / 25, 5);
+    expect(r.folga).toBeCloseTo(0, 5);
+  });
+  it("sem assistir nada por 4 semanas fica atrasado", () => {
+    const r = calcularRitmo(base, "2026-12-30");
+    expect(r.folga).toBeLessThan(0);
+    expect(r.porSemana).toBeGreaterThan(343 / 1.5 / 25);
+  });
+  it("adiantado quando faltam menos horas que o esperado", () => {
+    expect(calcularRitmo({ ...base, horasRestantes: 300 }, "2026-12-09").folga).toBeGreaterThan(0);
+  });
+  it("formata horas", () => {
+    expect(formatarHoras(0.75)).toBe("45 min");
+    expect(formatarHoras(9.15)).toBe("9h09");
+    expect(formatarHoras(2)).toBe("2h");
+  });
+});

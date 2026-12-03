@@ -73,3 +73,9 @@
 - `src/erros.ts` (+ `erros.test.ts`, 5 testes): lembrou → 1 → 7 → 30 dias → fixado; esqueceu → volta e revê amanhã; máx. 5 cartões novos/dia; só "não sabia a regra" vira cartão (desatenção/chute ficam só anotados).
 - `src/errosDb.ts` e `src/components/CadernoErros.tsx`: no topo de "Revisões de hoje" — "Hoje: revisar X cartões", cronômetro de 35 min, frente → vira → Lembrei/Esqueci, botão "Anotar erro".
 - Conferir no PC: `cargo check`/`tauri dev` (aqui na nuvem faltam as bibliotecas GTK; tsc e 110 testes passam).
+
+## 03/12/2026 — Ritmo até o fim do G7 e programação ajustada ao portal
+- Levantamento do portal do G7 (02/12): acesso até **25/05/2027**; 41 de 986 vídeos vistos (~4%); faltam ~193 h (Intensivo II) + ~150 h (Complementares, parcial).
+- Migração **141**: marca como estudadas (Data Zero hoje, 1ª revisão amanhã) Penal I e II, Proc. Civil I, Constitucional IV (Intensivo II) e Defesa do Patrimônio Público 1–3 (= Improbidade I–III do G7), só se ainda sem Data Zero; inclui aulas novas Proc. Civil 12, Proc. Penal 13 e 14, Eleitoral 3 e 4 (títulos a conferir; Agrário não existe como matéria no VerLex); grava `g7.ritmo`.
+- `src/ritmo.ts` (+4 testes) e `components/RitmoG7.tsx`: faixa no topo de "Revisões de hoje" com a meta de horas por semana (em 1,5x), semanas restantes e adiantado/atrasado; botão para atualizar as horas que faltam (copiar do G7).
+- Todas as migrações aplicadas em SQLite limpo sem erro; tsc ok; 114 testes.
