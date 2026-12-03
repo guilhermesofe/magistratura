@@ -6,13 +6,13 @@ import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 
 export const BLOCOS = 5;
-export const MIN_BLOCO = 20; // 30 min de vídeo em 1,5x
-export const MIN_PAUSA = 5;
+export const MIN_BLOCO = 30; // bloco do G7 em velocidade normal
+export const MIN_PAUSA = 3;
 export const MINIMO = 2;
 
 type Fase = { tipo: "parado" } | { tipo: "bloco" | "pausa"; fim: number; restante?: number };
 
-/** Aula do G7 de manhã: 5 blocos de 20 min (30 min de vídeo em 1,5x) com pausas de 5 min. */
+/** Aula do G7 de manhã: 5 blocos de 30 min com pausas de 3 min. */
 export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) {
   const chave = `aula.blocos.${dataLocal()}`;
   const [feitos, setFeitos] = useState(0);
@@ -52,9 +52,9 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
       <div className="flex flex-wrap items-center gap-3">
         <PlayCircle size={26} className="shrink-0 text-brass" />
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">Aula do G7 · 09h20–11h20 · {MIN_BLOCO} min por bloco em 1,5x</div>
+          <div className="eyebrow">Aula do G7 · 09h00–11h45 · {MIN_BLOCO} min por bloco, pausa de {MIN_PAUSA}</div>
           <h2 className="mt-1 font-display text-[22px]">
-            {terminou ? "Aula completa. Às 11h30: anotar 3 ideias." : <>Bloco <span className="text-brass">{Math.min(feitos + 1, BLOCOS)}</span> de {BLOCOS}</>}
+            {terminou ? "Aula completa. Agora: anotar 3 ideias (até 12h)." : <>Bloco <span className="text-brass">{Math.min(feitos + 1, BLOCOS)}</span> de {BLOCOS}</>}
           </h2>
           <p className="mt-0.5 text-[12.5px] text-ink-3">
             {feitos >= MINIMO || terminou ? "O dia já conta na sequência." : `Dia ruim? ${MINIMO} blocos já contam.`}
