@@ -878,6 +878,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/145_rotina_palacio.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 146,
+            description: "rotina: tira a caminhada",
+            sql: include_str!("../migrations/146_rotina_sem_caminhada.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

@@ -90,3 +90,4 @@
 - 03/12: jogo "Número ↔ tese" tirado da Arena e do sorteio da revisão (arquivo NumeroTese.tsx mantido).
 - 03/12: Palácio da memória como método principal: aba renomeada ("Palácio da memória") e selo "Método principal" no card; demais jogos continuam como apoio.
 - 03/12: Palácio da memória diário (30 min, 11h–11h30) com as aulas da revisão do dia: cartão PalacioDoDia em "Revisões de hoje" (abre a Cidade só com essas aulas; Arena ganhou prop `inicial`) e item na Rotina (migração 145).
+- 03/12: caminhada tirada da Rotina (migração 146). Prévias: previa-palacio-do-dia.png, previa-rotina.png.
