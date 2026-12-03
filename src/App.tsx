@@ -26,6 +26,7 @@ import { openUrl } from "@tauri-apps/plugin-opener";
 import RitmoG7 from "./components/RitmoG7";
 import CadernoErros from "./components/CadernoErros";
 import DiaADia from "./components/DiaADia";
+import { sincronizarApostilas } from "./apostilasAuto";
 import PalacioDoDia from "./components/PalacioDoDia";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
@@ -48,7 +49,7 @@ const ABAS = [
 ] as const;
 // O G7 já tem questões, simulados, informativos e o roteiro: essas abas ficam escondidas (nada é apagado).
 // O Prumo fica focado em revisões. "Mostrar mais" no fim do menu traz as abas de volta.
-const NO_G7 = new Set<string>(["questoes", "jurisprudencia", "edital", "curiosidades"]);
+const NO_G7 = new Set<string>(["biblioteca", "questoes", "jurisprudencia", "edital", "curiosidades"]);
 
 export interface Painel {
   fila: ItemFila[];
@@ -107,6 +108,8 @@ export default function App() {
 
   useEffect(() => {
     recarregar();
+    // Apostilas da pasta do PC entram sozinhas nas aulas (alimentam o palácio e os jogos)
+    sincronizarApostilas().then((n) => { if (n) { setAviso(`${n} apostilas novas ligadas às aulas.`); recarregar(); } }).catch(() => {});
     // Pacotes baixados (biblioteca, questões, curiosidades) entram sozinhos ao abrir o app
     importarPacotesDoDownloads()
       .then((msg) => { if (msg) { setAviso(msg); recarregar(); } })

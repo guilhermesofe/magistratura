@@ -260,3 +260,31 @@ pub fn salvar_audio(app: AppHandle, request: tauri::ipc::Request<'_>) -> Result<
     fs::write(pasta_pdfs(&app)?.join(&nome), bytes).map_err(|e| e.to_string())?;
     Ok(nome)
 }
+
+/// PDFs da pasta de apostilas (com subpastas por matéria). Sem pasta informada, usa
+/// <pasta do usuário>/magistratura/verlex/apostilas, onde fica o clone do repositório.
+/// Devolve pares [subpasta da matéria, caminho completo].
+#[tauri::command]
+pub fn listar_apostilas(pasta: Option<String>) -> Vec<(String, String)> {
+    let raiz = match pasta {
+        Some(p) if !p.trim().is_empty() => PathBuf::from(p),
+        _ => {
+            let casa = std::env::var("USERPROFILE").or_else(|_| std::env::var("HOME")).unwrap_or_default();
+            PathBuf::from(casa).join("magistratura").join("verlex").join("apostilas")
+        }
+    };
+    let mut saida = Vec::new();
+    let Ok(materias) = fs::read_dir(&raiz) else { return saida };
+    for m in materias.flatten() {
+        let caminho = m.path();
+        if !caminho.is_dir() { continue; }
+        let nome = m.file_name().to_string_lossy().to_string();
+        let Ok(arquivos) = fs::read_dir(&caminho) else { continue };
+        for a in arquivos.flatten() {
+            let p = a.path();
+            let eh_pdf = p.extension().map(|e| e.to_string_lossy().eq_ignore_ascii_case("pdf")).unwrap_or(false);
+            if p.is_file() && eh_pdf { saida.push((nome.clone(), p.to_string_lossy().to_string())); }
+        }
+    }
+    saida
+}

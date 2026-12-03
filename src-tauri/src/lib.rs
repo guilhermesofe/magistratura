@@ -901,6 +901,7 @@ pub fn run() {
             arquivos::importar_pdf,
             arquivos::ler_pdf,
             arquivos::ano_do_pdf,
+            arquivos::listar_apostilas,
             arquivos::caminho_pdf,
             arquivos::renomear_pdf,
             arquivos::excluir_pdf,
