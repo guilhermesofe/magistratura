@@ -890,6 +890,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/147_rotina_horarios_novos.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 148,
+            description: "rotina: tempo livre das 16h as 18h",
+            sql: include_str!("../migrations/148_rotina_tempo_livre.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

@@ -93,3 +93,4 @@
 - 03/12: caminhada tirada da Rotina (migração 146). Prévias: previa-palacio-do-dia.png, previa-rotina.png.
 - 03/12: Biblioteca fora do menu; apostilas ligadas sozinhas ao abrir (1x/dia): comando Rust `listar_apostilas` (padrão %USERPROFILE%\magistratura\verlex\apostilas, ou pref `apostilas.pasta`) + src/apostilasAuto.ts (curso pelo nome do arquivo ou único curso com a aula). scripts/ao-vivo.bat: tauri dev + git pull a cada 30 s para o usuário ver as mudanças ao vivo.
 - 03/12: novo horário (migração 147): erros 9h, aula G7 9h20 (5 blocos), anotar 11h30, trabalho 12h, revisões 18h, palácio 19h (cartão PalacioDoDia 19h–19h30), tarefas Jimmy e casa 19h30, telas 22h30.
+- 03/12: tempo livre 16h–18h (leituras etc.) na Rotina (migração 148).
