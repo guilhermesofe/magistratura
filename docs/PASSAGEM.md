@@ -87,3 +87,4 @@
 - App renomeado para **Prumo** (logo de fio de prumo, título, textos). Identificador `br.verlex.app` e banco `verlex.db` mantidos para não perder dados.
 - Nova aba **Dia a dia** (primeira do menu): anotar em uma linha (vira tarefa, compromisso ou conta), rotina com check, compromissos de hoje/amanhã (com hora de sair), tarefas de hoje com passos, contas dos próximos 10 dias (Paguei), caixa de entrada e sequência de dias. Prévia: docs/prototipos/previa-dia-a-dia.png.
 - 03/12: tiradas do menu (o G7 já oferece): Editais, Questões comentadas, Jurisprudência e Curiosidades; botão "Mostrar mais" removido. Código e dados ficam (lista NO_G7 em src/App.tsx) — para reativar, tirar o id da lista.
+- 03/12: jogo "Número ↔ tese" tirado da Arena e do sorteio da revisão (arquivo NumeroTese.tsx mantido).

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Building2, FileQuestion, Gavel, Hourglass, KeyRound, Landmark, Layers, PenLine } from "lucide-react";
+import { Building2, FileQuestion, Gavel, Hourglass, Landmark, Layers, PenLine } from "lucide-react";
 import { aulasVistas, conteudoDe, embaralhar, jurisVigentes, type AulaVista, type ConteudoAula, type JurisJogo } from "../../conteudo";
 import Lacunas, { dispositivosDe, type Dispositivo } from "./Lacunas";
 import Pegadinha, { type Tese } from "./Pegadinha";
@@ -14,7 +14,6 @@ export const JOGOS: { id: Jogo; nome: string; icone: typeof Layers; desc: string
   { id: "cidade", nome: "Cidade da memória", icone: Building2, desc: "Uma cidade inteira: cada prédio é uma matéria, e dentro dele o seu loft" },
   { id: "lacunas", nome: "Lacunas da lei", icone: PenLine, desc: "O texto da lei com palavras-chave em branco" },
   { id: "pegadinha", nome: "Caça à pegadinha", icone: FileQuestion, desc: "Tese certa ou versão adulterada pela banca?" },
-  { id: "numero", nome: "Número ↔ tese", icone: KeyRound, desc: "Abra o cofre com o número da súmula ou do tema" },
   { id: "quem", nome: "Quem julga?", icone: Landmark, desc: "A competência escondida na tese vigente" },
   { id: "prazos", nome: "Prazos relâmpago", icone: Hourglass, desc: "O prazo some do dispositivo: quantos dias?" },
   { id: "dosimetria", nome: "Dosimetria relâmpago", icone: Gavel, desc: "Pena-base, intermediária e definitiva contra o relógio" },
@@ -80,7 +79,7 @@ export default function Arena({ itemIds, sorteio, onFim }: { itemIds?: number[];
       lacunas: d.length >= 3, pegadinha: tesesDe(m).length >= 4, numero: m.juris.length >= 8,
       quem: quemJulga(m).length >= 4, prazos: prazos(m).length >= 4,
     };
-    const ok = embaralhar<Jogo>(["lacunas", "pegadinha", "numero", "quem", "prazos"]).filter((j) => tem[j]);
+    const ok = embaralhar<Jogo>(["lacunas", "pegadinha", "quem", "prazos"]).filter((j) => tem[j]);
     return (ok.length ? ok : ["dosimetria" as Jogo]).slice(0, sorteio);
   }, [sorteio, m]);
   const [passo, setPasso] = useState(0);
