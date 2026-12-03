@@ -89,3 +89,4 @@
 - 03/12: tiradas do menu (o G7 já oferece): Editais, Questões comentadas, Jurisprudência e Curiosidades; botão "Mostrar mais" removido. Código e dados ficam (lista NO_G7 em src/App.tsx) — para reativar, tirar o id da lista.
 - 03/12: jogo "Número ↔ tese" tirado da Arena e do sorteio da revisão (arquivo NumeroTese.tsx mantido).
 - 03/12: Palácio da memória como método principal: aba renomeada ("Palácio da memória") e selo "Método principal" no card; demais jogos continuam como apoio.
+- 03/12: Palácio da memória diário (30 min, 11h–11h30) com as aulas da revisão do dia: cartão PalacioDoDia em "Revisões de hoje" (abre a Cidade só com essas aulas; Arena ganhou prop `inicial`) e item na Rotina (migração 145).

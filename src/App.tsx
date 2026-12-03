@@ -26,6 +26,7 @@ import { openUrl } from "@tauri-apps/plugin-opener";
 import RitmoG7 from "./components/RitmoG7";
 import CadernoErros from "./components/CadernoErros";
 import DiaADia from "./components/DiaADia";
+import PalacioDoDia from "./components/PalacioDoDia";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
@@ -58,6 +59,7 @@ export interface Painel {
 
 export default function App() {
   const [aba, setAba] = useState<Aba>("hoje");
+  const [palacioIds, setPalacioIds] = useState<number[] | null>(null);
   const abas = ABAS.filter(({ id }) => !NO_G7.has(id));
   const [painel, setPainel] = useState<Painel>({ fila: [], agendadas: 0, concluidos: 0, carga: [] });
   const [materias, setMaterias] = useState<Materia[]>([]);
@@ -151,7 +153,7 @@ export default function App() {
           {abas.map(({ id, rotulo, Icone }) => (
             <button
               key={id}
-              onClick={() => { setAba(id); setPedidoQuestoes(null); }}
+              onClick={() => { setAba(id); setPedidoQuestoes(null); setPalacioIds(null); }}
               className={`flex items-center gap-2.5 rounded-md px-2.5 py-2 text-left text-[13.5px] font-medium transition-colors ${
                 aba === id ? "bg-sunken text-ink" : "text-ink-2 hover:bg-sunken/60 hover:text-ink"
               }`}
@@ -220,7 +222,7 @@ export default function App() {
             {abas.map(({ id, rotulo }) => (
               <button
                 key={id}
-                onClick={() => { setAba(id); setPedidoQuestoes(null); }}
+                onClick={() => { setAba(id); setPedidoQuestoes(null); setPalacioIds(null); }}
                 className={`rounded-md px-2.5 py-1 text-[13px] font-medium ${aba === id ? "bg-sunken text-ink" : "text-ink-3"}`}
               >
                 {rotulo}
@@ -243,6 +245,7 @@ export default function App() {
           <div key={aba} className="surgir">
             {aba === "dia" && <DiaADia onErro={setErro} />}
             {aba === "hoje" && <RitmoG7 onErro={setErro} />}
+            {aba === "hoje" && <PalacioDoDia fila={painel.fila} onAbrir={(ids) => { setPalacioIds(ids); setAba("jogos"); }} />}
             {aba === "hoje" && <CadernoErros onErro={setErro} />}
             {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} onAtualizar={recarregar}
               onQuestoes={(p) => { setPedidoQuestoes(p); setAba("questoes"); }} onAviso={setAviso} />}
@@ -253,7 +256,7 @@ export default function App() {
             {aba === "edital" && <Edital onErro={setErro} />}
             {aba === "questoes" && <Questoes onErro={setErro} pedido={pedidoQuestoes} />}
             {aba === "jurisprudencia" && <Jurisprudencia />}
-            {aba === "jogos" && <Arena />}
+            {aba === "jogos" && (palacioIds ? <Arena key="palacio-hoje" itemIds={palacioIds.length ? palacioIds : undefined} inicial="cidade" onFim={() => setPalacioIds(null)} /> : <Arena key="todos" />)}
             {aba === "curiosidades" && <Curiosidades onErro={setErro} />}
             {aba === "sites" && <SitesContas materias={materias} onSalvo={salvo} onErro={setErro} />}
             {aba === "materias" && <Materias materias={materias} onSalvo={salvo} onErro={setErro} />}

@@ -872,6 +872,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/144_titulos_const_13_15_e_proc_civil_12.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 145,
+            description: "rotina: palacio da memoria as 11h (30 min)",
+            sql: include_str!("../migrations/145_rotina_palacio.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
