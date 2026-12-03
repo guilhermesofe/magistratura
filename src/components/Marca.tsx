@@ -1,11 +1,10 @@
-/** Marca Prumo: o fio de prumo — um fio vertical com o peso de pedreiro na ponta. Mantém tudo no eixo. */
+/** Marca Prumo: o fio de prumo dentro de um círculo. Mantém tudo no eixo. */
 export function Simbolo({ size = 32, className = "" }: { size?: number; className?: string }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" className={className} aria-hidden>
-      <rect x="9" y="3" width="14" height="2" rx="1" fill="currentColor" />
-      <rect x="15.4" y="5" width="1.2" height="11" fill="currentColor" />
-      <path d="M12 16 L20 16 L20 19 L16 29 L12 19 Z" fill="currentColor" />
-      <rect x="12" y="18.2" width="8" height="0.9" fill="currentColor" opacity={0.35} />
+      <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" strokeWidth="1.4" />
+      <rect x="15.5" y="4" width="1" height="13" fill="currentColor" />
+      <path d="M12.5 17 L19.5 17 L16 26 Z" fill="currentColor" />
     </svg>
   );
 }
