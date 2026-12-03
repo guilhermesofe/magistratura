@@ -80,3 +80,4 @@
 - `src/ritmo.ts` (+4 testes) e `components/RitmoG7.tsx`: faixa no topo de "Revisões de hoje" com a meta de horas por semana (em 1,5x), semanas restantes e adiantado/atrasado; botão para atualizar as horas que faltam (copiar do G7).
 - Todas as migrações aplicadas em SQLite limpo sem erro; tsc ok; 114 testes.
 - Migração **142**: matéria **Direito Agrário** (fragrância Vetiver) com as 4 aulas do G7 (curso "Direito Agrário"; títulos a conferir). Não está nos editais TJMG/TJBA, então `prioridadeComplementar` = 99 e ela não entra sozinha na aula do dia (regra de `agenda.ts`).
+- Migração **143**: aulas do G7 que faltavam — Constitucional 12–15 e Proc. Civil 11 (Intensivo II), Ambiental 8, Eleitoral 1–2, Pessoa com Deficiência e Pessoa Idosa (cursos de Direitos Humanos). Trabalho e Processo do Trabalho ficam fora por decisão do usuário. Pendente: Improbidade (Intensivo II) e Defesa do Patrimônio Público são o mesmo curso?

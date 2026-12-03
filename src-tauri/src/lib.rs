@@ -860,6 +860,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/142_direito_agrario.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 143,
+            description: "aulas do G7 que faltavam (Constitucional 12-15, Proc. Civil 11, Ambiental 8, Eleitoral 1-2, Pessoa com Deficiencia, Pessoa Idosa)",
+            sql: include_str!("../migrations/143_aulas_que_faltavam_do_g7.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
