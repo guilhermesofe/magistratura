@@ -250,8 +250,8 @@ export default function App() {
           )}
           <div key={aba} className="surgir">
             {aba === "dia" && <DiaADia onErro={setErro} />}
-            {/* Terça e quinta de manhã são de revisão do Intensivo I; nos outros dias úteis, aula nova do G7 */}
-            {aba === "hoje" && ![0, 2, 4, 6].includes(new Date().getDay()) && <BlocosAula onErro={setErro} />}
+            {/* Aula nova conforme pref aula.semana (seg/sex Intensivo II, qua/dom Complementares) */}
+            {aba === "hoje" && <BlocosAula onErro={setErro} />}
             {aba === "hoje" && <CicloIntensivoI onErro={setErro} onPalacio={(id) => { setPalacioIds([id]); setAba("jogos"); }} />}
             {aba === "hoje" && <RitmoG7 onErro={setErro} />}
             {aba === "hoje" && <PalacioDoDia fila={painel.fila} onAbrir={(ids) => { setPalacioIds(ids); setAba("jogos"); }} />}

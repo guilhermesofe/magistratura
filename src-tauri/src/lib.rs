@@ -914,6 +914,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/151_ciclo_fixo_intensivo_i.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 152,
+            description: "complementares na semana; tira Penal Militar, PPM e Internacional Privado; ritmo 398 h",
+            sql: include_str!("../migrations/152_complementares_na_semana.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

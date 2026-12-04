@@ -15,6 +15,10 @@ type Fase = { tipo: "parado" } | { tipo: "bloco" | "pausa"; fim: number; restant
 /** Aula do G7 de manhã: 5 blocos de 30 min com pausas de 3 min. */
 export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) {
   const chave = `aula.blocos.${dataLocal()}`;
+  const [curso, setCurso] = useState<string | null | undefined>(undefined);
+  useEffect(() => {
+    lerPreferencia("aula.semana").then((v) => setCurso((JSON.parse(v ?? "{}") as Record<string, string>)[String(new Date().getDay())] ?? null)).catch(() => setCurso(null));
+  }, []);
   const [feitos, setFeitos] = useState(0);
   const [fase, setFase] = useState<Fase>({ tipo: "parado" });
   const [agora, setAgora] = useState(Date.now());
@@ -47,12 +51,13 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
   const mmss = `${String(Math.floor(seg / 60)).padStart(2, "0")}:${String(seg % 60).padStart(2, "0")}`;
   const terminou = feitos >= BLOCOS;
 
+  if (!curso) return null; // hoje não é dia de aula nova (ter/qui revisão, sáb simulado)
   return (
     <section className="mb-8 rounded-lg border border-line bg-surface p-5">
       <div className="flex flex-wrap items-center gap-3">
         <PlayCircle size={26} className="shrink-0 text-brass" />
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">Aula do G7 · 09h00–11h45 · {MIN_BLOCO} min por bloco, pausa de {MIN_PAUSA}</div>
+          <div className="eyebrow">Aula do G7 · {curso} · 09h00–11h45 · {MIN_BLOCO} min por bloco, pausa de {MIN_PAUSA}</div>
           <h2 className="mt-1 font-display text-[22px]">
             {terminou ? "Aula completa. Agora: anotar 3 ideias (até 12h)." : <>Bloco <span className="text-brass">{Math.min(feitos + 1, BLOCOS)}</span> de {BLOCOS}</>}
           </h2>
