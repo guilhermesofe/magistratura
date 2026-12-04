@@ -920,6 +920,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/152_complementares_na_semana.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 153,
+            description: "sabado: aula do Intensivo II",
+            sql: include_str!("../migrations/153_sabado_intensivo_ii.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
