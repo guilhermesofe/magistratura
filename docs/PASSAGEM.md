@@ -104,3 +104,7 @@
 - 04/12: Complementares na semana (migração 152): tira Penal Militar, PPM e Internacional Privado da programação (apaga só a linha em sm2_estado das inéditas); ritmo 398 h; pref `aula.semana` define o curso da manhã (seg/sex Intensivo II, qua/dom Complementares); BlocosAula some nos outros dias. Sábado: simulado.
 - 04/12: sábado com aula do Intensivo II (migração 153); simulado à tarde. Previsão de término das aulas: ~15/07/2027.
 - 04/12: fila de construção do palácio desde o início: mesma ordem do rodízio do Intensivo I (ciclo_fixo.ordem), depois o Intensivo II.
+
+## Palácio: aula em construção + Complementares na fila
+- `src/palacio.ts`: `PartePronta.completa`; Constitucional I aula 1 = em construção (visitável, mas segue na fila). `emConstrucao()`.
+- `MapaPalacio`: fila inclui aula 1 das Complementares em rodízio após o Intensivo I; rótulos "pronta"/"em construção".
