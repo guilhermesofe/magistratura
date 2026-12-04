@@ -122,3 +122,7 @@
 ## Obra item a item
 - `itensDaObra(md)` (src/roteiros.ts): roteiro → lista de itens na ordem da apostila (revisado: cada "N. subtópico" sob "###"; rascunho: títulos e subtítulos de "Na ordem do texto").
 - `ObraDaNoite`: mostra 1 item por vez ("Construa agora · item X de N"), Anterior / Terminei, próximo; posição salva em `palacio.obra.<matéria>|<curso>|<aula>`. Prévia: docs/previa/previa-obra-*.png.
+
+## Relógio + cronômetro no cabeçalho
+- Cronômetro flutuante (TempoDeTela) removido do App (arquivo mantido).
+- `RelogioTimer` no cabeçalho: hora de Brasília (America/Sao_Paulo) e cronômetro de N minutos (pausar, cancelar, bipe + "Tempo!" no fim). Prévias: docs/previa/previa-relogio-*.png.

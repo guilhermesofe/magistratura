@@ -3,6 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Mic, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
+import RelogioTimer from "./components/RelogioTimer";
 import {
   cargaProximosDias, concluidosHoje, contarAgendadas, fazerBackup, filaDoDia, importarPacotesDoDownloads, lerPreferencia, listarMaterias, padronizarNomesDosArquivos, salvarPreferencia,
   type ItemFila, type Materia,
@@ -219,6 +220,7 @@ export default function App() {
                 {new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" })}
               </div>
             </div>
+            <RelogioTimer />
             <span className="grid h-9 w-9 place-items-center rounded-md border border-brass/50 font-display text-[15px] uppercase text-brass">
               G
             </span>
