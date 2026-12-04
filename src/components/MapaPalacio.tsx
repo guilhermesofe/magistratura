@@ -1,21 +1,14 @@
 import { useEffect, useState } from "react";
 import { CheckCircle2, Hammer } from "lucide-react";
-import { db } from "../db";
+import { aulasDoPalacio, type AulaVista } from "../palacioDb";
 import { PRONTOS, separar } from "../palacio";
 
-interface AulaVista { materia: string; curso: string | null; aula: number | null; titulo: string; proxima_revisao: string | null }
 
 /** Topo da aba Palácio: o que já dá para percorrer e a fila de construção, desde a aula 1 (mesma ordem do rodízio do Intensivo I). */
 export default function MapaPalacio() {
   const [aulas, setAulas] = useState<AulaVista[]>([]);
   useEffect(() => {
-    db().then((d) => d.select<AulaVista[]>(
-      `SELECT m.nome AS materia, i.curso, i.aula, i.titulo, s.proxima_revisao
-         FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
-          LEFT JOIN ciclo_fixo f ON f.item_id = i.id
-        WHERE i.aula IS NOT NULL AND s.item_id IS NOT NULL
-          AND (i.data_zero IS NOT NULL OR s.status = 'revisao' OR i.curso NOT IN ('Intensivo I', 'Intensivo II'))
-        ORDER BY i.curso = 'Intensivo II', COALESCE(f.ordem, i.aula * 100 + 60), m.nome, i.curso`)).then(setAulas).catch(() => setAulas([]));
+    aulasDoPalacio().then(setAulas).catch(() => setAulas([]));
   }, []);
   const { construir } = separar(aulas);
 

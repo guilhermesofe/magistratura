@@ -113,3 +113,8 @@
 - Repo privado `guilhermesofe/apostilas` (446 .txt das apostilas/slides) está na sessão.
 - `docs/palacio/rascunhos/<matéria>/*.md`: 223 roteiros automáticos (sumário + títulos/subtítulos por bloco, na ordem do texto). Gerados por script (títulos curtos, numeração 1) / 1.1. / a) / I)). Revisar à mão na ordem da fila antes de cada obra; revisados ficam em `docs/palacio/*.md`.
 - Revisado à mão: Constitucional I aula 1; Constitucional II aula 4.
+
+## Obra da noite + instalador
+- `ObraDaNoite` (aba Hoje): 1ª aula da fila de construção, botão "Ver roteiro" (lê `docs/palacio` via `import.meta.glob`, revisado > rascunho — `src/roteiros.ts`), avisos 21h20/21h30. Fila extraída para `src/palacioDb.ts`.
+- Migração 154: rotina "Obra do palácio" 20h30.
+- `.github/workflows/instalador-windows.yml`: gera o instalador (.exe/.msi) a cada push no ramo. `scripts/instalar.bat`: compila e instala no PC (NSIS silencioso).

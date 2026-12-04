@@ -30,6 +30,7 @@ import { sincronizarApostilas } from "./apostilasAuto";
 import PalacioDoDia from "./components/PalacioDoDia";
 import BlocosAula from "./components/BlocosAula";
 import MapaPalacio from "./components/MapaPalacio";
+import ObraDaNoite from "./components/ObraDaNoite";
 import CicloIntensivoI from "./components/CicloIntensivoI";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
@@ -255,6 +256,7 @@ export default function App() {
             {aba === "hoje" && <CicloIntensivoI onErro={setErro} onPalacio={(id) => { setPalacioIds([id]); setAba("jogos"); }} />}
             {aba === "hoje" && <RitmoG7 onErro={setErro} />}
             {aba === "hoje" && <PalacioDoDia fila={painel.fila} onAbrir={(ids) => { setPalacioIds(ids); setAba("jogos"); }} />}
+            {aba === "hoje" && <ObraDaNoite />}
             {aba === "hoje" && <CadernoErros onErro={setErro} />}
             {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} onAtualizar={recarregar}
               onQuestoes={(p) => { setPedidoQuestoes(p); setAba("questoes"); }} onAviso={setAviso} />}
