@@ -1,0 +1,191 @@
+# Tributario Direito Financeiro Aula 04 Divida publica e LRF despesa com pessoal e controle orcamentario — roteiro automático (rascunho)
+
+Gerado do texto da apostila. Títulos e subtítulos na ordem em que aparecem. Será revisado antes de virar obra.
+
+## Roteiro da apostila
+- I. DÍVIDA PÚBLICA — TEORIA GERAL, REGIME CONSTITUCIONAL E RESPONSABILIDADE FISCAL
+- Ativa X Passiva: dívida ativa significa dizer que o ente estatal é credor de alguém; dívida passiva
+- ocorre quando o ente for devedor.
+- Dívida ativa é o crédito da Fazenda Pública, vencido e não pago, regularmente inscrito para fins de
+- cobrança administrativa ou judicial.
+- Regras:  compreende qualquer receita devida ao Estado — tributos, multas, condenações judiciais,
+- empréstimos feitos a particulares, entre outras.
+- Gestão: procedimento administrativo fiscal; após a inscrição em dívida ativa, a cobrança passa a ser
+- gerida pela Procuradoria, que está autorizada a incluir honorários advocatícios no débito. A Certidão
+- de Dívida Ativa (CDA) possui presunção de certeza e liquidez, constituindo título executivo
+- extrajudicial, apto a embasar a cobrança judicial.
+- Execução: ocorre por meio da execução fiscal, ajuizada para buscar a satisfação do crédito inscrito.
+- Será lançada no patrimônio ativo
+- PASSIVA
+- 1. Conceito
+- Dívida pública é o conjunto de obrigações financeiras assumidas pelo Estado em razão de operações
+- de crédito, emissão de títulos, financiamentos, parcelamentos, reconhecimento de passivos,
+- condenações judiciais e demais compromissos patrimoniais exigíveis.
+- Regime jurídico
+- • Constituição Federal — arts. 52, 100, 163 a 169
+- • Lei nº 4.320/1964
+- • LRF — LC nº 101/2000
+- • Resoluções do Senado Federal
+- • controle dos Tribunais de Contas
+- Atualização 2025/2026
+- O tema deve ser lido com EC nº 136/2025, LC nº 212/2025, Decreto nº 12.433/2025 e Decreto nº
+- 13.080/2026.
+- 2. NATUREZA JURÍDICA DA DÍVIDA PÚBLICA
+- A dívida pública possui natureza múltipla: patrimonial, financeira, orçamentária, fiscal e
+- constitucional.
+- A) Natureza patrimonial
+- A dívida representa passivo exigível do ente público.
+- Afeta diretamente:
+- • patrimônio líquido;
+- • liquidez estatal;
+- • capacidade de investimento;
+- • solvência intertemporal;
+- • sustentabilidade fiscal.
+- Ponto de prova
+- Dívida pública não é sempre ilícita nem sempre patológica. É instrumento legítimo de financiamento
+- estatal, desde que obedecidos limites, finalidade pública, transparência e responsabilidade fiscal.
+- B) NATUREZA FINANCEIRA E ORÇAMENTÁRIA
+- A dívida influencia:
+- • metas fiscais;
+- • resultado nominal;
+- • resultado primário, quando repercute no serviço da dívida e na programação fiscal;
+- • política econômica;
+- • equilíbrio orçamentário;
+- • capacidade futura de investimento.
+- Tratamento orçamentário
+- A LRF exige que todas as despesas relativas à dívida pública, mobiliária ou contratual, e as receitas
+- que as atenderão constem da LOA.
+- Ponto de prova
+- O refinanciamento da dívida pública deve constar separadamente na LOA e nos créditos adicionais.
+- C) NATUREZA CONSTITUCIONAL
+- A Constituição disciplina o endividamento como tema central do constitucionalismo financeiro.
+- Núcleos constitucionais:
+- • competência do Senado Federal — art. 52, V a IX; -> fiscal e gestor
+- • regime de precatórios — art. 100;
+- • normas gerais de finanças públicas — art. 163;
+
+## Na ordem do texto
+
+### Bloco 2
+  - 2. DÍVIDA FLUTUANTE
+- **Ponto de prova**
+  - 1. Restos a pagar (despesas empenhadas e não pagas até o fim do exercício).
+  - 2. Serviço da dívida a pagar (juros e amortizações vencidos da dívida fundada).
+  - 3. Depósitos (valores confiados à Fazenda, como cauções, fianças, consignações).
+  - 4. Débitos de tesouraria (obrigações de curtíssimo prazo, como adiantamentos e operações
+  - 3. DÍVIDA MOBILIÁRIA
+  - III. LIMITES CONSTITUCIONAIS E FISCAIS
+  - 1. Competência do Senado Federal
+  - a. Estados: até 200% da sua RCL.
+  - b. Municípios: até 120% da sua RCL.
+  - 2. LIMITES DA DÍVIDA CONSOLIDADA
+  - 3. REGRA DE OURO
+  - 4. RECONDUÇÃO DA DÍVIDA AO LIMITE
+
+### Bloco 3
+  - a) indicadores de sua apuração;
+  - b) níveis de compatibilidade dos resultados fiscais com a trajetória da dívida;
+  - c) trajetória de convergência do montante da dívida com os limites definidos em legislação;
+  - d) medidas de ajuste, suspensões e vedações;
+  - e) planejamento de alienação de ativos com vistas à redução do montante da dívida.
+  - 2. LIMITES, ALERTA E LIMITE PRUDENCIAL
+  - 3. RECONDUÇÃO DA DESPESA COM PESSOAL E JURISPRUDÊNCIA
+  - a) da arrecadação de contribuições dos segurados;
+  - b) da compensação financeira de que trata o § 9º do art. 201 da Constituição;
+  - c) de transferências destinadas a promover o equilíbrio atuarial do regime de previdência, na forma
+  - b) 6% (seis por cento) para o Judiciário;
+  - c) 40,9% (quarenta inteiros e nove décimos por cento) para o Executivo, destacando-se 3% (três por
+  - d) 0,6% (seis décimos por cento) para o Ministério Público da União;
+  - a) 3% (três por cento) para o Legislativo, incluído o Tribunal de Contas do Estado;
+  - c) 49% (quarenta e nove por cento) para o Executivo;
+  - d) 2% (dois por cento) para o Ministério Público dos Estados;
+  - b) 54% (cinqüenta e quatro por cento) para o Executivo.
+  - a) Federal, as respectivas Casas e o Tribunal de Contas da União;
+  - b) Estadual, a Assembléia Legislativa e os Tribunais de Contas;
+  - c) do Distrito Federal, a Câmara Legislativa e o Tribunal de Contas do Distrito Federal;
+  - d) Municipal, a Câmara de Vereadores e o Tribunal de Contas do Município, quando houver;
+  - a) Federal, os tribunais referidos no art. 92 da Constituição;
+  - b) Estadual, o Tribunal de Justiça e outros, quando houver.
+  - b) ao limite legal de comprometimento aplicado às despesas com pessoal inativo;
+  - a) resultar em aumento da despesa com pessoal nos 180 (cento e oitenta) dias anteriores ao final
+  - b) resultar em aumento da despesa com pessoal que preveja parcelas a serem implementadas em
+  - a) a de dois cargos de professor;
+  - b) a de um cargo de professor com outro de qualquer natureza;
+  - c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões
+  - 3. O QUE É CONTROLADO
+  - 4. SISTEMAS DE CONTROLE
+  - 1) Controle externo
+  - 2) Controle interno
+  - 3) Controle social
+  - 5. EC 139/2026 — NOVIDADE CENTRAL
+
+### Bloco 4
+  - 6. CONTROLE INTERNO — ART. 74 DA CF
+  - 7. CONTROLE SOCIAL
+  - 8. CLASSIFICAÇÕES DO CONTROLE
+- **Lei nº 4.320/1964**
+  - 9. CONTROLE EXTERNO PELO LEGISLATIVO
+  - 10. COMPETÊNCIAS DO TCU — ART. 71
+  - 11. OUTRAS COMPETÊNCIAS DO TCU
+  - 12. DECISÕES DO TC E EFICÁCIA EXECUTIVA
+  - 13. CONTROLE DE CONSTITUCIONALIDADE PELO TC
+  - 14. PODER CAUTELAR DOS TRIBUNAIS DE CONTAS
+  - a) omissão no dever de prestar contas;
+  - b) prática de ato de gestão ilegal, ilegítimo, antieconômico, ou infração à norma legal ou
+  - c) dano ao Erário decorrente de ato de gestão ilegítimo ou antieconômico;
+  - d) desfalque ou desvio de dinheiros, bens ou valores públicos.
+  - a) do agente público que praticou o ato irregular, e
+  - b) do terceiro que, como contratante ou parte interessada na prática do mesmo ato, de qualquer
+  - a) obrigação de o responsável, no prazo estabelecido no Regimento Interno, comprovar perante o
+  - b) título executivo bastante para cobrança judicial da dívida decorrente do débito ou da multa, se
+  - c) fundamento para que a autoridade competente proceda à efetivação das sanções previstas nos
+  - 1) Produção das contas nas unidades (fase operacional — durante e encerramento do exercício)
+  - 2) Consolidação pelo Órgão Central do Controle Interno (CGU) e Tesouro (STN)
+  - 3) Quem “encaminha” e montagem final da mensagem presidencial
+  - 4) Prazo constitucional para envio ao Congresso
+  - 5) Publicação e encaminhamento ao TCU
+  - 6) Recebimento no TCU e início da instrução técnica
+  - 7) Elaboração do parecer técnico (parecer prévio) no TCU
+  - 8) Devolução ao Legislativo e papel da Comissão Mista (CMO)
+  - 9) Decisão final no Congresso (o “julgamento político”)
+  - 15. CONTAS DO PRESIDENTE DA REPÚBLICA
+  - 1) Presidente presta contas ao Congresso
+  - 2) TCU aprecia tecnicamente
+  - 3) TCU emite parecer prévio
+  - 4) Congresso Nacional julga
+  - 16. CONTAS DE PREFEITO — STF
+  - 18. TOMADA DE CONTAS ESPECIAL
+  - a) despesa total com pessoal, distinguindo a com inativos e pensionistas;
+  - b) dívidas consolidada e mobiliária;
+  - c) concessão de garantias;
+  - d) operações de crédito, inclusive por antecipação de receita;
+  - e) despesas de que trata o inciso II do art. 4º;
+  - a) do montante das disponibilidades de caixa em trinta e um de dezembro;
+  - b) da inscrição em Restos a Pagar, das despesas:
+  - 1) liquidadas;
+  - 2) empenhadas e não liquidadas, inscritas por atenderem a uma das condições do inciso II do art.
+  - 3) empenhadas e não liquidadas, inscritas até o limite do saldo da disponibilidade de caixa;
+  - 4) não inscritas por falta de disponibilidade de caixa e cujos empenhos foram cancelados;
+  - c) do cumprimento do disposto no inciso II e na alínea b do inciso IV do art. 38.
+  - 19. CONTROLE DE BENEFÍCIOS FISCAIS — ATUALIZAÇÃO 2025
+  - 20. IMPACTO FISCAL NO PROCESSO LEGISLATIVO
+  - 21. CONTROLE DE EMENDAS E TRANSFERÊNCIAS
+  - a) dotações para pessoal e seus encargos;
+  - b) serviço da dívida;
+  - c) transferências tributárias constitucionais para Estados, Municípios e Distrito Federal; ou
+  - a) com a correção de erros ou omissões; ou
+  - b) com os dispositivos do texto do projeto de lei.
+  - a) por prazo igual ou inferior a 60 (sessenta) meses, para pagamento de forma parcelada, contado
+  - b) que, mesmo que concedido por prazo superior ao previsto na alínea “a” deste inciso, abranja a
+  - 22. CONTROLE JUDICIAL DAS DECISÕES DO TC
+  - 23. FECHAMENTO — CHECKLIST DE PROVA
+  - 1) Art. 70: controle amplo — legalidade, legitimidade e economicidade
+  - 2) Legislativo é titular do controle externo, com auxílio dos TCs
+  - 3) EC 139/2026: TCs permanentes e essenciais
+  - 4) TCU aprecia contas do Presidente; Congresso julga
+  - 5) TCU julga contas de administradores
+  - 6) Prefeito: Câmara julga, com parecer prévio do TC
+  - 7) TC não faz controle abstrato de constitucionalidade
+  - 8) decisões com débito/multa têm eficácia de título executivo
+  - 9) renúncia de receita é objeto de controle
+  - 10) LC 224/2025 e ADI 7.633 reforçam impacto fiscal e transparência

@@ -1,0 +1,115 @@
+# Penal Criminologia Aula 02 Teorias macrossociologicas consenso Chicago anomia subcultura e conflito labeling critica prevencao — roteiro automático (rascunho)
+
+Gerado do texto da apostila. Títulos e subtítulos na ordem em que aparecem. Será revisado antes de virar obra.
+
+## Roteiro da apostila
+- Tema: Teorias Macrossociológicas da Criminalidade.
+- Prevenção.
+- Teorias Macrossociológicas da Criminalidade
+- Criminologia Tradicional – teorias do consenso
+- Criminologia Crítica – teorias do conflito
+- CRIMINOLOGIA TRADICIONAL
+- Escola de Chicago:
+- Teorias Ecológicas ou da Desorganização Social:
+- Teoria Espacial
+- Teoria das Janelas Quebradas
+- Teoria da Tolerância Zero
+- Teoria dos testículos Despedaçados
+- Teoria da Associação Diferencial
+- Teoria da Subcultura Delinquente:
+- Teoria da Anomia: (Robert King Merton)
+- CRIMINOLOGIA CRÍTICA – Teorias do Conflito
+- Teoria do Etiquetamento – Rotulação – Labeling Approach – Interacionismo Simbólico – Reação Social
+- Teoria da Criminologia Marxista
+- Teoria da Criminologia Abolicionista
+- Teoria da Criminologia Minimalista
+- Teoria da Criminologia Neorrealista
+- CRIMINOLOGIA CULTURAL
+- Teoria Dos Instintos
+- Teoria Da Identificação Diferencial
+- CRIMINOLOGIA INTERSECCIONAL
+- Teoria “QUEER”
+- Teoria Feminista
+- CRIMINOLOGIA AMBIENTAL
+- - Teoria das Atividades Rotineiras
+- - Teoria da Escolha Racional
+- - Teoria do Padrão Criminal
+- - Teoria da Oportunidade
+- PREVENÇÃO DO DELITO
+- - Primária
+- - Secundária
+- - Terciária
+- PREVENÇÃO SITUACIONAL
+- CIFRA NEGRA
+- Cifra Negra E OS CRIMES Do COLARINHO AZUL
+- Teorias Macrossociológicas da Criminalidade
+- -
+- Criminologia Tradicional – teorias do consenso
+- -
+- Criminologia Crítica – teorias do conflito
+- Observe:
+- CRIMINOLOGIA TRADICIONAL
+- Teorias do consenso, de cunho funcionalista,
+- denominadas teorias de integração, defendendo a
+- ideia de que os objetivos da sociedade são atingidos
+- quando há o funcionamento perfeito de suas
+- instituições, com
+- as pessoas
+- convivendo
+- e
+- compartilhando
+- as
+- metas
+- sociais
+- comuns,
+
+## Na ordem do texto
+- **Teorias Macrossociológicas da Criminalidade**
+- **Criminologia Tradicional – teorias do consenso**
+- **Criminologia Crítica – teorias do conflito**
+- **CRIMINOLOGIA TRADICIONAL**
+- **Escola de Chicago:**
+- **Teorias Ecológicas ou da Desorganização Social:**
+- **Teoria Espacial**
+- **Teoria das Janelas Quebradas**
+- **Teoria da Tolerância Zero**
+- **Teoria dos testículos Despedaçados**
+- **Teoria da Associação Diferencial**
+- **Teoria da Subcultura Delinquente:**
+- **Teoria da Anomia: (Robert King Merton)**
+- **Teoria do Etiquetamento – Rotulação – Labeling Approach – Interacionismo Simbólico – Reação Social**
+- **Teoria da Criminologia Marxista**
+- **Teoria da Criminologia Abolicionista**
+- **Teoria da Criminologia Minimalista**
+- **Teoria da Criminologia Neorrealista**
+- **CRIMINOLOGIA CULTURAL**
+- **Teoria Dos Instintos**
+- **Teoria Da Identificação Diferencial**
+- **CRIMINOLOGIA INTERSECCIONAL**
+- **Teoria “QUEER”**
+- **Teoria Feminista**
+- **CRIMINOLOGIA AMBIENTAL**
+- **- Teoria das Atividades Rotineiras**
+- **- Teoria da Escolha Racional**
+- **- Teoria do Padrão Criminal**
+- **- Teoria da Oportunidade**
+- **PREVENÇÃO DO DELITO**
+- **- Primária**
+- **- Secundária**
+- **- Terciária**
+- **PREVENÇÃO SITUACIONAL**
+- **CIFRA NEGRA**
+- **Cifra Negra E OS CRIMES Do COLARINHO AZUL**
+- **Observe:**
+- **denominadas teorias de integração, defendendo a**
+- **ideia de que os objetivos da sociedade são atingidos**
+- **quando há o funcionamento perfeito de suas**
+- **instituições, com**
+- **as pessoas**
+- **convivendo**
+- **compartilhando**
+- **metas**
+- **sociais**
+  - 4. quais as pessoas envolvidas (autores sociais) (criminosos e vítimas)
+  - 5. tempo (ocorrem no mesmo período)
+- **prevenção**

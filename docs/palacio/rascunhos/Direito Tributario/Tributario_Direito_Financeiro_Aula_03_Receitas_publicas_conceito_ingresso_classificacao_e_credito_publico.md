@@ -1,0 +1,183 @@
+# Tributario Direito Financeiro Aula 03 Receitas publicas conceito ingresso classificacao e credito publico — roteiro automático (rascunho)
+
+Gerado do texto da apostila. Títulos e subtítulos na ordem em que aparecem. Será revisado antes de virar obra.
+
+## Roteiro da apostila
+- Tema: Receitas Públicas e Operações de Crédito
+- RECEITA PÚBLICA — CONCEITO E DELIMITAÇÃO
+- 1.1 Sentido amplo
+- Toda entrada de recursos financeiros nos cofres públicos, ainda que provisória ou compensatória.
+- Exemplos: tributos, operações de crédito, cauções, depósitos e consignações.
+- 1.2 Sentido técnico-jurídico
+- Receita pública, em sentido estrito, é o ingresso definitivo de recursos que:
+- ✔ integra o patrimônio público;
+- ✔ não gera obrigação de devolução equivalente.
+- sem obrigação de devolução, e que se destina ao custeio das despesas públicas e à realização das finalidades
+- estatais.
+- 딇
+- 딈
+- 딉
+- 딊 Elementos essenciais do conceito:
+- I.
+- ingresso financeiro;
+- II.
+- caráter definitivo;
+- III.
+- integração ao patrimônio público;
+- IV.
+- finalidade pública.
+- Pegadinha clássica:
+- “Todo ingresso de recursos nos cofres públicos é receita.”
+-  ERRADO — há ingressos extraorçamentários.
+- Receita × Ingresso × Entrada
+- (paralelo com despesa × gasto × dispêndio)
+- Exemplo 1:
+- Arrecadação de IPTU → receita.
+- Caução em contrato administrativo → ingresso extraorçamentário, não receita.
+- Na contabilidade pública, quando valores são depositados no caixa do Estado, registram-se como ingressos ou
+- entradas financeiras. Quando o valor efetivamente pertence ao ente público, gera-se um registro positivo,
+- representando um ingresso definitivo.
+- entrada positiva, pois constitui receita própria e definitiva do ente federativo.
+- Por outro lado, quando ingressa recurso que não pertence ao Estado, ocorre um registro compensatório. Nesse
+- caso, ao lado do valor positivo, há um lançamento de igual montante em sentido negativo, indicando que aquele
+- recurso deverá ser repassado ao destinatário legítimo.
+- Trata-se do chamado ingresso compensatório ou permutativo, isso porque o dinheiro entra no caixa público, mas
+- não se incorpora ao patrimônio estatal, devendo ser transferido no momento jurídico adequado, a fim de evitar
+- que o Estado se torne devedor perante terceiros.
+- 
+- Ingresso ou entrada – independentemente da natureza da receita
+- o Ingresso definitivo: constitui as disponibilidades, gera receita orçamentárias;
+- o Ingresso compensatório: gera receita extraorçamentária, porque não podem ser usadas para o
+- cumprimento do plano orçamentário.
+- 1.3 Distinção estrutural
+- Receita ≠ ingresso.
+- Receita: entrada definitiva.
+- Ingresso: entrada provisória ou compensatória, sujeita a devolução, repasse ou baixa de passivo.
+- - evento através do qual dinheiro é trazido para dentro do caixa público do Estado.
+- Ponto de prova
+- Nem toda entrada de caixa é receita pública em sentido técnico.
+- Obs. Caixa único – PRINCÍPIO DA UNIDADE DE CAIXA
+- órgãos não possuem PJ, mas integram as PJs da adm direta ou da indireta
+- atributos inerentes à personalidade
+
+## Na ordem do texto
+
+### Bloco 2
+  - 1. Operações de crédito [empréstimo/financiamento)
+  - 2. Alienação de bens
+  - 3. Amortização de empréstimos
+  - 4. Transferências de capital
+  - 5. Outras receitas de capital
+- **Ponto de prova**
+  - a) NÃO RECEBER TRANSFERÊNCIAS VOLUNTÁRIAS e,
+  - b) RESTRINGIR OPERAÇÕES DE CRÉDITO.
+  - b) específica, tendo por base a unidade de medida adotada.
+  - b) do produto da arrecadação do imposto previsto no art. 156-A distribuída aos Estados.
+  - b) vinte e dois inteiros e cinco décimos por cento ao Fundo de Participação dos Municípios;
+  - 3. ESTÁGIOS DA RECEITA PÚBLICA
+  - 1. Previsão
+  - 2. Lançamento
+  - 3. Arrecadação
+  - 4. Recolhimento
+  - 1. preços públicos e tarifas
+  - 2. receitas patrimoniais contratuais
+  - 3. operações de crédito
+  - 4. transferências intergovernamentais
+  - 5. amortização de empréstimos concedidos
+  - 6. alienação de bens
+  - 1) AS DESPESAS:
+  - 2) AS RECEITAS:
+
+### Bloco 3
+  - 4. RECEITA TRIBUTÁRIA E VINCULAÇÃO DE RECEITAS
+  - a) Saúde (art. 198, § 2º);
+  - b) Educação (art. 212);
+  - c) Fundeb (art. 212-A);
+  - d) Garantias e contragarantias da União (art. 167, § 4º);
+  - e) Repartição constitucional de receitas tributárias (arts. 158 e 159);
+  - f) Administração tributária (art. 37, XXII).
+  - a. Taxas e contribuições podem ser vinculadas; (ex. contribuições de melhoria)
+  - b. A vedação refere-se apenas a impostos;
+  - c. Vinculação legal que contrarie a CF é inconstitucional.
+  - 6. FRUSTRAÇÃO DE RECEITA E CONTINGENCIAMENTO
+  - a) equilíbrio entre receitas e despesas;
+  - c) (VETADO)
+  - d) (VETADO)
+  - f) demais condições e exigências para transferências de recursos a entidades públicas e privadas;
+  - b) dos demais fundos públicos e programas estatais de natureza atuarial;
+  - 7. RECEITA CORRENTE LÍQUIDA — RCL
+  - a. receitas tributárias;
+  - b. receitas de contribuições;
+  - c. receitas patrimoniais;
+  - d. receitas industriais;
+  - e. receitas agropecuárias;
+  - g. transferências correntes;
+  - h. outras receitas correntes.
+  - b) nos Estados, as parcelas entregues aos Municípios por determinação constitucional;
+  - b) 6% (seis por cento) para o Judiciário;
+  - c) 40,9% (quarenta inteiros e nove décimos por cento) para o Executivo;
+  - d) 0,6% (seis décimos por cento) para o Ministério Público da União;
+  - a) 3% (três por cento) para o Legislativo, incluído o Tribunal de Contas do Estado;
+  - c) 49% (quarenta e nove por cento) para o Executivo;
+  - d) 2% (dois por cento) para o Ministério Público dos Estados;
+  - b) 54% (cinquenta e quatro por cento) para o Executivo. (Presidência da República)
+  - a) receitas por fonte, informando as realizadas e a realizar, bem como a previsão atualizada;
+  - c) despesas, por função e subfunção.
+  - a) despesa total com pessoal, distinguindo a com inativos e pensionistas;
+  - b) dívidas consolidada e mobiliária;
+  - c) concessão de garantias;
+  - d) operações de crédito, inclusive por antecipação de receita;
+  - e) despesas de que trata o inciso II do art. 4º;
+  - a) do montante das disponibilidades de caixa em trinta e um de dezembro;
+  - b) da inscrição em Restos a Pagar, das despesas:
+  - 1) liquidadas;
+  - 2) empenhadas e não liquidadas, inscritas por atenderem a uma das condições do inciso II do art. 41;
+  - 3) empenhadas e não liquidadas, inscritas até o limite do saldo da disponibilidade de caixa;
+  - 4) não inscritas por falta de disponibilidade de caixa e cujos empenhos foram cancelados;
+  - c) do cumprimento do disposto no inciso II e na alínea b do inciso IV do art. 38.
+  - a) indicadores de sua apuração;
+  - b) níveis de compatibilidade dos resultados fiscais com a trajetória da dívida;
+  - c) trajetória de convergência do montante da dívida com os limites definidos em legislação;
+  - d) medidas de ajuste, suspensões e vedações;
+  - a) dotações para pessoal e seus encargos;
+  - b) serviço da dívida;
+  - c) transferências tributárias constitucionais para Estados, Municípios e Distrito Federal; ou
+  - a) com a correção de erros ou omissões; ou
+  - b) com os dispositivos do texto do projeto de lei.
+  - 8. RENÚNCIA DE RECEITA — LRF, ART. 14
+  - 9. EXCESSO DE ARRECADAÇÃO E SUPERÁVIT FINANCEIRO
+  - a) abrir créditos adicionais;
+  - b) reforçar dotações.
+  - 1. Utilização para despesas de qualquer natureza, desde que não sejam recursos vinculados.
+  - 2. Abertura de créditos adicionais com base em estudos técnicos mensais que comprovem o excesso.
+  - 1. Subexecução orçamentária (gastos abaixo do previsto).
+  - 2. Economia de recursos (gestão eficiente).
+  - 3. Planejamento superdimensionado (previsão exagerada de despesas).
+  - 1. Duodécimos não utilizados: órgãos que recebem repasses mensais e não executam todo o valor.
+  - 2. Contratações adiadas ou canceladas.
+  - 3. Economias em licitações ou renegociações de contratos.
+  - 4. Contingenciamentos ou bloqueios de despesas.
+  - 1. Só podem ser reutilizadas mediante autorização legislativa e reprogramação orçamentária.
+  - 2. Não podem ser apropriadas automaticamente por órgãos que receberam os duodécimos.
+  - 3. A destinação deve respeitar os princípios da legalidade, anualidade e universalidade.
+  - 1. Tribunal de Justiça Estadual – Apropriação indevida de sobras – NÃO PODE
+  - 2. Câmara Municipal – Aplicação financeira de sobras – NÃO PODE
+  - 1. CONCEITO DE OPERAÇÃO DE CRÉDITO
+  - a) enquanto existir operação anterior da mesma natureza não integralmente resgatada;
+  - b) no último ano de mandato do Presidente, Governador ou Prefeito Municipal.
+
+### Bloco 4
+  - 2. NATUREZA JURÍDICA DAS OPERAÇÕES DE CRÉDITO
+  - b) com os dispositivos do texto do projeto.
+  - 3. OPERAÇÃO DE CRÉDITO × DÍVIDA PÚBLICA
+  - 4. CLASSIFICAÇÕES DAS OPERAÇÕES DE CRÉDITO
+  - 1. a investimento;
+  - 2. a refinanciamento da dívida;
+  - 3. à gestão temporária de caixa — ARO;
+  - 4. à reorganização fiscal;
+  - 5. a programas especiais de ajuste ou equalização federativa.
+  - 5. OPERAÇÕES DE CRÉDITO ORÇAMENTÁRIAS
+  - 6. ARO — ANTECIPAÇÃO DE RECEITA ORÇAMENTÁRIA
+  - 7. CRÉDITOS ADICIONAIS NÃO SÃO OPERAÇÕES DE CRÉDITO
+  - 8. LIMITES DO SENADO E ATUALIZAÇÕES 2025/2026
+  - e) planejamento de alienação de ativos com vistas à redução do montante da dívida.

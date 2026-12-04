@@ -1,0 +1,157 @@
+# Empresarial Direito Economico Aula 02 Pensamento economico analise economica do Direito micro e macroeconomia e Direito da Concorrencia SBDC — roteiro automático (rascunho)
+
+Gerado do texto da apostila. Títulos e subtítulos na ordem em que aparecem. Será revisado antes de virar obra.
+
+## Roteiro da apostila
+- Tema: Direito de Concorrência
+- 1. CONTINUAÇÃO DE NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM ECONÔMICA CONSTITUCIONAL
+- 1.1 Breve História da Evolução do pensamento econômico
+- 1.2 Análise Econômica do Direito
+- 1.3 Alguns conceitos de microeconomia e macroeconomia mais recorrentes em concursos públicos
+- (bloco 2)
+- CONSTITUCIONAL.
+- (bloco 3)
+- 2 DIREITO DA CONCORRÊNCIA
+- 2.1 INTRODUÇÃO E ESTRUTURA DO SBDC
+- 2.1.1 Leitura legislativa imprescindível
+- 2.1.2 O que é concorrência?
+- 2.1.3 Origens
+- 2.1.4 Escola de Chicago X Escola de Harvard
+- 2.1.5 Modelo Inquisitorial X Modelo Administrativo
+- 2.1.6 Controle preventivo, repressivo e educativo
+- 2.1.7 Julgados importantes do STF sobre Direito da Concorrência
+- 2.1.8 Histórico da Legislação no Brasil
+- (bloco 4)
+- 2.1.9 Territorialidade
+- 2.1.10 Órgãos que compõem o SBDC
+- 2.1.11 CADE
+- 2.1.12 Superintendência
+- 2.1.13 TADE
+- 2.1.14 DEE
+- 2.1.15 AGU no CADE
+- 2.1.16 MPF no CADE
+- 2.1.17 SEAE
+- (bloco 5)
+- 2.2 CONTROLE DE ESTRUTURAS
+- 2.2.1 Tipos de concentração econômica
+- 2.2.2 O que é um ato de concentração?
+- 2.2.3 Quando um ato de concentração deve ser notificado ao CADE?
+- 2.2.4 Análise prévia ou posterior?
+- 2.2.5 O que se leva em conta na análise de um ato de concentração?
+- Lembre-se que o direito econômico, em concursos públicos, é dividido em 05 (cinco) grandes temas:
+- (i) Noções Introdutórias e Ordem Econômica Constitucional;
+- (ii) Direito da Concorrência;
+- (iii) Direito Administrativo Econômico (Regulação);
+- (iv) Sistema Financeiro Nacional; e
+- (v) Ordem Econômica Internacional.
+- Vamos encerrar o primeiro grande tema, em seguida vamos estudar o direito de concorrência, segundo
+- grande tema.
+- Índice (30 min)
+- -Breve História da Evolução do pensamento econômico
+- -Alguns conceitos de microeconomia e macroeconomia mais recorrentes em concursos públicos
+- -Análise Econômica do Direito (AED)
+- Breve História da Evolução do pensamento econômico
+- Antes de falarmos das Escolas Econômicas, duas observações iniciais. Primeiro, não há uma
+- linearidade no desenvolvimento do pensamento econômico. Diversas teorias convivem e,
+- eventualmente, uma se destaca em face das suas rivais, mas logo em seguida pode incorporar
+- mudanças que a distância da própria teoria previamente dominante. Além disso, o enquadramento
+- de autores em determinada Escola econômica tem sempre algum grau de arbitrariedade. Veja,
+- por exemplo, a discussão que existe sobre se Karl Marx seria um economista clássico ou se, diante
+- das suas diferenças para com Adam Smith e David Ricardo, o Marxismo não deveria ser entendido
+- como uma Escola à parte da Escola Clássica
+- Escola Clássica x Escola Neoclássica
+- A Escola Clássica, de Adam Smith, Karl Marx e David Ricardo, foca suas atenções no estudo da
+
+## Na ordem do texto
+- **1. CONTINUAÇÃO DE NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM ECONÔMICA CONSTITUCIONAL**
+- **1.1 Breve História da Evolução do pensamento econômico**
+- **1.2 Análise Econômica do Direito**
+- **1.3 Alguns conceitos de microeconomia e macroeconomia mais recorrentes em concursos públicos**
+- **(bloco 2)**
+- **(bloco 3)**
+- **2 DIREITO DA CONCORRÊNCIA**
+- **2.1 INTRODUÇÃO E ESTRUTURA DO SBDC**
+- **2.1.1 Leitura legislativa imprescindível**
+- **2.1.2 O que é concorrência?**
+- **2.1.3 Origens**
+- **2.1.4 Escola de Chicago X Escola de Harvard**
+- **2.1.5 Modelo Inquisitorial X Modelo Administrativo**
+- **2.1.6 Controle preventivo, repressivo e educativo**
+- **2.1.7 Julgados importantes do STF sobre Direito da Concorrência**
+- **2.1.8 Histórico da Legislação no Brasil**
+- **(bloco 4)**
+- **2.1.9 Territorialidade**
+- **2.1.10 Órgãos que compõem o SBDC**
+- **2.1.11 CADE**
+- **2.1.12 Superintendência**
+- **2.1.13 TADE**
+- **2.1.14 DEE**
+- **2.1.15 AGU no CADE**
+- **2.1.16 MPF no CADE**
+- **2.1.17 SEAE**
+- **(bloco 5)**
+- **2.2 CONTROLE DE ESTRUTURAS**
+- **2.2.1 Tipos de concentração econômica**
+- **2.2.2 O que é um ato de concentração?**
+- **2.2.3 Quando um ato de concentração deve ser notificado ao CADE?**
+- **2.2.4 Análise prévia ou posterior?**
+- **2.2.5 O que se leva em conta na análise de um ato de concentração?**
+- **Lembre-se que o direito econômico, em concursos públicos, é dividido em 05 (cinco) grandes temas:**
+- **(i) Noções Introdutórias e Ordem Econômica Constitucional;**
+- **(iv) Sistema Financeiro Nacional; e**
+- **(v) Ordem Econômica Internacional.**
+- **Vamos encerrar o primeiro grande tema, em seguida vamos estudar o direito de concorrência, segundo**
+- **Índice (30 min)**
+- **-Breve História da Evolução do pensamento econômico**
+- **-Alguns conceitos de microeconomia e macroeconomia mais recorrentes em concursos públicos**
+- **-Análise Econômica do Direito (AED)**
+- **Breve História da Evolução do pensamento econômico**
+- **Antes de falarmos das Escolas Econômicas, duas observações iniciais. Primeiro, não há uma**
+- **eventualmente, uma se destaca em face das suas rivais, mas logo em seguida pode incorporar**
+- **mudanças que a distância da própria teoria previamente dominante. Além disso, o enquadramento**
+- **por exemplo, a discussão que existe sobre se Karl Marx seria um economista clássico ou se, diante**
+- **das suas diferenças para com Adam Smith e David Ricardo, o Marxismo não deveria ser entendido**
+- **como uma Escola à parte da Escola Clássica**
+- **Escola Clássica x Escola Neoclássica**
+- **A Escola Clássica, de Adam Smith, Karl Marx e David Ricardo, foca suas atenções no estudo da**
+  - a) ( ) Soberania nacional, tratamento diferenciado às empresas de pequeno porte e livre
+  - b) ( ) Busca do pleno emprego, redução das desigualdades sociais e regionais, defesa do consumidor.
+  - c) ( ) Propriedade privada, função social da propriedade e não intervenção do estado na economia.
+  - d) ( ) Defesa do meio ambiente, propriedade privada e redução das desigualdades sociais.
+  - (a) A livre-iniciativa, erigida a condição de fundamento da República Federativa do Brasil, permite
+  - (b) Tendo em vista o elevado potencial para geração de emprego e de renda para o país, a
+  - (c) Consoante o texto constitucional, a ordem econômica se edificará sob o fundamento da livre-
+  - (d) De acordo com o Supremo Tribunal Federal, implica violação ao princípio da livre concorrência a
+  - (e) Não obstante constituam monopólio da União a pesquisa e a lavra das jazidas de petróleo e gás
+  - a) exerce as funções de fiscalização, incentivo e planejamento, todas em caráter vinculante para o
+  - c) pode, por meio de Lei nacional, impedir a instalação de novos estabelecimentos industriais de um
+  - d) deve reprimir o abuso do poder econômico que vise ao aumento arbitrário dos lucros, mesmo
+  - a) diferenciada por produto ou uso; (Incluído pela Emenda Constitucional nº 33, de 2001)
+  - b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art.
+  - a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus
+  - b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás;
+  - c) ao financiamento de programas de infra-estrutura de transportes. (Incluído pela Emenda
+  - a) requisitar informações e documentos de quaisquer pessoas, físicas ou jurídicas, órgãos,
+  - c) realizar inspeção na sede social, estabelecimento, escritório, filial ou sucursal de empresa
+  - d) requerer ao Poder Judiciário, por meio da Procuradoria Federal junto ao Cade, mandado de busca
+  - e) requisitar vista e cópia de documentos e objetos constantes de inquéritos e processos
+  - f) requerer vista e cópia de inquéritos policiais, ações judiciais de quaisquer naturezas, bem como
+  - 2015)       (Regulamento)
+  - a) os preços de bens ou serviços ofertados individualmente;
+  - b) a produção ou a comercialização de uma quantidade restrita ou limitada de bens ou a prestação
+  - c) a divisão de partes ou segmentos de um mercado atual ou potencial de bens ou serviços,
+  - d) preços, condições, vantagens ou abstenção em licitação pública;
+  - a) seja concedida licença compulsória de direito de propriedade intelectual de titularidade do
+  - b) não seja concedido ao infrator parcelamento de tributos federais por ele devidos ou para que
+  - a) aumentar a produtividade ou a competitividade;
+  - b) melhorar a qualidade de bens ou serviços; ou
+  - c) propiciar a eficiência e o desenvolvimento tecnológico ou econômico; e
+  - a) (revogada);
+  - b) (revogada);
+  - c) (revogada);
+  - d) (revogada);
+  - e) (revogada);
+  - f) (revogada);
+  - a) à fixação artificial de preços ou quantidades vendidas ou produzidas;
+  - b) ao controle regionalizado do mercado por empresa ou grupo de empresas;
+  - c) ao controle, em detrimento da concorrência, de rede de distribuição ou de fornecedores.

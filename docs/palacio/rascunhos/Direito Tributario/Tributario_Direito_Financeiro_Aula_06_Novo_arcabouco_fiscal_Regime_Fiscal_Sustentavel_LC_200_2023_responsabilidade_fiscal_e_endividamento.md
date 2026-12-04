@@ -1,0 +1,181 @@
+# Tributario Direito Financeiro Aula 06 Novo arcabouco fiscal Regime Fiscal Sustentavel LC 200 2023 responsabilidade fiscal e endividamento — roteiro automático (rascunho)
+
+Gerado do texto da apostila. Títulos e subtítulos na ordem em que aparecem. Será revisado antes de virar obra.
+
+## Roteiro da apostila
+- NOVO ARCABOUÇO FISCAL
+- REGIME FISCAL SUSTENTÁVEL, RESPONSABILIDADE FISCAL E CONTROLE DO ENDIVIDAMENTO
+- PÚBLICO
+- Base normativa central
+- • Constituição Federal, arts. 163, 164-A, 165 a 169 e 167.
+- • EC nº 126/2022 — autorização constitucional do novo regime.
+- • LC nº 200/2023 — Regime Fiscal Sustentável.
+- • LRF — LC nº 101/2000.
+- Atualizações indispensáveis
+- • LC nº 211/2024 — ajustes no regime de benefícios da seguridade e gatilhos fiscais.
+- • LC nº 223/2025 — despesas temporárias em saúde e educação.
+- • LC nº 224/2025 — benefícios fiscais e novo art. 14-A da LRF.
+- • EC nº 136/2025 — precatórios e impacto fiscal.
+- Objetivo da aula
+- Compreender o novo regime fiscal federal e sua articulação com LRF, metas fiscais, dívida pública,
+- regra de ouro, LDO, LOA, saúde, educação e sustentabilidade intertemporal.
+- 1. EVOLUÇÃO HISTÓRICA DO CONTROLE FISCAL NO BRASIL
+- O problema permanente do Estado moderno
+- Todo Estado contemporâneo enfrenta um dilema estrutural:
+- • necessidade crescente de despesas públicas;
+- • limitação da arrecadação tributária;
+- • expansão da dívida pública;
+- • preservação da estabilidade econômica.
+- A história do Direito Financeiro moderno é, em grande medida, a história da criação de mecanismos
+- destinados a compatibilizar gasto público, crescimento econômico, equilíbrio fiscal e proteção das
+- futuras gerações.
+- 1.2 CONSTITUCIONALIZAÇÃO DA RESPONSABILIDADE FISCAL
+- A Constituição de 1988 não utilizou originalmente a expressão “responsabilidade fiscal”, mas já
+- estruturava o constitucionalismo financeiro.
+- Art. 163 da CF
+- • normas gerais sobre finanças públicas;
+- • dívida pública;
+- • fiscalização financeira;
+- • operações de crédito;
+- • sustentabilidade da dívida pública.
+- Art. 164-A da CF
+- • compatibilidade da política fiscal com a trajetória da dívida;
+- • responsabilidade intertemporal
+- Arts. 165 a 169 da CF - ciclo orçamentário
+- • PPA, LDO e LOA;
+- • metas fiscais;
+- • limites de despesa;
+- • vedações orçamentárias;
+- • despesas com pessoal.
+- Ponto de prova
+- A responsabilidade fiscal é princípio constitucional-financeiro, mesmo quando operacionalizada
+- pela LRF e pela LC 200/2023.
+- 1.3 VEDAÇÕES ORÇAMENTÁRIAS E REGRA DE OURO (regra de ouro tratada com detalhes abaixo)
+- Base: art. 167 da Constituição Federal.
+- O art. 167 contém vedações orçamentárias estruturantes.
+- Destaque: art. 167, III — Regra de Ouro
+- Veda operações de crédito que excedam o montante das despesas de capital. (não pode pegar
+- empréstimos de valor superior às despesas de capital)
+- - veja que trata do planejamento e não da teoria da imprevisão
+- Finalidade
+- Impedir que endividamento ordinário financie despesas correntes permanentes.
+- Atualização
+- A LC 200/2023 não substituiu a regra de ouro. O Regime Fiscal Sustentável atua em outro plano:
+- metas, despesa primária, resultado fiscal e dívida.
+- Ponto de prova
+
+## Na ordem do texto
+
+### Bloco 2
+- **Ponto de prova**
+  - a) indicadores de sua apuração;
+  - b) níveis de compatibilidade dos resultados fiscais com a trajetória da dívida;
+  - c) trajetória de convergência do montante da dívida com os limites definidos em legislação;
+  - d) medidas de ajuste, suspensões e vedações;
+  - e) planejamento de alienação de ativos com vistas à redução do montante da dívida.
+  - a) na União, os valores transferidos aos Estados, Distrito Federal e Municípios por determinação
+  - b) nos Estados, as parcelas entregues aos Municípios por determinação constitucional;
+  - c) na União, nos Estados e nos Municípios, a contribuição dos servidores para o custeio do seu
+  - a) equilíbrio entre receitas e despesas;
+  - c) (VETADO)
+  - d) (VETADO)
+  - e) normas relativas ao controle de custos e à avaliação dos resultados dos programas financiados
+  - f) demais condições e exigências para transferências de recursos a entidades públicas e privadas;
+  - a) dos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo
+  - b) dos demais fundos públicos e programas estatais de natureza atuarial;
+  - a) da arrecadação de contribuições dos segurados;
+  - b) da compensação financeira de que trata o § 9º do art. 201 da Constituição;
+  - c) de transferências destinadas a promover o equilíbrio atuarial do regime de previdência, na forma
+  - b) 6% (seis por cento) para o Judiciário;
+  - c) 40,9% (quarenta inteiros e nove décimos por cento) para o Executivo, destacando-se 3% (três por
+  - d) 0,6% (seis décimos por cento) para o Ministério Público da União;
+  - a) 3% (três por cento) para o Legislativo, incluído o Tribunal de Contas do Estado;
+  - c) 49% (quarenta e nove por cento) para o Executivo;
+  - d) 2% (dois por cento) para o Ministério Público dos Estados;
+  - b) 54% (cinqüenta e quatro por cento) para o Executivo.
+  - a) Federal, as respectivas Casas e o Tribunal de Contas da União;
+  - b) Estadual, a Assembléia Legislativa e os Tribunais de Contas;
+  - c) do Distrito Federal, a Câmara Legislativa e o Tribunal de Contas do Distrito Federal;
+  - d) Municipal, a Câmara de Vereadores e o Tribunal de Contas do Município, quando houver;
+  - a) Federal, os tribunais referidos no art. 92 da Constituição;
+  - b) Estadual, o Tribunal de Justiça e outros, quando houver.
+  - b) ao limite legal de comprometimento aplicado às despesas com pessoal inativo;
+  - a) resultar em aumento da despesa com pessoal nos 180 (cento e oitenta) dias anteriores ao final
+  - b) resultar em aumento da despesa com pessoal que preveja parcelas a serem implementadas em
+  - a) enquanto existir operação anterior da mesma natureza não integralmente resgatada;
+  - b) no último ano de mandato do Presidente, Governador ou Prefeito Municipal.
+  - a) receitas por fonte, informando as realizadas e a realizar, bem como a previsão atualizada;
+  - b) despesas por grupo de natureza, discriminando a dotação para o exercício, a despesa liquidada e
+  - b) despesas, por categoria econômica e grupo de natureza da despesa, discriminando dotação
+  - c) despesas, por função e subfunção.
+  - a) despesa total com pessoal, distinguindo a com inativos e pensionistas;
+  - b) dívidas consolidada e mobiliária;
+  - c) concessão de garantias;
+  - d) operações de crédito, inclusive por antecipação de receita;
+  - a) do montante das disponibilidades de caixa em trinta e um de dezembro;
+  - b) da inscrição em Restos a Pagar, das despesas:
+  - 1. liquidadas;
+  - 2. empenhadas e não liquidadas, inscritas por atenderem a uma das condições do inciso II do art.
+  - 3. empenhadas e não liquidadas, inscritas até o limite do saldo da disponibilidade de caixa;
+  - c) do cumprimento do disposto no inciso II e na alínea b do inciso IV do art. 38.
+- **Operações de Crédito**
+  - a) 70% (setenta por cento) da variação real da receita primária, observado o disposto no § 2º deste
+  - b) 50% (cinquenta por cento) da variação real da receita primária, observado o disposto no § 3º
+  - 2. A REGRA DE OURO
+  - 3. O TETO DE GASTOS — EC 95/2016
+
+### Bloco 3
+  - 4. A EC 126/2022
+  - a) 10 (dez) pontos percentuais no primeiro ano;
+  - b) 12 (doze) pontos percentuais no segundo ano;
+  - c) 15 (quinze) pontos percentuais no terceiro ano;
+  - d) 17 (dezessete) pontos percentuais no quarto ano;
+  - e) 19 (dezenove) pontos percentuais no quinto ano;
+  - f) 21 (vinte e um) pontos percentuais no sexto ano;
+  - g) 23 (vinte e três) pontos percentuais no sétimo ano;
+  - 5. A LEI COMPLEMENTAR 200/2023
+  - 6. OBJETIVOS DO REGIME FISCAL SUSTENTÁVEL
+  - a) as reposições de cargos de chefia e de direção que não acarretem aumento de despesa;
+  - b) as reposições decorrentes de vacâncias de cargos efetivos ou vitalícios;
+  - c) as contratações temporárias de que trata o inciso IX do caput do art. 37 desta Constituição; e
+  - d) as reposições de temporários para prestação de serviço militar e de alunos de órgãos de formação
+  - 7. CONCEITOS FUNDAMENTAIS — RECEITA PRIMÁRIA
+  - 8. RESULTADO PRIMÁRIO
+  - 9. RESULTADO NOMINAL
+  - e) despesas de que trata o inciso II do art. 4º;
+  - 1) liquidadas;
+  - 2) empenhadas e não liquidadas, inscritas por atenderem a uma das condições do inciso II do art.
+  - 3) empenhadas e não liquidadas, inscritas até o limite do saldo da disponibilidade de caixa;
+  - 4) não inscritas por falta de disponibilidade de caixa e cujos empenhos foram cancelados;
+  - 10. META FISCAL
+
+### Bloco 4
+  - 11. BANDAS DE TOLERÂNCIA
+  - 12. REGRA DE CRESCIMENTO DA DESPESA
+  - 1. Explosão da despesa
+  - 2. Congelamento absoluto
+  - 13. LIMITES MÍNIMOS E MÁXIMOS
+  - 14. MECANISMOS DE AJUSTE FISCAL
+  - 15. CONTINGENCIAMENTO
+- **Base normativa central**
+- **Finalidade**
+- **Atualização**
+  - 16. INVESTIMENTOS PÚBLICOS
+  - 17. DÍVIDA PÚBLICA E SUSTENTABILIDADE
+  - 18. RELAÇÃO COM A LRF
+  - 19. RELAÇÃO COM A LDO
+  - 20. RELAÇÃO COM A LOA
+  - 21. SAÚDE E EDUCAÇÃO
+  - 22. RESPONSABILIDADE INTERGERACIONAL
+  - 23. CLASSIFICAÇÕES DO REGIME
+  - 24. COMPARAÇÃO FINAL — TETO DE GASTOS X ARCABOUÇO FISCAL
+  - 1. LC 200/2023 não revogou a LRF.
+  - 2. A regra de ouro continua vigente.
+  - 3. A LDO fixa metas do exercício e dos três seguintes.
+  - 4. A meta possui intervalo de tolerância de ±0,25 p.p. do PIB.
+  - 5. Despesa cresce por IPCA + variação real limitada.
+  - 6. Regra dos 70% e 50% depende do cumprimento da meta.
+  - 7. Crescimento real: mínimo de 0,6% e máximo de 2,5% ao ano.
+  - 8. Investimento mínimo: 0,6% do PIB estimado.
+  - 9. LC 211/2024, LC 223/2025 e LC 224/2025 devem ser consideradas.
+  - 10. EC 136/2025 alterou o tratamento fiscal dos precatórios.

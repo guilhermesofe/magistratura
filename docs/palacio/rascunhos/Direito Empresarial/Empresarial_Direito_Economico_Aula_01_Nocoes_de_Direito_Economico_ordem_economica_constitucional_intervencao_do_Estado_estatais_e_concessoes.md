@@ -1,0 +1,174 @@
+# Empresarial Direito Economico Aula 01 Nocoes de Direito Economico ordem economica constitucional intervencao do Estado estatais e concessoes — roteiro automático (rascunho)
+
+Gerado do texto da apostila. Títulos e subtítulos na ordem em que aparecem. Será revisado antes de virar obra.
+
+## Roteiro da apostila
+- Tema: Metodologia Do Curso.
+- Noções Introdutórias De Direito Econômico.
+- Ordem Econômica Constitucional
+- AULA I - METODOLOGIA DO CURSO, NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM ECONÔMICA CONSTITUCIONAL
+- 1. METODOLOGIA DO CURSO
+- 1.1 Como Direito Econômico é cobrado em concursos?
+- 1.2 Estatísticas de Direito Econômico em concursos públicos
+- 1.3 Como estudar Direito Econômico?
+- 1.4 Metodologia e programa do Curso “Direito Econômico” no G7.
+- 2 NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM ECONÔMICA CONSTITUCIONAL
+- (bloco 2)
+- 2.1 Leitura legislativa imprescindível
+- 2.2 Direito Econômico (ou Ordem Econômica)
+- 2.3 Características das normas e Fontes do Direito Econômico
+- 2.4 Ordem econômica e regime político
+- 2.5 O liberalismo econômico e o Estado intervencionista
+- 2.6 Sujeitos econômicos
+- (bloco 3)
+- 2.7 Intervenção do Estado no domínio econômico
+- Concessões e Permissões, Lei 11.079/2004 – PPPs).
+- (bloco 4)
+- 2. 9 Constituição Econômica brasileira
+- 2. 10 Princípios gerais da Ordem Econômica
+- 2. 11 Súmulas vinculantes de Direito Econômico
+- 2. 12 Lei nº 13.874/2019 (Lei de Liberdade Econômica)
+- 2. 13 Política Urbana
+- 2. 14 Política Agrícola, fundiária e reforma agrária.
+- Índice (30 min)
+- -Apresentação do professor
+- -Como Direito Econômico é cobrado em concursos?
+- -Como estudar Direito Econômico?
+- -Estatísticas de Direito Econômico em concursos públicos
+- -Metodologia e programa do Curso “Direito Econômico” no G7
+- Apresentação do professor
+- Fernando Antônio de Alencar Alves de Oliveira Junior é especialista em Direito da Concorrência
+- pela Fundação Getúlio Vargas-FGV/SP, em Direito Regulatório pela Universidade de Brasília-UnB e
+- em Direito aplicado ao MPU pela Escola Superior do MPU - ESMPU, além de mestre e doutor em
+- Direito Econômico pela UnB. Foi Procurador Federal (AGU), quando atuou no Conselho
+- Administrativo de Defesa Econômica (CADE) entre 2006 a 2012 e ocupou o cargo de Procurador-
+- Chefe substituto, bem como o de chefe do Setor de Cumprimento de Decisões do CADE. Desde 2012
+- é Procurador da República (MPF), tendo participado, em 2017, do GT-PGR do MPF na Operação Lava
+- Jato. Atualmente está lotado na PRDF, sendo o titular do 4º Ofício Criminal e de Combate à
+- Corrupção. Membro do GT Concorrência, Mercado de Capitais e Propriedade Intelectual da 3ª CCR,
+- bem como membro adjunto do MPF no CADE.
+- Instagram: @prof.fernandooliveirajunior
+- Email: fernandoaaoj@gmail.com
+- Como o Direito Econômico é cobrado em concursos?
+- Direito Econômico, em concursos públicos, é dividido em 05 (cinco) grandes temas:
+- (i) Noções Introdutórias e Ordem Econômica Constitucional;
+- (ii) Direito da Concorrência;
+- (iii) Direito Administrativo Econômico (Regulação);
+- (iv) Sistema Financeiro Nacional; e
+- (v) Ordem Econômica Internacional.
+- Como estudar Direito Econômico?
+- Direito Econômico não é uma matéria “principal”, mas pode ser essencial para a sua aprovação
+- (excelente custo x benefício).
+- Dar mais ênfase naquilo que historicamente é mais cobrado.
+- Privilegiar, na ordem: texto de lei, doutrina e jurisprudência (STF e CADE). Sempre com resolução
+
+## Na ordem do texto
+- **Ordem Econômica Constitucional**
+- **1. METODOLOGIA DO CURSO**
+- **1.1 Como Direito Econômico é cobrado em concursos?**
+- **1.2 Estatísticas de Direito Econômico em concursos públicos**
+- **1.3 Como estudar Direito Econômico?**
+- **2 NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM ECONÔMICA CONSTITUCIONAL**
+- **(bloco 2)**
+- **2.1 Leitura legislativa imprescindível**
+- **2.2 Direito Econômico (ou Ordem Econômica)**
+- **2.3 Características das normas e Fontes do Direito Econômico**
+- **2.4 Ordem econômica e regime político**
+- **2.5 O liberalismo econômico e o Estado intervencionista**
+- **2.6 Sujeitos econômicos**
+- **(bloco 3)**
+- **2.7 Intervenção do Estado no domínio econômico**
+- **(bloco 4)**
+- **2. 9 Constituição Econômica brasileira**
+- **2. 10 Princípios gerais da Ordem Econômica**
+- **2. 11 Súmulas vinculantes de Direito Econômico**
+- **2. 12 Lei nº 13.874/2019 (Lei de Liberdade Econômica)**
+- **2. 13 Política Urbana**
+- **2. 14 Política Agrícola, fundiária e reforma agrária.**
+- **Índice (30 min)**
+- **-Apresentação do professor**
+- **-Como Direito Econômico é cobrado em concursos?**
+- **-Como estudar Direito Econômico?**
+- **-Estatísticas de Direito Econômico em concursos públicos**
+- **-Metodologia e programa do Curso “Direito Econômico” no G7**
+- **Apresentação do professor**
+- **Fernando Antônio de Alencar Alves de Oliveira Junior é especialista em Direito da Concorrência**
+- **pela Fundação Getúlio Vargas-FGV/SP, em Direito Regulatório pela Universidade de Brasília-UnB e**
+- **em Direito aplicado ao MPU pela Escola Superior do MPU - ESMPU, além de mestre e doutor em**
+- **Direito Econômico pela UnB. Foi Procurador Federal (AGU), quando atuou no Conselho**
+- **Administrativo de Defesa Econômica (CADE) entre 2006 a 2012 e ocupou o cargo de Procurador-**
+- **Chefe substituto, bem como o de chefe do Setor de Cumprimento de Decisões do CADE. Desde 2012**
+- **é Procurador da República (MPF), tendo participado, em 2017, do GT-PGR do MPF na Operação Lava**
+- **Jato. Atualmente está lotado na PRDF, sendo o titular do 4º Ofício Criminal e de Combate à**
+- **Instagram: @prof.fernandooliveirajunior**
+- **Email: fernandoaaoj@gmail.com**
+- **Como o Direito Econômico é cobrado em concursos?**
+- **Direito Econômico, em concursos públicos, é dividido em 05 (cinco) grandes temas:**
+- **(i) Noções Introdutórias e Ordem Econômica Constitucional;**
+- **(iv) Sistema Financeiro Nacional; e**
+- **(v) Ordem Econômica Internacional.**
+- **Como estudar Direito Econômico?**
+- **Direito Econômico não é uma matéria “principal”, mas pode ser essencial para a sua aprovação**
+- **Privilegiar, na ordem: texto de lei, doutrina e jurisprudência (STF e CADE). Sempre com resolução**
+  - 1. CONTINUAÇÃO DE NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM ECONÔMICA
+  - 1. COTINUAÇÃO DE DIREITO DA CONCORRÊNCIA
+  - 1.2. 17 Medida preventiva
+  - 1. CONTINUAÇÃO DE DIREITO DA CONCORRÊNCIA
+  - 2. ORDEM ECONÔMICA INTERNACIONAL
+  - 2. 9 Mercosul - Introdução
+  - 1. DIREITO ADMINISTRATIVO ECONÔMICO/REGULAÇÃO
+  - 2. SISTEMA FINANCEIRO NACIONAL
+  - (b) singularidade, por ser um ramo jurídico próprio para as peculiaridades da atividade econômica
+  - VII. Diversas outras normas do texto constitucional têm conteúdo econômico, como, por exemplo,
+  - (v) ainda em razão da Livre Iniciativa e da Livre Concorrência, um eventual tratamento do Estado de
+  - b) percentuais de participação, no capital, de pessoas físicas domiciliadas e residentes no País ou
+  - 1995)         (Vide Emenda Constitucional nº 9, de 1995)
+  - a) diferenciada por produto ou uso;         (Incluído pela Emenda Constitucional nº 33, de 2001)
+  - a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus
+  - b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do
+  - c) ao financiamento de programas de infra-estrutura de transportes.         (Incluído pela Emenda
+  - a) os interesses nacionais;
+  - b) os acordos internacionais
+  - a) (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003)
+  - b) (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003)
+  - a) as normas de proteção ao meio ambiente, incluídas as de repressão à poluição sonora e à
+  - b) as restrições advindas de contrato, de regulamento condominial ou de outro negócio jurídico,
+  - c) a legislação trabalhista;
+  - a) (VETADO);
+  - b) requeira medida que já era planejada para execução antes da solicitação pelo particular, sem que
+  - c) utilize-se do particular para realizar execuções que compensem impactos que existiriam
+  - d) requeira a execução ou prestação de qualquer tipo para áreas ou situação além daquelas
+  - e) mostre-se sem razoabilidade ou desproporcional, inclusive utilizada como meio de coação ou
+  - a) for definido em sede de repercussão geral ou recurso     repetitivo; ou
+  - b) não houver viabilidade de reversão da tese firmada em sentido desfavorável à Fazenda Nacional,
+  - a) dos atos de constituição de sociedades anônimas;
+  - a) (revogada);
+  - b) (revogada).” (NR)
+  - a) inciso III do caput do art. 5º; e
+  - b) inciso X do caput do art. 32;
+  - a) art. 17;
+  - b) art. 20;
+  - c) art. 21;
+  - d) art. 25;
+  - e) art. 26;
+  - f) art. 30;
+  - g) art. 31;
+  - h) art. 32;
+  - i) art. 33;
+  - j) art. 34;
+  - k) inciso II do art. 40;
+  - l) art. 53;
+  - m) art. 54;
+  - n) art. 56;
+  - o) art. 141;
+  - p) parágrafo único do art. 415;
+  - q) art. 417;
+  - r) art. 419;
+  - s) art. 420;
+  - t) art. 421;
+  - u) art. 422; e
+  - v) art. 633;
+  - a) parágrafo único do art. 2º;
+  - b) inciso VIII do caput do art. 35;
+  - c) art. 43; e
+  - d) parágrafo único do art. 47.

@@ -1,0 +1,182 @@
+# Tributario Direito Financeiro Aula 02 Despesa publica conceito classificacao fases e regime juridico — roteiro automático (rascunho)
+
+Gerado do texto da apostila. Títulos e subtítulos na ordem em que aparecem. Será revisado antes de virar obra.
+
+## Roteiro da apostila
+- TEMA: DESPESAS PÚBLICAS
+- DESPESA PÚBLICA — CONCEITO E DELIMITAÇÃO
+- • Conceito amplo
+- Toda saída de numerário do Estado: pagamentos orçamentários, restituições, depósitos, consignações e demais
+- fluxos financeiros.
+- • Conceito técnico-orçamentário
+- ações governamentais.
+- • Distinção indispensável
+- Despesa orçamentária ≠ toda saída de caixa.
+- Ingressos e saídas extraorçamentárias podem transitar pelo caixa sem integrar o orçamento.
+- Base normativa
+- Lei nº 4.320/1964: art. 3º; arts. 12 e 13; arts. 58 a 65.
+- a) Lei 4.320/64, art. 12:
+- b) CF/88, art. 167, I:
+- Veda o início de programas ou projetos não incluídos na lei orçamentária anual.
+- Ponto de prova
+- ✔ despesa pública, em sentido estrito, exige autorização orçamentária
+- ✔ dispêndio público é categoria financeira mais ampla
+- 2. DISPÊNDIO PÚBLICO: CATEGORIA MAIS AMPLA
+- do Estado.
+- • Classificação dos dispêndios
+- 2.1 Dispêndio efetivo → implica redução do patrimônio líquido estatal
+- Ex: pagamento de pessoal, aquisição de bens de consumo
+- 2.2 Dispêndio não efetivo (compensatório) → não altera o patrimônio líquido
+- Ex: devolução de depósitos, pagamento de consignações
+- CONSEQUÊNCIA TÉCNICA
+- 1) despesa orçamentária → em regra, dispêndio efetivo
+- 2) despesa extraorçamentária → Ɵpicamente dispêndio compensatório
+- Relação de gênero e espécie
+- Gasto → gênero
+- Despesa → espécie de gasto
+- Dispêndio → momento ﬁnanceiro do gasto
+- Frase clássica de prova:
+- Toda despesa é gasto; nem todo gasto é despesa; e o dispêndio é a materialização financeira do gasto.
+- Quadro Comparativo Essencial (decore)
+- 3. DESPESAS ORÇAMENTÁRIAS E EXTRAORÇAMENTÁRIAS
+- • 3.1 Despesa Orçamentária - É aquela que:
+- integra a LOA ou créditos adicionais
+- depende de autorização legislativa (CF, art. 167, I)
+- segue os estágios legais de execução
+- e que representam aplicação definitiva de recursos públicos.
+- São as despesas “típicas” do Estado.
+- • 3.2 Despesa Extraorçamentária: Refere-se a saídas financeiras que:
+- não constam da LOA
+- não dependem de autorização legislativa
+- decorrem de obrigações de restituição ou repasse
+- Despesas extraorçamentárias são saídas de recursos financeiros que NÃO constam da LOA, não representam
+- gasto público definitivo e não dependem de autorização legislativa orçamentária.
+- Obs. não atravessa o ciclo de 3 estágios
+- Ponto central de prova:
+- Não são despesas em sentido material, mas movimentações financeiras transitórias.
+- Fundamento legal
+- Lei 4.320/64, art. 3º:
+- “Não se consideram receitas para os fins desta lei as entradas compensatórias, que não integrem o patrimônio
+- público.”
+- Por simetria conceitual, aplica-se à despesa extraorçamentária.
+
+## Na ordem do texto
+
+### Bloco 2
+  - 5. CLASSIFICAÇÃO QUANTO À OBRIGATORIEDADE
+- **Ponto de prova**
+  - a) das parcelas dos Estados no imposto de que trata o art. 156-A;
+  - c) a forma de cálculo para distribuição prevista na alínea "c" do inciso V do caput deste artigo;
+  - a) da arrecadação de contribuições dos segurados;
+  - b) da compensação financeira de que trata o § 9º do art. 201 da Constituição;
+  - b) 6% (seis por cento) para o Judiciário;
+  - d) 0,6% (seis décimos por cento) para o Ministério Público da União;
+  - a) 3% (três por cento) para o Legislativo, incluído o Tribunal de Contas do Estado;
+  - c) 49% (quarenta e nove por cento) para o Executivo;
+  - d) 2% (dois por cento) para o Ministério Público dos Estados;
+  - b) 54% (cinqüenta e quatro por cento) para o Executivo.
+  - a) Federal, as respectivas Casas e o Tribunal de Contas da União;
+  - b) Estadual, a Assembléia Legislativa e os Tribunais de Contas;
+  - c) do Distrito Federal, a Câmara Legislativa e o Tribunal de Contas do Distrito Federal;
+  - d) Municipal, a Câmara de Vereadores e o Tribunal de Contas do Município, quando houver;
+  - a) Federal, os tribunais referidos no art. 92 da Constituição;
+  - b) Estadual, o Tribunal de Justiça e outros, quando houver.
+  - b) ao limite legal de comprometimento aplicado às despesas com pessoal inativo;
+  - 6. ESTÁGIOS DA DESPESA ORÇAMENTÁRIA (BASE NORMATIVA CENTRAL: LEI Nº 4.320/1964, ARTS. 58 A 64)
+- **Fundamento legal**
+  - a) Ato administrativo discricionário;
+  - b) Inicia a realização da despesa;
+  - c) Privativo do ORDENADOR DA DEPESA;
+
+### Bloco 3
+  - 1) responde administrativamente, civilmente e penalmente
+  - 2) sujeita-se ao controle dos Tribunais de Contas (CF, art. 71)
+  - a) Anulação → quando há ilegalidade
+  - b) Cancelamento → quando desaparece o moƟvo da despesa
+  - c) Redução (estorno parcial) → ajuste do valor empenhado
+  - d) contingenciar: retardar/postergar o empenho (início de execução da despesa)
+  - a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas;
+
+### Bloco 4
+  - 1. CONCEITO E FUNÇÃO SISTÊMICA
+  - a) Procedimento administrativo de verificação;
+  - b) A Administração pode realizar GLOSAS (deduções e descontos sobre o valor pendente de pagamento).
+  - c) Quando liquidado: EMPENHO PROCESSADO (DIREITO ADQUIRIDO);
+  - d) Quando liquidado e as glosas alcançarem o valor total: CANCELADO.
+  - e) Quando não for possível liquidar: NÃO PROCESSADO.
+  - 2. QUEM REALIZA A LIQUIDAÇÃO
+  - 3. COMO É FEITA A LIQUIDAÇÃO
+  - 1. Origem da obrigação
+  - 2. Cumprimento da prestação
+  - 3. Exatidão do valor devido
+  - 4. OBJETIVOS DA LIQUIDAÇÃO
+  - 5. EFEITOS JURÍDICOS DA LIQUIDAÇÃO
+  - 6. RELAÇÃO COM EMPENHO PROCESSADO E NÃO PROCESSADO
+  - 7. GLOSAS NA LIQUIDAÇÃO
+  - 8. PAGAMENTO
+  - a) Somente EMPENHOS PROCESSADOS;
+  - b) ATÉ 31 de dezembro.
+  - 1. Lei nº 4.320/1964 — arts. 62 a 65
+  - 2. Lei nº 14.133/2021 — fiscalização, recebimento e ordem cronológica
+  - 3. Art. 140 — RECEBIMENTO
+  - 4. Art. 141 — ORDEM CRONOLÓGICA
+  - 5. Constituição Federal — arts. 37, 70 e 71
+  - 6. LRF — arts. 16, 17 e 42
+  - 7. Art. 42 da LRF — RESTOS A PAGAR NO FINAL DO MANDATO
+  - 8. Lei 4.320/1964 — Art. 36: RESTOS A PAGAR
+  - 9. CF — Art. 100: PRECATÓRIO E RPV
+  - a) Credores de despesas empenhadas em um ano, porém não pagos até 31 de Dezembro.
+  - b) Nominal e por ordem cronológica;
+  - d) NÃO pode haver inscrição em restos a pagar nos DOIS ÚLTIMOS QUADRIMESTRES DE MANDATO do
+  - a. obrigação certa, líquida e exigível
+  - b. credor já cumpriu sua parte
+  - a. obrigação ainda não verificada
+  - b. depende da execução do contrato ou Entrega
+  - 3. REGRAS DE INSCRIÇÃO EM RESTOS A PAGAR
+  - 4. INSCRIÇÃO E PAGAMENTO DOS RESTOS A PAGAR
+  - 1. REGRA GERAL DE ADMISSIBILIDADE
+  - 2. PROIBIÇÕES ABSOLUTAS (NÚCLEO DURO)
+  - 3. INSCRIÇÃO SEM DISPONIBILIDADE DE CAIXA
+
+### Bloco 5
+- **Base normativa**
+  - a) dotações para pessoal e seus encargos;
+  - b) serviço da dívida;
+  - c) transferências tributárias constitucionais para Estados, Municípios e Distrito Federal; ou
+  - a) com a correção de erros ou omissões; ou
+  - b) com os dispositivos do texto do projeto de lei.
+  - 1. Primeiro Dígito: Categoria Econômica
+  - 2. Segundo Dígito: Grupo de Natureza de Despesa
+  - 3. Terceiro e Quarto Dígitos: Modalidade de Aplicação
+  - 4. Quinto e Sexto Dígitos: Elemento de Despesa
+  - 5. Sétimo e Oitavo Dígitos: Item de Despesa (facultativos).
+  - a) Categoria econômica (1º dígito)
+  - b) Grupo de Natureza da Despesa – GND (2º dígito)
+  - c) Modalidade de aplicação (3º e 4º dígitos)
+  - d) Elemento de despesa (5º e 6º dígitos)
+  - a) receitas por fonte, informando as realizadas e a realizar, bem como a previsão atualizada;
+  - c) despesas, por função e subfunção.
+  - a) despesa total com pessoal, distinguindo a com inativos e pensionistas;
+  - b) dívidas consolidada e mobiliária;
+  - c) concessão de garantias;
+  - d) operações de crédito, inclusive por antecipação de receita;
+  - a) do montante das disponibilidades de caixa em trinta e um de dezembro;
+  - b) da inscrição em Restos a Pagar, das despesas:
+  - 1) liquidadas;
+  - 2) empenhadas e não liquidadas, inscritas por atenderem a uma das condições do inciso II do art. 41;
+  - 3) empenhadas e não liquidadas, inscritas até o limite do saldo da disponibilidade de caixa;
+  - 2. FUNDAMENTOS NORMATIVOS DO CONTINGENCIAMENTO
+  - 1. LRF, art. 8º
+  - 2. LRF, art. 9º
+  - 3. LDO
+  - 4. LC 200/2023
+  - 5. CF, arts. 165 e 167
+  - a) equilíbrio entre receitas e despesas;
+  - d) demais condições e exigências para transferências de recursos a entidades públicas e privadas;
+  - a) (VETADO)
+  - b) condições e exigências para transferências de recursos a entidades públicas e privadas;
+  - c) (VETADO)
+  - d) (VETADO)
+  - b) dos demais fundos públicos e programas estatais de natureza atuarial;
+  - d) a transparência, o monitoramento, a fiscalização e a avaliação dos Fundos;
+  - e) a forma de cálculo do valor anual mínimo por aluno;

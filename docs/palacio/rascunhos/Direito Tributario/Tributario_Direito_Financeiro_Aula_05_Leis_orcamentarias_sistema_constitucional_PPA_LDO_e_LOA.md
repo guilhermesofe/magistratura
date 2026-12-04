@@ -1,0 +1,167 @@
+# Tributario Direito Financeiro Aula 05 Leis orcamentarias sistema constitucional PPA LDO e LOA — roteiro automático (rascunho)
+
+Gerado do texto da apostila. Títulos e subtítulos na ordem em que aparecem. Será revisado antes de virar obra.
+
+## Roteiro da apostila
+- LEIS ORÇAMENTÁRIAS — PPA, LDO E LOA
+- 1. SISTEMA CONSTITUCIONAL ORÇAMENTÁRIO
+- ORÇAMENTAÇÃO NA LEGISLAÇÃO BRASILEIRA
+- Obs. antes da CF, havia a previsão anual e, em algumas, falava-se em programação plurianual. Não
+- havia uma lei sobre o PPA para 4 anos, fator que trazia muita insegurança. Lógica baseada na prática
+- do dia a dia, dependendo da boa vontade política.
+- Obs. As políticas públicas exigem planejamento de curto, médio e longo prazo, pois algumas
+- demandam muito tempo para sua execução, como uma restauração da infraestrutura de
+- mobilidade por exemplo.
+- Obs. O PPA é inovação da CF (a LOA já existia), trazendo um efetivo planejamento vinculativo para
+- médio/longo prazo. Isso trouxe maior controle, transparência e democracia para a gestão dos
+- recursos públicos
+- A orçamentação pública consiste no conjunto de normas constitucionais e legais que disciplinam a
+- elaboração, aprovação, execução, controle e avaliação do orçamento público, entendido como o
+- instrumento jurídico-político por meio do qual o Estado planeja e autoriza a arrecadação de receitas
+- e a realização de despesas em determinado período.
+- * Pontos centrais cobrados em prova:
+- iniciativa privativa do Executivo;
+- sistema integrado (PPA → LDO → LOA);
+- natureza formalmente legal e materialmente política dessas leis.
+- O ciclo orçamentário corresponde ao conjunto de fases sucessivas e interdependentes pelas quais
+- passa o orçamento público, desde sua formulação inicial até o controle e avaliação final,
+- abrangendo atos do Poder Executivo, do Poder Legislativo e dos órgãos de controle.
+- Trata-se de um processo contínuo, que não se confunde com o exercício financeiro, pois um
+- orçamento pode estar sendo elaborado, executado e controlado simultaneamente, em exercícios
+- distintos.
+- Base constitucional
+- • Constituição Federal, arts. 165 a 169.
+- • Lei nº 4.320/1964.
+- • LRF — LC nº 101/2000.
+- • LC nº 200/2023 — Regime Fiscal Sustentável.
+- Estrutura do sistema
+- A Constituição organiza um sistema integrado de planejamento, orçamento, execução,
+- transparência e controle.
+- Instrumentos centrais
+- • PPA — planejamento de médio prazo.
+- • LDO — conexão entre planejamento e orçamento anual.
+- • LOA — autorização anual da receita e da despesa.
+- PPA - Normalmente contém:
+- ✔ diretrizes,
+- ✔ objetivos,
+- ✔ metas,
+- programas
+- É a lei com maior densidade normativa no sistema orçamentário.
+- Contém:
+- ✔ metas fiscais,
+- ✔ critérios de limitação de empenho,
+- ✔ regras para alteração da LOA,
+- ✔ condições para transferências.
+- Regra geral: possui forte conteúdo concreto.
+- Excepcionalmente, admite controle abstrato quando:
+- ✔ cria normas gerais,
+- ✔ altera regime jurídico,
+- ✔ viola regras constitucionais explícitas (ex.: vinculações, mínimos constitucionais,
+- competência de elaboração/tramitação, etc...).
+- O ciclo constitucional de planejamento corresponde ao percurso que se inicia com a elaboração do
+- Plano Plurianual (PPA) e se encerra com a concretização dos resultados previstos e planejados. Esse
+- plano é implementado por meio da execução de quatro Leis Orçamentárias Anuais (LOAs), cada uma
+- delas elaborada de forma vinculada ao PPA e orientada pelas respectivas Leis de Diretrizes
+- Orçamentárias (LDOs).
+
+## Na ordem do texto
+
+### Bloco 2
+  - a) dotações para pessoal e seus encargos;
+  - b) serviço da dívida;
+  - c) transferências tributárias constitucionais para Estados, Municípios e o Distrito Federal; ou
+  - a) com a correção de erros ou omissões; ou
+  - b) com os dispositivos do texto do projeto de lei.
+- **Lei nº 4.320/1964**
+  - b) A receita prevista para o exercício em que se elabora a proposta;
+  - c) A receita prevista para o exercício a que se refere a proposta;
+  - d) A despesa realizada no exercício imediatamente anterior;
+  - e) A despesa fixada para o exercício em que se elabora a proposta; e
+  - f) A despesa prevista para o exercício a que se refere a proposta.
+  - a) equilíbrio entre receitas e despesas;
+  - c) (VETADO)
+  - d) (VETADO)
+  - e) normas relativas ao controle de custos e à avaliação dos resultados dos programas financiados
+  - f) demais condições e exigências para transferências de recursos a entidades públicas e privadas;
+  - a) dos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo
+  - b) dos demais fundos públicos e programas estatais de natureza atuarial;
+  - a) (VETADO)
+  - b) atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos.
+
+### Bloco 3
+  - 2. PPA — PLANO PLURIANUAL
+- **⮚ programas**
+  - a) despesas de capital;
+  - b) programas continuados;
+  - c) regionalização.
+  - 1. envio pelo Executivo;
+  - 2. análise pela comissão mista;
+  - 3. emendas (limitadas);
+  - 4. votação;
+  - 5. sanção.
+  - a) Elaboração: o processo de elaboração do PPA envolve a participação de diversos atores,
+  - b) Aprovação: o Poder Legislativo analisa a proposta do PPA, podendo realizar audiências
+  - c) Execução: os programas e ações previstos no PPA são executados pelos órgãos e entidades
+  - d) Monitoramento: a execução é monitorada continuamente para garantir que as metas
+  - e) Avaliação: são elaborados relatórios periódicos de avaliação do PPA, que são submetidos
+  - f) Ajustes: com base nas avaliações, podem ser feitos ajustes nos programas e ações para
+  - 3. LDO — CONTEÚDO CONSTITUCIONAL E FISCAL
+  - a) equilíbrio entre receitas e despesas; (o que se busca é a sustentabilidade da execução
+  - b) critérios e forma de limitação de empenho [...]; (descumprimento de metas, dos índices
+  - 1. Anexo de Metas Fiscais (§ 1º) - Estabelece as metas anuais, em valores correntes e
+  - 2. Anexo de Riscos Fiscais (§ 3º) - Avalia os passivos contingentes e outros riscos capazes de
+
+### Bloco 4
+  - 1. Posição clássica (superada): “lei de efeitos concretos”
+  - 2. Virada jurisprudencial do STF: densidade normativa
+  - 3. Critério atual adotado pelo STF
+  - 4. Leis orçamentárias e controle concentrado
+  - a) viola cláusulas constitucionais de planejamento,
+  - b) afronta repartição de competências,
+  - c) desrespeita direitos fundamentais.
+- **Contém:**
+- **Excepcionalmente, admite controle abstrato quando:**
+  - 5. Jurisprudência paradigmática do STF
+
+### Bloco 5
+  - 4. LOA — LEI ORÇAMENTÁRIA ANUAL
+  - 1) Orçamento Fiscal
+  - 2) Orçamento da Seguridade Social
+  - 3) Orçamento de Investimento das Empresas Estatais Dependentes
+  - 1. Função Alocativa: destina recursos financeiros para atender políticas públicas distributivas.
+  - 2. Função Redistributiva: por meio da orçamentação, o governante define de quem serão
+  - 3. Função Autorizativa: a LOA autoriza as ações do ente federativo, permitindo visualizar
+  - a) fundo de contingência;
+  - b) créditos adicionais;
+  - c) antecipação de receitas orçamentárias;
+  - d) realocação de receitas;
+  - e) contingenciamento de despesas.
+  - 1) discute,
+  - 2) emenda,
+  - 3) aprova,
+  - 4) fiscaliza.
+  - 9. Tramitação legislativa da LOA
+  - 10. Vigência da LOA
+  - b) com os dispositivos do texto do projeto.
+  - a) alterar a dotação solicitada para despesa de custeio, salvo quando provada, nesse ponto, a
+  - b) conceder dotação para o início de obra cujo projeto não esteja aprovado pelos órgãos
+  - c) conceder dotação para instalação ou funcionamento de serviço que não esteja anteriormente
+  - d) conceder dotação superior aos quantitativos préviamente fixados em resolução do Poder
+  - 1. Princípio da Unidade – orçamento é sempre documento único;
+  - 2. Princípio da Universalidade – prever a totalidade do planejamento e programação das
+  - 3. Princípio da Anualidade – todas as previsões são para o prazo de um ano;
+  - 4. Princípio da Exclusividade – lei orçamentária anual só pode falar de despesas e receitas;
+  - 5. Princípio do Equilíbrio – regra das partidas dobradas (total de despesas deve ser igual ao
+  - 6. Princípio da Legalidade – lei em sentido formal e fonte originária;
+  - 7. Princípio da Publicidade – conferir imediato acesso a dado ou informação (não se confunde
+  - 8. Princípio da Especificação – todas as despesas deverão conter no mínimo codificação de
+  - 9. Princípio da Programação – despesas e receitas devem estar programadas;
+  - 10. Princípio da Não Afetação de Receitas – receitar correntes derivadas de impostos deverão
+  - 11. Princípio do Orçamento Bruto – todas as despesas e receitas devem ser incluídas pelo seu
+  - 1. PRINCÍPIO DA UNIDADE
+  - 2. UNIVERSALIDADE E 3. ANUALIDADE
+  - 4. EXCLUSIVIDADE E 5. ESPECIFICAÇÃO
+  - 6. EQUILÍBRIO E 7. PUBLICIDADE
+  - 8. NÃO AFETAÇÃO OU NÃO VINCULAÇÃO DAS RECEITAS
+- **Base constitucional**
+  - 9. ORÇAMENTO BRUTO E 10. LEGALIDADE ORÇAMENTÁRIA

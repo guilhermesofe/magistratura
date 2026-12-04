@@ -108,3 +108,8 @@
 ## Palácio: aula em construção + Complementares na fila
 - `src/palacio.ts`: `PartePronta.completa`; Constitucional I aula 1 = em construção (visitável, mas segue na fila). `emConstrucao()`.
 - `MapaPalacio`: fila inclui aula 1 das Complementares em rodízio após o Intensivo I; rótulos "pronta"/"em construção".
+
+## Roteiros do palácio: todas as aulas
+- Repo privado `guilhermesofe/apostilas` (446 .txt das apostilas/slides) está na sessão.
+- `docs/palacio/rascunhos/<matéria>/*.md`: 223 roteiros automáticos (sumário + títulos/subtítulos por bloco, na ordem do texto). Gerados por script (títulos curtos, numeração 1) / 1.1. / a) / I)). Revisar à mão na ordem da fila antes de cada obra; revisados ficam em `docs/palacio/*.md`.
+- Revisado à mão: Constitucional I aula 1; Constitucional II aula 4.

@@ -1,0 +1,117 @@
+# Penal Criminologia Aula 01 Objetos da criminologia vitimologia controle social e escolas classica e positiva — roteiro automático (rascunho)
+
+Gerado do texto da apostila. Títulos e subtítulos na ordem em que aparecem. Será revisado antes de virar obra.
+
+## Roteiro da apostila
+- Tema: Criminologia
+- INTRODUÇÃO
+- O QUE É CRIMINOLOGIA?
+- OBJETOS DA CRIMINOLOGIA
+- Crime
+- (bloco 2)
+- Criminoso
+- Vítima
+- - Síndrome de Estocolmo
+- - Síndrome de Londres
+- - Síndrome da Mulher de Potifar
+- (bloco 3)
+- - Síndrome da Barbie
+- - Síndrome da Mulher Maltratada
+- - Fenômeno de Escotoma
+- - Vitimologia Corporativa
+- Controle Social
+- - Controle social formal de primeira seleção
+- -Controle social formal de segunda seleção
+- -Controle social formal de terceira seleção
+- (bloco 4)
+- Funções da Criminologia:
+- Método Criminológico:
+- Evolução Histórica da Criminologia
+- Período pré-científico
+- Antiguidade:
+- Século XVI
+- Século XVIII
+- Escola Clássica:
+- Período Científico.
+- Século XIX:
+- (bloco 5)
+- Escola Positiva Italiana: Lombroso, Garófalo, Ferri
+- Terceira escola italiana:  Bernardino Alimena, Giuseppe Impallomeni, Manuel Carnevale.
+- Escola de Lyon: Pasteur e Lacassagne
+- A ciências penais é formada por:
+- -política criminal,
+- -criminologia,
+- -direito penal,
+- -processo penal,
+- -execução penal.
+- O QUE É CRIMINOLOGIA?
+- A criminologia é a ciência que estuda a criminalidade. Sem desejar transformar-se em mera fonte
+- de dados, a criminologia, como ciência empírica, baseada na realidade, e interdisciplinar, ou seja,
+- somando ensinamentos da sociologia, psicologia, medicina legal e o próprio direito, apresenta como
+- objeto de estudo o crime, o criminoso, a vítima e o controle social.
+- A criminologia se ocupa do estudo do criminoso e das causas da criminalidade, enquanto a política
+- criminal, estuda e recomenda os meios de prevenção e repressão à delinquência. Todavia, nos dias
+- de hoje, essa distinção quase não existe mais, pois a criminologia já não se preocupa tanto em
+- querer explicar as causas do comportamento do criminoso, mas em fazer críticas e sugerir
+- estratégias para o controle da criminalidade, confundindo-se, dessa forma, com os objetivos da
+- política criminal.
+- O saber criminológico exige do intérprete da lei um conhecimento amplo e abrangente das
+- vertentes do crime, necessitando uma visão da criminalidade diferenciada daquela apresentada
+- pelo Direito Penal.
+- A relação Criminologia e Direito Penal sempre existiu. Aliás, no final do século XIX, Enrico Ferri trazia
+- o debate entre a relação das duas ciências, demonstrando a importância de cada uma delas,
+- somando-a ao estudo da Política Criminal, ficando a Criminologia com a função de auxiliar as duas
+- ciências. Enquanto o Direito Penal tem por objeto as normas penais e por método o técnico-jurídico,
+
+## Na ordem do texto
+- **INTRODUÇÃO**
+- **O QUE É CRIMINOLOGIA?**
+- **OBJETOS DA CRIMINOLOGIA**
+- **Crime**
+- **(bloco 2)**
+- **Criminoso**
+- **Vítima**
+- **- Síndrome de Estocolmo**
+- **- Síndrome de Londres**
+- **- Síndrome da Mulher de Potifar**
+- **(bloco 3)**
+- **- Síndrome da Barbie**
+- **- Síndrome da Mulher Maltratada**
+- **- Fenômeno de Escotoma**
+- **- Vitimologia Corporativa**
+- **Controle Social**
+- **- Controle social formal de primeira seleção**
+- **-Controle social formal de segunda seleção**
+- **-Controle social formal de terceira seleção**
+- **(bloco 4)**
+- **Funções da Criminologia:**
+- **Método Criminológico:**
+- **Evolução Histórica da Criminologia**
+- **Período pré-científico**
+- **Antiguidade:**
+- **Século XVI**
+- **Século XVIII**
+- **Escola Clássica:**
+- **Século XIX:**
+- **(bloco 5)**
+- **Escola Positiva Italiana: Lombroso, Garófalo, Ferri**
+- **Escola de Lyon: Pasteur e Lacassagne**
+- **A ciências penais é formada por:**
+- **A criminologia é a ciência que estuda a criminalidade. Sem desejar transformar-se em mera fonte**
+- **somando ensinamentos da sociologia, psicologia, medicina legal e o próprio direito, apresenta como**
+- **A criminologia se ocupa do estudo do criminoso e das causas da criminalidade, enquanto a política**
+- **criminal, estuda e recomenda os meios de prevenção e repressão à delinquência. Todavia, nos dias**
+- **de hoje, essa distinção quase não existe mais, pois a criminologia já não se preocupa tanto em**
+- **querer explicar as causas do comportamento do criminoso, mas em fazer críticas e sugerir**
+- **estratégias para o controle da criminalidade, confundindo-se, dessa forma, com os objetivos da**
+- **O saber criminológico exige do intérprete da lei um conhecimento amplo e abrangente das**
+- **vertentes do crime, necessitando uma visão da criminalidade diferenciada daquela apresentada**
+- **somando-a ao estudo da Política Criminal, ficando a Criminologia com a função de auxiliar as duas**
+  - a) O crime como fatos ilícitos reiterados na sociedade.
+  - b) O crime como causador de dor à vítima e à sociedade.
+  - c) O crime deve ocorrer reiteradamente por um período juridicamente relevante de tempo e no mesmo
+  - a) prevenção especial e direta dos crimes
+  - b) intervenção relativa às suas manifestações e aos
+  - a) prevenção geral e indireta das ações e omissões
+  - b) prevenção geral e indireta dos crimes
+  - c) intervenção relativa às suas manifestações e aos

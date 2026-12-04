@@ -1,0 +1,172 @@
+# Internacional Disciplinas Complementares Aula 02 Fontes do DIP exceto tratados e tratados introducao e requisitos de validade — roteiro automático (rascunho)
+
+Gerado do texto da apostila. Títulos e subtítulos na ordem em que aparecem. Será revisado antes de virar obra.
+
+## Roteiro da apostila
+- PONTO I – INTRODUÇÃO ÀS FONTES DO DIREITO INTERNACIONAL PÚBLICO (finalizando)
+- PONTO II – FONTES DO DIREITO INTERNACIONAL PÚBLICO (EXCETO TRATADOS)
+- DIREITO DOS TRATADOS
+- PONTO I – TRATADOS – INTRODUÇÃO
+- PONTO II – TRATADOS – REQUISITOS DE VALIDADE
+- PONTO I – INTRODUÇÃO ÀS FONTES DO DIREITO INTERNACIONAL PÚBLICO (finalizando)
+- I. NOÇÕES GERAIS (finalizando)
+- EQUIDADE (EX AEQUO ET BONO)
+- faculdade da Corte de decidir uma questão ex aequo et bono, se as partes com isto concordarem”
+- 2. Conceito: aplicação de ideias e princípios de justiça para a solução de um conflito diante de uma lacuna
+- normativa
+- 3. Utilização: empregada na ausência de norma ou na falta de norma
+- adequada
+- a
+- solucionar
+- com
+- justiça um caso concreto de conflito.
+- 4. Não é fonte: é meio de integração
+- 5. Possibilidade de emprego, com a concordância expressa das partes em litígio
+- PONTO II – FONTES DO DIREITO INTERNACIONAL PÚBLICO (EXCETO TRATADOS)
+- I. COSTUME INTERNACIONAL
+- 1. Conceito: prática geral, uniforme e reiterada dos sujeitos de Direito Internacional, reconhecida como
+- juridicamente exigível. Não é fonte escrita e nem uma prática unânime.
+- utilizada no Direito Internacional Público antigamente.
+- Hoje em dia não é mais assim porque o costume é norma não escrita e, por isso, não se tem a mesma segurança
+- de uma norma escrita, principalmente porque a parte que invoca um costume tem que provar a sua existência,
+- mas o costume não desapareceu completamente, algumas matérias importantes ainda são reguladas por
+- em embaixadas e consulados, a possibilidade de celebração de tratados pelas organizações internacionais, etc.
+- Existem duas formas de asilo político: asilo diplomático (concedido em missões diplomáticas ou instalações
+- pode conceder esse asilo em suas embaixadas ou pode conceder em seu território. Normalmente o asilo
+- territorial. Detalhe: não há asilo diplomático em consulados.
+- 2. Elementos essenciais
+- a) Elemento objetivo/material: prática geral, uniforme e reiterada (inverterata consuetudo)
+- b) Elemento subjetivo/psicológico: convicção de juridicidade (convictio juris sive necesitatis)
+- NOTA: a mera reiteração de atos configura apenas uso.
+- 3. O problema da prova do costume: a parte que invoca norma costumeira deve também provar sua existência
+- esse é um dos problemas que tem o costume, por isso temos que o costume é fonte não escrita do Direito
+- Internacional Público. Esse é um dos problemas que levou ao desprestígio do costume porque uma norma escrita
+- já enseja inúmeras interpretações, quanto mais uma norma que sequer está escrita e deve se provar que existe.
+- Quando falamos do fundamento do Direito Internacional, falamos acerca do voluntarismo e do objetivismo e
+- destacamos o papel da vontade dentro do Direito Internacional Público como criadora de compromissos, de
+- de coordenação, articulando partes diferentes e essa articulação requer aceitações.
+- O Direito Internacional também é marcado pela figura da negociação e para que a negociação chegue a bom
+- termo é necessário que as partes que negociam algo concordem com aquilo que está sendo negociado. Se a
+- vontade tem um papel tão importante dentro do Direito Internacional a ponto de fazer com que um tratado seja
+- obrigatório, será que a vontade também não seria necessária para que o costume fosse obrigatório? Será que o
+- Brasil não precisaria reconhecer um costume de maneira expressa para que esse costume valesse para o Brasil?
+- 4. O problema da aceitação do costume
+- O costume é um fenômeno também de cunho sociológico, uma prática que vai se formando e se impondo, mas o
+- instituto do objetor persistente e do objetor subsequente podem colocar a vontade no caminho do costume. De
+
+## Na ordem do texto
+
+### Bloco 2
+  - V. PRINCÍPIOS GERAIS DE DIREITO
+  - 1. Princípios comuns aos principais sistemas jurídicos do mundo
+  - 2. O princípio como norma
+  - 3. O desuso da expressão “nações civilizadas”
+  - 4. Exemplos de princípios gerais do Direito aplicáveis ao Direito Internacional
+  - a) Pacta sunt servanda
+  - b) Boa-fé
+  - c) Prevalência da dignidade humana
+  - d) Responsabilidade pela prática de atos ilícitos
+  - e) Respeito pela coisa julgada
+  - VI. ATOS UNILATERAIS DOS ESTADOS
+  - 2. Tipos
+  - a) autonormativo: ato que gera efeitos no Estado que o pratica. Ex.: renúncia.
+  - 3. Protesto: manifestação expressa de discordância quanto a uma determinada situação, destinada ao
+  - a) Visa a resguardar os direitos do Estado em face de pretensões de outro Estado.
+  - a) É “ato condição”, ao qual a validade de ações posteriores está vinculada.
+  - b) Exemplo: notificações de estado de guerra
+  - 5. Renúncia: é a desistência de um direito, que é extinto.
+  - 6. Denúncia: ato pelo qual o Estado se desvincula de um tratado
+  - a) Exemplos: reconhecimento de Estado e de governo
+  - 8. Promessa: compromisso jurídico de adoção de certa conduta
+  - 9. Ruptura das relações diplomáticas: ato que suspende o diálogo oficial com um Estado nas relações
+  - VII. ATOS/DECISÕES DAS ORGANIZAÇÕES/ORGANISMOS INTERNACIONAIS/INTERGOVERNAMENTAIS
+  - 1. Conceito: atos praticados pelas organizações internacionais no exercício de suas competências
+
+### Bloco 3
+  - VIII. JUS COGENS (Friedrich Müller).
+  - a) Incorporam os valores mais importantes da ordem internacional
+  - 2. Também conhecidas como “normas imperativas de Direito Internacional” ou “normas peremptórias de
+  - 3. Características.
+  - c) Superioridade hierárquica em relação ao restante do Direito Internacional público.
+  - e) Validade erga omnes
+  - 4. Não configura, porém, uma ordem constitucional internacional.
+  - 5. Não há uma compilação das normas de jus cogens em um tratado
+  - 7. Exemplos:
+  - a) Princípios da Carta das Nações Unidas
+  - b) Proibição do uso da força nas relações internacionais (não agressão)
+  - c) Liberdade dos mares
+  - d) Direito Humanitário
+  - e) Proibição da tortura
+  - f) Declaração Universal dos Direitos Humanos
+  - g) Proibição da prática de crimes internacionais
+  - 8. Também constituem obrigações erga omnes
+  - IX. OBRIGAÇÕES ERGA OMNES.
+  - 2. Âmbito de aplicação universal
+  - 3. Derrogabilidade (exceto quando também parte do jus cogens)
+  - 4. Confundem-se com as normas de jus cogens.
+  - X. SOFT LAW
+  - 1. Conceito: conjunto de documentos que comportam padrões mínimos de conduta e que ou não são
+  - 2. Também conhecido como Direito Maleável, Direito Flexível, Direito Plástico, Direito Moldável.
+  - a) Elaboração mais célere
+  - b) Maior atenção aos aspectos técnicos
+  - c) Inexistência de sanções ou existência de sanções pouco rígidas
+  - d) Conteúdo majoritariamente moral/político das sanções: teor majoriaramente recomendatório
+  - 4. Exemplos
+  - b) Agendas. Agenda 21 → Agenda 2030
+  - c) Declarações de princípios. Princípios de Yogyakartha
+  - d) Leis-modelo
+  - e) Regras de boa governança
+  - f) Regras para a atribuição de certificações
+  - g) Regras mínimas. Regras Mínimas para os Presos da ONU → Regras de Mandela.
+
+### Bloco 4
+- **PONTO I – TRATADOS – INTRODUÇÃO**
+- **DIREITO DOS TRATADOS**
+  - 2. Regulamentação
+  - a) Convenção de Viena sobre o Direito dos Tratados (1969): tratados entre Estados
+  - 3. Os tratados são a principal fonte do Direito Internacional
+  - 4. Histórico
+  - 1. Conceito na convenção de Viena sobre o Direito dos Tratados (1969) - artigo 2, par. 1, “a”:
+  - 2. Conceito doutrinário → Convenção de Viena de 1969, ampliado
+  - 3. Notas acerca do conceito de tratados
+  - f) Ausência de denominação única: pode ser chamado por inúmeros termos.
+  - 4. Notas acerca da terminologia
+  - b) O tratado é caracterizado como tal qualquer que seja sua denominação específica.
+  - c) IMPORTANTE: os acordos de cavalheiros (gentlemen´s agreement) não são tratados.
+  - III. TRATADOS – REGULAMENTAÇÃO
+  - 1.  Convenção de Viena sobre o Direito dos Tratados de 1969
+  - 2. Validade da Convenção de Viena sobre o Direito dos Tratados de 1969 no Brasil
+  - b) Reservas aos artigos 25 e 66
+  - 1. Um tratado ou uma parte do tratado aplica-se provisoriamente enquanto não entra em vigor, se:
+  - a) o próprio tratado assim dispuser; ou
+  - b) os Estados negociadores assim acordarem por outra forma.
+  - b) Não impede a celebração de tratados por organizações internacionais, regulamentados pelas regras
+  - III. TRATADOS – CLASSIFICAÇÃO
+  - 1. Número de partes
+  - a) Bilaterais
+
+### Bloco 5
+  - 2. Procedimento de conclusão
+  - a) quando o tratado dispõe que a assinatura terá esse efeito;
+  - 2. Para os efeitos do parágrafo 1:
+  - 1. Fazer correções, alterações formais nas relações entre dois ou mais países; e
+  - 3. Possibilidade de adesão (entrada no tratado de cuja negociação o sujeito não participou)
+  - a) Abertos: permitem adesão.
+  - b) Fechados: não permitem adesão.
+  - 4. Natureza jurídica
+  - 5. Execução no tempo
+  - 6. Quanto à estrutura de execução
+  - a) Mutalizáveis: aqueles cuja inexecução por parte de um dos membros não causa sua extinção.
+  - 7. Efeitos
+  - a) Efeitos limitados às partes
+  - b) Efeitos sobre Estados que não são partes
+- **PONTO II – TRATADOS – REQUISITOS DE VALIDADE**
+  - I. TRATADOS – REQUISITOS DE VALIDADE
+  - 1. Capacidade das partes (capacidade convencional). Podem celebrar tratados:
+  - a) Estados soberanos.
+  - b) Organizações internacionais.
+  - c) Blocos regionais (Mercosul e União Europeia, por exemplo).
+  - d) Santa Sé.
+  - b) Convenção de Viena de 1969 – art. 47. Se o poder conferido a um representante de manifestar o
+  - 4. Consentimento regular: os tratados não podem ser celebrados sob a égide de algum dos vícios do
+  - d) Coação de Representante de um Estado: “Não produzirá qualquer efeito jurídico a manifestação do
