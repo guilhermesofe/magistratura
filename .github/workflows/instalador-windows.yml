@@ -1,6 +1,11 @@
 name: Instalador Windows
 on:
-  workflow_dispatch: # só quando pedido (botão "Run workflow" no GitHub)
+  push:
+    branches: [ccr-b5a87aa4-n1fyc3-vpz323]
+  workflow_dispatch:
+concurrency:
+  group: instalador
+  cancel-in-progress: true
 jobs:
   build:
     runs-on: windows-latest
