@@ -136,3 +136,6 @@
 - Aba "Treino escrito e oral" saiu do menu (componente `TreinoComSentenca` mantido em App.tsx, exportado).
 - Jogo `ProvaEscrita` (src/components/jogos/ProvaEscrita.tsx, lógica em src/provaEscrita.ts): sorteia aula vista (Intensivo I, data_zero ou revisão) com roteiro; tópico com 2+ subtópicos vira questão; 10/15/20/30 min; mínimo 120 palavras; sem colar; espelho = subtópicos (pré-marca por palavras-chave); nota; até 3 pontos faltantes viram cartões no caderno de erros. Aparece mesmo sem material dos outros jogos.
 - Migração 155: rotina "Prova escrita" 17h30.
+
+## Menu enxuto
+- Escondidas (NO_G7, nada apagado): Meta do Dia, Cadastrar, Matérias e gatilhos, Sites e contas. Menu: Dia a dia, Revisões de hoje, Palácio da memória.
