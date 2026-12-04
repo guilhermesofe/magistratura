@@ -908,6 +908,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/150_g7_acesso_ate_novembro.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 151,
+            description: "ciclo fixo do Intensivo I (fila em rodizio, 7/30/60/90/180)",
+            sql: include_str!("../migrations/151_ciclo_fixo_intensivo_i.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

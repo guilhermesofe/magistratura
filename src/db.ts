@@ -140,7 +140,7 @@ export async function filaDoDia(data = dataLocal()): Promise<ItemFila[]> {
   await virarODia();
   // Revisões: só as do próprio dia (nada vem acumulado de dias anteriores); aulas novas seguem a fila normal
   return (await db()).select(
-    `${SELECT_ITENS} WHERE (s.status = 'revisao' AND s.proxima_revisao = $1) OR (s.status <> 'revisao' AND s.proxima_revisao <= $1) ORDER BY s.proxima_revisao, CASE i.incidencia WHEN 'alta' THEN 0 WHEN 'media' THEN 1 ELSE 2 END, m.nome, i.curso, i.aula, i.titulo`,
+    `${SELECT_ITENS} WHERE ((s.status = 'revisao' AND s.proxima_revisao = $1) OR (s.status <> 'revisao' AND s.proxima_revisao <= $1)) AND i.id NOT IN (SELECT item_id FROM ciclo_fixo) ORDER BY s.proxima_revisao, CASE i.incidencia WHEN 'alta' THEN 0 WHEN 'media' THEN 1 ELSE 2 END, m.nome, i.curso, i.aula, i.titulo`,
     [data],
   );
 }
@@ -185,7 +185,7 @@ export async function filaRevisaoGeral(): Promise<ItemFila[]> {
 
 export async function contarAgendadas(): Promise<number> {
   const r = await (await db()).select<{ n: number }[]>(
-    "SELECT COUNT(*) AS n FROM sm2_estado WHERE proxima_revisao > $1",
+    "SELECT COUNT(*) AS n FROM sm2_estado WHERE proxima_revisao > $1 AND item_id NOT IN (SELECT item_id FROM ciclo_fixo)",
     [dataLocal()],
   );
   return r[0]?.n ?? 0;
@@ -372,7 +372,7 @@ export async function concluidosHoje(): Promise<number> {
 export async function cargaProximosDias(): Promise<{ dia: string; n: number }[]> {
   const linhas = await (await db()).select<{ dia: string; n: number }[]>(
     `SELECT proxima_revisao AS dia, COUNT(*) AS n FROM sm2_estado
-     WHERE proxima_revisao > $1 AND proxima_revisao <= $2 GROUP BY proxima_revisao`,
+     WHERE proxima_revisao > $1 AND proxima_revisao <= $2 AND item_id NOT IN (SELECT item_id FROM ciclo_fixo) GROUP BY proxima_revisao`,
     [dataLocal(), dataLocal(7)],
   );
   return Array.from({ length: 7 }, (_, i) => {

@@ -30,6 +30,7 @@ import { sincronizarApostilas } from "./apostilasAuto";
 import PalacioDoDia from "./components/PalacioDoDia";
 import BlocosAula from "./components/BlocosAula";
 import MapaPalacio from "./components/MapaPalacio";
+import CicloIntensivoI from "./components/CicloIntensivoI";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
@@ -249,7 +250,9 @@ export default function App() {
           )}
           <div key={aba} className="surgir">
             {aba === "dia" && <DiaADia onErro={setErro} />}
-            {aba === "hoje" && <BlocosAula onErro={setErro} />}
+            {/* Terça e quinta de manhã são de revisão do Intensivo I; nos outros dias úteis, aula nova do G7 */}
+            {aba === "hoje" && ![0, 2, 4, 6].includes(new Date().getDay()) && <BlocosAula onErro={setErro} />}
+            {aba === "hoje" && <CicloIntensivoI onErro={setErro} onPalacio={(id) => { setPalacioIds([id]); setAba("jogos"); }} />}
             {aba === "hoje" && <RitmoG7 onErro={setErro} />}
             {aba === "hoje" && <PalacioDoDia fila={painel.fila} onAbrir={(ids) => { setPalacioIds(ids); setAba("jogos"); }} />}
             {aba === "hoje" && <CadernoErros onErro={setErro} />}
