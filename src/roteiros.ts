@@ -23,3 +23,31 @@ export async function lerRoteiro(materia: string, curso: string | null, aula: nu
   const r = caminhoRoteiro(Object.keys(arquivos), materia, curso, aula);
   return r ? { texto: await arquivos[r.caminho](), revisado: r.revisado } : null;
 }
+
+export interface ItemObra { topico: string; item: string }
+
+/** Quebra o roteiro em itens, na ordem da apostila: cada subtópico (ou título solto) vira uma tarefa da obra. */
+export function itensDaObra(md: string): ItemObra[] {
+  const linhas = md.split("\n");
+  const rasc = md.includes("## Na ordem do texto");
+  const out: ItemObra[] = [];
+  let topico = "";
+  let dentro = !rasc;
+  for (const l of linhas) {
+    if (rasc) {
+      if (l.startsWith("## Na ordem do texto")) { dentro = true; continue; }
+      if (!dentro || l.startsWith("### ")) continue;
+      const t = l.match(/^- \*\*(.+?)\*\*\s*$/);
+      if (t) { topico = t[1].replace(/:$/, ""); out.push({ topico, item: topico }); continue; }
+      const s = l.match(/^ {2}- (.+)$/);
+      if (s) out.push({ topico: topico || "Aula", item: s[1].trim() });
+    } else {
+      const h = l.match(/^###\s+(.+)$/);
+      if (h) { topico = h[1].trim(); continue; }
+      const s = l.match(/^\d+\.\s+(.+)$/);
+      if (s && topico) out.push({ topico, item: s[1].trim() });
+    }
+  }
+  // "- **Tópico**" seguido de subtópicos: o título não precisa ser tarefa própria
+  return out.filter((o, i) => !(o.item === o.topico && out[i + 1]?.topico === o.topico && out[i + 1]?.item !== o.topico));
+}

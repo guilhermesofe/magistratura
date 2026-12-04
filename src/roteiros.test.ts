@@ -16,3 +16,17 @@ describe("caminhoRoteiro", () => {
   it("aula 1 não pega aula 10", () => expect(caminhoRoteiro(C, "Direito Tributário", "Intensivo I", 1)?.caminho).toBe(C[5]));
   it("sem arquivo", () => expect(caminhoRoteiro(C, "Direito Penal", "Intensivo I", 1)).toBeNull());
 });
+
+import { itensDaObra } from "./roteiros";
+describe("itensDaObra", () => {
+  it("revisado: um item por subtópico, na ordem", () => {
+    const md = "# T\n\n## Tema 1\n\n### 1. Sentido\n1. Amplo\n2. Estrito\n\n### 2. Antigo\n1. Hebreu\n";
+    expect(itensDaObra(md)).toEqual([
+      { topico: "1. Sentido", item: "Amplo" }, { topico: "1. Sentido", item: "Estrito" }, { topico: "2. Antigo", item: "Hebreu" }]);
+  });
+  it("rascunho: títulos com filhos viram tópico; soltos viram item", () => {
+    const md = "## Roteiro da apostila\n- X\n\n## Na ordem do texto\n\n### Bloco 1\n- **Morte**\n- **Teorias:**\n  - 1) Natalista\n  - 2) Concepcionista\n";
+    expect(itensDaObra(md)).toEqual([
+      { topico: "Morte", item: "Morte" }, { topico: "Teorias", item: "1) Natalista" }, { topico: "Teorias", item: "2) Concepcionista" }]);
+  });
+});

@@ -118,3 +118,7 @@
 - `ObraDaNoite` (aba Hoje): 1ª aula da fila de construção, botão "Ver roteiro" (lê `docs/palacio` via `import.meta.glob`, revisado > rascunho — `src/roteiros.ts`), avisos 21h20/21h30. Fila extraída para `src/palacioDb.ts`.
 - Migração 154: rotina "Obra do palácio" 20h30.
 - `.github/workflows/instalador-windows.yml`: gera o instalador (.exe/.msi) a cada push no ramo. `scripts/instalar.bat`: compila e instala no PC (NSIS silencioso).
+
+## Obra item a item
+- `itensDaObra(md)` (src/roteiros.ts): roteiro → lista de itens na ordem da apostila (revisado: cada "N. subtópico" sob "###"; rascunho: títulos e subtítulos de "Na ordem do texto").
+- `ObraDaNoite`: mostra 1 item por vez ("Construa agora · item X de N"), Anterior / Terminei, próximo; posição salva em `palacio.obra.<matéria>|<curso>|<aula>`. Prévia: docs/previa/previa-obra-*.png.

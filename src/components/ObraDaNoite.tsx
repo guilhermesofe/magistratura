@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
-import { AlarmClock, FileText, Hammer, X } from "lucide-react";
+import { AlarmClock, ChevronLeft, ChevronRight, FileText, Hammer, X } from "lucide-react";
+import { lerPreferencia, salvarPreferencia } from "../db";
 import { separar } from "../palacio";
 import { aulasDoPalacio, type AulaVista } from "../palacioDb";
-import { lerRoteiro } from "../roteiros";
+import { itensDaObra, lerRoteiro } from "../roteiros";
 
 const INICIO = 20 * 60 + 30, AVISO = 21 * 60 + 20, FIM = 21 * 60 + 30;
 export function fase(min: number) {
@@ -14,11 +15,15 @@ export function fase(min: number) {
   return "depois";
 }
 
-/** Obra da noite (20h30–21h30): a 1ª aula da fila de construção, com o roteiro; avisa às 21h20 e às 21h30. */
+/** Obra da noite (20h30–21h30): a 1ª aula da fila; um item do roteiro por vez, na ordem da apostila; avisa às 21h20 e às 21h30. */
 export default function ObraDaNoite() {
   const [obra, setObra] = useState<AulaVista | null>(null);
   const [roteiro, setRoteiro] = useState<{ texto: string; revisado: boolean } | null>(null);
   const [aberto, setAberto] = useState(false);
+  const [pos, setPos] = useState(0);
+  const chave = obra ? `palacio.obra.${obra.materia}|${obra.curso}|${obra.aula}` : null;
+  useEffect(() => { if (chave) lerPreferencia(chave).then((v) => setPos(Number(v) || 0)).catch(() => {}); }, [chave]);
+  const irPara = (n: number) => { setPos(n); if (chave) salvarPreferencia(chave, String(n)).catch(() => {}); };
   const agoraMin = () => new Date().getHours() * 60 + new Date().getMinutes();
   const [min, setMin] = useState(agoraMin());
   useEffect(() => { const t = setInterval(() => setMin(agoraMin()), 30000); return () => clearInterval(t); }, []);
@@ -31,6 +36,8 @@ export default function ObraDaNoite() {
   }, []);
   if (!obra) return null;
   const f = fase(min);
+  const itens = roteiro ? itensDaObra(roteiro.texto) : [];
+  const atual = itens[pos];
   const aviso = f === "aviso" ? "Faltam 10 min: feche a sala em que está e anote onde parou." : f === "parar" ? "21h30: hora de parar. Amanhã você continua daqui." : null;
 
   return (
@@ -48,6 +55,30 @@ export default function ObraDaNoite() {
           <FileText size={14} /> {roteiro ? "Ver roteiro" : "Roteiro em preparo"}
         </button>
       </div>
+      {itens.length > 0 && (
+        <div className="mt-4 rounded-md border border-line bg-paper p-4">
+          {atual ? (
+            <>
+              <div className="flex items-center justify-between text-[11.5px] uppercase tracking-wide text-ink-3">
+                <span>Construa agora · item {pos + 1} de {itens.length}</span>
+                <span>{atual.topico !== atual.item ? atual.topico : ""}</span>
+              </div>
+              <p className="mt-2 font-display text-[20px] leading-snug">{atual.item}</p>
+              <div className="mt-3 h-1.5 rounded-full bg-sunken"><div className="h-1.5 rounded-full bg-brass" style={{ width: `${(pos / itens.length) * 100}%` }} /></div>
+              <div className="mt-3 flex justify-between gap-2">
+                <button onClick={() => irPara(Math.max(0, pos - 1))} disabled={pos === 0} className="flex items-center gap-1 rounded-md border border-line px-3 py-2 text-[13px] disabled:opacity-40"><ChevronLeft size={14} /> Anterior</button>
+                <button onClick={() => irPara(pos + 1)} className="flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink">Terminei, próximo <ChevronRight size={14} /></button>
+              </div>
+            </>
+          ) : (
+            <div className="text-center">
+              <p className="font-display text-[20px]">Obra desta aula terminada!</p>
+              <p className="mt-1 text-[13px] text-ink-3">Me avise no chat para eu marcar a aula como pronta no palácio.</p>
+              <button onClick={() => irPara(itens.length - 1)} className="mt-3 rounded-md border border-line px-3 py-2 text-[13px]">Voltar ao último item</button>
+            </div>
+          )}
+        </div>
+      )}
       {aberto && roteiro && createPortal(
         <div className="fixed inset-0 z-50 grid place-items-center bg-black/40 p-4" onClick={() => setAberto(false)}>
           <div className="max-h-[85vh] w-[min(760px,100%)] overflow-auto rounded-xl border border-line bg-surface p-6 shadow-xl" onClick={(e) => e.stopPropagation()}>
