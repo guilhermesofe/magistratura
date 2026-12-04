@@ -131,3 +131,8 @@
 - Causa: checksum da migração diferente do gravado no banco (quebra de linha CRLF×LF entre a build do PC e a do instalador). O plugin SQL recusa abrir → app inteiro vazio.
 - `src-tauri/src/reparo.rs`: no `setup`, antes de qualquer `load`, atualiza `_sqlx_migrations.checksum` (SHA-384) para o conteúdo atual de cada migração já aplicada (procura `verlex.db` em app_config_dir e app_data_dir). Nada é reexecutado. Teste unitário no próprio arquivo.
 - `.gitattributes`: `*.sql text eol=lf`.
+
+## Prova escrita + aba Treino removida
+- Aba "Treino escrito e oral" saiu do menu (componente `TreinoComSentenca` mantido em App.tsx, exportado).
+- Jogo `ProvaEscrita` (src/components/jogos/ProvaEscrita.tsx, lógica em src/provaEscrita.ts): sorteia aula vista (Intensivo I, data_zero ou revisão) com roteiro; tópico com 2+ subtópicos vira questão; 10/15/20/30 min; mínimo 120 palavras; sem colar; espelho = subtópicos (pré-marca por palavras-chave); nota; até 3 pontos faltantes viram cartões no caderno de erros. Aparece mesmo sem material dos outros jogos.
+- Migração 155: rotina "Prova escrita" 17h30.

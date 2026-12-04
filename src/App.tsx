@@ -1,6 +1,6 @@
 import { abrirVadeMecum } from "./components/BotaoVadeMecum";
 import { useCallback, useEffect, useState } from "react";
-import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Mic, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
+import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import RelogioTimer from "./components/RelogioTimer";
@@ -41,7 +41,6 @@ const ABAS = [
   { id: "hoje", rotulo: "Revisões de hoje", Icone: LayoutDashboard },
   { id: "desafio", rotulo: "Meta do Dia", Icone: Target },
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
-  { id: "treino", rotulo: "Treino escrito e oral", Icone: Mic },
   { id: "edital", rotulo: "Editais TJMG e TJBA", Icone: MapaIcone },
   { id: "questoes", rotulo: "Questões comentadas", Icone: ListChecks },
   { id: "jogos", rotulo: "Palácio da memória", Icone: Gamepad2 },
@@ -264,7 +263,6 @@ export default function App() {
             {aba === "desafio" && <DesafioDoDia onErro={setErro} />}
             {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} onIniciar={setItem} />}
             {aba === "cadastro" && <Cadastro materias={materias} onSalvo={salvo} onErro={setErro} />}
-            {aba === "treino" && <TreinoComSentenca onErro={setErro} />}
             {aba === "edital" && <Edital onErro={setErro} />}
             {aba === "questoes" && <Questoes onErro={setErro} pedido={pedidoQuestoes} />}
             {aba === "jurisprudencia" && <Jurisprudencia />}
@@ -292,7 +290,7 @@ export default function App() {
 }
 
 /** Aba de treino: escrita e oral do dia, e a prática de sentença com provas anteriores. */
-function TreinoComSentenca({ onErro }: { onErro: (e: string) => void }) {
+export function TreinoComSentenca({ onErro }: { onErro: (e: string) => void }) {
   const fds = [0, 6].includes(new Date().getDay());
   const [parte, setParte] = useState<"dia" | "sentenca">(fds ? "sentenca" : "dia");
   const botao = (id: typeof parte, rotulo: string) => (
