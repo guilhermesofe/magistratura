@@ -902,6 +902,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/149_aula_em_1x.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 150,
+            description: "acesso ao G7 ate 30/11/2027",
+            sql: include_str!("../migrations/150_g7_acesso_ate_novembro.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

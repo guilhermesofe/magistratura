@@ -6,7 +6,7 @@ import { calcularRitmo, formatarHoras, type ConfigRitmo } from "../ritmo";
 
 const CHAVE = "g7.ritmo";
 
-/** Faixa no topo de "Revisões de hoje": horas de vídeo do G7 que faltam e a meta da semana até 25/05/2027. */
+/** Faixa no topo de "Revisões de hoje": horas de vídeo do G7 que faltam e a meta da semana até o fim do acesso (g7.ritmo.fim). */
 export default function RitmoG7({ onErro }: { onErro: (e: string) => void }) {
   const [c, setC] = useState<ConfigRitmo | null>(null);
   const [editando, setEditando] = useState(false);

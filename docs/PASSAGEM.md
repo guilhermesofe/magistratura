@@ -99,3 +99,4 @@
 - 03/12: aula em 1x (migração 149): blocos de 30 min com pausa de 3 (BlocosAula), aula 9h–11h45, anotar 11h45–12h, caderno de erros junto das revisões às 18h; g7.ritmo velocidade=1.
 - 03/12: palácio sabe o que está pronto (src/palacio.ts PRONTOS: só Constitucional Int. I aula 1, 3 pavilhões). Cidade: lofts não prontos mostram "Em construção". PalacioDoDia separa prontas × a construir; MapaPalacio (topo da aba Palácio) lista prontos e a fila de construção (aulas vistas/em revisão, pela próxima revisão). Ao montar pavilhão novo: acrescentar em PRONTOS.
 - 03/12: Cidade com botões + e − de zoom (canto superior direito) e alcance maior da roda do mouse (25 a 1000).
+- 04/12: acesso ao G7 estendido até 30/11/2027 (migração 150, g7.ritmo.fim).
