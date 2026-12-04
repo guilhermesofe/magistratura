@@ -126,3 +126,8 @@
 ## Relógio + cronômetro no cabeçalho
 - Cronômetro flutuante (TempoDeTela) removido do App (arquivo mantido).
 - `RelogioTimer` no cabeçalho: hora de Brasília (America/Sao_Paulo) e cronômetro de N minutos (pausar, cancelar, bipe + "Tempo!" no fim). Prévias: docs/previa/previa-relogio-*.png.
+
+## Correção: "migration 137 was previously applied but has been modified"
+- Causa: checksum da migração diferente do gravado no banco (quebra de linha CRLF×LF entre a build do PC e a do instalador). O plugin SQL recusa abrir → app inteiro vazio.
+- `src-tauri/src/reparo.rs`: no `setup`, antes de qualquer `load`, atualiza `_sqlx_migrations.checksum` (SHA-384) para o conteúdo atual de cada migração já aplicada (procura `verlex.db` em app_config_dir e app_data_dir). Nada é reexecutado. Teste unitário no próprio arquivo.
+- `.gitattributes`: `*.sql text eol=lf`.

@@ -1,4 +1,5 @@
 mod arquivos;
+mod reparo;
 mod sites;
 mod vade_mecum;
 
@@ -938,6 +939,17 @@ fn migrations() -> Vec<Migration> {
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
+        .setup(|app| {
+            use tauri::Manager;
+            let lista = migrations();
+            let pares: Vec<(i64, &str)> = lista.iter().map(|m| (m.version, m.sql)).collect();
+            for dir in [app.path().app_config_dir(), app.path().app_data_dir()].into_iter().flatten() {
+                if let Err(e) = reparo::alinhar_checksums(&dir.join("verlex.db"), &pares) {
+                    eprintln!("reparo das migrações: {e}");
+                }
+            }
+            Ok(())
+        })
         .plugin(tauri_plugin_opener::init())
         .plugin(tauri_plugin_dialog::init())
         .plugin(
