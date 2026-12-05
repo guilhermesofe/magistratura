@@ -142,3 +142,6 @@
 
 ## Prova do dia
 - `ProvaDoDia` em Revisões de hoje (após BlocosAula): abre a ProvaEscrita ali mesmo; guarda `prova.feita.DATA` com as estrelas. Botão em destaque 17h30–18h. Continua também nos jogos.
+
+## Constitucional I aula 1: o que falta na galeria
+- `docs/palacio/constitucional-intensivo-i-aula-01.md` agora lista só o que falta (34 itens: números novos em Moisés, Magna Charta, EUA, Delacroix, Lyon; 2 obras novas no Pav. III: A Justiça de Ceschiatti e a CF/88). Roteiro completo renomeado para `roteiro-completo-constitucional-i-aula-01.md` (não casa com a busca, de propósito). A Obra da noite usa a lista do que falta.
