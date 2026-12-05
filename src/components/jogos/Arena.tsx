@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Building2, FileQuestion, FileSignature, Shuffle, Gavel, Hourglass, Landmark, Layers, PenLine } from "lucide-react";
+import { Building2, FileQuestion, FileSignature, Shuffle, Hourglass, Landmark, Layers, PenLine } from "lucide-react";
 import { aulasVistas, conteudoDe, embaralhar, jurisVigentes, type AulaVista, type ConteudoAula, type JurisJogo } from "../../conteudo";
 import Lacunas, { dispositivosDe, type Dispositivo } from "./Lacunas";
 import Pegadinha, { type Tese } from "./Pegadinha";
