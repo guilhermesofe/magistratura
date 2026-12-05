@@ -4,6 +4,7 @@ import { openUrl } from "@tauri-apps/plugin-opener";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
+import PreTeste from "./PreTeste";
 
 export const BLOCOS = 5;
 export const MIN_BLOCO = 30; // bloco do G7 em velocidade normal
@@ -82,6 +83,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
           </div>
         )}
       </div>
+      {feitos === 0 && fase.tipo === "parado" && <PreTeste curso={curso} />}
       <div className="mt-4 flex gap-2">
         {Array.from({ length: BLOCOS }, (_, i) => (
           <button key={i} title={i < feitos ? "Desmarcar" : "Marcar como feito"} onClick={() => salvar(i < feitos ? i : i + 1)}

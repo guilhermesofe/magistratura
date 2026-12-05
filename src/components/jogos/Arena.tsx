@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Building2, FileQuestion, FileSignature, Gavel, Hourglass, Landmark, Layers, PenLine } from "lucide-react";
+import { Building2, FileQuestion, FileSignature, Shuffle, Gavel, Hourglass, Landmark, Layers, PenLine } from "lucide-react";
 import { aulasVistas, conteudoDe, embaralhar, jurisVigentes, type AulaVista, type ConteudoAula, type JurisJogo } from "../../conteudo";
 import Lacunas, { dispositivosDe, type Dispositivo } from "./Lacunas";
 import Pegadinha, { type Tese } from "./Pegadinha";
@@ -8,12 +8,14 @@ import Cidade from "./Cidade";
 import Rodadas, { type Rodada } from "./Rodadas";
 import Dosimetria from "./Dosimetria";
 import ProvaEscrita from "./ProvaEscrita";
+import SimuladoMisturado from "./SimuladoMisturado";
 import { ORGAOS, casoDeCompetencia, casoDePrazo } from "../../conteudo";
 
-export type Jogo = "escrita" | "lacunas" | "pegadinha" | "numero" | "cidade" | "quem" | "prazos" | "dosimetria";
+export type Jogo = "escrita" | "misturado" | "lacunas" | "pegadinha" | "numero" | "cidade" | "quem" | "prazos" | "dosimetria";
 export const JOGOS: { id: Jogo; nome: string; icone: typeof Layers; desc: string }[] = [
   { id: "cidade", nome: "Palácio da memória", icone: Building2, desc: "Seu método principal: cada prédio é uma matéria e, dentro dele, o loft com as notas da apostila" },
   { id: "escrita", nome: "Prova escrita", icone: FileSignature, desc: "Questão discursiva das aulas vistas: escreva contra o relógio, sem colar, e corrija pelo espelho" },
+  { id: "misturado", nome: "Simulado misturado", icone: Shuffle, desc: "5 mini-discursivas, cada uma de uma matéria diferente: treina reconhecer qual instituto se aplica" },
   { id: "lacunas", nome: "Lacunas da lei", icone: PenLine, desc: "O texto da lei com palavras-chave em branco" },
   { id: "pegadinha", nome: "Caça à pegadinha", icone: FileQuestion, desc: "Tese certa ou versão adulterada pela banca?" },
   { id: "quem", nome: "Quem julga?", icone: Landmark, desc: "A competência escondida na tese vigente" },
@@ -50,6 +52,7 @@ export function UmJogo({ jogo, m, onFim }: { jogo: Jogo; m: Material; onFim?: (e
   const disp = useMemo(() => dispositivosDeMaterial(m), [m]);
   const teses = useMemo(() => tesesDe(m), [m]);
   if (jogo === "escrita") return <ProvaEscrita onFim={onFim} />;
+  if (jogo === "misturado") return <SimuladoMisturado onFim={onFim} />;
   if (jogo === "lacunas") return <Lacunas itens={disp} onFim={onFim} />;
   if (jogo === "pegadinha") return <Pegadinha teses={teses} onFim={onFim} />;
   if (jogo === "numero") return <NumeroTese decisoes={m.juris} onFim={onFim} />;
@@ -88,20 +91,22 @@ export default function Arena({ itemIds, sorteio, onFim, inicial }: { itemIds?: 
   const [passo, setPasso] = useState(0);
   const [estrelas, setEstrelas] = useState<number[]>([]);
 
-  if (escolhido === "escrita" && !sorteio) return (
+  if ((escolhido === "escrita" || escolhido === "misturado") && !sorteio) return (
     <div className="flex flex-col gap-3">
       <button onClick={() => setEscolhido(null)} className="self-start text-[13px] text-ink-3 underline">← Outros jogos</button>
-      <ProvaEscrita onFim={(e) => { setEscolhido(null); onFim?.(e); }} />
+      {escolhido === "escrita" ? <ProvaEscrita onFim={(e) => { setEscolhido(null); onFim?.(e); }} /> : <SimuladoMisturado onFim={(e) => { setEscolhido(null); onFim?.(e); }} />}
     </div>
   );
   if (!m) return <div className="grid h-60 place-items-center text-ink-3">Arrumando o tabuleiro…</div>;
   if (!m.aulas.length && !sorteio) return (
     <div className="grid gap-4">
-      <button onClick={() => setEscolhido("escrita")} className="jogo-palco flex flex-col items-start gap-2 rounded-2xl p-5 text-left text-[#eef3ee]">
-        <FileSignature size={30} className="text-[#e2b553]" />
-        <div className="font-display text-[19px] font-extrabold">Prova escrita</div>
-        <div className="text-[13px] text-white/65">{JOGOS[1].desc}</div>
-      </button>
+      {JOGOS.filter((j) => j.id === "escrita" || j.id === "misturado").map((j) => (
+        <button key={j.id} onClick={() => setEscolhido(j.id)} className="jogo-palco flex flex-col items-start gap-2 rounded-2xl p-5 text-left text-[#eef3ee]">
+          <j.icone size={30} className="text-[#e2b553]" />
+          <div className="font-display text-[19px] font-extrabold">{j.nome}</div>
+          <div className="text-[13px] text-white/65">{j.desc}</div>
+        </button>
+      ))}
       <p className="rounded-lg border border-dashed border-line p-6 text-center text-ink-3">Os outros jogos usam só o que você já viu. Assista e conclua uma aula para liberar o conteúdo.</p>
     </div>
   );

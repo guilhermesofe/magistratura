@@ -26,3 +26,16 @@ export function pareceAbordado(texto: string, ponto: string): boolean {
 export const contarPalavras = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
 export const notaDe = (marcados: number, total: number) => (total ? Math.round((marcados / total) * 100) / 10 : 0);
 export const estrelasDe = (nota: number) => (nota >= 8 ? 3 : nota >= 5 ? 2 : 1);
+
+/** Tema que foi mal na prova escrita volta em 7 dias (reaprendizagem sucessiva). */
+export interface Volta { materia: string; curso: string; aula: number; topico: string; data: string }
+export const NOTA_VOLTA = 6;
+export function somarDias(iso: string, dias: number) {
+  const d = new Date(`${iso}T12:00:00`); d.setDate(d.getDate() + dias);
+  return d.toISOString().slice(0, 10);
+}
+export function agendarVolta(lista: Volta[], v: Omit<Volta, "data">, nota: number, hoje: string): Volta[] {
+  const resto = lista.filter((x) => !(x.materia === v.materia && x.curso === v.curso && x.aula === v.aula && x.topico === v.topico));
+  return nota < NOTA_VOLTA ? [...resto, { ...v, data: somarDias(hoje, 7) }] : resto;
+}
+export const vencidas = (lista: Volta[], hoje: string) => lista.filter((v) => v.data <= hoje);

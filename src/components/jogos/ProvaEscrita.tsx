@@ -1,22 +1,31 @@
 import { useEffect, useMemo, useState } from "react";
 import { CheckSquare, FileSignature, Shuffle, Square } from "lucide-react";
-import { db } from "../../db";
+import { db, lerPreferencia, salvarPreferencia } from "../../db";
+import { dataLocal } from "../../sm2";
 import { itensDaObra, lerRoteiro } from "../../roteiros";
-import { contarPalavras, estrelasDe, notaDe, pareceAbordado, questoesDoRoteiro, type Questao } from "../../provaEscrita";
+import { agendarVolta, contarPalavras, estrelasDe, notaDe, pareceAbordado, questoesDoRoteiro, vencidas, type Questao, type Volta } from "../../provaEscrita";
 import { anotarErro } from "../../errosDb";
 import { embaralhar } from "../../conteudo";
 
 interface Aula { materia: string; curso: string; aula: number }
-type Sorteada = Questao & Aula;
-const MIN_PALAVRAS = 120;
+type Sorteada = Questao & Aula & { volta?: boolean };
+const VOLTA = "prova.volta";
+const lerVoltas = () => lerPreferencia(VOLTA).then((v) => JSON.parse(v ?? "[]") as Volta[]).catch(() => [] as Volta[]);
 
 /** Aulas já vistas: todo o Intensivo I + as que já têm data zero ou estão em revisão. */
 const aulasVistas = () => db().then((d) => d.select<Aula[]>(
   `SELECT m.nome AS materia, i.curso, i.aula FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
     WHERE i.aula IS NOT NULL AND (i.curso = 'Intensivo I' OR i.data_zero IS NOT NULL OR s.status = 'revisao')`));
 
-async function sortear(): Promise<Sorteada | null> {
-  for (const a of embaralhar(await aulasVistas()).slice(0, 25)) {
+async function sortear(evitar: string[] = []): Promise<Sorteada | null> {
+  // 1º: tema que foi mal e já venceu (volta em 7 dias)
+  for (const v of vencidas(await lerVoltas(), dataLocal())) {
+    if (evitar.includes(v.materia)) continue;
+    const r = await lerRoteiro(v.materia, v.curso, v.aula);
+    const q = r && questoesDoRoteiro(itensDaObra(r.texto)).find((x) => x.topico === v.topico);
+    if (q) return { ...q, materia: v.materia, curso: v.curso, aula: v.aula, volta: true };
+  }
+  for (const a of embaralhar((await aulasVistas()).filter((a) => !evitar.includes(a.materia))).slice(0, 25)) {
     const r = await lerRoteiro(a.materia, a.curso, a.aula);
     if (!r) continue;
     const qs = questoesDoRoteiro(itensDaObra(r.texto));
@@ -26,16 +35,18 @@ async function sortear(): Promise<Sorteada | null> {
 }
 
 /** Prova escrita: questão discursiva de aula já vista, escrita sem colar, contra o relógio; depois, correção pelo espelho. */
-export default function ProvaEscrita({ onFim }: { onFim?: (estrelas: number, xp: number) => void }) {
+export default function ProvaEscrita({ onFim, minPalavras: MIN_PALAVRAS = 120, minutosPadrao = 15, evitar = [], rotulo = "Prova escrita", onQuestao }: {
+  onFim?: (estrelas: number, xp: number) => void; minPalavras?: number; minutosPadrao?: number; evitar?: string[]; rotulo?: string; onQuestao?: (materia: string) => void;
+}) {
   const [q, setQ] = useState<Sorteada | null | undefined>(undefined);
-  const [minutos, setMinutos] = useState(15);
+  const [minutos, setMinutos] = useState(minutosPadrao);
   const [inicio, setInicio] = useState<number | null>(null);
   const [agora, setAgora] = useState(Date.now());
   const [texto, setTexto] = useState("");
   const [entregue, setEntregue] = useState(false);
   const [marcados, setMarcados] = useState<boolean[]>([]);
   const [aviso, setAviso] = useState("");
-  const novo = () => { setQ(undefined); setInicio(null); setTexto(""); setEntregue(false); setAviso(""); sortear().then(setQ).catch(() => setQ(null)); };
+  const novo = () => { setQ(undefined); setInicio(null); setTexto(""); setEntregue(false); setAviso(""); sortear(evitar).then((x) => { setQ(x); if (x) onQuestao?.(x.materia); }).catch(() => setQ(null)); };
   useEffect(novo, []);
   useEffect(() => { const t = setInterval(() => setAgora(Date.now()), 1000); return () => clearInterval(t); }, []);
   const n = contarPalavras(texto);
@@ -54,6 +65,8 @@ export default function ProvaEscrita({ onFim }: { onFim?: (estrelas: number, xp:
   const concluir = async () => {
     const faltou = q.espelho.filter((_, i) => !marcados[i]).slice(0, 3);
     for (const p of faltou) await anotarErro({ disciplina: q.materia, pergunta: `Prova escrita · ${q.topico}: o que faltou?`, regra: p, motivo: "regra", origem: `Prova escrita · ${q.curso} · aula ${q.aula}` }).catch(() => {});
+    const voltas = agendarVolta(await lerVoltas(), { materia: q.materia, curso: q.curso, aula: q.aula, topico: q.topico }, nota, dataLocal());
+    await salvarPreferencia(VOLTA, JSON.stringify(voltas)).catch(() => {});
     onFim?.(estrelasDe(nota), Math.round(nota * 5));
   };
 
@@ -62,7 +75,7 @@ export default function ProvaEscrita({ onFim }: { onFim?: (estrelas: number, xp:
       <div className="flex flex-wrap items-start gap-3">
         <FileSignature size={26} className="text-brass" />
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">Prova escrita · questão discursiva · {q.materia} · {q.curso} · aula {q.aula}</div>
+          <div className="eyebrow">{rotulo}{q.volta ? " · tema que volta (nota baixa há 7 dias)" : ""} · questão discursiva · {q.materia} · {q.curso} · aula {q.aula}</div>
           <h2 className="mt-1 font-display text-[24px] leading-tight">Disserte sobre: {q.topico}.</h2>
           <p className="mt-1 text-[13px] text-ink-3">Aborde todos os pontos essenciais, com fundamento legal e jurisprudência quando houver. Mínimo de {MIN_PALAVRAS} palavras. Não dá para colar texto.</p>
         </div>
@@ -75,7 +88,7 @@ export default function ProvaEscrita({ onFim }: { onFim?: (estrelas: number, xp:
             {!inicio ? (
               <>
                 <span className="text-ink-3">Tempo:</span>
-                {[10, 15, 20, 30].map((m) => <button key={m} onClick={() => setMinutos(m)} className={`rounded-full px-3 py-1 ${minutos === m ? "bg-ink text-paper" : "bg-sunken"}`}>{m} min</button>)}
+                {[...new Set([minutosPadrao, 10, 15, 20, 30])].sort((a, b) => a - b).map((m) => <button key={m} onClick={() => setMinutos(m)} className={`rounded-full px-3 py-1 ${minutos === m ? "bg-ink text-paper" : "bg-sunken"}`}>{m} min</button>)}
               </>
             ) : <span className={`font-display text-[26px] tabular-nums ${resto < 0 ? "text-brass" : ""}`}>{relogio}</span>}
             <span className="ml-auto text-ink-3">{n} palavras {n < MIN_PALAVRAS ? `· mínimo ${MIN_PALAVRAS}` : "✓"}</span>
@@ -103,7 +116,7 @@ export default function ProvaEscrita({ onFim }: { onFim?: (estrelas: number, xp:
           <details className="text-[13px] text-ink-3"><summary className="cursor-pointer">Ver o que eu escrevi</summary><p className="mt-2 whitespace-pre-wrap font-serif text-[14.5px] text-ink">{texto}</p></details>
           <div className="flex flex-wrap items-center gap-3">
             <span className="font-display text-[28px]">Nota {nota.toFixed(1).replace(".", ",")}</span>
-            <span className="text-[13px] text-ink-3">Os pontos que faltaram (até 3) viram cartões no Caderno de erros.</span>
+            <span className="text-[13px] text-ink-3">Os pontos que faltaram (até 3) viram cartões no Caderno de erros.{nota < 6 ? " Nota abaixo de 6: este tema volta em 7 dias." : ""}</span>
             <button onClick={concluir} className="ml-auto rounded-md bg-brand px-4 py-2.5 text-[14px] font-semibold text-brand-ink">Concluir</button>
           </div>
         </>

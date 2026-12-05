@@ -145,3 +145,9 @@
 
 ## Constitucional I aula 1: o que falta na galeria
 - `docs/palacio/constitucional-intensivo-i-aula-01.md` agora lista só o que falta (34 itens: números novos em Moisés, Magna Charta, EUA, Delacroix, Lyon; 2 obras novas no Pav. III: A Justiça de Ceschiatti e a CF/88). Roteiro completo renomeado para `roteiro-completo-constitucional-i-aula-01.md` (não casa com a busca, de propósito). A Obra da noite usa a lista do que falta.
+
+## Metodologia (docs/METODOLOGIA.md)
+- Simulado misturado (jogos/SimuladoMisturado.tsx: 5 ProvaEscrita de matérias diferentes, 40 palavras, 5 min).
+- ProvaEscrita: props minPalavras/minutosPadrao/evitar/rotulo/onQuestao; nota < 6 agenda o tema para voltar em 7 dias (pref `prova.volta`, prioridade no sorteio).
+- PreTeste (no cartão da aula, antes do bloco 1): 3 tópicos da próxima aula não vista do curso do dia; pref `preteste.DATA`.
+- Migração 156: rotina movimento 08h50 e dormir 23h.
