@@ -4,7 +4,7 @@ import { AlarmClock, ChevronLeft, ChevronRight, FileText, Hammer, X } from "luci
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { separar } from "../palacio";
 import { aulasDoPalacio, type AulaVista } from "../palacioDb";
-import { itensDaObra, lerRoteiro } from "../roteiros";
+import { itensDaObra, lerRoteiro, type ItemObra } from "../roteiros";
 
 const INICIO = 20 * 60 + 30, AVISO = 21 * 60 + 20, FIM = 21 * 60 + 30;
 export function fase(min: number) {
@@ -86,9 +86,59 @@ export default function ObraDaNoite() {
               <div className="min-w-0 flex-1 eyebrow">{roteiro.revisado ? "Roteiro revisado" : "Roteiro automático (rascunho)"}</div>
               <button onClick={() => setAberto(false)} title="Fechar" className="text-ink-3 hover:text-ink"><X size={18} /></button>
             </div>
-            <pre className="mt-3 whitespace-pre-wrap font-sans text-[14px] leading-relaxed">{roteiro.texto}</pre>
+<RoteiroOrganizado texto={roteiro.texto} itens={itens} pos={pos} onIr={(n) => { irPara(n); setAberto(false); }} />
           </div>
         </div>, document.body)}
     </section>
+  );
+}
+
+/** Tira a marcação de texto (**, `, #) e as notas técnicas (nomes de arquivo). */
+const limpar = (l: string) => l.replace(/\*\*|`/g, "").replace(/^#+\s*/, "").trim();
+const tecnica = (l: string) => /\.(?:json|md)\b|public\/|roteiro completo/i.test(l);
+
+/** Roteiro em blocos: cada obra com seus números; feitos apagados, o atual em destaque; clique para ir ao item. */
+function RoteiroOrganizado({ texto, itens, pos, onIr }: { texto: string; itens: ItemObra[]; pos: number; onIr: (n: number) => void }) {
+  const linhas = texto.split("\n");
+  const titulo = limpar(linhas.find((l) => l.startsWith("# ")) ?? "");
+  const iPrimeiro = linhas.findIndex((l) => /^#{2,3}\s/.test(l));
+  const intro = linhas.slice(1, iPrimeiro < 0 ? 0 : iPrimeiro).map(limpar).filter((l) => l && !tecnica(l) && !/^plano:/i.test(l));
+  const grupos: { topico: string; itens: { item: string; n: number }[] }[] = [];
+  itens.forEach((it, n) => {
+    const g = grupos[grupos.length - 1];
+    if (g && g.topico === it.topico) g.itens.push({ item: it.item, n });
+    else grupos.push({ topico: it.topico, itens: [{ item: it.item, n }] });
+  });
+  return (
+    <div className="mt-2">
+      {titulo && <h3 className="font-display text-[22px] leading-snug">{titulo}</h3>}
+      {intro.length > 0 && (
+        <div className="mt-2 grid gap-0.5 text-[13.5px] text-ink-2">
+          {intro.map((l, i) => <p key={i} className={l.startsWith("- ") ? "pl-3" : ""}>{l.replace(/^- /, "• ")}</p>)}
+        </div>
+      )}
+      <div className="mt-3 text-[13px] text-ink-3">{Math.min(pos, itens.length)} de {itens.length} feitos · clique num item para ir até ele</div>
+      <div className="mt-2 grid gap-3">
+        {grupos.map((g, gi) => {
+          const [obra, assunto] = limpar(g.topico).split(/\s+·\s+/);
+          const feitos = g.itens.every((x) => x.n < pos);
+          return (
+            <div key={gi} className={`rounded-lg border p-3 ${g.itens.some((x) => x.n === pos) ? "border-brass bg-brass/5" : "border-line"} ${feitos ? "opacity-55" : ""}`}>
+              <div className="font-display text-[17px]">{obra}{assunto && <span className="text-ink-3"> · {assunto}</span>}{feitos && <span className="ml-2 text-[12px] text-brass">✓ pronto</span>}</div>
+              <ol className="mt-1.5 grid gap-1">
+                {g.itens.map(({ item, n }) => (
+                  <li key={n}>
+                    <button onClick={() => onIr(n)} className={`flex w-full gap-2 rounded px-1.5 py-1 text-left text-[14px] hover:bg-sunken ${n === pos ? "bg-brass/15 font-semibold" : ""}`}>
+                      <span className={`w-5 shrink-0 text-right tabular-nums ${n < pos ? "text-brass" : "text-ink-3"}`}>{n < pos ? "✓" : n === pos ? "▶" : n + 1}</span>
+                      <span className={n < pos ? "text-ink-3 line-through decoration-ink-3/40" : ""}>{limpar(item)}</span>
+                    </button>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          );
+        })}
+      </div>
+    </div>
   );
 }

@@ -1,14 +1,13 @@
 # Constitucional · Intensivo I · Aula 1 — o que falta para terminar a galeria
 
-Comparei a galeria (`public/galerias/constitucional-1.obras.json`, 43 números) com a apostila do Novelino.
-Abaixo, só o que **ainda não está** na galeria, na ordem da apostila. O roteiro completo está em `roteiro-completo-constitucional-i-aula-01.md`.
+A galeria já tem 43 números. Aqui está só o que **ainda falta**, na ordem da apostila do Novelino.
 
 Já pronto (não precisa mexer):
 - Pavilhão I: Moisés (5), Tiranicidas (3), Júlio César (2), Magna Charta (4)
 - Pavilhão II: Delacroix (7), Marbury (4), Frontão de Lyon (6), Constituição dos EUA (4)
 - Pavilhão III: Guernica (4), Pátria-Mãe (2), Treptow (2)
 
-Plano: **2 obras novas** (Pavilhão III) e **números novos em obras que já existem**. Cada "###" é uma obra ou um grupo de números.
+Faltam **números novos em 5 obras que já existem** e **2 obras novas** no Pavilhão III.
 
 ## Números novos em obras que já existem (Pavilhões I e II)
 
@@ -49,7 +48,7 @@ Plano: **2 obras novas** (Pavilhão III) e **números novos em obras que já exi
 ## Pavilhão III · Obra nova 1 — "A Justiça" (Alfredo Ceschiatti, 1961, em frente ao STF, Brasília)
 Por que esta obra: é a Justiça que guarda a Constituição. No constitucionalismo contemporâneo o Judiciário ganha força, porque a Constituição passa a ser norma que ele aplica.
 
-### Características do constitucionalismo contemporâneo
+### A Justiça, de Ceschiatti (nova) · Características do constitucionalismo contemporâneo
 1. Por que esta obra: a Justiça diante do Supremo, que guarda a Constituição
 2. a) Força normativa da constituição: deixa de ser só carta política e passa a ser norma que vincula
 3. b) Rematerialização dos textos constitucionais: constituições longas, com muitos valores e direitos
@@ -58,7 +57,7 @@ Por que esta obra: é a Justiça que guarda a Constituição. No constitucionali
 ## Pavilhão III · Obra nova 2 — Constituição de 1988 (o original assinado, ou Ulysses Guimarães erguendo o texto em 5/10/1988)
 Por que esta obra: é o constitucionalismo contemporâneo chegando ao Brasil, com o fim da ditadura, com a dignidade no art. 1º, III.
 
-### Constitucionalização do Direito e Estado Constitucional Democrático
+### CF/88 com Ulysses (nova) · Constitucionalização do Direito e Estado Constitucional Democrático
 1. Por que esta obra: o novo modelo chega à América Latina com o fim das ditaduras; no Brasil, com a CF/88
 2. Centralidade da Constituição e dos direitos fundamentais (Bonavides: "Ontem os códigos, hoje as constituições")
 3. Constitucionalização do Direito, I) consagração constitucional de normas de outros ramos (TJ/SP 2015)
