@@ -45,6 +45,27 @@ const REGRAS: Regra[] = [
   [/\bobedecer\s+(?:o|os)\b|\bobedece\s+(?:o|os)\b/gi, "\"Obedecer\" pede \"a\": \"obedecer ao princípio\"."],
   [/\bassistir\s+(?:o|os)\s+(?:julgamento|jogo|filme|sessão)\b/gi, "\"Assistir\" (ver) pede \"a\": \"assistir ao julgamento\"."],
   [/\bpreferível\s+do que\b|\bprefiro\s+\w+\s+do que\b|\bprefere\s+\w+\s+do que\b/gi, "\"Preferir\" não aceita \"do que\": \"prefere isto a aquilo\"."],
+  [/\b(?:tratam-se|trata-se)\s+de\s+\w+s\b(?=.*)/gi, ""],
+  [/\btratam-se de\b/gi, "\"Trata-se de\" fica sempre no singular."],
+  [/\bexiste\s+(?:muitos|muitas|vários|várias|diversos|diversas|duas|dois|três)\b/gi, "\"Existir\" concorda com o sujeito: \"existem muitos\"."],
+  [/\bhá\s+\w+\s+anos\s+atrás\b|\bhá\s+(?:muito\s+)?tempo\s+atrás\b/gi, "Redundância: \"há dez anos\" ou \"dez anos atrás\", não os dois."],
+  [/\bpor isso que\b/gi, ""],
+  [/\bporisso\b/gi, "Escreve-se \"por isso\", separado."],
+  [/\bao invés de\b/gi, "\"Ao invés de\" é para opostos. Para alternativa, use \"em vez de\"."],
+  [/\bsegundo o mesmo\b|\bdo mesmo\b(?=\s*[,.])/gi, ""],
+  [/\b(?:vigora|vige)\s+(?:a|o)\s+partir\b/gi, ""],
+  [/\bentre\s+eu\b/gi, "Depois de preposição: \"entre mim e você\"."],
+  [/\bpara\s+mim\s+(?:fazer|estudar|escrever|julgar|decidir|analisar)\b/gi, "Sujeito de infinitivo: \"para eu fazer\"."],
+  [/\bmenor\s+risco\b(?=x)/g, ""],
+  [/\b(?:a|há)\s+cerca\s+de\b/gi, ""],
+  [/\bfaz-se\s+necessári[oa]s\b/gi, ""],
+  [/\bque\s+que\b/gi, "\"Que que\": sobra uma palavra."],
+  [/\bonde\s+que\b/gi, "\"Onde que\": use só \"em que\"."],
+  [/\bdo qual\s+(?:a|as)\b|\bda qual\s+(?:o|os)\b/gi, ""],
+  [/\bcujo\s+(?:o|a|os|as)\b|\bcuja\s+(?:o|a|os|as)\b/gi, "Depois de \"cujo/cuja\" não vem artigo: \"cujo autor\", não \"cujo o autor\"."],
+  [/\bmais\s+(?:melhor|pior|maior|menor)\b/gi, "Comparativo duplo: \"melhor\" já é \"mais bom\"."],
+  [/\b(?:vem|tem)\s+(?:sendo|tendo)\b(?=x)/gi, ""],
+  [/\b(?:os|as)\s+\w+s\s+(?:é|foi|era|está)\b/gi, "Concordância: sujeito no plural pede verbo no plural."],
   [/\s+[,.;:]/g, "Espaço antes de pontuação."],
   [/[,;:](?=[^\s\d])/g, "Falta espaço depois da pontuação."],
   [/[.!?]\s+[a-zà-ú]/g, (m) => `Depois de ponto, comece com maiúscula ("${m[0].trim()}").`],
@@ -74,6 +95,20 @@ function frasesLongas(texto: string): Aviso[] {
     .map((f) => ({ trecho: f.split(/\s+/).slice(0, 8).join(" ") + "…", dica: "Frase longa demais (mais de 45 palavras). Quebre em duas: o examinador lê com pressa." }));
 }
 
+const ADJ = "muito|bastante|extremamente|possível|impossível|necessári[oa]|importante|fundamental|essencial|cabível|incabível|vedad[oa]|permitid[oa]|aplicável|inaplicável|válid[oa]|inválid[oa]|nul[oa]|anulável|relativ[oa]|absolut[oa]|constitucional|inconstitucional|legal|ilegal|legítim[oa]|ilegítim[oa]|obrigatóri[oa]|facultativ[oa]|considerad[oa]|chamad[oa]|conhecid[oa]|denominad[oa]|estudad[oa]|previst[oa]|adotad[oa]|garantid[oa]|assegurad[oa]|reconhecid[oa]|o caso|a regra|a exceção|o entendimento|a posição";
+/** "e" (conjunção) no lugar de "é" (verbo): "o constitucionalismo e muito importante". */
+function eNoLugarDeE(texto: string): (Aviso & { pos: number })[] {
+  const re = new RegExp(`(?<![\\p{L}])([\\p{L}]+)\\s+e\\s+(?:${ADJ})(?![\\p{L}])`, "giu");
+  const r: (Aviso & { pos: number })[] = [];
+  for (const m of texto.matchAll(re)) {
+    const antes = m[1].toLowerCase();
+    // "estudado e aplicado", "bom e necessário": dois adjetivos ligados por "e" estão certos
+    if (/(?:ad[oa]s?|id[oa]s?|vel|al|ente|ante|ivo|iva|ário|ária|oso|osa|muito|mais|menos)$/.test(antes)) continue;
+    r.push({ trecho: m[0], dica: "Aqui parece ser o verbo: \"é\" (com acento).", pos: m.index ?? 0 });
+  }
+  return r;
+}
+
 /** Avisos de português, na ordem em que aparecem no texto, sem repetir o mesmo trecho. */
 export function revisarPortugues(texto: string): Aviso[] {
   const achados: (Aviso & { pos: number })[] = [];
@@ -86,6 +121,7 @@ export function revisarPortugues(texto: string): Aviso[] {
       if (!re.global) break;
     }
   }
+  achados.push(...eNoLugarDeE(texto));
   for (const a of semAcentos(texto)) achados.push({ ...a, pos: texto.indexOf(a.trecho) });
   for (const a of frasesLongas(texto)) achados.push({ ...a, pos: texto.indexOf(a.trecho.slice(0, -1)) });
   if (texto.trim() && !/[.!?]\s*$/.test(texto.trim())) achados.push({ trecho: texto.trim().slice(-20), dica: "O texto terminou sem ponto final.", pos: texto.length });

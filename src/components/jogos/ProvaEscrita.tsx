@@ -3,8 +3,10 @@ import { CheckSquare, FileSignature, Shuffle, Square } from "lucide-react";
 import { db, lerPreferencia, salvarPreferencia } from "../../db";
 import { dataLocal } from "../../sm2";
 import { itensDaObra, lerRoteiro } from "../../roteiros";
-import { descontoPortugues, revisarPortugues } from "../../portugues";
-import { agendarVolta, cobertura, contarPalavras, estrelasDe, notaDe, pareceAbordado, questoesDoRoteiro, vencidas, type Questao, type Volta } from "../../provaEscrita";
+import { descontoPortugues, revisarPortugues, type Aviso } from "../../portugues";
+import { revisarOrtografia } from "../../ortografia";
+import { parecerDaProva } from "../../parecer";
+import { agendarVolta, cobertura, contarPalavras, contradiz, estrelasDe, notaDe, pareceAbordado, questoesDoRoteiro, vencidas, type Questao, type Volta } from "../../provaEscrita";
 import { anotarErro } from "../../errosDb";
 import { embaralhar } from "../../conteudo";
 
@@ -53,7 +55,16 @@ export default function ProvaEscrita({ onFim, minPalavras: MIN_PALAVRAS = 120, m
   const n = contarPalavras(texto);
   const resto = inicio ? minutos * 60 - Math.floor((agora - inicio) / 1000) : minutos * 60;
   const relogio = `${resto < 0 ? "+" : ""}${String(Math.floor(Math.abs(resto) / 60)).padStart(2, "0")}:${String(Math.abs(resto) % 60).padStart(2, "0")}`;
-  const avisos = useMemo(() => (entregue ? revisarPortugues(texto) : []), [entregue, texto]);
+  const [ortografia, setOrtografia] = useState<Aviso[]>([]);
+  useEffect(() => { if (entregue) revisarOrtografia(texto).then(setOrtografia); else setOrtografia([]); }, [entregue, texto]);
+  const avisos = useMemo(() => {
+    if (!entregue) return [];
+    const gramatica = revisarPortugues(texto);
+    // Ortografia do dicionário substitui o aviso simples de acento da mesma palavra
+    const viu = new Set(ortografia.map((a) => a.trecho.toLowerCase()));
+    return [...ortografia, ...gramatica.filter((a) => !(a.dica.startsWith("Falta acento") && viu.has(a.trecho.toLowerCase())))]
+      .sort((a, b) => texto.indexOf(a.trecho) - texto.indexOf(b.trecho));
+  }, [entregue, texto, ortografia]);
   const desconto = descontoPortugues(avisos.length);
   const nota = useMemo(() => notaDe(marcados.filter(Boolean).length, q?.espelho.length ?? 0, desconto), [marcados, q, desconto]);
 
@@ -62,7 +73,7 @@ export default function ProvaEscrita({ onFim, minPalavras: MIN_PALAVRAS = 120, m
 
   const entregar = () => {
     if (n < MIN_PALAVRAS) return setAviso(`Escreva pelo menos ${MIN_PALAVRAS} palavras (faltam ${MIN_PALAVRAS - n}). Na prova, folha em branco é zero.`);
-    setMarcados(q.espelho.map((p) => pareceAbordado(texto, p)));
+    setMarcados(q.espelho.map((p) => pareceAbordado(texto, p) && !contradiz(texto, p)));
     setEntregue(true);
   };
   const concluir = async () => {
@@ -105,6 +116,14 @@ export default function ProvaEscrita({ onFim, minPalavras: MIN_PALAVRAS = 120, m
         </>
       ) : (
         <>
+          {(() => { const par = parecerDaProva(texto, q, marcados, avisos); return (
+            <div className="rounded-md border border-brass/40 bg-paper p-4">
+              <div className="eyebrow">Parecer do examinador</div>
+              <p className="mt-1 font-serif text-[16px] leading-relaxed">{par.texto}</p>
+              <ul className="mt-3 grid gap-1 text-[13.5px] sm:grid-cols-2">
+                {par.criterios.map((c) => <li key={c.nome} className="flex gap-1.5"><span className={c.ok ? "text-brass" : "text-ink-3"}>{c.ok ? "✓" : "✗"}</span><span>{c.nome}{!c.ok && <span className="block text-[12.5px] text-ink-3">{c.dica}</span>}</span></li>)}
+              </ul>
+            </div>); })()}
           <div className="text-[15px]">Espelho de correção: marque o que você <b>realmente</b> abordou (pré-marquei o que parece estar no texto; confira).</div>
           <ul className="grid gap-1.5">
             {q.espelho.map((p, i) => (
@@ -112,6 +131,7 @@ export default function ProvaEscrita({ onFim, minPalavras: MIN_PALAVRAS = 120, m
                 <button onClick={() => setMarcados(marcados.map((x, j) => (j === i ? !x : x)))} className="flex w-full items-start gap-2 rounded-md px-2 py-1.5 text-left text-[14px] hover:bg-sunken">
                   {marcados[i] ? <CheckSquare size={17} className="mt-0.5 shrink-0 text-brass" /> : <Square size={17} className="mt-0.5 shrink-0 text-ink-3" />}
                   <span className={marcados[i] ? "" : "text-ink-2"}>{p}
+                    {(() => { const n = contradiz(texto, p); return n && <span className="mt-0.5 block text-[12.5px] font-semibold text-red-700">⚠ Você escreveu "{n}", mas o espelho afirma o contrário.</span>; })()}
                     {(() => { const c = cobertura(texto, p); return c.faltam.length > 0 && <span className="mt-0.5 block text-[12.5px] text-brass">{Math.round(c.pct * 100)}% · faltou dizer: {c.faltam.join(", ")}</span>; })()}
                   </span>
                 </button>

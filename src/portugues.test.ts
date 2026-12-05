@@ -15,6 +15,11 @@ describe("revisão de português", () => {
     expect(dicas("Isso implica em nulidade.")).toMatch(/Implicar/);
     expect(dicas("Sem ponto final")).toMatch(/ponto final/);
     expect(dicas("Eu acho que cabe.")).toMatch(/informal/);
+    expect(dicas("O constitucionalismo e muito importante.")).toMatch(/"é"/);
+    expect(dicas("Foi estudado e aplicado.")).not.toMatch(/"é"/);
+    expect(dicas("Existe muitos casos.")).toMatch(/Existir/);
+    expect(dicas("O autor cujo o livro.")).toMatch(/cujo/);
+    expect(dicas("Ocorreu há dez anos atrás.")).toMatch(/Redundância/);
   });
   it("não reclama de texto correto", () => {
     expect(revisarPortugues("A comoriência é presunção relativa de mortes simultâneas, conforme o art. 8º do Código Civil.")).toEqual([]);

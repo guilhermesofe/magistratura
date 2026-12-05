@@ -1,4 +1,5 @@
 mod arquivos;
+mod ortografia;
 mod reparo;
 mod sites;
 mod vade_mecum;
@@ -976,6 +977,7 @@ pub fn run() {
                 .build(),
         )
         .invoke_handler(tauri::generate_handler![
+            ortografia::ortografia,
             arquivos::importar_pdf,
             arquivos::ler_pdf,
             arquivos::ano_do_pdf,

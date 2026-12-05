@@ -169,3 +169,10 @@
 - `src/provaEscrita.ts`: `cobertura(texto, ponto)` usa radical de 5 letras (limitar = limitação), números contam em dobro; ponto só pré-marca com 60%. Mostra "faltou dizer: …" em cada ponto.
 - `src/portugues.ts` (novo, offline): `revisarPortugues` (haver, a nível de, onde, crase, implicar em, acentos de termos jurídicos, art., maiúsculas de diplomas, informalidade, frase longa, ponto final) e `descontoPortugues` (−0,1 por aviso, até −1). Testes em `portugues.test.ts`.
 - Prévia: `docs/previa/previa-correcao-portugues.png`.
+
+## Correção "quase IA" da prova escrita (offline)
+- Ortografia real: `src-tauri/src/ortografia.rs` (crate `spellbook`, dicionário VERO pt-BR em `src-tauri/dic/`, LGPLv3/MPL), comando `ortografia`; front em `src/ortografia.ts` (ignora latim, siglas e nomes próprios). Teste Rust feito em crate avulsa (cargo check local falha por gdk-sys); CI do Windows compila.
+- `src/provaEscrita.ts`: sinônimos jurídicos (iuris tantum = relativa, Supremo = STF…), `contradiz` (negação do que o espelho afirma), lista de autores conta com 2 citados.
+- `src/parecer.ts`: parecer do examinador + 8 critérios de forma (introdução, artigo, jurisprudência, doutrina, parágrafos, conclusão, conectivos, repetição).
+- `src/portugues.ts`: + "e" no lugar de "é", existir/haver, cujo o, há…atrás, comparativo duplo, concordância simples.
+- Prévia: `docs/previa/previa-correcao-inteligente.png` (ortografia da prévia = saída real do Rust para o texto de teste).
