@@ -182,3 +182,6 @@
 - ProvaEscrita: botão "Consultar lei seca" abre `<VadeMecum embutido soNumero />` abaixo do texto e conta as consultas.
 - `soNumero` faz a lista e o título mostrarem só número/ano (`numeroDaLei` em src/leis.ts, teste em numeroDaLei.test.ts). Fora da prova, o Vade-Mécum mostra os nomes normalmente.
 - Prévia: docs/previa/previa-prova-lei-seca.png
+
+## Palácio quebrado no instalador ("version ht… is not valid JSON")
+- Arquivos 3D ficam no Git LFS; o checkout do CI não baixava LFS e o instalador levava ponteiros. Corrigido com `lfs: true` no workflow; ao-vivo.bat agora faz `git lfs pull`.
