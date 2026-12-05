@@ -31,6 +31,7 @@ import PalacioDoDia from "./components/PalacioDoDia";
 import BlocosAula from "./components/BlocosAula";
 import MapaPalacio from "./components/MapaPalacio";
 import ObraDaNoite from "./components/ObraDaNoite";
+import ProvaDoDia from "./components/ProvaDoDia";
 import CicloIntensivoI from "./components/CicloIntensivoI";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
@@ -253,6 +254,7 @@ export default function App() {
             {aba === "dia" && <DiaADia onErro={setErro} />}
             {/* Aula nova conforme pref aula.semana (seg/sex Intensivo II, qua/dom Complementares) */}
             {aba === "hoje" && <BlocosAula onErro={setErro} />}
+            {aba === "hoje" && <ProvaDoDia />}
             {aba === "hoje" && <CicloIntensivoI onErro={setErro} onPalacio={(id) => { setPalacioIds([id]); setAba("jogos"); }} />}
             {aba === "hoje" && <RitmoG7 onErro={setErro} />}
             {aba === "hoje" && <PalacioDoDia fila={painel.fila} onAbrir={(ids) => { setPalacioIds(ids); setAba("jogos"); }} />}

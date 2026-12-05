@@ -139,3 +139,6 @@
 
 ## Menu enxuto
 - Escondidas (NO_G7, nada apagado): Meta do Dia, Cadastrar, Matérias e gatilhos, Sites e contas. Menu: Dia a dia, Revisões de hoje, Palácio da memória.
+
+## Prova do dia
+- `ProvaDoDia` em Revisões de hoje (após BlocosAula): abre a ProvaEscrita ali mesmo; guarda `prova.feita.DATA` com as estrelas. Botão em destaque 17h30–18h. Continua também nos jogos.
