@@ -32,6 +32,7 @@ import BlocosAula from "./components/BlocosAula";
 import MapaPalacio from "./components/MapaPalacio";
 import ObraDaNoite from "./components/ObraDaNoite";
 import ProvaDoDia from "./components/ProvaDoDia";
+import AgoraFaca from "./components/AgoraFaca";
 import CicloIntensivoI from "./components/CicloIntensivoI";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
@@ -253,15 +254,29 @@ export default function App() {
           <div key={aba} className="surgir">
             {aba === "dia" && <DiaADia onErro={setErro} />}
             {/* Aula nova conforme pref aula.semana (seg/sex Intensivo II, qua/dom Complementares) */}
-            {aba === "hoje" && <BlocosAula onErro={setErro} />}
-            {aba === "hoje" && <ProvaDoDia />}
-            {aba === "hoje" && <CicloIntensivoI onErro={setErro} onPalacio={(id) => { setPalacioIds([id]); setAba("jogos"); }} />}
-            {aba === "hoje" && <RitmoG7 onErro={setErro} />}
-            {aba === "hoje" && <PalacioDoDia fila={painel.fila} onAbrir={(ids) => { setPalacioIds(ids); setAba("jogos"); }} />}
-            {aba === "hoje" && <ObraDaNoite />}
-            {aba === "hoje" && <CadernoErros onErro={setErro} />}
-            {aba === "hoje" && <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} onAtualizar={recarregar}
-              onQuestoes={(p) => { setPedidoQuestoes(p); setAba("questoes"); }} onAviso={setAviso} />}
+            {aba === "hoje" && (() => {
+              const abrirPal = (ids: number[]) => { setPalacioIds(ids); setAba("jogos"); };
+              const ciclo = <CicloIntensivoI onErro={setErro} onPalacio={(id) => abrirPal([id])} />;
+              return (
+                <AgoraFaca onDiaADia={() => setAba("dia")}
+                  cartoes={{
+                    aula: <BlocosAula onErro={setErro} />, ciclo, prova: <ProvaDoDia />,
+                    revisoes: <>{ciclo}<CadernoErros onErro={setErro} /></>,
+                    palacio: <PalacioDoDia fila={painel.fila} onAbrir={abrirPal} />, obra: <ObraDaNoite />,
+                  }}
+                  todos={<>
+                    <BlocosAula onErro={setErro} />
+                    <ProvaDoDia />
+                    {ciclo}
+                    <RitmoG7 onErro={setErro} />
+                    <PalacioDoDia fila={painel.fila} onAbrir={abrirPal} />
+                    <ObraDaNoite />
+                    <CadernoErros onErro={setErro} />
+                    <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} onAtualizar={recarregar}
+                      onQuestoes={(p) => { setPedidoQuestoes(p); setAba("questoes"); }} onAviso={setAviso} />
+                  </>} />
+              );
+            })()}
             {aba === "desafio" && <DesafioDoDia onErro={setErro} />}
             {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} onIniciar={setItem} />}
             {aba === "cadastro" && <Cadastro materias={materias} onSalvo={salvo} onErro={setErro} />}

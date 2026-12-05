@@ -156,3 +156,7 @@
 - Migração 157: sem "Mexer o corpo"; dormir 00h. rotinaDoDia ordena madrugada (< 05h) no fim.
 
 - Dosimetria saiu da lista de jogos (código mantido); sorteio sem material cai na Prova escrita.
+
+## Modo guiado (menos escolhas)
+- `src/ordens.ts` ordemDoMomento(min, diaSemana, temAula) → foco + ordem no imperativo (testes). `AgoraFaca` no topo de Revisões de hoje: mostra a ordem e só o cartão do foco; "Ver o dia inteiro" mostra tudo.
+- Arena: "Jogo de hoje" (rodízio diário) com um botão; "ver todos os jogos" esconde o resto.

@@ -76,6 +76,7 @@ export const prazos = (m: Material): Rodada[] => dispositivosDeMaterial(m).flatM
 export default function Arena({ itemIds, sorteio, onFim, inicial }: { itemIds?: number[]; sorteio?: number; onFim?: (estrelas: number) => void; inicial?: Jogo }) {
   const m = useMaterial(itemIds);
   const [escolhido, setEscolhido] = useState<Jogo | null>(inicial ?? null);
+  const [verTodos, setVerTodos] = useState(false);
   // Sorteia só jogos que têm conteúdo suficiente nas aulas já vistas (nenhum fica travado sem material)
   const sequencia = useMemo(() => {
     if (!sorteio || !m) return [];
@@ -135,6 +136,20 @@ export default function Arena({ itemIds, sorteio, onFim, inicial }: { itemIds?: 
       <UmJogo key={escolhido} jogo={escolhido} m={m} onFim={(e) => { setEscolhido(null); onFim?.(e); }} />
     </div>
   );
+  if (!verTodos) {
+    const rodizio: Jogo[] = ["escrita", "misturado", "lacunas", "pegadinha", "prazos", "quem"];
+    const j = JOGOS.find((x) => x.id === rodizio[Math.floor(Date.now() / 86400000) % rodizio.length])!;
+    return (
+      <div className="flex flex-col gap-3">
+        <button onClick={() => setEscolhido(j.id)} className="jogo-palco flex items-center gap-4 rounded-2xl p-6 text-left text-[#eef3ee]">
+          <j.icone size={40} className="shrink-0 text-[#e2b553]" />
+          <div><div className="text-[11.5px] uppercase tracking-[0.14em] text-white/60">Jogo de hoje</div>
+            <div className="font-display text-[24px] font-extrabold">{j.nome}</div><div className="text-[13px] text-white/65">{j.desc}</div></div>
+        </button>
+        <button onClick={() => setVerTodos(true)} className="self-start text-[12.5px] text-ink-3 underline">ver todos os jogos</button>
+      </div>
+    );
+  }
   return (
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {JOGOS.map((j) => (
