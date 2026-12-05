@@ -160,3 +160,7 @@
 ## Modo guiado (menos escolhas)
 - `src/ordens.ts` ordemDoMomento(min, diaSemana, temAula) → foco + ordem no imperativo (testes). `AgoraFaca` no topo de Revisões de hoje: mostra a ordem e só o cartão do foco; "Ver o dia inteiro" mostra tudo.
 - Arena: "Jogo de hoje" (rodízio diário) com um botão; "ver todos os jogos" esconde o resto.
+
+## Modo ordem
+- Menu lateral escondido (botão "Menu"; "← Voltar para o agora" fora da aba Hoje).
+- AgoraFaca recebe `passos` por foco (lista de etapas; cada etapa recebe `proximo`). Revisões: CicloIntensivoI `auto` abre a próxima aula sozinho (fechar no X pausa) e, sem aulas, passa ao Caderno de erros. Prova: ProvaDoDia `direto` já abre a prova. Casa: CasaHoje (exportado de DiaADia) inline.

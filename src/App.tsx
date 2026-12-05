@@ -33,6 +33,8 @@ import MapaPalacio from "./components/MapaPalacio";
 import ObraDaNoite from "./components/ObraDaNoite";
 import ProvaDoDia from "./components/ProvaDoDia";
 import AgoraFaca from "./components/AgoraFaca";
+import { CasaHoje } from "./components/DiaADia";
+import { dataLocal } from "./sm2";
 import CicloIntensivoI from "./components/CicloIntensivoI";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
@@ -65,6 +67,7 @@ export interface Painel {
 
 export default function App() {
   const [aba, setAba] = useState<Aba>("hoje");
+  const [menu, setMenu] = useState(false); // modo guiado: o menu fica escondido
   const [palacioIds, setPalacioIds] = useState<number[] | null>(null);
   const abas = ABAS.filter(({ id }) => !NO_G7.has(id));
   const [painel, setPainel] = useState<Painel>({ fila: [], agendadas: 0, concluidos: 0, carga: [] });
@@ -152,7 +155,7 @@ export default function App() {
 
   return (
     <div className="flex min-h-screen">
-      <aside className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col border-r border-line bg-surface px-4 py-6 md:flex">
+      <aside className={`sticky top-0 hidden h-screen w-60 shrink-0 flex-col border-r border-line bg-surface px-4 py-6 ${menu ? "md:flex" : ""}`}>
         <div className="px-1.5">
           <Logotipo />
         </div>
@@ -161,7 +164,7 @@ export default function App() {
           {abas.map(({ id, rotulo, Icone }) => (
             <button
               key={id}
-              onClick={() => { setAba(id); setPedidoQuestoes(null); setPalacioIds(null); }}
+              onClick={() => { setAba(id); setPedidoQuestoes(null); setPalacioIds(null); setMenu(false); }}
               className={`flex items-center gap-2.5 rounded-md px-2.5 py-2 text-left text-[13.5px] font-medium transition-colors ${
                 aba === id ? "bg-sunken text-ink" : "text-ink-2 hover:bg-sunken/60 hover:text-ink"
               }`}
@@ -210,8 +213,9 @@ export default function App() {
       <div className="min-w-0 flex-1">
         <header className="sticky top-0 z-20 border-b border-line bg-paper/85 backdrop-blur-md">
           <div className="mx-auto flex max-w-5xl items-center gap-4 px-8 py-4">
-            <div className="min-w-0 flex-1">
-              <div className="text-[13.5px] font-semibold">Doutor Guilherme</div>
+            <div className="flex min-w-0 flex-1 items-center gap-3">
+              <button onClick={() => setMenu(!menu)} className="rounded-md border border-line px-2.5 py-1 text-[12.5px] text-ink-3 hover:text-ink">{menu ? "Fechar menu" : "Menu"}</button>
+              {aba !== "hoje" && <button onClick={() => { setAba("hoje"); setPalacioIds(null); setMenu(false); }} className="rounded-md bg-ink px-3 py-1 text-[12.5px] font-semibold text-paper">← Voltar para o agora</button>}
             </div>
             <div className="hidden text-right sm:block">
               <div className="text-[13px] font-medium text-ink-2 first-letter:uppercase">
@@ -227,11 +231,11 @@ export default function App() {
             </span>
           </div>
           {/* Navegação compacta para janelas estreitas */}
-          <nav className="flex gap-1 px-6 pb-2 md:hidden">
+          <nav className={`${menu ? "flex" : "hidden"} gap-1 px-6 pb-2 md:hidden`}>
             {abas.map(({ id, rotulo }) => (
               <button
                 key={id}
-                onClick={() => { setAba(id); setPedidoQuestoes(null); setPalacioIds(null); }}
+                onClick={() => { setAba(id); setPedidoQuestoes(null); setPalacioIds(null); setMenu(false); }}
                 className={`rounded-md px-2.5 py-1 text-[13px] font-medium ${aba === id ? "bg-sunken text-ink" : "text-ink-3"}`}
               >
                 {rotulo}
@@ -258,11 +262,15 @@ export default function App() {
               const abrirPal = (ids: number[]) => { setPalacioIds(ids); setAba("jogos"); };
               const ciclo = <CicloIntensivoI onErro={setErro} onPalacio={(id) => abrirPal([id])} />;
               return (
-                <AgoraFaca onDiaADia={() => setAba("dia")}
-                  cartoes={{
-                    aula: <BlocosAula onErro={setErro} />, ciclo, prova: <ProvaDoDia />,
-                    revisoes: <>{ciclo}<CadernoErros onErro={setErro} /></>,
-                    palacio: <PalacioDoDia fila={painel.fila} onAbrir={abrirPal} />, obra: <ObraDaNoite />,
+                <AgoraFaca
+                  passos={{
+                    aula: [() => <BlocosAula onErro={setErro} />],
+                    ciclo: [(prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} onPalacio={(id) => abrirPal([id])} />],
+                    prova: [() => <ProvaDoDia direto />],
+                    revisoes: [(prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} onPalacio={(id) => abrirPal([id])} />, () => <CadernoErros onErro={setErro} />],
+                    palacio: [() => <PalacioDoDia fila={painel.fila} onAbrir={abrirPal} />],
+                    casa: [() => <section className="mb-8 rounded-lg border border-line bg-surface p-5"><CasaHoje hoje={dataLocal()} onErro={setErro} /></section>],
+                    obra: [() => <ObraDaNoite />],
                   }}
                   todos={<>
                     <BlocosAula onErro={setErro} />

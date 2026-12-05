@@ -226,7 +226,7 @@ function NovoItem({ placeholder, onAdd }: { placeholder: string; onAdd: (t: stri
 const Vazio = ({ children }: { children: React.ReactNode }) => <p className="py-2 text-[13px] text-ink-3">{children}</p>;
 
 /** Casa hoje (19h30): exatamente o que fazer no dia, do plano do planner. Marcas salvas por dia. */
-function CasaHoje({ hoje, onErro }: { hoje: string; onErro: (e: string) => void }) {
+export function CasaHoje({ hoje, onErro }: { hoje: string; onErro: (e: string) => void }) {
   const lista = casaDoDia(hoje);
   const chave = `casa.${hoje}`;
   const [feitos, setFeitos] = useState<string[]>([]);

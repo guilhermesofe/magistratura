@@ -5,14 +5,20 @@ import { cicloDeHoje, type AulaCiclo } from "../cicloDb";
 import RevisaoGuiada from "./RevisaoGuiada";
 
 /** Revisões de hoje: as aulas do Intensivo I do dia (fila em rodízio + ciclo 7/30/60/90/180), com revisão guiada. */
-export default function CicloIntensivoI({ onErro, onPalacio }: { onErro: (e: string) => void; onPalacio: (itemId: number) => void }) {
+export default function CicloIntensivoI({ onErro, onPalacio, auto, onVazio }: { onErro: (e: string) => void; onPalacio: (itemId: number) => void; auto?: boolean; onVazio?: () => void }) {
   const [dados, setDados] = useState<Awaited<ReturnType<typeof cicloDeHoje>> | null>(null);
   const [aberta, setAberta] = useState<AulaCiclo | null>(null);
+  const [pausado, setPausado] = useState(false); // fechou no X: não reabre sozinho
   const carregar = () => cicloDeHoje().then(setDados).catch((e) => onErro(String(e)));
   useEffect(() => { carregar(); }, []);
+  const lista = dados ? [...dados.vencidas, ...dados.novas] : [];
+  // Modo guiado: abre a próxima aula sozinho; sem nenhuma, passa para a etapa seguinte
+  useEffect(() => {
+    if (!auto || !dados || aberta || pausado) return;
+    if (lista.length) setAberta(lista[0]); else onVazio?.();
+  }, [auto, dados, aberta, pausado]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!dados) return null;
 
-  const lista = [...dados.vencidas, ...dados.novas];
   const minutos = lista.reduce((s, a) => s + tipoDeRevisao(a.etapa).minutos, 0);
 
   return (
@@ -51,7 +57,7 @@ export default function CicloIntensivoI({ onErro, onPalacio }: { onErro: (e: str
         </ol>
       )}
       {aberta && <RevisaoGuiada aula={aberta} onErro={onErro} onPalacio={(id) => { setAberta(null); onPalacio(id); }}
-        onFechar={() => { setAberta(null); carregar(); }} />}
+        onFechar={(feito) => { if (!feito) setPausado(true); setAberta(null); carregar(); }} />}
     </section>
   );
 }

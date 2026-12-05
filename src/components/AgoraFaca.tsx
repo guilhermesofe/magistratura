@@ -1,15 +1,17 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { ArrowRight, ChevronDown, ChevronUp, Compass } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, ChevronUp, Compass } from "lucide-react";
 import { openUrl } from "@tauri-apps/plugin-opener";
 import { lerPreferencia } from "../db";
 import { ordemDoMomento, type Foco } from "../ordens";
 
 /** Revisões de hoje guiadas: uma ordem só (o que fazer agora) e o cartão dela. O resto do dia fica recolhido. */
-export default function AgoraFaca({ cartoes, todos, onDiaADia }: { cartoes: Partial<Record<Foco, ReactNode>>; todos: ReactNode; onDiaADia: () => void }) {
+export type Passo = (proximo: () => void) => ReactNode;
+export default function AgoraFaca({ passos, todos }: { passos: Partial<Record<Foco, Passo[]>>; todos: ReactNode }) {
   const agora = () => new Date().getHours() * 60 + new Date().getMinutes();
   const [min, setMin] = useState(agora());
   const [temAula, setTemAula] = useState<boolean | null>(null);
   const [tudo, setTudo] = useState(false);
+  const [etapa, setEtapa] = useState<{ foco: Foco | null; i: number }>({ foco: null, i: 0 });
   useEffect(() => { const t = setInterval(() => setMin(agora()), 30000); return () => clearInterval(t); }, []);
   useEffect(() => {
     lerPreferencia("aula.semana").then((v) => setTemAula(!!(JSON.parse(v ?? "{}") as Record<string, string>)[String(new Date().getDay())] &&
@@ -17,9 +19,11 @@ export default function AgoraFaca({ cartoes, todos, onDiaADia }: { cartoes: Part
   }, []);
   if (temAula === null) return null;
   const o = ordemDoMomento(min, new Date().getDay(), temAula);
-  const cartao = cartoes[o.foco];
-  const acao = o.foco === "casa" ? { rotulo: "Abrir a tarefa de hoje", fazer: onDiaADia }
-    : o.foco === "simulado" ? { rotulo: "Abrir o G7", fazer: () => openUrl("https://g7juridico.com.br").catch(() => {}) } : null;
+  const lista = passos[o.foco] ?? [];
+  const i = etapa.foco === o.foco ? etapa.i : 0;
+  const proximo = () => setEtapa({ foco: o.foco, i: i + 1 });
+  const atual = lista[i];
+  const acao = o.foco === "simulado" ? { rotulo: "Abrir o G7", fazer: () => openUrl("https://g7juridico.com.br").catch(() => {}) } : null;
 
   return (
     <>
@@ -29,8 +33,12 @@ export default function AgoraFaca({ cartoes, todos, onDiaADia }: { cartoes: Part
         <p className="mt-1 text-[14.5px] text-paper/75">{o.detalhe}</p>
         {acao && <button onClick={acao.fazer} className="mt-4 flex items-center gap-1.5 rounded-md bg-brass px-4 py-2.5 text-[14px] font-semibold text-ink">{acao.rotulo} <ArrowRight size={15} /></button>}
       </section>
-      {!tudo && cartao}
-      <button onClick={() => setTudo(!tudo)} className="mb-6 flex items-center gap-1 text-[13px] text-ink-3 hover:text-ink">
+      {!tudo && (atual ? <div key={`${o.foco}-${i}`}>{atual(proximo)}</div> : lista.length > 0 && (
+        <div className="mb-6 flex items-center gap-2 rounded-lg border border-line bg-surface p-5 text-[15px]">
+          <Check size={18} className="text-brass" /> Feito. {o.ate ? `A próxima ordem aparece às ${o.ate}.` : ""}
+        </div>
+      ))}
+      <button onClick={() => setTudo(!tudo)} className="mt-10 flex items-center gap-1 text-[12px] text-ink-3/70 hover:text-ink">
         {tudo ? <><ChevronUp size={14} /> Mostrar só o agora</> : <><ChevronDown size={14} /> Ver o dia inteiro</>}
       </button>
       {tudo && todos}

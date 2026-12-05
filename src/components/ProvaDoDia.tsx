@@ -5,17 +5,17 @@ import { dataLocal } from "../sm2";
 import ProvaEscrita from "./jogos/ProvaEscrita";
 
 /** Revisões de hoje: a prova escrita do dia (17h30–18h), sem precisar procurar nos jogos. */
-export default function ProvaDoDia() {
+export default function ProvaDoDia({ direto }: { direto?: boolean }) {
   const chave = `prova.feita.${dataLocal()}`;
   const [nota, setNota] = useState<string | null>(null);
   const [aberta, setAberta] = useState(false);
-  useEffect(() => { lerPreferencia(chave).then(setNota).catch(() => {}); }, [chave]);
+  useEffect(() => { lerPreferencia(chave).then((v) => { setNota(v); if (direto && !v) setAberta(true); }).catch(() => {}); }, [chave]); // eslint-disable-line react-hooks/exhaustive-deps
   const hora = new Date().getHours() * 60 + new Date().getMinutes();
   const naHora = hora >= 17 * 60 + 30 && hora < 18 * 60;
 
   if (aberta) return (
     <section className="mb-8">
-      <button onClick={() => setAberta(false)} className="mb-2 text-[13px] text-ink-3 underline">← Fechar a prova</button>
+      {!direto && <button onClick={() => setAberta(false)} className="mb-2 text-[13px] text-ink-3 underline">← Fechar a prova</button>}
       <ProvaEscrita onFim={(estrelas) => {
         const v = "★".repeat(estrelas);
         setNota(v); setAberta(false);
