@@ -20,7 +20,6 @@ export const JOGOS: { id: Jogo; nome: string; icone: typeof Layers; desc: string
   { id: "pegadinha", nome: "Caça à pegadinha", icone: FileQuestion, desc: "Tese certa ou versão adulterada pela banca?" },
   { id: "quem", nome: "Quem julga?", icone: Landmark, desc: "A competência escondida na tese vigente" },
   { id: "prazos", nome: "Prazos relâmpago", icone: Hourglass, desc: "O prazo some do dispositivo: quantos dias?" },
-  { id: "dosimetria", nome: "Dosimetria relâmpago", icone: Gavel, desc: "Pena-base, intermediária e definitiva contra o relógio" },
 ];
 
 export interface Material { aulas: (AulaVista & { c: ConteudoAula })[]; juris: JurisJogo[] }
@@ -86,7 +85,7 @@ export default function Arena({ itemIds, sorteio, onFim, inicial }: { itemIds?: 
       quem: quemJulga(m).length >= 4, prazos: prazos(m).length >= 4,
     };
     const ok = embaralhar<Jogo>(["lacunas", "pegadinha", "quem", "prazos"]).filter((j) => tem[j]);
-    return (ok.length ? ok : ["dosimetria" as Jogo]).slice(0, sorteio);
+    return (ok.length ? ok : ["escrita" as Jogo]).slice(0, sorteio);
   }, [sorteio, m]);
   const [passo, setPasso] = useState(0);
   const [estrelas, setEstrelas] = useState<number[]>([]);

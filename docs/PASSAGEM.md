@@ -154,3 +154,5 @@
 
 ## Rotina
 - Migração 157: sem "Mexer o corpo"; dormir 00h. rotinaDoDia ordena madrugada (< 05h) no fim.
+
+- Dosimetria saiu da lista de jogos (código mantido); sorteio sem material cai na Prova escrita.
