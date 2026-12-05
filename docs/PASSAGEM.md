@@ -185,3 +185,10 @@
 
 ## Palácio quebrado no instalador ("version ht… is not valid JSON")
 - Arquivos 3D ficam no Git LFS; o checkout do CI não baixava LFS e o instalador levava ponteiros. Corrigido com `lfs: true` no workflow; ao-vivo.bat agora faz `git lfs pull`.
+
+## Montar obras (quadro + preparador) — qualquer apostila
+- `src/components/MontarObras.tsx` (aberto pelo botão "Montar obras" da Obra da noite): à esquerda, todos os itens da apostila (`lerRoteiroCompleto`: roteiro-completo, revisado ou rascunho); à direita, as obras (as da galeria já entram sozinhas + obras novas). Arrastar ou clicar item → clicar obra. Seletor no topo troca para qualquer aula.
+- Cada obra: campo "Como vai ser" + Preparador (5 perguntas de loci em `PERGUNTAS`) + "Copiar pedido de ajuda para o Claude" (`pedidoParaClaude`).
+- Salvo em preferência `palacio.montagem.<materia>|<curso>|<aula>`. Lógica e testes: `src/montagem.ts`, `montagem.test.ts`.
+- Roteiro da Obra da noite agora aparece organizado por obra (`RoteiroOrganizado`), não em texto cru. Lista "ainda sem palácio" recolhida.
+- Prévias: docs/previa/previa-montar-obras.png, previa-preparador.png

@@ -44,12 +44,12 @@ export default function PalacioDoDia({ fila, onAbrir }: { fila: ItemFila[]; onAb
         </div>
       )}
       {construir.length > 0 && (
-        <div className="mt-4">
-          <div className="flex items-center gap-1.5 text-[11.5px] uppercase tracking-wide text-ink-3"><Hammer size={12} /> Ainda sem palácio · entram na fila de construção</div>
-          <div className="mt-2 flex flex-wrap gap-2">
-            {construir.map((i) => <span key={i.id} className="rounded-full border border-dashed border-line px-3 py-1 text-[12.5px] text-ink-3">{i.materia} · {rotulo(i)}</span>)}
+        <details className="mt-3 text-[12.5px] text-ink-3">
+          <summary className="cursor-pointer"><Hammer size={12} className="mr-1 inline" />{construir.length} aulas ainda sem palácio (entram na Obra da noite, uma de cada vez)</summary>
+          <div className="mt-2 flex flex-wrap gap-1.5">
+            {construir.map((i) => <span key={i.id} className="rounded-full border border-dashed border-line px-2.5 py-0.5">{i.materia} · {rotulo(i)}</span>)}
           </div>
-        </div>
+        </details>
       )}
     </section>
   );

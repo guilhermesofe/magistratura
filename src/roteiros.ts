@@ -24,6 +24,14 @@ export async function lerRoteiro(materia: string, curso: string | null, aula: nu
   return r ? { texto: await arquivos[r.caminho](), revisado: r.revisado } : null;
 }
 
+/** Para montar as obras: o roteiro completo da aula (todos os tópicos), se existir; senão, o roteiro normal. */
+export async function lerRoteiroCompleto(materia: string, curso: string | null, aula: number) {
+  const mat = normalizar(materia.replace(/^Direito (do |da |de )?/, ""));
+  const alvo = `roteirocompleto${mat}${normalizar(curso ?? "")}aula${String(aula).padStart(2, "0")}`;
+  const c = Object.keys(arquivos).find((k) => normalizar(k.split("/").pop()!).startsWith(alvo));
+  return c ? { texto: await arquivos[c](), revisado: true } : lerRoteiro(materia, curso, aula);
+}
+
 export interface ItemObra { topico: string; item: string }
 
 /** Quebra o roteiro em itens, na ordem da apostila: cada subtópico (ou título solto) vira uma tarefa da obra. */

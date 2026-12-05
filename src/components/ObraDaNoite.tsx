@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
-import { AlarmClock, ChevronLeft, ChevronRight, FileText, Hammer, X } from "lucide-react";
+import { AlarmClock, ChevronLeft, ChevronRight, FileText, Hammer, LayoutGrid, X } from "lucide-react";
+import MontarObras from "./MontarObras";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { separar } from "../palacio";
 import { aulasDoPalacio, type AulaVista } from "../palacioDb";
@@ -20,6 +21,7 @@ export default function ObraDaNoite() {
   const [obra, setObra] = useState<AulaVista | null>(null);
   const [roteiro, setRoteiro] = useState<{ texto: string; revisado: boolean } | null>(null);
   const [aberto, setAberto] = useState(false);
+  const [montando, setMontando] = useState(false);
   const [pos, setPos] = useState(0);
   const chave = obra ? `palacio.obra.${obra.materia}|${obra.curso}|${obra.aula}` : null;
   useEffect(() => { if (chave) lerPreferencia(chave).then((v) => setPos(Number(v) || 0)).catch(() => {}); }, [chave]);
@@ -50,6 +52,10 @@ export default function ObraDaNoite() {
           <p className="mt-0.5 text-[12.5px] text-ink-3">{obra.titulo.replace(/^Aula \d+ · /, "")}</p>
           {aviso && <p className="mt-2 flex items-center gap-1.5 text-[14px] font-semibold"><AlarmClock size={15} className="text-brass" /> {aviso}</p>}
         </div>
+        <button onClick={() => setMontando(true)} disabled={obra.aula == null}
+          className="flex items-center gap-1.5 rounded-md border border-line px-3.5 py-2 text-[13px] font-semibold text-ink-2 hover:border-brass disabled:opacity-50">
+          <LayoutGrid size={14} /> Montar obras
+        </button>
         <button onClick={() => setAberto(true)} disabled={!roteiro}
           className={`flex items-center gap-1.5 rounded-md px-3.5 py-2 text-[13px] font-semibold ${f === "obra" ? "bg-brand text-brand-ink" : "border border-line text-ink-2 hover:border-brass"} disabled:opacity-50`}>
           <FileText size={14} /> {roteiro ? "Ver roteiro" : "Roteiro em preparo"}
@@ -79,6 +85,7 @@ export default function ObraDaNoite() {
           )}
         </div>
       )}
+      {montando && obra.aula != null && <MontarObras materia={obra.materia} curso={obra.curso ?? ""} aula={obra.aula} onFechar={() => setMontando(false)} />}
       {aberto && roteiro && createPortal(
         <div className="fixed inset-0 z-50 grid place-items-center bg-black/40 p-4" onClick={() => setAberto(false)}>
           <div className="max-h-[85vh] w-[min(760px,100%)] overflow-auto rounded-xl border border-line bg-surface p-6 shadow-xl" onClick={(e) => e.stopPropagation()}>
