@@ -177,3 +177,7 @@
 - `src/portugues.ts`: + "e" no lugar de "é", existir/haver, cujo o, há…atrás, comparativo duplo, concordância simples.
 - Prévia: `docs/previa/previa-correcao-inteligente.png` (ortografia da prévia = saída real do Rust para o texto de teste).
 - Número de processo (REsp 931.556/RS, ADI…) não é cobrado na cobertura: `semNumeroDeProcesso` em provaEscrita.ts.
+
+## Vade-Mécum em modo decorar
+- Lista mostra só número e ano (`numeroDaLei` em src/leis.ts; teste em numeroDaLei.test.ts). Padrão ligado; link 'mostrar nomes' alterna (localStorage vademecum.decorar). Busca por nome continua funcionando.
+- Prévia: docs/previa/previa-vademecum-decorar.png

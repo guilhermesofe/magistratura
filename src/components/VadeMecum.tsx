@@ -17,7 +17,7 @@ const Artigo = createContext<string>("");
 const COR_VM: Record<string, string> = { amarelo: "rgba(255,221,0,.45)", verde: "rgba(80,220,100,.40)", rosa: "rgba(255,105,180,.38)", azul: "rgba(80,170,255,.38)" };
 import { invoke } from "@tauri-apps/api/core";
 import { PanelLeftClose, PanelLeftOpen, BookOpen, ChevronDown, ChevronUp, Download, Eye, EyeOff, Pencil, Plus, RefreshCw, Search, X } from "lucide-react";
-import { CATALOGO, buscarLei, type LeiCatalogo } from "../leis";
+import { CATALOGO, buscarLei, type LeiCatalogo, numeroDaLei } from "../leis";
 import { RE_NOTA, interpretarLei, type Bloco, type Trecho } from "../lei";
 import { Simbolo } from "./Marca";
 import { vmDesmarcar, vmExcluirNota, vmListar, vmMarcar, vmSalvarNota, type VmMarca, type VmNota } from "../db";
@@ -53,6 +53,9 @@ export default function VadeMecum({ embutido = false }: { embutido?: boolean } =
   const [filtro, setFiltro] = useState("");
   const [atual, setAtual] = useState<LeiCatalogo | null>(null);
   const [incluindo, setIncluindo] = useState(false);
+  // Modo decorar: a lista mostra só o número e o ano da lei, sem o nome
+  const [decorar, setDecorar] = useState<boolean>(() => ler("vademecum.decorar", true));
+  const trocarDecorar = () => setDecorar((d) => { try { localStorage.setItem("vademecum.decorar", JSON.stringify(!d)); } catch { /* sem storage */ } return !d; });
 
   const catalogo = useMemo(
     () => [...CATALOGO, ...extras].map((l) => ({ ...l, url: urls[l.id] ?? l.url })),
@@ -123,6 +126,9 @@ export default function VadeMecum({ embutido = false }: { embutido?: boolean } =
             placeholder="Encontre a lei: nome, número ou apelido"
             className="w-full rounded-md border border-line bg-paper py-2.5 pl-9 pr-3 text-[13.5px] outline-none placeholder:text-ink-3 focus:border-brass" />
         </label>
+        <button onClick={trocarDecorar} className="mx-4 mt-2 self-start text-[12px] text-ink-3 underline-offset-2 hover:text-ink hover:underline">
+          {decorar ? "Modo decorar: só número e ano · mostrar nomes" : "Mostrando nomes · voltar a só número e ano"}
+        </button>
         <nav className="mt-3 flex-1 overflow-y-auto px-2 pb-4">
           {grupos.map(([grupo, leis]) => (
             <div key={grupo} className="mb-3">
@@ -130,8 +136,12 @@ export default function VadeMecum({ embutido = false }: { embutido?: boolean } =
               {leis.map((l) => (
                 <button key={l.id} onClick={() => setAtual(l)}
                   className={`block w-full rounded-md px-3 py-2 text-left transition-colors ${atual?.id === l.id ? "bg-sunken" : "hover:bg-sunken/60"}`}>
-                  <span className={`block text-[13px] font-medium ${atual?.id === l.id ? "text-ink" : "text-ink-2"}`}>{l.sigla}</span>
-                  <span className="block truncate text-[11.5px] text-ink-3">{l.nome}</span>
+                  {decorar ? (
+                    <span className={`block font-display text-[15px] tabular-nums ${atual?.id === l.id ? "text-ink" : "text-ink-2"}`}>{numeroDaLei(l)}</span>
+                  ) : (<>
+                    <span className={`block text-[13px] font-medium ${atual?.id === l.id ? "text-ink" : "text-ink-2"}`}>{l.sigla}</span>
+                    <span className="block truncate text-[11.5px] text-ink-3">{l.nome}</span>
+                  </>)}
                 </button>
               ))}
             </div>
@@ -151,7 +161,7 @@ export default function VadeMecum({ embutido = false }: { embutido?: boolean } =
       </aside>
 
       <main className="min-w-0 flex-1">
-        {atual ? <Leitura key={atual.id} lei={atual} onCorrigirUrl={corrigirUrl} /> : <Capa />}
+        {atual ? <Leitura key={atual.id} lei={atual} decorar={decorar} onCorrigirUrl={corrigirUrl} /> : <Capa />}
       </main>
     </div>
   );
@@ -196,7 +206,7 @@ function FormularioLei({ onIncluir, onCancelar }: { onIncluir: (l: LeiCatalogo) 
 
 type Estado = { fase: "carregando" } | { fase: "vazio" } | { fase: "erro"; msg: string } | { fase: "pronto"; blocos: Bloco[]; quando: number };
 
-function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id: string, url: string) => void }) {
+function Leitura({ lei, decorar = false, onCorrigirUrl }: { lei: LeiCatalogo; decorar?: boolean; onCorrigirUrl: (id: string, url: string) => void }) {
   const [estado, setEstado] = useState<Estado>({ fase: "carregando" });
   const [mostrarRevogados, setMostrarRevogados] = useState(false);
   const [ocultar, setOcultar] = useState(false);
@@ -333,7 +343,7 @@ function Leitura({ lei, onCorrigirUrl }: { lei: LeiCatalogo; onCorrigirUrl: (id:
       <header className="border-b border-line bg-paper/95 px-8 py-3.5 backdrop-blur">
         <div className="flex items-center gap-3">
           <div className="min-w-0 flex-1">
-            <div className="truncate font-display text-[20px]">{lei.nome}</div>
+            <div className="truncate font-display text-[20px]">{decorar ? numeroDaLei(lei) : lei.nome}</div>
             <div className="text-[11.5px] text-ink-3">
               {estado.fase === "pronto"
                 ? `Texto compilado do ${fonte(lei.url)} · cópia local de ${new Date(estado.quando * 1000).toLocaleDateString("pt-BR")}`

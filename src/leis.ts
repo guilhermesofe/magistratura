@@ -82,3 +82,11 @@ export function buscarLei(lista: LeiCatalogo[], termo: string): LeiCatalogo[] {
   if (!t) return lista;
   return lista.filter((l) => semAcento([l.sigla, l.nome, ...(l.apelidos ?? [])].join(" ")).replace(/\./g, "").includes(t));
 }
+
+/** Só o número e o ano ("Lei 13.105/2015"), para decorar. Sem número (Constituições), fica a sigla com o ano. */
+export function numeroDaLei(l: Pick<LeiCatalogo, "nome" | "sigla">): string {
+  const m = l.nome.match(/((?:Lei Complementar|Decreto-Lei|Lei|LC|DL|Decreto)\s+n?º?\s*[\d.]+\/\d{4})/);
+  if (m) return m[1].replace(/^DL /, "Decreto-Lei ").replace(/^LC /, "Lei Complementar ");
+  const ano = l.nome.match(/\b(1[89]\d\d|20\d\d)\b/);
+  return ano ? `${l.sigla}/${ano[1]}` : l.sigla;
+}
