@@ -36,7 +36,9 @@ const SINONIMOS: [RegExp, string][] = [
   [/\bprimeira\b/gi, "1ª"], [/\bsegunda\b/gi, "2ª"], [/\bterceira\b/gi, "3ª"],
   [/\bdeveres?\b/gi, "obrigacao"],
 ];
-const canon = (s: string) => SINONIMOS.reduce((t, [re, v]) => t.replace(re, ` ${v} `), s);
+/** Número de processo (REsp 931.556/RS, ADI 4.277…) não precisa decorar: fica só a sigla. */
+const semNumeroDeProcesso = (s: string) => s.replace(/\b(REsp|RE|AgRg|AgInt|EREsp|ADI|ADPF|ADC|ADO|HC|RHC|MS|RMS|Rcl|AI|ARE|MI|Pet|Inq|AP)\s*(?:n[ºo.]*\s*)?\d[\d.]*(?:\/[A-Z]{2})?/g, "$1");
+const canon = (s: string) => SINONIMOS.reduce((t, [re, v]) => t.replace(re, ` ${v} `), semNumeroDeProcesso(s));
 
 // Radical: as 5 primeiras letras. Assim "limitação", "limitar" e "limitado" contam como a mesma ideia.
 const raiz = (p: string) => (/^\d/.test(p) ? p : p.slice(0, 5));

@@ -29,3 +29,11 @@ describe("ajustes", () => {
     expect(contradiz("Contudo, a proteção não alcança o natimorto.", "Enunciado 1: proteção alcança o natimorto")).toBe("não alcança");
   });
 });
+
+describe("número de processo", () => {
+  it("não cobra o número do REsp", async () => {
+    const { cobertura } = await import("./provaEscrita");
+    const c = cobertura("O STJ reconheceu direitos da personalidade do nascituro em REsp, com indenização pela morte do pai.", "STJ: direitos da personalidade do nascituro — REsp 931.556/RS (indenização pela morte do pai)");
+    expect(c.faltam).toEqual([]);
+  });
+});

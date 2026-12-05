@@ -176,3 +176,4 @@
 - `src/parecer.ts`: parecer do examinador + 8 critérios de forma (introdução, artigo, jurisprudência, doutrina, parágrafos, conclusão, conectivos, repetição).
 - `src/portugues.ts`: + "e" no lugar de "é", existir/haver, cujo o, há…atrás, comparativo duplo, concordância simples.
 - Prévia: `docs/previa/previa-correcao-inteligente.png` (ortografia da prévia = saída real do Rust para o texto de teste).
+- Número de processo (REsp 931.556/RS, ADI…) não é cobrado na cobertura: `semNumeroDeProcesso` em provaEscrita.ts.
