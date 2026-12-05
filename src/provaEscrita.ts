@@ -15,16 +15,29 @@ export function questoesDoRoteiro(itens: ItemObra[]): Questao[] {
 const PARADAS = new Set("a o e de da do das dos em no na nos nas um uma para por com sem que se ao à às os as ou é são art arts cf cc cpc lei".split(" "));
 const palavras = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().match(/[a-z0-9]{3,}/g)?.filter((p) => !PARADAS.has(p)) ?? [];
 
-/** Sugestão (você confirma): o ponto do espelho parece abordado se metade das palavras-chave aparecem no texto. */
-export function pareceAbordado(texto: string, ponto: string): boolean {
-  const t = new Set(palavras(texto));
-  const k = [...new Set(palavras(ponto))];
-  if (!k.length) return false;
-  return k.filter((p) => t.has(p)).length / k.length >= 0.5;
+// Radical: as 5 primeiras letras. Assim "limitação", "limitar" e "limitado" contam como a mesma ideia.
+const raiz = (p: string) => (/^\d/.test(p) ? p : p.slice(0, 5));
+
+export interface Cobertura { pct: number; faltam: string[] }
+/** Quanto do ponto do espelho aparece no texto e quais palavras-chave faltaram. Números (artigos, anos, súmulas) contam em dobro. */
+export function cobertura(texto: string, ponto: string): Cobertura {
+  const t = new Set(palavras(texto).map(raiz));
+  const original = new Map((ponto.match(/[\p{L}\d]{3,}/gu) ?? []).map((w) => [palavras(w)[0], w]));
+  const k = [...new Map(palavras(ponto).map((p) => [raiz(p), original.get(p) ?? p])).entries()];
+  if (!k.length) return { pct: 0, faltam: [] };
+  let peso = 0, achou = 0; const faltam: string[] = [];
+  for (const [r, p] of k) {
+    const w = /^\d/.test(r) ? 2 : 1; peso += w;
+    if (t.has(r)) achou += w; else faltam.push(p);
+  }
+  return { pct: achou / peso, faltam };
 }
 
+/** Sugestão (você confirma): conta como abordado só com 60% das ideias-chave do ponto. */
+export const pareceAbordado = (texto: string, ponto: string) => cobertura(texto, ponto).pct >= 0.6;
+
 export const contarPalavras = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
-export const notaDe = (marcados: number, total: number) => (total ? Math.round((marcados / total) * 100) / 10 : 0);
+export const notaDe = (marcados: number, total: number, desconto = 0) => (total ? Math.max(0, Math.round((marcados / total) * 100 - desconto * 10) / 10) : 0);
 export const estrelasDe = (nota: number) => (nota >= 8 ? 3 : nota >= 5 ? 2 : 1);
 
 /** Tema que foi mal na prova escrita volta em 7 dias (reaprendizagem sucessiva). */

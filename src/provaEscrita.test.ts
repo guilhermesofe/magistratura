@@ -9,7 +9,9 @@ describe("prova escrita", () => {
     expect(q).toEqual([{ topico: "Teoria natalista", espelho: ["Nascimento com vida", "Registro declaratório"] }]);
   });
   it("sugere o que foi abordado", () => {
-    expect(pareceAbordado("A comoriência é presunção relativa de mortes simultâneas", "Presunção relativa (iuris tantum)")).toBe(true);
+    expect(pareceAbordado("A comoriência é presunção relativa de mortes simultâneas", "Presunção relativa (iuris tantum)")).toBe(false);
+    expect(pareceAbordado("A comoriência é presunção relativa, iuris tantum", "Presunção relativa (iuris tantum)")).toBe(true);
+    expect(pareceAbordado("busca limitar o poder absoluto", "limitação do poder absoluto")).toBe(true);
     expect(pareceAbordado("Falei só de ausência", "Presunção relativa de simultaneidade")).toBe(false);
   });
   it("nota e estrelas", () => {

@@ -3,7 +3,8 @@ import { CheckSquare, FileSignature, Shuffle, Square } from "lucide-react";
 import { db, lerPreferencia, salvarPreferencia } from "../../db";
 import { dataLocal } from "../../sm2";
 import { itensDaObra, lerRoteiro } from "../../roteiros";
-import { agendarVolta, contarPalavras, estrelasDe, notaDe, pareceAbordado, questoesDoRoteiro, vencidas, type Questao, type Volta } from "../../provaEscrita";
+import { descontoPortugues, revisarPortugues } from "../../portugues";
+import { agendarVolta, cobertura, contarPalavras, estrelasDe, notaDe, pareceAbordado, questoesDoRoteiro, vencidas, type Questao, type Volta } from "../../provaEscrita";
 import { anotarErro } from "../../errosDb";
 import { embaralhar } from "../../conteudo";
 
@@ -52,7 +53,9 @@ export default function ProvaEscrita({ onFim, minPalavras: MIN_PALAVRAS = 120, m
   const n = contarPalavras(texto);
   const resto = inicio ? minutos * 60 - Math.floor((agora - inicio) / 1000) : minutos * 60;
   const relogio = `${resto < 0 ? "+" : ""}${String(Math.floor(Math.abs(resto) / 60)).padStart(2, "0")}:${String(Math.abs(resto) % 60).padStart(2, "0")}`;
-  const nota = useMemo(() => notaDe(marcados.filter(Boolean).length, q?.espelho.length ?? 0), [marcados, q]);
+  const avisos = useMemo(() => (entregue ? revisarPortugues(texto) : []), [entregue, texto]);
+  const desconto = descontoPortugues(avisos.length);
+  const nota = useMemo(() => notaDe(marcados.filter(Boolean).length, q?.espelho.length ?? 0, desconto), [marcados, q, desconto]);
 
   if (q === undefined) return <div className="grid h-60 place-items-center text-ink-3">Sorteando a questão…</div>;
   if (q === null) return <p className="rounded-lg border border-dashed border-line p-6 text-center text-ink-3">Ainda não há roteiro das aulas vistas para montar questões.</p>;
@@ -108,11 +111,17 @@ export default function ProvaEscrita({ onFim, minPalavras: MIN_PALAVRAS = 120, m
               <li key={i}>
                 <button onClick={() => setMarcados(marcados.map((x, j) => (j === i ? !x : x)))} className="flex w-full items-start gap-2 rounded-md px-2 py-1.5 text-left text-[14px] hover:bg-sunken">
                   {marcados[i] ? <CheckSquare size={17} className="mt-0.5 shrink-0 text-brass" /> : <Square size={17} className="mt-0.5 shrink-0 text-ink-3" />}
-                  <span className={marcados[i] ? "" : "text-ink-2"}>{p}</span>
+                  <span className={marcados[i] ? "" : "text-ink-2"}>{p}
+                    {(() => { const c = cobertura(texto, p); return c.faltam.length > 0 && <span className="mt-0.5 block text-[12.5px] text-brass">{Math.round(c.pct * 100)}% · faltou dizer: {c.faltam.join(", ")}</span>; })()}
+                  </span>
                 </button>
               </li>
             ))}
           </ul>
+          <div className="rounded-md border border-line bg-paper p-3">
+            <div className="text-[14px] font-semibold">Português {avisos.length ? `· ${avisos.length} ${avisos.length === 1 ? "aviso" : "avisos"} · −${desconto.toFixed(1).replace(".", ",")} na nota` : "· nada encontrado ✓"}</div>
+            {avisos.length > 0 && <ul className="mt-2 grid gap-1 text-[13.5px]">{avisos.map((a, i) => <li key={i}><span className="rounded bg-sunken px-1 font-serif">{a.trecho}</span> <span className="text-ink-2">{a.dica}</span></li>)}</ul>}
+          </div>
           <details className="text-[13px] text-ink-3"><summary className="cursor-pointer">Ver o que eu escrevi</summary><p className="mt-2 whitespace-pre-wrap font-serif text-[14.5px] text-ink">{texto}</p></details>
           <div className="flex flex-wrap items-center gap-3">
             <span className="font-display text-[28px]">Nota {nota.toFixed(1).replace(".", ",")}</span>

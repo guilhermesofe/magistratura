@@ -164,3 +164,8 @@
 ## Modo ordem
 - Menu lateral escondido (botão "Menu"; "← Voltar para o agora" fora da aba Hoje).
 - AgoraFaca recebe `passos` por foco (lista de etapas; cada etapa recebe `proximo`). Revisões: CicloIntensivoI `auto` abre a próxima aula sozinho (fechar no X pausa) e, sem aulas, passa ao Caderno de erros. Prova: ProvaDoDia `direto` já abre a prova. Casa: CasaHoje (exportado de DiaADia) inline.
+
+## Prova escrita: correção mais rigorosa + português
+- `src/provaEscrita.ts`: `cobertura(texto, ponto)` usa radical de 5 letras (limitar = limitação), números contam em dobro; ponto só pré-marca com 60%. Mostra "faltou dizer: …" em cada ponto.
+- `src/portugues.ts` (novo, offline): `revisarPortugues` (haver, a nível de, onde, crase, implicar em, acentos de termos jurídicos, art., maiúsculas de diplomas, informalidade, frase longa, ponto final) e `descontoPortugues` (−0,1 por aviso, até −1). Testes em `portugues.test.ts`.
+- Prévia: `docs/previa/previa-correcao-portugues.png`.
