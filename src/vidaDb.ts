@@ -113,7 +113,7 @@ export async function rotinaDoDia(data = dataLocal()): Promise<ItemRotina[]> {
   const r = await (await db()).select<(Omit<ItemRotina, "feito"> & { feito: number })[]>(
     `SELECT r.id, r.titulo, r.hora, r.ordem, (m.rotina_id IS NOT NULL) AS feito
        FROM vida_rotina r LEFT JOIN vida_rotina_marcas m ON m.rotina_id = r.id AND m.data = $1
-      WHERE r.ativo = 1 ORDER BY r.hora IS NULL, r.hora, r.ordem`, [data]);
+      WHERE r.ativo = 1 ORDER BY r.hora IS NULL, r.hora < '05:00', r.hora, r.ordem`, [data]);
   return r.map((x) => ({ ...x, feito: !!x.feito }));
 }
 export async function marcarRotina(id: number, feito: boolean, data = dataLocal()) {

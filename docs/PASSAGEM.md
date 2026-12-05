@@ -151,3 +151,6 @@
 - ProvaEscrita: props minPalavras/minutosPadrao/evitar/rotulo/onQuestao; nota < 6 agenda o tema para voltar em 7 dias (pref `prova.volta`, prioridade no sorteio).
 - PreTeste (no cartão da aula, antes do bloco 1): 3 tópicos da próxima aula não vista do curso do dia; pref `preteste.DATA`.
 - Migração 156: rotina movimento 08h50 e dormir 23h.
+
+## Rotina
+- Migração 157: sem "Mexer o corpo"; dormir 00h. rotinaDoDia ordena madrugada (< 05h) no fim.
