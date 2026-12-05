@@ -178,6 +178,7 @@
 - Prévia: `docs/previa/previa-correcao-inteligente.png` (ortografia da prévia = saída real do Rust para o texto de teste).
 - Número de processo (REsp 931.556/RS, ADI…) não é cobrado na cobertura: `semNumeroDeProcesso` em provaEscrita.ts.
 
-## Vade-Mécum em modo decorar
-- Lista mostra só número e ano (`numeroDaLei` em src/leis.ts; teste em numeroDaLei.test.ts). Padrão ligado; link 'mostrar nomes' alterna (localStorage vademecum.decorar). Busca por nome continua funcionando.
-- Prévia: docs/previa/previa-vademecum-decorar.png
+## Lei seca na prova escrita (só número e ano)
+- ProvaEscrita: botão "Consultar lei seca" abre `<VadeMecum embutido soNumero />` abaixo do texto e conta as consultas.
+- `soNumero` faz a lista e o título mostrarem só número/ano (`numeroDaLei` em src/leis.ts, teste em numeroDaLei.test.ts). Fora da prova, o Vade-Mécum mostra os nomes normalmente.
+- Prévia: docs/previa/previa-prova-lei-seca.png

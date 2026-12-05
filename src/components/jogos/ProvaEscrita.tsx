@@ -5,6 +5,7 @@ import { dataLocal } from "../../sm2";
 import { itensDaObra, lerRoteiro } from "../../roteiros";
 import { descontoPortugues, revisarPortugues, type Aviso } from "../../portugues";
 import { revisarOrtografia } from "../../ortografia";
+import VadeMecum from "../VadeMecum";
 import { parecerDaProva } from "../../parecer";
 import { agendarVolta, cobertura, contarPalavras, contradiz, estrelasDe, notaDe, pareceAbordado, questoesDoRoteiro, vencidas, type Questao, type Volta } from "../../provaEscrita";
 import { anotarErro } from "../../errosDb";
@@ -49,6 +50,8 @@ export default function ProvaEscrita({ onFim, minPalavras: MIN_PALAVRAS = 120, m
   const [entregue, setEntregue] = useState(false);
   const [marcados, setMarcados] = useState<boolean[]>([]);
   const [aviso, setAviso] = useState("");
+  const [lei, setLei] = useState(false);
+  const [consultas, setConsultas] = useState(0);
   const novo = () => { setQ(undefined); setInicio(null); setTexto(""); setEntregue(false); setAviso(""); sortear(evitar).then((x) => { setQ(x); if (x) onQuestao?.(x.materia); }).catch(() => setQ(null)); };
   useEffect(novo, []);
   useEffect(() => { const t = setInterval(() => setAgora(Date.now()), 1000); return () => clearInterval(t); }, []);
@@ -112,6 +115,13 @@ export default function ProvaEscrita({ onFim, minPalavras: MIN_PALAVRAS = 120, m
             placeholder="Comece a escrever: o relógio começa no primeiro caractere." spellCheck={false}
             className="min-h-[320px] w-full rounded-md border border-line bg-paper p-4 font-serif text-[16px] leading-[1.9] outline-none focus:border-brass" />
           {aviso && <p className="text-[13px] text-brass">{aviso}</p>}
+          <div className="flex items-center gap-3 text-[13px]">
+            <button onClick={() => { if (!lei) setConsultas((c) => c + 1); setLei(!lei); }} className="rounded-md border border-line px-3 py-2 text-ink-2 hover:border-brass">
+              {lei ? "Fechar a lei seca" : "Consultar lei seca"}
+            </button>
+            <span className="text-ink-3">Como na prova: só a lei, sem anotação. As leis aparecem pelo número e ano, para você decorar.{consultas ? ` Consultas: ${consultas}.` : ""}</span>
+          </div>
+          {lei && <div className="h-[560px] overflow-hidden rounded-md border border-line"><VadeMecum embutido soNumero /></div>}
           <button onClick={entregar} className="self-end rounded-md bg-brand px-4 py-2.5 text-[14px] font-semibold text-brand-ink">Entregar a prova</button>
         </>
       ) : (

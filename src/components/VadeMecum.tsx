@@ -47,15 +47,14 @@ const fonte = (url: string) => (url.includes("almg.gov.br") ? "ALMG" : url.inclu
 const semAcento = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 /** Vade Mecum em janela própria: catálogo à esquerda, leitura em forma de livro à direita. */
-export default function VadeMecum({ embutido = false }: { embutido?: boolean } = {}) {
+/** `soNumero`: usado na prova escrita — a lista mostra só número e ano das leis, para decorar. */
+export default function VadeMecum({ embutido = false, soNumero = false }: { embutido?: boolean; soNumero?: boolean } = {}) {
   const [extras, setExtras] = useState<LeiCatalogo[]>(() => ler(CHAVE_EXTRAS, []));
   const [urls, setUrls] = useState<Record<string, string>>(() => ler(CHAVE_URLS, {}));
   const [filtro, setFiltro] = useState("");
   const [atual, setAtual] = useState<LeiCatalogo | null>(null);
   const [incluindo, setIncluindo] = useState(false);
-  // Modo decorar: a lista mostra só o número e o ano da lei, sem o nome
-  const [decorar, setDecorar] = useState<boolean>(() => ler("vademecum.decorar", true));
-  const trocarDecorar = () => setDecorar((d) => { try { localStorage.setItem("vademecum.decorar", JSON.stringify(!d)); } catch { /* sem storage */ } return !d; });
+  const decorar = soNumero;
 
   const catalogo = useMemo(
     () => [...CATALOGO, ...extras].map((l) => ({ ...l, url: urls[l.id] ?? l.url })),
@@ -126,9 +125,6 @@ export default function VadeMecum({ embutido = false }: { embutido?: boolean } =
             placeholder="Encontre a lei: nome, número ou apelido"
             className="w-full rounded-md border border-line bg-paper py-2.5 pl-9 pr-3 text-[13.5px] outline-none placeholder:text-ink-3 focus:border-brass" />
         </label>
-        <button onClick={trocarDecorar} className="mx-4 mt-2 self-start text-[12px] text-ink-3 underline-offset-2 hover:text-ink hover:underline">
-          {decorar ? "Modo decorar: só número e ano · mostrar nomes" : "Mostrando nomes · voltar a só número e ano"}
-        </button>
         <nav className="mt-3 flex-1 overflow-y-auto px-2 pb-4">
           {grupos.map(([grupo, leis]) => (
             <div key={grupo} className="mb-3">
