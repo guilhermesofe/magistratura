@@ -222,4 +222,5 @@ Uso pessoal de estudo.
 - Blocos da aula ficam na aula (`aula.blocos.item.<id>`): se não terminar, no dia seguinte continua de onde parou. 5 blocos = aula concluída (`concluirInedita`, Data Zero + 1ª revisão).
 - `ao-vivo.bat` descarta o `Cargo.lock` alterado pela compilação antes de puxar (travava a atualização).
 - Pré-teste: tópico só com número ("3.1") vira o texto do 1º item dele.
+- Cartão da aula: botões G7 flutuante, Apostila, Vade Mecum, Dizer o Direito, Qconcursos. Painel do site reaberto rápido tenta de novo ("already exists").
 - Regra: sempre enviar também para a branch do ao-vivo (`ccr-b5a87aa4-n1fyc3-vpz323`).

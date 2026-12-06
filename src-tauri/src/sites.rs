@@ -117,15 +117,33 @@ pub async fn painel_site(app: AppHandle, id: String, url: String, x: f64, y: f64
         return Err(format!("o endereço precisa ser do {}", s.titulo));
     }
     let janela = app.get_window("main").ok_or("janela principal não encontrada")?;
-    let mut construtor = tauri::webview::WebviewBuilder::new(&rotulo, WebviewUrl::External(destino));
-    if let Some(c) = ler_credencial(&id) {
-        construtor = construtor.initialization_script(&script_de_login(s.dominio, &c));
-    }
-    if id == "g7" {
-        // Janelinha de vídeo arrastável + botão "Vídeo solto"
-        construtor = construtor.initialization_script(include_str!("video_solto.js"));
-    }
-    let painel = janela.add_child(construtor, posicao, tamanho).map_err(|e| e.to_string())?;
+    let credencial = ler_credencial(&id);
+    // Reaberto logo depois de fechar, o painel antigo ainda está saindo ("already exists"): espera e tenta de novo
+    let mut tentativa = 0;
+    let painel = loop {
+        let mut construtor = tauri::webview::WebviewBuilder::new(&rotulo, WebviewUrl::External(destino.clone()));
+        if let Some(c) = &credencial {
+            construtor = construtor.initialization_script(&script_de_login(s.dominio, c));
+        }
+        if id == "g7" {
+            // Janelinha de vídeo arrastável + botão "Vídeo solto"
+            construtor = construtor.initialization_script(include_str!("video_solto.js"));
+        }
+        match janela.add_child(construtor, posicao, tamanho) {
+            Ok(p) => break p,
+            Err(e) if tentativa < 20 && e.to_string().contains("already exists") => {
+                tentativa += 1;
+                tokio_espera().await;
+                if let Some(p) = app.get_webview(&rotulo) {
+                    let _ = p.show();
+                    let _ = p.set_position(posicao);
+                    let _ = p.set_size(tamanho);
+                    return Ok(());
+                }
+            }
+            Err(e) => return Err(e.to_string()),
+        }
+    };
     #[cfg(windows)]
     tela_cheia_so_no_quadro(&app, &painel);
     #[cfg(not(windows))]
@@ -271,4 +289,8 @@ pub async fn abrir_como_app(app: AppHandle, url: String) -> Result<(), String> {
     // Sem Chrome nem Edge: abre no navegador padrão
     use tauri_plugin_opener::OpenerExt;
     app.opener().open_url(destino.as_str(), None::<&str>).map_err(|e| e.to_string())
+}
+
+async fn tokio_espera() {
+    tauri::async_runtime::spawn_blocking(|| std::thread::sleep(std::time::Duration::from_millis(100))).await.ok();
 }

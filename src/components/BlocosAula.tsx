@@ -6,6 +6,8 @@ import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import PreTeste from "./PreTeste";
 import { BotoesVideo, SiteEmbutido } from "./TelaDividida";
+import { abrirVadeMecum } from "./BotaoVadeMecum";
+import { abrirSite, SITES } from "../sites";
 import Leitor from "./Leitor";
 
 export const BLOCOS = 5;
@@ -31,9 +33,11 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
       setBusca(""); setPdfs([...porAula.values()]);
     } catch (e) { onErro(String(e)); }
   };
+  // comG7: veio da tela do G7 (o G7 abre ao lado). Do cartão: a apostila abre sozinha e o G7 flutuante fica por cima
+  const [comG7, setComG7] = useState(true);
   const abrirApostila = (a: PdfDaBiblioteca) => {
     salvarPreferencia("aula.apostila", String(a.id)).catch(() => {});
-    setPdfs(null); setG7(false); setApostila(a);
+    setComG7(g7); setPdfs(null); setG7(false); setApostila(a);
   };
   // Função estável: o relógio do bloco redesenha a tela a cada segundo e, sem isso, a apostila recarregava (piscava)
   const carregarApostila = useCallback(() => (apostila ? lerArquivo(apostila) : Promise.reject("nenhuma apostila")), [apostila]);
@@ -90,6 +94,20 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
   const mmss = `${String(Math.floor(seg / 60)).padStart(2, "0")}:${String(seg % 60).padStart(2, "0")}`;
   const terminou = feitos >= BLOCOS;
 
+  const seletor = pdfs && (
+            <div className="max-h-[60vh] overflow-auto border-b border-line bg-surface px-4 py-2 text-[13px]">
+              <input autoFocus value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Qual apostila? Digite a matéria ou o tema (fica lembrada)"
+                className="mb-2 w-full rounded-md border border-line bg-paper px-2 py-1.5" />
+              {pdfs.length === 0 && <div className="text-ink-3">Nenhuma apostila em PDF na biblioteca.</div>}
+              {pdfs.filter((a) => { const t = busca.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+                return !t || t.split(/\s+/).every((w) => [a.materia, a.curso, a.titulo, a.aula].join(" ").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().includes(w)); })
+                .sort((a, b) => Number(b.id === ultimaApostila) - Number(a.id === ultimaApostila)).map((a) => (
+                <button key={a.id} onClick={() => abrirApostila(a)} className={`block w-full rounded px-2 py-1 text-left hover:bg-sunken ${a.id === ultimaApostila ? "font-semibold" : ""}`}>
+                  {a.id === ultimaApostila && "▶ "}{[a.materia, a.curso, a.aula != null ? `Aula ${a.aula}` : null, a.titulo].filter(Boolean).join(" · ")}
+                </button>
+              ))}
+            </div>
+  );
   if (!curso) return null; // hoje não é dia de aula nova (ter/qui revisão, sáb simulado)
   return (
     <section className="mb-8 rounded-lg border border-line bg-surface p-5">
@@ -148,28 +166,28 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
               className="rounded-md border border-line px-3 py-1.5 text-[13px] text-ink-2">Apostila ao lado</button>
             <button onClick={() => setG7(false)} className="flex items-center gap-1 rounded-md border border-line px-3 py-1.5 text-[13px] text-ink-2"><X size={13} /> Fechar G7</button>
           </div>
-          {pdfs && (
-            <div className="max-h-[60vh] overflow-auto border-b border-line bg-surface px-4 py-2 text-[13px]">
-              <input autoFocus value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Qual apostila? Digite a matéria ou o tema (fica lembrada)"
-                className="mb-2 w-full rounded-md border border-line bg-paper px-2 py-1.5" />
-              {pdfs.length === 0 && <div className="text-ink-3">Nenhuma apostila em PDF na biblioteca.</div>}
-              {pdfs.filter((a) => { const t = busca.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
-                return !t || t.split(/\s+/).every((w) => [a.materia, a.curso, a.titulo, a.aula].join(" ").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().includes(w)); })
-                .sort((a, b) => Number(b.id === ultimaApostila) - Number(a.id === ultimaApostila)).map((a) => (
-                <button key={a.id} onClick={() => abrirApostila(a)} className={`block w-full rounded px-2 py-1 text-left hover:bg-sunken ${a.id === ultimaApostila ? "font-semibold" : ""}`}>
-                  {a.id === ultimaApostila && "▶ "}{[a.materia, a.curso, a.aula != null ? `Aula ${a.aula}` : null, a.titulo].filter(Boolean).join(" · ")}
-                </button>
-              ))}
-            </div>
-          )}
+          {seletor}
           {/* Com o formulário aberto, o G7 sai da frente (o site fica por cima de tudo) */}
           <div className="min-h-0 flex-1">{!pdfs && <SiteEmbutido id="g7" />}</div>
         </div>, document.body)}
       {apostila && (
         <Leitor arquivo={apostila} titulo={[apostila.materia, apostila.curso, apostila.aula != null ? `Aula ${apostila.aula}` : null, apostila.titulo].filter(Boolean).join(" · ")}
-          carregar={carregarApostila} paineisIniciais={["g7"]}
-          onFechar={() => { setApostila(null); setG7(true); }} />
+          carregar={carregarApostila} paineisIniciais={comG7 ? ["g7"] : []}
+          onFechar={() => { setApostila(null); if (comG7) setG7(true); }} />
       )}
+      {/* Material da aula, para usar com o G7 flutuante */}
+      <div className="mt-3 flex flex-wrap gap-2 text-[12.5px]">
+        {[
+          { rotulo: "G7 flutuante", fazer: () => window.dispatchEvent(new Event("prumo:flutuar")) },
+          { rotulo: "Apostila", fazer: () => (pdfs ? setPdfs(null) : escolherApostila()) },
+          { rotulo: "Vade Mecum", fazer: () => abrirVadeMecum() },
+          { rotulo: "Dizer o Direito", fazer: () => abrirSite("dizer", SITES.dizer.inicio).catch((e) => onErro(String(e))) },
+          { rotulo: "Qconcursos", fazer: () => abrirSite("qconcursos", SITES.qconcursos.inicio).catch((e) => onErro(String(e))) },
+        ].map((b) => (
+          <button key={b.rotulo} onClick={b.fazer} className="rounded-md border border-line px-2.5 py-1.5 text-ink-2 hover:border-brass hover:text-ink">{b.rotulo}</button>
+        ))}
+      </div>
+      {!g7 && seletor && <div className="mt-2 rounded-md border border-line">{seletor}</div>}
       {feitos === 0 && fase.tipo === "parado" && !g7 && <PreTeste proxima={proxima} />}
       <div className="mt-4 flex gap-2">
         {Array.from({ length: BLOCOS }, (_, i) => (
