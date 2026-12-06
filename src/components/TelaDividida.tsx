@@ -93,9 +93,12 @@ export function SiteEmbutido({ id, itemId }: { id: IdSite; itemId?: number }) {
     posicionar();
     // Guarda a página atual a cada 10 s, para reabrir nela da próxima vez
     const guardar = () => invoke<string | null>("endereco_do_painel", { id }).then((u) => {
-      if (u && u !== SITES[id].inicio && new URL(u).hostname.endsWith(SITES[id].dominio)) salvarPreferencia(`site.${id}.ultimo`, u).catch(() => {});
+      if (!u) return;
+      const end = new URL(u);
+      // A página inicial pública não conta: guarda só quando você já está dentro (área do aluno, aula…)
+      if (end.hostname.endsWith(SITES[id].dominio) && end.pathname.replace(/\/+$/, "") !== "") salvarPreferencia(`site.${id}.ultimo`, u).catch(() => {});
     }).catch(() => {});
-    const relogio = window.setInterval(guardar, 10000);
+    const relogio = window.setInterval(guardar, 3000);
     const obs = new ResizeObserver(posicionar);
     obs.observe(el);
     window.addEventListener("resize", posicionar);
@@ -105,7 +108,7 @@ export function SiteEmbutido({ id, itemId }: { id: IdSite; itemId?: number }) {
       window.clearInterval(relogio);
       obs.disconnect();
       window.removeEventListener("resize", posicionar);
-      invoke("fechar_painel_site", { id }).catch(() => {});
+      guardar().finally(() => invoke("fechar_painel_site", { id }).catch(() => {}));
     };
   }, [id, url]);
 
