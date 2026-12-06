@@ -29,6 +29,7 @@ import DiaADia from "./components/DiaADia";
 import { sincronizarApostilas } from "./apostilasAuto";
 import PalacioDoDia from "./components/PalacioDoDia";
 import BlocosAula from "./components/BlocosAula";
+import { VideoFlutuante } from "./components/TelaDividida";
 import MapaPalacio from "./components/MapaPalacio";
 import ObraDaNoite from "./components/ObraDaNoite";
 import ProvaDoDia from "./components/ProvaDoDia";
@@ -155,6 +156,7 @@ export default function App() {
 
   return (
     <div className="flex min-h-screen">
+      <VideoFlutuante />
       <aside className={`sticky top-0 hidden h-screen w-60 shrink-0 flex-col border-r border-line bg-surface px-4 py-6 ${menu ? "md:flex" : ""}`}>
         <div className="px-1.5">
           <Logotipo />

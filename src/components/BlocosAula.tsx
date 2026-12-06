@@ -5,7 +5,7 @@ import { lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, salvarPreferencia, 
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import PreTeste from "./PreTeste";
-import { SiteEmbutido } from "./TelaDividida";
+import { BotoesVideo, SiteEmbutido } from "./TelaDividida";
 import Leitor from "./Leitor";
 
 export const BLOCOS = 5;
@@ -123,6 +123,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
             {fase.tipo !== "parado" && <button onClick={pausar} title={fase.restante == null ? "Pausar" : "Continuar"} className="rounded-md border border-line p-1.5">{fase.restante == null ? <Pause size={14} /> : <Play size={14} />}</button>}
             {fase.tipo === "bloco" && <button onClick={concluirBloco} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[13px] font-semibold text-brand-ink"><Check size={13} /> Terminei o bloco</button>}
             {fase.tipo === "pausa" && <button onClick={comecar} className="rounded-md bg-brand px-3 py-1.5 text-[13px] font-semibold text-brand-ink">Pular pausa</button>}
+            <BotoesVideo onFlutuar={() => setG7(false)} />
             <button onClick={() => (pdfs ? setPdfs(null) : escolherApostila())} title="Apostila de um lado, G7 do outro"
               className="rounded-md border border-line px-3 py-1.5 text-[13px] text-ink-2">Apostila ao lado</button>
             <button onClick={() => setG7(false)} className="flex items-center gap-1 rounded-md border border-line px-3 py-1.5 text-[13px] text-ink-2"><X size={13} /> Fechar G7</button>

@@ -144,6 +144,18 @@ pub fn fechar_painel_site(app: AppHandle, id: String) -> Result<(), String> {
     }
 }
 
+/// Liga/desliga o "só o vídeo" no quadro do G7 (o player ocupa o quadro inteiro).
+#[tauri::command]
+pub fn so_player(app: AppHandle, id: String, ligar: bool) -> Result<(), String> {
+    site(&id)?;
+    match app.get_webview(&format!("painel-{id}")) {
+        Some(painel) => painel
+            .eval(format!("window.prumoSoPlayer && window.prumoSoPlayer({ligar})"))
+            .map_err(|e| e.to_string()),
+        None => Ok(()),
+    }
+}
+
 /// Endereço aberto no quadro do site dentro do app (para reabrir onde parou).
 #[tauri::command]
 pub fn endereco_do_painel(app: AppHandle, id: String) -> Result<Option<String>, String> {
