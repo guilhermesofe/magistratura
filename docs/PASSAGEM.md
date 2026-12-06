@@ -201,3 +201,9 @@
 - Ordens com pendências (`comPendencias` em ordens.ts): aula do dia (< 5 blocos) vira a ordem a qualquer hora; depois, revisões pendentes do ciclo. Não substitui dormir, telas, manhã e trabalho. AgoraFaca relê as pendências a cada 30 s.
 
 - G7 dentro do Prumo: botão "Salvar login do G7" na barra do modo aula (guarda no cofre do Windows; o painel é recriado e preenche e-mail/senha sozinho).
+
+## Combinado: fotos da doutrina
+O usuário manda fotos de cada página lida da doutrina (na 1ª foto diz livro e matéria).
+Para cada página: transcrever para a apostila da matéria no Prumo; tirar os conceitos para o quadro
+"Montar obras"; criar perguntas de revisão e de prova escrita; testar, commitar e dar push (o ao vivo atualiza).
+Uso pessoal de estudo.
