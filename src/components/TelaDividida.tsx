@@ -70,6 +70,11 @@ export function Quadro({ id, itemId, onFechar }: { id: IdPainel; itemId: number;
  * O site roda num webview próprio, colocado pelo app exatamente sobre este espaço
  * (sites como o Qconcursos não aceitam ficar dentro de um iframe).
  */
+// Quem está usando o painel de cada site agora: ao passar o G7 da tela cheia para a caixinha flutuante,
+// o painel é o mesmo; quem saiu só fecha se ninguém tiver pegado o painel depois
+const donoDoPainel: Partial<Record<IdSite, number>> = {};
+let proximoDono = 0;
+
 export function SiteEmbutido({ id, itemId }: { id: IdSite; itemId?: number }) {
   const caixa = useRef<HTMLDivElement>(null);
   const [url, setUrl] = useState<string | null>(null);
@@ -91,6 +96,8 @@ export function SiteEmbutido({ id, itemId }: { id: IdSite; itemId?: number }) {
       const r = el.getBoundingClientRect();
       invoke("painel_site", { id, url, x: r.left, y: r.top, largura: r.width, altura: r.height }).catch((e) => setErro(String(e)));
     };
+    const eu = ++proximoDono;
+    donoDoPainel[id] = eu;
     posicionar();
     // Guarda a página atual a cada 10 s, para reabrir nela da próxima vez
     const guardar = () => invoke<string | null>("endereco_do_painel", { id }).then((u) => {
@@ -111,7 +118,7 @@ export function SiteEmbutido({ id, itemId }: { id: IdSite; itemId?: number }) {
       window.clearInterval(relogio);
       obs.disconnect();
       window.removeEventListener("resize", posicionar);
-      guardar().finally(() => invoke("fechar_painel_site", { id }).catch(() => {}));
+      guardar().finally(() => { if (donoDoPainel[id] === eu) invoke("fechar_painel_site", { id }).catch(() => {}); });
     };
   }, [id, url]);
 
