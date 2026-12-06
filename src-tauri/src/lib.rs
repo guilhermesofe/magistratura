@@ -970,6 +970,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/160_g7_limite_marco_2028.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 161,
+            description: "doutrina: Bernardo p. 638 (cotas e propriedade)",
+            sql: include_str!("../migrations/161_doutrina_bernardo_p638.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

@@ -208,3 +208,4 @@ Para cada página: gravar o conteúdo como ANOTAÇÃO (tabela anotacoes, tipo no
 "Montar obras"; criar perguntas de revisão e de prova escrita; testar, commitar e dar push (o ao vivo atualiza).
 Uso pessoal de estudo.
 - Modo aula do G7: botão "Apostila ao lado" (escolhe PDF da biblioteca, lembrado em `aula.apostila`; abre o Leitor com o G7 no quadro ao lado). Ao recarregar a página, main.tsx fecha quadros de site presos.
+- Doutrina: migration 161 = Bernardo Gonçalves p. 638 (notas em Constitucional Intensivo II aula 1 — cotas ADI 7.654 — e aula 4 — conceito de propriedade). Próximas páginas: 162, 163…
