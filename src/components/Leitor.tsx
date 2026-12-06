@@ -617,7 +617,7 @@ function NotaNaPagina({ nota, novo = false, editar = false, onEditado, onCitar, 
   const [texto, setTexto] = useState(nota.texto);
   const [confirmar, setConfirmar] = useState(false);
   return (
-    <div className="absolute z-20" style={{ left: `${nota.x * 100}%`, top: `${nota.y * 100}%` }} onPointerDown={(e) => e.stopPropagation()}>
+    <div className={`absolute ${aberta ? "z-50" : "z-20"}`} style={{ left: `${nota.x * 100}%`, top: `${nota.y * 100}%` }} onPointerDown={(e) => e.stopPropagation()}>
       {/* O ícone sempre abre: com a tela estreita (apostila ao lado do G7) o cartão da margem fica escondido */}
       <button onClick={() => setAberta((a) => !a)} title={textoSimples(nota.texto) || "Nova anotação"} aria-label="Anotação"
         className="-translate-x-1/2 -translate-y-1/2 grid h-8 w-8 place-items-center rounded-full border border-brass bg-brass text-white shadow">
