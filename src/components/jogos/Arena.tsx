@@ -13,7 +13,7 @@ import { ORGAOS, casoDeCompetencia, casoDePrazo } from "../../conteudo";
 
 export type Jogo = "escrita" | "misturado" | "lacunas" | "pegadinha" | "numero" | "cidade" | "quem" | "prazos" | "dosimetria";
 export const JOGOS: { id: Jogo; nome: string; icone: typeof Layers; desc: string }[] = [
-  { id: "cidade", nome: "Palácio da memória", icone: Building2, desc: "Seu método principal: cada prédio é uma matéria e, dentro dele, o loft com as notas da apostila" },
+  { id: "cidade", nome: "Palácio da memória", icone: Building2, desc: "Seu método principal: cada prédio é uma matéria e, dentro dele, a galeria com as obras da apostila" },
   { id: "escrita", nome: "Prova escrita", icone: FileSignature, desc: "Questão discursiva das aulas vistas: escreva contra o relógio, sem colar, e corrija pelo espelho" },
   { id: "misturado", nome: "Simulado misturado", icone: Shuffle, desc: "5 mini-discursivas, cada uma de uma matéria diferente: treina reconhecer qual instituto se aplica" },
   { id: "lacunas", nome: "Lacunas da lei", icone: PenLine, desc: "O texto da lei com palavras-chave em branco" },

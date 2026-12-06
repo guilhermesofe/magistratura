@@ -861,13 +861,13 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       {!pronto && !erro && (
         <div className="absolute inset-0 grid place-items-center text-[#eef3ee]">
           <div className="flex w-72 flex-col items-center gap-3">
-            <p className="text-sm">Abrindo o loft de {nome}… {Math.round(carga * 100)}%</p>
+            <p className="text-sm">Abrindo a galeria de {nome}… {Math.round(carga * 100)}%</p>
             {etapa && <p className="text-xs text-white/60">{etapa}</p>}
             <div className="h-2 w-full overflow-hidden rounded bg-white/15"><div className="h-full bg-[#e2b553] transition-all" style={{ width: `${carga * 100}%` }} /></div>
           </div>
         </div>
       )}
-      {erro && <p className="absolute inset-0 grid place-items-center p-6 text-center text-sm text-red-300">Não consegui abrir o loft: {erro}</p>}
+      {erro && <p className="absolute inset-0 grid place-items-center p-6 text-center text-sm text-red-300">Não consegui abrir a galeria: {erro}</p>}
       <div className="absolute left-4 top-4 flex items-center gap-2">
         <button onClick={onSair} className="flex items-center gap-2 rounded-xl bg-[#0f1f1a]/85 px-3 py-2 text-sm text-[#eef3ee] hover:bg-[#0f1f1a]"><ArrowLeft size={16} /> Voltar à cidade</button>
         <span className="rounded-xl bg-[#0f1f1a]/85 px-3 py-2 font-serif font-semibold text-[#f5d98f]">{nome}</span>

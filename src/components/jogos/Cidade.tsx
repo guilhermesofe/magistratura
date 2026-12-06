@@ -227,7 +227,7 @@ export default function Cidade({ m }: { m: Material; onFim?: (e: number, xp: num
             <button aria-label="Fechar" onClick={() => { setEscolhido(null); api.current?.voltar(); }} className="rounded p-1 hover:bg-white/10"><X size={18} /></button>
           </div>
           <button disabled={!galeriaPronta(escolhido.destino?.loft)} onClick={() => setDentro(escolhido.destino)} className="flex items-center justify-center gap-2 rounded-xl bg-[#e2b553] px-4 py-2 font-semibold text-[#0f1f1a] disabled:opacity-50">
-            <DoorOpen size={18} /> {galeriaPronta(escolhido.destino?.loft) ? "Entrar no loft" : "Em construção"}
+            <DoorOpen size={18} /> {galeriaPronta(escolhido.destino?.loft) ? "Entrar na galeria" : "Em construção"}
           </button>
         </div>
       )}
