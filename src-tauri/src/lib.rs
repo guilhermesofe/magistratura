@@ -982,6 +982,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/162_doutrina_onde_na_apostila.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 163,
+            description: "doutrina: trecho exato do corpo da apostila",
+            sql: include_str!("../migrations/163_doutrina_trecho_exato.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

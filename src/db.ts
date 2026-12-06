@@ -956,7 +956,7 @@ export async function listarNotasPdf(arquivo: string): Promise<NotaPdf[]> {
 export async function salvarNotaPdf(n: { id?: number; arquivo: string; pagina: number; x: number; y: number; texto: string }): Promise<number> {
   const d = await db();
   if (n.id) {
-    await d.execute("UPDATE notas_pdf SET texto = $1, alterado_em = datetime('now', 'localtime') WHERE id = $2", [n.texto, n.id]);
+    await d.execute("UPDATE notas_pdf SET texto = $1, pagina = $2, x = $3, y = $4, alterado_em = datetime('now', 'localtime') WHERE id = $5", [n.texto, n.pagina, n.x, n.y, n.id]);
     return n.id;
   }
   const r = await d.execute("INSERT INTO notas_pdf (arquivo, pagina, x, y, texto) VALUES ($1, $2, $3, $4, $5)", [n.arquivo, n.pagina, n.x, n.y, n.texto]);

@@ -176,7 +176,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   async function gravarNota(n: { id?: number; pagina: number; x: number; y: number; texto: string }) {
     const id = await salvarNotaPdf({ ...n, arquivo: arquivo.arquivo });
     const agora = new Date().toISOString().slice(0, 19).replace("T", " ");
-    setNotas((l) => (n.id ? l.map((x) => (x.id === n.id ? { ...x, texto: n.texto, alterado_em: agora } : x)) : [...l, { ...n, id, arquivo: arquivo.arquivo, alterado_em: agora }]));
+    setNotas((l) => (n.id ? l.map((x) => (x.id === n.id ? { ...x, pagina: n.pagina, x: n.x, y: n.y, texto: n.texto, alterado_em: agora } : x)) : [...l, { ...n, id, arquivo: arquivo.arquivo, alterado_em: agora }]));
   }
   async function apagarNota(id: number) {
     await excluirNotaPdf(id);
@@ -213,11 +213,14 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         for (const a of doutrina) {
           const [corpo, busca] = a.texto.split("🔎");
           const texto = corpo.trim();
-          if (ja.some((n) => n.texto.slice(0, 60) === texto.slice(0, 60))) continue;
+          const existente = ja.find((n) => n.texto.slice(0, 60) === texto.slice(0, 60));
           const alvo = sem(busca.trim());
+          // Último lugar onde o trecho aparece (o 1º costuma ser o sumário): a nota fica ao lado desse texto
           let lugar: { pagina: number; y: number } | null = null;
-          for (const p of paginas) { const l = p.linhas.find((x) => sem(x.texto).includes(alvo)); if (l) { lugar = { pagina: p.pagina, y: l.y }; break; } }
-          if (lugar && vivo) await gravarNota({ pagina: lugar.pagina, x: 0.01, y: lugar.y, texto });
+          for (const p of paginas) for (const l of p.linhas) if (sem(l.texto).includes(alvo)) lugar = { pagina: p.pagina, y: l.y };
+          if (!lugar || !vivo) continue;
+          if (existente && existente.pagina === lugar.pagina && Math.abs(existente.y - lugar.y) < 0.01) continue;
+          await gravarNota({ id: existente?.id, pagina: lugar.pagina, x: 0.01, y: lugar.y, texto });
         }
       }
       if (!extras.length) return;
