@@ -1375,3 +1375,8 @@ export async function contagemQuestoesJuris(): Promise<Map<number, number>> {
 export async function todasApostilasDaJuris(): Promise<{ juris_id: number; arquivo_id: number; pagina: number }[]> {
   return (await db()).select("SELECT * FROM juris_apostilas");
 }
+
+/** Anotações presas a uma aula (inclui as de doutrina vindas das fotos dos livros). */
+export async function anotacoesDoItem(itemId: number): Promise<{ id: number; tipo: string; texto: string }[]> {
+  return (await db()).select("SELECT id, tipo, texto FROM anotacoes WHERE item_id = $1 ORDER BY id", [itemId]);
+}

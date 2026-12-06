@@ -6,7 +6,7 @@ import type { PDFDocumentProxy } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRightClose, PanelRightOpen, Search, Tags, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
-import { citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
+import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
@@ -148,6 +148,10 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   const [ferramenta, setFerramenta] = useState<Ferramenta>({ tipo: "nenhuma" });
   // Tela dividida: Vade Mecum, G7, Dizer o Direito e Qconcursos ao lado da apostila (até 4 quadros)
   const [paineis, setPaineis] = useState<IdPainel[]>(paineisIniciais);
+  // Anotações da aula (doutrina das fotos dos livros, notas do caderno): abrem em cima da apostila
+  const [notasAula, setNotasAula] = useState<{ id: number; tipo: string; texto: string }[]>([]);
+  const [verNotasAula, setVerNotasAula] = useState(false);
+  useEffect(() => { anotacoesDoItem(arquivo.item_id).then(setNotasAula).catch(() => {}); }, [arquivo.item_id]);
   const alternarPainel = (p: IdPainel) => setPaineis((l) => alternar(l, p));
 
   // Marcações salvas deste arquivo (reaparecem toda vez que ele for aberto)
@@ -341,6 +345,12 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
             {recolhidos ? <PanelRightOpen size={13} /> : <PanelRightClose size={13} />} Termos
           </button>
         )}
+        {notasAula.length > 0 && (
+          <button onClick={() => setVerNotasAula((v) => !v)} title="Anotações desta aula (doutrina e caderno)"
+            className={`flex items-center gap-1.5 rounded-md border px-3 py-1.5 text-[12.5px] hover:border-brass hover:text-ink ${verNotasAula ? "border-brass bg-brass/15 text-ink" : "border-line text-ink-2"}`}>
+            <StickyNote size={13} /> Doutrina ({notasAula.length})
+          </button>
+        )}
         <BotoesPaineis abertos={paineis} onAlternar={alternarPainel} />
         <button onClick={onAbrirFora} className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
           <ExternalLink size={13} /> Abrir fora
@@ -387,6 +397,11 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
 
       <div className="grid min-h-0 flex-1 gap-px bg-line" style={grade(paineis.length + 1)}>
       <div className="flex min-h-0 min-w-0 flex-col bg-sunken" style={paineis.length === 2 ? { gridRow: "1 / span 2" } : undefined}>
+      {verNotasAula && (
+        <div className="max-h-[45vh] shrink-0 overflow-auto border-b border-line bg-paper px-5 py-3 text-[13.5px] leading-relaxed">
+          {notasAula.map((n) => <div key={n.id} className="mb-3 whitespace-pre-wrap border-l-2 border-brass pl-3">{n.texto}</div>)}
+        </div>
+      )}
       {paginasMarcadas.length > 0 && (
         <div className="flex flex-wrap items-center gap-1.5 border-b border-line bg-paper px-5 py-1.5 text-[12px] text-ink-3">
           <span>Marcações e anotações nas páginas:</span>
