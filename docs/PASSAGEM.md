@@ -226,4 +226,5 @@ Uso pessoal de estudo.
 - Cartão da aula: botão "← Voltar ao bloco N". Verificação geral no navegador (Tauri simulado + 163 migrações em SQLite): sem erros.
 - G7 flutuante = janela própria sempre por cima (`video_fora`, rótulo g7-solto). Tela cheia do player de mentira em todos os frames (`tela_cheia.js`): sem piscar a janela.
 - Ícone do app trocado pelo símbolo do Prumo (dourado em fundo escuro, `npx tauri icon`). Títulos de janela, mensagens e pasta de backup dizem Prumo (cofre de senhas segue "VerLex" para não perder logins).
+- Prumo Celular (`celular/`): app Android (Tauri) com avisos da rotina agendados no sistema; APK gerado pelo GitHub Actions (`celular-android.yml`) e publicado na versão "celular". Etapa 2: sincronizar pelo Google Drive.
 - Regra: sempre enviar também para a branch do ao-vivo (`ccr-b5a87aa4-n1fyc3-vpz323`).

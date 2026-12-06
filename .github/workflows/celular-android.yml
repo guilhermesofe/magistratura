@@ -1,0 +1,57 @@
+name: Prumo Celular (Android)
+on:
+  push:
+    branches: [ccr-b5a87aa4-n1fyc3-vpz323]
+    paths: ["celular/**", ".github/workflows/celular-android.yml"]
+  workflow_dispatch:
+concurrency:
+  group: celular-android
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: celular
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: android-actions/setup-android@v3
+      - name: NDK
+        run: |
+          sdkmanager --install "ndk;27.0.12077973"
+          echo "NDK_HOME=$ANDROID_SDK_ROOT/ndk/27.0.12077973" >> "$GITHUB_ENV"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi,x86_64-linux-android,i686-linux-android
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: celular/src-tauri
+      - run: npm install
+      - run: npx tauri android init --ci
+      # APK de depuração: já vem assinado e instala direto no celular (sem Play Store)
+      - run: npx tauri android build --debug --apk --target aarch64
+      - name: Junta o APK
+        run: |
+          mkdir -p saida
+          find src-tauri/gen/android -name "*.apk" -exec cp {} saida/Prumo-celular.apk \;
+          ls -la saida
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Prumo-celular-apk
+          path: celular/saida/Prumo-celular.apk
+      - name: Publica na página de versões (link fixo "celular")
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete celular --yes --cleanup-tag || true
+          gh release create celular saida/Prumo-celular.apk --target "$GITHUB_SHA" --prerelease \
+            --title "Prumo Celular" --notes "Baixe Prumo-celular.apk no celular e instale. Gerado em $(date -u +%d/%m/%Y\ %H:%M) UTC."
