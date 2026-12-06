@@ -22,9 +22,16 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
   const [login, setLogin] = useState<{ aberto: boolean; usuario: string; senha: string; salvo: string | null }>({ aberto: false, usuario: "", senha: "", salvo: null });
   // Apostila ao lado do G7: escolhe uma vez (fica lembrada) e abre o leitor com o G7 no quadro ao lado
   const [pdfs, setPdfs] = useState<PdfDaBiblioteca[] | null>(null);
+  const [busca, setBusca] = useState("");
   const [apostila, setApostila] = useState<PdfDaBiblioteca | null>(null);
   const escolherApostila = async () => {
-    try { setPdfs(await listarPdfsDaBiblioteca()); } catch (e) { onErro(String(e)); }
+    try {
+      // Uma linha por aula (a apostila, se houver; senão o 1º PDF da aula)
+      const todos = await listarPdfsDaBiblioteca();
+      const porAula = new Map<number, PdfDaBiblioteca>();
+      for (const a of todos) { const j = porAula.get(a.item_id); if (!j || (a.tipo === "apostila" && j.tipo !== "apostila")) porAula.set(a.item_id, a); }
+      setBusca(""); setPdfs([...porAula.values()]);
+    } catch (e) { onErro(String(e)); }
   };
   const abrirApostila = (a: PdfDaBiblioteca) => {
     salvarPreferencia("aula.apostila", String(a.id)).catch(() => {});
@@ -141,9 +148,12 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
           )}
           {pdfs && (
             <div className="max-h-[60vh] overflow-auto border-b border-line bg-surface px-4 py-2 text-[13px]">
-              <div className="mb-1 text-ink-3">Qual apostila? (fica lembrada)</div>
+              <input autoFocus value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Qual apostila? Digite a matéria ou o tema (fica lembrada)"
+                className="mb-2 w-full rounded-md border border-line bg-paper px-2 py-1.5" />
               {pdfs.length === 0 && <div className="text-ink-3">Nenhuma apostila em PDF na biblioteca.</div>}
-              {[...pdfs].sort((a, b) => Number(b.id === ultimaApostila) - Number(a.id === ultimaApostila)).map((a) => (
+              {pdfs.filter((a) => { const t = busca.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+                return !t || t.split(/\s+/).every((w) => [a.materia, a.curso, a.titulo, a.aula].join(" ").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().includes(w)); })
+                .sort((a, b) => Number(b.id === ultimaApostila) - Number(a.id === ultimaApostila)).map((a) => (
                 <button key={a.id} onClick={() => abrirApostila(a)} className={`block w-full rounded px-2 py-1 text-left hover:bg-sunken ${a.id === ultimaApostila ? "font-semibold" : ""}`}>
                   {a.id === ultimaApostila && "▶ "}{[a.materia, a.curso, a.aula != null ? `Aula ${a.aula}` : null, a.titulo].filter(Boolean).join(" · ")}
                 </button>
