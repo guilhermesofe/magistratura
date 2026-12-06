@@ -21,7 +21,9 @@ export default function PreTeste({ proxima }: { proxima: ProximaAula | null }) {
     setAula(p);
     lerRoteiro(p.materia, p.curso, p.aula).then((r) => {
       if (!r) return;
-      const topicos = [...new Set(itensDaObra(r.texto).map((i) => i.topico.replace(/^\d+\.\s*/, "")))];
+      // Tópico que é só número ("1.1", "3.1)") não diz nada: usa o primeiro item escrito embaixo dele
+      const limpar = (t: string) => t.replace(/^[\d.)\s-]+/, "").replace(/[:;.]+$/, "").trim();
+      const topicos = [...new Set(itensDaObra(r.texto).map((i) => limpar(i.topico) || limpar(i.item)).filter((t) => t.length > 3))];
       setPerguntas(topicos.slice(0, 3));
     }).catch(() => {});
   }, [chave, proxima]);

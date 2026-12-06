@@ -221,4 +221,5 @@ Uso pessoal de estudo.
 - Tirado o "Só o vídeo". Tela cheia do player fica só no quadro/flutuante (`tela_cheia_so_no_quadro` em `sites.rs`, Windows, `webview2-com`).
 - Blocos da aula ficam na aula (`aula.blocos.item.<id>`): se não terminar, no dia seguinte continua de onde parou. 5 blocos = aula concluída (`concluirInedita`, Data Zero + 1ª revisão).
 - `ao-vivo.bat` descarta o `Cargo.lock` alterado pela compilação antes de puxar (travava a atualização).
+- Pré-teste: tópico só com número ("3.1") vira o texto do 1º item dele.
 - Regra: sempre enviar também para a branch do ao-vivo (`ccr-b5a87aa4-n1fyc3-vpz323`).
