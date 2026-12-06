@@ -204,6 +204,6 @@
 
 ## Combinado: fotos da doutrina
 O usuário manda fotos de cada página lida da doutrina (na 1ª foto diz livro e matéria).
-Para cada página: transcrever para a apostila da matéria no Prumo; tirar os conceitos para o quadro
+Para cada página: gravar o conteúdo como ANOTAÇÃO (tabela anotacoes, tipo nota, com item_id do tópico correspondente da apostila; via migration nova), indicando livro e página; tirar os conceitos para o quadro
 "Montar obras"; criar perguntas de revisão e de prova escrita; testar, commitar e dar push (o ao vivo atualiza).
 Uso pessoal de estudo.
