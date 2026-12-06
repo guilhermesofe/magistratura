@@ -112,6 +112,10 @@ pub async fn painel_site(app: AppHandle, id: String, url: String, x: f64, y: f64
     if let Some(c) = ler_credencial(&id) {
         construtor = construtor.initialization_script(&script_de_login(s.dominio, &c));
     }
+    if id == "g7" {
+        // Janelinha de vídeo arrastável + botão "Vídeo solto"
+        construtor = construtor.initialization_script(include_str!("video_solto.js"));
+    }
     janela.add_child(construtor, posicao, tamanho).map(|_| ()).map_err(|e| e.to_string())
 }
 

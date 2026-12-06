@@ -197,3 +197,4 @@
 - Migração 158: g7.ritmo.fim = 2028-03-22 (acesso dobrado).
 - Migração 159: usuário preferiu manter 52 semanas; fim volta a 2027-11-30 (acesso real vai até 22/03/2028 = folga para revisar).
 - Ritmo G7 adaptativo: `limite` (mig. 160 = 2028-03-22). Se atrasar, calcularRitmo empurra o prazo mantendo o ritmo planejado, até o limite; depois disso a semana sobe.
+- G7 embutido: `src-tauri/src/video_solto.js` (initialization_script só no painel g7) deixa a janelinha de vídeo do G7 arrastável (alça '⠿ arraste') e põe o botão '⧉ Vídeo solto' (picture-in-picture). Testado em página simulada.
