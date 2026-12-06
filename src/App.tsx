@@ -52,11 +52,11 @@ const ABAS = [
   { id: "curiosidades", rotulo: "Curiosidades", Icone: Lightbulb },
   { id: "cadastro", rotulo: "Cadastrar", Icone: PlusCircle },
   { id: "materias", rotulo: "Matérias e gatilhos", Icone: BookMarked },
-  { id: "sites", rotulo: "Sites e contas", Icone: Globe },
+  { id: "sites", rotulo: "Configurações (logins)", Icone: Globe },
 ] as const;
 // O G7 já tem questões, simulados, informativos e o roteiro: essas abas ficam escondidas (nada é apagado).
 // O Prumo fica focado em revisões. "Mostrar mais" no fim do menu traz as abas de volta.
-const NO_G7 = new Set<string>(["biblioteca", "questoes", "jurisprudencia", "edital", "curiosidades", "desafio", "cadastro", "materias", "sites"]);
+const NO_G7 = new Set<string>(["biblioteca", "questoes", "jurisprudencia", "edital", "curiosidades", "desafio", "cadastro", "materias"]);
 
 export interface Painel {
   fila: ItemFila[];

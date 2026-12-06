@@ -210,3 +210,4 @@ Uso pessoal de estudo.
 - Modo aula do G7: botão "Apostila ao lado" (escolhe PDF da biblioteca, lembrado em `aula.apostila`; abre o Leitor com o G7 no quadro ao lado). Ao recarregar a página, main.tsx fecha quadros de site presos.
 - Doutrina: migration 161 = Bernardo Gonçalves p. 638 (notas em Constitucional Intensivo II aula 1 — cotas ADI 7.654 — e aula 4 — conceito de propriedade). Próximas páginas: 162, 163…
 - Doutrina NA APOSTILA: anotação "📖 …" com linha final "🔎 trecho" vira nota_pdf na página do PDF onde o trecho aparece (Leitor, uma vez só). Toda nova página de doutrina deve trazer a linha 🔎.
+- Login do G7 saiu da barra do modo aula: fica na aba do menu "Configurações (logins)" (antiga "Sites e contas", agora visível).
