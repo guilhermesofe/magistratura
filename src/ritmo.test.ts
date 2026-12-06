@@ -24,3 +24,21 @@ describe("ritmo até o fim do G7", () => {
     expect(formatarHoras(2)).toBe("2h");
   });
 });
+
+describe("prazo que estica até o limite", () => {
+  const c = { fim: "2027-11-30", base: "2026-12-04", horasBase: 398, horasRestantes: 398, velocidade: 1, limite: "2028-03-22" };
+  it("no ritmo: mira o fim planejado", () => {
+    const r = calcularRitmo(c, "2026-12-06");
+    expect(r.prazo).toBe("2027-11-30"); expect(r.ajustado).toBe(false);
+  });
+  it("atrasado: empurra o prazo e mantém a semana", () => {
+    const r = calcularRitmo(c, "2027-03-01"); // 3 meses sem estudar
+    expect(r.ajustado).toBe(true);
+    expect(r.prazo > "2027-11-30" && r.prazo <= "2028-03-22").toBe(true);
+    expect(r.porSemana).toBeLessThan(398 / 51 * 1.1);
+  });
+  it("muito atrasado: para no limite e a semana sobe", () => {
+    const r = calcularRitmo(c, "2027-09-01");
+    expect(r.prazo).toBe("2028-03-22");
+  });
+});

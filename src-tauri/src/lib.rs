@@ -964,6 +964,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/159_g7_meta_volta_52_semanas.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 160,
+            description: "G7: prazo estica ate 22/03/2028 se atrasar",
+            sql: include_str!("../migrations/160_g7_limite_marco_2028.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

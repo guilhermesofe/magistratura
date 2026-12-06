@@ -29,7 +29,7 @@ export default function RitmoG7({ onErro }: { onErro: (e: string) => void }) {
     <section className="mb-4 flex flex-wrap items-center gap-x-6 gap-y-2 rounded-lg border border-line bg-surface px-5 py-4">
       <Hourglass size={18} className="text-brass" />
       <div className="min-w-0 flex-1">
-        <div className="eyebrow">Aulas do G7 até {c.fim.split("-").reverse().join("/")}</div>
+        <div className="eyebrow">Aulas do G7 até {r.prazo.split("-").reverse().join("/")}{r.ajustado ? ` · prazo empurrado pelo atraso (meta era ${c.fim.split("-").reverse().join("/")}; limite ${c.limite!.split("-").reverse().join("/")})` : c.limite ? ` · acesso até ${c.limite.split("-").reverse().join("/")}` : ""}</div>
         <div className="mt-0.5 text-[15px]">
           Meta: <b>{formatarHoras(r.porSemana)} de vídeo por semana</b> <span className="text-ink-3">(~{formatarHoras(r.porDiaUtil)} por dia útil, em {String(c.velocidade).replace(".", ",")}x)</span>
         </div>
