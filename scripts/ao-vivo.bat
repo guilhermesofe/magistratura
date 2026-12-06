@@ -6,6 +6,8 @@ cd /d "%~dp0.."
 set RAMO=ccr-b5a87aa4-n1fyc3-vpz323
 if exist ".git\index.lock" del /f ".git\index.lock"
 git lfs install >nul
+REM O Cargo.lock muda sozinho ao compilar e travava o pull: volta ao do GitHub antes de puxar
+git checkout -- src-tauri/Cargo.lock 2>nul
 git fetch origin %RAMO%
 REM Se a copia local divergiu (download interrompido etc.), guarda qualquer alteracao local e alinha com o GitHub
 git merge-base --is-ancestor HEAD origin/%RAMO% || (git stash push -u -m "ao-vivo: guardado automaticamente" & git checkout -B %RAMO% origin/%RAMO%)
@@ -17,6 +19,7 @@ start "Prumo" cmd /k npm run tauri dev
 :loop
 timeout /t 30 /nobreak >nul
 if exist ".git\index.lock" del /f ".git\index.lock"
+git checkout -- src-tauri/Cargo.lock 2>nul
 git pull --ff-only -q origin %RAMO%
 git lfs pull
 goto loop
