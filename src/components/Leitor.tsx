@@ -624,7 +624,7 @@ function NotaNaPagina({ nota, novo = false, editar = false, onEditado, onCitar, 
         <StickyNote size={15} />
       </button>
       {aberta && (
-        <div className="surgir absolute left-3 top-3 w-[min(520px,50vw)] rounded-md border border-line bg-surface p-3 text-left shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]">
+        <div className={`surgir absolute top-3 w-[min(460px,45vw)] ${nota.x > 0.45 ? "right-3" : "left-3"} rounded-md border border-line bg-surface p-3 text-left shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]`}>
           <textarea autoFocus value={texto} onChange={(e) => setTexto(e.target.value)} rows={Math.min(18, Math.max(5, texto.split("\n").length + 2))} placeholder="Escreva sua anotação sobre este trecho…"
             className="w-full resize-y rounded border border-line bg-paper p-2.5 text-[14.5px] leading-relaxed outline-none focus:border-brass" />
           {partesDaNota(texto).some((p) => typeof p !== "string") && (
