@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { Check, Coffee, Pause, Play, PlayCircle } from "lucide-react";
+import { createPortal } from "react-dom";
+import { Check, Coffee, Pause, Play, PlayCircle, X } from "lucide-react";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
@@ -85,11 +86,25 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
           </div>
         )}
       </div>
-      {g7 && (
-        <div className="mt-4 h-[78vh] overflow-hidden rounded-md border border-line">
-          <SiteEmbutido id="g7" />
-        </div>
-      )}
+      {g7 && createPortal(
+        // Modo aula: o G7 ocupa a janela; uma barra fina em cima mantém o relógio do bloco (sem rolagem, nada fica por cima)
+        <div className="fixed inset-0 z-50 flex flex-col bg-paper">
+          <div className="flex items-center gap-3 border-b border-line px-4 py-2">
+            <span className="eyebrow">Bloco {Math.min(feitos + 1, 5)} de 5</span>
+            {fase.tipo !== "parado" && (
+              <span className={`flex items-center gap-1.5 font-display text-[22px] tabular-nums ${fase.tipo === "pausa" ? "text-ink-3" : ""}`}>
+                {fase.tipo === "pausa" && <Coffee size={16} />}{mmss}
+              </span>
+            )}
+            <span className="flex-1" />
+            {fase.tipo === "parado" && <button onClick={comecar} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[13px] font-semibold text-brand-ink"><Play size={13} /> Começar bloco {feitos + 1}</button>}
+            {fase.tipo !== "parado" && <button onClick={pausar} title={fase.restante == null ? "Pausar" : "Continuar"} className="rounded-md border border-line p-1.5">{fase.restante == null ? <Pause size={14} /> : <Play size={14} />}</button>}
+            {fase.tipo === "bloco" && <button onClick={concluirBloco} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[13px] font-semibold text-brand-ink"><Check size={13} /> Terminei o bloco</button>}
+            {fase.tipo === "pausa" && <button onClick={comecar} className="rounded-md bg-brand px-3 py-1.5 text-[13px] font-semibold text-brand-ink">Pular pausa</button>}
+            <button onClick={() => setG7(false)} className="flex items-center gap-1 rounded-md border border-line px-3 py-1.5 text-[13px] text-ink-2"><X size={13} /> Fechar G7</button>
+          </div>
+          <div className="min-h-0 flex-1"><SiteEmbutido id="g7" /></div>
+        </div>, document.body)}
       {feitos === 0 && fase.tipo === "parado" && !g7 && <PreTeste curso={curso} />}
       <div className="mt-4 flex gap-2">
         {Array.from({ length: BLOCOS }, (_, i) => (
