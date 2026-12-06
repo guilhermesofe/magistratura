@@ -4,7 +4,7 @@ import { createPortal } from "react-dom";
 import * as pdfjs from "pdfjs-dist";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
-import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRightClose, PanelRightOpen, Search, Tags, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
+import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRightClose, PanelRightOpen, Search, Tags, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Pencil, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
@@ -437,7 +437,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
-          <div className={`flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${ancoras.length ? (recolhidos ? "lg:pr-[52px]" : "lg:pr-[300px]") : ""} ${notas.length && notasVisiveis ? "lg:pl-[400px]" : ""}`}>
+          <div className={`flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${ancoras.length || (notas.length && notasVisiveis) ? (recolhidos && !(notas.length && notasVisiveis) ? "lg:pr-[52px]" : "lg:pr-[300px]") : ""}`}>
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
@@ -476,6 +476,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
   onAbrirCitacao: (arquivoId: number, pagina: number) => void;
 }) {
   const [rascunho, setRascunho] = useState<{ x: number; y: number } | null>(null);
+  const [editandoNota, setEditandoNota] = useState<number | null>(null);
   const [arraste, setArraste] = useState<{ x0: number; y0: number; x1: number; y1: number } | null>(null);
   const relativo = (ev: React.PointerEvent) => {
     const r = caixa.current!.getBoundingClientRect();
@@ -567,8 +568,18 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
           className={`absolute rounded-[2px] mix-blend-multiply ${ferramenta.tipo === "apagar" ? "cursor-pointer hover:outline hover:outline-2 hover:outline-q1" : "pointer-events-none"}`}
           style={{ left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100}%`, height: `${m.h * 100}%`, background: CORES[m.cor]?.fundo }} />
       ))}
-      {notas.map((n) => <NotaNaPagina key={n.id} nota={n} visivel={notasVisiveis} onCitar={onCitar} onAbrirCitacao={onAbrirCitacao}
+      {notas.map((n) => <NotaNaPagina key={n.id} nota={n} visivel={notasVisiveis} editar={editandoNota === n.id} onEditado={() => setEditandoNota(null)} onCitar={onCitar} onAbrirCitacao={onAbrirCitacao}
         onSalvar={(texto) => onNota({ ...n, texto })} onApagar={() => onApagarNota(n.id)} />)}
+      {notasVisiveis && notas.filter((n) => n.texto).map((n) => (
+        // Anotação aberta na margem direita, na altura do trecho (como os termos); rola por dentro se for longa
+        <div key={`c${n.id}`} className="absolute left-full z-20 ml-3 hidden max-h-[60vh] w-[280px] overflow-auto whitespace-pre-wrap rounded-md border border-brass/60 bg-[#fff8dc] px-3 py-2 text-left text-[13px] leading-relaxed text-ink shadow-md lg:block"
+          style={{ top: `${n.y * 100}%` }} onPointerDown={(e) => e.stopPropagation()}>
+          <button onClick={() => setEditandoNota(n.id)} className="float-right ml-2 flex items-center gap-1 rounded border border-brass/50 px-1.5 py-0.5 text-[11.5px] text-ink-2 hover:bg-brass/15 hover:text-ink">
+            <Pencil size={11} /> Editar
+          </button>
+          <TextoDaNota texto={n.texto} onAbrirCitacao={onAbrirCitacao} />
+        </div>
+      ))}
       {rascunho && (
         <NotaNaPagina nota={{ id: 0, arquivo: "", pagina: numero, x: rascunho.x, y: rascunho.y, texto: "", alterado_em: "" }} novo
           visivel={notasVisiveis} onCitar={onCitar} onAbrirCitacao={onAbrirCitacao}
@@ -608,26 +619,23 @@ function Setas({ setas, apagando, onApagar }: { setas: Marcacao[]; apagando: boo
 }
 
 /** Anotação presa a um ponto da página: ícone que abre para ler, editar ou excluir. Salva no banco. */
-function NotaNaPagina({ nota, novo = false, visivel, onCitar, onAbrirCitacao, onSalvar, onApagar }: {
-  nota: NotaPdf; novo?: boolean; visivel: boolean;
+function NotaNaPagina({ nota, novo = false, visivel, editar = false, onEditado, onCitar, onAbrirCitacao, onSalvar, onApagar }: {
+  nota: NotaPdf; novo?: boolean; visivel: boolean; editar?: boolean; onEditado?: () => void;
   onCitar: (inserir: (t: string) => void) => void;
   onAbrirCitacao: (arquivoId: number, pagina: number) => void;
   onSalvar: (t: string) => Promise<void> | void; onApagar: () => void;
 }) {
   const [aberta, setAberta] = useState(novo);
+  useEffect(() => { if (editar) { setAberta(true); onEditado?.(); } }, [editar]);
   const [texto, setTexto] = useState(nota.texto);
   const [confirmar, setConfirmar] = useState(false);
   return (
     <div className="absolute z-20" style={{ left: `${nota.x * 100}%`, top: `${nota.y * 100}%` }} onPointerDown={(e) => e.stopPropagation()}>
-      <button onClick={() => setAberta((a) => !a)} title={textoSimples(nota.texto) || "Nova anotação"} aria-label="Anotação"
+      {/* Com a anotação aberta na margem, edita-se pelo botão "Editar" dela; o ícone só abre quando está recolhida */}
+      <button onClick={() => { if (!visivel || novo) setAberta((a) => !a); }} title={visivel ? "" : textoSimples(nota.texto) || "Nova anotação"} aria-label="Anotação"
         className="-translate-x-1/2 -translate-y-1/2 grid h-8 w-8 place-items-center rounded-full border border-brass bg-brass text-white shadow">
         <StickyNote size={15} />
       </button>
-      {visivel && !aberta && nota.texto && (
-        <div className="absolute left-4 top-0 max-h-[55vh] w-[min(380px,45vw)] -translate-y-3 lg:left-auto lg:right-5 overflow-auto whitespace-pre-wrap rounded-md border border-brass/60 bg-[#fff8dc] px-3 py-2 text-left text-[13.5px] leading-relaxed text-ink shadow-md">
-          <TextoDaNota texto={nota.texto} onAbrirCitacao={onAbrirCitacao} />
-        </div>
-      )}
       {aberta && (
         <div className="surgir absolute left-3 top-3 w-[min(520px,50vw)] rounded-md border border-line bg-surface p-3 text-left shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]">
           <textarea autoFocus value={texto} onChange={(e) => setTexto(e.target.value)} rows={Math.min(18, Math.max(5, texto.split("\n").length + 2))} placeholder="Escreva sua anotação sobre este trecho…"
