@@ -1033,7 +1033,6 @@ pub fn run() {
             sites::fechar_painel_site,
             sites::endereco_do_site,
             sites::endereco_do_painel,
-            sites::so_player,
             sites::salvar_credencial,
             sites::apagar_credencial,
             sites::usuario_salvo,

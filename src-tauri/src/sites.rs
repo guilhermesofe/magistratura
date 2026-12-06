@@ -125,7 +125,34 @@ pub async fn painel_site(app: AppHandle, id: String, url: String, x: f64, y: f64
         // Janelinha de vídeo arrastável + botão "Vídeo solto"
         construtor = construtor.initialization_script(include_str!("video_solto.js"));
     }
-    janela.add_child(construtor, posicao, tamanho).map(|_| ()).map_err(|e| e.to_string())
+    let painel = janela.add_child(construtor, posicao, tamanho).map_err(|e| e.to_string())?;
+    #[cfg(windows)]
+    tela_cheia_so_no_quadro(&app, &painel);
+    #[cfg(not(windows))]
+    let _ = painel;
+    Ok(())
+}
+
+/// Tela cheia do vídeo (ex.: botão do player do G7) fica só no quadro ou na caixinha flutuante.
+/// O Tauri põe a janela inteira do Prumo em tela cheia quando um site pede; aqui ela volta ao normal
+/// logo em seguida, e o vídeo continua ocupando só o espaço do quadro.
+#[cfg(windows)]
+fn tela_cheia_so_no_quadro(app: &AppHandle, painel: &tauri::Webview) {
+    use webview2_com::ContainsFullScreenElementChangedEventHandler;
+    let janela = app.get_window("main");
+    let _ = painel.with_webview(move |w| unsafe {
+        let Ok(core) = w.controller().CoreWebView2() else { return };
+        let mut token = 0;
+        let _ = core.add_ContainsFullScreenElementChanged(
+            &ContainsFullScreenElementChangedEventHandler::create(Box::new(move |_, _| {
+                if let Some(j) = &janela {
+                    let _ = j.set_fullscreen(false);
+                }
+                Ok(())
+            })),
+            &mut token,
+        );
+    });
 }
 
 /// Fecha o quadro do site (ao tirá-lo da tela dividida ou fechar a apostila).
@@ -140,18 +167,6 @@ pub fn fechar_painel_site(app: AppHandle, id: String) -> Result<(), String> {
             let _ = painel.hide();
             painel.close().map_err(|e| e.to_string())
         }
-        None => Ok(()),
-    }
-}
-
-/// Liga/desliga o "só o vídeo" no quadro do G7 (o player ocupa o quadro inteiro).
-#[tauri::command]
-pub fn so_player(app: AppHandle, id: String, ligar: bool) -> Result<(), String> {
-    site(&id)?;
-    match app.get_webview(&format!("painel-{id}")) {
-        Some(painel) => painel
-            .eval(format!("window.prumoSoPlayer && window.prumoSoPlayer({ligar})"))
-            .map_err(|e| e.to_string()),
         None => Ok(()),
     }
 }

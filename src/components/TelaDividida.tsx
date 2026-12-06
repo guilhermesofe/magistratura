@@ -122,28 +122,19 @@ export function SiteEmbutido({ id, itemId }: { id: IdSite; itemId?: number }) {
   );
 }
 
-/** Liga/desliga o "só o vídeo" no G7 aberto dentro do Prumo. */
-export const soPlayer = (ligar: boolean) => invoke("so_player", { id: "g7", ligar }).catch(() => {});
-
-/** Botões do G7: só o vídeo (o player ocupa o quadro) e vídeo flutuante (arraste para qualquer canto). */
+/** Botão do G7: vídeo flutuante (arraste para qualquer canto). */
 export function BotoesVideo({ onFlutuar }: { onFlutuar?: () => void }) {
-  const [so, setSo] = useState(false);
-  const cls = "rounded border px-2 py-0.5 text-[11.5px] hover:border-brass hover:text-ink";
+  if (!onFlutuar) return null;
   return (
-    <>
-      <button onClick={() => { soPlayer(!so); setSo(!so); }} className={`${cls} ${so ? "border-brass bg-brass/15 text-ink" : "border-line text-ink-2"}`}>
-        {so ? "Página toda" : "Só o vídeo"}
-      </button>
-      {onFlutuar && (
-        <button onClick={() => { onFlutuar(); window.setTimeout(() => window.dispatchEvent(new Event("prumo:flutuar")), 300); }} className={`${cls} border-line text-ink-2`}>
-          Flutuar
-        </button>
-      )}
-    </>
+    <button onClick={() => { onFlutuar(); window.setTimeout(() => window.dispatchEvent(new Event("prumo:flutuar")), 300); }}
+      title="Vídeo numa caixinha que você arrasta; a tela cheia do player fica só dentro dela"
+      className="rounded border border-line px-2 py-0.5 text-[11.5px] text-ink-2 hover:border-brass hover:text-ink">
+      Flutuar
+    </button>
   );
 }
 
-/** G7 só com o vídeo, numa caixinha que você arrasta para qualquer canto e redimensiona. */
+/** G7 numa caixinha que você arrasta para qualquer canto e redimensiona. */
 export function VideoFlutuante() {
   const [aberto, setAberto] = useState(false);
   const [caixa, setCaixa] = useState(() => {
@@ -155,11 +146,6 @@ export function VideoFlutuante() {
     window.addEventListener("prumo:flutuar", abrir);
     return () => window.removeEventListener("prumo:flutuar", abrir);
   }, []);
-  useEffect(() => {
-    if (!aberto) return;
-    const t = window.setTimeout(() => soPlayer(true), 2500); // espera o site carregar
-    return () => window.clearTimeout(t);
-  }, [aberto]);
   function arrastar(e: React.PointerEvent, modo: "mover" | "tamanho") {
     e.preventDefault();
     const x0 = e.clientX, y0 = e.clientY, c0 = caixa;
@@ -181,7 +167,7 @@ export function VideoFlutuante() {
     <div className="fixed z-[60] flex flex-col rounded-md border border-brass bg-black shadow-2xl" style={{ left: caixa.x, top: caixa.y, width: caixa.w, height: caixa.h + 26 }}>
       <div onPointerDown={(e) => arrastar(e, "mover")} className="flex h-[26px] cursor-move select-none items-center gap-2 bg-ink px-2 text-[11.5px] text-paper">
         <span className="flex-1">⠿ G7 — arraste para mover</span>
-        <button onPointerDown={(e) => e.stopPropagation()} onClick={() => { soPlayer(false); setAberto(false); }} aria-label="Fechar vídeo" className="px-1 hover:text-brass"><X size={13} /></button>
+        <button onPointerDown={(e) => e.stopPropagation()} onClick={() => setAberto(false)} aria-label="Fechar vídeo" className="px-1 hover:text-brass"><X size={13} /></button>
       </div>
       <div className="min-h-0 flex-1"><SiteEmbutido id="g7" /></div>
       <div onPointerDown={(e) => arrastar(e, "tamanho")} title="Arraste para mudar o tamanho"

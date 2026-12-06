@@ -25,3 +25,6 @@ rusqlite = { version = "0.32", features = ["bundled"] }
 sha2 = "0.10"
 spellbook = "0.4"
 zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39" # tela cheia do vídeo só dentro do quadro (sites.rs)

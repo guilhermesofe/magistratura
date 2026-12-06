@@ -70,36 +70,4 @@
     vids.forEach((v) => { const c = janelinha(v); if (c) tornarArrastavel(c); });
   }, 1000);
 
-  // "Só o vídeo": o player da aula ocupa o quadro inteiro (o resto da página some). Liga/desliga pelo Prumo.
-  const CLASSE = "prumo-so-player";
-  function player() {
-    let melhor = null, area = 0;
-    for (const el of document.querySelectorAll("video, iframe")) {
-      const r = el.getBoundingClientRect();
-      const a = r.width * r.height;
-      if (a > area && r.width > 150) { area = a; melhor = el; }
-    }
-    if (!melhor) return null;
-    // Sobe até a caixa do player (com controles), sem pegar a página inteira
-    let el = melhor;
-    while (el.parentElement && el.parentElement !== document.body) {
-      const p = el.parentElement.getBoundingClientRect(), r = el.getBoundingClientRect();
-      if (p.height > r.height * 1.35 || p.width > r.width * 1.35) break;
-      el = el.parentElement;
-    }
-    return el;
-  }
-  function aplicar() {
-    const ligado = localStorage.getItem("prumo.soPlayer") === "1";
-    document.querySelectorAll("." + CLASSE).forEach((e) => { if (!ligado) { e.classList.remove(CLASSE); e.style.cssText = e.dataset.prumoEstilo || ""; } });
-    document.documentElement.style.overflow = ligado ? "hidden" : "";
-    if (!ligado) return;
-    const alvo = player();
-    if (!alvo || alvo.classList.contains(CLASSE)) return;
-    alvo.dataset.prumoEstilo = alvo.style.cssText;
-    alvo.classList.add(CLASSE);
-    alvo.style.cssText += ";position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;max-width:none!important;max-height:none!important;margin:0!important;z-index:2147483646!important;background:#000!important;border-radius:0!important";
-  }
-  window.prumoSoPlayer = (ligar) => { localStorage.setItem("prumo.soPlayer", ligar ? "1" : "0"); aplicar(); };
-  setInterval(aplicar, 1500);
 })();
