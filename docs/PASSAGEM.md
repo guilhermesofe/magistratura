@@ -207,3 +207,4 @@ O usuário manda fotos de cada página lida da doutrina (na 1ª foto diz livro e
 Para cada página: gravar o conteúdo como ANOTAÇÃO (tabela anotacoes, tipo nota, com item_id do tópico correspondente da apostila; via migration nova), indicando livro e página; tirar os conceitos para o quadro
 "Montar obras"; criar perguntas de revisão e de prova escrita; testar, commitar e dar push (o ao vivo atualiza).
 Uso pessoal de estudo.
+- Modo aula do G7: botão "Apostila ao lado" (escolhe PDF da biblioteca, lembrado em `aula.apostila`; abre o Leitor com o G7 no quadro ao lado). Ao recarregar a página, main.tsx fecha quadros de site presos.

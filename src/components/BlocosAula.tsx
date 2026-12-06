@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { Check, Coffee, Pause, Play, PlayCircle, X } from "lucide-react";
-import { lerPreferencia, salvarPreferencia } from "../db";
+import { lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, salvarPreferencia, type PdfDaBiblioteca } from "../db";
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import PreTeste from "./PreTeste";
 import { SiteEmbutido } from "./TelaDividida";
 import { salvarCredencial, usuarioSalvo } from "../sites";
+import Leitor from "./Leitor";
 
 export const BLOCOS = 5;
 export const MIN_BLOCO = 30; // bloco do G7 em velocidade normal
@@ -19,6 +20,18 @@ type Fase = { tipo: "parado" } | { tipo: "bloco" | "pausa"; fim: number; restant
 export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) {
   const [g7, setG7] = useState(false);
   const [login, setLogin] = useState<{ aberto: boolean; usuario: string; senha: string; salvo: string | null }>({ aberto: false, usuario: "", senha: "", salvo: null });
+  // Apostila ao lado do G7: escolhe uma vez (fica lembrada) e abre o leitor com o G7 no quadro ao lado
+  const [pdfs, setPdfs] = useState<PdfDaBiblioteca[] | null>(null);
+  const [apostila, setApostila] = useState<PdfDaBiblioteca | null>(null);
+  const escolherApostila = async () => {
+    try { setPdfs(await listarPdfsDaBiblioteca()); } catch (e) { onErro(String(e)); }
+  };
+  const abrirApostila = (a: PdfDaBiblioteca) => {
+    salvarPreferencia("aula.apostila", String(a.id)).catch(() => {});
+    setPdfs(null); setG7(false); setApostila(a);
+  };
+  const [ultimaApostila, setUltimaApostila] = useState<number | null>(null);
+  useEffect(() => { lerPreferencia("aula.apostila").then((v) => v && setUltimaApostila(Number(v))).catch(() => {}); }, [apostila]);
   const [recarga, setRecarga] = useState(0); // muda a chave do G7 para recriá-lo com o login novo
   useEffect(() => { usuarioSalvo("g7").then((u) => setLogin((l) => ({ ...l, salvo: u }))).catch(() => {}); }, []);
   const salvarLogin = async () => {
@@ -112,6 +125,8 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
             {fase.tipo !== "parado" && <button onClick={pausar} title={fase.restante == null ? "Pausar" : "Continuar"} className="rounded-md border border-line p-1.5">{fase.restante == null ? <Pause size={14} /> : <Play size={14} />}</button>}
             {fase.tipo === "bloco" && <button onClick={concluirBloco} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[13px] font-semibold text-brand-ink"><Check size={13} /> Terminei o bloco</button>}
             {fase.tipo === "pausa" && <button onClick={comecar} className="rounded-md bg-brand px-3 py-1.5 text-[13px] font-semibold text-brand-ink">Pular pausa</button>}
+            <button onClick={() => (pdfs ? setPdfs(null) : escolherApostila())} title="Apostila de um lado, G7 do outro"
+              className="rounded-md border border-line px-3 py-1.5 text-[13px] text-ink-2">Apostila ao lado</button>
             <button onClick={() => setLogin((l) => ({ ...l, aberto: !l.aberto }))} title={login.salvo ? `Login salvo: ${login.salvo}` : "O Prumo preenche e-mail e senha do G7 sozinho"}
               className="rounded-md border border-line px-3 py-1.5 text-[13px] text-ink-2">{login.salvo ? "Login salvo ✓" : "Salvar login do G7"}</button>
             <button onClick={() => setG7(false)} className="flex items-center gap-1 rounded-md border border-line px-3 py-1.5 text-[13px] text-ink-2"><X size={13} /> Fechar G7</button>
@@ -124,9 +139,25 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
               <button disabled={!login.usuario.trim() || !login.senha} className="rounded-md bg-brand px-3 py-1 font-semibold text-brand-ink disabled:opacity-50">Salvar</button>
             </form>
           )}
+          {pdfs && (
+            <div className="max-h-[60vh] overflow-auto border-b border-line bg-surface px-4 py-2 text-[13px]">
+              <div className="mb-1 text-ink-3">Qual apostila? (fica lembrada)</div>
+              {pdfs.length === 0 && <div className="text-ink-3">Nenhuma apostila em PDF na biblioteca.</div>}
+              {[...pdfs].sort((a, b) => Number(b.id === ultimaApostila) - Number(a.id === ultimaApostila)).map((a) => (
+                <button key={a.id} onClick={() => abrirApostila(a)} className={`block w-full rounded px-2 py-1 text-left hover:bg-sunken ${a.id === ultimaApostila ? "font-semibold" : ""}`}>
+                  {a.id === ultimaApostila && "▶ "}{[a.materia, a.curso, a.aula != null ? `Aula ${a.aula}` : null, a.titulo].filter(Boolean).join(" · ")}
+                </button>
+              ))}
+            </div>
+          )}
           {/* Com o formulário aberto, o G7 sai da frente (o site fica por cima de tudo) */}
-          <div className="min-h-0 flex-1">{!login.aberto && <SiteEmbutido key={recarga} id="g7" />}</div>
+          <div className="min-h-0 flex-1">{!login.aberto && !pdfs && <SiteEmbutido key={recarga} id="g7" />}</div>
         </div>, document.body)}
+      {apostila && (
+        <Leitor arquivo={apostila} titulo={[apostila.materia, apostila.curso, apostila.aula != null ? `Aula ${apostila.aula}` : null, apostila.titulo].filter(Boolean).join(" · ")}
+          carregar={() => lerArquivo(apostila)} onAbrirFora={() => {}} paineisIniciais={["g7"]}
+          onFechar={() => { setApostila(null); setG7(true); }} />
+      )}
       {feitos === 0 && fase.tipo === "parado" && !g7 && <PreTeste curso={curso} />}
       <div className="mt-4 flex gap-2">
         {Array.from({ length: BLOCOS }, (_, i) => (

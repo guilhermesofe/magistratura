@@ -70,8 +70,9 @@ function estiloDe(extra: Ancora["extra"]) {
  * Abre num portal no <body> para cobrir a janela inteira, mesmo quando chamado
  * de dentro de um elemento animado (que prenderia o position: fixed).
  */
-export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFechar }: {
+export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFechar, paineisIniciais = [] }: {
   arquivo: Arquivo;
+  paineisIniciais?: IdPainel[];
   titulo: string;
   carregar: () => Promise<ArrayBuffer>;
   onAbrirFora: () => void;
@@ -95,18 +96,19 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
   const anterior = pilha.length > 1 ? pilha[pilha.length - 2].titulo : pilha.length ? titulo : null;
   return topo
     ? <LeitorPdf key={`${topo.arquivo.id}-${pilha.length}`} arquivo={topo.arquivo} titulo={topo.titulo} carregar={carregarOutra} paginaInicial={topo.pagina}
-        onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} voltarPara={anterior} onVoltar={() => setPilha((l) => l.slice(0, -1))} />
+        paineisIniciais={paineisIniciais} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} voltarPara={anterior} onVoltar={() => setPilha((l) => l.slice(0, -1))} />
     : <LeitorPdf key={arquivo.id} arquivo={arquivo} titulo={titulo} carregar={carregar} paginaInicial={paginaBase}
-        onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} voltarPara={null} onVoltar={() => {}} />;
+        paineisIniciais={paineisIniciais} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} voltarPara={null} onVoltar={() => {}} />;
 }
 
 const tituloDoPdf = (a: PdfDaBiblioteca) => [a.materia, a.curso, a.aula != null ? `Aula ${a.aula}` : null, a.titulo].filter(Boolean).join(" · ");
 
-function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, onAbrirFora, onFechar, onAbrir, voltarPara, onVoltar }: {
+function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, onAbrirFora, onFechar, onAbrir, voltarPara, onVoltar }: {
   arquivo: Arquivo;
   titulo: string;
   carregar: () => Promise<ArrayBuffer>;
   paginaInicial: number;
+  paineisIniciais: IdPainel[];
   onAbrirFora: () => void;
   onFechar: () => void;
   onAbrir: (arquivoId: number, pagina?: number) => void;
@@ -145,7 +147,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, onAbrirFora, onFe
   const [marcas, setMarcas] = useState<Marcacao[]>([]);
   const [ferramenta, setFerramenta] = useState<Ferramenta>({ tipo: "nenhuma" });
   // Tela dividida: Vade Mecum, G7, Dizer o Direito e Qconcursos ao lado da apostila (até 4 quadros)
-  const [paineis, setPaineis] = useState<IdPainel[]>([]);
+  const [paineis, setPaineis] = useState<IdPainel[]>(paineisIniciais);
   const alternarPainel = (p: IdPainel) => setPaineis((l) => alternar(l, p));
 
   // Marcações salvas deste arquivo (reaparecem toda vez que ele for aberto)

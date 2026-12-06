@@ -13,3 +13,8 @@ createRoot(document.getElementById("root")!).render(
     {window.location.hash === "#vademecum" ? <VadeMecum /> : window.location.hash === "#mapajuris" ? <GrafoJuris janela /> : <App />}
   </StrictMode>,
 );
+
+// Ao (re)carregar a página, fecha quadros de site que ficaram presos de antes (o site nativo fica por cima de tudo)
+import("@tauri-apps/api/core").then(({ invoke }) => {
+  for (const id of ["g7", "dizer", "qconcursos"]) invoke("fechar_painel_site", { id }).catch(() => {});
+});
