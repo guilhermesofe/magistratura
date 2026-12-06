@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { Check, Coffee, Pause, Play, PlayCircle, X } from "lucide-react";
-import { lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, salvarPreferencia, type PdfDaBiblioteca } from "../db";
+import { lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, proximaAulaNova, salvarPreferencia, type PdfDaBiblioteca, type ProximaAula } from "../db";
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import PreTeste from "./PreTeste";
@@ -44,6 +44,9 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
   useEffect(() => {
     lerPreferencia("aula.semana").then((v) => setCurso((JSON.parse(v ?? "{}") as Record<string, string>)[String(new Date().getDay())] ?? null)).catch(() => setCurso(null));
   }, []);
+  // Qual disciplina e aula: "Complementares" sozinho não diz o que assistir
+  const [proxima, setProxima] = useState<ProximaAula | null>(null);
+  useEffect(() => { if (curso) proximaAulaNova(curso).then(setProxima).catch(() => setProxima(null)); }, [curso]);
   const [feitos, setFeitos] = useState(0);
   const [fase, setFase] = useState<Fase>({ tipo: "parado" });
   const [agora, setAgora] = useState(Date.now());
@@ -86,6 +89,12 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
           <h2 className="mt-1 font-display text-[22px]">
             {terminou ? "Aula completa. Agora: anotar 3 ideias (até 12h)." : <>Bloco <span className="text-brass">{Math.min(feitos + 1, BLOCOS)}</span> de {BLOCOS}</>}
           </h2>
+          {proxima && (
+            <p className="mt-1 text-[14.5px] text-ink">
+              <b>{proxima.materia}</b>{proxima.curso !== proxima.materia && proxima.curso !== curso ? ` · ${proxima.curso}` : ""} · Aula {proxima.aula}
+              {proxima.titulo && !/^aula\s*\d+$/i.test(proxima.titulo.trim()) ? <span className="text-ink-3"> · {proxima.titulo}</span> : null}
+            </p>
+          )}
           <p className="mt-0.5 text-[12.5px] text-ink-3">
             {feitos >= MINIMO || terminou ? "O dia já conta na sequência." : `Dia ruim? ${MINIMO} blocos já contam.`}
           </p>
@@ -112,7 +121,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
         // Modo aula: o G7 ocupa a janela; uma barra fina em cima mantém o relógio do bloco (sem rolagem, nada fica por cima)
         <div className="fixed inset-0 z-50 flex flex-col bg-paper">
           <div className="flex items-center gap-3 border-b border-line px-4 py-2">
-            <span className="eyebrow">Bloco {Math.min(feitos + 1, 5)} de 5</span>
+            <span className="eyebrow">Bloco {Math.min(feitos + 1, 5)} de 5{proxima ? ` · ${proxima.materia} · Aula ${proxima.aula}` : ""}</span>
             {fase.tipo !== "parado" && (
               <span className={`flex items-center gap-1.5 font-display text-[22px] tabular-nums ${fase.tipo === "pausa" ? "text-ink-3" : ""}`}>
                 {fase.tipo === "pausa" && <Coffee size={16} />}{mmss}
@@ -150,7 +159,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
           carregar={carregarApostila} paineisIniciais={["g7"]}
           onFechar={() => { setApostila(null); setG7(true); }} />
       )}
-      {feitos === 0 && fase.tipo === "parado" && !g7 && <PreTeste curso={curso} />}
+      {feitos === 0 && fase.tipo === "parado" && !g7 && <PreTeste proxima={proxima} />}
       <div className="mt-4 flex gap-2">
         {Array.from({ length: BLOCOS }, (_, i) => (
           <button key={i} title={i < feitos ? "Desmarcar" : "Marcar como feito"} onClick={() => salvar(i < feitos ? i : i + 1)}

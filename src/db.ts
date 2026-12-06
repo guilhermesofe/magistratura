@@ -1,5 +1,5 @@
 import { nomeCurto, type Decisao } from "./juris";
-import { proximaSemAcumular } from "./agenda";
+import { prioridadeComplementar, proximaSemAcumular } from "./agenda";
 import { filtrarPorTema } from "./tema";
 import Database from "@tauri-apps/plugin-sql";
 import { invoke } from "@tauri-apps/api/core";
@@ -1379,4 +1379,22 @@ export async function todasApostilasDaJuris(): Promise<{ juris_id: number; arqui
 /** Anotações presas a uma aula (inclui as de doutrina vindas das fotos dos livros). */
 export async function anotacoesDoItem(itemId: number): Promise<{ id: number; tipo: string; texto: string }[]> {
   return (await db()).select("SELECT id, tipo, texto FROM anotacoes WHERE item_id = $1 ORDER BY id", [itemId]);
+}
+
+export interface ProximaAula { materia: string; curso: string; aula: number; titulo: string }
+
+/**
+ * Próxima aula nova do curso do dia (pref aula.semana): Intensivo II pela ordem das aulas;
+ * Complementares pela ordem de importância nos editais (a mesma da agenda), aula por aula.
+ */
+export async function proximaAulaNova(curso: string): Promise<ProximaAula | null> {
+  const filtro = curso === "Intensivo II" ? "i.curso = 'Intensivo II'" : "i.curso NOT IN ('Intensivo I', 'Intensivo II')";
+  const linhas = await (await db()).select<ProximaAula[]>(
+    `SELECT m.nome AS materia, i.curso, i.aula, i.titulo FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
+      WHERE ${filtro} AND i.aula IS NOT NULL AND i.data_zero IS NULL AND COALESCE(s.status, '') <> 'revisao'
+      ORDER BY i.aula, m.nome`);
+  if (curso === "Intensivo II") return linhas[0] ?? null;
+  const comp = linhas.filter((l) => prioridadeComplementar(l) < 99)
+    .sort((a, b) => prioridadeComplementar(a) - prioridadeComplementar(b) || (a.curso ?? "").localeCompare(b.curso ?? "") || a.aula - b.aula);
+  return comp[0] ?? linhas[0] ?? null;
 }
