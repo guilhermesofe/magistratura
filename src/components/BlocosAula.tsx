@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { Check, Coffee, Pause, Play, PlayCircle, X } from "lucide-react";
-import { lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, proximaAulaNova, salvarPreferencia, type PdfDaBiblioteca, type ProximaAula } from "../db";
+import { concluirInedita, lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, proximaAulaNova, salvarPreferencia, type PdfDaBiblioteca, type ProximaAula } from "../db";
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import PreTeste from "./PreTeste";
@@ -51,12 +51,23 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
   const [fase, setFase] = useState<Fase>({ tipo: "parado" });
   const [agora, setAgora] = useState(Date.now());
 
-  useEffect(() => { lerPreferencia(chave).then((v) => setFeitos(Number(v) || 0)).catch((e) => onErro(String(e))); }, [chave]);
+  // Os blocos ficam guardados na aula: se não terminou ontem, hoje continua de onde parou (a aula espera você)
+  const chaveAula = proxima ? `aula.blocos.item.${proxima.id}` : null;
+  useEffect(() => {
+    if (curso === undefined) return;
+    (chaveAula ? lerPreferencia(chaveAula).then(async (v) => v ?? (await lerPreferencia(chave))) : lerPreferencia(chave))
+      .then((v) => setFeitos(Number(v) || 0)).catch((e) => onErro(String(e)));
+  }, [chave, chaveAula, curso]);
   useEffect(() => { const t = setInterval(() => setAgora(Date.now()), 1000); return () => clearInterval(t); }, []);
 
   const salvar = async (n: number) => {
     setFeitos(n);
-    try { await salvarPreferencia(chave, String(n)); } catch (e) { onErro(String(e)); }
+    try {
+      await salvarPreferencia(chave, String(n)); // do dia: o "Agora" sabe se a aula terminou
+      if (chaveAula) await salvarPreferencia(chaveAula, String(n));
+      // 5 blocos: a aula está concluída (Data Zero) e amanhã vem a próxima, com a 1ª revisão agendada
+      if (proxima && n >= BLOCOS && feitos < BLOCOS) await concluirInedita(proxima.id);
+    } catch (e) { onErro(String(e)); }
   };
   const concluirBloco = async () => {
     const n = Math.min(BLOCOS, feitos + 1);

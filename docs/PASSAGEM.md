@@ -215,3 +215,10 @@ Uso pessoal de estudo.
 - Barra da apostila: saiu "Doutrina (N)" (as notas já aparecem na página) e "Abrir fora" quando não faz nada (modo aula, grafo).
 - G7: botões "Só o vídeo" (so_player via eval; video_solto.js deixa o player em tela cheia no quadro) e "Flutuar" (VideoFlutuante em App: caixa arrastável/redimensionável, posição em localStorage video.caixa).
 - Vade Mecum embutido: sem cabeçalho e sem capa; lista de leis ocupa o quadro e, escolhida a lei, só o texto com "← Todas as leis".
+
+## 06/12 — G7 (nuvem)
+- Cartão da aula do G7 mostra disciplina e aula (`proximaAulaNova` em `db.ts`; complementares pela ordem de importância da agenda; o pré-teste usa a mesma).
+- Tirado o "Só o vídeo". Tela cheia do player fica só no quadro/flutuante (`tela_cheia_so_no_quadro` em `sites.rs`, Windows, `webview2-com`).
+- Blocos da aula ficam na aula (`aula.blocos.item.<id>`): se não terminar, no dia seguinte continua de onde parou. 5 blocos = aula concluída (`concluirInedita`, Data Zero + 1ª revisão).
+- `ao-vivo.bat` descarta o `Cargo.lock` alterado pela compilação antes de puxar (travava a atualização).
+- Regra: sempre enviar também para a branch do ao-vivo (`ccr-b5a87aa4-n1fyc3-vpz323`).

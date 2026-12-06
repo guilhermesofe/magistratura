@@ -1381,7 +1381,7 @@ export async function anotacoesDoItem(itemId: number): Promise<{ id: number; tip
   return (await db()).select("SELECT id, tipo, texto FROM anotacoes WHERE item_id = $1 ORDER BY id", [itemId]);
 }
 
-export interface ProximaAula { materia: string; curso: string; aula: number; titulo: string }
+export interface ProximaAula { id: number; materia: string; curso: string; aula: number; titulo: string }
 
 /**
  * Próxima aula nova do curso do dia (pref aula.semana): Intensivo II pela ordem das aulas;
@@ -1390,7 +1390,7 @@ export interface ProximaAula { materia: string; curso: string; aula: number; tit
 export async function proximaAulaNova(curso: string): Promise<ProximaAula | null> {
   const filtro = curso === "Intensivo II" ? "i.curso = 'Intensivo II'" : "i.curso NOT IN ('Intensivo I', 'Intensivo II')";
   const linhas = await (await db()).select<ProximaAula[]>(
-    `SELECT m.nome AS materia, i.curso, i.aula, i.titulo FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
+    `SELECT i.id, m.nome AS materia, i.curso, i.aula, i.titulo FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
       WHERE ${filtro} AND i.aula IS NOT NULL AND i.data_zero IS NULL AND COALESCE(s.status, '') <> 'revisao'
       ORDER BY i.aula, m.nome`);
   if (curso === "Intensivo II") return linhas[0] ?? null;
