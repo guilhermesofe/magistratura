@@ -5,7 +5,7 @@ import { concluirInedita, lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, pr
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import PreTeste from "./PreTeste";
-import { BotoesVideo, SiteEmbutido } from "./TelaDividida";
+import { BotoesVideo, SiteEmbutido, flutuarG7 } from "./TelaDividida";
 import { abrirVadeMecum } from "./BotaoVadeMecum";
 import { abrirSite, SITES } from "../sites";
 import Leitor from "./Leitor";
@@ -179,7 +179,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
       <div className="mt-3 flex flex-wrap gap-2 text-[12.5px]">
         {[
           ...(feitos > 0 && fase.tipo !== "bloco" ? [{ rotulo: `← Voltar ao bloco ${feitos}`, fazer: () => { setFase({ tipo: "parado" }); salvar(feitos - 1); } }] : []),
-          { rotulo: "G7 flutuante", fazer: () => window.dispatchEvent(new Event("prumo:flutuar")) },
+          { rotulo: "G7 flutuante", fazer: () => flutuarG7().catch((e) => onErro(String(e))) },
           { rotulo: "Apostila", fazer: () => (pdfs ? setPdfs(null) : escolherApostila()) },
           { rotulo: "Vade Mecum", fazer: () => abrirVadeMecum() },
           { rotulo: "Dizer o Direito", fazer: () => abrirSite("dizer", SITES.dizer.inicio).catch((e) => onErro(String(e))) },

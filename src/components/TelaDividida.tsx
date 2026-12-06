@@ -129,12 +129,19 @@ export function SiteEmbutido({ id, itemId }: { id: IdSite; itemId?: number }) {
   );
 }
 
-/** Botão do G7: vídeo flutuante (arraste para qualquer canto). */
+/** Abre o G7 numa janela própria, sempre por cima de tudo (dentro e fora do Prumo), na página em que você estava. */
+export async function flutuarG7() {
+  const url = (await invoke<string | null>("endereco_do_painel", { id: "g7" }).catch(() => null))
+    ?? (await lerPreferencia("site.g7.ultimo").catch(() => null)) ?? SITES.g7.inicio;
+  await invoke("video_fora", { url });
+}
+
+/** Botão do G7: vídeo flutuante, numa janela sempre por cima (arraste para qualquer canto da tela). */
 export function BotoesVideo({ onFlutuar }: { onFlutuar?: () => void }) {
   if (!onFlutuar) return null;
   return (
-    <button onClick={() => { onFlutuar(); window.setTimeout(() => window.dispatchEvent(new Event("prumo:flutuar")), 300); }}
-      title="Vídeo numa caixinha que você arrasta; a tela cheia do player fica só dentro dela"
+    <button onClick={async () => { await flutuarG7().catch(() => {}); onFlutuar(); }}
+      title="Vídeo numa janela sempre por cima de tudo; a tela cheia do player fica só dentro dela"
       className="rounded border border-line px-2 py-0.5 text-[11.5px] text-ink-2 hover:border-brass hover:text-ink">
       Flutuar
     </button>
@@ -174,6 +181,12 @@ export function VideoFlutuante() {
     <div className="fixed z-[60] flex flex-col rounded-md border border-brass bg-black shadow-2xl" style={{ left: caixa.x, top: caixa.y, width: caixa.w, height: caixa.h + 26 }}>
       <div onPointerDown={(e) => arrastar(e, "mover")} className="flex h-[26px] cursor-move select-none items-center gap-2 bg-ink px-2 text-[11.5px] text-paper">
         <span className="flex-1">⠿ G7 — arraste para mover</span>
+        <button onPointerDown={(e) => e.stopPropagation()} title="Abre o G7 numa janela própria, sempre por cima de tudo (fora do Prumo)"
+          onClick={async () => {
+            const url = (await invoke<string | null>("endereco_do_painel", { id: "g7" }).catch(() => null)) ?? SITES.g7.inicio;
+            await invoke("video_fora", { url }).then(() => setAberto(false)).catch(() => {});
+          }}
+          className="rounded border border-paper/40 px-1.5 leading-[18px] hover:border-brass hover:text-brass">Fora do Prumo</button>
         <button onPointerDown={(e) => e.stopPropagation()} onClick={() => setAberto(false)} aria-label="Fechar vídeo" className="px-1 hover:text-brass"><X size={13} /></button>
       </div>
       <div className="min-h-0 flex-1"><SiteEmbutido id="g7" /></div>

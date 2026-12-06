@@ -122,6 +122,8 @@ pub async fn painel_site(app: AppHandle, id: String, url: String, x: f64, y: f64
     let mut tentativa = 0;
     let painel = loop {
         let mut construtor = tauri::webview::WebviewBuilder::new(&rotulo, WebviewUrl::External(destino.clone()));
+        // Tela cheia do player só dentro do quadro (sem pedir tela cheia ao Windows)
+        construtor = construtor.initialization_script_for_all_frames(include_str!("tela_cheia.js"));
         if let Some(c) = &credencial {
             construtor = construtor.initialization_script(&script_de_login(s.dominio, c));
         }
@@ -179,6 +181,31 @@ fn tela_cheia_so_no_quadro(app: &AppHandle, painel: &tauri::Webview) {
             &mut token,
         );
     });
+}
+
+/// G7 numa janela própria, sempre por cima de tudo: o vídeo flutua fora do Prumo (sobre qualquer programa).
+#[tauri::command]
+pub async fn video_fora(app: AppHandle, url: String) -> Result<(), String> {
+    let s = site("g7")?;
+    let destino: url::Url = url.parse().map_err(|e| format!("endereço inválido: {e}"))?;
+    if !destino.host_str().is_some_and(|h| h.ends_with(s.dominio)) {
+        return Err(format!("o endereço precisa ser do {}", s.titulo));
+    }
+    if let Some(janela) = app.get_webview_window("g7-solto") {
+        let _ = janela.unminimize();
+        return janela.set_focus().map_err(|e| e.to_string());
+    }
+    let mut construtor = WebviewWindowBuilder::new(&app, "g7-solto", WebviewUrl::External(destino))
+        .title("G7 · Prumo (sempre por cima)")
+        .inner_size(560.0, 380.0)
+        .min_inner_size(280.0, 180.0)
+        .always_on_top(true)
+        .initialization_script_for_all_frames(include_str!("tela_cheia.js"))
+        .initialization_script(include_str!("video_solto.js"));
+    if let Some(c) = ler_credencial("g7") {
+        construtor = construtor.initialization_script(&script_de_login(s.dominio, &c));
+    }
+    construtor.build().map(|_| ()).map_err(|e| e.to_string())
 }
 
 /// Fecha o quadro do site (ao tirá-lo da tela dividida ou fechar a apostila).

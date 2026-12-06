@@ -1030,6 +1030,7 @@ pub fn run() {
             sites::abrir_como_app,
             sites::abrir_site,
             sites::painel_site,
+            sites::video_fora,
             sites::fechar_painel_site,
             sites::endereco_do_site,
             sites::endereco_do_painel,
