@@ -606,7 +606,7 @@ function Setas({ setas, apagando, onApagar }: { setas: Marcacao[]; apagando: boo
 }
 
 /** Anotação presa a um ponto da página: ícone que abre para ler, editar ou excluir. Salva no banco. */
-function NotaNaPagina({ nota, novo = false, visivel, editar = false, onEditado, onCitar, onAbrirCitacao, onSalvar, onApagar }: {
+function NotaNaPagina({ nota, novo = false, editar = false, onEditado, onCitar, onAbrirCitacao, onSalvar, onApagar }: {
   nota: NotaPdf; novo?: boolean; visivel: boolean; editar?: boolean; onEditado?: () => void;
   onCitar: (inserir: (t: string) => void) => void;
   onAbrirCitacao: (arquivoId: number, pagina: number) => void;
@@ -618,8 +618,8 @@ function NotaNaPagina({ nota, novo = false, visivel, editar = false, onEditado, 
   const [confirmar, setConfirmar] = useState(false);
   return (
     <div className="absolute z-20" style={{ left: `${nota.x * 100}%`, top: `${nota.y * 100}%` }} onPointerDown={(e) => e.stopPropagation()}>
-      {/* Com a anotação aberta na margem, edita-se pelo botão "Editar" dela; o ícone só abre quando está recolhida */}
-      <button onClick={() => { if (!visivel || novo) setAberta((a) => !a); }} title={visivel ? "" : textoSimples(nota.texto) || "Nova anotação"} aria-label="Anotação"
+      {/* O ícone sempre abre: com a tela estreita (apostila ao lado do G7) o cartão da margem fica escondido */}
+      <button onClick={() => setAberta((a) => !a)} title={textoSimples(nota.texto) || "Nova anotação"} aria-label="Anotação"
         className="-translate-x-1/2 -translate-y-1/2 grid h-8 w-8 place-items-center rounded-full border border-brass bg-brass text-white shadow">
         <StickyNote size={15} />
       </button>
