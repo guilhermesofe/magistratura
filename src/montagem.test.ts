@@ -19,3 +19,14 @@ describe("montar obras", () => {
     expect(naoUsados(apagarObra(m, id), ["z"])).toEqual(["z"]);
   });
 });
+
+describe("roteiro para o Gemini", () => {
+  it("leva os conceitos, as respostas e as instruções da foto", async () => {
+    const { pedidoParaGemini } = await import("./montagem");
+    const t = pedidoParaGemini({ id: "1", nome: "A Justiça", descricao: "", itens: ["Força normativa"], guia: { cena: "Em frente ao STF" } }, "Constitucional · aula 1");
+    expect(t).toMatch(/1\. Força normativa/);
+    expect(t).toMatch(/Em frente ao STF/);
+    expect(t).toMatch(/Meshy/);
+    expect(t).toMatch(/EXISTEM de verdade/);
+  });
+});

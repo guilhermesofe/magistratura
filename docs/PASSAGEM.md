@@ -192,3 +192,4 @@
 - Salvo em preferência `palacio.montagem.<materia>|<curso>|<aula>`. Lógica e testes: `src/montagem.ts`, `montagem.test.ts`.
 - Roteiro da Obra da noite agora aparece organizado por obra (`RoteiroOrganizado`), não em texto cru. Lista "ainda sem palácio" recolhida.
 - Prévias: docs/previa/previa-montar-obras.png, previa-preparador.png
+- Preparador: botão principal "Copiar para Gemini" (`pedidoParaGemini`: 3 obras reais conferidas, pontos de cada conceito, foto pronta para o Meshy); "Pedir ajuda ao Claude" ficou secundário.

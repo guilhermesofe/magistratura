@@ -7,7 +7,7 @@ import { PRONTOS } from "../palacio";
 import { itensDaObra, lerRoteiroCompleto } from "../roteiros";
 import { aulasDoPalacio, type AulaVista } from "../palacioDb";
 import {
-  apagarObra, chaveMontagem, criarObra, editarObra, lerMontagem, moverItem, naoUsados, obrasDaGaleria, pedidoParaClaude, PERGUNTAS, semearObras,
+  apagarObra, chaveMontagem, criarObra, editarObra, lerMontagem, moverItem, naoUsados, obrasDaGaleria, pedidoParaClaude, pedidoParaGemini, PERGUNTAS, semearObras,
   type Montagem, type ObraMontada,
 } from "../montagem";
 
@@ -24,7 +24,7 @@ export default function MontarObras({ materia: m0, curso: c0, aula: a0, onFechar
   const [itens, setItens] = useState<{ topico: string; item: string }[]>([]);
   const [pegando, setPegando] = useState<string | null>(null); // item escolhido por clique (sem arrastar)
   const [preparando, setPreparando] = useState<string | null>(null);
-  const [copiado, setCopiado] = useState(false);
+  const [copiado, setCopiado] = useState<"" | "gemini" | "claude">("");
   const [nova, setNova] = useState("");
   const [naGaleria, setNaGaleria] = useState<Map<string, { numero: number; titulo: string }[]>>(new Map());
 
@@ -68,6 +68,8 @@ export default function MontarObras({ materia: m0, curso: c0, aula: a0, onFechar
     </div>
   );
 
+  const copiar = (qual: "gemini" | "claude", texto: string) =>
+    navigator.clipboard.writeText(texto).then(() => { setCopiado(qual); setTimeout(() => setCopiado(""), 2500); }).catch(() => {});
   const prep = m?.obras.find((o) => o.id === preparando) ?? null;
   const nomeAula = `${materia} · ${curso} · aula ${aula}`;
 
@@ -164,8 +166,10 @@ export default function MontarObras({ materia: m0, curso: c0, aula: a0, onFechar
               ))}
             </div>
             <div className="mt-4 flex flex-wrap items-center gap-3">
-              <button onClick={() => { navigator.clipboard.writeText(pedidoParaClaude(prep, nomeAula)).then(() => { setCopiado(true); setTimeout(() => setCopiado(false), 2500); }).catch(() => {}); }}
-                className="flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink"><ClipboardCopy size={14} /> {copiado ? "Copiado! Cole no chat do Claude" : "Copiar pedido de ajuda para o Claude"}</button>
+              <button onClick={() => copiar("gemini", pedidoParaGemini(prep, nomeAula))}
+                className="flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink"><ClipboardCopy size={14} /> {copiado === "gemini" ? "Copiado! Cole no Gemini" : "Copiar para Gemini"}</button>
+              <button onClick={() => copiar("claude", pedidoParaClaude(prep, nomeAula))}
+                className="flex items-center gap-1.5 rounded-md border border-line px-3 py-2 text-[13px] text-ink-2"><ClipboardCopy size={14} /> {copiado === "claude" ? "Copiado! Cole no chat do Claude" : "Pedir ajuda ao Claude"}</button>
               <span className="text-[12.5px] text-ink-3">Tudo é salvo sozinho.</span>
             </div>
           </div>

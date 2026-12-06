@@ -67,3 +67,44 @@ export function pedidoParaClaude(o: ObraMontada, aula: string): string {
   linhas.push("", "Sugira imagens vivas para cada item e onde prender cada uma na obra. Seja curto.");
   return linhas.join("\n");
 }
+
+/** Roteiro para o Gemini: obras reais conferidas → onde prender cada conceito → foto pronta para virar 3D no Meshy. */
+export function pedidoParaGemini(o: ObraMontada, aula: string): string {
+  const g = o.guia ?? {};
+  const respondidas = PERGUNTAS.filter((q) => g[q.id]?.trim());
+  const itens = o.itens.length ? o.itens.map((t, i) => `${i + 1}. ${t}`) : ["(ainda não escolhi os conceitos; sugira a partir do nome da obra)"];
+  return [
+    "Você é curador de museu e especialista em técnica de memorização (palácio da memória / método dos loci).",
+    `Estou estudando para concurso da magistratura e montando, numa galeria 3D, a obra "${o.nome}" (${aula}).`,
+    "",
+    "CONCEITOS QUE A OBRA PRECISA GUARDAR (na ordem):",
+    ...itens,
+    "",
+    ...(respondidas.length || o.descricao.trim() ? [
+      "O QUE EU JÁ PENSEI:",
+      ...respondidas.map((q) => `- ${q.pergunta} ${g[q.id].trim()}`),
+      ...(o.descricao.trim() ? [`- Como imagino a obra: ${o.descricao.trim()}`] : []),
+      "",
+    ] : []),
+    "FAÇA, NESTA ORDEM:",
+    "",
+    "1. OBRAS REAIS: sugira 3 obras de arte que EXISTEM de verdade (escultura de preferência; pintura ou monumento se não houver) que tenham ligação com esses conceitos.",
+    "   Para cada uma: nome exato, autor, ano, onde está hoje e um link da Wikipedia ou do museu.",
+    "   Só cite obras que você tem certeza de que existem. Se não tiver certeza, diga \"não confirmado\".",
+    "   Diga em 1 frase por que ela combina com o conteúdo.",
+    "",
+    "2. A MELHOR: escolha a melhor das 3 e, para cada conceito da lista, indique um ponto físico da obra onde ele fica preso",
+    "   (ex.: \"1 → na espada\", \"2 → no livro\") e uma imagem mental curta, exagerada e com movimento que ligue o ponto ao conceito.",
+    "",
+    "3. FOTO PARA VIRAR 3D: crie uma imagem da obra escolhida pronta para o Meshy (gerador de 3D a partir de foto):",
+    "   - um único objeto inteiro, sem cortes, centralizado;",
+    "   - fundo branco ou cinza liso, sem sombras fortes, sem texto, sem pessoas em volta;",
+    "   - vista de frente levemente de lado (3/4), luz suave e uniforme;",
+    "   - estilo escultura de museu, material mármore branco (ou bronze, se a obra original for de bronze).",
+    "   Se não conseguir gerar a imagem, escreva o prompt exato em inglês para eu usar num gerador de imagens.",
+    "",
+    "4. SE NENHUMA OBRA REAL SERVIR: proponha uma escultura original, descreva-a em 3 linhas e faça a foto do item 3 dela.",
+    "",
+    "Responda em português do Brasil, em tópicos curtos.",
+  ].join("\n");
+}
