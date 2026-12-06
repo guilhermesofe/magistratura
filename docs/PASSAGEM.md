@@ -212,3 +212,4 @@ Uso pessoal de estudo.
 - Doutrina NA APOSTILA: anotação "📖 …" com linha final "🔎 trecho" vira nota_pdf na página do PDF onde o trecho aparece (Leitor, uma vez só). Toda nova página de doutrina deve trazer a linha 🔎.
 - Login do G7 saiu da barra do modo aula: fica na aba do menu "Configurações (logins)" (antiga "Sites e contas", agora visível).
 - Regra automática da doutrina por foto agora está no CLAUDE.md do repositório. Notas da apostila: maiores, abertas por padrão, expandem na margem esquerda ao lado do texto.
+- Barra da apostila: saiu "Doutrina (N)" (as notas já aparecem na página) e "Abrir fora" quando não faz nada (modo aula, grafo).

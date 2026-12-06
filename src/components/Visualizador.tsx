@@ -12,7 +12,7 @@ interface Props {
   arquivo: Arquivo;
   titulo: string;
   carregar: () => Promise<ArrayBuffer>;
-  onAbrirFora: () => void;
+  onAbrirFora?: () => void;
   onFechar: () => void;
 }
 

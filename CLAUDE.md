@@ -25,5 +25,5 @@ Sempre que o usuário mandar foto de uma página de doutrina (livro), sem precis
 6. **Responder** em português curto: em que aula/trecho cada parte entrou e o que foi destacado.
    Depois (junto das próximas páginas) criar perguntas de revisão e de prova escrita sobre o conteúdo.
 
-As notas aparecem abertas, grandes, na margem esquerda ao lado do trecho (Leitor → `NotaNaPagina`);
-o botão "Doutrina (N)" na barra da apostila lista todas as da aula.
+As notas aparecem abertas na margem DIREITA da página, na altura do trecho (Leitor → cartões em `Pagina`),
+com botão "Editar". O ícone da nota fica na margem esquerda, ao lado da linha.

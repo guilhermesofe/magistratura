@@ -146,7 +146,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
         </div>, document.body)}
       {apostila && (
         <Leitor arquivo={apostila} titulo={[apostila.materia, apostila.curso, apostila.aula != null ? `Aula ${apostila.aula}` : null, apostila.titulo].filter(Boolean).join(" · ")}
-          carregar={carregarApostila} onAbrirFora={() => {}} paineisIniciais={["g7"]}
+          carregar={carregarApostila} paineisIniciais={["g7"]}
           onFechar={() => { setApostila(null); setG7(true); }} />
       )}
       {feitos === 0 && fase.tipo === "parado" && !g7 && <PreTeste curso={curso} />}

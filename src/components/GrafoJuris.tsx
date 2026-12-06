@@ -466,7 +466,7 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
             catch (e) { setAviso(String(e).includes("UNIQUE") ? "Já existe essa decisão no catálogo (mesmo tribunal, tipo e número)." : String(e)); }
           }} />
       )}
-      {leitor && <Visualizador arquivo={leitor.arquivo} titulo={leitor.titulo} carregar={() => lerArquivo(leitor.arquivo)} onAbrirFora={() => {}} onFechar={() => setLeitor(null)} />}
+      {leitor && <Visualizador arquivo={leitor.arquivo} titulo={leitor.titulo} carregar={() => lerArquivo(leitor.arquivo)} onFechar={() => setLeitor(null)} />}
     </div>
   );
   // Em tela cheia, sai do fluxo da página (ancestrais com transform prenderiam o "fixed")
