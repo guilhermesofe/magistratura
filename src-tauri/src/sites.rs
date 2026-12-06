@@ -54,14 +54,22 @@ fn script_de_login(dominio: &str, c: &Credencial) -> String {
     el.dispatchEvent(new Event("input", {{ bubbles: true }}));
     el.dispatchEvent(new Event("change", {{ bubbles: true }}));
   }};
+  const visivel = (el) => el && el.offsetParent !== null && !el.disabled && !el.readOnly;
+  const CAMPO_USUARIO = 'input[type="email"], input[autocomplete="username"], input[autocomplete="email"], input[name*="mail" i], input[id*="mail" i], input[name*="login" i], input[name*="user" i], input[name*="cpf" i], input[placeholder*="mail" i], input[placeholder*="cpf" i], input[placeholder*="usu" i]';
   const preencher = () => {{
-    const senha = document.querySelector('input[type="password"]');
-    if (!senha || senha.value) return;
-    const form = senha.form || document;
-    const usuario = form.querySelector('input[type="email"], input[autocomplete="username"], input[name*="mail" i], input[name*="login" i], input[name*="user" i], input[type="text"]');
-    if (usuario && !usuario.value) definir(usuario, d.usuario);
-    definir(senha, d.senha);
+    // Usuário: também quando a senha só aparece no 2º passo (tela em etapas)
+    for (const u of document.querySelectorAll(CAMPO_USUARIO)) {{
+      if (visivel(u) && !u.value && u.type !== "password") definir(u, d.usuario);
+    }}
+    for (const senha of document.querySelectorAll('input[type="password"]')) {{
+      if (!visivel(senha) || senha.value) continue;
+      const form = senha.form || document;
+      const usuario = [...form.querySelectorAll(CAMPO_USUARIO + ', input[type="text"]')].find(visivel);
+      if (usuario && !usuario.value) definir(usuario, d.usuario);
+      definir(senha, d.senha);
+    }}
   }};
+  setInterval(preencher, 1500);
   new MutationObserver(preencher).observe(document.documentElement, {{ childList: true, subtree: true }});
   document.addEventListener("DOMContentLoaded", preencher);
 }})();"#
