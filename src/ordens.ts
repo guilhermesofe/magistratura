@@ -29,3 +29,19 @@ export function ordemDoMomento(min: number, dia: number, temAula: boolean): Orde
   if (min < h(22, 30)) return { foco: "folga", ordem: "Descanse.", detalhe: "Às 22h30, desligue as telas.", ate: "22h30" };
   return { foco: "telas", ordem: "Desligue as telas.", detalhe: "Meia-noite: dormir.", ate: "00h00" };
 }
+
+/** Horários que nunca são trocados por pendência: dormir, telas, manhã (remédio/café) e o trabalho na Prefeitura. */
+const INTOCAVEIS: Foco[] = ["dormir", "telas", "manha", "trabalho"];
+
+/**
+ * Aula e revisão vêm antes de tudo: enquanto a aula de hoje não terminar, ela é a ordem (qualquer horário);
+ * depois, as revisões pendentes. Só então o app passa para o que o relógio manda.
+ */
+export function comPendencias(o: Ordem, p: { aula: boolean; revisao: boolean }): Ordem {
+  if (INTOCAVEIS.includes(o.foco)) return o;
+  if (p.aula && o.foco !== "aula")
+    return { foco: "aula", ordem: "Termine a aula do G7 de hoje.", detalhe: "Ela vem antes de tudo: o resto do dia espera. Um bloco de 30 min por vez.", ate: "" };
+  if (!p.aula && p.revisao && !["aula", "revisoes", "ciclo"].includes(o.foco))
+    return { foco: "revisoes", ordem: "Faça as revisões pendentes.", detalhe: "Vêm antes do resto: primeiro as aulas do ciclo, depois o Caderno de erros.", ate: "" };
+  return o;
+}

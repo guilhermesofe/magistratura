@@ -19,3 +19,18 @@ describe("ordemDoMomento", () => {
     expect(ordemDoMomento(m(23), 3, true).foco).toBe("telas");
   });
 });
+
+describe("aula e revisão antes de tudo", () => {
+  it("aula pendente vira a ordem a qualquer hora, menos sono, telas, manhã e trabalho", async () => {
+    const { comPendencias, ordemDoMomento } = await import("./ordens");
+    const p = { aula: true, revisao: true };
+    expect(comPendencias(ordemDoMomento(19 * 60 + 40, 1, true), p).foco).toBe("aula"); // hora da casa
+    expect(comPendencias(ordemDoMomento(13 * 60, 1, true), p).foco).toBe("trabalho");
+    expect(comPendencias(ordemDoMomento(23 * 60, 1, true), p).foco).toBe("telas");
+  });
+  it("sem aula pendente, revisão pendente vem antes do resto", async () => {
+    const { comPendencias, ordemDoMomento } = await import("./ordens");
+    expect(comPendencias(ordemDoMomento(20 * 60 + 40, 1, true), { aula: false, revisao: true }).foco).toBe("revisoes");
+    expect(comPendencias(ordemDoMomento(20 * 60 + 40, 1, true), { aula: false, revisao: false }).foco).toBe("obra");
+  });
+});

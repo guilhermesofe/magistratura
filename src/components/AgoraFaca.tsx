@@ -2,7 +2,10 @@ import { useEffect, useState, type ReactNode } from "react";
 import { ArrowRight, Check, ChevronDown, ChevronUp, Compass } from "lucide-react";
 import { openUrl } from "@tauri-apps/plugin-opener";
 import { lerPreferencia } from "../db";
-import { ordemDoMomento, type Foco } from "../ordens";
+import { comPendencias, ordemDoMomento, type Foco } from "../ordens";
+import { cicloDeHoje } from "../cicloDb";
+import { dataLocal } from "../sm2";
+import { BLOCOS } from "./BlocosAula";
 
 /** Revisões de hoje guiadas: uma ordem só (o que fazer agora) e o cartão dela. O resto do dia fica recolhido. */
 export type Passo = (proximo: () => void) => ReactNode;
@@ -17,8 +20,17 @@ export default function AgoraFaca({ passos, todos }: { passos: Partial<Record<Fo
     lerPreferencia("aula.semana").then((v) => setTemAula(!!(JSON.parse(v ?? "{}") as Record<string, string>)[String(new Date().getDay())] &&
       (JSON.parse(v ?? "{}") as Record<string, string>)[String(new Date().getDay())] !== "x")).catch(() => setTemAula(false));
   }, []);
+  // Pendências: aula de hoje não terminada e revisões que faltam (relidas a cada 30 s, junto com o relógio)
+  const [pend, setPend] = useState({ aula: false, revisao: false });
+  useEffect(() => {
+    if (temAula === null) return;
+    Promise.all([
+      lerPreferencia(`aula.blocos.${dataLocal()}`).then((v) => Number(v) || 0).catch(() => BLOCOS),
+      cicloDeHoje().then((d) => d.vencidas.length + d.novas.length).catch(() => 0),
+    ]).then(([blocos, revisoes]) => setPend({ aula: temAula && blocos < BLOCOS, revisao: revisoes > 0 }));
+  }, [min, temAula]);
   if (temAula === null) return null;
-  const o = ordemDoMomento(min, new Date().getDay(), temAula);
+  const o = comPendencias(ordemDoMomento(min, new Date().getDay(), temAula), pend);
   const lista = passos[o.foco] ?? [];
   const i = etapa.foco === o.foco ? etapa.i : 0;
   const proximo = () => setEtapa({ foco: o.foco, i: i + 1 });
