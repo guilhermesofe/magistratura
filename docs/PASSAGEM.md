@@ -223,4 +223,5 @@ Uso pessoal de estudo.
 - `ao-vivo.bat` descarta o `Cargo.lock` alterado pela compilação antes de puxar (travava a atualização).
 - Pré-teste: tópico só com número ("3.1") vira o texto do 1º item dele.
 - Cartão da aula: botões G7 flutuante, Apostila, Vade Mecum, Dizer o Direito, Qconcursos. Painel do site reaberto rápido tenta de novo ("already exists").
+- Cartão da aula: botão "← Voltar ao bloco N". Verificação geral no navegador (Tauri simulado + 163 migrações em SQLite): sem erros.
 - Regra: sempre enviar também para a branch do ao-vivo (`ccr-b5a87aa4-n1fyc3-vpz323`).

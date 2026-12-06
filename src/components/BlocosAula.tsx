@@ -178,6 +178,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
       {/* Material da aula, para usar com o G7 flutuante */}
       <div className="mt-3 flex flex-wrap gap-2 text-[12.5px]">
         {[
+          ...(feitos > 0 && fase.tipo !== "bloco" ? [{ rotulo: `← Voltar ao bloco ${feitos}`, fazer: () => { setFase({ tipo: "parado" }); salvar(feitos - 1); } }] : []),
           { rotulo: "G7 flutuante", fazer: () => window.dispatchEvent(new Event("prumo:flutuar")) },
           { rotulo: "Apostila", fazer: () => (pdfs ? setPdfs(null) : escolherApostila()) },
           { rotulo: "Vade Mecum", fazer: () => abrirVadeMecum() },
