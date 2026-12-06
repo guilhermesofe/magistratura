@@ -129,6 +129,16 @@ pub fn fechar_painel_site(app: AppHandle, id: String) -> Result<(), String> {
     }
 }
 
+/// Endereço aberto no quadro do site dentro do app (para reabrir onde parou).
+#[tauri::command]
+pub fn endereco_do_painel(app: AppHandle, id: String) -> Result<Option<String>, String> {
+    site(&id)?;
+    match app.get_webview(&format!("painel-{id}")) {
+        Some(painel) => painel.url().map(|u| Some(u.to_string())).map_err(|e| e.to_string()),
+        None => Ok(None),
+    }
+}
+
 /// Endereço que está aberto na janela do site, para guardar um filtro montado à mão.
 #[tauri::command]
 pub fn endereco_do_site(app: AppHandle, id: String) -> Result<Option<String>, String> {

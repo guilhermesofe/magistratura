@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { invoke } from "@tauri-apps/api/core";
 import { Gavel, GraduationCap, ListChecks, X } from "lucide-react";
-import { itemFilaPorId, lerPreferencia, type ItemFila } from "../db";
+import { itemFilaPorId, lerPreferencia, salvarPreferencia, type ItemFila } from "../db";
 import { SITES, destino, type IdSite } from "../sites";
 import { CHAVE_MODELO } from "./SitesContas";
 import VadeMecum from "./VadeMecum";
@@ -77,7 +77,9 @@ export function SiteEmbutido({ id, itemId }: { id: IdSite; itemId?: number }) {
   useEffect(() => {
     (async () => {
       const item: ItemFila | null = itemId == null ? null : await itemFilaPorId(itemId).catch(() => null);
-      setUrl(item ? destino(id, item, await lerPreferencia(CHAVE_MODELO(id)).catch(() => null)) : SITES[id].inicio);
+      // Sem aula específica: reabre a última página em que você estava nesse site (ex.: a aula no G7)
+      setUrl(item ? destino(id, item, await lerPreferencia(CHAVE_MODELO(id)).catch(() => null))
+        : (await lerPreferencia(`site.${id}.ultimo`).catch(() => null)) ?? SITES[id].inicio);
     })();
   }, [id, itemId]);
 
@@ -89,12 +91,18 @@ export function SiteEmbutido({ id, itemId }: { id: IdSite; itemId?: number }) {
       invoke("painel_site", { id, url, x: r.left, y: r.top, largura: r.width, altura: r.height }).catch((e) => setErro(String(e)));
     };
     posicionar();
+    // Guarda a página atual a cada 10 s, para reabrir nela da próxima vez
+    const guardar = () => invoke<string | null>("endereco_do_painel", { id }).then((u) => {
+      if (u && u !== SITES[id].inicio && new URL(u).hostname.endsWith(SITES[id].dominio)) salvarPreferencia(`site.${id}.ultimo`, u).catch(() => {});
+    }).catch(() => {});
+    const relogio = window.setInterval(guardar, 10000);
     const obs = new ResizeObserver(posicionar);
     obs.observe(el);
     window.addEventListener("resize", posicionar);
     window.addEventListener("scroll", posicionar, true); // a página rolou: o site acompanha
     return () => {
       window.removeEventListener("scroll", posicionar, true);
+      window.clearInterval(relogio);
       obs.disconnect();
       window.removeEventListener("resize", posicionar);
       invoke("fechar_painel_site", { id }).catch(() => {});
