@@ -26,6 +26,7 @@ export default function MontarObras({ materia: m0, curso: c0, aula: a0, onFechar
   const [preparando, setPreparando] = useState<string | null>(null);
   const [copiado, setCopiado] = useState(false);
   const [nova, setNova] = useState("");
+  const [naGaleria, setNaGaleria] = useState<Map<string, { numero: number; titulo: string }[]>>(new Map());
 
   useEffect(() => {
     setM(null); setItens([]); setPegando(null);
@@ -34,7 +35,15 @@ export default function MontarObras({ materia: m0, curso: c0, aula: a0, onFechar
     Promise.all([
       lerPreferencia(chave).catch(() => null),
       pronto ? fetch(`/${pronto.galeria}.obras.json`).then((r) => r.json()).catch(() => []) : Promise.resolve([]),
-    ]).then(([salvo, numeros]) => setM(semearObras(lerMontagem(salvo), obrasDaGaleria(numeros))));
+    ]).then(([salvo, numeros]) => {
+      const porObra = new Map<string, { numero: number; titulo: string }[]>();
+      for (const n of numeros as { numero: number; titulo: string }[]) {
+        const [obra, ...resto] = n.titulo.split(" · ");
+        porObra.set(obra.trim(), [...(porObra.get(obra.trim()) ?? []), { numero: n.numero, titulo: resto.join(" · ") || n.titulo }]);
+      }
+      setNaGaleria(porObra);
+      setM(semearObras(lerMontagem(salvo), [...obrasDaGaleria(numeros), ...(pronto?.novas ?? [])]));
+    });
   }, [chave]);
 
   const mudar = (novo: Montagem) => { setM(novo); salvarPreferencia(chave, JSON.stringify(novo)).catch(() => {}); };
@@ -107,6 +116,12 @@ export default function MontarObras({ materia: m0, curso: c0, aula: a0, onFechar
                   <textarea value={o.descricao} onClick={(e) => e.stopPropagation()} onChange={(e) => mudar(editarObra(m, o.id, { descricao: e.target.value }))}
                     placeholder="Como vai ser esta obra? Escreva a cena do seu jeito…" rows={3}
                     className="mt-2 w-full rounded-md border border-line bg-paper p-2.5 text-[14px] outline-none focus:border-brass" />
+                  {(naGaleria.get(o.nome)?.length ?? 0) > 0 && (
+                    <details className="mt-2 text-[12.5px] text-ink-3" onClick={(e) => e.stopPropagation()}>
+                      <summary className="cursor-pointer">Já na galeria: {naGaleria.get(o.nome)!.length} números</summary>
+                      <ol className="mt-1 grid gap-0.5 pl-1">{naGaleria.get(o.nome)!.map((n) => <li key={n.numero}><span className="tabular-nums">{n.numero}.</span> {n.titulo}</li>)}</ol>
+                    </details>
+                  )}
                   <div data-solta className="mt-2 grid min-h-[44px] gap-1.5 rounded-md bg-sunken/50 p-2">
                     {o.itens.length === 0 && <p className="text-center text-[12.5px] text-ink-3">Solte aqui os itens desta obra</p>}
                     {o.itens.map((t, i) => <div key={t} className="flex gap-1.5"><span className="w-5 pt-1.5 text-right text-[12px] tabular-nums text-ink-3">{i + 1}</span><div className="flex-1"><Cartao texto={t} /></div></div>)}

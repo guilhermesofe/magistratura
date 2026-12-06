@@ -1,13 +1,14 @@
 // Prumo — o que do palácio da memória já está pronto para percorrer e o que ainda vamos construir.
 // Ao terminar um pavilhão novo, acrescente a aula aqui (e o arquivo em public/galerias).
 
-export interface PartePronta { materia: string; curso: string; aula: number; galeria: string; pavilhoes: string[]; completa: boolean }
+export interface PartePronta { materia: string; curso: string; aula: number; galeria: string; pavilhoes: string[]; completa: boolean; novas?: string[] }
 
 export const PRONTOS: PartePronta[] = [
   {
     materia: "Direito Constitucional", curso: "Intensivo I", aula: 1, galeria: "galerias/constitucional-1",
     pavilhoes: ["Pavilhão I · Constitucionalismo Antigo", "Pavilhão II · Constitucionalismo Moderno", "Pavilhão III · Constitucionalismo Contemporâneo"],
     completa: false, // o usuário: a aula 1 ainda não está terminada
+    novas: ["A Justiça, de Ceschiatti", "CF/88 com Ulysses"], // obras propostas para o Pavilhão III
   },
 ];
 
