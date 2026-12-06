@@ -952,6 +952,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/157_sem_movimento_dormir_meia_noite.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 158,
+            description: "acesso ao G7 ate 22/03/2028",
+            sql: include_str!("../migrations/158_g7_acesso_ate_marco_2028.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

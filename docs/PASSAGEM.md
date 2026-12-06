@@ -194,3 +194,4 @@
 - Prévias: docs/previa/previa-montar-obras.png, previa-preparador.png
 - Preparador: botão principal "Copiar para Gemini" (`pedidoParaGemini`: 3 obras reais conferidas, pontos de cada conceito, foto pronta para o Meshy); "Pedir ajuda ao Claude" ficou secundário.
 - Aula do G7: botão G7 abre o site dentro do Prumo (`SiteEmbutido` exportado de TelaDividida, agora acompanha a rolagem da página).
+- Migração 158: g7.ritmo.fim = 2028-03-22 (acesso dobrado).
