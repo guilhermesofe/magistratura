@@ -145,8 +145,16 @@ fn tela_cheia_so_no_quadro(app: &AppHandle, painel: &tauri::Webview) {
         let mut token = 0;
         let _ = core.add_ContainsFullScreenElementChanged(
             &ContainsFullScreenElementChangedEventHandler::create(Box::new(move |_, _| {
-                if let Some(j) = &janela {
-                    let _ = j.set_fullscreen(false);
+                // O Tauri aplica a tela cheia da janela depois deste aviso: desfaz um instante depois (duas vezes, por garantia)
+                if let Some(j) = janela.clone() {
+                    std::thread::spawn(move || {
+                        for espera in [150, 500] {
+                            std::thread::sleep(std::time::Duration::from_millis(espera));
+                            if j.is_fullscreen().unwrap_or(false) {
+                                let _ = j.set_fullscreen(false);
+                            }
+                        }
+                    });
                 }
                 Ok(())
             })),
