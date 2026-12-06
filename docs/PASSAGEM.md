@@ -213,3 +213,5 @@ Uso pessoal de estudo.
 - Login do G7 saiu da barra do modo aula: fica na aba do menu "Configurações (logins)" (antiga "Sites e contas", agora visível).
 - Regra automática da doutrina por foto agora está no CLAUDE.md do repositório. Notas da apostila: maiores, abertas por padrão, expandem na margem esquerda ao lado do texto.
 - Barra da apostila: saiu "Doutrina (N)" (as notas já aparecem na página) e "Abrir fora" quando não faz nada (modo aula, grafo).
+- G7: botões "Só o vídeo" (so_player via eval; video_solto.js deixa o player em tela cheia no quadro) e "Flutuar" (VideoFlutuante em App: caixa arrastável/redimensionável, posição em localStorage video.caixa).
+- Vade Mecum embutido: sem cabeçalho e sem capa; lista de leis ocupa o quadro e, escolhida a lei, só o texto com "← Todas as leis".

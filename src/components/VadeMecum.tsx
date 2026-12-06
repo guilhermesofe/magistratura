@@ -98,21 +98,22 @@ export default function VadeMecum({ embutido = false, soNumero = false }: { embu
 
   return (
     <div className={`flex ${embutido ? "h-full" : "h-screen"} bg-paper text-ink`}>
-      {recolhida && (
+      {recolhida && !embutido && (
         <button onClick={alternar} title="Mostrar a lista de leis" aria-label="Expandir barra lateral"
           className="flex w-9 shrink-0 flex-col items-center gap-2 border-r border-line bg-surface pt-4 text-ink-3 hover:text-ink">
           <PanelLeftOpen size={16} />
           <span className="text-[11px] [writing-mode:vertical-rl]">Leis</span>
         </button>
       )}
-      <aside style={{ width: largura }} className={`relative shrink-0 flex-col border-r border-line bg-surface ${recolhida ? "hidden" : "flex"}`}>
+      {/* Embutido (ao lado da apostila): uma coisa de cada vez — a lista de leis ocupa tudo; escolhida a lei, só o texto */}
+      <aside style={{ width: embutido ? "100%" : largura }} className={`relative shrink-0 flex-col border-r border-line bg-surface ${(embutido ? !!atual : recolhida) ? "hidden" : "flex"}`}>
         <div onPointerDown={arrastar} title="Arraste para mudar a largura"
           className="absolute -right-1 top-0 z-10 h-full w-2 cursor-col-resize hover:bg-brass/30" />
         <button onClick={alternar} title="Recolher a lista de leis" aria-label="Recolher barra lateral"
           className="absolute right-2 top-3 grid h-7 w-7 place-items-center rounded-md text-ink-3 hover:bg-sunken hover:text-ink">
           <PanelLeftClose size={15} />
         </button>
-        <div className="flex items-center gap-2.5 border-b border-line px-5 py-4">
+        <div className={`items-center gap-2.5 border-b border-line px-5 py-4 ${embutido ? "hidden" : "flex"}`}>
           <Simbolo size={28} className="text-brass" />
           <div className="leading-none">
             <div className="font-display text-[17px] uppercase tracking-[0.22em]">Vade Mecum</div>
@@ -156,7 +157,10 @@ export default function VadeMecum({ embutido = false, soNumero = false }: { embu
         </div>
       </aside>
 
-      <main className="min-w-0 flex-1">
+      <main className={`min-w-0 flex-1 ${embutido && !atual ? "hidden" : ""} ${embutido ? "flex flex-col" : ""}`}>
+        {embutido && atual && (
+          <button onClick={() => setAtual(null)} className="flex shrink-0 items-center gap-1 border-b border-line px-3 py-1.5 text-left text-[12.5px] text-ink-2 hover:text-ink">← Todas as leis</button>
+        )}
         {atual ? <Leitura key={atual.id} lei={atual} decorar={decorar} onCorrigirUrl={corrigirUrl} /> : <Capa />}
       </main>
     </div>
