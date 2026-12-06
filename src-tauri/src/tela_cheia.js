@@ -21,9 +21,34 @@
     }
   }
   function aoPai(ligar) { if (window.parent !== window) window.parent.postMessage({ prumoTelaCheia: ligar }, "*"); }
+  // Esconde tudo o que não é o caminho até o vídeo (barras fixas do site ficavam por cima)
+  // e tira transform/filter dos ancestrais, que prendiam o "fixed" dentro de uma caixa.
+  let escondidos = [];
+  function isolar(el, ligar) {
+    for (const [n, d, t] of escondidos) { n.style.display = d; if (t !== undefined) n.style.cssText = t; }
+    escondidos = [];
+    if (!ligar) return;
+    for (let n = el; n && n !== document.documentElement; n = n.parentElement) {
+      const pai = n.parentElement;
+      if (!pai) break;
+      for (const irmao of pai.children) {
+        if (irmao === n || irmao.tagName === "SCRIPT" || irmao.tagName === "STYLE") continue;
+        escondidos.push([irmao, irmao.style.display]);
+        irmao.style.setProperty("display", "none", "important");
+      }
+      if (pai !== document.body && pai !== document.documentElement) {
+        escondidos.push([pai, pai.style.display, pai.style.cssText]);
+        pai.style.setProperty("transform", "none", "important");
+        pai.style.setProperty("filter", "none", "important");
+        pai.style.setProperty("contain", "none", "important");
+        pai.style.setProperty("will-change", "auto", "important");
+      }
+    }
+  }
   function marcar(el, ligar) {
     estilo();
     el.classList.toggle(CLASSE, ligar);
+    isolar(el, ligar);
     document.documentElement.style.overflow = ligar ? "hidden" : "";
   }
   function entrar(el) {
