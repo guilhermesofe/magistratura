@@ -189,7 +189,8 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
     let vivo = true;
     (async () => {
       const extras = await extrasDoItem(arquivo.item_id);
-      if (!extras.length) return;
+      const doutrina = (await anotacoesDoItem(arquivo.item_id).catch(() => [])).filter((a) => a.texto.startsWith("📖") && a.texto.includes("🔎"));
+      if (!extras.length && !doutrina.length) return;
       const paginas: PaginaTexto[] = [];
       for (let n = 1; n <= doc.numPages && vivo; n++) {
         const p = await doc.getPage(n);
@@ -205,6 +206,21 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         paginas.push({ pagina: n, linhas });
       }
       if (!vivo) return;
+      // Doutrina das fotos dos livros: vira nota na página da apostila onde está o trecho "🔎 …" (uma vez só)
+      if (doutrina.length) {
+        const sem = (t: string) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/\s+/g, " ");
+        const ja = await listarNotasPdf(arquivo.arquivo).catch(() => [] as NotaPdf[]);
+        for (const a of doutrina) {
+          const [corpo, busca] = a.texto.split("🔎");
+          const texto = corpo.trim();
+          if (ja.some((n) => n.texto.slice(0, 60) === texto.slice(0, 60))) continue;
+          const alvo = sem(busca.trim());
+          let lugar: { pagina: number; y: number } | null = null;
+          for (const p of paginas) { const l = p.linhas.find((x) => sem(x.texto).includes(alvo)); if (l) { lugar = { pagina: p.pagina, y: l.y }; break; } }
+          if (lugar && vivo) await gravarNota({ pagina: lugar.pagina, x: 0.01, y: lugar.y, texto });
+        }
+      }
+      if (!extras.length) return;
       const achadas = ancorar(paginas, extras);
       setAncoras(achadas);
       // Guarda onde cada decisão aparece, para o grafo de jurisprudência levar até esta página
@@ -399,7 +415,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       <div className="flex min-h-0 min-w-0 flex-col bg-sunken" style={paineis.length === 2 ? { gridRow: "1 / span 2" } : undefined}>
       {verNotasAula && (
         <div className="max-h-[45vh] shrink-0 overflow-auto border-b border-line bg-paper px-5 py-3 text-[13.5px] leading-relaxed">
-          {notasAula.map((n) => <div key={n.id} className="mb-3 whitespace-pre-wrap border-l-2 border-brass pl-3">{n.texto}</div>)}
+          {notasAula.map((n) => <div key={n.id} className="mb-3 whitespace-pre-wrap border-l-2 border-brass pl-3">{n.texto.split("🔎")[0].trim()}</div>)}
         </div>
       )}
       {paginasMarcadas.length > 0 && (
