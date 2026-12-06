@@ -6,6 +6,7 @@ import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import PreTeste from "./PreTeste";
 import { SiteEmbutido } from "./TelaDividida";
+import { salvarCredencial, usuarioSalvo } from "../sites";
 
 export const BLOCOS = 5;
 export const MIN_BLOCO = 30; // bloco do G7 em velocidade normal
@@ -17,6 +18,16 @@ type Fase = { tipo: "parado" } | { tipo: "bloco" | "pausa"; fim: number; restant
 /** Aula do G7 de manhã: 5 blocos de 30 min com pausas de 3 min. */
 export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) {
   const [g7, setG7] = useState(false);
+  const [login, setLogin] = useState<{ aberto: boolean; usuario: string; senha: string; salvo: string | null }>({ aberto: false, usuario: "", senha: "", salvo: null });
+  const [recarga, setRecarga] = useState(0); // muda a chave do G7 para recriá-lo com o login novo
+  useEffect(() => { usuarioSalvo("g7").then((u) => setLogin((l) => ({ ...l, salvo: u }))).catch(() => {}); }, []);
+  const salvarLogin = async () => {
+    try {
+      await salvarCredencial("g7", login.usuario.trim(), login.senha);
+      setLogin({ aberto: false, usuario: "", senha: "", salvo: login.usuario.trim() });
+      setRecarga((n) => n + 1);
+    } catch (e) { onErro(String(e)); }
+  };
   const chave = `aula.blocos.${dataLocal()}`;
   const [curso, setCurso] = useState<string | null | undefined>(undefined);
   useEffect(() => {
@@ -101,9 +112,20 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
             {fase.tipo !== "parado" && <button onClick={pausar} title={fase.restante == null ? "Pausar" : "Continuar"} className="rounded-md border border-line p-1.5">{fase.restante == null ? <Pause size={14} /> : <Play size={14} />}</button>}
             {fase.tipo === "bloco" && <button onClick={concluirBloco} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[13px] font-semibold text-brand-ink"><Check size={13} /> Terminei o bloco</button>}
             {fase.tipo === "pausa" && <button onClick={comecar} className="rounded-md bg-brand px-3 py-1.5 text-[13px] font-semibold text-brand-ink">Pular pausa</button>}
+            <button onClick={() => setLogin((l) => ({ ...l, aberto: !l.aberto }))} title={login.salvo ? `Login salvo: ${login.salvo}` : "O Prumo preenche e-mail e senha do G7 sozinho"}
+              className="rounded-md border border-line px-3 py-1.5 text-[13px] text-ink-2">{login.salvo ? "Login salvo ✓" : "Salvar login do G7"}</button>
             <button onClick={() => setG7(false)} className="flex items-center gap-1 rounded-md border border-line px-3 py-1.5 text-[13px] text-ink-2"><X size={13} /> Fechar G7</button>
           </div>
-          <div className="min-h-0 flex-1"><SiteEmbutido id="g7" /></div>
+          {login.aberto && (
+            <form onSubmit={(e) => { e.preventDefault(); salvarLogin(); }} className="flex flex-wrap items-center gap-2 border-b border-line bg-surface px-4 py-2 text-[13px]">
+              <span className="text-ink-3">Login do G7 (fica guardado no cofre do Windows):</span>
+              <input autoFocus value={login.usuario} onChange={(e) => setLogin({ ...login, usuario: e.target.value })} placeholder="e-mail ou CPF" className="rounded-md border border-line bg-paper px-2 py-1" />
+              <input type="password" value={login.senha} onChange={(e) => setLogin({ ...login, senha: e.target.value })} placeholder="senha" className="rounded-md border border-line bg-paper px-2 py-1" />
+              <button disabled={!login.usuario.trim() || !login.senha} className="rounded-md bg-brand px-3 py-1 font-semibold text-brand-ink disabled:opacity-50">Salvar</button>
+            </form>
+          )}
+          {/* Com o formulário aberto, o G7 sai da frente (o site fica por cima de tudo) */}
+          <div className="min-h-0 flex-1">{!login.aberto && <SiteEmbutido key={recarga} id="g7" />}</div>
         </div>, document.body)}
       {feitos === 0 && fase.tipo === "parado" && !g7 && <PreTeste curso={curso} />}
       <div className="mt-4 flex gap-2">

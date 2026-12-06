@@ -199,3 +199,5 @@
 - Ritmo G7 adaptativo: `limite` (mig. 160 = 2028-03-22). Se atrasar, calcularRitmo empurra o prazo mantendo o ritmo planejado, até o limite; depois disso a semana sobe.
 - G7 embutido: `src-tauri/src/video_solto.js` (initialization_script só no painel g7) deixa a janelinha de vídeo do G7 arrastável (alça '⠿ arraste') e põe o botão '⧉ Vídeo solto' (picture-in-picture). Testado em página simulada.
 - Ordens com pendências (`comPendencias` em ordens.ts): aula do dia (< 5 blocos) vira a ordem a qualquer hora; depois, revisões pendentes do ciclo. Não substitui dormir, telas, manhã e trabalho. AgoraFaca relê as pendências a cada 30 s.
+
+- G7 dentro do Prumo: botão "Salvar login do G7" na barra do modo aula (guarda no cofre do Windows; o painel é recriado e preenche e-mail/senha sozinho).
