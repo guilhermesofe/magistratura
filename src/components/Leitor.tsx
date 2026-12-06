@@ -129,7 +129,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   const [legenda, setLegenda] = useState(false);
   const [corSeta, setCorSeta] = useState<string>(() => lerLocal("leitor.corSeta", "vermelho"));
   // Anotações: sempre abertas sobre a página, ou só o ícone (preferência lembrada)
-  const [notasVisiveis, setNotasVisiveis] = useState<boolean>(() => lerLocal("leitor.notasVisiveis", false));
+  const [notasVisiveis, setNotasVisiveis] = useState<boolean>(() => lerLocal("leitor.notasVisiveis", true));
   // Biblioteca dentro da apostila: abrir outra (ou escolher a página a citar numa anotação)
   const [escolhendo, setEscolhendo] = useState<null | { modo: "abrir" } | { modo: "citar"; inserir: (t: string) => void }>(null);
   const [citadaEm, setCitadaEm] = useState<(NotaPdf & { arquivo_id: number })[]>([]);
@@ -437,7 +437,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
-          <div className={`flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${ancoras.length ? (recolhidos ? "lg:pr-[52px]" : "lg:pr-[300px]") : ""}`}>
+          <div className={`flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${ancoras.length ? (recolhidos ? "lg:pr-[52px]" : "lg:pr-[300px]") : ""} ${notas.length && notasVisiveis ? "lg:pl-[400px]" : ""}`}>
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
@@ -620,18 +620,18 @@ function NotaNaPagina({ nota, novo = false, visivel, onCitar, onAbrirCitacao, on
   return (
     <div className="absolute z-20" style={{ left: `${nota.x * 100}%`, top: `${nota.y * 100}%` }} onPointerDown={(e) => e.stopPropagation()}>
       <button onClick={() => setAberta((a) => !a)} title={textoSimples(nota.texto) || "Nova anotação"} aria-label="Anotação"
-        className="-translate-x-1/2 -translate-y-1/2 grid h-6 w-6 place-items-center rounded-full border border-brass bg-brass text-white shadow">
-        <StickyNote size={12} />
+        className="-translate-x-1/2 -translate-y-1/2 grid h-8 w-8 place-items-center rounded-full border border-brass bg-brass text-white shadow">
+        <StickyNote size={15} />
       </button>
       {visivel && !aberta && nota.texto && (
-        <div className="absolute left-3 top-0 w-max max-w-[240px] -translate-y-1/2 rounded-md border border-brass/50 bg-[#fff8dc] px-2 py-1 text-left text-[11.5px] leading-snug text-ink shadow-sm">
+        <div className="absolute left-4 top-0 max-h-[55vh] w-[min(380px,45vw)] -translate-y-3 lg:left-auto lg:right-5 overflow-auto whitespace-pre-wrap rounded-md border border-brass/60 bg-[#fff8dc] px-3 py-2 text-left text-[13.5px] leading-relaxed text-ink shadow-md">
           <TextoDaNota texto={nota.texto} onAbrirCitacao={onAbrirCitacao} />
         </div>
       )}
       {aberta && (
-        <div className="surgir absolute left-3 top-3 w-[280px] rounded-md border border-line bg-surface p-3 text-left shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]">
-          <textarea autoFocus value={texto} onChange={(e) => setTexto(e.target.value)} rows={4} placeholder="Escreva sua anotação sobre este trecho…"
-            className="w-full resize-y rounded border border-line bg-paper p-2 text-[13.5px] leading-relaxed outline-none focus:border-brass" />
+        <div className="surgir absolute left-3 top-3 w-[min(520px,50vw)] rounded-md border border-line bg-surface p-3 text-left shadow-[0_12px_40px_-12px_rgba(0,0,0,0.35)]">
+          <textarea autoFocus value={texto} onChange={(e) => setTexto(e.target.value)} rows={Math.min(18, Math.max(5, texto.split("\n").length + 2))} placeholder="Escreva sua anotação sobre este trecho…"
+            className="w-full resize-y rounded border border-line bg-paper p-2.5 text-[14.5px] leading-relaxed outline-none focus:border-brass" />
           {partesDaNota(texto).some((p) => typeof p !== "string") && (
             <div className="mt-1.5 text-[12px] text-ink-2"><TextoDaNota texto={texto} onAbrirCitacao={onAbrirCitacao} /></div>
           )}
