@@ -958,6 +958,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/158_g7_acesso_ate_marco_2028.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 159,
+            description: "meta do G7 volta a 52 semanas",
+            sql: include_str!("../migrations/159_g7_meta_volta_52_semanas.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

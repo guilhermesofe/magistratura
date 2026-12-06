@@ -195,3 +195,4 @@
 - Preparador: botão principal "Copiar para Gemini" (`pedidoParaGemini`: 3 obras reais conferidas, pontos de cada conceito, foto pronta para o Meshy); "Pedir ajuda ao Claude" ficou secundário.
 - Aula do G7: botão G7 abre o site dentro do Prumo (`SiteEmbutido` exportado de TelaDividida, agora acompanha a rolagem da página).
 - Migração 158: g7.ritmo.fim = 2028-03-22 (acesso dobrado).
+- Migração 159: usuário preferiu manter 52 semanas; fim volta a 2027-11-30 (acesso real vai até 22/03/2028 = folga para revisar).
