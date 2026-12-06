@@ -69,14 +69,14 @@ export function Quadro({ id, itemId, onFechar }: { id: IdPainel; itemId: number;
  * O site roda num webview próprio, colocado pelo app exatamente sobre este espaço
  * (sites como o Qconcursos não aceitam ficar dentro de um iframe).
  */
-function SiteEmbutido({ id, itemId }: { id: IdSite; itemId: number }) {
+export function SiteEmbutido({ id, itemId }: { id: IdSite; itemId?: number }) {
   const caixa = useRef<HTMLDivElement>(null);
   const [url, setUrl] = useState<string | null>(null);
   const [erro, setErro] = useState<string | null>(null);
 
   useEffect(() => {
     (async () => {
-      const item: ItemFila | null = await itemFilaPorId(itemId).catch(() => null);
+      const item: ItemFila | null = itemId == null ? null : await itemFilaPorId(itemId).catch(() => null);
       setUrl(item ? destino(id, item, await lerPreferencia(CHAVE_MODELO(id)).catch(() => null)) : SITES[id].inicio);
     })();
   }, [id, itemId]);
@@ -92,7 +92,9 @@ function SiteEmbutido({ id, itemId }: { id: IdSite; itemId: number }) {
     const obs = new ResizeObserver(posicionar);
     obs.observe(el);
     window.addEventListener("resize", posicionar);
+    window.addEventListener("scroll", posicionar, true); // a página rolou: o site acompanha
     return () => {
+      window.removeEventListener("scroll", posicionar, true);
       obs.disconnect();
       window.removeEventListener("resize", posicionar);
       invoke("fechar_painel_site", { id }).catch(() => {});

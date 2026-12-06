@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 import { Check, Coffee, Pause, Play, PlayCircle } from "lucide-react";
-import { openUrl } from "@tauri-apps/plugin-opener";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import PreTeste from "./PreTeste";
+import { SiteEmbutido } from "./TelaDividida";
 
 export const BLOCOS = 5;
 export const MIN_BLOCO = 30; // bloco do G7 em velocidade normal
@@ -15,6 +15,7 @@ type Fase = { tipo: "parado" } | { tipo: "bloco" | "pausa"; fim: number; restant
 
 /** Aula do G7 de manhã: 5 blocos de 30 min com pausas de 3 min. */
 export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) {
+  const [g7, setG7] = useState(false);
   const chave = `aula.blocos.${dataLocal()}`;
   const [curso, setCurso] = useState<string | null | undefined>(undefined);
   useEffect(() => {
@@ -71,7 +72,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
             <span className={`flex items-center gap-1.5 font-display text-[28px] tabular-nums ${fase.tipo === "pausa" ? "text-ink-3" : ""}`}>
               {fase.tipo === "pausa" && <Coffee size={18} />}{mmss}
             </span>
-            <button onClick={() => openUrl("https://g7juridico.com.br").catch(() => {})} title="Abrir o G7" className="rounded-md border border-line px-3 py-2 text-[13px] text-ink-2 hover:border-brass">G7</button>
+            <button onClick={() => setG7(!g7)} title="Abrir o G7 aqui dentro" className="rounded-md border border-line px-3 py-2 text-[13px] text-ink-2 hover:border-brass">{g7 ? "Fechar G7" : "G7"}</button>
             <button onClick={pausar} title={fase.restante == null ? "Pausar" : "Continuar"} className="rounded-md border border-line p-2">{fase.restante == null ? <Pause size={15} /> : <Play size={15} />}</button>
             {fase.tipo === "bloco"
               ? <button onClick={concluirBloco} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-2 text-[13px] font-semibold text-brand-ink"><Check size={14} /> Terminei o bloco</button>
@@ -79,12 +80,17 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
           </div>
         ) : !terminou && (
           <div className="flex gap-2">
-            <button onClick={() => openUrl("https://g7juridico.com.br").catch(() => {})} className="rounded-md border border-line px-3 py-2 text-[13px] text-ink-2 hover:border-brass">Abrir o G7</button>
+            <button onClick={() => setG7(!g7)} className="rounded-md border border-line px-3 py-2 text-[13px] text-ink-2 hover:border-brass">{g7 ? "Fechar o G7" : "Abrir o G7"}</button>
             <button onClick={comecar} className="flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink"><Play size={14} /> Começar bloco {feitos + 1}</button>
           </div>
         )}
       </div>
-      {feitos === 0 && fase.tipo === "parado" && <PreTeste curso={curso} />}
+      {g7 && (
+        <div className="mt-4 h-[78vh] overflow-hidden rounded-md border border-line">
+          <SiteEmbutido id="g7" />
+        </div>
+      )}
+      {feitos === 0 && fase.tipo === "parado" && !g7 && <PreTeste curso={curso} />}
       <div className="mt-4 flex gap-2">
         {Array.from({ length: BLOCOS }, (_, i) => (
           <button key={i} title={i < feitos ? "Desmarcar" : "Marcar como feito"} onClick={() => salvar(i < feitos ? i : i + 1)}
