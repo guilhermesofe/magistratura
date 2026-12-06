@@ -1045,5 +1045,5 @@ pub fn run() {
             vade_mecum::abrir_mapa_juris,
         ])
         .run(tauri::generate_context!())
-        .expect("erro ao iniciar o VerLex");
+        .expect("erro ao iniciar o Prumo");
 }

@@ -115,7 +115,7 @@ pub async fn abrir_vade_mecum(app: AppHandle) -> Result<(), String> {
         return janela.set_focus().map_err(|e| e.to_string());
     }
     WebviewWindowBuilder::new(&app, "vademecum", WebviewUrl::App("index.html#vademecum".into()))
-        .title("Vade Mecum · VerLex")
+        .title("Vade Mecum · Prumo")
         .inner_size(1180.0, 900.0)
         .min_inner_size(760.0, 560.0)
         .build()
@@ -131,7 +131,7 @@ pub async fn abrir_mapa_juris(app: AppHandle) -> Result<(), String> {
         return janela.set_focus().map_err(|e| e.to_string());
     }
     WebviewWindowBuilder::new(&app, "mapajuris", WebviewUrl::App("index.html#mapajuris".into()))
-        .title("Mapa da jurisprudência · VerLex")
+        .title("Mapa da jurisprudência · Prumo")
         .inner_size(1280.0, 860.0)
         .min_inner_size(760.0, 560.0)
         .build()

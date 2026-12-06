@@ -90,7 +90,7 @@ pub async fn abrir_site(app: AppHandle, id: String, url: String) -> Result<(), S
         return janela.set_focus().map_err(|e| e.to_string());
     }
     let mut construtor = WebviewWindowBuilder::new(&app, s.rotulo, WebviewUrl::External(destino))
-        .title(format!("{} · VerLex", s.titulo))
+        .title(format!("{} · Prumo", s.titulo))
         .inner_size(1280.0, 860.0)
         .min_inner_size(800.0, 600.0);
     if let Some(c) = ler_credencial(&id) {

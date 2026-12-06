@@ -225,4 +225,5 @@ Uso pessoal de estudo.
 - Cartão da aula: botões G7 flutuante, Apostila, Vade Mecum, Dizer o Direito, Qconcursos. Painel do site reaberto rápido tenta de novo ("already exists").
 - Cartão da aula: botão "← Voltar ao bloco N". Verificação geral no navegador (Tauri simulado + 163 migrações em SQLite): sem erros.
 - G7 flutuante = janela própria sempre por cima (`video_fora`, rótulo g7-solto). Tela cheia do player de mentira em todos os frames (`tela_cheia.js`): sem piscar a janela.
+- Ícone do app trocado pelo símbolo do Prumo (dourado em fundo escuro, `npx tauri icon`). Títulos de janela, mensagens e pasta de backup dizem Prumo (cofre de senhas segue "VerLex" para não perder logins).
 - Regra: sempre enviar também para a branch do ao-vivo (`ccr-b5a87aa4-n1fyc3-vpz323`).

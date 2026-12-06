@@ -241,7 +241,7 @@ export async function registrarRevisao(item: ItemFila, qualidade: number) {
 
 /** Backup em Documentos: cópia da biblioteca de PDFs + cópia consistente do banco. */
 export async function fazerBackup(): Promise<string> {
-  const pasta = await invoke<string>("preparar_backup", { pasta: `VerLex-backup-${dataLocal()}-${Date.now()}` });
+  const pasta = await invoke<string>("preparar_backup", { pasta: `Prumo-backup-${dataLocal()}-${Date.now()}` });
   await (await db()).execute("VACUUM INTO $1", [await join(pasta, "verlex.db")]);
   return pasta;
 }
@@ -466,7 +466,7 @@ interface PacoteCuriosidades {
 /** Importa (ou reimporta) um pacote de curiosidades e liga cada uma à matéria e às aulas. */
 export async function importarCuriosidades(caminho: string): Promise<{ total: number; comAula: number }> {
   const pacote = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as PacoteCuriosidades;
-  if (pacote.tipo !== "verlex-curiosidades") throw new Error("Este arquivo não é um pacote de curiosidades do VerLex.");
+  if (pacote.tipo !== "verlex-curiosidades") throw new Error("Este arquivo não é um pacote de curiosidades do Prumo.");
   const d = await db();
   const materias = new Map((await listarMaterias()).map((m) => [m.nome, m.id]));
   let comAula = 0;
@@ -556,7 +556,7 @@ const SEM_TRABALHISTA = `q.prova NOT LIKE '%TRT%' AND q.prova NOT LIKE '%TST%' A
 
 export async function importarQuestoes(caminho: string): Promise<{ total: number; comAula: number }> {
   const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as PacoteQuestoes;
-  if (p.tipo !== "verlex-questoes") throw new Error("Este arquivo não é um pacote de questões do VerLex.");
+  if (p.tipo !== "verlex-questoes") throw new Error("Este arquivo não é um pacote de questões do Prumo.");
   const d = await db();
   const materias = new Map((await listarMaterias()).map((m) => [m.nome, m.id]));
   let comAula = 0;
@@ -711,7 +711,7 @@ export async function importarPacoteBiblioteca(caminho: string): Promise<{ ligad
 const CHAVE_IMPORTADOS = "pacotes.importados";
 
 /**
- * Procura na pasta Downloads os pacotes do VerLex ainda não importados e importa sozinho.
+ * Procura na pasta Downloads os pacotes do Prumo ainda não importados e importa sozinho.
  * Devolve um resumo para mostrar ao usuário (ou null se não havia nada novo).
  */
 export async function importarPacotesDoDownloads(): Promise<string | null> {
@@ -751,7 +751,7 @@ export async function importarPacotesDoDownloads(): Promise<string | null> {
   }
   const msgs: string[] = [];
   if (partes.length) msgs.push(`Importado automaticamente da pasta Downloads: ${partes.join(", ")}.`);
-  if (falhas.length) msgs.push(`Não foi possível importar: ${falhas.join("; ")}. Se for download incompleto, baixe o arquivo de novo e reabra o VerLex.`);
+  if (falhas.length) msgs.push(`Não foi possível importar: ${falhas.join("; ")}. Se for download incompleto, baixe o arquivo de novo e reabra o Prumo.`);
   return msgs.length ? msgs.join(" ") : null;
 }
 
@@ -804,7 +804,7 @@ export interface RespostaTreino { id: number; questao_id: number; data: string; 
 
 export async function importarTreino(caminho: string): Promise<{ total: number }> {
   const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; questoes: { chave: string; materia: string; curso: string; aula: number; modo: string; enunciado: string; espelho: string | null; pontos: unknown[]; refs?: string[]; aprofundamento?: unknown[]; tempo?: unknown }[] };
-  if (p.tipo !== "verlex-treino") throw new Error("Este arquivo não é um pacote de treino do VerLex.");
+  if (p.tipo !== "verlex-treino") throw new Error("Este arquivo não é um pacote de treino do Prumo.");
   const d = await db();
   for (const q of p.questoes) {
     await d.execute(
@@ -1176,7 +1176,7 @@ interface PacoteJuris {
 /** Importa (ou atualiza) o catálogo de súmulas, temas e teses; os vínculos entram depois de todas as decisões. */
 export async function importarJuris(caminho: string): Promise<{ total: number; superadas: number }> {
   const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as PacoteJuris;
-  if (p.tipo !== "verlex-juris") throw new Error("Este arquivo não é um pacote de jurisprudência do VerLex.");
+  if (p.tipo !== "verlex-juris") throw new Error("Este arquivo não é um pacote de jurisprudência do Prumo.");
   const d = await db();
   for (const j of p.decisoes) {
     await d.execute(
@@ -1241,7 +1241,7 @@ export async function questoesDaJuris(termos: string[]): Promise<{ id: number; p
   return (await db()).select(`SELECT id, prova, numero FROM questoes WHERE ${cond} ORDER BY prova, numero LIMIT 30`, termos.map((t) => `%${t}%`));
 }
 
-/** Inclui ou edita uma decisão pelo próprio VerLex (a chave é montada do tribunal, tipo e número). */
+/** Inclui ou edita uma decisão pelo próprio Prumo (a chave é montada do tribunal, tipo e número). */
 export async function salvarJuris(j: Omit<Decisao, "id" | "chave"> & { id?: number }): Promise<number> {
   const d = await db();
   const chave = `${j.tribunal}-${j.tipo}-${j.numero}`.toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -1327,7 +1327,7 @@ export interface CasoSentenca { id: string; tribunal: string; ano: number | null
 
 export async function importarSentencas(caminho: string): Promise<number> {
   const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; casos: Omit<CasoSentenca, "feitas">[] };
-  if (p.tipo !== "verlex-sentencas") throw new Error("Este arquivo não é um pacote de sentenças do VerLex.");
+  if (p.tipo !== "verlex-sentencas") throw new Error("Este arquivo não é um pacote de sentenças do Prumo.");
   const d = await db();
   for (const c of p.casos)
     await d.execute(
