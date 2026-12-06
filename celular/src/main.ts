@@ -110,7 +110,7 @@ function desenhar() {
     </header>
 
     ${editando ? `
-      <section class="intro"><h1>Sua rotina</h1><p>Toque na hora para mudar, nos dias para escolher quando avisa, e na chave para ligar ou desligar.</p></section>` : `
+      <section class="intro"><h1>Sua rotina</h1></section>` : `
       <section class="intro">
         <div class="data">${esc(data)}</div>
         <h1>${saudacao(agora.getHours())}.</h1>

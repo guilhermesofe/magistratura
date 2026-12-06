@@ -31,7 +31,7 @@ export default function InfoInstrumento({ decisao, escuro = false, lado = "esque
           {i.cabimento.map((c, k) => <span key={k} className="mt-0.5 block pl-3 -indent-3">• {c}</span>)}
           <span className={`mt-2 block text-[10.5px] font-semibold uppercase tracking-wide ${escuro ? "text-[#9aa4b2]" : "text-ink-3"}`}>Efeitos</span>
           <span className="block">{i.efeitos}</span>
-          {fixo && <span className={`mt-2 block text-[11px] ${escuro ? "text-[#9aa4b2]" : "text-ink-3"}`}>Clique no i de novo para fechar.</span>}
+          
         </span>
       )}
     </span>

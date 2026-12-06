@@ -48,7 +48,6 @@ export default function GuiaSentenca({ tipo, onInserir, compacto = false }: { ti
             </div>
           </div>
         ))}
-        {parte === "comecos" && <p className="mt-1 text-[11.5px] text-ink-3">{onInserir ? "Clique para inserir onde está o cursor; troque o que estiver entre colchetes." : "Abra um caso para inserir com um clique. Passe o mouse para ver o texto."}</p>}
         {parte === "conectivos" && CONECTIVOS.map((c) => (
           <div key={c.funcao} className="mb-1.5 flex flex-wrap items-center gap-1.5">
             <span className="w-44 shrink-0 text-[12px] text-ink-3">{c.funcao}</span>

@@ -147,7 +147,6 @@ export default function MapaMental({ itemId, tema, onErro }: { itemId: number; t
             })}
           </g>
         </svg>
-        <p className="pointer-events-none absolute bottom-2 left-3 text-[11px] text-ink-3">Duplo clique edita (Shift+Enter quebra linha) · Tab cria galho · Delete apaga · arraste o fundo para mover · roda do mouse: zoom</p>
       </div>
     </div>
   );

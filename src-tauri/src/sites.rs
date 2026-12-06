@@ -196,7 +196,7 @@ pub async fn video_fora(app: AppHandle, url: String) -> Result<(), String> {
         return janela.set_focus().map_err(|e| e.to_string());
     }
     let mut construtor = WebviewWindowBuilder::new(&app, "g7-solto", WebviewUrl::External(destino))
-        .title("G7 · Prumo (sempre por cima)")
+        .title("G7 · Prumo")
         .inner_size(560.0, 380.0)
         .min_inner_size(280.0, 180.0)
         .always_on_top(true)

@@ -86,7 +86,6 @@ export default function MontarObras({ materia: m0, curso: c0, aula: a0, onFechar
               {todas.map((t) => <option key={`${t.materia}|${t.curso}|${t.aula}`} value={`${t.materia}|${t.curso ?? ""}|${t.aula}`}>{t.materia} · {t.curso} · aula {t.aula}</option>)}
             </select>
           </div>
-          <p className="text-[13px] text-ink-3">Arraste cada item da apostila para uma obra (ou clique no item e depois na obra). Escreva como cada obra vai ser.</p>
         </div>
         <button onClick={onFechar} className="flex items-center gap-1 rounded-md border border-line px-3 py-2 text-[13px]"><X size={14} /> Fechar</button>
       </header>
