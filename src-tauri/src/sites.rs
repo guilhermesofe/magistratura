@@ -100,6 +100,7 @@ pub async fn painel_site(app: AppHandle, id: String, url: String, x: f64, y: f64
     let posicao = LogicalPosition::new(x, y);
     let tamanho = LogicalSize::new(largura.max(50.0), altura.max(50.0));
     if let Some(painel) = app.get_webview(&rotulo) {
+        let _ = painel.show();
         painel.set_position(posicao).map_err(|e| e.to_string())?;
         return painel.set_size(tamanho).map_err(|e| e.to_string());
     }
@@ -124,7 +125,13 @@ pub async fn painel_site(app: AppHandle, id: String, url: String, x: f64, y: f64
 pub fn fechar_painel_site(app: AppHandle, id: String) -> Result<(), String> {
     site(&id)?;
     match app.get_webview(&format!("painel-{id}")) {
-        Some(painel) => painel.close().map_err(|e| e.to_string()),
+        Some(painel) => {
+            // No Windows o close() do quadro às vezes não some da tela: antes, tira o site da frente
+            let _ = painel.set_position(LogicalPosition::new(-10000.0, -10000.0));
+            let _ = painel.set_size(LogicalSize::new(1.0, 1.0));
+            let _ = painel.hide();
+            painel.close().map_err(|e| e.to_string())
+        }
         None => Ok(()),
     }
 }
