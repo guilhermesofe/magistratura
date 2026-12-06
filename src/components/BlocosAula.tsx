@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { Check, Coffee, Pause, Play, PlayCircle, X } from "lucide-react";
 import { lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, salvarPreferencia, type PdfDaBiblioteca } from "../db";
@@ -37,6 +37,8 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
     salvarPreferencia("aula.apostila", String(a.id)).catch(() => {});
     setPdfs(null); setG7(false); setApostila(a);
   };
+  // Função estável: o relógio do bloco redesenha a tela a cada segundo e, sem isso, a apostila recarregava (piscava)
+  const carregarApostila = useCallback(() => (apostila ? lerArquivo(apostila) : Promise.reject("nenhuma apostila")), [apostila]);
   const [ultimaApostila, setUltimaApostila] = useState<number | null>(null);
   useEffect(() => { lerPreferencia("aula.apostila").then((v) => v && setUltimaApostila(Number(v))).catch(() => {}); }, [apostila]);
   const [recarga, setRecarga] = useState(0); // muda a chave do G7 para recriá-lo com o login novo
@@ -165,7 +167,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
         </div>, document.body)}
       {apostila && (
         <Leitor arquivo={apostila} titulo={[apostila.materia, apostila.curso, apostila.aula != null ? `Aula ${apostila.aula}` : null, apostila.titulo].filter(Boolean).join(" · ")}
-          carregar={() => lerArquivo(apostila)} onAbrirFora={() => {}} paineisIniciais={["g7"]}
+          carregar={carregarApostila} onAbrirFora={() => {}} paineisIniciais={["g7"]}
           onFechar={() => { setApostila(null); setG7(true); }} />
       )}
       {feitos === 0 && fase.tipo === "parado" && !g7 && <PreTeste curso={curso} />}
