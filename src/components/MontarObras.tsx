@@ -1,6 +1,7 @@
 // Prumo — montar as obras: arraste os itens da apostila para as obras, descreva cada obra e use o preparador.
 import { useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
+import { openUrl } from "@tauri-apps/plugin-opener";
 import { ClipboardCopy, Plus, Trash2, Wand2, X } from "lucide-react";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { PRONTOS } from "../palacio";
@@ -166,8 +167,8 @@ export default function MontarObras({ materia: m0, curso: c0, aula: a0, onFechar
               ))}
             </div>
             <div className="mt-4 flex flex-wrap items-center gap-3">
-              <button onClick={() => copiar("gemini", pedidoParaGemini(prep, nomeAula))}
-                className="flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink"><ClipboardCopy size={14} /> {copiado === "gemini" ? "Copiado! Cole no Gemini" : "Copiar para Gemini"}</button>
+              <button onClick={() => copiar("gemini", pedidoParaGemini(prep, nomeAula)).then(() => openUrl("https://gemini.google.com/app").catch(() => window.open("https://gemini.google.com/app", "_blank")))}
+                className="flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink"><ClipboardCopy size={14} /> {copiado === "gemini" ? "Copiado! No Gemini, aperte Ctrl+V" : "Copiar e abrir o Gemini"}</button>
               <button onClick={() => copiar("claude", pedidoParaClaude(prep, nomeAula))}
                 className="flex items-center gap-1.5 rounded-md border border-line px-3 py-2 text-[13px] text-ink-2"><ClipboardCopy size={14} /> {copiado === "claude" ? "Copiado! Cole no chat do Claude" : "Pedir ajuda ao Claude"}</button>
               <span className="text-[12.5px] text-ink-3">Tudo é salvo sozinho.</span>
