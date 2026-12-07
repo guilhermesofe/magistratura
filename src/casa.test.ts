@@ -25,7 +25,7 @@ describe("tarefas da casa", () => {
     expect(ids(casaPendente("2026-12-07", {}, { louca: "2026-12-07" }))).not.toContain("louca");
   });
   it("contas no dia 1, mensal no 1º sábado, dentista em jan e jul", () => {
-    expect(ids(casaPendente("2027-01-01", {}))).toEqual(expect.arrayContaining(["conta-aluguel", "grama"]));
+    expect(ids(casaPendente("2027-01-01", {}))).toEqual(expect.arrayContaining(["grama"]));
     const sab = TAREFAS_CASA.find((t) => t.id === "geladeira-dentro")!;
     expect(vence(sab.regra, "2027-01-02")).toBe(true);
     expect(vence(sab.regra, "2027-01-09")).toBe(false);

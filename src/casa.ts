@@ -56,13 +56,8 @@ export const TAREFAS_CASA: TarefaCasa[] = [
   { id: "tapetes", titulo: "Lavar os tapetes", turno: "noite", regra: { t: "quinzenal", dia: 4 } },
   { id: "portas", titulo: "Limpar portas e interruptores", turno: "noite", regra: { t: "quinzenal", dia: 5 } },
   { id: "jimmy-banho", titulo: "Jimmy: banho", turno: "noite", regra: { t: "quinzenal", dia: 6 } },
-  // Todo mês, no dia 1
+  // Todo mês, no dia 1 (as contas ficam em Contas, com o vencimento de cada uma)
   { id: "grama", titulo: "Pedir ao Zé Carlos para podar a grama", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
-  { id: "conta-agua", titulo: "Pagar a água (Copasa)", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
-  { id: "conta-luz", titulo: "Pagar a luz (Energisa)", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
-  { id: "conta-internet", titulo: "Pagar a internet (Rio Cable)", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
-  { id: "conta-g7", titulo: "Pagar o boleto do G7 Jurídico", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
-  { id: "conta-aluguel", titulo: "Pagar o aluguel (Marcelino)", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
   // Todo mês, no 1º sábado
   { id: "geladeira-dentro", titulo: "Geladeira por dentro", turno: "noite", regra: SAB1 },
   { id: "vidros", titulo: "Janelas e vidros", turno: "noite", regra: SAB1 },
