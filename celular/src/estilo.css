@@ -7,14 +7,13 @@
   --sombra: 0 1px 2px rgba(27, 31, 41, .05), 0 8px 24px rgba(27, 31, 41, .06);
   color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
+/* Tema escuro: escolhido no menu (claro, escuro ou automático pelo horário) */
+:root[data-tema="escuro"] {
     --papel: #12151c; --superficie: #1a1e27; --afundado: #232835; --linha: #2c3240;
     --tinta: #ede8dc; --tinta-2: #b9b4a6; --tinta-3: #7d7a70;
     --latao: #c9a463; --latao-claro: #dcbc83; --latao-fundo: #2b2618;
     --sombra: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
     color-scheme: dark;
-  }
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html { background: var(--papel); }
@@ -107,9 +106,9 @@ h1, h2, .logo, .grande, .oque { font-family: "Newsreader Variable", Georgia, ser
 .barra button { border-radius: 16px; padding: 15px 18px; font-weight: 600; font-size: 15.5px; border: 1px solid var(--linha); }
 .barra .sec { background: var(--superficie); color: var(--tinta-2); }
 .barra .pri { flex: 1; background: var(--tinta); color: var(--papel); border-color: var(--tinta); box-shadow: 0 8px 20px rgba(27, 31, 41, .22); }
-@media (prefers-color-scheme: dark) { .barra .pri { background: var(--latao); border-color: var(--latao); color: #15120a; } }
+[data-tema="escuro"] .barra .pri { background: var(--latao); border-color: var(--latao); color: #15120a; }
 button:active { transform: scale(.98); }
-@media (prefers-color-scheme: dark) { .destaque { border: 1px solid #2c3240; background: radial-gradient(120% 90% at 100% 0%, #2a3142 0%, #1d2230 60%, #191d28 100%); } }
+[data-tema="escuro"] .destaque { border: 1px solid #2c3240; background: radial-gradient(120% 90% at 100% 0%, #2a3142 0%, #1d2230 60%, #191d28 100%); }
 
 /* Hoje no Prumo (vem do PC) */
 .secao { margin: 28px 0 -14px 2px; font: 600 13px/1 "Instrument Sans Variable", system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-3); }
@@ -199,3 +198,11 @@ button { transition: transform .12s ease, background .2s, opacity .2s; }
 .pavs { margin: 10px 0 0; padding-left: 20px; font-size: 14px; line-height: 1.6; color: var(--tinta-2); }
 .construir { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--linha); font-size: 13px; color: var(--tinta-3); }
 .periodo > .cartao { margin-top: 0; }
+
+/* Escolha do tema (menu) */
+.gav-tema { margin: auto 10px 0; }
+.gav-tema .rot-tema { font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--tinta-3); margin-bottom: 8px; }
+.temas { display: flex; gap: 6px; padding: 4px; border-radius: 14px; background: var(--afundado); }
+.temas button { flex: 1; border: 0; border-radius: 10px; padding: 9px 4px; font-size: 13px; background: transparent; color: var(--tinta-2); }
+.temas button.sim { background: var(--superficie); color: var(--tinta); font-weight: 600; box-shadow: 0 1px 3px rgba(0, 0, 0, .15); }
+html { transition: background .4s; }

@@ -9,6 +9,16 @@ import * as sync from "./sync";
 import { impactFeedback } from "@tauri-apps/plugin-haptics";
 import { invoke } from "@tauri-apps/api/core";
 
+/** Tema: claro, escuro ou automático (claro das 6h às 18h, escuro à noite). */
+type Tema = "auto" | "claro" | "escuro";
+const temaEscolhido = (): Tema => (localStorage.getItem("prumo.tema") as Tema) || "auto";
+function aplicarTema() {
+  const t = temaEscolhido(), h = new Date().getHours();
+  const escuro = t === "escuro" || (t === "auto" && (h < 6 || h >= 18));
+  document.documentElement.dataset.tema = escuro ? "escuro" : "claro";
+}
+aplicarTema();
+
 /** Vibração curta ao tocar (sensação de app nativo); em navegador comum não faz nada. */
 const vibrar = (forca: "light" | "medium" | "heavy" = "light") => { impactFeedback(forca).catch(() => {}); };
 /** O widget da tela inicial lê este arquivo: a rotina ativa (ele calcula o próximo) e a aula do dia. */
@@ -234,6 +244,9 @@ function gaveta() {
       ${item("cartoes", "Flashcards", '<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>')}
       ${item("rotina", "Editar rotina e avisos", '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6M22 6l-3-3"/>')}
       ${item("pc", "Ligação com o PC", '<rect x="2" y="4" width="14" height="10" rx="1.5"/><path d="M6 18h6M9 14v4"/><rect x="18" y="8" width="4" height="10" rx="1"/>')}
+      <div class="gav-tema"><div class="rot-tema">Visual</div><div class="temas">
+        ${([["auto", "Dia e noite"], ["claro", "Claro"], ["escuro", "Escuro"]] as const).map(([id, nome]) => `<button data-tema="${id}" class="${temaEscolhido() === id ? "sim" : ""}">${nome}</button>`).join("")}
+      </div></div>
     </nav>`;
 }
 
@@ -310,6 +323,9 @@ function desenhar() {
 `;
 
   document.getElementById("menu")!.onclick = () => { menuAberto = true; vibrar("light"); desenhar(); };
+  document.querySelectorAll<HTMLButtonElement>("button[data-tema]").forEach((el) => {
+    el.onclick = () => { localStorage.setItem("prumo.tema", el.dataset.tema!); aplicarTema(); vibrar(); desenhar(); };
+  });
   document.getElementById("fundo")?.addEventListener("click", () => { menuAberto = false; desenhar(); });
   document.querySelectorAll<HTMLButtonElement>("button[data-ir]").forEach((el) => {
     el.onclick = () => {
@@ -382,4 +398,4 @@ sincronizar();
 setInterval(() => sincronizar(), 30_000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
 // Atualiza o "próximo" a cada minuto, sem atrapalhar quem está editando um horário
-setInterval(() => { if (document.activeElement === document.body) desenhar(); }, 60_000);
+setInterval(() => { aplicarTema(); if (document.activeElement === document.body) desenhar(); }, 60_000);
