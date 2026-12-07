@@ -122,11 +122,26 @@ function eventos(pc: sync.ResumoPc | null) {
 }
 
 const SESSAO = /^Sessões do Arthur/;
+/** Seg 18h–21h, qui 19h, sex 9h30, sáb 9h (1h): próximos 14 dias. */
+function sessoesPadrao() {
+  const fixas: Record<number, [string, number]> = { 1: ["18:00", 180], 4: ["19:00", 60], 5: ["09:30", 60], 6: ["09:00", 60] };
+  const out: { titulo: string; data: string; hora: string | null; local: string | null; duracao?: number }[] = [];
+  for (let i = 0; i < 14; i++) {
+    const d = new Date(); d.setDate(d.getDate() + i);
+    const f = fixas[d.getDay()]; if (!f) continue;
+    const data = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    out.push({ titulo: "Sessões do Arthur", data, hora: f[0], local: null, duracao: f[1] });
+  }
+  return out;
+}
 const hhmm = (d: Date) => `${String(d.getHours()).padStart(2, "0")}h${String(d.getMinutes()).padStart(2, "0")}`;
 /** Sessões do Arthur que ainda não acabaram (início e fim como datas). */
 function sessoesDoArthur(pc: sync.ResumoPc | null) {
   const agora = new Date();
-  return (pc?.compromissos ?? []).filter((c) => SESSAO.test(c.titulo) && c.hora).map((c) => {
+  // Sem as sessões vindas do PC (PC ainda não atualizado), usa o horário fixo da semana
+  let lista = (pc?.compromissos ?? []).filter((c) => SESSAO.test(c.titulo) && c.hora);
+  if (!lista.length) lista = sessoesPadrao();
+  return lista.map((c) => {
     const [a, mm, d] = c.data.split("-").map(Number); const [h, m] = c.hora!.split(":").map(Number);
     const ini = new Date(a, mm - 1, d, h, m);
     return { ini, fim: new Date(ini.getTime() + (c.duracao ?? 60) * 60_000) };
