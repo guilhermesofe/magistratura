@@ -6,6 +6,7 @@ import { dataLocal } from "./sm2";
 import { somarDias } from "./vida";
 import { anotarEntrada, compromissosDe, concluirTarefa, contasAbertas, tarefasAbertas } from "./vidaDb";
 import { reais } from "./vida";
+import { adiarCasa, casaDoDia, marcarCasa } from "./casaDb";
 import { linkValido, novidadesDoCelular, semNumeroDaAula, type Acao, type ArquivoSync, type ResumoPc } from "./sync";
 
 export const CHAVE_LINK = "sync.link";
@@ -23,11 +24,13 @@ async function resumo(recebidos: string[], feitasRecebidas: number[]): Promise<R
   const cartoes = await (await db()).select<{ id: number; frente: string; verso: string; materia: string; aula: number | null }[]>(
     `SELECT c.id, c.frente, c.verso, m.nome AS materia, i.aula FROM cartoes c JOIN itens i ON i.id = c.item_id JOIN materias m ON m.id = i.materia_id
       ORDER BY (c.erros - c.acertos) DESC, c.ultima IS NOT NULL, c.ultima, c.id LIMIT 40`).catch(() => []);
+  const casa = await casaDoDia(hoje).catch(() => []);
   const contas = (await contasAbertas().catch(() => [])).filter((c) => c.vencimento <= somarDias(hoje, 14));
   return {
     data: hoje,
     aula: prox ? { id: prox.id, titulo: semNumeroDaAula(prox.titulo), materia: prox.materia, curso: prox.curso ?? curso, aula: prox.aula ?? 0, blocos } : null,
     revisoes: [...ciclo.vencidas, ...ciclo.novas].map((a) => ({ id: a.item_id, texto: `${a.materia} · Aula ${a.aula}${semNumeroDaAula(a.titulo ?? "") ? ` · ${semNumeroDaAula(a.titulo ?? "")}` : ""}` })),
+    casa,
     cartoes: cartoes.map((c) => ({ id: c.id, frente: c.frente, verso: c.verso, aula: `${c.materia}${c.aula != null ? ` · Aula ${c.aula}` : ""}` })),
     contas: contas.map((c) => ({ id: c.id, nome: c.nome, vencimento: c.vencimento, valor: c.valor_centavos != null ? reais(c.valor_centavos) : null })),
     tarefas: tarefas.map((t) => ({ id: t.id, titulo: t.titulo, data: t.data, minutos: t.minutos })),
@@ -73,6 +76,11 @@ async function aplicar(a: Acao) {
     await salvarPreferencia(chave, String(n));
     await salvarPreferencia(`aula.blocos.${dataLocal()}`, String(n));
     if (n >= 5) await concluirInedita(a.id);
+  } else if (a.tipo === "casa") {
+    const hoje = dataLocal();
+    const feita = (await casaDoDia(hoje)).find((t) => t.id === a.chave)?.feito;
+    if ((a.op === "fiz" && !feita) || (a.op === "desfiz" && feita)) await marcarCasa(a.chave, hoje);
+    else if (a.op === "adiar" && !feita) await adiarCasa(a.chave, hoje);
   } else if (a.tipo === "cartao") {
     await responderCartao(a.id, a.acertou);
   } else {

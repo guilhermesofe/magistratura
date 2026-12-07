@@ -97,11 +97,11 @@ export default function App() {
     }
   }, []);
 
-  // Celular: sincroniza pelo Google Drive sozinho: ao abrir, a cada 2 minutos e ao voltar para a janela (silencioso se não houver link)
+  // Celular: sincroniza pelo Google Drive sozinho: ao abrir, a cada 30 segundos e ao voltar para a janela (silencioso se não houver link)
   useEffect(() => {
     const vai = () => sincronizar().then((r) => { if (r?.chegaram) { setAviso(`${r.chegaram} novidade(s) do celular na Caixa de entrada.`); recarregar(); } }).catch(() => {});
     vai();
-    const t = setInterval(vai, 2 * 60_000);
+    const t = setInterval(vai, 30_000);
     window.addEventListener("focus", vai);
     return () => { clearInterval(t); window.removeEventListener("focus", vai); };
   }, [recarregar]);

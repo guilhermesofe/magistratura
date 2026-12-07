@@ -131,6 +131,23 @@ function cartaoAula(pc: sync.ResumoPc, hora?: string) {
     <div class="linha-aula"><span>${fim ? "Aula concluída" : `Bloco ${vistos + 1} de 5`}</span>
       ${!fim && pc.aula.id ? `<button id="bloco" class="bt-bloco">Bloco feito</button>` : ""}</div>`;
 }
+const TURNOS = [["manha", "Manhã", "8h30"], ["almoco", "Almoço", "12h"], ["noite", "Noite", "20h"]] as const;
+function casaHtml(pc: sync.ResumoPc) {
+  const lista = sync.casaAgora(pc);
+  if (!lista.length) return "";
+  const fds = [0, 6].includes(new Date().getDay());
+  const n = new Date(), hoje = `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`;
+  const feitas = lista.filter((t) => t.feito).length;
+  return `<section class="periodo"><h2>Casa hoje · ${feitas}/${lista.length}</h2>${TURNOS.map(([id, nome, hora]) => {
+    const itens = lista.filter((t) => t.turno === id);
+    if (!itens.length) return "";
+    const rot = id === "noite" && fds ? "Tarde · 15h" : `${nome} · ${hora}`;
+    return `<div class="turno">${rot}</div><ul>${itens.map((t) => `<li class="item ${t.feito ? "feita" : ""}">
+      <button class="marcar ${t.feito ? "sim" : ""}" data-casa="${t.id}" data-op="${t.feito ? "desfiz" : "fiz"}" aria-label="Fiz"></button>
+      <div class="corpo"><div class="nome">${esc(t.titulo)}</div>${!t.feito && t.desde < hoje ? `<div class="extra atraso">desde ${DATA_CURTA(t.desde)}</div>` : ""}</div>
+      ${t.feito ? "" : `<button class="nao-fiz" data-casa="${t.id}" data-op="adiar">Não fiz</button>`}</li>`).join("")}</ul>`;
+  }).join("")}</section>`;
+}
 const textoRev = (r: { id: number; texto: string } | string) => (typeof r === "string" ? r : r.texto);
 function painelPc(aulaNoTopo: boolean) {
   const pc = sync.resumo(), feitas = new Set(sync.feitas()), fila = sync.pendentes();
@@ -146,6 +163,7 @@ function painelPc(aulaNoTopo: boolean) {
     ${pc.aula && !aulaNoTopo ? `<section class="cartao">${cartaoAula(pc)}</section>` : ""}
     ${revs.length ? `<section class="periodo"><h2>Revisões de hoje · ${revs.length}</h2><ul>${revs.map((r) => `<li class="item"><div class="corpo"><div class="nome">${esc(textoRev(r))}</div>
       ${typeof r === "string" ? "" : `<div class="rev-bts"><button class="rev ok" data-r="${r.id}" data-l="1">Lembrei</button><button class="rev" data-r="${r.id}" data-l="0">Esqueci</button></div>`}</div></li>`).join("")}</ul></section>` : ""}
+    ${casaHtml(pc)}
     ${tarefas.length ? `<section class="periodo"><h2>Tarefas</h2><ul>${tarefas.map((t) => `<li class="item"><button class="marcar" data-t="${t.id}" aria-label="Feita"></button><div class="corpo"><div class="nome">${esc(t.titulo)}</div><div class="extra">${t.minutos} min${t.data ? ` · ${DATA_CURTA(t.data)}` : ""}</div></div></li>`).join("")}</ul></section>` : ""}
     ${pc.compromissos.length || pc.contas?.length ? `<section class="periodo"><h2>Próximos dias</h2><ul>
       ${pc.compromissos.slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.data)}</div><div class="corpo"><div class="nome">${esc(c.titulo)}</div>${c.hora || c.local ? `<div class="extra">${[c.hora, c.local].filter(Boolean).map((x) => esc(x!)).join(" · ")}</div>` : ""}</div></li>`).join("")}
@@ -299,6 +317,9 @@ function desenhar() {
     if (!el.value.trim()) return;
     sync.anotar(el.value); vibrar(); aviso = { tipo: "ok", texto: "Anotado. Vai para a Caixa de entrada do PC." }; desenhar(); sincronizar();
   });
+  document.querySelectorAll<HTMLButtonElement>("button[data-casa]").forEach((el) => {
+    el.onclick = () => { sync.registrar({ tipo: "casa", chave: el.dataset.casa!, op: el.dataset.op as "fiz" | "desfiz" | "adiar" }); vibrar(el.dataset.op === "fiz" ? "medium" : "light"); desenhar(); sincronizar(); };
+  });
   document.getElementById("cartao")?.addEventListener("click", () => { virado = !virado; vibrar(); desenhar(); });
   document.querySelectorAll<HTMLButtonElement>("button[data-fc]").forEach((el) => {
     el.onclick = () => {
@@ -347,7 +368,7 @@ setTimeout(() => { const a = document.getElementById("abertura"); if (a) { a.cla
 // Liga os avisos sozinho na primeira vez (o Android pede a permissão uma vez)
 if (!localStorage.getItem("prumo.ativado") || alterado) ativar(true);
 sincronizar();
-setInterval(() => sincronizar(), 2 * 60_000);
+setInterval(() => sincronizar(), 30_000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
 // Atualiza o "próximo" a cada minuto, sem atrapalhar quem está editando um horário
 setInterval(() => { if (document.activeElement === document.body) desenhar(); }, 60_000);

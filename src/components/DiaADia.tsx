@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
 import { Check, ChevronDown, ChevronRight, Flame, Inbox, Plus, Trash2 } from "lucide-react";
 import { dataLocal } from "../sm2";
-import { casaDoDia } from "../casa";
-import { lerPreferencia, salvarPreferencia } from "../db";
+import { horaDoTurno, type Turno } from "../casa";
+import { adiarCasa, casaDoDia, marcarCasa, type CasaDoDia } from "../casaDb";
+import { sincronizar } from "../syncDb";
 import { diasAte, duracao, inicioDaSemana, interpretar, minutos, passosPara, reais, sequencia, somarDias, deIso, cabeNoDia, type Sugestao } from "../vida";
 import {
   anotarEntrada, compromissosDe, concluirTarefa, contasAbertas, estadosDosDias, excluirTarefa, lerHoraParar, lerMetaFoco, listarEntrada,
@@ -225,20 +226,36 @@ function NovoItem({ placeholder, onAdd }: { placeholder: string; onAdd: (t: stri
 
 const Vazio = ({ children }: { children: React.ReactNode }) => <p className="py-2 text-[13px] text-ink-3">{children}</p>;
 
-/** Casa hoje (19h30): exatamente o que fazer no dia, do plano do planner. Marcas salvas por dia. */
+/** Casa hoje: tarefas por turno; o que não for feito passa para o dia seguinte. Marca e sincroniza com o celular na hora. */
 export function CasaHoje({ hoje, onErro }: { hoje: string; onErro: (e: string) => void }) {
-  const lista = casaDoDia(hoje);
-  const chave = `casa.${hoje}`;
-  const [feitos, setFeitos] = useState<string[]>([]);
-  useEffect(() => { lerPreferencia(chave).then((v) => setFeitos(v ? JSON.parse(v) : [])).catch(() => {}); }, [chave]);
-  const marcar = (t: string) => {
-    const novo = feitos.includes(t) ? feitos.filter((x) => x !== t) : [...feitos, t];
-    setFeitos(novo);
-    salvarPreferencia(chave, JSON.stringify(novo)).catch((e) => onErro(String(e)));
-  };
+  const [lista, setLista] = useState<CasaDoDia[]>([]);
+  const carregar = () => casaDoDia(hoje).then(setLista).catch((e) => onErro(String(e)));
+  useEffect(() => { carregar(); const t = setInterval(carregar, 30_000); return () => clearInterval(t); }, [hoje]);
+  const fazer = (p: Promise<unknown>) => p.then(carregar).then(() => sincronizar().catch(() => {})).catch((e) => onErro(String(e)));
+  const turnos: Turno[] = ["manha", "almoco", "noite"];
+  const feitas = lista.filter((t) => t.feito).length;
   return (
-    <Bloco titulo="Casa hoje" extra={`19h30 · ${feitos.filter((f) => lista.includes(f)).length}/${lista.length}`}>
-      {lista.map((t) => <Linha key={t} feito={feitos.includes(t)} onMarcar={() => marcar(t)}>{t}</Linha>)}
+    <Bloco titulo="Casa hoje" extra={`${feitas}/${lista.length}`}>
+      {turnos.map((tu) => {
+        const itens = lista.filter((t) => t.turno === tu);
+        if (!itens.length) return null;
+        const h = horaDoTurno(tu, hoje);
+        return (
+          <div key={tu} className="mb-2">
+            <div className="mt-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-3">{h.rotulo} · {h.hora.replace(":", "h")}</div>
+            {itens.map((t) => (
+              <div key={t.id} className="flex items-center gap-2">
+                <div className="min-w-0 flex-1">
+                  <Linha feito={t.feito} onMarcar={() => fazer(marcarCasa(t.id, hoje))}>
+                    {t.titulo}{t.desde < hoje && !t.feito && <span className="ml-2 text-[11.5px] font-semibold text-brass">desde {t.desde.slice(8, 10)}/{t.desde.slice(5, 7)}</span>}
+                  </Linha>
+                </div>
+                {!t.feito && <button onClick={() => fazer(adiarCasa(t.id, hoje))} className="shrink-0 rounded border border-line px-2 py-0.5 text-[11.5px] text-ink-3 hover:text-ink">Não fiz</button>}
+              </div>
+            ))}
+          </div>
+        );
+      })}
     </Bloco>
   );
 }

@@ -3,6 +3,7 @@ export interface ResumoPc {
   data: string; em?: string;
   aula: { id?: number; titulo: string; materia: string; curso: string; aula: number; blocos: number } | null;
   revisoes: ({ id: number; texto: string } | string)[];
+  casa?: { id: string; titulo: string; turno: "manha" | "almoco" | "noite"; desde: string; feito: boolean }[];
   cartoes?: { id: number; frente: string; verso: string; aula: string }[];
   contas?: { id: number; nome: string; vencimento: string; valor: string | null }[];
   tarefas: { id: number; titulo: string; data: string | null; minutos: number }[];
@@ -11,7 +12,8 @@ export interface ResumoPc {
 }
 export interface Entrada { uid: string; texto: string; em: string }
 export type Acao = { uid: string; tipo: "bloco"; id: number } | { uid: string; tipo: "revisao"; id: number; lembrou: boolean }
-  | { uid: string; tipo: "cartao"; id: number; acertou: boolean };
+  | { uid: string; tipo: "cartao"; id: number; acertou: boolean }
+  | { uid: string; tipo: "casa"; chave: string; op: "fiz" | "desfiz" | "adiar" };
 const uid = () => `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
 
 const L = localStorage;
@@ -63,3 +65,15 @@ export async function sincronizar(): Promise<ResumoPc | null> {
 
 export const offline = () => !!L.getItem("prumo.sync.offline");
 export const ultimo = () => L.getItem("prumo.sync.ultimo");
+
+/** Casa de hoje já com o que foi marcado aqui e ainda não chegou ao PC. */
+export function casaAgora(pc: ResumoPc) {
+  const lista = (pc.casa ?? []).map((t) => ({ ...t, adiada: false }));
+  for (const a of acoes()) {
+    if (a.tipo !== "casa") continue;
+    const t = lista.find((x) => x.id === a.chave);
+    if (!t) continue;
+    if (a.op === "fiz") t.feito = true; else if (a.op === "desfiz") t.feito = false; else t.adiada = true;
+  }
+  return lista.filter((t) => !t.adiada);
+}

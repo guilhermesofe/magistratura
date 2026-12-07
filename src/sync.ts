@@ -8,6 +8,8 @@ export interface ResumoPc {
   revisoes: { id: number; texto: string }[];
   /** Flashcards para treinar no celular (os mais errados e os nunca treinados primeiro). */
   cartoes: { id: number; frente: string; verso: string; aula: string }[];
+  /** Casa hoje: pendentes (com a data de quando venceu) e as já feitas hoje. */
+  casa: { id: string; titulo: string; turno: "manha" | "almoco" | "noite"; desde: string; feito: boolean }[];
   /** Contas a vencer nos próximos 14 dias (para os avisos do celular). */
   contas: { id: number; nome: string; vencimento: string; valor: string | null }[];
   tarefas: { id: number; titulo: string; data: string | null; minutos: number }[];
@@ -19,7 +21,8 @@ export interface ResumoPc {
 }
 /** Ações feitas no celular: bloco da aula assistido, revisão feita (lembrou bem ou não). */
 export type Acao = { uid: string; tipo: "bloco"; id: number } | { uid: string; tipo: "revisao"; id: number; lembrou: boolean }
-  | { uid: string; tipo: "cartao"; id: number; acertou: boolean };
+  | { uid: string; tipo: "cartao"; id: number; acertou: boolean }
+  | { uid: string; tipo: "casa"; chave: string; op: "fiz" | "desfiz" | "adiar" };
 export interface ParteCelular { entradas?: { uid: string; texto: string; em: string }[]; feitas?: number[]; acoes?: Acao[] }
 export interface ArquivoSync { pc?: ResumoPc & { em?: string }; celular?: ParteCelular & { em?: string }; erro?: string }
 
@@ -28,7 +31,8 @@ export function novidadesDoCelular(c: ParteCelular | undefined, recebidos: strin
   const ja = new Set(recebidos), jaF = new Set(feitasRecebidas);
   const entradas = (c?.entradas ?? []).filter((e) => e.uid && e.texto?.trim() && !ja.has(e.uid));
   const feitas = [...new Set(c?.feitas ?? [])].filter((id) => Number.isInteger(id) && !jaF.has(id));
-  const acoes = (c?.acoes ?? []).filter((a) => a.uid && !ja.has(a.uid) && Number.isInteger(a.id) && ["bloco", "revisao", "cartao"].includes(a.tipo));
+  const acoes = (c?.acoes ?? []).filter((a) => a.uid && !ja.has(a.uid) &&
+    (a.tipo === "casa" ? typeof a.chave === "string" : ["bloco", "revisao", "cartao"].includes(a.tipo) && Number.isInteger(a.id)));
   return {
     entradas, feitas, acoes,
     recebidos: [...recebidos, ...entradas.map((e) => e.uid), ...acoes.map((a) => a.uid)].slice(-300),
