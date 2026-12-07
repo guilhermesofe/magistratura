@@ -47,6 +47,11 @@
   .tile:hover .handle { display: block; }
   #viewer { position: fixed; inset: 0; background: rgba(0,0,0,.92); display: none; align-items: center; justify-content: center; z-index: 50; }
   #viewer img { max-width: 95vw; max-height: 95vh; }
+  body.cheia header, body.cheia #dica, body.cheia #audios { display: none; }
+  body.cheia #grid { min-height: 100vh; }
+  #sairFs { display: none; position: fixed; top: 10px; right: 10px; z-index: 40; opacity: .5; }
+  #sairFs:hover { opacity: 1; }
+  body.cheia #sairFs { display: block; }
 </style>
 </head>
 <body>
@@ -57,6 +62,7 @@
   <input id="urlIn" placeholder="Link de imagem ou vídeo + Enter" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px">
   <div class="ctrl">Tamanho base <input type="range" id="cellSize" min="100" max="600" value="260"></div>
   <div class="ctrl">Espaço <input type="range" id="gapSize" min="0" max="30" value="6"></div>
+  <button id="fsBtn">⛶ Tela cheia</button>
   <button id="shuffleBtn">🔀 Embaralhar</button>
   <button id="clearBtn">🗑️ Limpar</button>
   <div id="audioBar">
@@ -73,6 +79,7 @@
 </div>
 <div id="audios"></div>
 <main id="grid"></main>
+<button id="sairFs">✕ Sair da tela cheia (Esc)</button>
 <div id="viewer"><img></div>
 
 <script>
@@ -285,6 +292,17 @@ document.getElementById('pasteBtn').onclick = async () => {
     n ? render() : aviso('Não há imagem copiada. Use botão direito na imagem → "Copiar imagem".');
   } catch { aviso('Clique numa área vazia do mosaico e aperte Ctrl+V.'); }
 };
+function telaCheia(on) {
+  document.body.classList.toggle('cheia', on);
+  try {
+    if (on && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+    if (!on && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  } catch {}
+}
+document.getElementById('fsBtn').onclick = () => telaCheia(true);
+document.getElementById('sairFs').onclick = () => telaCheia(false);
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) document.body.classList.remove('cheia'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') telaCheia(false); });
 const root = document.documentElement.style;
 document.getElementById('cellSize').oninput = e => root.setProperty('--cell', e.target.value + 'px');
 document.getElementById('gapSize').oninput = e => root.setProperty('--gap', e.target.value + 'px');
