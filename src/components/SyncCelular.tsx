@@ -9,7 +9,9 @@ export default function SyncCelular() {
   const [link, setLink] = useState("");
   const [msg, setMsg] = useState("");
   const [ocupado, setOcupado] = useState(false);
+  const [backup, setBackup] = useState("");
   useEffect(() => {
+    lerPreferencia("backup.status").then((v) => setBackup(v ?? "")).catch(() => {});
     lerPreferencia(CHAVE_LINK).then((v) => setLink(v ?? "")).catch(() => {});
     lerPreferencia("sync.ultimo").then((v) => v && setMsg(`Última: ${new Date(v).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" })}`)).catch(() => {});
   }, []);
@@ -33,6 +35,7 @@ export default function SyncCelular() {
         {ocupado ? "Sincronizando…" : "Sincronizar agora"}
       </button>
       {msg && <p className="mt-1.5 text-[11.5px] text-ink-3">{msg}</p>}
+      {backup && <p className="mt-1 text-[11.5px] text-ink-3">{backup}</p>}
     </div>
   );
 }

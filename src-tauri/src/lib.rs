@@ -1025,6 +1025,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/169_pasta_apostilas_onedrive.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 170,
+            description: "primeiro backup no Drive",
+            sql: include_str!("../migrations/170_backup_drive_agora.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

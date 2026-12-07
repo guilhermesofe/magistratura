@@ -262,3 +262,4 @@ Uso pessoal de estudo.
 - Nome VerLex → Prumo em pastas (`prumo/apostilas`), pacotes (`prumo-*.json`; os antigos `verlex-*` ainda são aceitos) e textos. Mantidos: `br.verlex.app`, `verlex.db`, executável `verlex.exe`/crate e o cofre de senhas "VerLex".
 - Login dos sites: o Prumo escreve a senha do cofre por cima da que o navegador interno lembrou (corrige G7 com senha antiga).
 - Trocar/remover login fecha a janela e o quadro do site (o script com a senha é criado junto com a janela; antes ficava a senha velha até reiniciar o Prumo).
+- Migration 170 zera `backup.ultimo` (era do backup antigo e segurava o 1º envio). Resultado do backup em `backup.status`, mostrado na caixa Celular.

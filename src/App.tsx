@@ -116,7 +116,11 @@ export default function App() {
       if (!link || (ultimo && Date.now() - Number(ultimo) < 7 * 86_400_000)) return;
       await fazerBackup(link);
       await salvarPreferencia("backup.ultimo", String(Date.now()));
-    } catch { /* tenta de novo na próxima abertura */ }
+      await salvarPreferencia("backup.status", `Backup no Drive: ${new Date().toLocaleDateString("pt-BR")}`);
+    } catch (e) {
+      // tenta de novo na próxima abertura; o motivo aparece na caixa Celular
+      await salvarPreferencia("backup.status", `Backup não foi: ${e}`).catch(() => {});
+    }
   }
 
   // F2 abre o Vade Mecum de qualquer tela
