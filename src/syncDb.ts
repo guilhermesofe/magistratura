@@ -30,7 +30,12 @@ async function resumo(recebidos: string[], feitasRecebidas: number[]): Promise<R
 }
 
 /** Uma rodada: lê o Drive, traz o que veio do celular e publica o resumo do PC. Devolve quantas coisas chegaram. */
-export async function sincronizar(): Promise<{ chegaram: number } | null> {
+let rodando: Promise<{ chegaram: number } | null> | null = null;
+export function sincronizar(): Promise<{ chegaram: number } | null> {
+  rodando ??= rodada().finally(() => { rodando = null; });
+  return rodando;
+}
+async function rodada(): Promise<{ chegaram: number } | null> {
   const link = (await lerPreferencia(CHAVE_LINK))?.trim();
   if (!link || !linkValido(link)) return null;
   const arq = JSON.parse(await invoke<string>("sync_drive", { url: link, corpo: null })) as ArquivoSync;
@@ -41,7 +46,11 @@ export async function sincronizar(): Promise<{ chegaram: number } | null> {
   await salvarPreferencia("sync.recebidos", JSON.stringify(n.recebidos));
   await salvarPreferencia("sync.feitas", JSON.stringify(n.feitasRecebidas));
   const k = new URL(link).searchParams.get("k");
-  await invoke<string>("sync_drive", { url: link, corpo: JSON.stringify({ k, parte: "pc", dados: await resumo(n.recebidos, n.feitasRecebidas) }) });
+  // Só grava no Drive quando algo mudou (o Google limita quanto o script pode rodar por dia)
+  const dados = await resumo(n.recebidos, n.feitasRecebidas);
+  const assinatura = JSON.stringify(dados);
+  if (assinatura !== JSON.stringify(Object.fromEntries(Object.entries(arq.pc ?? {}).filter(([c]) => c !== "em"))))
+    await invoke<string>("sync_drive", { url: link, corpo: JSON.stringify({ k, parte: "pc", dados }) });
   await salvarPreferencia("sync.ultimo", new Date().toISOString());
   return { chegaram: n.entradas.length + n.feitas.length };
 }

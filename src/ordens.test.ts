@@ -15,6 +15,7 @@ describe("ordemDoMomento", () => {
     expect(ordemDoMomento(m(15), 6, true).foco).toBe("simulado");
     expect(ordemDoMomento(m(18, 30), 6, true).foco).toBe("aula");
     expect(ordemDoMomento(m(10), 0, false).foco).toBe("ciclo");
+    expect(ordemDoMomento(m(15), 0, true).foco).toBe("folga");
     expect(ordemDoMomento(m(15), 0, false).foco).toBe("folga");
     expect(ordemDoMomento(m(18, 10), 0, false).foco).toBe("prova");
     expect(ordemDoMomento(m(1), 3, true).foco).toBe("dormir");

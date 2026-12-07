@@ -27,7 +27,7 @@ export function ordemDoMomento(min: number, dia: number, temAula: boolean): Orde
     } else if (util) {
       if (min < h(13)) return { foco: "livre", ordem: "Almoce.", detalhe: "Às 13h, trabalho.", ate: "13h00" };
       if (min < h(18)) return { foco: "trabalho", ordem: "Trabalho na Prefeitura.", detalhe: "Estudo volta às 18h15.", ate: "18h00" };
-    }
+    } else if (min < h(18)) return { foco: "folga", ordem: "Tarde livre.", detalhe: "Às 18h15, os 2 últimos blocos da aula.", ate: "18h00" };
     if (min < h(18, 15)) return { foco: "livre", ordem: "Lanche e pausa.", detalhe: "Às 18h15, os 2 últimos blocos da aula.", ate: "18h15" };
     if (min < h(19, 20)) return { foco: "aula", ordem: "Termine a aula do G7.", detalhe: "Blocos 4 e 5, com pausa de 3.", ate: "19h20" };
     if (min < h(20)) return { foco: "revisoes", ordem: "Faça as revisões do dia.", detalhe: "Primeiro as aulas do ciclo, depois o Caderno de erros.", ate: "20h00" };

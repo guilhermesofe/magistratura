@@ -208,7 +208,7 @@ function desenhar() {
 
 desenhar();
 sincronizar();
-setInterval(() => sincronizar(), 5 * 60_000);
+setInterval(() => sincronizar(), 2 * 60_000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
 // Atualiza o "próximo" a cada minuto, sem atrapalhar quem está editando um horário
 setInterval(() => { if (document.activeElement === document.body) desenhar(); }, 60_000);

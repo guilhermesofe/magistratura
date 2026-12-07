@@ -4,7 +4,7 @@ import { lerPreferencia, salvarPreferencia } from "../db";
 import { linkValido } from "../sync";
 import { CHAVE_LINK, sincronizar } from "../syncDb";
 
-/** Menu: link da ponte do Google Drive e o botão de sincronizar com o celular (roda sozinho a cada 5 min). */
+/** Menu: link da ponte do Google Drive e o botão de sincronizar com o celular (roda sozinho a cada 2 min). */
 export default function SyncCelular() {
   const [link, setLink] = useState("");
   const [msg, setMsg] = useState("");

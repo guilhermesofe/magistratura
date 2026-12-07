@@ -97,12 +97,13 @@ export default function App() {
     }
   }, []);
 
-  // Celular: sincroniza pelo Google Drive ao abrir e a cada 5 minutos (silencioso se não houver link)
+  // Celular: sincroniza pelo Google Drive sozinho: ao abrir, a cada 2 minutos e ao voltar para a janela (silencioso se não houver link)
   useEffect(() => {
     const vai = () => sincronizar().then((r) => { if (r?.chegaram) { setAviso(`${r.chegaram} novidade(s) do celular na Caixa de entrada.`); recarregar(); } }).catch(() => {});
     vai();
-    const t = setInterval(vai, 5 * 60_000);
-    return () => clearInterval(t);
+    const t = setInterval(vai, 2 * 60_000);
+    window.addEventListener("focus", vai);
+    return () => { clearInterval(t); window.removeEventListener("focus", vai); };
   }, [recarregar]);
 
   // Backup automático: uma vez por semana, ao abrir o app (pasta Documentos)

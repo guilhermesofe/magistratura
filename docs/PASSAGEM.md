@@ -242,3 +242,4 @@ Uso pessoal de estudo.
 - Ícone do celular = do PC (workflow roda tauri icon).
 - cargo check não roda aqui (sem gtk); sync.rs não compilado localmente.
 - aulaDoDia (db.ts): aula começada (1–4 blocos) continua antes da aula nova do curso do dia (BlocosAula e sync).
+- 07/12: Intensivo II seg–sex, Complementares sáb e dom (migration 166); bloco 3 da aula de ontem (165). Sync automático: PC a cada 2 min + ao focar a janela, só grava se mudou; celular a cada 2 min + ao abrir.
