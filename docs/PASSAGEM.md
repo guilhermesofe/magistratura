@@ -259,3 +259,5 @@ Uso pessoal de estudo.
 - `preparar_backup_drive` apaga as pastas velhas `Documentos/Prumo-backup-*`.
 - **Precisa colar a nova versão de `docs/prumo-sync.gs`** no Apps Script (Implantar → Gerenciar → editar → Nova versão; mesmo link).
 - Migration 169: `apostilas.pasta` = `C:\Users\guilh\Prumo\apostilas`; `apostilas.mover` = pasta do OneDrive. Na 1ª abertura `mover_pasta` copia tudo, confere e apaga do OneDrive; depois as apostilas que faltarem são ligadas às aulas.
+- Nome VerLex → Prumo em pastas (`prumo/apostilas`), pacotes (`prumo-*.json`; os antigos `verlex-*` ainda são aceitos) e textos. Mantidos: `br.verlex.app`, `verlex.db`, executável `verlex.exe`/crate e o cofre de senhas "VerLex".
+- Login dos sites: o Prumo escreve a senha do cofre por cima da que o navegador interno lembrou (corrige G7 com senha antiga).

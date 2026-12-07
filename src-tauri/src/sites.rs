@@ -8,7 +8,7 @@
 use serde::{Deserialize, Serialize};
 use tauri::{AppHandle, LogicalPosition, LogicalSize, Manager, WebviewUrl, WebviewWindowBuilder};
 
-const SERVICO: &str = "Prumo";
+const SERVICO: &str = "VerLex"; // nome do cofre: não mudar (as senhas salvas ficam nele)
 
 struct Site {
     rotulo: &'static str,
@@ -56,13 +56,17 @@ fn script_de_login(dominio: &str, c: &Credencial) -> String {
   }};
   const visivel = (el) => el && el.offsetParent !== null && !el.disabled && !el.readOnly;
   const CAMPO_USUARIO = 'input[type="email"], input[autocomplete="username"], input[autocomplete="email"], input[name*="mail" i], input[id*="mail" i], input[name*="login" i], input[name*="user" i], input[name*="cpf" i], input[placeholder*="mail" i], input[placeholder*="cpf" i], input[placeholder*="usu" i]';
+  // O navegador interno pode ter guardado a senha antiga: o Prumo escreve por cima uma vez por campo
+  const feitos = new WeakSet();
   const preencher = () => {{
     // Usuário: também quando a senha só aparece no 2º passo (tela em etapas)
     for (const u of document.querySelectorAll(CAMPO_USUARIO)) {{
       if (visivel(u) && !u.value && u.type !== "password") definir(u, d.usuario);
     }}
     for (const senha of document.querySelectorAll('input[type="password"]')) {{
-      if (!visivel(senha) || senha.value) continue;
+      if (!visivel(senha) || feitos.has(senha)) continue;
+      feitos.add(senha);
+      senha.setAttribute("autocomplete", "new-password");
       const form = senha.form || document;
       const usuario = [...form.querySelectorAll(CAMPO_USUARIO + ', input[type="text"]')].find(visivel);
       if (usuario && !usuario.value) definir(usuario, d.usuario);
