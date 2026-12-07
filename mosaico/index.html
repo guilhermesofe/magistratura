@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mosaico de Imagens</title>
+<style>
+  :root { --cell: 160px; --gap: 6px; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, sans-serif; background: #1b1d22; color: #eee; }
+  header { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+           padding: 10px 14px; background: #262932; border-bottom: 1px solid #333; }
+  header h1 { font-size: 17px; margin: 0 10px 0 0; }
+  button, label.btn { background: #3b4252; color: #eee; border: 0; padding: 7px 12px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+  button:hover, label.btn:hover { background: #4c566a; }
+  input[type=file] { display: none; }
+  .ctrl { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+  #audioBar { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+  #audioBar select { max-width: 200px; background: #3b4252; color: #eee; border: 0; padding: 6px; border-radius: 6px; }
+  audio { height: 32px; }
+  #grid { display: grid; gap: var(--gap); padding: 14px; min-height: calc(100vh - 60px);
+          grid-template-columns: repeat(auto-fill, minmax(var(--cell), 1fr));
+          grid-auto-rows: var(--cell); grid-auto-flow: dense; }
+  #grid.dragover { outline: 3px dashed #88c0d0; outline-offset: -8px; }
+  .empty { grid-column: 1 / -1; grid-row: span 2; display: flex; align-items: center; justify-content: center;
+           border: 2px dashed #555; border-radius: 10px; color: #999; text-align: center; padding: 20px; }
+  .tile { position: relative; overflow: hidden; border-radius: 6px; background: #000; cursor: grab; }
+  .tile img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+  .tile.fit img { object-fit: contain; }
+  .tile.dragging { opacity: .35; }
+  .tile.target { outline: 3px solid #ebcb8b; }
+  .tools { position: absolute; top: 4px; right: 4px; display: none; gap: 3px; flex-wrap: wrap; justify-content: flex-end; }
+  .tile:hover .tools { display: flex; }
+  .tools button { padding: 3px 7px; font-size: 12px; background: rgba(0,0,0,.7); }
+  .size { position: absolute; bottom: 4px; left: 4px; font-size: 11px; background: rgba(0,0,0,.6); padding: 2px 6px; border-radius: 4px; display: none; }
+  .tile:hover .size { display: block; }
+  .handle { position: absolute; right: 0; bottom: 0; width: 18px; height: 18px; cursor: nwse-resize;
+            background: linear-gradient(135deg, transparent 50%, #ebcb8b 50%); display: none; }
+  .tile:hover .handle { display: block; }
+  #viewer { position: fixed; inset: 0; background: rgba(0,0,0,.92); display: none; align-items: center; justify-content: center; z-index: 50; }
+  #viewer img { max-width: 95vw; max-height: 95vh; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🧩 Mosaico</h1>
+  <label class="btn">➕ Imagens<input type="file" id="imgInput" accept="image/*" multiple></label>
+  <button id="urlBtn">🔗 Colar URL</button>
+  <div class="ctrl">Tamanho base <input type="range" id="cellSize" min="80" max="320" value="160"></div>
+  <div class="ctrl">Espaço <input type="range" id="gapSize" min="0" max="30" value="6"></div>
+  <button id="shuffleBtn">🔀 Embaralhar</button>
+  <button id="clearBtn">🗑️ Limpar</button>
+  <div id="audioBar">
+    <label class="btn">🎵 Áudios<input type="file" id="audioInput" accept="audio/*" multiple></label>
+    <select id="playlist"><option value="">(nenhum áudio)</option></select>
+    <button id="prevBtn" title="Anterior">⏮</button>
+    <button id="nextBtn" title="Próximo">⏭</button>
+    <audio id="player" controls></audio>
+  </div>
+</header>
+
+<main id="grid"></main>
+<div id="viewer"><img></div>
+
+<script>
+const grid = document.getElementById('grid');
+const KEY = 'mosaico-v1';
+let tiles = []; // {id, src, c, r, fit}
+let dragId = null;
+
+const uid = () => Math.random().toString(36).slice(2, 10);
+const randSpan = () => { const p = Math.random(); return p < .6 ? [1,1] : p < .75 ? [2,1] : p < .9 ? [1,2] : [2,2]; };
+
+function addImage(src) {
+  const [c, r] = randSpan();
+  tiles.push({ id: uid(), src, c, r, fit: false });
+}
+
+function save() {
+  // salva só imagens vindas de URL (arquivos locais são grandes demais / temporários)
+  try { localStorage.setItem(KEY, JSON.stringify(tiles.filter(t => !t.src.startsWith('blob:')))); } catch {}
+}
+function load() { try { tiles = JSON.parse(localStorage.getItem(KEY)) || []; } catch { tiles = []; } }
+
+function render() {
+  grid.innerHTML = '';
+  if (!tiles.length) {
+    grid.innerHTML = '<div class="empty">Arraste imagens para cá (do computador ou direto do navegador),<br>use “➕ Imagens” ou cole (Ctrl+V).</div>';
+  }
+  for (const t of tiles) {
+    const el = document.createElement('div');
+    el.className = 'tile' + (t.fit ? ' fit' : '');
+    el.draggable = true;
+    el.dataset.id = t.id;
+    el.style.gridColumn = `span ${t.c}`;
+    el.style.gridRow = `span ${t.r}`;
+    el.innerHTML = `<img src="${t.src.replace(/"/g, '&quot;')}" alt="">
+      <div class="tools">
+        <button data-a="w-">◀</button><button data-a="w+">▶</button>
+        <button data-a="h-">▲</button><button data-a="h+">▼</button>
+        <button data-a="first">⏫</button><button data-a="fit">⛶</button>
+        <button data-a="view">🔍</button><button data-a="del">✕</button>
+      </div>
+      <div class="size">${t.c}×${t.r}</div><div class="handle"></div>`;
+    grid.appendChild(el);
+  }
+  save();
+}
+
+// ---- ações dos botões de cada imagem ----
+grid.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const id = b.closest('.tile').dataset.id;
+  const i = tiles.findIndex(t => t.id === id), t = tiles[i];
+  const a = b.dataset.a;
+  if (a === 'w+') t.c = Math.min(t.c + 1, 8);
+  if (a === 'w-') t.c = Math.max(t.c - 1, 1);
+  if (a === 'h+') t.r = Math.min(t.r + 1, 8);
+  if (a === 'h-') t.r = Math.max(t.r - 1, 1);
+  if (a === 'fit') t.fit = !t.fit;
+  if (a === 'first') { tiles.splice(i, 1); tiles.unshift(t); }
+  if (a === 'del') tiles.splice(i, 1);
+  if (a === 'view') { viewer.querySelector('img').src = t.src; viewer.style.display = 'flex'; return; }
+  render();
+});
+const viewer = document.getElementById('viewer');
+viewer.onclick = () => viewer.style.display = 'none';
+
+// ---- redimensionar arrastando o canto ----
+grid.addEventListener('pointerdown', e => {
+  if (!e.target.classList.contains('handle')) return;
+  e.preventDefault();
+  const el = e.target.closest('.tile'), t = tiles.find(x => x.id === el.dataset.id);
+  const cell = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--cell'));
+  const sx = e.clientX, sy = e.clientY, c0 = t.c, r0 = t.r;
+  el.draggable = false;
+  const move = ev => {
+    t.c = Math.max(1, Math.min(8, c0 + Math.round((ev.clientX - sx) / cell)));
+    t.r = Math.max(1, Math.min(8, r0 + Math.round((ev.clientY - sy) / cell)));
+    el.style.gridColumn = `span ${t.c}`; el.style.gridRow = `span ${t.r}`;
+    el.querySelector('.size').textContent = `${t.c}×${t.r}`;
+  };
+  const up = () => { removeEventListener('pointermove', move); removeEventListener('pointerup', up); render(); };
+  addEventListener('pointermove', move); addEventListener('pointerup', up);
+});
+
+// ---- reordenar (arrastar uma imagem sobre outra) ----
+grid.addEventListener('dragstart', e => {
+  const el = e.target.closest('.tile'); if (!el) return;
+  dragId = el.dataset.id;
+  e.dataTransfer.setData('application/x-mosaico', dragId);
+  e.dataTransfer.effectAllowed = 'move';
+  el.classList.add('dragging');
+});
+grid.addEventListener('dragend', () => { dragId = null; render(); });
+
+grid.addEventListener('dragover', e => {
+  e.preventDefault();
+  grid.querySelectorAll('.target').forEach(x => x.classList.remove('target'));
+  if (dragId) {
+    const over = e.target.closest('.tile');
+    if (over && over.dataset.id !== dragId) over.classList.add('target');
+  } else grid.classList.add('dragover');
+});
+grid.addEventListener('dragleave', e => { if (e.target === grid) grid.classList.remove('dragover'); });
+
+grid.addEventListener('drop', e => {
+  e.preventDefault();
+  grid.classList.remove('dragover');
+  if (dragId) { // reordenação interna
+    const over = e.target.closest('.tile');
+    const from = tiles.findIndex(t => t.id === dragId);
+    const [t] = tiles.splice(from, 1);
+    const to = over ? tiles.findIndex(x => x.id === over.dataset.id) : tiles.length;
+    tiles.splice(to < 0 ? tiles.length : (from <= to && over ? to + 1 : to), 0, t);
+    dragId = null; render(); return;
+  }
+  importFromTransfer(e.dataTransfer);
+});
+
+// ---- importar: arquivos, imagens arrastadas do navegador, URLs ----
+function importFromTransfer(dt) {
+  let added = 0;
+  for (const f of dt.files || []) {
+    if (f.type.startsWith('image/')) { addImage(URL.createObjectURL(f)); added++; }
+    else if (f.type.startsWith('audio/')) addAudio(f);
+  }
+  if (!added) {
+    const html = dt.getData('text/html');
+    if (html) {
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      doc.querySelectorAll('img').forEach(img => { if (img.src) { addImage(img.src); added++; } });
+    }
+  }
+  if (!added) {
+    const txt = dt.getData('text/uri-list') || dt.getData('text/plain');
+    txt.split(/\s+/).filter(u => /^(https?:|data:image)/.test(u)).forEach(u => { addImage(u); added++; });
+  }
+  if (added) render();
+}
+document.addEventListener('dragover', e => e.preventDefault());
+document.addEventListener('drop', e => { if (!grid.contains(e.target)) { e.preventDefault(); importFromTransfer(e.dataTransfer); } });
+document.addEventListener('paste', e => importFromTransfer(e.clipboardData));
+
+document.getElementById('imgInput').onchange = e => {
+  [...e.target.files].forEach(f => addImage(URL.createObjectURL(f))); e.target.value = ''; render();
+};
+document.getElementById('urlBtn').onclick = () => {
+  const u = prompt('URL da imagem:'); if (u) { addImage(u.trim()); render(); }
+};
+document.getElementById('shuffleBtn').onclick = () => {
+  for (let i = tiles.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [tiles[i], tiles[j]] = [tiles[j], tiles[i]]; }
+  tiles.forEach(t => [t.c, t.r] = randSpan()); render();
+};
+document.getElementById('clearBtn').onclick = () => { if (confirm('Remover todas as imagens?')) { tiles = []; render(); } };
+const root = document.documentElement.style;
+document.getElementById('cellSize').oninput = e => root.setProperty('--cell', e.target.value + 'px');
+document.getElementById('gapSize').oninput = e => root.setProperty('--gap', e.target.value + 'px');
+
+// ---- áudio ----
+const player = document.getElementById('player'), playlist = document.getElementById('playlist');
+const audios = [];
+function addAudio(f) {
+  audios.push({ name: f.name, url: URL.createObjectURL(f) });
+  playlist.innerHTML = audios.map((a, i) => `<option value="${i}">${a.name.replace(/</g, '&lt;')}</option>`).join('');
+  if (audios.length === 1) playIdx(0);
+}
+function playIdx(i) {
+  if (!audios.length) return;
+  i = (i + audios.length) % audios.length;
+  playlist.value = i; player.src = audios[i].url; player.play().catch(() => {});
+}
+document.getElementById('audioInput').onchange = e => { [...e.target.files].forEach(addAudio); e.target.value = ''; };
+playlist.onchange = () => playIdx(+playlist.value);
+document.getElementById('nextBtn').onclick = () => playIdx(+playlist.value + 1);
+document.getElementById('prevBtn').onclick = () => playIdx(+playlist.value - 1);
+player.onended = () => playIdx(+playlist.value + 1);
+
+load(); render();
+</script>
+</body>
+</html>
