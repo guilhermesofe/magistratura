@@ -249,3 +249,4 @@ Uso pessoal de estudo.
 - 07/12: casa toda num horário só, depois do trabalho (20h), todos os dias.
 - 07/12: palácio e obra viram um bloco só (20h45–22h15: 10 min percorrer + construir). Revisões 19h20–20h com JogoDoDia (Arena sorteio=1 com a aula de hoje + revisões do ciclo) antes do ciclo e do caderno de erros. Celular VERSAO_ROTINA 5.
 - 07/12: contas mensais (migration 167): água 7, luz 10, aluguel 10, internet 15, G7 20, cartão 5 (1ª em 05/01). Tiradas da lista da casa (fica só Zé Carlos no dia 1).
+- 07/12: contas de dezembro já pagas (migration 168): próximos vencimentos em janeiro.

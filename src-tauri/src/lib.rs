@@ -1013,6 +1013,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/167_contas_do_mes.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 168,
+            description: "contas de dezembro pagas",
+            sql: include_str!("../migrations/168_contas_dezembro_pagas.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
