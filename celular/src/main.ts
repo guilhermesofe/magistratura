@@ -25,6 +25,8 @@ function ler(): ItemRotina[] {
 }
 let rotina = ler();
 let editando = false;
+let ligacao = false; // tela "Ligação com o PC"
+let menuAberto = false;
 let alterado = false;
 let aviso: { tipo: "ok" | "erro"; texto: string } | null = null;
 const salvar = () => { localStorage.setItem(CHAVE, JSON.stringify(rotina)); alterado = true; };
@@ -105,6 +107,21 @@ function falta(ate: Date, agora: Date) {
   return h < 24 ? `em ${h}h${r ? String(r).padStart(2, "0") : ""}` : DIAS_LONGOS[ate.getDay()];
 }
 
+function gaveta() {
+  if (!menuAberto) return "";
+  const tela = editando ? "rotina" : ligacao ? "pc" : "hoje";
+  const item = (id: string, rotulo: string, icone: string) =>
+    `<button data-ir="${id}" class="gav-item ${tela === id ? "atual" : ""}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icone}</svg>${rotulo}</button>`;
+  return `<div id="fundo" class="gav-fundo"></div>
+    <nav class="gaveta">
+      <div class="gav-topo">Prumo</div>
+      ${item("hoje", "Hoje", '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>')}
+      ${item("anotar", "Anotar rápido", '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>')}
+      ${item("rotina", "Editar rotina e avisos", '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6M22 6l-3-3"/>')}
+      ${item("pc", "Ligação com o PC", '<rect x="2" y="4" width="14" height="10" rx="1.5"/><path d="M6 18h6M9 14v4"/><rect x="18" y="8" width="4" height="10" rx="1"/>')}
+    </nav>`;
+}
+
 function desenhar() {
   const agora = new Date();
   const agoraMin = agora.getHours() * 60 + agora.getMinutes();
@@ -137,10 +154,16 @@ function desenhar() {
         <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="15.2" y="5" width="1.6" height="12" fill="currentColor"/><path d="M12.3 17 L19.7 17 L16 26 Z" fill="currentColor"/></svg>
         <div><div class="logo">Prumo</div><div class="lema">estudo e vida</div></div>
       </div>
-      <button id="editar" class="editar">${editando ? "Pronto" : "Editar"}</button>
+      <button id="menu" class="menu-bt" aria-label="Menu"><span></span><span></span><span></span></button>
     </header>
 
-    ${editando ? `
+    ${ligacao ? `
+      <section class="intro"><h1>Ligação com o PC</h1></section>
+      <section class="periodo"><input id="link" class="link" value="${esc(sync.link())}" placeholder="Link da ponte do Drive (…/exec?k=…)"/>
+        <button id="sincronizar" class="restaurar">Salvar e sincronizar</button>
+        <p class="fila">${localStorage.getItem("prumo.sync.ultimo") ? `Última sincronização: ${new Date(localStorage.getItem("prumo.sync.ultimo")!).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" })}` : "Ainda não sincronizou."}</p></section>
+      <div class="espaco"></div>
+      ${gaveta()}` : editando ? `
       <section class="intro"><h1>Sua rotina</h1></section>` : `
       <section class="intro">
         <div class="data">${esc(data)}</div>
@@ -152,7 +175,7 @@ function desenhar() {
         <div class="estado ${ativado && !alterado ? "ligado" : ""}">${ativado && !alterado ? "Avisos ligados" : "Ligando os avisos…"}</div>
       </section>`}
 
-    ${aviso ? `<div class="toast ${aviso.tipo}">${esc(aviso.texto)}</div>` : ""}
+    ${ligacao ? "" : `${aviso ? `<div class="toast ${aviso.tipo}">${esc(aviso.texto)}</div>` : ""}
     ${editando ? "" : painelPc()}
     ${editando ? "" : `<h2 class="secao">Rotina de hoje</h2>`}
 
@@ -161,17 +184,22 @@ function desenhar() {
       return itens.length ? `<section class="periodo"><h2>${per.nome}</h2><ul>${itens.map(linha).join("")}</ul></section>` : "";
     }).join("")}
     ${!editando && lista.length === 0 ? `<p class="vazio">Nada para hoje.</p>` : ""}
-    ${editando ? `<section class="periodo"><h2>Ligação com o PC</h2><input id="link" class="link" value="${esc(sync.link())}" placeholder="Link da ponte do Drive (…/exec?k=…)"/><button id="sincronizar" class="restaurar">Salvar e sincronizar</button></section>` : ""}
     ${editando ? `<button id="restaurar" class="restaurar">Voltar à rotina padrão do Prumo</button>` : ""}
     <div class="espaco"></div>
-
+    ${gaveta()}`}
 `;
 
-  document.getElementById("editar")!.onclick = () => {
-    editando = !editando; aviso = null;
-    if (!editando && alterado) ativar(true); // saiu da edição: reagenda os avisos sozinho
-    desenhar(); window.scrollTo({ top: 0 });
-  };
+  document.getElementById("menu")!.onclick = () => { menuAberto = true; desenhar(); };
+  document.getElementById("fundo")?.addEventListener("click", () => { menuAberto = false; desenhar(); });
+  document.querySelectorAll<HTMLButtonElement>("button[data-ir]").forEach((el) => {
+    el.onclick = () => {
+      const ir = el.dataset.ir;
+      if (editando && ir !== "rotina" && alterado) ativar(true); // saiu da edição: reagenda os avisos sozinho
+      editando = ir === "rotina"; ligacao = ir === "pc"; menuAberto = false; aviso = null;
+      desenhar(); window.scrollTo({ top: 0 });
+      if (ir === "anotar") document.getElementById("texto")?.focus();
+    };
+  });
   document.getElementById("anotar")?.addEventListener("submit", (ev) => {
     ev.preventDefault();
     const el = document.getElementById("texto") as HTMLInputElement;
@@ -184,7 +212,7 @@ function desenhar() {
   document.getElementById("sincronizar")?.addEventListener("click", () => {
     const v = (document.getElementById("link") as HTMLInputElement).value;
     if (!sync.linkValido(v)) { aviso = { tipo: "erro", texto: "Link inválido: ele termina em /exec?k=sua-senha." }; return desenhar(); }
-    sync.salvarLink(v); editando = false; sincronizar(false);
+    sync.salvarLink(v); ligacao = false; sincronizar(false);
   });
   document.getElementById("restaurar")?.addEventListener("click", () => { rotina = structuredClone(ROTINA_PADRAO); salvar(); aviso = { tipo: "ok", texto: "Rotina padrão de volta." }; desenhar(); });
   document.querySelectorAll<HTMLInputElement>("input[data-c]").forEach((el) => {
