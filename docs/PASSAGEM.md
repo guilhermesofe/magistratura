@@ -263,3 +263,4 @@ Uso pessoal de estudo.
 - Login dos sites: o Prumo escreve a senha do cofre por cima da que o navegador interno lembrou (corrige G7 com senha antiga).
 - Trocar/remover login fecha a janela e o quadro do site (o script com a senha é criado junto com a janela; antes ficava a senha velha até reiniciar o Prumo).
 - Migration 170 zera `backup.ultimo` (era do backup antigo e segurava o 1º envio). Resultado do backup em `backup.status`, mostrado na caixa Celular.
+- Backup: o banco vai compactado em .zip (verlex-AAAA-MM-DD.db.zip) e com prazo de 5 min (antes 30 s → "error sending request").

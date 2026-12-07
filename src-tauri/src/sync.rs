@@ -6,12 +6,16 @@ const ORIGEM: &str = "https://script.google.com/macros/s/";
 /// Sem `corpo`: lê o arquivo de sincronização. Com `corpo` (JSON): grava a parte do PC e devolve o arquivo.
 #[tauri::command]
 pub async fn sync_drive(url: String, corpo: Option<String>) -> Result<String, String> {
+    enviar(url, corpo, 30).await
+}
+
+async fn enviar(url: String, corpo: Option<String>, segundos: u64) -> Result<String, String> {
     if !url.starts_with(ORIGEM) {
         return Err("o link precisa ser o da ponte do Google (script.google.com)".into());
     }
     tauri::async_runtime::spawn_blocking(move || {
         let cliente = reqwest::blocking::Client::builder()
-            .timeout(std::time::Duration::from_secs(30))
+            .timeout(std::time::Duration::from_secs(segundos))
             .build()
             .map_err(|e| e.to_string())?;
         let resp = match corpo {
@@ -70,14 +74,20 @@ pub(crate) fn base64(dados: &[u8]) -> String {
 #[tauri::command]
 pub async fn enviar_backup_drive(app: tauri::AppHandle, url: String, nome: String) -> Result<String, String> {
     let c = caminho_temp(&app)?;
-    let dados = std::fs::read(&c).map_err(|e| e.to_string())?;
+    let banco = std::fs::read(&c).map_err(|e| e.to_string())?;
     let _ = std::fs::remove_file(&c);
+    // Compacta (o banco cai para uma fração do tamanho) para caber no envio ao Google
+    let mut zip = zip::ZipWriter::new(std::io::Cursor::new(Vec::new()));
+    zip.start_file(nome.trim_end_matches(".zip"), zip::write::SimpleFileOptions::default()).map_err(|e| e.to_string())?;
+    std::io::Write::write_all(&mut zip, &banco).map_err(|e| e.to_string())?;
+    let dados = zip.finish().map_err(|e| e.to_string())?.into_inner();
+    let nome = format!("{}.zip", nome.trim_end_matches(".zip"));
     let k = url.split("k=").nth(1).unwrap_or("").split('&').next().unwrap_or("").to_string();
     let k = k.replace("%20", " ");
     let corpo = format!(r#"{{"k":{},"parte":"backup","nome":{},"dados":"{}"}}"#,
         serde_json::to_string(&k).map_err(|e| e.to_string())?,
         serde_json::to_string(&nome).map_err(|e| e.to_string())?, base64(&dados));
-    sync_drive(url, Some(corpo)).await
+    enviar(url, Some(corpo), 300).await
 }
 
 fn copiar(de: &std::path::Path, para: &std::path::Path) -> std::io::Result<()> {
