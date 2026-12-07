@@ -1,6 +1,6 @@
 // Prumo — sincroniza com o celular: recebe anotações e tarefas feitas; publica o resumo do dia.
 import { invoke } from "@tauri-apps/api/core";
-import { aulaDoDia, concluirInedita, lerPreferencia, salvarPreferencia } from "./db";
+import { aulaDoDia, concluirInedita, db, lerPreferencia, responderCartao, salvarPreferencia } from "./db";
 import { cicloDeHoje, registrarRevisaoCiclo } from "./cicloDb";
 import { dataLocal } from "./sm2";
 import { somarDias } from "./vida";
@@ -20,11 +20,15 @@ async function resumo(recebidos: string[], feitasRecebidas: number[]): Promise<R
   const ciclo = await cicloDeHoje().catch(() => ({ vencidas: [], novas: [] }));
   const tarefas = await tarefasAbertas().catch(() => []);
   const comp = await compromissosDe(hoje, somarDias(hoje, 14)).catch(() => []);
+  const cartoes = await (await db()).select<{ id: number; frente: string; verso: string; materia: string; aula: number | null }[]>(
+    `SELECT c.id, c.frente, c.verso, m.nome AS materia, i.aula FROM cartoes c JOIN itens i ON i.id = c.item_id JOIN materias m ON m.id = i.materia_id
+      ORDER BY (c.erros - c.acertos) DESC, c.ultima IS NOT NULL, c.ultima, c.id LIMIT 40`).catch(() => []);
   const contas = (await contasAbertas().catch(() => [])).filter((c) => c.vencimento <= somarDias(hoje, 14));
   return {
     data: hoje,
     aula: prox ? { id: prox.id, titulo: semNumeroDaAula(prox.titulo), materia: prox.materia, curso: prox.curso ?? curso, aula: prox.aula ?? 0, blocos } : null,
     revisoes: [...ciclo.vencidas, ...ciclo.novas].map((a) => ({ id: a.item_id, texto: `${a.materia} · Aula ${a.aula}${semNumeroDaAula(a.titulo ?? "") ? ` · ${semNumeroDaAula(a.titulo ?? "")}` : ""}` })),
+    cartoes: cartoes.map((c) => ({ id: c.id, frente: c.frente, verso: c.verso, aula: `${c.materia}${c.aula != null ? ` · Aula ${c.aula}` : ""}` })),
     contas: contas.map((c) => ({ id: c.id, nome: c.nome, vencimento: c.vencimento, valor: c.valor_centavos != null ? reais(c.valor_centavos) : null })),
     tarefas: tarefas.map((t) => ({ id: t.id, titulo: t.titulo, data: t.data, minutos: t.minutos })),
     compromissos: comp.filter((c) => !c.feito).map((c) => ({ titulo: c.titulo, data: c.data, hora: c.hora, local: c.local })),
@@ -69,6 +73,8 @@ async function aplicar(a: Acao) {
     await salvarPreferencia(chave, String(n));
     await salvarPreferencia(`aula.blocos.${dataLocal()}`, String(n));
     if (n >= 5) await concluirInedita(a.id);
+  } else if (a.tipo === "cartao") {
+    await responderCartao(a.id, a.acertou);
   } else {
     const c = await cicloDeHoje();
     const aula = [...c.vencidas, ...c.novas].find((x) => x.item_id === a.id);

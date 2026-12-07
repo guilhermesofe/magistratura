@@ -3,13 +3,15 @@ export interface ResumoPc {
   data: string; em?: string;
   aula: { id?: number; titulo: string; materia: string; curso: string; aula: number; blocos: number } | null;
   revisoes: ({ id: number; texto: string } | string)[];
+  cartoes?: { id: number; frente: string; verso: string; aula: string }[];
   contas?: { id: number; nome: string; vencimento: string; valor: string | null }[];
   tarefas: { id: number; titulo: string; data: string | null; minutos: number }[];
   compromissos: { titulo: string; data: string; hora: string | null; local: string | null }[];
   recebidos: string[]; feitasRecebidas: number[];
 }
 export interface Entrada { uid: string; texto: string; em: string }
-export type Acao = { uid: string; tipo: "bloco"; id: number } | { uid: string; tipo: "revisao"; id: number; lembrou: boolean };
+export type Acao = { uid: string; tipo: "bloco"; id: number } | { uid: string; tipo: "revisao"; id: number; lembrou: boolean }
+  | { uid: string; tipo: "cartao"; id: number; acertou: boolean };
 const uid = () => `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
 
 const L = localStorage;
@@ -21,7 +23,8 @@ export const resumo = () => ler<ResumoPc | null>("prumo.pc", null);
 export const pendentes = () => ler<Entrada[]>("prumo.entradas", []);
 export const feitas = () => ler<number[]>("prumo.feitas", []);
 export const acoes = () => ler<Acao[]>("prumo.acoes", []);
-export function registrar(a: { tipo: "bloco"; id: number } | { tipo: "revisao"; id: number; lembrou: boolean }) {
+type SemUid<T> = T extends unknown ? Omit<T, "uid"> : never;
+export function registrar(a: SemUid<Acao>) {
   L.setItem("prumo.acoes", JSON.stringify([...acoes(), { ...a, uid: uid() }]));
 }
 /** Blocos já vistos, contando os marcados no celular que o PC ainda não recebeu. */
@@ -47,7 +50,9 @@ export function limpar(pc: ResumoPc) {
 export async function sincronizar(): Promise<ResumoPc | null> {
   const u = link();
   if (!linkValido(u)) return null;
-  const arq = await (await fetch(u)).json();
+  let arq;
+  try { arq = await (await fetch(u)).json(); L.setItem("prumo.sync.offline", ""); }
+  catch (e) { L.setItem("prumo.sync.offline", "1"); throw e; } // sem internet: o app segue com o que já tem guardado
   if (arq.erro) throw new Error(arq.erro);
   if (arq.pc) { L.setItem("prumo.pc", JSON.stringify(arq.pc)); limpar(arq.pc); }
   const k = new URL(u).searchParams.get("k");
@@ -55,3 +60,6 @@ export async function sincronizar(): Promise<ResumoPc | null> {
   L.setItem("prumo.sync.ultimo", new Date().toISOString());
   return arq.pc ?? null;
 }
+
+export const offline = () => !!L.getItem("prumo.sync.offline");
+export const ultimo = () => L.getItem("prumo.sync.ultimo");

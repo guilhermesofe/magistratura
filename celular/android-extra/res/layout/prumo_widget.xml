@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/prumo_widget_raiz" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="@drawable/prumo_widget_fundo">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PRÓXIMO"
+        android:textColor="#C9A463" android:textSize="11sp" android:letterSpacing="0.16" android:textStyle="bold" />
+    <TextView android:id="@+id/prumo_hora" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textColor="#F5F1E8" android:textSize="34sp" android:fontFamily="serif" android:text="--:--" />
+    <TextView android:id="@+id/prumo_titulo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#F5F1E8" android:textSize="15sp" android:maxLines="2" android:ellipsize="end" />
+    <TextView android:id="@+id/prumo_aula" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:textColor="#B9B4A6" android:textSize="12sp" android:maxLines="2" android:ellipsize="end" />
+</LinearLayout>

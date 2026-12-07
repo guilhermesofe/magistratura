@@ -156,3 +156,36 @@ button:active { transform: scale(.98); }
 .rev-bts { display: flex; gap: 8px; margin-top: 9px; }
 .rev { border: 1px solid var(--linha); background: transparent; border-radius: 10px; padding: 6px 14px; font-size: 13px; font-weight: 600; color: var(--tinta-2); }
 .rev.ok { border-color: var(--latao); color: var(--latao); }
+
+/* Abertura */
+#abertura { position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; justify-items: center; gap: 18px; background: #12151c; transition: opacity .45s ease; }
+#abertura.sair { opacity: 0; }
+.ab-circ { stroke-dasharray: 82; stroke-dashoffset: 82; animation: tracar .7s ease forwards; }
+.ab-prumo { transform-origin: 16px 5px; animation: balanco 1s ease-out both; }
+.ab-nome { font: 400 17px/1 "Newsreader Variable", Georgia, serif; letter-spacing: .5em; color: #ede8dc; opacity: 0; animation: surgir .5s .3s ease forwards; }
+@keyframes tracar { to { stroke-dashoffset: 0; } }
+@keyframes balanco { 0% { transform: rotate(14deg); opacity: 0; } 40% { opacity: 1; } 60% { transform: rotate(-5deg); } 100% { transform: rotate(0); } }
+@keyframes surgir { to { opacity: 1; } }
+
+/* Troca de tela e entrada dos blocos */
+.tela.entrar > * { animation: subir .38s cubic-bezier(.2, .7, .2, 1) both; }
+.tela.entrar > *:nth-child(2) { animation-delay: .04s; } .tela.entrar > *:nth-child(3) { animation-delay: .08s; }
+.tela.entrar > *:nth-child(4) { animation-delay: .12s; } .tela.entrar > *:nth-child(n+5) { animation-delay: .16s; }
+@keyframes subir { from { opacity: 0; transform: translateY(10px); } }
+button { transition: transform .12s ease, background .2s, opacity .2s; }
+
+/* Sem internet */
+.offline { margin: 8px 0 0; font-size: 12.5px; color: var(--tinta-3); }
+.offline::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 7px; border-radius: 50%; background: var(--vermelho); vertical-align: middle; }
+
+/* Flashcards */
+.cartao-fc { position: relative; display: flex; flex-direction: column; justify-content: center; width: 100%; min-height: 300px; margin-top: 10px; padding: 26px 22px;
+  border-radius: 24px; border: 1px solid var(--linha); background: var(--superficie); box-shadow: var(--sombra); text-align: left; animation: virar .3s ease; }
+.cartao-fc.virado { background: var(--latao-fundo); border-color: var(--latao); }
+@keyframes virar { from { transform: perspective(800px) rotateY(-12deg); opacity: .6; } }
+.fc-aula { position: absolute; top: 18px; left: 22px; right: 22px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--latao); }
+.fc-texto { font: 400 22px/1.35 "Newsreader Variable", Georgia, serif; white-space: pre-wrap; }
+.fc-dica { position: absolute; bottom: 16px; left: 22px; font-size: 12px; color: var(--tinta-3); }
+.fc-bts { display: flex; gap: 10px; margin-top: 14px; }
+.fc-bts .rev { flex: 1; padding: 14px; font-size: 15px; border-radius: 14px; }
+.fc-bts .rev.ok { background: var(--latao); color: #fff; }
