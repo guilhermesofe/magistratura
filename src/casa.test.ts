@@ -19,7 +19,7 @@ describe("tarefas da casa", () => {
   });
   it("diária atrasada aparece uma vez, desde ontem", () => {
     const l = casaPendente("2026-12-20", { louca: "2026-12-10" });
-    expect(l.filter((x) => x.id === "louca")).toEqual([{ id: "louca", titulo: "Lavar a louça", turno: "almoco", desde: "2026-12-19" }]);
+    expect(l.filter((x) => x.id === "louca")).toEqual([{ id: "louca", titulo: "Lavar a louça", turno: "noite", desde: "2026-12-19" }]);
   });
   it("adiada hoje some só hoje", () => {
     expect(ids(casaPendente("2026-12-07", {}, { louca: "2026-12-07" }))).not.toContain("louca");
@@ -32,8 +32,8 @@ describe("tarefas da casa", () => {
     expect(TAREFAS_CASA.filter((t) => t.id.startsWith("dentista")).length).toBe(2);
     expect(TAREFAS_CASA.some((t) => /reciclável|despensa|documentos|dedetiza/i.test(t.titulo))).toBe(false);
   });
-  it("fim de semana: noite vira tarde", () => {
-    expect(horaDoTurno("noite", "2026-12-12").rotulo).toBe("Tarde");
-    expect(horaDoTurno("noite", "2026-12-08").hora).toBe("20:00");
+  it("tudo depois do trabalho, às 20h", () => {
+    expect(new Set(TAREFAS_CASA.map((t) => t.turno))).toEqual(new Set(["noite"]));
+    expect(horaDoTurno("noite", "2026-12-12").hora).toBe("20:00");
   });
 });

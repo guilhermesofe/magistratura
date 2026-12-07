@@ -131,17 +131,16 @@ function cartaoAula(pc: sync.ResumoPc, hora?: string) {
     <div class="linha-aula"><span>${fim ? "Aula concluída" : `Bloco ${vistos + 1} de 5`}</span>
       ${!fim && pc.aula.id ? `<button id="bloco" class="bt-bloco">Bloco feito</button>` : ""}</div>`;
 }
-const TURNOS = [["manha", "Manhã", "8h30"], ["almoco", "Almoço", "12h"], ["noite", "Noite", "20h"]] as const;
+const TURNOS = [["manha", "Manhã", "8h30"], ["almoco", "Almoço", "12h"], ["noite", "Depois do trabalho", "20h"]] as const;
 function casaHtml(pc: sync.ResumoPc) {
   const lista = sync.casaAgora(pc);
   if (!lista.length) return "";
-  const fds = [0, 6].includes(new Date().getDay());
   const n = new Date(), hoje = `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`;
   const feitas = lista.filter((t) => t.feito).length;
   return `<section class="periodo"><h2>Casa hoje · ${feitas}/${lista.length}</h2>${TURNOS.map(([id, nome, hora]) => {
     const itens = lista.filter((t) => t.turno === id);
     if (!itens.length) return "";
-    const rot = id === "noite" && fds ? "Tarde · 15h" : `${nome} · ${hora}`;
+    const rot = `${nome} · ${hora}`;
     return `<div class="turno">${rot}</div><ul>${itens.map((t) => `<li class="item ${t.feito ? "feita" : ""}">
       <button class="marcar ${t.feito ? "sim" : ""}" data-casa="${t.id}" data-op="${t.feito ? "desfiz" : "fiz"}" aria-label="Fiz"></button>
       <div class="corpo"><div class="nome">${esc(t.titulo)}</div>${!t.feito && t.desde < hoje ? `<div class="extra atraso">desde ${DATA_CURTA(t.desde)}</div>` : ""}</div>

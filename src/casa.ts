@@ -19,16 +19,16 @@ const TRI = { t: "primeiroSabado", meses: [0, 3, 6, 9] } as const;
 /** O plano da casa (escolhido pelo usuário em 07/12). */
 export const TAREFAS_CASA: TarefaCasa[] = [
   // Todo dia — manhã, com o café
-  { id: "jimmy-sujeira", titulo: "Jimmy: limpar a sujeira", turno: "manha", regra: DIARIA },
-  { id: "jimmy-agua", titulo: "Jimmy: trocar a água", turno: "manha", regra: DIARIA },
-  { id: "jimmy-racao", titulo: "Jimmy: pôr a ração", turno: "manha", regra: DIARIA },
-  { id: "cama", titulo: "Arrumar a cama", turno: "manha", regra: DIARIA },
-  { id: "janelas", titulo: "Abrir as janelas para arejar", turno: "manha", regra: DIARIA },
+  { id: "jimmy-sujeira", titulo: "Jimmy: limpar a sujeira", turno: "noite", regra: DIARIA },
+  { id: "jimmy-agua", titulo: "Jimmy: trocar a água", turno: "noite", regra: DIARIA },
+  { id: "jimmy-racao", titulo: "Jimmy: pôr a ração", turno: "noite", regra: DIARIA },
+  { id: "cama", titulo: "Arrumar a cama", turno: "noite", regra: DIARIA },
+  { id: "janelas", titulo: "Abrir as janelas para arejar", turno: "noite", regra: DIARIA },
   // Todo dia — almoço
-  { id: "louca", titulo: "Lavar a louça", turno: "almoco", regra: DIARIA },
-  { id: "pia", titulo: "Limpar a pia e o fogão", turno: "almoco", regra: DIARIA },
-  { id: "louca-seca", titulo: "Guardar a louça seca", turno: "almoco", regra: DIARIA },
-  { id: "plantas", titulo: "Molhar as plantas", turno: "almoco", regra: DIARIA },
+  { id: "louca", titulo: "Lavar a louça", turno: "noite", regra: DIARIA },
+  { id: "pia", titulo: "Limpar a pia e o fogão", turno: "noite", regra: DIARIA },
+  { id: "louca-seca", titulo: "Guardar a louça seca", turno: "noite", regra: DIARIA },
+  { id: "plantas", titulo: "Molhar as plantas", turno: "noite", regra: DIARIA },
   // Todo dia — noite
   { id: "jimmy-passeio", titulo: "Jimmy: passeio ou brincadeira (15 min)", turno: "noite", regra: DIARIA },
   { id: "jimmy-pelo", titulo: "Jimmy: escovar o pelo", turno: "noite", regra: DIARIA },
@@ -57,12 +57,12 @@ export const TAREFAS_CASA: TarefaCasa[] = [
   { id: "portas", titulo: "Limpar portas e interruptores", turno: "noite", regra: { t: "quinzenal", dia: 5 } },
   { id: "jimmy-banho", titulo: "Jimmy: banho", turno: "noite", regra: { t: "quinzenal", dia: 6 } },
   // Todo mês, no dia 1
-  { id: "grama", titulo: "Pedir ao Zé Carlos para podar a grama", turno: "manha", regra: { t: "mensal", diaDoMes: 1 } },
-  { id: "conta-agua", titulo: "Pagar a água (Copasa)", turno: "manha", regra: { t: "mensal", diaDoMes: 1 } },
-  { id: "conta-luz", titulo: "Pagar a luz (Energisa)", turno: "manha", regra: { t: "mensal", diaDoMes: 1 } },
-  { id: "conta-internet", titulo: "Pagar a internet (Rio Cable)", turno: "manha", regra: { t: "mensal", diaDoMes: 1 } },
-  { id: "conta-g7", titulo: "Pagar o boleto do G7 Jurídico", turno: "manha", regra: { t: "mensal", diaDoMes: 1 } },
-  { id: "conta-aluguel", titulo: "Pagar o aluguel (Marcelino)", turno: "manha", regra: { t: "mensal", diaDoMes: 1 } },
+  { id: "grama", titulo: "Pedir ao Zé Carlos para podar a grama", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
+  { id: "conta-agua", titulo: "Pagar a água (Copasa)", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
+  { id: "conta-luz", titulo: "Pagar a luz (Energisa)", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
+  { id: "conta-internet", titulo: "Pagar a internet (Rio Cable)", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
+  { id: "conta-g7", titulo: "Pagar o boleto do G7 Jurídico", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
+  { id: "conta-aluguel", titulo: "Pagar o aluguel (Marcelino)", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
   // Todo mês, no 1º sábado
   { id: "geladeira-dentro", titulo: "Geladeira por dentro", turno: "noite", regra: SAB1 },
   { id: "vidros", titulo: "Janelas e vidros", turno: "noite", regra: SAB1 },
@@ -78,10 +78,10 @@ export const TAREFAS_CASA: TarefaCasa[] = [
   { id: "jimmy-vermifugo", titulo: "Jimmy: vermífugo", turno: "noite", regra: TRI },
   { id: "armarios", titulo: "Tirar dos armários o que não usa", turno: "noite", regra: TRI },
   // A cada 6 meses e uma vez por ano
-  { id: "dentista-1", titulo: "Ir ao dentista (marcar a consulta)", turno: "manha", regra: { t: "anual", mes: 0, diaDoMes: 2 } },
-  { id: "dentista-2", titulo: "Ir ao dentista (marcar a consulta)", turno: "manha", regra: { t: "anual", mes: 6, diaDoMes: 2 } },
+  { id: "dentista-1", titulo: "Ir ao dentista (marcar a consulta)", turno: "noite", regra: { t: "anual", mes: 0, diaDoMes: 2 } },
+  { id: "dentista-2", titulo: "Ir ao dentista (marcar a consulta)", turno: "noite", regra: { t: "anual", mes: 6, diaDoMes: 2 } },
   { id: "filtro-agua", titulo: "Trocar o refil do filtro de água", turno: "noite", regra: { t: "anual", mes: 0 } },
-  { id: "jimmy-vacinas", titulo: "Jimmy: vacinas", turno: "manha", regra: { t: "anual", mes: 2, diaDoMes: 2 } },
+  { id: "jimmy-vacinas", titulo: "Jimmy: vacinas", turno: "noite", regra: { t: "anual", mes: 2, diaDoMes: 2 } },
   { id: "caixa-dagua", titulo: "Limpar a caixa d'água", turno: "noite", regra: { t: "anual", mes: 6 } },
 ];
 
@@ -128,10 +128,7 @@ export function casaPendente(hoje: string, feitas: Record<string, string>, adiad
   return out;
 }
 
-/** Hora de cada turno: no fim de semana a "noite" vira tarde. */
-export function horaDoTurno(turno: Turno, data: string): { rotulo: string; hora: string } {
-  const fds = [0, 6].includes(deIso(data).getDay());
-  if (turno === "manha") return { rotulo: "Manhã", hora: "08:30" };
-  if (turno === "almoco") return { rotulo: "Almoço", hora: "12:00" };
-  return fds ? { rotulo: "Tarde", hora: "15:00" } : { rotulo: "Noite", hora: "20:00" };
+/** Tudo num horário só: depois do trabalho, às 20h (todos os dias). */
+export function horaDoTurno(_turno: Turno, _data: string): { rotulo: string; hora: string } {
+  return { rotulo: "Depois do trabalho", hora: "20:00" };
 }
