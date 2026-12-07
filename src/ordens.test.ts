@@ -9,7 +9,7 @@ describe("ordemDoMomento", () => {
     expect(ordemDoMomento(m(13), 3, true).foco).toBe("trabalho");
     expect(ordemDoMomento(m(18, 30), 3, true).foco).toBe("aula");
     expect(ordemDoMomento(m(19, 30), 3, true).foco).toBe("revisoes");
-    expect(ordemDoMomento(m(21, 30), 3, true).foco).toBe("obra");
+    expect(ordemDoMomento(m(21, 30), 3, true).foco).toBe("palacio");
   });
   it("sábado: simulado à tarde e blocos à noite; domingo recupera", () => {
     expect(ordemDoMomento(m(15), 6, true).foco).toBe("simulado");
@@ -31,6 +31,6 @@ describe("aula e revisão antes de tudo", () => {
   });
   it("sem aula pendente, revisão pendente vem antes do resto", () => {
     expect(comPendencias(ordemDoMomento(m(21, 30), 1, true), { aula: false, revisao: true }).foco).toBe("revisoes");
-    expect(comPendencias(ordemDoMomento(m(21, 30), 1, true), { aula: false, revisao: false }).foco).toBe("obra");
+    expect(comPendencias(ordemDoMomento(m(21, 30), 1, true), { aula: false, revisao: false }).foco).toBe("palacio");
   });
 });

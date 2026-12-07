@@ -17,7 +17,7 @@ export default function PalacioDoDia({ fila, onAbrir }: { fila: ItemFila[]; onAb
   const galerias = prontas.map((i) => PRONTOS.find((p) => p.materia === i.materia && p.curso === i.curso && p.aula === i.aula)).filter(Boolean);
   const [hora, setHora] = useState(new Date().getHours() * 60 + new Date().getMinutes());
   useEffect(() => { const t = setInterval(() => setHora(new Date().getHours() * 60 + new Date().getMinutes()), 60000); return () => clearInterval(t); }, []);
-  const naHora = hora >= 20 * 60 + 45 && hora < 21 * 60 + 15;
+  const naHora = hora >= 20 * 60 + 45 && hora < 22 * 60 + 15;
   const totalPavilhoes = PRONTOS.reduce((s, p) => s + p.pavilhoes.length, 0);
 
   return (
@@ -25,7 +25,7 @@ export default function PalacioDoDia({ fila, onAbrir }: { fila: ItemFila[]; onAb
       <div className="flex flex-wrap items-center gap-3">
         <Building2 size={26} className="shrink-0 text-brass" />
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">Palácio da memória · 20h45–21h15</div>
+          <div className="eyebrow">Palácio da memória · 20h45–22h15 · percorrer e construir</div>
           <h2 className="mt-1 font-display text-[22px]">
             {prontas.length
               ? <>Hoje: percorrer <span className="text-brass">{prontas.length}</span> {prontas.length === 1 ? "aula" : "aulas"} da revisão</>

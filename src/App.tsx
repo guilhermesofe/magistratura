@@ -35,6 +35,7 @@ import { VideoFlutuante } from "./components/TelaDividida";
 import MapaPalacio from "./components/MapaPalacio";
 import ObraDaNoite from "./components/ObraDaNoite";
 import ProvaDoDia from "./components/ProvaDoDia";
+import JogoDoDia from "./components/JogoDoDia";
 import AgoraFaca from "./components/AgoraFaca";
 import { CasaHoje } from "./components/DiaADia";
 import { dataLocal } from "./sm2";
@@ -281,8 +282,8 @@ export default function App() {
                     aula: [() => <BlocosAula onErro={setErro} />],
                     ciclo: [(prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} onPalacio={(id) => abrirPal([id])} />],
                     prova: [() => <ProvaDoDia direto />],
-                    revisoes: [(prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} onPalacio={(id) => abrirPal([id])} />, () => <CadernoErros onErro={setErro} />],
-                    palacio: [() => <PalacioDoDia fila={painel.fila} onAbrir={abrirPal} />],
+                    revisoes: [(prox) => <JogoDoDia onFim={prox} />, (prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} onPalacio={(id) => abrirPal([id])} />, () => <CadernoErros onErro={setErro} />],
+                    palacio: [() => <><PalacioDoDia fila={painel.fila} onAbrir={abrirPal} /><ObraDaNoite /></>],
                     casa: [() => <section className="mb-8 rounded-lg border border-line bg-surface p-5"><CasaHoje hoje={dataLocal()} onErro={setErro} /></section>],
                     obra: [() => <ObraDaNoite />],
                   }}

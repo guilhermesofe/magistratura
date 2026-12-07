@@ -25,7 +25,7 @@ const DIAS = ["D", "S", "T", "Q", "Q", "S", "S"];
 const DIAS_LONGOS = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
 
 // Quando a rotina padrão do Prumo muda, o celular pega a nova sozinho (sobe este número)
-const VERSAO_ROTINA = "4";
+const VERSAO_ROTINA = "5";
 function ler(): ItemRotina[] {
   if (localStorage.getItem("prumo.rotina.versao") !== VERSAO_ROTINA) {
     localStorage.setItem("prumo.rotina.versao", VERSAO_ROTINA);

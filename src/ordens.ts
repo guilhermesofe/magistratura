@@ -15,7 +15,7 @@ export function ordemDoMomento(min: number, dia: number, temAula: boolean): Orde
     if (min < h(12)) return { foco: "ciclo", ordem: "Revise as aulas do Intensivo I.", detalhe: "Dia de recuperar: primeiro o que atrasou na semana.", ate: "12h00" };
     if (min < h(18)) return { foco: "folga", ordem: "Tarde livre.", detalhe: "Às 18h, prova escrita.", ate: "18h00" };
     if (min < h(18, 30)) return { foco: "prova", ordem: "Faça a prova escrita.", detalhe: "Uma questão discursiva, sem colar, contra o relógio.", ate: "18h30" };
-    if (min < h(19, 30)) return { foco: "revisoes", ordem: "Faça as revisões do dia.", detalhe: "Primeiro as aulas do ciclo, depois o Caderno de erros.", ate: "19h30" };
+    if (min < h(20)) return { foco: "revisoes", ordem: "Faça as revisões do dia.", detalhe: "10 min de jogo com o conteúdo do dia, as aulas do ciclo e o Caderno de erros.", ate: "20h00" };
   } else {
     // Aula em duas partes: 3 blocos de manhã, 2 à noite
     if (min < h(10, 40)) return { foco: "aula", ordem: "Assista à aula do G7.", detalhe: "3 blocos de manhã (30 min, pausa de 3). Os outros 2 ficam para a noite.", ate: "10h40" };
@@ -30,12 +30,10 @@ export function ordemDoMomento(min: number, dia: number, temAula: boolean): Orde
     } else if (min < h(18)) return { foco: "folga", ordem: "Tarde livre.", detalhe: "Às 18h15, os 2 últimos blocos da aula.", ate: "18h00" };
     if (min < h(18, 15)) return { foco: "livre", ordem: "Lanche e pausa.", detalhe: "Às 18h15, os 2 últimos blocos da aula.", ate: "18h15" };
     if (min < h(19, 20)) return { foco: "aula", ordem: "Termine a aula do G7.", detalhe: "Blocos 4 e 5, com pausa de 3.", ate: "19h20" };
-    if (min < h(20)) return { foco: "revisoes", ordem: "Faça as revisões do dia.", detalhe: "Primeiro as aulas do ciclo, depois o Caderno de erros.", ate: "20h00" };
+    if (min < h(20)) return { foco: "revisoes", ordem: "Faça as revisões do dia.", detalhe: "10 min de jogo com o conteúdo do dia, as aulas do ciclo e o Caderno de erros.", ate: "20h00" };
   }
-  if (min < h(20)) return { foco: "palacio", ordem: "Percorra o palácio.", detalhe: "As aulas da revisão que já têm pavilhão.", ate: "20h00" };
   if (min < h(20, 45)) return { foco: "casa", ordem: "Cuide do Jimmy e da casa.", detalhe: "A tarefa de hoje está no Dia a dia.", ate: "20h45" };
-  if (min < h(21, 15)) return { foco: "palacio", ordem: "Percorra o palácio.", detalhe: "As aulas da revisão que já têm pavilhão.", ate: "21h15" };
-  if (min < h(22, 15)) return { foco: "obra", ordem: "Construa a obra do palácio.", detalhe: "Um item por vez, na ordem do roteiro.", ate: "22h15" };
+  if (min < h(22, 15)) return { foco: "palacio", ordem: "Palácio da memória: percorrer e construir.", detalhe: "10 min percorrendo a galeria de ontem e as da revisão; depois construa a próxima aula.", ate: "22h15" };
   if (min < h(22, 30)) return { foco: "folga", ordem: "Descanse.", detalhe: "Às 22h30, desligue as telas.", ate: "22h30" };
   return { foco: "telas", ordem: "Desligue as telas.", detalhe: "Meia-noite: dormir.", ate: "00h00" };
 }

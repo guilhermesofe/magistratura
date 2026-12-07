@@ -21,10 +21,9 @@ export const ROTINA_PADRAO: ItemRotina[] = [
   { titulo: "Simulado do G7", hora: "14:00", dias: [6], ativo: true },
   { titulo: "Aula do G7 — bloco 4 de 5", hora: "18:15", dias: AULA, ativo: true },
   { titulo: "Aula do G7 — bloco 5 de 5", hora: "18:48", dias: AULA, ativo: true },
-  { titulo: "Revisões do dia + caderno de erros do G7", hora: "19:20", dias: AULA, ativo: true },
+  { titulo: "Revisões: jogo do dia (10 min), ciclo e caderno de erros", hora: "19:20", dias: AULA, ativo: true },
   { titulo: "Tarefas: Jimmy e casa (45 min)", hora: "20:00", dias: TODOS, ativo: true },
-  { titulo: "Palácio da memória (30 min)", hora: "20:45", dias: TODOS, ativo: true },
-  { titulo: "Obra do palácio (até 22h15)", hora: "21:15", dias: TODOS, ativo: true },
+  { titulo: "Palácio da memória: percorrer e construir (até 22h15)", hora: "20:45", dias: TODOS, ativo: true },
   { titulo: "Desligar as telas", hora: "22:30", dias: TODOS, ativo: true },
 ];
 
