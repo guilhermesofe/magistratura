@@ -28,6 +28,7 @@ function doGet(e) {
 function doPost(e) {
   const corpo = JSON.parse(e.postData.contents || "{}");
   if (corpo.k !== SENHA) return json_({ erro: "senha errada" });
+  if (corpo.parte === "backup") return json_(backup_(corpo));
   if (corpo.parte !== "pc" && corpo.parte !== "celular") return json_({ erro: "parte inválida" });
   const trava = LockService.getScriptLock();
   trava.waitLock(10000);
@@ -37,4 +38,19 @@ function doPost(e) {
     arquivo_().setContent(JSON.stringify(tudo));
     return json_(tudo);
   } finally { trava.releaseLock(); }
+}
+
+// Backup semanal do banco do PC: pasta Prumo/backup, só as 4 cópias mais novas.
+function backup_(corpo) {
+  const prumo = arquivo_().getParents().next();
+  const ps = prumo.getFoldersByName("backup");
+  const pasta = ps.hasNext() ? ps.next() : prumo.createFolder("backup");
+  const blob = Utilities.newBlob(Utilities.base64Decode(corpo.dados), "application/octet-stream", corpo.nome);
+  pasta.createFile(blob);
+  const lista = [];
+  const it = pasta.getFiles();
+  while (it.hasNext()) lista.push(it.next());
+  lista.sort(function (a, b) { return b.getDateCreated() - a.getDateCreated(); });
+  lista.slice(4).forEach(function (f) { f.setTrashed(true); });
+  return { ok: true, guardados: Math.min(lista.length, 4) };
 }

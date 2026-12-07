@@ -18,6 +18,13 @@ export function escolherCurso(arquivo: string, aula: number, cursos: { curso: st
 /** Uma vez por dia, ao abrir: procura PDFs novos e liga à aula. Arquivos já ligados são ignorados. */
 export async function sincronizarApostilas(forcar = false): Promise<number> {
   const hoje = dataLocal();
+  // Uma vez: traz as apostilas do OneDrive para a pasta do PC
+  const mover = await lerPreferencia("apostilas.mover");
+  const pasta = await lerPreferencia("apostilas.pasta");
+  if (mover && pasta) {
+    await invoke("mover_pasta", { origem: mover, destino: pasta });
+    await salvarPreferencia("apostilas.mover", "");
+  }
   if (!forcar && (await lerPreferencia("apostilas.sync")) === hoje) return 0;
   const lista = await invoke<[string, string][]>("listar_apostilas", { pasta: await lerPreferencia("apostilas.pasta") });
   const materias = await listarMaterias();

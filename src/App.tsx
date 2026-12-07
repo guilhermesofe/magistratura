@@ -2,8 +2,8 @@ import { abrirVadeMecum } from "./components/BotaoVadeMecum";
 import { useCallback, useEffect, useState } from "react";
 import SyncCelular from "./components/SyncCelular";
 import EscolhaTema from "./components/EscolhaTema";
-import { sincronizar } from "./syncDb";
-import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
+import { CHAVE_LINK, sincronizar } from "./syncDb";
+import { BookMarked, CircleCheck, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import RelogioTimer from "./components/RelogioTimer";
@@ -108,17 +108,15 @@ export default function App() {
     return () => { clearInterval(t); window.removeEventListener("focus", vai); };
   }, [recarregar]);
 
-  // Backup automático: uma vez por semana, ao abrir o app (pasta Documentos)
+  // Backup semanal silencioso do banco no Google Drive (os PDFs já estão no OneDrive)
   async function backupSemanal() {
     try {
+      const link = (await lerPreferencia(CHAVE_LINK))?.trim();
       const ultimo = await lerPreferencia("backup.ultimo");
-      if (ultimo && Date.now() - Number(ultimo) < 7 * 86_400_000) return;
-      const pasta = await fazerBackup();
+      if (!link || (ultimo && Date.now() - Number(ultimo) < 7 * 86_400_000)) return;
+      await fazerBackup(link);
       await salvarPreferencia("backup.ultimo", String(Date.now()));
-      setAviso(`Backup semanal automático salvo em ${pasta}`);
-    } catch (e) {
-      setErro(`Backup semanal automático não foi feito: ${e}`);
-    }
+    } catch { /* tenta de novo na próxima abertura */ }
   }
 
   // F2 abre o Vade Mecum de qualquer tela
@@ -151,15 +149,6 @@ export default function App() {
     setAmbientePronto(false);
     if (msg) setAviso(msg);
     recarregar();
-  }
-
-  async function backup() {
-    try {
-      setAviso(`Backup salvo em ${await fazerBackup()}`);
-      await salvarPreferencia("backup.ultimo", String(Date.now()));
-    } catch (e) {
-      setErro(`Não foi possível gravar o backup: ${e}`);
-    }
   }
 
   const salvo = (msg: string) => {
@@ -211,18 +200,6 @@ export default function App() {
           <span className="ml-auto text-[10.5px] text-ink-3">nova janela</span>
         </button>
 
-        <div className="mt-auto rounded-md border border-line p-3.5">
-          <div className="eyebrow">Dados locais</div>
-          <p className="mt-1.5 text-[12px] leading-relaxed text-ink-2">
-            Histórico SM-2 e PDFs salvos neste computador. Faça um backup semanal.
-          </p>
-          <button
-            onClick={backup}
-            className="mt-3 flex w-full items-center justify-center gap-1.5 rounded-md border border-line py-1.5 text-[12.5px] font-medium text-ink-2 transition-colors hover:border-brass hover:text-ink"
-          >
-            <DatabaseBackup size={14} strokeWidth={1.75} /> Fazer backup
-          </button>
-        </div>
         <SyncCelular />
         <EscolhaTema />
       </aside>

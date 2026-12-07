@@ -253,3 +253,9 @@ Uso pessoal de estudo.
 - 07/12: visual claro/escuro/dia e noite (6h–18h claro) no PC (src/visual.ts, EscolhaTema no menu; index.css usa :root[data-tema=escuro]) e no celular (menu ☰ → Visual).
 - 07/12: APK assinado sempre com celular/android-extra/debug.keystore (chave de depuração, senha android). Antes cada build tinha chave nova e o Android recusava atualizar ("pacote inválido"). Precisou desinstalar uma vez.
 - 07/12: aulaDoDia só continua aula começada do mesmo grupo do dia (Intensivo II em dia útil; Complementar parada volta no sábado).
+
+## 07/12/2026 — Backup no Drive e apostilas fora do OneDrive
+- Botão/caixa "Fazer backup" removidos. Backup semanal silencioso: `VACUUM INTO` (cache) → `sync::enviar_backup_drive` → ponte `parte:"backup"` → Drive `Prumo/backup/verlex-AAAA-MM-DD.db`, guarda as 4 mais novas. PDFs não vão (originais estão no PC).
+- `preparar_backup_drive` apaga as pastas velhas `Documentos/Prumo-backup-*`.
+- **Precisa colar a nova versão de `docs/prumo-sync.gs`** no Apps Script (Implantar → Gerenciar → editar → Nova versão; mesmo link).
+- Migration 169: `apostilas.pasta` = `C:\Users\guilh\Prumo\apostilas`; `apostilas.mover` = pasta do OneDrive. Na 1ª abertura `mover_pasta` copia tudo, confere e apaga do OneDrive; depois as apostilas que faltarem são ligadas às aulas.

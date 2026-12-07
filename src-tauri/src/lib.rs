@@ -1019,6 +1019,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/168_contas_dezembro_pagas.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 169,
+            description: "apostilas saem do OneDrive para o PC",
+            sql: include_str!("../migrations/169_pasta_apostilas_onedrive.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
@@ -1075,6 +1081,9 @@ pub fn run() {
             vade_mecum::abrir_vade_mecum,
             vade_mecum::abrir_mapa_juris,
             sync::sync_drive,
+            sync::preparar_backup_drive,
+            sync::enviar_backup_drive,
+            sync::mover_pasta,
         ])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o Prumo");

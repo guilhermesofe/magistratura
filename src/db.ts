@@ -4,7 +4,6 @@ import { filtrarPorTema } from "./tema";
 import Database from "@tauri-apps/plugin-sql";
 import { invoke } from "@tauri-apps/api/core";
 import { proximaFsrs } from "./fsrs";
-import { join } from "@tauri-apps/api/path";
 import { calcularSm2, dataLocal, type Fonte } from "./sm2";
 import { nomeDoCaminho, numeroPeloNome, separarVersoes, tipoPeloNome, type TipoArquivo } from "./nomes";
 
@@ -240,10 +239,11 @@ export async function registrarRevisao(item: ItemFila, qualidade: number) {
 }
 
 /** Backup em Documentos: cópia da biblioteca de PDFs + cópia consistente do banco. */
-export async function fazerBackup(): Promise<string> {
-  const pasta = await invoke<string>("preparar_backup", { pasta: `Prumo-backup-${dataLocal()}-${Date.now()}` });
-  await (await db()).execute("VACUUM INTO $1", [await join(pasta, "verlex.db")]);
-  return pasta;
+/** Cópia do banco para o Google Drive (pasta Prumo/backup; a ponte guarda as 4 mais novas). */
+export async function fazerBackup(link: string): Promise<void> {
+  const caminho = await invoke<string>("preparar_backup_drive");
+  await (await db()).execute("VACUUM INTO $1", [caminho]);
+  await invoke("enviar_backup_drive", { url: link, nome: `verlex-${dataLocal()}.db` });
 }
 
 /* ---------- Biblioteca (PDFs, contos, músicas, imagens) ---------- */
