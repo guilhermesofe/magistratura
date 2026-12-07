@@ -3,6 +3,7 @@ export interface ResumoPc {
   data: string; em?: string;
   aula: { id?: number; titulo: string; materia: string; curso: string; aula: number; blocos: number } | null;
   revisoes: ({ id: number; texto: string } | string)[];
+  palacio?: { percorrer: { nome: string; pavilhoes: string[]; emObra: boolean }[]; construir: string | null };
   casa?: { id: string; titulo: string; turno: "manha" | "almoco" | "noite"; desde: string; feito: boolean }[];
   cartoes?: { id: number; frente: string; verso: string; aula: string }[];
   contas?: { id: number; nome: string; vencimento: string; valor: string | null }[];
