@@ -65,7 +65,7 @@ h1, h2, .logo, .grande, .oque { font-family: "Newsreader Variable", Georgia, ser
 /* Linha do tempo */
 .periodo { margin-top: 24px; }
 .periodo h2 { margin: 0 0 6px 2px; font-size: 13px; font-family: inherit; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-3); }
-.periodo ul { list-style: none; margin: 0; padding: 6px 0; background: var(--superficie); border: 1px solid var(--linha); border-radius: 20px; box-shadow: var(--sombra); }
+.periodo ul { list-style: none; margin: 0; padding: 6px 0; background: var(--superficie); border: 1px solid var(--linha); border-radius: 20px; box-shadow: var(--sombra); overflow: hidden; }
 .item { position: relative; display: flex; align-items: flex-start; gap: 12px; padding: 12px 16px 12px 10px; }
 .item + .item { border-top: 1px solid var(--linha); }
 .trilho { width: 14px; display: flex; justify-content: center; padding-top: 7px; }
