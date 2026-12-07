@@ -46,6 +46,7 @@
 <header>
   <h1>🧩 Mosaico</h1>
   <label class="btn">➕ Imagens<input type="file" id="imgInput" accept="image/*" multiple></label>
+  <button id="pasteBtn">📋 Colar imagem</button>
   <input id="urlIn" placeholder="URL da imagem + Enter" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px">
   <div class="ctrl">Tamanho base <input type="range" id="cellSize" min="80" max="320" value="160"></div>
   <div class="ctrl">Espaço <input type="range" id="gapSize" min="0" max="30" value="6"></div>
@@ -189,7 +190,9 @@ grid.addEventListener('drop', e => {
 // ---- importar: arquivos, imagens arrastadas do navegador, URLs ----
 function importFromTransfer(dt) {
   let added = 0;
-  for (const f of dt.files || []) {
+  const files = [...(dt.files || [])];
+  if (!files.length && dt.items) for (const it of dt.items) { if (it.kind === 'file') { const f = it.getAsFile(); if (f) files.push(f); } }
+  for (const f of files) {
     if (f.type.startsWith('image/')) { addImage(URL.createObjectURL(f)); added++; }
     else if (f.type.startsWith('audio/')) addAudio(f);
   }
@@ -207,7 +210,7 @@ function importFromTransfer(dt) {
     const txt = dt.getData('text/uri-list') || dt.getData('text/plain');
     txt.split(/\s+/).filter(u => /^(https?:|data:image)/.test(u)).forEach(u => { addUrl(u); added++; });
   }
-  if (added) render(); else if (!(dt.files||[]).length) aviso('Não reconheci uma imagem. Tente: botão direito na imagem → "Copiar imagem" → Ctrl+V aqui.');
+  if (added) render(); else if (!files.length) aviso('Não reconheci uma imagem. Tente: botão direito na imagem → "Copiar imagem" → Ctrl+V aqui.');
 }
 function aviso(msg) {
   let a = document.getElementById('aviso');
@@ -237,6 +240,16 @@ document.getElementById('shuffleBtn').onclick = () => {
 document.getElementById('clearBtn').onclick = e => {
   const b = e.target; if (b.dataset.sure) { tiles = []; render(); b.textContent = '🗑️ Limpar'; delete b.dataset.sure; }
   else { b.dataset.sure = 1; b.textContent = 'Confirmar?'; setTimeout(() => { b.textContent = '🗑️ Limpar'; delete b.dataset.sure; }, 3000); }
+};
+document.getElementById('pasteBtn').onclick = async () => {
+  try {
+    let n = 0;
+    for (const item of await navigator.clipboard.read()) {
+      const t = item.types.find(x => x.startsWith('image/'));
+      if (t) { addImage(URL.createObjectURL(await item.getType(t))); n++; }
+    }
+    n ? render() : aviso('Não há imagem copiada. Use botão direito na imagem → "Copiar imagem".');
+  } catch { aviso('Clique numa área vazia do mosaico e aperte Ctrl+V.'); }
 };
 const root = document.documentElement.style;
 document.getElementById('cellSize').oninput = e => root.setProperty('--cell', e.target.value + 'px');
