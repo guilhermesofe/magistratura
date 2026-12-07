@@ -6,7 +6,7 @@
 <title>Mosaico de Imagens</title>
 <meta name="claude:search" content="Montador de mosaico de imagens: insira ou arraste imagens e elas se organizam lado a lado em uma grade automática. Aceita também vídeos do computador e links do YouTube e Vimeo. Cada item pode ser reordenada, redimensionada e ampliada. Inclui vários players de áudio que tocam juntos ou em sequência.">
 <style>
-  :root { --cell: 160px; --gap: 6px; }
+  :root { --cell: 260px; --gap: 6px; }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: system-ui, sans-serif; background: #1b1d22; color: #eee; }
   header { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
@@ -55,7 +55,7 @@
   <label class="btn">➕ Imagens/Vídeos<input type="file" id="imgInput" accept="image/*,video/*" multiple></label>
   <button id="pasteBtn">📋 Colar imagem</button>
   <input id="urlIn" placeholder="Link de imagem ou vídeo + Enter" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px">
-  <div class="ctrl">Tamanho base <input type="range" id="cellSize" min="80" max="320" value="160"></div>
+  <div class="ctrl">Tamanho base <input type="range" id="cellSize" min="100" max="600" value="260"></div>
   <div class="ctrl">Espaço <input type="range" id="gapSize" min="0" max="30" value="6"></div>
   <button id="shuffleBtn">🔀 Embaralhar</button>
   <button id="clearBtn">🗑️ Limpar</button>
