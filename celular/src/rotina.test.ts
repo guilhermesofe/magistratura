@@ -19,9 +19,9 @@ describe("avisos do celular", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it("próximo aviso: domingo 18h05 → Palácio às 19h; trabalho só em dia útil", () => {
+  it("próximo aviso: domingo 18h05 → Revisões às 18h30; trabalho só em dia útil", () => {
     const dom = new Date(2026, 11, 6, 18, 5); // domingo
-    expect(proximo(ROTINA_PADRAO, dom)?.item.titulo).toMatch(/Palácio/);
+    expect(proximo(ROTINA_PADRAO, dom)?.item.titulo).toMatch(/Revisões/);
     const r: ItemRotina[] = [{ titulo: "Trabalho", hora: "12:00", dias: [1, 2, 3, 4, 5], ativo: true }];
     expect(proximo(r, dom)?.quando.getDay()).toBe(1);
   });

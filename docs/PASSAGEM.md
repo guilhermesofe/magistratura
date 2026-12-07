@@ -229,3 +229,5 @@ Uso pessoal de estudo.
 - Prumo Celular (`celular/`): app Android (Tauri) com avisos da rotina agendados no sistema; APK gerado pelo GitHub Actions (`celular-android.yml`) e publicado na versão "celular". Etapa 2: sincronizar pelo Google Drive.
 - Prumo Celular redesenhado (Newsreader + Instrument Sans, linha do tempo manhã/tarde/noite, modo Editar, tema escuro). CI do APK usa o Android SDK da máquina (setup-android travava nas licenças).
 - Regra: sempre enviar também para a branch do ao-vivo (`ccr-b5a87aa4-n1fyc3-vpz323`).
+
+- Rotina: remédio 9h, trabalho 13h–18h (decisão do usuário, 07/12). Aula 9h30–12h, estudo da noite a partir das 18h.
