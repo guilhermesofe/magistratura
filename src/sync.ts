@@ -3,8 +3,11 @@
 
 export interface ResumoPc {
   data: string;
-  aula: { titulo: string; materia: string; curso: string; aula: number; blocos: number } | null;
-  revisoes: string[];
+  aula: { id: number; titulo: string; materia: string; curso: string; aula: number; blocos: number } | null;
+  /** Revisões do ciclo de hoje (id da aula para o celular marcar). */
+  revisoes: { id: number; texto: string }[];
+  /** Contas a vencer nos próximos 14 dias (para os avisos do celular). */
+  contas: { id: number; nome: string; vencimento: string; valor: string | null }[];
   tarefas: { id: number; titulo: string; data: string | null; minutos: number }[];
   compromissos: { titulo: string; data: string; hora: string | null; local: string | null }[];
   /** uids das anotações do celular já recebidas (o celular apaga as dele). */
@@ -12,7 +15,9 @@ export interface ResumoPc {
   /** ids de tarefas que o celular marcou como feitas e o PC já registrou. */
   feitasRecebidas: number[];
 }
-export interface ParteCelular { entradas?: { uid: string; texto: string; em: string }[]; feitas?: number[] }
+/** Ações feitas no celular: bloco da aula assistido, revisão feita (lembrou bem ou não). */
+export type Acao = { uid: string; tipo: "bloco"; id: number } | { uid: string; tipo: "revisao"; id: number; lembrou: boolean };
+export interface ParteCelular { entradas?: { uid: string; texto: string; em: string }[]; feitas?: number[]; acoes?: Acao[] }
 export interface ArquivoSync { pc?: ResumoPc & { em?: string }; celular?: ParteCelular & { em?: string }; erro?: string }
 
 /** O que o PC ainda não recebeu do celular (e a lista atualizada de recebidos, limitada às últimas 300). */
@@ -20,12 +25,16 @@ export function novidadesDoCelular(c: ParteCelular | undefined, recebidos: strin
   const ja = new Set(recebidos), jaF = new Set(feitasRecebidas);
   const entradas = (c?.entradas ?? []).filter((e) => e.uid && e.texto?.trim() && !ja.has(e.uid));
   const feitas = [...new Set(c?.feitas ?? [])].filter((id) => Number.isInteger(id) && !jaF.has(id));
+  const acoes = (c?.acoes ?? []).filter((a) => a.uid && !ja.has(a.uid) && Number.isInteger(a.id) && (a.tipo === "bloco" || a.tipo === "revisao"));
   return {
-    entradas, feitas,
-    recebidos: [...recebidos, ...entradas.map((e) => e.uid)].slice(-300),
+    entradas, feitas, acoes,
+    recebidos: [...recebidos, ...entradas.map((e) => e.uid), ...acoes.map((a) => a.uid)].slice(-300),
     feitasRecebidas: [...feitasRecebidas, ...feitas].slice(-300),
   };
 }
 
 /** Só aceita a ponte do Google (Apps Script) com a senha no link. */
 export const linkValido = (u: string) => /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec\?k=.+/.test(u.trim());
+
+/** "Aula 01 · Constitucionalismo" → "Constitucionalismo" (o número da aula já aparece ao lado). */
+export const semNumeroDaAula = (t: string) => t.replace(/^\s*aula\s*\d+\s*[·:.\-–—]\s*/i, "").trim();

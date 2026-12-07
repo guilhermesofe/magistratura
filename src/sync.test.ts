@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { linkValido, novidadesDoCelular } from "./sync";
+import { linkValido, novidadesDoCelular, semNumeroDaAula } from "./sync";
 
 describe("sincronização com o celular", () => {
   it("recebe só o que é novo e lembra o que já recebeu", () => {
@@ -15,5 +15,15 @@ describe("sincronização com o celular", () => {
     expect(linkValido("https://script.google.com/macros/s/AKfy-cb_12/exec?k=minha frase")).toBe(true);
     expect(linkValido("https://script.google.com/macros/s/AKfy/exec")).toBe(false);
     expect(linkValido("https://exemplo.com/exec?k=x")).toBe(false);
+  });
+  it("ações do celular (bloco e revisão) chegam uma vez só", () => {
+    const c = { acoes: [{ uid: "x", tipo: "bloco" as const, id: 7 }, { uid: "y", tipo: "revisao" as const, id: 9, lembrou: false }] };
+    const n = novidadesDoCelular(c, ["x"], []);
+    expect(n.acoes).toEqual([{ uid: "y", tipo: "revisao", id: 9, lembrou: false }]);
+    expect(n.recebidos).toEqual(["x", "y"]);
+  });
+  it("tira o 'Aula 01 ·' do começo do título", () => {
+    expect(semNumeroDaAula("Aula 01 · Constitucionalismo: definição")).toBe("Constitucionalismo: definição");
+    expect(semNumeroDaAula("Teoria do crime")).toBe("Teoria do crime");
   });
 });

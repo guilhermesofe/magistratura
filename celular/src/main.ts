@@ -27,6 +27,7 @@ let rotina = ler();
 let editando = false;
 let ligacao = false; // tela "Ligação com o PC"
 let menuAberto = false;
+let diaTodo = false;
 let alterado = false;
 let aviso: { tipo: "ok" | "erro"; texto: string } | null = null;
 const salvar = () => { localStorage.setItem(CHAVE, JSON.stringify(rotina)); alterado = true; };
@@ -44,12 +45,18 @@ async function ativar(silencioso = false) {
     const antigos = await pending().catch(() => []);
     if (antigos.length) await cancel(antigos.map((p) => p.id));
     const lista = agendamentos(rotina);
+    const pc = sync.resumo();
+    const aulaTxt = pc?.aula ? `${pc.aula.materia} · Aula ${pc.aula.aula}` : "";
     for (const a of lista) {
+      const hhmm = `${String(a.hora).padStart(2, "0")}:${String(a.minuto).padStart(2, "0")}`;
       sendNotification({
-        id: a.id, channelId: CANAL, title: a.titulo, body: `Prumo · ${String(a.hora).padStart(2, "0")}:${String(a.minuto).padStart(2, "0")}`,
+        id: a.id, channelId: CANAL, title: a.titulo, body: aulaTxt && /^Aula do G7/.test(a.titulo) ? aulaTxt : `Prumo · ${hhmm}`,
         schedule: Schedule.interval(a.weekday ? { weekday: a.weekday, hour: a.hora, minute: a.minuto, second: 0 } : { hour: a.hora, minute: a.minuto, second: 0 }, true),
       });
     }
+    // Compromissos e contas do PC: um aviso na véspera e outro perto da hora
+    for (const e of eventos(pc)) sendNotification({ id: e.id, channelId: CANAL, title: e.titulo, body: e.corpo, schedule: Schedule.at(e.quando, false, true) });
+    localStorage.setItem("prumo.aviso.assin", assinaturaAvisos(pc));
     localStorage.setItem("prumo.ativado", new Date().toISOString());
     alterado = false;
     if (!silencioso) aviso = { tipo: "ok", texto: `${lista.length} avisos agendados.` };
@@ -58,17 +65,55 @@ async function ativar(silencioso = false) {
 }
 
 
+const assinaturaAvisos = (pc: sync.ResumoPc | null) => JSON.stringify([pc?.aula?.id, pc?.compromissos, pc?.contas]);
+/** Avisos de data marcada (compromissos e contas dos próximos 14 dias), só os que ainda vão acontecer. */
+function eventos(pc: sync.ResumoPc | null) {
+  const out: { id: number; titulo: string; corpo: string; quando: Date }[] = [];
+  const agora = new Date();
+  const em = (data: string, h: number, m = 0) => { const [a, mm, d] = data.split("-").map(Number); return new Date(a, mm - 1, d, h, m); };
+  const vespera = (data: string) => { const d = em(data, 20); d.setDate(d.getDate() - 1); return d; };
+  (pc?.compromissos ?? []).forEach((c, k) => {
+    out.push({ id: 900000 + k * 2, titulo: `Amanhã: ${c.titulo}`, corpo: [c.hora, c.local].filter(Boolean).join(" · ") || "Prumo", quando: vespera(c.data) });
+    if (c.hora) { const [h, m] = c.hora.split(":").map(Number); const q = em(c.data, h, m); q.setMinutes(q.getMinutes() - 60);
+      out.push({ id: 900001 + k * 2, titulo: `Em 1 hora: ${c.titulo}`, corpo: [c.hora, c.local].filter(Boolean).join(" · "), quando: q }); }
+  });
+  (pc?.contas ?? []).forEach((c, k) => {
+    const d = em(c.vencimento, 9); d.setDate(d.getDate() - 1);
+    out.push({ id: 950000 + k * 2, titulo: `Conta vence amanhã: ${c.nome}`, corpo: c.valor ?? "Prumo", quando: d });
+    out.push({ id: 950001 + k * 2, titulo: `Conta vence hoje: ${c.nome}`, corpo: c.valor ?? "Prumo", quando: em(c.vencimento, 9) });
+  });
+  return out.filter((e) => e.quando > agora);
+}
+
 let sincronizando = false;
 async function sincronizar(silencioso = true) {
   if (!sync.linkValido(sync.link()) || sincronizando) return;
   sincronizando = true;
-  try { await sync.sincronizar(); if (!silencioso) aviso = { tipo: "ok", texto: "Sincronizado com o PC." }; }
+  try {
+    const pc = await sync.sincronizar();
+    // Aula, compromissos ou contas mudaram no PC: reagenda os avisos com os nomes novos
+    if (pc && localStorage.getItem("prumo.ativado") && localStorage.getItem("prumo.aviso.assin") !== assinaturaAvisos(pc)) await ativar(true);
+    if (!silencioso) aviso = { tipo: "ok", texto: "Sincronizado com o PC." }; }
   catch (e) { if (!silencioso) aviso = { tipo: "erro", texto: `Não sincronizou: ${e instanceof Error ? e.message : e}` }; }
   sincronizando = false;
   if (!editando && (document.activeElement === document.body || !silencioso)) desenhar();
 }
 const DATA_CURTA = (d: string) => { const [, m, dd] = d.split("-"); return `${dd}/${m}`; };
-function painelPc() {
+/** Cartão da aula (com o botão "Bloco feito"); no topo, quando o próximo aviso é um bloco da aula. */
+function cartaoAula(pc: sync.ResumoPc, hora?: string) {
+  if (!pc.aula) return "";
+  const vistos = sync.blocosVistos(pc);
+  const fim = vistos >= 5;
+  return `
+    <div class="rotulo">${hora ? `<span class="pulso"></span>` : ""}Aula do G7 · ${esc(pc.aula.curso)}${hora ? ` · ${hora}` : ""}</div>
+    <div class="tit-aula">${esc(pc.aula.materia)} · Aula ${pc.aula.aula}</div>
+    <div class="sub-aula">${esc(pc.aula.titulo)}</div>
+    <div class="barras">${[0, 1, 2, 3, 4].map((k) => `<span class="${k < vistos ? "sim" : ""}"></span>`).join("")}</div>
+    <div class="linha-aula"><span>${fim ? "Aula concluída" : `Bloco ${vistos + 1} de 5`}</span>
+      ${!fim && pc.aula.id ? `<button id="bloco" class="bt-bloco">Bloco feito</button>` : ""}</div>`;
+}
+const textoRev = (r: { id: number; texto: string } | string) => (typeof r === "string" ? r : r.texto);
+function painelPc(aulaNoTopo: boolean) {
   const pc = sync.resumo(), feitas = new Set(sync.feitas()), fila = sync.pendentes();
   const tarefas = (pc?.tarefas ?? []).filter((t) => !feitas.has(t.id));
   const caixa = `
@@ -77,16 +122,16 @@ function painelPc() {
       ${fila.length ? `<p class="fila">${fila.length} esperando o PC</p>` : ""}
     </section>`;
   if (!pc) return caixa;
+  const revs = pc.revisoes.filter((r) => typeof r === "string" || !sync.revisaoFeita(r.id));
   return `
-    ${pc.aula ? `<section class="cartao">
-      <div class="rot">Aula do G7 · ${esc(pc.aula.curso)}</div>
-      <div class="tit">${esc(pc.aula.materia)} · Aula ${pc.aula.aula}</div>
-      <div class="sub">${esc(pc.aula.titulo)}</div>
-      <div class="barras">${[0, 1, 2, 3, 4].map((k) => `<span class="${k < pc.aula!.blocos ? "sim" : ""}"></span>`).join("")}</div>
-    </section>` : ""}
-    ${pc.revisoes.length ? `<section class="periodo"><h2>Revisões de hoje · ${pc.revisoes.length}</h2><ul>${pc.revisoes.slice(0, 5).map((r) => `<li class="item"><div class="corpo"><div class="nome">${esc(r)}</div></div></li>`).join("")}</ul></section>` : ""}
+    ${pc.aula && !aulaNoTopo ? `<section class="cartao">${cartaoAula(pc)}</section>` : ""}
+    ${revs.length ? `<section class="periodo"><h2>Revisões de hoje · ${revs.length}</h2><ul>${revs.map((r) => `<li class="item"><div class="corpo"><div class="nome">${esc(textoRev(r))}</div>
+      ${typeof r === "string" ? "" : `<div class="rev-bts"><button class="rev ok" data-r="${r.id}" data-l="1">Lembrei</button><button class="rev" data-r="${r.id}" data-l="0">Esqueci</button></div>`}</div></li>`).join("")}</ul></section>` : ""}
     ${tarefas.length ? `<section class="periodo"><h2>Tarefas</h2><ul>${tarefas.map((t) => `<li class="item"><button class="marcar" data-t="${t.id}" aria-label="Feita"></button><div class="corpo"><div class="nome">${esc(t.titulo)}</div><div class="extra">${t.minutos} min${t.data ? ` · ${DATA_CURTA(t.data)}` : ""}</div></div></li>`).join("")}</ul></section>` : ""}
-    ${pc.compromissos.length ? `<section class="periodo"><h2>Compromissos</h2><ul>${pc.compromissos.slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.data)}</div><div class="corpo"><div class="nome">${esc(c.titulo)}</div>${c.hora || c.local ? `<div class="extra">${[c.hora, c.local].filter(Boolean).map((x) => esc(x!)).join(" · ")}</div>` : ""}</div></li>`).join("")}</ul></section>` : ""}
+    ${pc.compromissos.length || pc.contas?.length ? `<section class="periodo"><h2>Próximos dias</h2><ul>
+      ${pc.compromissos.slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.data)}</div><div class="corpo"><div class="nome">${esc(c.titulo)}</div>${c.hora || c.local ? `<div class="extra">${[c.hora, c.local].filter(Boolean).map((x) => esc(x!)).join(" · ")}</div>` : ""}</div></li>`).join("")}
+      ${(pc.contas ?? []).slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.vencimento)}</div><div class="corpo"><div class="nome">Pagar: ${esc(c.nome)}</div>${c.valor ? `<div class="extra">${esc(c.valor)}</div>` : ""}</div></li>`).join("")}
+    </ul></section>` : ""}
     ${caixa}`;
 }
 
@@ -130,6 +175,10 @@ function desenhar() {
   const lista = rotina.map((r, i) => ({ r, i })).filter(({ r }) => editando || (r.ativo && r.dias.includes(agora.getDay())))
     .sort((a, b) => min(a.r.hora) - min(b.r.hora));
   const data = agora.toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" });
+  const pcAgora = sync.resumo();
+  const aulaNoTopo = !!(p && pcAgora?.aula && /^Aula do G7/.test(p.item.titulo) && sync.blocosVistos(pcAgora) < 5);
+  const passados = editando || diaTodo ? 0 : lista.filter(({ r }) => min(r.hora) < agoraMin).length;
+  const visiveis = editando || diaTodo ? lista : lista.filter(({ r }) => min(r.hora) >= agoraMin);
 
   const linha = ({ r, i }: { r: ItemRotina; i: number }) => {
     const passou = !editando && min(r.hora) < agoraMin;
@@ -170,20 +219,22 @@ function desenhar() {
         <h1>${saudacao(agora.getHours())}.</h1>
       </section>
       <section class="destaque">
+        ${aulaNoTopo ? `<div class="grande">${p!.item.hora}</div>${cartaoAula(pcAgora!, falta(p!.quando, agora))}` : `
         <div class="rotulo"><span class="pulso"></span>${p ? `Próximo · ${falta(p.quando, agora)}` : "Nenhum aviso ligado"}</div>
-        ${p ? `<div class="grande">${p.item.hora}</div><div class="oque">${esc(partes(p.item.titulo).nome)}</div>` : `<div class="oque">Ligue os avisos em Editar.</div>`}
-        <div class="estado ${ativado && !alterado ? "ligado" : ""}">${ativado && !alterado ? "Avisos ligados" : "Ligando os avisos…"}</div>
+        ${p ? `<div class="grande">${p.item.hora}</div><div class="oque">${esc(partes(p.item.titulo).nome)}</div>` : ""}`}
+        ${ativado && !alterado ? "" : `<div class="estado">Ligando os avisos…</div>`}
       </section>`}
 
     ${ligacao ? "" : `${aviso ? `<div class="toast ${aviso.tipo}">${esc(aviso.texto)}</div>` : ""}
-    ${editando ? "" : painelPc()}
+    ${editando ? "" : painelPc(aulaNoTopo)}
     ${editando ? "" : `<h2 class="secao">Rotina de hoje</h2>`}
 
     ${PERIODOS.map((per) => {
-      const itens = lista.filter(({ r }) => min(r.hora) >= per.de && min(r.hora) < per.ate);
+      const itens = visiveis.filter(({ r }) => min(r.hora) >= per.de && min(r.hora) < per.ate);
       return itens.length ? `<section class="periodo"><h2>${per.nome}</h2><ul>${itens.map(linha).join("")}</ul></section>` : "";
     }).join("")}
-    ${!editando && lista.length === 0 ? `<p class="vazio">Nada para hoje.</p>` : ""}
+    ${!editando && visiveis.length === 0 ? `<p class="vazio">${lista.length ? "O dia acabou. Bom descanso." : "Nada para hoje."}</p>` : ""}
+    ${!editando && (passados || diaTodo) ? `<button id="dia-todo" class="restaurar">${diaTodo ? "Esconder o que já passou" : `Ver o dia todo (${passados} já passaram)`}</button>` : ""}
     ${editando ? `<button id="restaurar" class="restaurar">Voltar à rotina padrão do Prumo</button>` : ""}
     <div class="espaco"></div>
     ${gaveta()}`}
@@ -205,6 +256,14 @@ function desenhar() {
     const el = document.getElementById("texto") as HTMLInputElement;
     if (!el.value.trim()) return;
     sync.anotar(el.value); aviso = { tipo: "ok", texto: "Anotado. Vai para a Caixa de entrada do PC." }; desenhar(); sincronizar();
+  });
+  document.getElementById("dia-todo")?.addEventListener("click", () => { diaTodo = !diaTodo; desenhar(); });
+  document.getElementById("bloco")?.addEventListener("click", () => {
+    const id = sync.resumo()?.aula?.id;
+    if (id) { sync.registrar({ tipo: "bloco", id }); desenhar(); sincronizar(); }
+  });
+  document.querySelectorAll<HTMLButtonElement>("button[data-r]").forEach((el) => {
+    el.onclick = () => { sync.registrar({ tipo: "revisao", id: Number(el.dataset.r), lembrou: el.dataset.l === "1" }); desenhar(); sincronizar(); };
   });
   document.querySelectorAll<HTMLButtonElement>("button[data-t]").forEach((el) => {
     el.onclick = () => { sync.marcarFeita(Number(el.dataset.t)); desenhar(); sincronizar(); };

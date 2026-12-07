@@ -1,11 +1,12 @@
 // Prumo — sincroniza com o celular: recebe anotações e tarefas feitas; publica o resumo do dia.
 import { invoke } from "@tauri-apps/api/core";
-import { aulaDoDia, lerPreferencia, salvarPreferencia } from "./db";
-import { cicloDeHoje } from "./cicloDb";
+import { aulaDoDia, concluirInedita, lerPreferencia, salvarPreferencia } from "./db";
+import { cicloDeHoje, registrarRevisaoCiclo } from "./cicloDb";
 import { dataLocal } from "./sm2";
 import { somarDias } from "./vida";
-import { anotarEntrada, compromissosDe, concluirTarefa, tarefasAbertas } from "./vidaDb";
-import { linkValido, novidadesDoCelular, type ArquivoSync, type ResumoPc } from "./sync";
+import { anotarEntrada, compromissosDe, concluirTarefa, contasAbertas, tarefasAbertas } from "./vidaDb";
+import { reais } from "./vida";
+import { linkValido, novidadesDoCelular, semNumeroDaAula, type Acao, type ArquivoSync, type ResumoPc } from "./sync";
 
 export const CHAVE_LINK = "sync.link";
 const lista = async <T,>(chave: string): Promise<T[]> => { try { const v = JSON.parse((await lerPreferencia(chave)) ?? "[]"); return Array.isArray(v) ? v : []; } catch { return []; } };
@@ -19,10 +20,12 @@ async function resumo(recebidos: string[], feitasRecebidas: number[]): Promise<R
   const ciclo = await cicloDeHoje().catch(() => ({ vencidas: [], novas: [] }));
   const tarefas = await tarefasAbertas().catch(() => []);
   const comp = await compromissosDe(hoje, somarDias(hoje, 14)).catch(() => []);
+  const contas = (await contasAbertas().catch(() => [])).filter((c) => c.vencimento <= somarDias(hoje, 14));
   return {
     data: hoje,
-    aula: prox ? { titulo: prox.titulo, materia: prox.materia, curso: prox.curso ?? curso, aula: prox.aula ?? 0, blocos } : null,
-    revisoes: [...ciclo.vencidas, ...ciclo.novas].map((a) => `${a.materia} · Aula ${a.aula}${a.titulo ? ` — ${a.titulo}` : ""}`),
+    aula: prox ? { id: prox.id, titulo: semNumeroDaAula(prox.titulo), materia: prox.materia, curso: prox.curso ?? curso, aula: prox.aula ?? 0, blocos } : null,
+    revisoes: [...ciclo.vencidas, ...ciclo.novas].map((a) => ({ id: a.item_id, texto: `${a.materia} · Aula ${a.aula}${semNumeroDaAula(a.titulo ?? "") ? ` · ${semNumeroDaAula(a.titulo ?? "")}` : ""}` })),
+    contas: contas.map((c) => ({ id: c.id, nome: c.nome, vencimento: c.vencimento, valor: c.valor_centavos != null ? reais(c.valor_centavos) : null })),
     tarefas: tarefas.map((t) => ({ id: t.id, titulo: t.titulo, data: t.data, minutos: t.minutos })),
     compromissos: comp.filter((c) => !c.feito).map((c) => ({ titulo: c.titulo, data: c.data, hora: c.hora, local: c.local })),
     recebidos, feitasRecebidas,
@@ -43,6 +46,7 @@ async function rodada(): Promise<{ chegaram: number } | null> {
   const n = novidadesDoCelular(arq.celular, await lista<string>("sync.recebidos"), await lista<number>("sync.feitas"));
   for (const e of n.entradas) await anotarEntrada(`📱 ${e.texto}`);
   for (const id of n.feitas) await concluirTarefa(id);
+  for (const a of n.acoes) await aplicar(a);
   await salvarPreferencia("sync.recebidos", JSON.stringify(n.recebidos));
   await salvarPreferencia("sync.feitas", JSON.stringify(n.feitasRecebidas));
   const k = new URL(link).searchParams.get("k");
@@ -52,5 +56,22 @@ async function rodada(): Promise<{ chegaram: number } | null> {
   if (assinatura !== JSON.stringify(Object.fromEntries(Object.entries(arq.pc ?? {}).filter(([c]) => c !== "em"))))
     await invoke<string>("sync_drive", { url: link, corpo: JSON.stringify({ k, parte: "pc", dados }) });
   await salvarPreferencia("sync.ultimo", new Date().toISOString());
-  return { chegaram: n.entradas.length + n.feitas.length };
+  return { chegaram: n.entradas.length + n.feitas.length + n.acoes.length };
+}
+
+/** Bloco assistido ou revisão feita no celular: o PC registra como se tivesse sido feito aqui. */
+async function aplicar(a: Acao) {
+  if (a.tipo === "bloco") {
+    const chave = `aula.blocos.item.${a.id}`;
+    const antes = Number(await lerPreferencia(chave)) || 0;
+    if (antes >= 5) return;
+    const n = antes + 1;
+    await salvarPreferencia(chave, String(n));
+    await salvarPreferencia(`aula.blocos.${dataLocal()}`, String(n));
+    if (n >= 5) await concluirInedita(a.id);
+  } else {
+    const c = await cicloDeHoje();
+    const aula = [...c.vencidas, ...c.novas].find((x) => x.item_id === a.id);
+    if (aula) await registrarRevisaoCiclo(aula, a.lembrou);
+  }
 }
