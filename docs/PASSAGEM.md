@@ -266,3 +266,4 @@ Uso pessoal de estudo.
 - Backup: o banco vai compactado em .zip (verlex-AAAA-MM-DD.db.zip) e com prazo de 5 min (antes 30 s → "error sending request").
 - Migration 171: sessões do Arthur como compromissos semanais por 1 ano (seg 18–21h, qui 19h, sex 9h30, sáb 9h; 1h cada exceto seg) — "silêncio, não entrar no quarto".
 - Executável renomeado: crate `prumo`/`prumo_lib` → `prumo.exe` (dados seguem em br.verlex.app/verlex.db; instalar.bat fecha os dois nomes).
+- Sessões do Arthur: faixa no topo (vermelha durante: "NÃO ENTRE NO QUARTO"; amarela 30 min antes) — `AvisoSessao`. Editor em Configurações (logins): dia, hora, duração, semanal/quinzenal (com data da 1ª). Guarda em `sessoes.semana` e refaz os compromissos de hoje até 1 ano (`sessaoDb.ts`).

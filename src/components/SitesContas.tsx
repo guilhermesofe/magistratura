@@ -1,3 +1,4 @@
+import { EditarSessoes } from "./EditarSessoes";
 import { useEffect, useState } from "react";
 import { Check, ExternalLink, KeyRound, Link2, Search } from "lucide-react";
 import { lerPreferencia, salvarLinkMateria, salvarPreferencia, type Materia } from "../db";
@@ -21,6 +22,7 @@ export default function SitesContas({ materias, onSalvo, onErro }: {
         Os sites abrem em janelas do próprio Prumo e lembram o login como um navegador. A senha fica no cofre do
         Windows e só preenche a tela de entrada; você clica em “Entrar”.
       </p>
+      <EditarSessoes onSalvo={onSalvo} onErro={onErro} />
       <div className="mb-10 grid gap-5 lg:grid-cols-2 2xl:grid-cols-3">
         {(Object.keys(SITES) as IdSite[]).map((id) => <CartaoSite key={id} id={id} onSalvo={onSalvo} onErro={onErro} />)}
       </div>

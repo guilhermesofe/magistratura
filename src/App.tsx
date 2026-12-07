@@ -3,6 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 import SyncCelular from "./components/SyncCelular";
 import EscolhaTema from "./components/EscolhaTema";
 import { backupNoDrive, sincronizar } from "./syncDb";
+import { AvisoSessao } from "./components/AvisoSessao";
 import { BookMarked, CircleCheck, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
@@ -197,6 +198,7 @@ export default function App() {
 
       <div className="min-w-0 flex-1">
         <header className="sticky top-0 z-20 border-b border-line bg-paper/85 backdrop-blur-md">
+          <AvisoSessao />
           <div className="mx-auto flex max-w-5xl items-center gap-4 px-8 py-4">
             <div className="flex min-w-0 flex-1 items-center gap-3">
               <button onClick={() => setMenu(!menu)} className="rounded-md border border-line px-2.5 py-1 text-[12.5px] text-ink-3 hover:text-ink">{menu ? "Fechar menu" : "Menu"}</button>
