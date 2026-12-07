@@ -60,12 +60,20 @@
   <h1>🧩 Mosaico</h1>
   <label class="btn">➕ Imagens/Vídeos<input type="file" id="imgInput" accept="image/*,video/*" multiple></label>
   <button id="pasteBtn">📋 Colar imagem</button>
-  <input id="urlIn" placeholder="Link de imagem ou vídeo + Enter" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px">
+  <input id="urlIn" placeholder="Link de imagem ou vídeo (qualquer site) + Enter" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px">
   <div class="ctrl">Tamanho base <input type="range" id="cellSize" min="100" max="600" value="260"></div>
   <div class="ctrl">Espaço <input type="range" id="gapSize" min="0" max="30" value="6"></div>
   <button id="fsBtn">⛶ Tela cheia</button>
   <button id="shuffleBtn">🔀 Embaralhar</button>
   <button id="clearBtn">🗑️ Limpar</button>
+  <div class="ctrl">
+    <input id="nomeMos" placeholder="Nome do mosaico" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px;width:150px">
+    <button id="salvarBtn">💾 Salvar</button>
+    <select id="salvos" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px"></select>
+    <button id="excluirBtn">🗑 Excluir</button>
+    <button id="exportBtn" title="Baixa um arquivo com o mosaico inteiro">⬇ Exportar</button>
+    <label class="btn" title="Abre um arquivo .mosaico.json">⬆ Importar<input type="file" id="importIn" accept=".json,application/json"></label>
+  </div>
   <div id="audioBar">
     <label class="btn">🎵 Áudios<input type="file" id="audioInput" accept="audio/*" multiple></label>
     <label class="ctrl"><input type="checkbox" id="seq"> Tocar em sequência</label>
@@ -76,7 +84,7 @@
 
 <div id="dica" style="background:#2e3440;border-bottom:1px solid #3b4252;padding:8px 14px;font-size:14px;color:#d8dee9">
   💡 <b>Pegar imagem de site:</b> aperte <b>Win + Shift + S</b>, selecione a foto, clique aqui e aperte <b>Ctrl+V</b>.
-  Ou: botão direito na imagem → <b>Copiar imagem</b> → <b>Ctrl+V</b>. Vídeo: cole o link do YouTube/Vimeo no campo de link.
+  Ou: botão direito na imagem → <b>Copiar imagem</b> → <b>Ctrl+V</b>. Vídeo: cole o link (de qualquer site) no campo de link.
   <button onclick="this.parentNode.remove()" style="float:right;padding:2px 8px">✕</button>
 </div>
 <div id="audios"></div>
@@ -93,9 +101,13 @@ let dragId = null;
 const uid = () => Math.random().toString(36).slice(2, 10);
 const randSpan = () => { const p = Math.random(); return p < .6 ? [1,1] : p < .75 ? [2,1] : p < .9 ? [1,2] : [2,2]; };
 
-function addImage(src, kind = 'img') {
+function addImage(src, kind = 'img', extra = {}) {
   const [c, r] = kind === 'img' ? randSpan() : [2, 2];
-  tiles.push({ id: uid(), src, c, r, fit: false, kind });
+  tiles.push({ id: uid(), src, c, r, fit: false, kind, ...extra });
+}
+// arquivo do computador: guarda o próprio arquivo para poder salvar o mosaico
+function addFile(f) {
+  addImage(URL.createObjectURL(f), (f.type || '').startsWith('video/') ? 'video' : 'img', { blob: f });
 }
 // reconhece links de vídeo: YouTube, Vimeo ou arquivo de vídeo direto
 function videoDe(u) {
@@ -103,24 +115,71 @@ function videoDe(u) {
   if (m) return ['embed', 'https://www.youtube.com/embed/' + m[1]];
   m = u.match(/vimeo\.com\/(?:video\/)?(\d+)/);
   if (m) return ['embed', 'https://player.vimeo.com/video/' + m[1]];
-  if (/\.(mp4|webm|ogv|mov)(\?|#|$)/i.test(u)) return ['video', u];
+  m = u.match(/tiktok\.com\/.*\/video\/(\d+)/);
+  if (m) return ['embed', 'https://www.tiktok.com/embed/v2/' + m[1]];
+  m = u.match(/instagram\.com\/(p|reel|reels|tv)\/([\w-]+)/);
+  if (m) return ['embed', `https://www.instagram.com/${m[1] === 'reels' ? 'reel' : m[1]}/${m[2]}/embed`];
+  m = u.match(/dailymotion\.com\/video\/([a-z0-9]+)|dai\.ly\/([a-z0-9]+)/i);
+  if (m) return ['embed', 'https://www.dailymotion.com/embed/video/' + (m[1] || m[2])];
+  m = u.match(/drive\.google\.com\/file\/d\/([\w-]+)/);
+  if (m) return ['embed', `https://drive.google.com/file/d/${m[1]}/preview`];
+  if (/facebook\.com|fb\.watch/.test(u)) return ['embed', 'https://www.facebook.com/plugins/video.php?show_text=false&href=' + encodeURIComponent(u)];
+  if (/(twitter|x)\.com\/\w+\/status\/\d+/.test(u)) return ['embed', 'https://twitframe.com/show?url=' + encodeURIComponent(u)];
+  if (/\.(mp4|webm|ogv|mov|m4v)(\?|#|$)/i.test(u)) return ['video', u];
   return null;
 }
 
 // testa o link antes: só entra no mosaico se realmente for uma imagem que carrega
 function addUrl(u) {
   const v = videoDe(u);
-  if (v) { addImage(v[1], v[0]); render(); return; }
+  if (v) { addImage(v[1], v[0], { orig: u }); render(); return; }
   const im = new Image();
   im.onload = () => { addImage(u); render(); };
-  im.onerror = () => aviso('Esse link não é uma imagem (ou foi bloqueado). Tente: botão direito na imagem → "Copiar imagem" → Ctrl+V.');
+  // não é imagem: tenta como vídeo direto e, se não for, abre a página do link dentro do mosaico
+  im.onerror = () => {
+    const vd = document.createElement('video');
+    vd.onloadedmetadata = () => { addImage(u, 'video'); render(); };
+    vd.onerror = () => { addImage(u, 'embed', { orig: u }); render();
+      aviso('Link aberto dentro do mosaico. Se ficar em branco, o site não permite: use "↗" para abrir no navegador.'); };
+    vd.src = u;
+  };
   im.src = u;
 }
-function save() {
-  // salva só imagens vindas de URL (arquivos locais são grandes demais / temporários)
-  try { localStorage.setItem(KEY, JSON.stringify(tiles.filter(t => !t.src.startsWith('blob:')))); } catch {}
+// ---- salvar: tudo (inclusive arquivos do PC) fica guardado no navegador (IndexedDB) ----
+function db() {
+  return new Promise((ok, no) => { const r = indexedDB.open('mosaico', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('m'); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
 }
-function load() { try { tiles = JSON.parse(localStorage.getItem(KEY)) || []; } catch { tiles = []; } }
+async function dbOp(modo, fn) { const d = await db(); return new Promise((ok, no) => {
+  const tx = d.transaction('m', modo), q = fn(tx.objectStore('m')); tx.oncomplete = () => ok(q && q.result); tx.onerror = () => no(tx.error); }); }
+const dbGet = k => dbOp('readonly', st => st.get(k));
+const dbPut = (k, v) => dbOp('readwrite', st => st.put(v, k));
+const dbDel = k => dbOp('readwrite', st => st.delete(k));
+const dbKeys = () => dbOp('readonly', st => st.getAllKeys());
+
+function estado() {
+  return {
+    tiles: tiles.map(({ id, c, r, fit, kind, blob, src, orig }) => ({ id, c, r, fit, kind, blob, orig, src: blob ? null : src })),
+    audios: [...box.children].map(d => ({ name: d._f.name, blob: d._f, loop: d.querySelector('audio').loop })),
+    cell: getComputedStyle(document.documentElement).getPropertyValue('--cell').trim(),
+    gap: getComputedStyle(document.documentElement).getPropertyValue('--gap').trim()
+  };
+}
+function aplicar(e) {
+  box.querySelectorAll('audio').forEach(a => a.pause()); box.innerHTML = '';
+  tiles = (e.tiles || []).map(t => ({ ...t, src: t.blob ? URL.createObjectURL(t.blob) : t.src }));
+  (e.audios || []).forEach(a => addAudio(a.blob, a.loop));
+  if (e.cell) { root.setProperty('--cell', e.cell); cellSize.value = parseInt(e.cell); }
+  if (e.gap) { root.setProperty('--gap', e.gap); gapSize.value = parseInt(e.gap); }
+  render();
+}
+let saveT;
+function save() { clearTimeout(saveT); saveT = setTimeout(() => dbPut('atual', estado()).catch(() => {}), 400); }
+async function load() {
+  try { const e = await dbGet('atual'); if (e) return aplicar(e); } catch {}
+  try { tiles = JSON.parse(localStorage.getItem(KEY)) || []; } catch { tiles = []; }
+  render();
+}
 
 function render() {
   grid.innerHTML = '';
@@ -142,6 +201,7 @@ function render() {
         <button data-a="w-">◀</button><button data-a="w+">▶</button>
         <button data-a="h-">▲</button><button data-a="h+">▼</button>
         <button data-a="first">⏫</button><button data-a="fit">⛶</button>
+        ${t.orig ? `<a href="${t.orig.replace(/"/g, '&quot;')}" target="_blank" rel="noopener"><button title="Abrir no navegador">↗</button></a>` : ''}
         <button data-a="view">🔍</button><button data-a="del">✕</button>
       </div>
       <div class="size">${t.c}×${t.r}</div><div class="handle"></div>`;
@@ -152,7 +212,7 @@ function render() {
 
 // ---- ações dos botões de cada imagem ----
 grid.addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
+  const b = e.target.closest('button'); if (!b || !b.dataset.a) return;
   const id = b.closest('.tile').dataset.id;
   const i = tiles.findIndex(t => t.id === id), t = tiles[i];
   const a = b.dataset.a;
@@ -163,7 +223,7 @@ grid.addEventListener('click', e => {
   if (a === 'fit') t.fit = !t.fit;
   if (a === 'first') { tiles.splice(i, 1); tiles.unshift(t); }
   if (a === 'del') tiles.splice(i, 1);
-  if (a === 'view') { viewer.querySelector('img').src = t.src; viewer.style.display = 'flex'; return; }
+  if (a === 'view') { if (t.kind !== 'img') { e.target.closest('.tile').requestFullscreen?.(); return; } viewer.querySelector('img').src = t.src; viewer.style.display = 'flex'; return; }
   render();
 });
 const viewer = document.getElementById('viewer');
@@ -229,8 +289,7 @@ function importFromTransfer(dt) {
   const files = [...(dt.files || [])];
   if (!files.length && dt.items) for (const it of dt.items) { if (it.kind === 'file') { const f = it.getAsFile(); if (f) files.push(f); } }
   for (const f of files) {
-    if (f.type.startsWith('image/')) { addImage(URL.createObjectURL(f)); added++; }
-    else if (f.type.startsWith('video/')) { addImage(URL.createObjectURL(f), 'video'); added++; }
+    if (f.type.startsWith('image/') || f.type.startsWith('video/')) { addFile(f); added++; }
     else if (f.type.startsWith('audio/')) addAudio(f);
   }
   if (!added) {
@@ -271,7 +330,7 @@ document.addEventListener('paste', e => {
 });
 
 document.getElementById('imgInput').onchange = e => {
-  [...e.target.files].forEach(f => addImage(URL.createObjectURL(f), f.type.startsWith('video/') ? 'video' : 'img')); e.target.value = ''; render();
+  [...e.target.files].forEach(addFile); e.target.value = ''; render();
 };
 document.getElementById('urlIn').onkeydown = e => {
   if (e.key === 'Enter' && e.target.value.trim()) { addUrl(e.target.value.trim()); e.target.value = ''; }
@@ -289,7 +348,7 @@ document.getElementById('pasteBtn').onclick = async () => {
     let n = 0;
     for (const item of await navigator.clipboard.read()) {
       const t = item.types.find(x => x.startsWith('image/'));
-      if (t) { addImage(URL.createObjectURL(await item.getType(t))); n++; }
+      if (t) { addFile(await item.getType(t)); n++; }
     }
     n ? render() : aviso('Não há imagem copiada. Use botão direito na imagem → "Copiar imagem".');
   } catch { aviso('Clique numa área vazia do mosaico e aperte Ctrl+V.'); }
@@ -306,31 +365,70 @@ document.getElementById('sairFs').onclick = () => telaCheia(false);
 document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) document.body.classList.remove('cheia'); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') telaCheia(false); });
 const root = document.documentElement.style;
-document.getElementById('cellSize').oninput = e => root.setProperty('--cell', e.target.value + 'px');
-document.getElementById('gapSize').oninput = e => root.setProperty('--gap', e.target.value + 'px');
+document.getElementById('cellSize').oninput = e => { root.setProperty('--cell', e.target.value + 'px'); save(); };
+document.getElementById('gapSize').oninput = e => { root.setProperty('--gap', e.target.value + 'px'); save(); };
 
 // ---- áudio ----
 // Vários áudios: cada um com seu player; podem tocar juntos ou em sequência
 const box = document.getElementById('audios'), seq = document.getElementById('seq'), repLista = document.getElementById('repLista');
-function addAudio(f) {
+function addAudio(f, loop = false) {
   const d = document.createElement('div'); d.className = 'trk';
   d.innerHTML = '<span></span><audio controls></audio><button class="rep" title="Repetir este áudio sem parar">🔁 Repetir: não</button><button title="Remover">✕</button>';
-  d.querySelector('span').textContent = '🎵 ' + f.name;
+  d._f = f; d.querySelector('span').textContent = '🎵 ' + f.name;
   const au = d.querySelector('audio'); au.src = URL.createObjectURL(f);
   const rep = d.querySelector('.rep');
-  rep.onclick = () => { au.loop = !au.loop; rep.textContent = '🔁 Repetir: ' + (au.loop ? 'SIM' : 'não'); rep.classList.toggle('ativo', au.loop); };
-  d.querySelector('button:last-child').onclick = () => { au.pause(); d.remove(); };
+  rep.onclick = () => { au.loop = !au.loop; rep.textContent = '🔁 Repetir: ' + (au.loop ? 'SIM' : 'não'); rep.classList.toggle('ativo', au.loop); save(); };
+  d.querySelector('button:last-child').onclick = () => { au.pause(); d.remove(); save(); };
   au.onplay = () => d.classList.add('on');
   au.onpause = () => d.classList.remove('on');
   au.onended = () => { d.classList.remove('on'); if (!seq.checked) return;
     const prox = d.nextElementSibling || (repLista.checked ? box.firstElementChild : null);
     if (prox) prox.querySelector('audio').play(); };
   box.appendChild(d);
+  if (loop) rep.onclick();
+  save();
 }
 document.getElementById('audioInput').onchange = e => { [...e.target.files].forEach(addAudio); e.target.value = ''; };
 document.getElementById('stopAll').onclick = () => box.querySelectorAll('audio').forEach(a => { a.pause(); a.currentTime = 0; });
 
-load(); render();
+// ---- mosaicos salvos com nome + arquivo ----
+const lista = document.getElementById('salvos'), nomeIn = document.getElementById('nomeMos');
+async function atualizarLista() {
+  try { const ks = (await dbKeys()).filter(k => k.startsWith('m:')).map(k => k.slice(2)).sort();
+    lista.innerHTML = '<option value="">📂 Mosaicos salvos…</option>' + ks.map(k => `<option>${k.replace(/</g, '&lt;')}</option>`).join('');
+  } catch { lista.innerHTML = '<option value="">(navegador não permite salvar)</option>'; }
+}
+document.getElementById('salvarBtn').onclick = async () => {
+  const n = nomeIn.value.trim() || lista.value; if (!n) return aviso('Digite um nome para o mosaico.');
+  try { await dbPut('m:' + n, estado()); aviso('✅ Mosaico "' + n + '" salvo.'); nomeIn.value = ''; await atualizarLista(); lista.value = n; }
+  catch { aviso('Não consegui salvar (arquivos grandes demais ou navegador bloqueou).'); }
+};
+lista.onchange = async () => { if (lista.value) { aplicar(await dbGet('m:' + lista.value)); aviso('📂 Aberto: ' + lista.value); } };
+document.getElementById('excluirBtn').onclick = async e => {
+  if (!lista.value) return aviso('Escolha na lista o mosaico a excluir.');
+  const b = e.target; if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Confirmar?'; setTimeout(() => { b.textContent = '🗑 Excluir'; delete b.dataset.sure; }, 3000); return; }
+  await dbDel('m:' + lista.value); b.textContent = '🗑 Excluir'; delete b.dataset.sure; atualizarLista();
+};
+// arquivo .mosaico: cópia de segurança para abrir em outro PC/navegador
+const b64 = b => new Promise(ok => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(b); });
+document.getElementById('exportBtn').onclick = async () => {
+  const e = estado();
+  for (const t of e.tiles) if (t.blob) { t.data = await b64(t.blob); delete t.blob; }
+  for (const a of e.audios) { a.data = await b64(a.blob); a.type = a.blob.type; delete a.blob; }
+  const url = URL.createObjectURL(new Blob([JSON.stringify(e)], { type: 'application/json' }));
+  const a = document.createElement('a'); a.href = url; a.download = (nomeIn.value.trim() || lista.value || 'meu') + '.mosaico.json'; a.click();
+};
+document.getElementById('importIn').onchange = async ev => {
+  const f = ev.target.files[0]; ev.target.value = ''; if (!f) return;
+  try {
+    const e = JSON.parse(await f.text());
+    for (const t of e.tiles) if (t.data) t.blob = await (await fetch(t.data)).blob();
+    for (const a of e.audios) a.blob = new File([await (await fetch(a.data)).blob()], a.name, { type: a.type });
+    aplicar(e); aviso('📂 Mosaico importado.');
+  } catch { aviso('Arquivo inválido.'); }
+};
+
+load(); atualizarLista();
 </script>
 </body>
 </html>
