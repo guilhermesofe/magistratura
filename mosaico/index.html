@@ -77,6 +77,13 @@ function addImage(src) {
   tiles.push({ id: uid(), src, c, r, fit: false });
 }
 
+// testa o link antes: só entra no mosaico se realmente for uma imagem que carrega
+function addUrl(u) {
+  const im = new Image();
+  im.onload = () => { addImage(u); render(); };
+  im.onerror = () => aviso('Esse link não é uma imagem (ou foi bloqueado). Tente: botão direito na imagem → "Copiar imagem" → Ctrl+V.');
+  im.src = u;
+}
 function save() {
   // salva só imagens vindas de URL (arquivos locais são grandes demais / temporários)
   try { localStorage.setItem(KEY, JSON.stringify(tiles.filter(t => !t.src.startsWith('blob:')))); } catch {}
@@ -192,15 +199,15 @@ function importFromTransfer(dt) {
       const doc = new DOMParser().parseFromString(html, 'text/html');
       doc.querySelectorAll('img').forEach(img => {
         const src = img.getAttribute('src') || img.getAttribute('data-src') || (img.getAttribute('srcset') || '').split(/[ ,]/)[0];
-        if (src && /^(https?:|data:image)/.test(src)) { addImage(src); added++; }
+        if (src && /^(https?:|data:image)/.test(src)) { addUrl(src); added++; }
       });
     }
   }
   if (!added) {
     const txt = dt.getData('text/uri-list') || dt.getData('text/plain');
-    txt.split(/\s+/).filter(u => /^(https?:|data:image)/.test(u)).forEach(u => { addImage(u); added++; });
+    txt.split(/\s+/).filter(u => /^(https?:|data:image)/.test(u)).forEach(u => { addUrl(u); added++; });
   }
-  if (added) render(); else aviso('Não reconheci uma imagem. Tente: botão direito na imagem → "Copiar imagem" → Ctrl+V aqui.');
+  if (added) render(); else if (!(dt.files||[]).length) aviso('Não reconheci uma imagem. Tente: botão direito na imagem → "Copiar imagem" → Ctrl+V aqui.');
 }
 function aviso(msg) {
   let a = document.getElementById('aviso');
@@ -221,7 +228,7 @@ document.getElementById('imgInput').onchange = e => {
   [...e.target.files].forEach(f => addImage(URL.createObjectURL(f))); e.target.value = ''; render();
 };
 document.getElementById('urlIn').onkeydown = e => {
-  if (e.key === 'Enter' && e.target.value.trim()) { addImage(e.target.value.trim()); e.target.value = ''; render(); }
+  if (e.key === 'Enter' && e.target.value.trim()) { addUrl(e.target.value.trim()); e.target.value = ''; }
 };
 document.getElementById('shuffleBtn').onclick = () => {
   for (let i = tiles.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [tiles[i], tiles[j]] = [tiles[j], tiles[i]]; }
