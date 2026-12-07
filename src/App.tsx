@@ -2,13 +2,13 @@ import { abrirVadeMecum } from "./components/BotaoVadeMecum";
 import { useCallback, useEffect, useState } from "react";
 import SyncCelular from "./components/SyncCelular";
 import EscolhaTema from "./components/EscolhaTema";
-import { CHAVE_LINK, sincronizar } from "./syncDb";
+import { backupNoDrive, sincronizar } from "./syncDb";
 import { BookMarked, CircleCheck, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import RelogioTimer from "./components/RelogioTimer";
 import {
-  cargaProximosDias, concluidosHoje, contarAgendadas, fazerBackup, filaDoDia, importarPacotesDoDownloads, lerPreferencia, listarMaterias, padronizarNomesDosArquivos, salvarPreferencia,
+  cargaProximosDias, concluidosHoje, contarAgendadas, filaDoDia, importarPacotesDoDownloads, listarMaterias, padronizarNomesDosArquivos,
   type ItemFila, type Materia,
 } from "./db";
 import MetaDoDia from "./components/MetaDoDia";
@@ -108,20 +108,7 @@ export default function App() {
     return () => { clearInterval(t); window.removeEventListener("focus", vai); };
   }, [recarregar]);
 
-  // Backup semanal silencioso do banco no Google Drive (os PDFs já estão no OneDrive)
-  async function backupSemanal() {
-    try {
-      const link = (await lerPreferencia(CHAVE_LINK))?.trim();
-      const ultimo = await lerPreferencia("backup.ultimo");
-      if (!link || (ultimo && Date.now() - Number(ultimo) < 7 * 86_400_000)) return;
-      await fazerBackup(link);
-      await salvarPreferencia("backup.ultimo", String(Date.now()));
-      await salvarPreferencia("backup.status", `Backup no Drive: ${new Date().toLocaleDateString("pt-BR")}`);
-    } catch (e) {
-      // tenta de novo na próxima abertura; o motivo aparece na caixa Celular
-      await salvarPreferencia("backup.status", `Backup não foi: ${e}`).catch(() => {});
-    }
-  }
+  const backupSemanal = () => backupNoDrive().catch(() => {});
 
   // F2 abre o Vade Mecum de qualquer tela
   useEffect(() => {

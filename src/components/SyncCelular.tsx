@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Smartphone } from "lucide-react";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { linkValido } from "../sync";
-import { CHAVE_LINK, sincronizar } from "../syncDb";
+import { CHAVE_LINK, sincronizar, backupNoDrive } from "../syncDb";
 
 /** Menu: link da ponte do Google Drive e o botão de sincronizar com o celular (roda sozinho a cada 2 min). */
 export default function SyncCelular() {
@@ -22,6 +22,7 @@ export default function SyncCelular() {
       await salvarPreferencia(CHAVE_LINK, link.trim());
       const r = await sincronizar();
       setMsg(r ? `Sincronizado.${r.chegaram ? ` ${r.chegaram} do celular.` : ""}` : "Link inválido.");
+      if (r) setBackup((await backupNoDrive(true)) ?? "");
     } catch (e) { setMsg(`Erro: ${e instanceof Error ? e.message : e}`); }
     setOcupado(false);
   }

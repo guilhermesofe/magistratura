@@ -1,6 +1,6 @@
 // Prumo — sincroniza com o celular: recebe anotações e tarefas feitas; publica o resumo do dia.
 import { invoke } from "@tauri-apps/api/core";
-import { aulaDoDia, concluirInedita, db, lerPreferencia, responderCartao, salvarPreferencia } from "./db";
+import { aulaDoDia, concluirInedita, db, fazerBackup, lerPreferencia, responderCartao, salvarPreferencia } from "./db";
 import { cicloDeHoje, registrarRevisaoCiclo } from "./cicloDb";
 import { dataLocal } from "./sm2";
 import { somarDias } from "./vida";
@@ -94,4 +94,21 @@ async function aplicar(a: Acao) {
     const aula = [...c.vencidas, ...c.novas].find((x) => x.item_id === a.id);
     if (aula) await registrarRevisaoCiclo(aula, a.lembrou);
   }
+}
+
+/** Backup do banco no Drive: 1 vez por semana (ou já, com `forcar`). Guarda o resultado em backup.status. */
+export async function backupNoDrive(forcar = false): Promise<string | null> {
+  const link = (await lerPreferencia(CHAVE_LINK))?.trim();
+  const ultimo = await lerPreferencia("backup.ultimo");
+  if (!link || (!forcar && ultimo && Date.now() - Number(ultimo) < 7 * 86_400_000)) return null;
+  let status: string;
+  try {
+    await fazerBackup(link);
+    await salvarPreferencia("backup.ultimo", String(Date.now()));
+    status = `Backup no Drive: ${new Date().toLocaleDateString("pt-BR")}`;
+  } catch (e) {
+    status = `Backup não foi: ${e instanceof Error ? e.message : e}`;
+  }
+  await salvarPreferencia("backup.status", status);
+  return status;
 }
