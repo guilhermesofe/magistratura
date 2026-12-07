@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { Check, Coffee, Pause, Play, PlayCircle, X } from "lucide-react";
-import { concluirInedita, lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, proximaAulaNova, salvarPreferencia, type PdfDaBiblioteca, type ProximaAula } from "../db";
+import { concluirInedita, lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, aulaDoDia, salvarPreferencia, type PdfDaBiblioteca, type ProximaAula } from "../db";
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import PreTeste from "./PreTeste";
@@ -50,7 +50,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
   }, []);
   // Qual disciplina e aula: "Complementares" sozinho não diz o que assistir
   const [proxima, setProxima] = useState<ProximaAula | null>(null);
-  useEffect(() => { if (curso) proximaAulaNova(curso).then(setProxima).catch(() => setProxima(null)); }, [curso]);
+  useEffect(() => { if (curso !== undefined) aulaDoDia(curso).then(setProxima).catch(() => setProxima(null)); }, [curso]);
   const [feitos, setFeitos] = useState(0);
   const [fase, setFase] = useState<Fase>({ tipo: "parado" });
   const [agora, setAgora] = useState(Date.now());
@@ -108,13 +108,13 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
               ))}
             </div>
   );
-  if (!curso) return null; // hoje não é dia de aula nova (ter/qui revisão, sáb simulado)
+  if (!curso && !proxima) return null; // hoje não é dia de aula nova e não há aula começada (ter/qui revisão, sáb simulado)
   return (
     <section className="mb-8 rounded-lg border border-line bg-surface p-5">
       <div className="flex flex-wrap items-center gap-3">
         <PlayCircle size={26} className="shrink-0 text-brass" />
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">Aula do G7 · {curso} · 3 blocos de manhã (09h00) e 2 à noite (18h15) · {MIN_BLOCO} min por bloco, pausa de {MIN_PAUSA}</div>
+          <div className="eyebrow">Aula do G7 · {proxima ? (proxima.curso === "Intensivo II" ? "Intensivo II" : "Complementares") : curso} · 3 blocos de manhã (09h00) e 2 à noite (18h15) · {MIN_BLOCO} min por bloco, pausa de {MIN_PAUSA}</div>
           <h2 className="mt-1 font-display text-[22px]">
             {terminou ? "Aula completa. Agora: anotar 3 ideias (até 12h)." : <>Bloco <span className="text-brass">{Math.min(feitos + 1, BLOCOS)}</span> de {BLOCOS}</>}
           </h2>

@@ -1,6 +1,6 @@
 // Prumo — sincroniza com o celular: recebe anotações e tarefas feitas; publica o resumo do dia.
 import { invoke } from "@tauri-apps/api/core";
-import { lerPreferencia, proximaAulaNova, salvarPreferencia } from "./db";
+import { aulaDoDia, lerPreferencia, salvarPreferencia } from "./db";
 import { cicloDeHoje } from "./cicloDb";
 import { dataLocal } from "./sm2";
 import { somarDias } from "./vida";
@@ -14,7 +14,7 @@ async function resumo(recebidos: string[], feitasRecebidas: number[]): Promise<R
   const hoje = dataLocal();
   const semana = JSON.parse((await lerPreferencia("aula.semana")) ?? "{}") as Record<string, string>;
   const curso = semana[String(new Date().getDay())];
-  const prox = curso ? await proximaAulaNova(curso).catch(() => null) : null;
+  const prox = await aulaDoDia(curso).catch(() => null);
   const blocos = prox ? Number(await lerPreferencia(`aula.blocos.item.${prox.id}`)) || 0 : 0;
   const ciclo = await cicloDeHoje().catch(() => ({ vencidas: [], novas: [] }));
   const tarefas = await tarefasAbertas().catch(() => []);

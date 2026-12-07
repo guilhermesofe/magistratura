@@ -241,3 +241,4 @@ Uso pessoal de estudo.
 - Rotina: remédio e café 8h30; aula 9h00–10h40 (3 blocos) + 18h15–19h20 (2); ideias 10h40; prova 10h55.
 - Ícone do celular = do PC (workflow roda tauri icon).
 - cargo check não roda aqui (sem gtk); sync.rs não compilado localmente.
+- aulaDoDia (db.ts): aula começada (1–4 blocos) continua antes da aula nova do curso do dia (BlocosAula e sync).
