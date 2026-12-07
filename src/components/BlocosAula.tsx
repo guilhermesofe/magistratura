@@ -114,7 +114,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
       <div className="flex flex-wrap items-center gap-3">
         <PlayCircle size={26} className="shrink-0 text-brass" />
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">Aula do G7 · {curso} · 3 blocos de manhã (09h30) e 2 à noite (18h15) · {MIN_BLOCO} min por bloco, pausa de {MIN_PAUSA}</div>
+          <div className="eyebrow">Aula do G7 · {curso} · 3 blocos de manhã (09h00) e 2 à noite (18h15) · {MIN_BLOCO} min por bloco, pausa de {MIN_PAUSA}</div>
           <h2 className="mt-1 font-display text-[22px]">
             {terminou ? "Aula completa. Agora: anotar 3 ideias (até 12h)." : <>Bloco <span className="text-brass">{Math.min(feitos + 1, BLOCOS)}</span> de {BLOCOS}</>}
           </h2>

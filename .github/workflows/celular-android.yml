@@ -40,6 +40,8 @@ jobs:
           workspaces: celular/src-tauri
       - run: npm install
       - run: npx tauri android init --ci
+      # Mesmo símbolo do Prumo do PC (gera os ícones do Android)
+      - run: npx tauri icon ../src-tauri/icons/icon.png
       # APK de depuração: já vem assinado e instala direto no celular (sem Play Store)
       - run: npx tauri android build --debug --apk --target aarch64
       - name: Junta o APK

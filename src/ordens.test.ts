@@ -4,8 +4,8 @@ const m = (hh: number, mm = 0) => hh * 60 + mm;
 describe("ordemDoMomento", () => {
   it("dia de aula: 3 blocos de manhã, prova escrita, trabalho, 2 blocos à noite", () => {
     expect(ordemDoMomento(m(9, 40), 1, true).foco).toBe("aula");
-    expect(ordemDoMomento(m(11, 15), 1, true).foco).toBe("ideias");
-    expect(ordemDoMomento(m(11, 30), 1, true).foco).toBe("prova");
+    expect(ordemDoMomento(m(10, 45), 1, true).foco).toBe("ideias");
+    expect(ordemDoMomento(m(11), 1, true).foco).toBe("prova");
     expect(ordemDoMomento(m(13), 3, true).foco).toBe("trabalho");
     expect(ordemDoMomento(m(18, 30), 3, true).foco).toBe("aula");
     expect(ordemDoMomento(m(19, 30), 3, true).foco).toBe("revisoes");

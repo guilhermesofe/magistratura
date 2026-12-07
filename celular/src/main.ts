@@ -5,6 +5,7 @@ import {
   cancel, createChannel, Importance, isPermissionGranted, pending, requestPermission, Schedule, sendNotification,
 } from "@tauri-apps/plugin-notification";
 import { agendamentos, proximo, ROTINA_PADRAO, type ItemRotina } from "./rotina";
+import * as sync from "./sync";
 
 const CHAVE = "prumo.rotina";
 const CANAL = "rotina";
@@ -55,6 +56,38 @@ async function testar() {
     aviso = { tipo: "ok", texto: "Aviso de teste enviado." };
   } catch (e) { aviso = { tipo: "erro", texto: String(e) }; }
   desenhar();
+}
+
+let sincronizando = false;
+async function sincronizar(silencioso = true) {
+  if (!sync.linkValido(sync.link()) || sincronizando) return;
+  sincronizando = true;
+  try { await sync.sincronizar(); if (!silencioso) aviso = { tipo: "ok", texto: "Sincronizado com o PC." }; }
+  catch (e) { if (!silencioso) aviso = { tipo: "erro", texto: `Não sincronizou: ${e instanceof Error ? e.message : e}` }; }
+  sincronizando = false;
+  if (!editando && (document.activeElement === document.body || !silencioso)) desenhar();
+}
+const DATA_CURTA = (d: string) => { const [, m, dd] = d.split("-"); return `${dd}/${m}`; };
+function painelPc() {
+  const pc = sync.resumo(), feitas = new Set(sync.feitas()), fila = sync.pendentes();
+  const tarefas = (pc?.tarefas ?? []).filter((t) => !feitas.has(t.id));
+  const caixa = `
+    <section class="periodo"><h2>Anotar rápido</h2>
+      <form id="anotar" class="anotar"><input id="texto" placeholder="O que veio à cabeça?" autocomplete="off"/><button>Anotar</button></form>
+      ${fila.length ? `<p class="fila">${fila.length} esperando o PC</p>` : ""}
+    </section>`;
+  if (!pc) return caixa;
+  return `
+    ${pc.aula ? `<section class="cartao">
+      <div class="rot">Aula do G7 · ${esc(pc.aula.curso)}</div>
+      <div class="tit">${esc(pc.aula.materia)} · Aula ${pc.aula.aula}</div>
+      <div class="sub">${esc(pc.aula.titulo)}</div>
+      <div class="barras">${[0, 1, 2, 3, 4].map((k) => `<span class="${k < pc.aula!.blocos ? "sim" : ""}"></span>`).join("")}</div>
+    </section>` : ""}
+    ${pc.revisoes.length ? `<section class="periodo"><h2>Revisões de hoje · ${pc.revisoes.length}</h2><ul>${pc.revisoes.slice(0, 5).map((r) => `<li class="item"><div class="corpo"><div class="nome">${esc(r)}</div></div></li>`).join("")}</ul></section>` : ""}
+    ${tarefas.length ? `<section class="periodo"><h2>Tarefas</h2><ul>${tarefas.map((t) => `<li class="item"><button class="marcar" data-t="${t.id}" aria-label="Feita"></button><div class="corpo"><div class="nome">${esc(t.titulo)}</div><div class="extra">${t.minutos} min${t.data ? ` · ${DATA_CURTA(t.data)}` : ""}</div></div></li>`).join("")}</ul></section>` : ""}
+    ${pc.compromissos.length ? `<section class="periodo"><h2>Compromissos</h2><ul>${pc.compromissos.slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.data)}</div><div class="corpo"><div class="nome">${esc(c.titulo)}</div>${c.hora || c.local ? `<div class="extra">${[c.hora, c.local].filter(Boolean).map((x) => esc(x!)).join(" · ")}</div>` : ""}</div></li>`).join("")}</ul></section>` : ""}
+    ${caixa}`;
 }
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
@@ -122,12 +155,15 @@ function desenhar() {
       </section>`}
 
     ${aviso ? `<div class="toast ${aviso.tipo}">${esc(aviso.texto)}</div>` : ""}
+    ${editando ? "" : painelPc()}
+    ${editando ? "" : `<h2 class="secao">Rotina de hoje</h2>`}
 
     ${PERIODOS.map((per) => {
       const itens = lista.filter(({ r }) => min(r.hora) >= per.de && min(r.hora) < per.ate);
       return itens.length ? `<section class="periodo"><h2>${per.nome}</h2><ul>${itens.map(linha).join("")}</ul></section>` : "";
     }).join("")}
     ${!editando && lista.length === 0 ? `<p class="vazio">Nada para hoje.</p>` : ""}
+    ${editando ? `<section class="periodo"><h2>Ligação com o PC</h2><input id="link" class="link" value="${esc(sync.link())}" placeholder="Link da ponte do Drive (…/exec?k=…)"/><button id="sincronizar" class="restaurar">Salvar e sincronizar</button></section>` : ""}
     ${editando ? `<button id="restaurar" class="restaurar">Voltar à rotina padrão do Prumo</button>` : ""}
     <div class="espaco"></div>
 
@@ -139,6 +175,20 @@ function desenhar() {
   document.getElementById("ativar")!.onclick = ativar;
   document.getElementById("testar")!.onclick = testar;
   document.getElementById("editar")!.onclick = () => { editando = !editando; aviso = null; desenhar(); window.scrollTo({ top: 0 }); };
+  document.getElementById("anotar")?.addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    const el = document.getElementById("texto") as HTMLInputElement;
+    if (!el.value.trim()) return;
+    sync.anotar(el.value); aviso = { tipo: "ok", texto: "Anotado. Vai para a Caixa de entrada do PC." }; desenhar(); sincronizar();
+  });
+  document.querySelectorAll<HTMLButtonElement>("button[data-t]").forEach((el) => {
+    el.onclick = () => { sync.marcarFeita(Number(el.dataset.t)); desenhar(); sincronizar(); };
+  });
+  document.getElementById("sincronizar")?.addEventListener("click", () => {
+    const v = (document.getElementById("link") as HTMLInputElement).value;
+    if (!sync.linkValido(v)) { aviso = { tipo: "erro", texto: "Link inválido: ele termina em /exec?k=sua-senha." }; return desenhar(); }
+    sync.salvarLink(v); editando = false; sincronizar(false);
+  });
   document.getElementById("restaurar")?.addEventListener("click", () => { rotina = structuredClone(ROTINA_PADRAO); salvar(); aviso = { tipo: "ok", texto: "Rotina padrão de volta. Toque em Salvar avisos." }; desenhar(); });
   document.querySelectorAll<HTMLInputElement>("input[data-c]").forEach((el) => {
     el.onchange = () => {
@@ -157,5 +207,8 @@ function desenhar() {
 }
 
 desenhar();
+sincronizar();
+setInterval(() => sincronizar(), 5 * 60_000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
 // Atualiza o "próximo" a cada minuto, sem atrapalhar quem está editando um horário
 setInterval(() => { if (document.activeElement === document.body) desenhar(); }, 60_000);

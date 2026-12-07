@@ -233,3 +233,11 @@ Uso pessoal de estudo.
 - Rotina: remédio 9h, trabalho 13h–18h (decisão do usuário, 07/12). Aula 9h30–12h, estudo da noite a partir das 18h.
 
 - 07/12: aula nova seg–sáb (migration 164: seg/qua/sex Intensivo II, ter/qui/sáb Complementares); 3 blocos de manhã (9h30–11h10) + 2 à noite (18h15–19h20); prova escrita 11h25; domingo = recuperar. ordens.ts, AgoraFaca (meta 3 blocos antes das 18h15), celular/rotina.ts.
+
+## 07/12 — Etapa 2: sincronização PC ↔ celular
+- Ponte Apps Script: docs/prumo-sync.gs (usuário implanta como App da Web; link …/exec?k=SENHA). Arquivo Drive: Prumo/prumo-sync.json {pc, celular}.
+- PC: src/sync.ts (puro, testado), src/syncDb.ts, comando Rust sync::sync_drive (reqwest; só script.google.com), menu → caixa "Celular"; sincroniza ao abrir e a cada 5 min. Entradas do celular viram vida_entrada com 📱; tarefas feitas → concluirTarefa.
+- Celular: celular/src/sync.ts; painel com aula/blocos, revisões, tarefas (marcar feita), compromissos e Anotar rápido; link em Editar.
+- Rotina: remédio e café 8h30; aula 9h00–10h40 (3 blocos) + 18h15–19h20 (2); ideias 10h40; prova 10h55.
+- Ícone do celular = do PC (workflow roda tauri icon).
+- cargo check não roda aqui (sem gtk); sync.rs não compilado localmente.

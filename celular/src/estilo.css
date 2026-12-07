@@ -110,3 +110,21 @@ h1, h2, .logo, .grande, .oque { font-family: "Newsreader Variable", Georgia, ser
 @media (prefers-color-scheme: dark) { .barra .pri { background: var(--latao); border-color: var(--latao); color: #15120a; } }
 button:active { transform: scale(.98); }
 @media (prefers-color-scheme: dark) { .destaque { border: 1px solid #2c3240; background: radial-gradient(120% 90% at 100% 0%, #2a3142 0%, #1d2230 60%, #191d28 100%); } }
+
+/* Hoje no Prumo (vem do PC) */
+.secao { margin: 28px 0 -14px 2px; font: 600 13px/1 "Instrument Sans Variable", system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-3); }
+.cartao { margin-top: 16px; padding: 16px 18px; border-radius: 20px; background: var(--superficie); border: 1px solid var(--linha); box-shadow: var(--sombra); }
+.cartao .rot { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--latao); }
+.cartao .tit { margin-top: 6px; font: 400 21px/1.2 "Newsreader Variable", Georgia, serif; }
+.cartao .sub { margin-top: 3px; font-size: 13.5px; color: var(--tinta-2); }
+.barras { display: flex; gap: 5px; margin-top: 12px; }
+.barras span { flex: 1; height: 6px; border-radius: 99px; background: var(--afundado); }
+.barras span.sim { background: var(--latao); }
+.marcar { flex: none; width: 24px; height: 24px; margin: 0 2px 0 6px; border-radius: 50%; border: 2px solid var(--latao); background: transparent; padding: 0; }
+.marcar:active { background: var(--latao); }
+.anotar { display: flex; gap: 8px; }
+.anotar input, .link { flex: 1; min-width: 0; font: inherit; color: var(--tinta); background: var(--superficie); border: 1px solid var(--linha); border-radius: 14px; padding: 12px 14px; outline: none; }
+.link { width: 100%; font-size: 13px; }
+.anotar input:focus, .link:focus { border-color: var(--latao); }
+.anotar button { border: 0; border-radius: 14px; padding: 0 16px; font-weight: 600; background: var(--latao); color: #fff; }
+.fila { margin: 6px 0 0 4px; font-size: 12.5px; color: var(--tinta-3); }

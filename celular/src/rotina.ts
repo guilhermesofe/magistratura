@@ -11,14 +11,13 @@ const UTEIS = [1, 2, 3, 4, 5];
 const AULA = [1, 2, 3, 4, 5, 6];
 
 export const ROTINA_PADRAO: ItemRotina[] = [
-  { titulo: "Tomar o remédio (Venvanse e Atentah)", hora: "09:00", dias: TODOS, ativo: true },
-  { titulo: "Café da manhã e água", hora: "09:10", dias: TODOS, ativo: true },
-  { titulo: "Aula do G7 — bloco 1 de 5 (30 min)", hora: "09:30", dias: AULA, ativo: true },
-  { titulo: "Aula do G7 — bloco 2 de 5", hora: "10:03", dias: AULA, ativo: true },
-  { titulo: "Aula do G7 — bloco 3 de 5", hora: "10:36", dias: AULA, ativo: true },
-  { titulo: "Anotar 3 ideias da aula (15 min)", hora: "11:10", dias: AULA, ativo: true },
-  { titulo: "Prova escrita (30 min)", hora: "11:25", dias: AULA, ativo: true },
-  { titulo: "Domingo: recuperar o que atrasou e revisar o Intensivo I", hora: "09:30", dias: [0], ativo: true },
+  { titulo: "Remédio (Venvanse e Atentah) e café", hora: "08:30", dias: TODOS, ativo: true },
+  { titulo: "Aula do G7 — bloco 1 de 5 (30 min)", hora: "09:00", dias: AULA, ativo: true },
+  { titulo: "Aula do G7 — bloco 2 de 5", hora: "09:33", dias: AULA, ativo: true },
+  { titulo: "Aula do G7 — bloco 3 de 5", hora: "10:06", dias: AULA, ativo: true },
+  { titulo: "Anotar 3 ideias da aula (15 min)", hora: "10:40", dias: AULA, ativo: true },
+  { titulo: "Prova escrita (30 min)", hora: "10:55", dias: AULA, ativo: true },
+  { titulo: "Domingo: recuperar o que atrasou e revisar o Intensivo I", hora: "09:00", dias: [0], ativo: true },
   { titulo: "Trabalho na Prefeitura (até 18h)", hora: "12:45", dias: UTEIS, ativo: true },
   { titulo: "Simulado do G7", hora: "14:00", dias: [6], ativo: true },
   { titulo: "Domingo: prova escrita (30 min)", hora: "18:00", dias: [0], ativo: true },

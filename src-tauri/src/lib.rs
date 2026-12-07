@@ -2,6 +2,7 @@ mod arquivos;
 mod ortografia;
 mod reparo;
 mod sites;
+mod sync;
 mod vade_mecum;
 
 use tauri_plugin_sql::{Migration, MigrationKind};
@@ -1049,6 +1050,7 @@ pub fn run() {
             vade_mecum::guardar_lei,
             vade_mecum::abrir_vade_mecum,
             vade_mecum::abrir_mapa_juris,
+            sync::sync_drive,
         ])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o Prumo");

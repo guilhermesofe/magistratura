@@ -1,5 +1,7 @@
 import { abrirVadeMecum } from "./components/BotaoVadeMecum";
 import { useCallback, useEffect, useState } from "react";
+import SyncCelular from "./components/SyncCelular";
+import { sincronizar } from "./syncDb";
 import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
@@ -94,6 +96,14 @@ export default function App() {
       setErro(String(e));
     }
   }, []);
+
+  // Celular: sincroniza pelo Google Drive ao abrir e a cada 5 minutos (silencioso se não houver link)
+  useEffect(() => {
+    const vai = () => sincronizar().then((r) => { if (r?.chegaram) { setAviso(`${r.chegaram} novidade(s) do celular na Caixa de entrada.`); recarregar(); } }).catch(() => {});
+    vai();
+    const t = setInterval(vai, 5 * 60_000);
+    return () => clearInterval(t);
+  }, [recarregar]);
 
   // Backup automático: uma vez por semana, ao abrir o app (pasta Documentos)
   async function backupSemanal() {
@@ -210,6 +220,7 @@ export default function App() {
             <DatabaseBackup size={14} strokeWidth={1.75} /> Fazer backup
           </button>
         </div>
+        <SyncCelular />
       </aside>
 
       <div className="min-w-0 flex-1">
