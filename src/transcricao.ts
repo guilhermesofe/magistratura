@@ -1,4 +1,4 @@
-// Transcrição da resposta oral dentro do VerLex, sem enviar o áudio para fora:
+// Transcrição da resposta oral dentro do Prumo, sem enviar o áudio para fora:
 // Whisper (modelo "small", multilíngue) rodando no próprio computador, pela placa de vídeo
 // quando disponível (WebGPU) ou pelo processador. O modelo é baixado uma vez e fica guardado.
 import type { AutomaticSpeechRecognitionPipeline } from "@huggingface/transformers";

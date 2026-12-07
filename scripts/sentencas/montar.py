@@ -1,6 +1,6 @@
-"""Monta verlex-sentencas.json: o caso de cada caderno oficial de sentença, sem capa, rascunho e rodapés.
+"""Monta prumo-sentencas.json: o caso de cada caderno oficial de sentença, sem capa, rascunho e rodapés.
 
-Uso: python3 montar.py PASTA_DOS_PDFS ../../pacotes/verlex-sentencas.json
+Uso: python3 montar.py PASTA_DOS_PDFS ../../pacotes/prumo-sentencas.json
 (os PDFs se chamam NN_TRIBUNAL_ANO_BANCA_TIPO.pdf, na ordem de fontes.py; baixe-os com baixar.py)
 """
 import json
@@ -90,6 +90,6 @@ if __name__ == "__main__":
         for c in casos:
             if c["tribunal"] == trib and c["banca"] == banca and (tipo is None or c["tipo"] == tipo) and (ano is None or c["ano"] == ano):
                 c["espelho"] = texto
-    json.dump({"tipo": "verlex-sentencas", "fonte": "Cadernos oficiais publicados pela FGV, pelo Cebraspe e pelos tribunais", "casos": casos},
+    json.dump({"tipo": "prumo-sentencas", "fonte": "Cadernos oficiais publicados pela FGV, pelo Cebraspe e pelos tribunais", "casos": casos},
               open(sys.argv[2], "w", encoding="utf-8"), ensure_ascii=False)
     print(len(casos), "casos;", Counter(c["tipo"] for c in casos), ";", sum(1 for c in casos if c.get("espelho")), "com espelho")

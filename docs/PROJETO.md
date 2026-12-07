@@ -1,11 +1,11 @@
-# VerLex — descrição completa do projeto
+# Prumo — descrição completa do projeto
 
 Documento para quem continuar o trabalho (outra conversa / outro assistente). Leia este arquivo, depois
 `public/galerias/REGRAS.md` e `ferramentas/galeria/PASSAGEM.md` antes de mexer em qualquer coisa.
 
 ## 1. O que é
 
-**VerLex** ("Vertex + Lex") é um aplicativo de estudo para concursos da **Magistratura**, feito pelo próprio usuário
+**Prumo** ("Vertex + Lex") é um aplicativo de estudo para concursos da **Magistratura**, feito pelo próprio usuário
 (advogado, estudando para juiz). Roda **100% off-line** no computador (Windows), como aplicativo instalado.
 
 - **Repositório:** `guilhermesofe/magistratura` (GitHub). Branch de trabalho: `ccr-b5a87aa4-n1fyc3`; `main` recebe por PR.
@@ -25,7 +25,7 @@ Documento para quem continuar o trabalho (outra conversa / outro assistente). Le
 - **Métodos:** Feynman, folha em branco, mapa mental, mnemônicos (e criador), quadro comparativo, conexões,
   repetição em áudio, treino de números, lacunas.
 - **Vade Mecum e leis** (`public/leis`, `src/lei*.ts`), **jurisprudência** com grafo 3D (`GrafoJuris`, `3d-force-graph`),
-  **questões** (pacotes em `pacotes/`: `verlex-questoes-juiz.json`, `verlex-juris.json`, `verlex-sentencas.json`),
+  **questões** (pacotes em `pacotes/`: `prumo-questoes-juiz.json`, `prumo-juris.json`, `prumo-sentencas.json`),
   **bateria ENAM**, **prática e guia de sentença** com correção.
 - **Videoaulas G7** (cursos do g7jurídico), **Sites e contas**, **Tempo de tela**, **Curiosidades**, **Desafio do dia**.
 

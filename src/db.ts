@@ -243,7 +243,7 @@ export async function registrarRevisao(item: ItemFila, qualidade: number) {
 export async function fazerBackup(link: string): Promise<void> {
   const caminho = await invoke<string>("preparar_backup_drive");
   await (await db()).execute("VACUUM INTO $1", [caminho]);
-  await invoke("enviar_backup_drive", { url: link, nome: `verlex-${dataLocal()}.db` });
+  await invoke("enviar_backup_drive", { url: link, nome: `prumo-${dataLocal()}.db` });
 }
 
 /* ---------- Biblioteca (PDFs, contos, músicas, imagens) ---------- */
@@ -465,8 +465,8 @@ interface PacoteCuriosidades {
 
 /** Importa (ou reimporta) um pacote de curiosidades e liga cada uma à matéria e às aulas. */
 export async function importarCuriosidades(caminho: string): Promise<{ total: number; comAula: number }> {
-  const pacote = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as PacoteCuriosidades;
-  if (pacote.tipo !== "verlex-curiosidades") throw new Error("Este arquivo não é um pacote de curiosidades do Prumo.");
+  const pacote = lerPacoteJson(await invoke<string>("ler_pacote", { caminho })) as PacoteCuriosidades;
+  if (pacote.tipo !== "prumo-curiosidades") throw new Error("Este arquivo não é um pacote de curiosidades do Prumo.");
   const d = await db();
   const materias = new Map((await listarMaterias()).map((m) => [m.nome, m.id]));
   let comAula = 0;
@@ -555,8 +555,8 @@ const SEM_TRABALHISTA = `q.prova NOT LIKE '%TRT%' AND q.prova NOT LIKE '%TST%' A
   AND COALESCE(m.nome, '') NOT LIKE '%Trabalh%'`;
 
 export async function importarQuestoes(caminho: string): Promise<{ total: number; comAula: number }> {
-  const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as PacoteQuestoes;
-  if (p.tipo !== "verlex-questoes") throw new Error("Este arquivo não é um pacote de questões do Prumo.");
+  const p = lerPacoteJson(await invoke<string>("ler_pacote", { caminho })) as PacoteQuestoes;
+  if (p.tipo !== "prumo-questoes") throw new Error("Este arquivo não é um pacote de questões do Prumo.");
   const d = await db();
   const materias = new Map((await listarMaterias()).map((m) => [m.nome, m.id]));
   let comAula = 0;
@@ -720,24 +720,24 @@ export async function importarPacotesDoDownloads(): Promise<string | null> {
   const partes: string[] = [];
   const falhas: string[] = [];
   for (const c of caminhos) {
-    const nome = nomeDoCaminho(c).toLowerCase();
+    const nome = nomeDoCaminho(c).toLowerCase().replace(/^verlex-/, "prumo-");
     if (feitos.includes(nome)) continue;
     try {
-    if (nome.startsWith("verlex-biblioteca") && nome.endsWith(".zip")) {
+    if (nome.startsWith("prumo-biblioteca") && nome.endsWith(".zip")) {
       const r = await importarPacoteBiblioteca(c);
       partes.push(`${r.ligados} arquivos na biblioteca`);
-    } else if (nome.startsWith("verlex-questoes") && nome.endsWith(".json")) {
+    } else if (nome.startsWith("prumo-questoes") && nome.endsWith(".json")) {
       const r = await importarQuestoes(c);
       partes.push(`${r.total} questões`);
-    } else if (nome.startsWith("verlex-treino") && nome.endsWith(".json")) {
+    } else if (nome.startsWith("prumo-treino") && nome.endsWith(".json")) {
       const r = await importarTreino(c);
       partes.push(`${r.total} perguntas de treino escrito e oral`);
-    } else if (nome.startsWith("verlex-sentencas") && nome.endsWith(".json")) {
+    } else if (nome.startsWith("prumo-sentencas") && nome.endsWith(".json")) {
       partes.push(`${await importarSentencas(c)} casos de sentença de provas anteriores`);
-    } else if (nome.startsWith("verlex-juris") && nome.endsWith(".json")) {
+    } else if (nome.startsWith("prumo-juris") && nome.endsWith(".json")) {
       const r = await importarJuris(c);
       partes.push(`${r.total} decisões do STF e do STJ (${r.superadas} superadas ou canceladas)`);
-    } else if (nome.startsWith("verlex-curiosidades") && nome.endsWith(".json")) {
+    } else if (nome.startsWith("prumo-curiosidades") && nome.endsWith(".json")) {
       const r = await importarCuriosidades(c);
       partes.push(`${r.total} curiosidades`);
     } else continue;
@@ -803,8 +803,8 @@ export interface QuestaoTreino {
 export interface RespostaTreino { id: number; questao_id: number; data: string; texto: string | null; audio: string | null; nota: number | null; criterios: string | null; segundos: number | null; modo: string; materia: string; enunciado: string }
 
 export async function importarTreino(caminho: string): Promise<{ total: number }> {
-  const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; questoes: { chave: string; materia: string; curso: string; aula: number; modo: string; enunciado: string; espelho: string | null; pontos: unknown[]; refs?: string[]; aprofundamento?: unknown[]; tempo?: unknown }[] };
-  if (p.tipo !== "verlex-treino") throw new Error("Este arquivo não é um pacote de treino do Prumo.");
+  const p = lerPacoteJson(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; questoes: { chave: string; materia: string; curso: string; aula: number; modo: string; enunciado: string; espelho: string | null; pontos: unknown[]; refs?: string[]; aprofundamento?: unknown[]; tempo?: unknown }[] };
+  if (p.tipo !== "prumo-treino") throw new Error("Este arquivo não é um pacote de treino do Prumo.");
   const d = await db();
   for (const q of p.questoes) {
     await d.execute(
@@ -1169,14 +1169,14 @@ export async function cumprimento(de: string, ate: string): Promise<number | nul
 // ---------- Jurisprudência do STF e do STJ ----------
 
 interface PacoteJuris {
-  tipo: "verlex-juris";
+  tipo: "prumo-juris";
   decisoes: (Omit<Decisao, "id"> & { superada_por?: string[]; relacionadas?: string[]; semelhantes?: string[]; questoes?: { questao: string; tipo: TipoQuestaoJuris; alternativa: string | null }[] })[];
 }
 
 /** Importa (ou atualiza) o catálogo de súmulas, temas e teses; os vínculos entram depois de todas as decisões. */
 export async function importarJuris(caminho: string): Promise<{ total: number; superadas: number }> {
-  const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as PacoteJuris;
-  if (p.tipo !== "verlex-juris") throw new Error("Este arquivo não é um pacote de jurisprudência do Prumo.");
+  const p = lerPacoteJson(await invoke<string>("ler_pacote", { caminho })) as PacoteJuris;
+  if (p.tipo !== "prumo-juris") throw new Error("Este arquivo não é um pacote de jurisprudência do Prumo.");
   const d = await db();
   for (const j of p.decisoes) {
     await d.execute(
@@ -1326,8 +1326,8 @@ export async function excluirComentarioJuris(id: number) {
 export interface CasoSentenca { id: string; tribunal: string; ano: number | null; banca: string; tipo: "civel" | "penal"; enunciado: string; espelho: string | null; url: string | null; feitas: number }
 
 export async function importarSentencas(caminho: string): Promise<number> {
-  const p = JSON.parse(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; casos: Omit<CasoSentenca, "feitas">[] };
-  if (p.tipo !== "verlex-sentencas") throw new Error("Este arquivo não é um pacote de sentenças do Prumo.");
+  const p = lerPacoteJson(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; casos: Omit<CasoSentenca, "feitas">[] };
+  if (p.tipo !== "prumo-sentencas") throw new Error("Este arquivo não é um pacote de sentenças do Prumo.");
   const d = await db();
   for (const c of p.casos)
     await d.execute(
@@ -1413,4 +1413,11 @@ export async function aulaDoDia(curso: string | null | undefined): Promise<Proxi
       ORDER BY i.id LIMIT 1`, [curso ?? null]);
   if (comecada[0]) return comecada[0];
   return curso ? proximaAulaNova(curso) : null;
+}
+
+/** Lê um pacote JSON; pacotes antigos ("verlex-…") valem como "prumo-…". */
+function lerPacoteJson(texto: string) {
+  const p = JSON.parse(texto);
+  if (p && typeof p.tipo === "string") p.tipo = p.tipo.replace(/^verlex-/, "prumo-");
+  return p;
 }

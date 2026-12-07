@@ -65,7 +65,7 @@ export default function Curiosidades({ onErro }: { onErro: (e: string) => void }
       )}
 
       {lista.length === 0 ? (
-        <p className="mt-10 text-[14px] text-ink-3">Nenhuma curiosidade ainda. Importe o arquivo <b>verlex-curiosidades.json</b>.</p>
+        <p className="mt-10 text-[14px] text-ink-3">Nenhuma curiosidade ainda. Importe o arquivo <b>prumo-curiosidades.json</b>.</p>
       ) : (
         <>
           <div className="mt-6 flex flex-wrap gap-2">

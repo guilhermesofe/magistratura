@@ -8,7 +8,7 @@ título da edição da Jurisprudência em Teses e os temas/súmulas que ela cita
 - dod/sumulas_assunto.txt: STJ646|Direito tributário|Contribuições
 - dod/teses_edicoes.txt: 285|DIREITO À EDUCAÇÃO III|Direito Constitucional|T584,T615,SSTJ570
 
-Uso: python3 curadoria_dod.py ../../pacotes/verlex-juris.json  (gera curadoria.json ao lado)
+Uso: python3 curadoria_dod.py ../../pacotes/prumo-juris.json  (gera curadoria.json ao lado)
 """
 import json
 import os

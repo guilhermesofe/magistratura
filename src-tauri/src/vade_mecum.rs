@@ -1,4 +1,4 @@
-//! Vade Mecum do VerLex: baixa o texto oficial das leis no Planalto, guarda uma
+//! Vade Mecum do Prumo: baixa o texto oficial das leis no Planalto, guarda uma
 //! cópia local (para uso off-line) e abre a leitura numa janela própria.
 
 use std::fs;
@@ -54,7 +54,7 @@ pub fn lei_em_cache(app: AppHandle, id: String) -> Result<Option<(String, u64)>,
 fn baixar_bytes(url: &str) -> Result<Vec<u8>, String> {
     let cliente = reqwest::blocking::Client::builder()
         .timeout(Duration::from_secs(90))
-        .user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) VerLex/0.1")
+        .user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) Prumo/0.1")
         .build()
         .map_err(|e| e.to_string())?;
     let resposta = cliente.get(url).send().map_err(|e| format!("não foi possível acessar o site oficial: {e}"))?;
@@ -91,7 +91,7 @@ pub async fn baixar_lei(app: AppHandle, id: String, url: String) -> Result<Strin
     let html = tauri::async_runtime::spawn_blocking(move || -> Result<String, String> {
         let cliente = reqwest::blocking::Client::builder()
             .timeout(Duration::from_secs(60))
-            .user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) VerLex/0.1")
+            .user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) Prumo/0.1")
             .build()
             .map_err(|e| e.to_string())?;
         let resposta = cliente.get(&url).send().map_err(|e| format!("não foi possível acessar o Planalto: {e}"))?;

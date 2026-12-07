@@ -1,4 +1,4 @@
-"""Classifica cada questão por matéria (nomes das matérias do VerLex) e por tema específico.
+"""Classifica cada questão por matéria (nomes das matérias do Prumo) e por tema específico.
 
 A prova da FGV traz as matérias em blocos, sempre na mesma ordem do cabeçalho do bloco
 ("Bloco I: Direito Civil, Direito Processual Civil, ..."). A matéria de cada questão sai de
@@ -11,7 +11,7 @@ import unicodedata
 def sem_acento(s: str) -> str:
     return unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
 
-# Nome no cabeçalho do bloco → matéria do VerLex
+# Nome no cabeçalho do bloco → matéria do Prumo
 SINONIMOS = [
     (r"processual civil|processo civil", "Direito Processual Civil"),
     (r"processual penal|processo penal", "Direito Processual Penal"),

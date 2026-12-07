@@ -1,4 +1,4 @@
-//! Biblioteca do VerLex: apostilas, slides, contos, músicas e imagens são
+//! Biblioteca do Prumo: apostilas, slides, contos, músicas e imagens são
 //! copiados para a pasta de dados do app, para que nunca dependam do local original.
 
 use std::fs;
@@ -146,19 +146,19 @@ mod testes {
 
     #[test]
     fn le_ano_do_dicionario_info() {
-        let c = pdf_temporario("verlex-info.pdf", b"%PDF-1.7 ... /CreationDate (D:20250412162654+00'00') ...");
+        let c = pdf_temporario("prumo-info.pdf", b"%PDF-1.7 ... /CreationDate (D:20250412162654+00'00') ...");
         assert_eq!(ano_do_pdf(c), Some(2025));
     }
 
     #[test]
     fn le_ano_do_xmp() {
-        let c = pdf_temporario("verlex-xmp.pdf", b"%PDF-1.7 <xmp:CreateDate>2024-05-01T10:00:00</xmp:CreateDate>");
+        let c = pdf_temporario("prumo-xmp.pdf", b"%PDF-1.7 <xmp:CreateDate>2024-05-01T10:00:00</xmp:CreateDate>");
         assert_eq!(ano_do_pdf(c), Some(2024));
     }
 
     #[test]
     fn ignora_arquivos_que_nao_sao_pdf() {
-        let c = pdf_temporario("verlex.mp3", b"/CreationDate (D:2025");
+        let c = pdf_temporario("prumo.mp3", b"/CreationDate (D:2025");
         assert_eq!(ano_do_pdf(c), None);
     }
 }
@@ -231,7 +231,7 @@ pub fn descartar_copia(app: AppHandle, nome: String) -> Result<(), String> {
     Ok(())
 }
 
-/// Pacotes do VerLex que estão na pasta Downloads (biblioteca, questões, curiosidades).
+/// Pacotes do Prumo que estão na pasta Downloads (biblioteca, questões, curiosidades).
 #[tauri::command]
 pub async fn pacotes_no_downloads(app: AppHandle) -> Vec<String> {
     let Ok(dir) = app.path().download_dir() else { return vec![] };
@@ -241,7 +241,7 @@ pub async fn pacotes_no_downloads(app: AppHandle) -> Vec<String> {
         .map(|e| e.path())
         .filter(|p| {
             let n = p.file_name().and_then(|n| n.to_str()).unwrap_or("").to_ascii_lowercase();
-            n.starts_with("verlex-") && (n.ends_with(".zip") || n.ends_with(".json"))
+            (n.starts_with("prumo-") || n.starts_with("verlex-")) && (n.ends_with(".zip") || n.ends_with(".json"))
         })
         .map(|p| p.to_string_lossy().into_owned())
         .collect();
@@ -262,7 +262,7 @@ pub fn salvar_audio(app: AppHandle, request: tauri::ipc::Request<'_>) -> Result<
 }
 
 /// PDFs da pasta de apostilas (com subpastas por matéria). Sem pasta informada, usa
-/// <pasta do usuário>/magistratura/verlex/apostilas, onde fica o clone do repositório.
+/// <pasta do usuário>/magistratura/prumo/apostilas, onde fica o clone do repositório.
 /// Devolve pares [subpasta da matéria, caminho completo].
 #[tauri::command]
 pub fn listar_apostilas(pasta: Option<String>) -> Vec<(String, String)> {
@@ -270,7 +270,7 @@ pub fn listar_apostilas(pasta: Option<String>) -> Vec<(String, String)> {
         Some(p) if !p.trim().is_empty() => PathBuf::from(p),
         _ => {
             let casa = std::env::var("USERPROFILE").or_else(|_| std::env::var("HOME")).unwrap_or_default();
-            PathBuf::from(casa).join("magistratura").join("verlex").join("apostilas")
+            PathBuf::from(casa).join("magistratura").join("prumo").join("apostilas")
         }
     };
     let mut saida = Vec::new();

@@ -1,4 +1,4 @@
-/** Conteúdo dos jogos, lido das apostilas (public/verlex-conteudo.json, gerado por scripts/conteudo/extrair.py). */
+/** Conteúdo dos jogos, lido das apostilas (public/prumo-conteudo.json, gerado por scripts/conteudo/extrair.py). */
 import { db } from "./db";
 
 export interface Secao { t: string; f: string[] }
@@ -11,7 +11,7 @@ export interface ConteudoAula { titulo: string; origem: "apostila" | "slide"; su
 let cache: Record<string, ConteudoAula> | null = null;
 export async function conteudo(): Promise<Record<string, ConteudoAula>> {
   if (cache) return cache;
-  const r = await fetch("/verlex-conteudo.json");
+  const r = await fetch("/prumo-conteudo.json");
   cache = (await r.json()).aulas;
   return cache!;
 }

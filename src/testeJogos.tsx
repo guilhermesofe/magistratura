@@ -10,7 +10,7 @@ function Bancada() {
   const [m, setM] = useState<Material | null>(null);
   const [jogo, setJogo] = useState<"lacunas" | "pegadinha" | "numero" | "quem" | "prazos" | "dosimetria" | "cidade">((location.hash.slice(1) as never) || "lacunas");
   useEffect(() => {
-    Promise.all([fetch("/verlex-conteudo.json").then((r) => r.json()), fetch("/pacotes/verlex-juris.json").then((r) => r.json())]).then(([c, j]) => {
+    Promise.all([fetch("/prumo-conteudo.json").then((r) => r.json()), fetch("/pacotes/prumo-juris.json").then((r) => r.json())]).then(([c, j]) => {
       // bancada: Intensivo I e as 3 primeiras aulas das complementares, como se já vistas
       const aulas = Object.entries(c.aulas as Record<string, never>).filter(([k]) => /Intensivo I\||Disciplinas Complementares\|[1-3]$/.test(k)).map(([k, v], i) => {
         const [materia, curso, aula] = k.split("|");

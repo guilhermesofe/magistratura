@@ -1,6 +1,6 @@
 // Guia de redação da sentença de concurso: estrutura, começos de parágrafo, conectivos, erros comuns,
 // controle do tempo, esqueletos para as primeiras vezes e materiais gratuitos para estudar.
-// Texto próprio do VerLex, a partir do CPC (arts. 489 e 490), do CPP (arts. 381 e 387), do CP (arts. 59 e 68)
+// Texto próprio do Prumo, a partir do CPC (arts. 489 e 490), do CPP (arts. 381 e 387), do CP (arts. 59 e 68)
 // e das recomendações recorrentes de espelhos de correção e professores de prática de sentença.
 import type { TipoSentenca } from "./sentenca";
 

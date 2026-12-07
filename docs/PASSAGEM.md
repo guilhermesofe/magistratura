@@ -13,7 +13,7 @@
 - Decisões do usuário: foto sempre cobre até a moldura; encaixe pela geometria e continuidade dos padrões (sem degraus/duplicações); mármores num tom só; uma fonte por parte; mostrar as duas vistas lado a lado; mostrar obra por obra antes de aplicar.
 
 ## Novo rumo (01/12): Prumo
-- O app passa a se chamar **Prumo** (ex-VerLex) e vira assistente de vida + estudo para TDAH. O Painel da Controladoria (artefato) é só do trabalho na prefeitura.
+- O app passa a se chamar **Prumo** (ex-Prumo) e vira assistente de vida + estudo para TDAH. O Painel da Controladoria (artefato) é só do trabalho na prefeitura.
 - Rotina do usuário: acorda 8h30 e toma o remédio do TDAH (Venvanse e Atentah); trabalha 12h–16h nos dias úteis; estudo da manhã nos dias úteis 9h–11h30 (migração 139, escada de carga cresce à noite).
 - Prévia aprovada em ideia, visual v2 (inspirado em Structured, Tiimo e Things 3): `docs/prototipos/hoje-tdah.html` → https://claude.ai/artifact/6tTFjXvYT1whdYn966BXB1
 - Feito: migração 138 (`vida_*`: caixa de entrada, contas recorrentes, compromissos, tarefas com passos, rotina, constância; prefs `vida.trabalho`, `vida.parar`, `vida.meta_foco`), `src/vida.ts` (regras + leitura da caixa de entrada) com testes, `src/vidaDb.ts`.
@@ -32,7 +32,7 @@
 - **Só no PC:** modelagem, bake, `.glb` e texturas. A pasta `acervo/` não vai para o GitHub.
 
 ## Regras das galerias (ver também `public/galerias/REGRAS.md`)
-- VerLex é um game de galerias de arte por matéria; a cidade é o mapa. Para avançar de galeria: nossos jogos + questões reais de concurso da matéria.
+- Prumo é um game de galerias de arte por matéria; a cidade é o mapa. Para avançar de galeria: nossos jogos + questões reais de concurso da matéria.
 - Escultura, relevo e ornamento sempre em 3D; foto só como textura sobre volume. O que faltar no escaneamento é modelado em relevo pelas fotos.
 - Ornamento repetido: uma só fonte em toda a galeria.
 - Grade de flor-de-lis minúscula, como no original; não ampliar padrões para ficarem legíveis.
@@ -63,10 +63,10 @@
 - **Cornija sobe até as contas (usuário: "essa parte todinha é onde a cornija entra"):** `ferramentas/galeria/cornija_sobe/cornija_sobe.py` apaga do escaneamento a faixa rasgada abaixo da fileira de contas (z < 3,035, junto às paredes), sobe as 214 peças `portal_cornija*` 15,6 cm e o alto das paredes `pav2_mar_*`/`pav2_par_*` junto. Testado na nuvem (`cornija_sobe/2026-12-01-antes-depois.jpg`). **Correção do usuário:** a fileira de ovais no alto da nossa cornija JÁ SÃO as contas do Louvre; por isso a cornija sobe 21,1 cm (ZC = 3,09) para essa fileira ocupar o lugar das contas do escaneamento, que são apagadas junto com a faixa rasgada. Sem fileira extra (`CONTAS_EXTRA=1` só se pedir). `cornija_sobe/2026-12-01-contas.jpg`. A peça do Furo 1 precisa ser cortada em z ≥ 3,09 (a parte de baixo agora fica dentro da cornija).
 - **Putti em alta (01/12):** foto em alta projetada sobre o 3D (forma mantida) — `ferramentas/galeria/fotos_em_alta/` (putti de GEMINI e CANCER feitos). Próximo: o putto da esquerda do Furo 1 e outros trechos embaçados.  (a parte de baixo agora fica dentro da cornija). Falta: vão preto acima das portas de vidro (não subiram) e confirmar a altura nos dois lados da sala no PC. Só passar ao Furo 2 com aprovação; bake só quando o usuário mandar.
 
-## 02/12/2026 — VerLex focado em revisões (G7 cobre questões)
-- Usuário: estudo começa às 9h; o VerLex é para **revisões**. O G7 agora tem banco de questões, simulados, caderno de erros, informativos e roteiro.
+## 02/12/2026 — Prumo focado em revisões (G7 cobre questões)
+- Usuário: estudo começa às 9h; o Prumo é para **revisões**. O G7 agora tem banco de questões, simulados, caderno de erros, informativos e roteiro.
 - `src/App.tsx`: aba "Programação" virou **"Revisões de hoje"** (primeira e padrão). Abas Questões, Jurisprudência, Editais e Curiosidades ficam **escondidas** (`NO_G7`), sem apagar nada; "Mostrar mais" traz de volta. Botão **"Abrir o G7"** no menu.
-- Apostilas do curso: `verlex/apostilas/` na main (449 PDFs, 15 disciplinas). Ideia seguinte: cartão de revisão a partir de cada erro do G7, com a regra tirada da apostila da aula.
+- Apostilas do curso: `prumo/apostilas/` na main (449 PDFs, 15 disciplinas). Ideia seguinte: cartão de revisão a partir de cada erro do G7, com a regra tirada da apostila da aula.
 
 ## 03/12/2026 — Caderno de erros do G7 (revisão 1/7/30 dias)
 - Migração **140_erros_g7.sql** (tabela `erros_g7`), registrada em `lib.rs`.
@@ -76,12 +76,12 @@
 
 ## 03/12/2026 — Ritmo até o fim do G7 e programação ajustada ao portal
 - Levantamento do portal do G7 (02/12): acesso até **25/05/2027**; 41 de 986 vídeos vistos (~4%); faltam ~193 h (Intensivo II) + ~150 h (Complementares, parcial).
-- Migração **141**: marca como estudadas (Data Zero hoje, 1ª revisão amanhã) Penal I e II, Proc. Civil I, Constitucional IV (Intensivo II) e Defesa do Patrimônio Público 1–3 (= Improbidade I–III do G7), só se ainda sem Data Zero; inclui aulas novas Proc. Civil 12, Proc. Penal 13 e 14, Eleitoral 3 e 4 (títulos a conferir; Agrário não existe como matéria no VerLex); grava `g7.ritmo`.
+- Migração **141**: marca como estudadas (Data Zero hoje, 1ª revisão amanhã) Penal I e II, Proc. Civil I, Constitucional IV (Intensivo II) e Defesa do Patrimônio Público 1–3 (= Improbidade I–III do G7), só se ainda sem Data Zero; inclui aulas novas Proc. Civil 12, Proc. Penal 13 e 14, Eleitoral 3 e 4 (títulos a conferir; Agrário não existe como matéria no Prumo); grava `g7.ritmo`.
 - `src/ritmo.ts` (+4 testes) e `components/RitmoG7.tsx`: faixa no topo de "Revisões de hoje" com a meta de horas por semana (em 1,5x), semanas restantes e adiantado/atrasado; botão para atualizar as horas que faltam (copiar do G7).
 - Todas as migrações aplicadas em SQLite limpo sem erro; tsc ok; 114 testes.
 - Migração **142**: matéria **Direito Agrário** (fragrância Vetiver) com as 4 aulas do G7 (curso "Direito Agrário"; títulos a conferir). Não está nos editais TJMG/TJBA, então `prioridadeComplementar` = 99 e ela não entra sozinha na aula do dia (regra de `agenda.ts`).
-- Migração **143**: aulas do G7 que faltavam — Constitucional 12–15 e Proc. Civil 11 (Intensivo II), Ambiental 8, Eleitoral 1–2, Pessoa com Deficiência e Pessoa Idosa (cursos de Direitos Humanos). Trabalho e Processo do Trabalho ficam fora por decisão do usuário. Confirmado pelo usuário: Improbidade (Intensivo II do G7) e Defesa do Patrimônio Público são o mesmo conteúdo — no VerLex fica um só curso de 7 aulas.
-- Migração **144**: títulos de Constitucional 13 e 15 e Proc. Civil 12 (Intensivo II). PDFs (roteiros e slides) em `verlex/apostilas/` neste ramo — anexar no app pela aula.
+- Migração **143**: aulas do G7 que faltavam — Constitucional 12–15 e Proc. Civil 11 (Intensivo II), Ambiental 8, Eleitoral 1–2, Pessoa com Deficiência e Pessoa Idosa (cursos de Direitos Humanos). Trabalho e Processo do Trabalho ficam fora por decisão do usuário. Confirmado pelo usuário: Improbidade (Intensivo II do G7) e Defesa do Patrimônio Público são o mesmo conteúdo — no Prumo fica um só curso de 7 aulas.
+- Migração **144**: títulos de Constitucional 13 e 15 e Proc. Civil 12 (Intensivo II). PDFs (roteiros e slides) em `prumo/apostilas/` neste ramo — anexar no app pela aula.
 
 ## 03/12/2026 — Nome Prumo e tela "Dia a dia"
 - App renomeado para **Prumo** (logo de fio de prumo, título, textos). Identificador `br.verlex.app` e banco `verlex.db` mantidos para não perder dados.
@@ -91,7 +91,7 @@
 - 03/12: Palácio da memória como método principal: aba renomeada ("Palácio da memória") e selo "Método principal" no card; demais jogos continuam como apoio.
 - 03/12: Palácio da memória diário (30 min, 11h–11h30) com as aulas da revisão do dia: cartão PalacioDoDia em "Revisões de hoje" (abre a Cidade só com essas aulas; Arena ganhou prop `inicial`) e item na Rotina (migração 145).
 - 03/12: caminhada tirada da Rotina (migração 146). Prévias: previa-palacio-do-dia.png, previa-rotina.png.
-- 03/12: Biblioteca fora do menu; apostilas ligadas sozinhas ao abrir (1x/dia): comando Rust `listar_apostilas` (padrão %USERPROFILE%\magistratura\verlex\apostilas, ou pref `apostilas.pasta`) + src/apostilasAuto.ts (curso pelo nome do arquivo ou único curso com a aula). scripts/ao-vivo.bat: tauri dev + git pull a cada 30 s para o usuário ver as mudanças ao vivo.
+- 03/12: Biblioteca fora do menu; apostilas ligadas sozinhas ao abrir (1x/dia): comando Rust `listar_apostilas` (padrão %USERPROFILE%\magistratura\prumo\apostilas, ou pref `apostilas.pasta`) + src/apostilasAuto.ts (curso pelo nome do arquivo ou único curso com a aula). scripts/ao-vivo.bat: tauri dev + git pull a cada 30 s para o usuário ver as mudanças ao vivo.
 - 03/12: novo horário (migração 147): erros 9h, aula G7 9h20 (5 blocos), anotar 11h30, trabalho 12h, revisões 18h, palácio 19h (cartão PalacioDoDia 19h–19h30), tarefas Jimmy e casa 19h30, telas 22h30.
 - 03/12: tempo livre 16h–18h (leituras etc.) na Rotina (migração 148).
 - 03/12: contador de blocos da aula (BlocosAula, topo de Revisões de hoje): 5 blocos de 20 min + pausa de 5, salva por dia em pref `aula.blocos.AAAA-MM-DD`, registra 20 min de foco por bloco; mínimo de 2 em dia ruim.
@@ -225,7 +225,7 @@ Uso pessoal de estudo.
 - Cartão da aula: botões G7 flutuante, Apostila, Vade Mecum, Dizer o Direito, Qconcursos. Painel do site reaberto rápido tenta de novo ("already exists").
 - Cartão da aula: botão "← Voltar ao bloco N". Verificação geral no navegador (Tauri simulado + 163 migrações em SQLite): sem erros.
 - G7 flutuante = janela própria sempre por cima (`video_fora`, rótulo g7-solto). Tela cheia do player de mentira em todos os frames (`tela_cheia.js`): sem piscar a janela.
-- Ícone do app trocado pelo símbolo do Prumo (dourado em fundo escuro, `npx tauri icon`). Títulos de janela, mensagens e pasta de backup dizem Prumo (cofre de senhas segue "VerLex" para não perder logins).
+- Ícone do app trocado pelo símbolo do Prumo (dourado em fundo escuro, `npx tauri icon`). Títulos de janela, mensagens e pasta de backup dizem Prumo (cofre de senhas segue "Prumo" para não perder logins).
 - Prumo Celular (`celular/`): app Android (Tauri) com avisos da rotina agendados no sistema; APK gerado pelo GitHub Actions (`celular-android.yml`) e publicado na versão "celular". Etapa 2: sincronizar pelo Google Drive.
 - Prumo Celular redesenhado (Newsreader + Instrument Sans, linha do tempo manhã/tarde/noite, modo Editar, tema escuro). CI do APK usa o Android SDK da máquina (setup-android travava nas licenças).
 - Regra: sempre enviar também para a branch do ao-vivo (`ccr-b5a87aa4-n1fyc3-vpz323`).
@@ -255,7 +255,7 @@ Uso pessoal de estudo.
 - 07/12: aulaDoDia só continua aula começada do mesmo grupo do dia (Intensivo II em dia útil; Complementar parada volta no sábado).
 
 ## 07/12/2026 — Backup no Drive e apostilas fora do OneDrive
-- Botão/caixa "Fazer backup" removidos. Backup semanal silencioso: `VACUUM INTO` (cache) → `sync::enviar_backup_drive` → ponte `parte:"backup"` → Drive `Prumo/backup/verlex-AAAA-MM-DD.db`, guarda as 4 mais novas. PDFs não vão (originais estão no PC).
+- Botão/caixa "Fazer backup" removidos. Backup semanal silencioso: `VACUUM INTO` (cache) → `sync::enviar_backup_drive` → ponte `parte:"backup"` → Drive `Prumo/backup/prumo-AAAA-MM-DD.db`, guarda as 4 mais novas. PDFs não vão (originais estão no PC).
 - `preparar_backup_drive` apaga as pastas velhas `Documentos/Prumo-backup-*`.
 - **Precisa colar a nova versão de `docs/prumo-sync.gs`** no Apps Script (Implantar → Gerenciar → editar → Nova versão; mesmo link).
 - Migration 169: `apostilas.pasta` = `C:\Users\guilh\Prumo\apostilas`; `apostilas.mover` = pasta do OneDrive. Na 1ª abertura `mover_pasta` copia tudo, confere e apaga do OneDrive; depois as apostilas que faltarem são ligadas às aulas.

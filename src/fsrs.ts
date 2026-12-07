@@ -11,7 +11,7 @@ const MAX_DIAS = 365;
 
 export interface EstadoFsrs { s: number | null; d: number | null; ultima: string | null; intervalo: number; ef: number; nRevisoes: number }
 
-/** Botões (qualidade 0 a 5 do VerLex) → nota do FSRS: 1 errei, 2 difícil, 3 bom, 4 fácil. */
+/** Botões (qualidade 0 a 5 do Prumo) → nota do FSRS: 1 errei, 2 difícil, 3 bom, 4 fácil. */
 export const notaFsrs = (q: number) => (q <= 1 ? 1 : q <= 2 ? 2 : q <= 4 ? 3 : 4);
 
 const lim = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import pacote from "../pacotes/verlex-sentencas.json";
+import pacote from "../pacotes/prumo-sentencas.json";
 import { corrigirSentenca, itensDoCaso, itensDoEspelho, referencias } from "./correcaoSentenca";
 
 const casos = (pacote as { casos: { id: string; enunciado: string; espelho?: string; tipo: "civel" | "penal" }[] }).casos;

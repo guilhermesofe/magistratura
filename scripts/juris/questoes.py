@@ -5,7 +5,7 @@
 - "mesmo_ponto": sem citar o número, a alternativa correta traz a tese (texto muito parecido, mesma matéria);
 - "distorcida": uma alternativa errada traz a tese distorcida de propósito (a pegadinha), com a letra.
 
-Uso: python3 questoes.py ../../pacotes/verlex-juris.json ../../pacotes/verlex-questoes-juiz.json
+Uso: python3 questoes.py ../../pacotes/prumo-juris.json ../../pacotes/prumo-questoes-juiz.json
 (grava o campo "questoes" de cada decisão no próprio pacote de jurisprudência)
 """
 import json

@@ -1,7 +1,7 @@
 """Comentários próprios das questões sem justificativa da banca.
 
 Ficam em comentarios/<matéria>.json ({id: texto}) para sobreviver a uma nova montagem do pacote.
-Uso: python3 comentar.py ../../pacotes/verlex-questoes-juiz.json
+Uso: python3 comentar.py ../../pacotes/prumo-questoes-juiz.json
 """
 import json
 import sys
@@ -22,7 +22,7 @@ def aplicar(pacote: dict) -> int:
     c, n = comentarios(), 0
     for q in pacote["questoes"]:
         if not q.get("comentario") and c.get(q["id"]):
-            q["comentario"] = "Comentário VerLex: " + c[q["id"]]
+            q["comentario"] = "Comentário Prumo: " + c[q["id"]]
             n += 1
     return n
 

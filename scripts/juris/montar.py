@@ -1,7 +1,7 @@
-"""Junta STF e STJ num só pacote verlex-juris.json e liga as decisões que se citam
+"""Junta STF e STJ num só pacote prumo-juris.json e liga as decisões que se citam
 (ex.: tese que menciona a Súmula 7/STJ ou o Tema 69/STF vira "relacionada").
 
-Uso: python3 montar.py saida_stf.json saida_stj.json ../../pacotes/verlex-juris.json
+Uso: python3 montar.py saida_stf.json saida_stj.json ../../pacotes/prumo-juris.json
 """
 import json
 import math
@@ -100,6 +100,6 @@ if __name__ == "__main__":
         d["superada_por"] = [c for c in d["superada_por"] if c in chaves]
         d["relacionadas"] = [c for c in dict.fromkeys(d["relacionadas"]) if c in chaves and c != d["chave"]]
     print(semelhantes(decisoes), "pares STF × STJ sobre o mesmo ponto")
-    pacote = {"tipo": "verlex-juris", "fonte": "STF (busca pública de jurisprudência) e STJ (SCON e temas repetitivos)", "decisoes": decisoes}
+    pacote = {"tipo": "prumo-juris", "fonte": "STF (busca pública de jurisprudência) e STJ (SCON e temas repetitivos)", "decisoes": decisoes}
     json.dump(pacote, open(sys.argv[3], "w", encoding="utf-8"), ensure_ascii=False)
     print(len(decisoes), "decisões;", ligacoes, "ligações por citação")

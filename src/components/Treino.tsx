@@ -54,7 +54,7 @@ export default function Treino({ onErro }: { onErro: (e: string) => void }) {
       </div>
 
       {!dia ? null : !dia.escrita && !dia.oral.length ? (
-        <p className="mt-10 text-[14px] text-ink-3">Nenhuma pergunta ainda. Coloque o arquivo <b>verlex-treino-v2.json</b> na pasta Downloads e abra o Prumo de novo.</p>
+        <p className="mt-10 text-[14px] text-ink-3">Nenhuma pergunta ainda. Coloque o arquivo <b>prumo-treino-v2.json</b> na pasta Downloads e abra o Prumo de novo.</p>
       ) : (
         <div className="mt-8 flex flex-col gap-12">
           {dia.escrita && <Escrita q={dia.escrita} hoje={hoje} onFeito={carregar} onErro={onErro} />}

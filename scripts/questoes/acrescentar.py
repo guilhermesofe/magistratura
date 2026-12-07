@@ -1,6 +1,6 @@
 """Acrescenta ao pacote existente só os concursos indicados (sem precisar baixar de novo todas as provas).
 
-Uso: python3 acrescentar.py PASTA_FGV ../../pacotes/verlex-questoes-juiz.json chave1 chave2 ...
+Uso: python3 acrescentar.py PASTA_FGV ../../pacotes/prumo-questoes-juiz.json chave1 chave2 ...
 """
 import json
 import sys
@@ -18,7 +18,7 @@ pacote = json.loads(saida.read_text(encoding="utf-8"))
 ids = {q["id"] for q in novo["questoes"]}
 pacote["questoes"] = [q for q in pacote["questoes"] if q["id"] not in ids] + novo["questoes"]
 pacote["resumo"] = [r for r in pacote["resumo"] if not any(r.startswith(x.split(":")[0]) for x in novo["resumo"])] + novo["resumo"]
-print(comentar.aplicar(pacote), "comentários VerLex aplicados")
+print(comentar.aplicar(pacote), "comentários Prumo aplicados")
 saida.write_text(json.dumps(pacote, ensure_ascii=False), encoding="utf-8")
 print("\n".join(novo["resumo"]))
 print(len(pacote["questoes"]), "questões no pacote")

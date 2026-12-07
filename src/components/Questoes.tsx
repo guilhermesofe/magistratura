@@ -84,7 +84,7 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
       )}
       {lista.length > 0 && <BateriaEnam lista={lista} onFim={carregar} iniciarCom={pedido?.tipo === "bateria" ? pedido.n : undefined} />}
       {lista.length === 0 ? (
-        <p className="mt-10 text-[14px] text-ink-3">Nenhuma questão ainda. Importe o arquivo <b>verlex-questoes.json</b>.</p>
+        <p className="mt-10 text-[14px] text-ink-3">Nenhuma questão ainda. Importe o arquivo <b>prumo-questoes.json</b>.</p>
       ) : (
         <>
           <div className="mt-6 flex flex-wrap gap-2">

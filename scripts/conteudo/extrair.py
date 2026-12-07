@@ -1,4 +1,4 @@
-"""Lê as apostilas da biblioteca do VerLex e gera public/verlex-conteudo.json para os jogos.
+"""Lê as apostilas da biblioteca do Prumo e gera public/prumo-conteudo.json para os jogos.
 
 Para cada aula (matéria · curso · aula): o sumário (títulos e subtítulos, que viram cômodos e móveis
 do palácio), os conceitos (termo → definição, que viram cartas) e os dispositivos de lei citados
@@ -13,7 +13,7 @@ logging.disable(logging.CRITICAL)
 from pypdf import PdfReader  # noqa: E402
 
 APP = Path(os.environ["APPDATA"]) / "br.verlex.app"
-SAIDA = Path(__file__).resolve().parents[2] / "public" / "verlex-conteudo.json"
+SAIDA = Path(__file__).resolve().parents[2] / "public" / "prumo-conteudo.json"
 MARCAS = "▪•✔❑➢◦●○■□►▸-–—*"
 
 RUIDO = re.compile(r"www\.|g7juridico|^\d+\s*$|^p[aá]gina|^bloco\s+\w+$|^roteiro de aula|^sum[aá]rio", re.I)
@@ -145,7 +145,7 @@ def main():
         sumario, conceitos, leis = estruturar(linhas)
         saida[f"{materia}|{curso}|{aula}"] = {"titulo": titulo, "origem": origem, "sumario": sumario, "conceitos": conceitos, "leis": leis}
         print(f"{materia[:22]:22} {curso[:18]:18} {aula:>2}  sumário {len(sumario):>2}  conceitos {len(conceitos):>2}  leis {len(leis):>2}  ({origem})")
-    SAIDA.write_text(json.dumps({"tipo": "verlex-conteudo", "aulas": saida}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    SAIDA.write_text(json.dumps({"tipo": "prumo-conteudo", "aulas": saida}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"\n{len(saida)} aulas → {SAIDA} ({SAIDA.stat().st_size // 1024} KB). Sem texto: {len(sem)}")
     for s in sem:
         print("  sem texto:", s)

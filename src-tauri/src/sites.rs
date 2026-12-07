@@ -1,4 +1,4 @@
-//! Janelas do VerLex para o Buscador Dizer o Direito, o Qconcursos e o G7 Jurídico.
+//! Janelas do Prumo para o Buscador Dizer o Direito, o Qconcursos e o G7 Jurídico.
 //!
 //! Cada site abre numa janela própria do app (no Windows, o motor é o Edge/WebView2),
 //! que guarda a sessão como um navegador. A senha fica no cofre do sistema
@@ -8,7 +8,7 @@
 use serde::{Deserialize, Serialize};
 use tauri::{AppHandle, LogicalPosition, LogicalSize, Manager, WebviewUrl, WebviewWindowBuilder};
 
-const SERVICO: &str = "VerLex";
+const SERVICO: &str = "Prumo";
 
 struct Site {
     rotulo: &'static str,

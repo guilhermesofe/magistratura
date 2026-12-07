@@ -1,6 +1,6 @@
 # Luminárias padrão das galerias
 
-Modelo de referência para **todas** as galerias do VerLex: as luminárias da galeria de
+Modelo de referência para **todas** as galerias do Prumo: as luminárias da galeria de
 Direito Constitucional (1º andar), tiradas do `brutalist_A_final.blend`. Cada peça existe em
 duas cores: **prata** (alumínio, como no salão) e **grafite** (cinza metálico escuro, como na sala lateral).
 

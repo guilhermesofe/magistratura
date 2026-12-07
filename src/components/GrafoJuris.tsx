@@ -402,7 +402,7 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
         <button onClick={() => setMostrarApostilas((v) => !v)} title="Liga cada decisão às apostilas onde ela aparece"
           className={`rounded-md border px-3 py-1.5 text-[12.5px] ${mostrarApostilas ? "border-brass bg-brass/15 text-ink" : "border-line text-ink-2"}`}>Apostilas</button>
         <button onClick={() => setEditando({ ...VAZIA })} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[12.5px] font-semibold text-brand-ink"><Plus size={13} /> Nova decisão</button>
-        <button onClick={importar} title="Importar um pacote verlex-juris*.json" className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass"><FileUp size={13} /> Importar pacote</button>
+        <button onClick={importar} title="Importar um pacote prumo-juris*.json" className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass"><FileUp size={13} /> Importar pacote</button>
         {!janela && !onFechar && (
           <button onClick={() => setCheia((v) => !v)} title={cheia ? "Sair da tela cheia (Esc)" : "Tela cheia"}
             className="grid h-8 w-8 place-items-center rounded-md border border-line text-ink-2 hover:border-brass">{cheia ? <Minimize2 size={14} /> : <Maximize2 size={14} />}</button>
@@ -421,7 +421,7 @@ export default function GrafoJuris({ janela = false, onFechar }: { janela?: bool
         <div ref={caixa} className="absolute inset-0" />
         {!total && (
           <div className="pointer-events-none absolute inset-0 grid place-items-center p-8 text-center text-[13.5px] text-[#c9d1d9]">
-            <div><Scale size={28} className="mx-auto mb-3 text-[#d4af37]" />O catálogo ainda está vazio. Importe um pacote <b>verlex-juris.json</b> (ou deixe-o na pasta Downloads) ou cadastre uma decisão em <b>Nova decisão</b>.</div>
+            <div><Scale size={28} className="mx-auto mb-3 text-[#d4af37]" />O catálogo ainda está vazio. Importe um pacote <b>prumo-juris.json</b> (ou deixe-o na pasta Downloads) ou cadastre uma decisão em <b>Nova decisão</b>.</div>
           </div>
         )}
         <div className="absolute left-3 top-3 max-h-[calc(100%-90px)] overflow-y-auto rounded-xl border border-white/10 bg-[#070a12]/75 px-4 py-3 text-[11.5px] leading-relaxed text-[#e6e6e6] shadow-2xl backdrop-blur-md">

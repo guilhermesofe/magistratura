@@ -12,7 +12,7 @@ URL = "https://jurisprudencia.stf.jus.br/api/search/search"
 
 def buscar(corpo: dict) -> dict:
     req = urllib.request.Request(URL, data=json.dumps(corpo).encode(), method="POST",
-                                 headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0 VerLex"})
+                                 headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0 Prumo"})
     for tentativa in range(4):
         try:
             with urllib.request.urlopen(req, timeout=90) as r:

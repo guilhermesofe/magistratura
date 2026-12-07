@@ -46,7 +46,7 @@ export default function PraticaSentenca({ onErro }: { onErro: (e: string) => voi
       </div>
       <GuiaSentenca tipo={tipo} />
       {casos && !casos.length && (
-        <p className="rounded-md border border-line bg-surface p-4 text-[13.5px] text-ink-2">Nenhum caso ainda. Deixe o arquivo <b>verlex-sentencas.json</b> na pasta Downloads: o Prumo importa sozinho.</p>
+        <p className="rounded-md border border-line bg-surface p-4 text-[13.5px] text-ink-2">Nenhum caso ainda. Deixe o arquivo <b>prumo-sentencas.json</b> na pasta Downloads: o Prumo importa sozinho.</p>
       )}
       <ul className="divide-y divide-line rounded-md border border-line bg-surface">
         {doTipo.map((c) => (

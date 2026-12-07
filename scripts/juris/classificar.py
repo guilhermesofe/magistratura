@@ -6,7 +6,7 @@ o assunto é sempre o de maior número de acertos dentro da matéria, ou "Outros
 import re
 import unicodedata
 
-# Ramos de fonte → matéria do VerLex (None = fora do estudo: Trabalho e Processo do Trabalho)
+# Ramos de fonte → matéria do Prumo (None = fora do estudo: Trabalho e Processo do Trabalho)
 RAMO = {
     "tributario": "Direito Tributário", "processual civil": "Direito Processual Civil", "administrativo": "Direito Administrativo",
     "civil": "Direito Civil", "processual penal": "Direito Processual Penal", "constitucional": "Direito Constitucional",

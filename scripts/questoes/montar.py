@@ -1,4 +1,4 @@
-"""Monta o pacote verlex-questoes-*.json com as provas objetivas de juiz da FGV.
+"""Monta o pacote prumo-questoes-*.json com as provas objetivas de juiz da FGV.
 
 Uso: python3 montar.py PASTA_DOS_PDFS SAIDA.json
 A pasta tem uma subpasta por concurso (nome = chave de CONCURSOS), com os PDFs baixados
@@ -161,7 +161,7 @@ def montar(pasta_fgv: Path, pasta_cebraspe: Path | None = None) -> dict:
                 regs.append(registro("Cebraspe", chave, rotulo, ano, q, m, g.get(q["numero"]), info.get("preliminar"), coment))
             fechar(rotulo, regs)
 
-    return {"tipo": "verlex-questoes", "fonte": "Provas e gabaritos definitivos oficiais (FGV e Cebraspe)",
+    return {"tipo": "prumo-questoes", "fonte": "Provas e gabaritos definitivos oficiais (FGV e Cebraspe)",
             "questoes": saida, "incidencia": [], "resumo": resumo}
 
 
@@ -169,7 +169,7 @@ if __name__ == "__main__":
     # montar.py PASTA_FGV [PASTA_CEBRASPE] SAIDA.json
     pacote = montar(Path(sys.argv[1]), Path(sys.argv[2]) if len(sys.argv) > 3 else None)
     import comentar
-    print(comentar.aplicar(pacote), "comentários VerLex aplicados")
+    print(comentar.aplicar(pacote), "comentários Prumo aplicados")
     Path(sys.argv[-1]).write_text(json.dumps(pacote, ensure_ascii=False), encoding="utf-8")
     print("\n".join(pacote["resumo"]))
     print(len(pacote["questoes"]), "questões")

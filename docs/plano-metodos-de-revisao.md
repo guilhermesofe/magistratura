@@ -1,4 +1,4 @@
-# Plano: métodos de revisão dentro do VerLex
+# Plano: métodos de revisão dentro do Prumo
 
 ## Problema
 Hoje o "método do dia" é só um texto com passos ("desenhe um mapa", "grave no celular"). O trabalho acontece fora do programa e a revisão fica confusa.

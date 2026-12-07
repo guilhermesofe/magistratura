@@ -266,15 +266,15 @@ function Leitura({ lei, decorar = false, onCorrigirUrl }: { lei: LeiCatalogo; de
         html = await invoke<string>("baixar_lei", { id: lei.id, url: lei.url });
       }
       const blocos = interpretarLei(html);
-      if (!blocos.some((b) => b.tipo === "artigo") && (await usarCopiaDoVerLex())) return;
+      if (!blocos.some((b) => b.tipo === "artigo") && (await usarCopiaDoPrumo())) return;
       setEstado({ fase: "pronto", blocos, quando: Date.now() / 1000 });
     } catch (e) {
-      if (!(await usarCopiaDoVerLex())) setEstado({ fase: "erro", msg: String(e) });
+      if (!(await usarCopiaDoPrumo())) setEstado({ fase: "erro", msg: String(e) });
     }
   }, [lei.id, lei.url]);
 
   /** Site oficial fora do ar ou que monta o texto só no navegador: usa a cópia que vem com o Prumo, se houver. */
-  async function usarCopiaDoVerLex(): Promise<boolean> {
+  async function usarCopiaDoPrumo(): Promise<boolean> {
     try {
       const r = await fetch(`/leis/${lei.id}.html`);
       if (!r.ok) return false;
