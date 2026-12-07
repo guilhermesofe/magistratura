@@ -251,3 +251,4 @@ Uso pessoal de estudo.
 - 07/12: contas mensais (migration 167): água 7, luz 10, aluguel 10, internet 15, G7 20, cartão 5 (1ª em 05/01). Tiradas da lista da casa (fica só Zé Carlos no dia 1).
 - 07/12: contas de dezembro já pagas (migration 168): próximos vencimentos em janeiro.
 - 07/12: visual claro/escuro/dia e noite (6h–18h claro) no PC (src/visual.ts, EscolhaTema no menu; index.css usa :root[data-tema=escuro]) e no celular (menu ☰ → Visual).
+- 07/12: APK assinado sempre com celular/android-extra/debug.keystore (chave de depuração, senha android). Antes cada build tinha chave nova e o Android recusava atualizar ("pacote inválido"). Precisou desinstalar uma vez.

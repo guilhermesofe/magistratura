@@ -44,6 +44,8 @@ jobs:
       - run: npx tauri icon ../src-tauri/icons/icon.png
       # Widget da tela inicial (código Android próprio)
       - run: bash android-extra/aplicar.sh
+      # Mesma assinatura em todas as versões (senão o Android recusa instalar por cima: "pacote inválido")
+      - run: mkdir -p ~/.android && cp android-extra/debug.keystore ~/.android/debug.keystore
       # APK de depuração: já vem assinado e instala direto no celular (sem Play Store)
       - run: npx tauri android build --debug --apk --target aarch64
       - name: Junta o APK
