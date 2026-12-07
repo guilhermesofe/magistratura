@@ -26,7 +26,9 @@ function atualizarWidget() {
   const pc = sync.resumo();
   const aula = pc?.aula ? `${pc.aula.materia} · Aula ${pc.aula.aula} · bloco ${Math.min(5, sync.blocosVistos(pc) + 1)} de 5` : "";
   const itens = rotina.filter((r) => r.ativo).map((r) => ({ h: r.hora, t: partes(r.titulo).nome, d: r.dias }));
-  invoke("salvar_widget", { json: JSON.stringify({ aula, itens }) }).catch(() => {});
+  // Sessões do Arthur para a faixa por cima dos outros apps (lidas pelo código Android)
+  const sessoes = sessoesDoArthur(pc).map((x) => ({ ini: x.ini.getTime(), fim: x.fim.getTime() }));
+  invoke("salvar_widget", { json: JSON.stringify({ aula, itens, sessoes }) }).catch(() => {});
 }
 
 const CHAVE = "prumo.rotina";
@@ -104,7 +106,7 @@ function eventos(pc: sync.ResumoPc | null) {
   sessoesDoArthur(pc).forEach((s, k) => {
     const id = 970000 + k * 3;
     if (s.ini > agora) out.push({ id: id + 1, titulo: "Sessão do Arthur em 30 min", corpo: "Pegue agora o que precisa do quarto.", quando: new Date(s.ini.getTime() - 30 * 60_000) });
-    out.push({ id, titulo: "🚪 Sessão do Arthur — NÃO ENTRE NO QUARTO", corpo: `Silêncio até ${hhmm(s.fim)}.`, quando: s.ini > agora ? s.ini : new Date(agora.getTime() + 5000), fixo: true });
+    // O aviso fixo e a faixa por cima dos apps vêm do serviço Android (PrumoSessao.kt)
     out.push({ id: id + 2, titulo: "Sessão do Arthur terminou", corpo: "Já pode entrar no quarto.", quando: s.fim });
   });
   (pc?.compromissos ?? []).forEach((c, k) => {
@@ -174,6 +176,7 @@ async function sincronizar(silencioso = true) {
     const pc = await sync.sincronizar();
     // Aula, compromissos ou contas mudaram no PC: reagenda os avisos com os nomes novos
     if (pc && localStorage.getItem("prumo.ativado") && localStorage.getItem("prumo.aviso.assin") !== assinaturaAvisos(pc)) await ativar(true);
+    atualizarWidget();
     if (!silencioso) aviso = { tipo: "ok", texto: "Sincronizado com o PC." }; }
   catch (e) { if (!silencioso) aviso = { tipo: "erro", texto: `Não sincronizou: ${e instanceof Error ? e.message : e}` }; }
   sincronizando = false;

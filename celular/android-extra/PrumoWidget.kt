@@ -12,6 +12,7 @@ import java.util.Calendar
 /** Widget da tela inicial: o próximo item da rotina e a aula do dia. Lê o arquivo que o app grava (prumo-widget.json). */
 class PrumoWidget : AppWidgetProvider() {
     override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) {
+        SessaoAgendador.agendar(context) // reforço: o widget atualiza sozinho de tempos em tempos
         val dados = ler(context)
         val (hora, titulo) = proximo(dados)
         for (id in ids) {
