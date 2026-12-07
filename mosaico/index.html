@@ -225,7 +225,13 @@ grid.addEventListener('error', e => {
 }, true);
 document.addEventListener('dragover', e => e.preventDefault());
 document.addEventListener('drop', e => { if (!grid.contains(e.target)) { e.preventDefault(); importFromTransfer(e.dataTransfer); } });
-document.addEventListener('paste', e => importFromTransfer(e.clipboardData));
+document.addEventListener('paste', e => {
+  e.preventDefault();
+  const dt = e.clipboardData;
+  const tipos = [...(dt.types || [])].join(', ') || 'vazio', n = tiles.length;
+  importFromTransfer(dt);
+  if (tiles.length === n) aviso('A colagem chegou, mas sem imagem utilizável. Tipos recebidos: ' + tipos);
+});
 
 document.getElementById('imgInput').onchange = e => {
   [...e.target.files].forEach(f => addImage(URL.createObjectURL(f))); e.target.value = ''; render();
