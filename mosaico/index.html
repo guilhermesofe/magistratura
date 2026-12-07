@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mosaico de Imagens</title>
-<meta name="claude:search" content="Montador de mosaico de imagens: insira ou arraste imagens e elas se organizam lado a lado em uma grade automática. Cada imagem pode ser reordenada, redimensionada e ampliada. Inclui vários players de áudio que tocam juntos ou em sequência.">
+<meta name="claude:search" content="Montador de mosaico de imagens: insira ou arraste imagens e elas se organizam lado a lado em uma grade automática. Aceita também vídeos do computador e links do YouTube e Vimeo. Cada item pode ser reordenada, redimensionada e ampliada. Inclui vários players de áudio que tocam juntos ou em sequência.">
 <style>
   :root { --cell: 160px; --gap: 6px; }
   * { box-sizing: border-box; }
@@ -32,6 +32,7 @@
   .empty { grid-column: 1 / -1; grid-row: span 2; display: flex; align-items: center; justify-content: center;
            border: 2px dashed #555; border-radius: 10px; color: #999; text-align: center; padding: 20px; }
   .tile { position: relative; overflow: hidden; border-radius: 6px; background: #000; cursor: grab; }
+  .tile iframe, .tile video { width: 100%; height: calc(100% - 22px); margin-top: 22px; border: 0; display: block; background: #000; }
   .tile img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
   .tile.fit img { object-fit: contain; }
   .tile.dragging { opacity: .35; }
@@ -51,9 +52,9 @@
 <body>
 <header>
   <h1>🧩 Mosaico</h1>
-  <label class="btn">➕ Imagens<input type="file" id="imgInput" accept="image/*" multiple></label>
+  <label class="btn">➕ Imagens/Vídeos<input type="file" id="imgInput" accept="image/*,video/*" multiple></label>
   <button id="pasteBtn">📋 Colar imagem</button>
-  <input id="urlIn" placeholder="URL da imagem + Enter" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px">
+  <input id="urlIn" placeholder="Link de imagem ou vídeo + Enter" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px">
   <div class="ctrl">Tamanho base <input type="range" id="cellSize" min="80" max="320" value="160"></div>
   <div class="ctrl">Espaço <input type="range" id="gapSize" min="0" max="30" value="6"></div>
   <button id="shuffleBtn">🔀 Embaralhar</button>
@@ -67,7 +68,7 @@
 
 <div id="dica" style="background:#2e3440;border-bottom:1px solid #3b4252;padding:8px 14px;font-size:14px;color:#d8dee9">
   💡 <b>Pegar imagem de site:</b> aperte <b>Win + Shift + S</b>, selecione a foto, clique aqui e aperte <b>Ctrl+V</b>.
-  Ou: botão direito na imagem → <b>Copiar imagem</b> → <b>Ctrl+V</b>.
+  Ou: botão direito na imagem → <b>Copiar imagem</b> → <b>Ctrl+V</b>. Vídeo: cole o link do YouTube/Vimeo no campo de link.
   <button onclick="this.parentNode.remove()" style="float:right;padding:2px 8px">✕</button>
 </div>
 <div id="audios"></div>
@@ -83,13 +84,24 @@ let dragId = null;
 const uid = () => Math.random().toString(36).slice(2, 10);
 const randSpan = () => { const p = Math.random(); return p < .6 ? [1,1] : p < .75 ? [2,1] : p < .9 ? [1,2] : [2,2]; };
 
-function addImage(src) {
-  const [c, r] = randSpan();
-  tiles.push({ id: uid(), src, c, r, fit: false });
+function addImage(src, kind = 'img') {
+  const [c, r] = kind === 'img' ? randSpan() : [2, 2];
+  tiles.push({ id: uid(), src, c, r, fit: false, kind });
+}
+// reconhece links de vídeo: YouTube, Vimeo ou arquivo de vídeo direto
+function videoDe(u) {
+  let m = u.match(/(?:youtube\.com\/(?:watch\?.*v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);
+  if (m) return ['embed', 'https://www.youtube.com/embed/' + m[1]];
+  m = u.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  if (m) return ['embed', 'https://player.vimeo.com/video/' + m[1]];
+  if (/\.(mp4|webm|ogv|mov)(\?|#|$)/i.test(u)) return ['video', u];
+  return null;
 }
 
 // testa o link antes: só entra no mosaico se realmente for uma imagem que carrega
 function addUrl(u) {
+  const v = videoDe(u);
+  if (v) { addImage(v[1], v[0]); render(); return; }
   const im = new Image();
   im.onload = () => { addImage(u); render(); };
   im.onerror = () => aviso('Esse link não é uma imagem (ou foi bloqueado). Tente: botão direito na imagem → "Copiar imagem" → Ctrl+V.');
@@ -113,7 +125,10 @@ function render() {
     el.dataset.id = t.id;
     el.style.gridColumn = `span ${t.c}`;
     el.style.gridRow = `span ${t.r}`;
-    el.innerHTML = `<img src="${t.src.replace(/"/g, '&quot;')}" alt="">
+    const src = t.src.replace(/"/g, '&quot;');
+    const midia = t.kind === 'embed' ? `<iframe src="${src}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`
+      : t.kind === 'video' ? `<video src="${src}" controls></video>` : `<img src="${src}" alt="">`;
+    el.innerHTML = `${midia}
       <div class="tools">
         <button data-a="w-">◀</button><button data-a="w+">▶</button>
         <button data-a="h-">▲</button><button data-a="h+">▼</button>
@@ -200,10 +215,13 @@ grid.addEventListener('drop', e => {
 // ---- importar: arquivos, imagens arrastadas do navegador, URLs ----
 function importFromTransfer(dt) {
   let added = 0;
+  const link = (dt.getData('text/uri-list') || dt.getData('text/plain') || '').trim();
+  if (videoDe(link)) { addUrl(link); return; }
   const files = [...(dt.files || [])];
   if (!files.length && dt.items) for (const it of dt.items) { if (it.kind === 'file') { const f = it.getAsFile(); if (f) files.push(f); } }
   for (const f of files) {
     if (f.type.startsWith('image/')) { addImage(URL.createObjectURL(f)); added++; }
+    else if (f.type.startsWith('video/')) { addImage(URL.createObjectURL(f), 'video'); added++; }
     else if (f.type.startsWith('audio/')) addAudio(f);
   }
   if (!added) {
@@ -244,7 +262,7 @@ document.addEventListener('paste', e => {
 });
 
 document.getElementById('imgInput').onchange = e => {
-  [...e.target.files].forEach(f => addImage(URL.createObjectURL(f))); e.target.value = ''; render();
+  [...e.target.files].forEach(f => addImage(URL.createObjectURL(f), f.type.startsWith('video/') ? 'video' : 'img')); e.target.value = ''; render();
 };
 document.getElementById('urlIn').onkeydown = e => {
   if (e.key === 'Enter' && e.target.value.trim()) { addUrl(e.target.value.trim()); e.target.value = ''; }
