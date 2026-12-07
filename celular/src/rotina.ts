@@ -7,8 +7,8 @@ export interface ItemRotina { titulo: string; hora: string; dias: number[]; ativ
 
 const TODOS = [0, 1, 2, 3, 4, 5, 6];
 const UTEIS = [1, 2, 3, 4, 5];
-/** Dias de aula nova do G7 (seg e sex Intensivo II; qua e dom Complementares). */
-const AULA = [0, 1, 3, 5];
+/** Aula nova de segunda a sábado; domingo é dia de recuperar. */
+const AULA = [1, 2, 3, 4, 5, 6];
 
 export const ROTINA_PADRAO: ItemRotina[] = [
   { titulo: "Tomar o remédio (Venvanse e Atentah)", hora: "09:00", dias: TODOS, ativo: true },
@@ -16,15 +16,19 @@ export const ROTINA_PADRAO: ItemRotina[] = [
   { titulo: "Aula do G7 — bloco 1 de 5 (30 min)", hora: "09:30", dias: AULA, ativo: true },
   { titulo: "Aula do G7 — bloco 2 de 5", hora: "10:03", dias: AULA, ativo: true },
   { titulo: "Aula do G7 — bloco 3 de 5", hora: "10:36", dias: AULA, ativo: true },
-  { titulo: "Aula do G7 — bloco 4 de 5", hora: "11:09", dias: AULA, ativo: true },
-  { titulo: "Aula do G7 — bloco 5 de 5", hora: "11:42", dias: AULA, ativo: true },
-  { titulo: "Anotar 3 ideias da aula (15 min)", hora: "12:00", dias: AULA, ativo: true },
+  { titulo: "Anotar 3 ideias da aula (15 min)", hora: "11:10", dias: AULA, ativo: true },
+  { titulo: "Prova escrita (30 min)", hora: "11:25", dias: AULA, ativo: true },
+  { titulo: "Domingo: recuperar o que atrasou e revisar o Intensivo I", hora: "09:30", dias: [0], ativo: true },
   { titulo: "Trabalho na Prefeitura (até 18h)", hora: "12:45", dias: UTEIS, ativo: true },
-  { titulo: "Prova escrita (30 min)", hora: "18:00", dias: TODOS, ativo: true },
-  { titulo: "Revisões do dia + caderno de erros do G7", hora: "18:30", dias: TODOS, ativo: true },
-  { titulo: "Palácio da memória (30 min)", hora: "19:30", dias: TODOS, ativo: true },
+  { titulo: "Simulado do G7", hora: "14:00", dias: [6], ativo: true },
+  { titulo: "Domingo: prova escrita (30 min)", hora: "18:00", dias: [0], ativo: true },
+  { titulo: "Aula do G7 — bloco 4 de 5", hora: "18:15", dias: AULA, ativo: true },
+  { titulo: "Aula do G7 — bloco 5 de 5", hora: "18:48", dias: AULA, ativo: true },
+  { titulo: "Revisões do dia + caderno de erros do G7", hora: "19:20", dias: AULA, ativo: true },
+  { titulo: "Domingo: revisões + caderno de erros", hora: "18:30", dias: [0], ativo: true },
   { titulo: "Tarefas: Jimmy e casa (45 min)", hora: "20:00", dias: TODOS, ativo: true },
-  { titulo: "Obra do palácio (até 21h45)", hora: "20:45", dias: TODOS, ativo: true },
+  { titulo: "Palácio da memória (30 min)", hora: "20:45", dias: TODOS, ativo: true },
+  { titulo: "Obra do palácio (até 22h15)", hora: "21:15", dias: TODOS, ativo: true },
   { titulo: "Desligar as telas", hora: "22:30", dias: TODOS, ativo: true },
 ];
 

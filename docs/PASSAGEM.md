@@ -231,3 +231,5 @@ Uso pessoal de estudo.
 - Regra: sempre enviar também para a branch do ao-vivo (`ccr-b5a87aa4-n1fyc3-vpz323`).
 
 - Rotina: remédio 9h, trabalho 13h–18h (decisão do usuário, 07/12). Aula 9h30–12h, estudo da noite a partir das 18h.
+
+- 07/12: aula nova seg–sáb (migration 164: seg/qua/sex Intensivo II, ter/qui/sáb Complementares); 3 blocos de manhã (9h30–11h10) + 2 à noite (18h15–19h20); prova escrita 11h25; domingo = recuperar. ordens.ts, AgoraFaca (meta 3 blocos antes das 18h15), celular/rotina.ts.
