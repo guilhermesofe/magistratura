@@ -93,7 +93,7 @@ async function ativar(silencioso = false) {
 }
 
 
-const assinaturaAvisos = (pc: sync.ResumoPc | null) => JSON.stringify([pc?.aula?.id, pc?.compromissos, pc?.contas]);
+const assinaturaAvisos = (pc: sync.ResumoPc | null) => JSON.stringify(["sessoes-1", pc?.aula?.id, pc?.compromissos, pc?.contas]);
 /** Avisos de data marcada (compromissos e contas dos próximos 14 dias), só os que ainda vão acontecer. */
 function eventos(pc: sync.ResumoPc | null) {
   const out: { id: number; titulo: string; corpo: string; quando: Date; fixo?: boolean }[] = [];
