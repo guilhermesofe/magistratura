@@ -1,6 +1,7 @@
 import { abrirVadeMecum } from "./components/BotaoVadeMecum";
 import { useCallback, useEffect, useState } from "react";
 import SyncCelular from "./components/SyncCelular";
+import EscolhaTema from "./components/EscolhaTema";
 import { sincronizar } from "./syncDb";
 import { BookMarked, CircleCheck, DatabaseBackup, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
@@ -223,6 +224,7 @@ export default function App() {
           </button>
         </div>
         <SyncCelular />
+        <EscolhaTema />
       </aside>
 
       <div className="min-w-0 flex-1">

@@ -7,6 +7,9 @@ import App from "./App";
 import VadeMecum from "./components/VadeMecum";
 import GrafoJuris from "./components/GrafoJuris";
 import "./index.css";
+import { iniciarTema } from "./visual";
+
+iniciarTema();
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
