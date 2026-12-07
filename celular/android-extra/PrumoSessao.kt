@@ -12,7 +12,6 @@ import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.graphics.PixelFormat
 import android.graphics.drawable.GradientDrawable
-import android.net.Uri
 import android.os.Build
 import android.os.Handler
 import android.os.IBinder
@@ -62,17 +61,8 @@ object SessaoAgendador {
         try { if (Build.VERSION.SDK_INT >= 26) context.startForegroundService(i) else context.startService(i) } catch (e: Exception) { }
     }
 
-    /** Ao abrir o app: agenda e, uma vez, pede a permissão "Aparecer sobre outros apps". */
-    fun aoAbrir(context: Context) {
-        agendar(context)
-        val prefs = context.getSharedPreferences("prumo", Context.MODE_PRIVATE)
-        if (Build.VERSION.SDK_INT >= 23 && !Settings.canDrawOverlays(context) && !prefs.getBoolean("pediu_sobrepor", false) && sessoes(context).isNotEmpty()) {
-            prefs.edit().putBoolean("pediu_sobrepor", true).apply()
-            try {
-                context.startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + context.packageName)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-            } catch (e: Exception) { }
-        }
-    }
+    /** Ao abrir o app: agenda (a permissão "Aparecer sobre outros apps" o usuário liga à mão, uma vez). */
+    fun aoAbrir(context: Context) = agendar(context)
 }
 
 class SessaoReceiver : BroadcastReceiver() {
