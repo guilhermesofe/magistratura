@@ -3,5 +3,5 @@
   "identifier": "default",
   "description": "Avisos da rotina",
   "windows": ["main"],
-  "permissions": ["core:default", "notification:default", "notification:allow-active", "notification:allow-remove-active", "haptics:default"]
+  "permissions": ["core:default", "notification:default", "notification:allow-get-active", "notification:allow-remove-active", "haptics:default"]
 }
