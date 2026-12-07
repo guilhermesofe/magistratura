@@ -1400,7 +1400,8 @@ export async function proximaAulaNova(curso: string): Promise<ProximaAula | null
 }
 
 /**
- * Aula de hoje: se alguma aula foi começada e não terminou (1 a 4 blocos), ela continua — qualquer que seja o curso do dia.
+ * Aula de hoje: se uma aula do mesmo curso do dia foi começada e não terminou (1 a 4 blocos), ela continua.
+ * Complementar parada espera o fim de semana; Intensivo II parado espera o próximo dia útil.
  * Só depois vem a próxima aula nova do curso do dia.
  */
 export async function aulaDoDia(curso: string | null | undefined): Promise<ProximaAula | null> {
@@ -1408,7 +1409,8 @@ export async function aulaDoDia(curso: string | null | undefined): Promise<Proxi
     `SELECT i.id, m.nome AS materia, i.curso, i.aula, i.titulo FROM preferencias p
       JOIN itens i ON i.id = CAST(substr(p.chave, 18) AS INTEGER) JOIN materias m ON m.id = i.materia_id
       WHERE p.chave LIKE 'aula.blocos.item.%' AND CAST(p.valor AS INTEGER) BETWEEN 1 AND 4 AND i.data_zero IS NULL
-      ORDER BY i.id LIMIT 1`);
+        AND ($1 IS NULL OR ($1 = 'Intensivo II') = (i.curso = 'Intensivo II'))
+      ORDER BY i.id LIMIT 1`, [curso ?? null]);
   if (comecada[0]) return comecada[0];
   return curso ? proximaAulaNova(curso) : null;
 }

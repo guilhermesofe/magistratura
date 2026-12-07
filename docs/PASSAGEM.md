@@ -252,3 +252,4 @@ Uso pessoal de estudo.
 - 07/12: contas de dezembro já pagas (migration 168): próximos vencimentos em janeiro.
 - 07/12: visual claro/escuro/dia e noite (6h–18h claro) no PC (src/visual.ts, EscolhaTema no menu; index.css usa :root[data-tema=escuro]) e no celular (menu ☰ → Visual).
 - 07/12: APK assinado sempre com celular/android-extra/debug.keystore (chave de depuração, senha android). Antes cada build tinha chave nova e o Android recusava atualizar ("pacote inválido"). Precisou desinstalar uma vez.
+- 07/12: aulaDoDia só continua aula começada do mesmo grupo do dia (Intensivo II em dia útil; Complementar parada volta no sábado).
