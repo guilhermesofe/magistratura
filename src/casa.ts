@@ -49,6 +49,7 @@ export const TAREFAS_CASA: TarefaCasa[] = [
   { id: "jimmy-area", titulo: "Jimmy: limpeza pesada da área dele", turno: "noite", regra: { t: "semanal", dia: 6 } },
   { id: "compras", titulo: "Compras da semana", turno: "noite", regra: { t: "semanal", dia: 0 } },
   { id: "passar", titulo: "Passar roupa", turno: "noite", regra: { t: "semanal", dia: 0 } },
+  { id: "arquivos", titulo: "Apagar arquivos do PC e do celular (10 min)", turno: "noite", regra: { t: "semanal", dia: 0 } },
   // A cada 15 dias
   { id: "po", titulo: "Tirar o pó dos móveis", turno: "noite", regra: { t: "quinzenal", dia: 1 } },
   { id: "espelhos", titulo: "Espelhos e pias com calma", turno: "noite", regra: { t: "quinzenal", dia: 2 } },
