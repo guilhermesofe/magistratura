@@ -15,7 +15,7 @@ export interface ResumoPc {
   /** Contas a vencer nos próximos 14 dias (para os avisos do celular). */
   contas: { id: number; nome: string; vencimento: string; valor: string | null }[];
   tarefas: { id: number; titulo: string; data: string | null; minutos: number }[];
-  compromissos: { titulo: string; data: string; hora: string | null; local: string | null }[];
+  compromissos: { titulo: string; data: string; hora: string | null; local: string | null; duracao?: number }[];
   /** uids das anotações do celular já recebidas (o celular apaga as dele). */
   recebidos: string[];
   /** ids de tarefas que o celular marcou como feitas e o PC já registrou. */

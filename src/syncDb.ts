@@ -40,7 +40,7 @@ async function resumo(recebidos: string[], feitasRecebidas: number[]): Promise<R
     cartoes: cartoes.map((c) => ({ id: c.id, frente: c.frente, verso: c.verso, aula: `${c.materia}${c.aula != null ? ` · Aula ${c.aula}` : ""}` })),
     contas: contas.map((c) => ({ id: c.id, nome: c.nome, vencimento: c.vencimento, valor: c.valor_centavos != null ? reais(c.valor_centavos) : null })),
     tarefas: tarefas.map((t) => ({ id: t.id, titulo: t.titulo, data: t.data, minutos: t.minutos })),
-    compromissos: comp.filter((c) => !c.feito).map((c) => ({ titulo: c.titulo, data: c.data, hora: c.hora, local: c.local })),
+    compromissos: comp.filter((c) => !c.feito).map((c) => ({ titulo: c.titulo, data: c.data, hora: c.hora, local: c.local, duracao: c.duracao_min })),
     recebidos, feitasRecebidas,
   };
 }

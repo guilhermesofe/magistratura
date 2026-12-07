@@ -8,7 +8,7 @@ export interface ResumoPc {
   cartoes?: { id: number; frente: string; verso: string; aula: string }[];
   contas?: { id: number; nome: string; vencimento: string; valor: string | null }[];
   tarefas: { id: number; titulo: string; data: string | null; minutos: number }[];
-  compromissos: { titulo: string; data: string; hora: string | null; local: string | null }[];
+  compromissos: { titulo: string; data: string; hora: string | null; local: string | null; duracao?: number }[];
   recebidos: string[]; feitasRecebidas: number[];
 }
 export interface Entrada { uid: string; texto: string; em: string }

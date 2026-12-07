@@ -206,3 +206,7 @@ button { transition: transform .12s ease, background .2s, opacity .2s; }
 .temas button { flex: 1; border: 0; border-radius: 10px; padding: 9px 4px; font-size: 13px; background: transparent; color: var(--tinta-2); }
 .temas button.sim { background: var(--superficie); color: var(--tinta); font-weight: 600; box-shadow: 0 1px 3px rgba(0, 0, 0, .15); }
 html { transition: background .4s; }
+
+.faixa-sessao { position: sticky; top: 0; z-index: 50; margin: 0 0 12px; border-radius: 10px; padding: 12px 16px; font-weight: 700; font-size: 15px; text-align: center; }
+.faixa-sessao.agora { background: #b3261e; color: #fff; }
+.faixa-sessao.logo { background: #f4c542; color: #3a2a00; }

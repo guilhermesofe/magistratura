@@ -2,7 +2,7 @@ import "@fontsource-variable/newsreader";
 import "@fontsource-variable/instrument-sans";
 import "./estilo.css";
 import {
-  cancel, createChannel, Importance, isPermissionGranted, pending, requestPermission, Schedule, sendNotification,
+  active, cancel, createChannel, removeActive, Importance, isPermissionGranted, pending, requestPermission, Schedule, sendNotification,
 } from "@tauri-apps/plugin-notification";
 import { agendamentos, proximo, ROTINA_PADRAO, type ItemRotina } from "./rotina";
 import * as sync from "./sync";
@@ -82,7 +82,7 @@ async function ativar(silencioso = false) {
       });
     }
     // Compromissos e contas do PC: um aviso na véspera e outro perto da hora
-    for (const e of eventos(pc)) sendNotification({ id: e.id, channelId: CANAL, title: e.titulo, body: e.corpo, schedule: Schedule.at(e.quando, false, true) });
+    for (const e of eventos(pc)) sendNotification({ id: e.id, channelId: CANAL, title: e.titulo, body: e.corpo, schedule: Schedule.at(e.quando, false, true), ...(e.fixo ? { ongoing: true, autoCancel: false } : {}) });
     localStorage.setItem("prumo.aviso.assin", assinaturaAvisos(pc));
     localStorage.setItem("prumo.ativado", new Date().toISOString());
     atualizarWidget();
@@ -96,11 +96,19 @@ async function ativar(silencioso = false) {
 const assinaturaAvisos = (pc: sync.ResumoPc | null) => JSON.stringify([pc?.aula?.id, pc?.compromissos, pc?.contas]);
 /** Avisos de data marcada (compromissos e contas dos próximos 14 dias), só os que ainda vão acontecer. */
 function eventos(pc: sync.ResumoPc | null) {
-  const out: { id: number; titulo: string; corpo: string; quando: Date }[] = [];
+  const out: { id: number; titulo: string; corpo: string; quando: Date; fixo?: boolean }[] = [];
   const agora = new Date();
   const em = (data: string, h: number, m = 0) => { const [a, mm, d] = data.split("-").map(Number); return new Date(a, mm - 1, d, h, m); };
   const vespera = (data: string) => { const d = em(data, 20); d.setDate(d.getDate() - 1); return d; };
+  // Sessões do Arthur: aviso 30 min antes, aviso FIXO (não sai da barra) durante, e "terminou" no fim
+  sessoesDoArthur(pc).forEach((s, k) => {
+    const id = 970000 + k * 3;
+    if (s.ini > agora) out.push({ id: id + 1, titulo: "Sessão do Arthur em 30 min", corpo: "Pegue agora o que precisa do quarto.", quando: new Date(s.ini.getTime() - 30 * 60_000) });
+    out.push({ id, titulo: "🚪 Sessão do Arthur — NÃO ENTRE NO QUARTO", corpo: `Silêncio até ${hhmm(s.fim)}.`, quando: s.ini > agora ? s.ini : new Date(agora.getTime() + 5000), fixo: true });
+    out.push({ id: id + 2, titulo: "Sessão do Arthur terminou", corpo: "Já pode entrar no quarto.", quando: s.fim });
+  });
   (pc?.compromissos ?? []).forEach((c, k) => {
+    if (SESSAO.test(c.titulo)) return;
     out.push({ id: 900000 + k * 2, titulo: `Amanhã: ${c.titulo}`, corpo: [c.hora, c.local].filter(Boolean).join(" · ") || "Prumo", quando: vespera(c.data) });
     if (c.hora) { const [h, m] = c.hora.split(":").map(Number); const q = em(c.data, h, m); q.setMinutes(q.getMinutes() - 60);
       out.push({ id: 900001 + k * 2, titulo: `Em 1 hora: ${c.titulo}`, corpo: [c.hora, c.local].filter(Boolean).join(" · "), quando: q }); }
@@ -111,6 +119,36 @@ function eventos(pc: sync.ResumoPc | null) {
     out.push({ id: 950001 + k * 2, titulo: `Conta vence hoje: ${c.nome}`, corpo: c.valor ?? "Prumo", quando: em(c.vencimento, 9) });
   });
   return out.filter((e) => e.quando > agora);
+}
+
+const SESSAO = /^Sessões do Arthur/;
+const hhmm = (d: Date) => `${String(d.getHours()).padStart(2, "0")}h${String(d.getMinutes()).padStart(2, "0")}`;
+/** Sessões do Arthur que ainda não acabaram (início e fim como datas). */
+function sessoesDoArthur(pc: sync.ResumoPc | null) {
+  const agora = new Date();
+  return (pc?.compromissos ?? []).filter((c) => SESSAO.test(c.titulo) && c.hora).map((c) => {
+    const [a, mm, d] = c.data.split("-").map(Number); const [h, m] = c.hora!.split(":").map(Number);
+    const ini = new Date(a, mm - 1, d, h, m);
+    return { ini, fim: new Date(ini.getTime() + (c.duracao ?? 60) * 60_000) };
+  }).filter((s) => s.fim > agora);
+}
+/** Tira da barra o aviso fixo de sessão que já acabou (o Android não o tira sozinho). */
+async function limparSessaoFixa() {
+  try {
+    const emCurso = sessoesDoArthur(sync.resumo()).some((s) => s.ini <= new Date());
+    if (emCurso) return;
+    const fixos = (await active()).filter((n) => n.id >= 970000 && n.id < 980000 && (n.id - 970000) % 3 === 0);
+    if (fixos.length) await removeActive(fixos.map((n) => ({ id: n.id, tag: n.tag })));
+  } catch { /* sem permissão */ }
+}
+/** Faixa no topo do app: vermelha durante a sessão, amarela nos 30 min antes. */
+function faixaSessao(pc: sync.ResumoPc | null) {
+  const agora = new Date();
+  const s = sessoesDoArthur(pc).find((x) => x.ini.getTime() - 30 * 60_000 <= agora.getTime());
+  if (!s) return "";
+  return s.ini <= agora
+    ? `<div class="faixa-sessao agora">🚪 Sessão do Arthur até ${hhmm(s.fim)} — NÃO ENTRE NO QUARTO</div>`
+    : `<div class="faixa-sessao logo">Sessão do Arthur às ${hhmm(s.ini)} — pegue o que precisa do quarto agora</div>`;
 }
 
 let sincronizando = false;
@@ -187,7 +225,7 @@ function painelPc(aulaNoTopo: boolean) {
     ${palacioHtml(pc)}
     ${tarefas.length ? `<section class="periodo"><h2>Tarefas</h2><ul>${tarefas.map((t) => `<li class="item"><button class="marcar" data-t="${t.id}" aria-label="Feita"></button><div class="corpo"><div class="nome">${esc(t.titulo)}</div><div class="extra">${t.minutos} min${t.data ? ` · ${DATA_CURTA(t.data)}` : ""}</div></div></li>`).join("")}</ul></section>` : ""}
     ${pc.compromissos.length || pc.contas?.length ? `<section class="periodo"><h2>Próximos dias</h2><ul>
-      ${pc.compromissos.slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.data)}</div><div class="corpo"><div class="nome">${esc(c.titulo)}</div>${c.hora || c.local ? `<div class="extra">${[c.hora, c.local].filter(Boolean).map((x) => esc(x!)).join(" · ")}</div>` : ""}</div></li>`).join("")}
+      ${pc.compromissos.filter((c) => !SESSAO.test(c.titulo)).slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.data)}</div><div class="corpo"><div class="nome">${esc(c.titulo)}</div>${c.hora || c.local ? `<div class="extra">${[c.hora, c.local].filter(Boolean).map((x) => esc(x!)).join(" · ")}</div>` : ""}</div></li>`).join("")}
       ${(pc.contas ?? []).slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.vencimento)}</div><div class="corpo"><div class="nome">Pagar: ${esc(c.nome)}</div>${c.valor ? `<div class="extra">${esc(c.valor)}</div>` : ""}</div></li>`).join("")}
     </ul></section>` : ""}
     ${caixa}`;
@@ -283,6 +321,7 @@ function desenhar() {
   };
 
   document.getElementById("app")!.innerHTML = `
+    ${faixaSessao(pcAgora)}
     <header class="topo">
       <div class="marca">
         <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="15.2" y="5" width="1.6" height="12" fill="currentColor"/><path d="M12.3 17 L19.7 17 L16 26 Z" fill="currentColor"/></svg>
@@ -396,6 +435,8 @@ setTimeout(() => { const a = document.getElementById("abertura"); if (a) { a.cla
 if (!localStorage.getItem("prumo.ativado") || alterado) ativar(true);
 sincronizar();
 setInterval(() => sincronizar(), 30_000);
+setInterval(limparSessaoFixa, 60_000);
+limparSessaoFixa();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
 // Atualiza o "próximo" a cada minuto, sem atrapalhar quem está editando um horário
 setInterval(() => { aplicarTema(); if (document.activeElement === document.body) desenhar(); }, 60_000);
