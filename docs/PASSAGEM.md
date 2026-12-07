@@ -265,3 +265,4 @@ Uso pessoal de estudo.
 - Migration 170 zera `backup.ultimo` (era do backup antigo e segurava o 1º envio). Resultado do backup em `backup.status`, mostrado na caixa Celular.
 - Backup: o banco vai compactado em .zip (verlex-AAAA-MM-DD.db.zip) e com prazo de 5 min (antes 30 s → "error sending request").
 - Migration 171: sessões do Arthur como compromissos semanais por 1 ano (seg 18–21h, qui 19h, sex 9h30, sáb 9h; 1h cada exceto seg) — "silêncio, não entrar no quarto".
+- Executável renomeado: crate `prumo`/`prumo_lib` → `prumo.exe` (dados seguem em br.verlex.app/verlex.db; instalar.bat fecha os dois nomes).

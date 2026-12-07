@@ -5,6 +5,7 @@ cd /d "%~dp0.."
 set RAMO=ccr-b5a87aa4-n1fyc3-vpz323
 taskkill /f /im node.exe >nul 2>&1
 taskkill /f /im verlex.exe >nul 2>&1
+taskkill /f /im prumo.exe >nul 2>&1
 git fetch origin %RAMO%
 git checkout %RAMO%
 git pull --ff-only origin %RAMO%

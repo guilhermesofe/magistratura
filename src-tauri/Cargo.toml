@@ -1,10 +1,10 @@
 [package]
-name = "verlex"
+name = "prumo"
 version = "0.1.0"
 edition = "2021"
 
 [lib]
-name = "verlex_lib"
+name = "prumo_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]
