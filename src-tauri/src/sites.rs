@@ -248,16 +248,28 @@ pub fn endereco_do_site(app: AppHandle, id: String) -> Result<Option<String>, St
     }
 }
 
-#[tauri::command]
-pub fn salvar_credencial(id: String, usuario: String, senha: String) -> Result<(), String> {
-    site(&id)?;
-    let texto = serde_json::to_string(&Credencial { usuario, senha }).map_err(|e| e.to_string())?;
-    cofre(&id)?.set_password(&texto).map_err(|e| e.to_string())
+/// A senha entra no site pelo script criado junto com a janela: ao trocar a senha,
+/// fecha a janela e o quadro abertos, para a próxima abertura já usar a senha nova.
+fn fechar_tudo_do_site(app: &AppHandle, id: &str) {
+    if let Ok(s) = site(id) {
+        if let Some(j) = app.get_webview_window(s.rotulo) { let _ = j.destroy(); }
+    }
+    let _ = fechar_painel_site(app.clone(), id.to_string());
 }
 
 #[tauri::command]
-pub fn apagar_credencial(id: String) -> Result<(), String> {
+pub fn salvar_credencial(app: AppHandle, id: String, usuario: String, senha: String) -> Result<(), String> {
     site(&id)?;
+    let texto = serde_json::to_string(&Credencial { usuario, senha }).map_err(|e| e.to_string())?;
+    cofre(&id)?.set_password(&texto).map_err(|e| e.to_string())?;
+    fechar_tudo_do_site(&app, &id);
+    Ok(())
+}
+
+#[tauri::command]
+pub fn apagar_credencial(app: AppHandle, id: String) -> Result<(), String> {
+    site(&id)?;
+    fechar_tudo_do_site(&app, &id);
     match cofre(&id)?.delete_credential() {
         Ok(()) | Err(keyring::Error::NoEntry) => Ok(()),
         Err(e) => Err(e.to_string()),
