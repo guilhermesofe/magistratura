@@ -12,7 +12,14 @@ const CANAL = "rotina";
 const DIAS = ["D", "S", "T", "Q", "Q", "S", "S"];
 const DIAS_LONGOS = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
 
+// Quando a rotina padrão do Prumo muda, o celular pega a nova sozinho (sobe este número)
+const VERSAO_ROTINA = "4";
 function ler(): ItemRotina[] {
+  if (localStorage.getItem("prumo.rotina.versao") !== VERSAO_ROTINA) {
+    localStorage.setItem("prumo.rotina.versao", VERSAO_ROTINA);
+    localStorage.removeItem(CHAVE);
+    localStorage.removeItem("prumo.ativado"); // reagenda os avisos com a rotina nova
+  }
   try { const v = JSON.parse(localStorage.getItem(CHAVE) ?? ""); if (Array.isArray(v)) return v; } catch { /* padrão */ }
   return structuredClone(ROTINA_PADRAO);
 }
@@ -28,7 +35,7 @@ async function permitir(): Promise<boolean> {
 }
 
 /** Cancela os avisos antigos e agenda de novo toda a rotina ativa. */
-async function ativar() {
+async function ativar(silencioso = false) {
   try {
     if (!(await permitir())) { aviso = { tipo: "erro", texto: "O Android não deixou avisar. Libere as notificações do Prumo nas configurações." }; return desenhar(); }
     await createChannel({ id: CANAL, name: "Rotina", description: "Avisos da rotina do Prumo", importance: Importance.High, vibration: true });
@@ -43,20 +50,11 @@ async function ativar() {
     }
     localStorage.setItem("prumo.ativado", new Date().toISOString());
     alterado = false;
-    aviso = { tipo: "ok", texto: `${lista.length} avisos agendados. Tocam mesmo com o app fechado.` };
+    if (!silencioso) aviso = { tipo: "ok", texto: `${lista.length} avisos agendados.` };
   } catch (e) { aviso = { tipo: "erro", texto: `Não deu para agendar: ${e}` }; }
   desenhar();
 }
 
-async function testar() {
-  try {
-    if (!(await permitir())) { aviso = { tipo: "erro", texto: "O Android não deixou avisar." }; return desenhar(); }
-    await createChannel({ id: CANAL, name: "Rotina", importance: Importance.High, vibration: true }).catch(() => {});
-    sendNotification({ channelId: CANAL, title: "Teste do Prumo", body: "Se você está vendo isto, os avisos funcionam." });
-    aviso = { tipo: "ok", texto: "Aviso de teste enviado." };
-  } catch (e) { aviso = { tipo: "erro", texto: String(e) }; }
-  desenhar();
-}
 
 let sincronizando = false;
 async function sincronizar(silencioso = true) {
@@ -151,7 +149,7 @@ function desenhar() {
       <section class="destaque">
         <div class="rotulo"><span class="pulso"></span>${p ? `Próximo · ${falta(p.quando, agora)}` : "Nenhum aviso ligado"}</div>
         ${p ? `<div class="grande">${p.item.hora}</div><div class="oque">${esc(partes(p.item.titulo).nome)}</div>` : `<div class="oque">Ligue os avisos em Editar.</div>`}
-        <div class="estado ${ativado && !alterado ? "ligado" : ""}">${ativado && !alterado ? "Avisos ligados no celular" : alterado ? "Há mudanças: toque em Salvar avisos" : "Avisos ainda não ativados"}</div>
+        <div class="estado ${ativado && !alterado ? "ligado" : ""}">${ativado && !alterado ? "Avisos ligados" : "Ligando os avisos…"}</div>
       </section>`}
 
     ${aviso ? `<div class="toast ${aviso.tipo}">${esc(aviso.texto)}</div>` : ""}
@@ -167,14 +165,13 @@ function desenhar() {
     ${editando ? `<button id="restaurar" class="restaurar">Voltar à rotina padrão do Prumo</button>` : ""}
     <div class="espaco"></div>
 
-    <nav class="barra">
-      <button id="testar" class="sec">Testar</button>
-      <button id="ativar" class="pri">${ativado ? (alterado ? "Salvar avisos" : "Reagendar avisos") : "Ativar avisos"}</button>
-    </nav>`;
+`;
 
-  document.getElementById("ativar")!.onclick = ativar;
-  document.getElementById("testar")!.onclick = testar;
-  document.getElementById("editar")!.onclick = () => { editando = !editando; aviso = null; desenhar(); window.scrollTo({ top: 0 }); };
+  document.getElementById("editar")!.onclick = () => {
+    editando = !editando; aviso = null;
+    if (!editando && alterado) ativar(true); // saiu da edição: reagenda os avisos sozinho
+    desenhar(); window.scrollTo({ top: 0 });
+  };
   document.getElementById("anotar")?.addEventListener("submit", (ev) => {
     ev.preventDefault();
     const el = document.getElementById("texto") as HTMLInputElement;
@@ -189,7 +186,7 @@ function desenhar() {
     if (!sync.linkValido(v)) { aviso = { tipo: "erro", texto: "Link inválido: ele termina em /exec?k=sua-senha." }; return desenhar(); }
     sync.salvarLink(v); editando = false; sincronizar(false);
   });
-  document.getElementById("restaurar")?.addEventListener("click", () => { rotina = structuredClone(ROTINA_PADRAO); salvar(); aviso = { tipo: "ok", texto: "Rotina padrão de volta. Toque em Salvar avisos." }; desenhar(); });
+  document.getElementById("restaurar")?.addEventListener("click", () => { rotina = structuredClone(ROTINA_PADRAO); salvar(); aviso = { tipo: "ok", texto: "Rotina padrão de volta." }; desenhar(); });
   document.querySelectorAll<HTMLInputElement>("input[data-c]").forEach((el) => {
     el.onchange = () => {
       const r = rotina[Number(el.dataset.i)];
@@ -207,6 +204,8 @@ function desenhar() {
 }
 
 desenhar();
+// Liga os avisos sozinho na primeira vez (o Android pede a permissão uma vez)
+if (!localStorage.getItem("prumo.ativado") || alterado) ativar(true);
 sincronizar();
 setInterval(() => sincronizar(), 2 * 60_000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
