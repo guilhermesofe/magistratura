@@ -4,20 +4,36 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mosaico de Imagens</title>
-<meta name="claude:search" content="Montador de mosaico de imagens: insira ou arraste imagens e elas se organizam lado a lado em uma grade automática. Aceita também vídeos do computador e links do YouTube e Vimeo. Mosaicos podem ser salvos com ou sem senha. Cada item pode ser reordenado, redimensionada e ampliada. Inclui vários players de áudio que tocam juntos ou em sequência.">
+<meta name="claude:search" content="Montador de mosaico de imagens: insira ou arraste imagens e elas se organizam lado a lado em uma grade automática. Aceita também vídeos do computador e links do YouTube e Vimeo. Tem apresentação de slides e rolagem automática. Mosaicos podem ser salvos com ou sem senha. Cada item pode ser reordenado, redimensionada e ampliada. Inclui vários players de áudio que tocam juntos ou em sequência.">
 <style>
   :root { --cell: 260px; --gap: 6px; }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: system-ui, sans-serif; background: #1b1d22; color: #eee; }
   header { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
            padding: 10px 14px; background: #262932; border-bottom: 1px solid #333; }
-  header h1 { font-size: 17px; margin: 0 10px 0 0; }
-  button, label.btn { background: #3b4252; color: #eee; border: 0; padding: 7px 12px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+  header { gap: 6px; padding: 6px 10px; }
+  .logo { font-size: 18px; }
+  button, label.btn, .menu summary { background: #3b4252; color: #eee; border: 0; padding: 5px 9px; border-radius: 6px; cursor: pointer; font-size: 13px; white-space: nowrap; }
+  .campo { background: #3b4252; color: #eee; border: 0; padding: 5px 8px; border-radius: 6px; font-size: 13px; min-width: 0; }
+  #urlIn { width: 190px; max-width: 45vw; }
+  .menu { position: relative; }
+  .menu summary { list-style: none; }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu[open] summary { background: #5e81ac; }
+  .menu > div { position: absolute; top: calc(100% + 6px); left: 0; z-index: 30; background: #2e3440; border: 1px solid #4c566a; border-radius: 8px;
+                padding: 10px; display: flex; flex-direction: column; align-items: stretch; gap: 8px; min-width: 220px; box-shadow: 0 8px 24px rgba(0,0,0,.5); }
+  @media (max-width: 600px) { .menu > div { position: fixed; left: 8px; right: 8px; top: auto; } }
+  #rolarBtn.ativo { background: #a3be8c; color: #1b1d22; }
+  #slides { position: fixed; inset: 0; background: #000; z-index: 60; display: none; flex-direction: column; }
+  #slides.on { display: flex; }
+  #slideMidia { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
+  #slideMidia img, #slideMidia video { max-width: 100%; max-height: 100%; object-fit: contain; }
+  #slideMidia iframe { width: 100%; height: 100%; border: 0; }
+  #slideBar { display: flex; gap: 8px; align-items: center; justify-content: center; padding: 8px; background: rgba(20,20,20,.9); }
+  #slideBar button { font-size: 16px; padding: 8px 14px; }
   button:hover, label.btn:hover { background: #4c566a; }
   input[type=file] { display: none; }
   .ctrl { display: flex; align-items: center; gap: 6px; font-size: 13px; }
-  #audioBar { display: flex; align-items: center; gap: 8px; margin-left: auto; }
-  #audioBar select { max-width: 200px; background: #3b4252; color: #eee; border: 0; padding: 6px; border-radius: 6px; }
   audio { height: 32px; }
   #audios { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 14px; }
   #audios:not(:empty) { padding: 10px 14px; border-bottom: 1px solid #333; }
@@ -60,30 +76,44 @@
 </head>
 <body>
 <header>
-  <h1>🧩 Mosaico</h1>
-  <label class="btn">➕ Imagens/Vídeos<input type="file" id="imgInput" accept="image/*,video/*" multiple></label>
-  <button id="pasteBtn">📋 Colar imagem</button>
-  <input id="urlIn" placeholder="Link de imagem ou vídeo (qualquer site) + Enter" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px">
-  <div class="ctrl">Tamanho base <input type="range" id="cellSize" min="100" max="600" value="260"></div>
-  <div class="ctrl">Espaço <input type="range" id="gapSize" min="0" max="30" value="6"></div>
+  <b class="logo">🧩</b>
+  <label class="btn">➕ Adicionar<input type="file" id="imgInput" accept="image/*,video/*" multiple></label>
+  <button id="pasteBtn">📋 Colar</button>
+  <input id="urlIn" class="campo" placeholder="Link de imagem/vídeo + Enter">
+  <button id="slideBtn">🖼 Slides</button>
+  <button id="rolarBtn">⏬ Rolar</button>
   <button id="fsBtn">⛶ Tela cheia</button>
-  <button id="shuffleBtn">🔀 Embaralhar</button>
-  <button id="clearBtn">🗑️ Limpar</button>
-  <div class="ctrl">
-    <input id="nomeMos" placeholder="Nome do mosaico" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px;width:150px">
+  <details class="menu"><summary>⚙ Layout</summary><div>
+    <label class="ctrl">Tamanho <input type="range" id="cellSize" min="100" max="600" value="260"></label>
+    <label class="ctrl">Espaço <input type="range" id="gapSize" min="0" max="30" value="6"></label>
+    <label class="ctrl">Velocidade da rolagem <input type="range" id="velRolar" min="1" max="20" value="4"></label>
+    <label class="ctrl">Segundos por slide <input type="number" id="segSlide" min="1" max="120" value="5" class="campo" style="width:64px"></label>
+    <button id="shuffleBtn">🔀 Embaralhar</button>
+    <button id="clearBtn">🗑️ Limpar</button>
+  </div></details>
+  <details class="menu"><summary>💾 Arquivo</summary><div>
+    <input id="nomeMos" class="campo" placeholder="Nome do mosaico">
     <button id="salvarBtn">💾 Salvar</button>
-    <select id="salvos" style="background:#3b4252;color:#eee;border:0;padding:7px;border-radius:6px;font-size:14px"></select>
+    <select id="salvos" class="campo"></select>
+    <button id="senhaBtn" title="Colocar, trocar ou tirar a senha do mosaico escolhido na lista">🔑 Senha</button>
     <button id="excluirBtn">🗑 Excluir</button>
-    <button id="exportBtn" title="Baixa um arquivo com o mosaico inteiro">⬇ Exportar</button>
+    <button id="exportBtn" title="Gera um arquivo com o mosaico inteiro">⬇ Exportar</button>
     <label class="btn" title="Abre um arquivo .mosaico.json">⬆ Importar<input type="file" id="importIn" accept=".json,application/json"></label>
-  </div>
-  <div id="audioBar">
-    <label class="btn">🎵 Áudios<input type="file" id="audioInput" accept="audio/*" multiple></label>
+  </div></details>
+  <details class="menu"><summary>🎵 Áudios</summary><div>
+    <label class="btn">➕ Áudios<input type="file" id="audioInput" accept="audio/*" multiple></label>
     <label class="ctrl"><input type="checkbox" id="seq"> Tocar em sequência</label>
     <label class="ctrl"><input type="checkbox" id="repLista"> Repetir lista</label>
     <button id="stopAll">⏹ Parar todos</button>
-  </div>
+  </div></details>
 </header>
+<div id="slides">
+  <div id="slideMidia"></div>
+  <div id="slideBar">
+    <button id="sPrev">⏮</button><button id="sPlay">⏸</button><button id="sNext">⏭</button>
+    <span id="sNum"></span><button id="sSair">✕ Sair</button>
+  </div>
+</div>
 
 <div id="dica" style="background:#2e3440;border-bottom:1px solid #3b4252;padding:8px 14px;font-size:14px;color:#d8dee9">
   💡 <b>Pegar imagem de site:</b> aperte <b>Win + Shift + S</b>, selecione a foto, clique aqui e aperte <b>Ctrl+V</b>.
@@ -515,6 +545,82 @@ async function importarTexto(txt) {
 document.getElementById('importIn').onchange = async ev => {
   const f = ev.target.files[0]; ev.target.value = ''; if (f) importarTexto(await f.text());
 };
+// colocar / trocar / tirar senha de um mosaico já salvo
+document.getElementById('senhaBtn').onclick = async () => {
+  const n = lista.value; if (!n) return aviso('Escolha na lista o mosaico salvo.');
+  try {
+    const o = await dbGet('m:' + n);
+    let txt;
+    if (o.protegido) {
+      const atual = await pedirSenha('🔒 Senha ATUAL de "' + n + '"', false); if (atual === null) return;
+      try { txt = await decifrar(o, atual); } catch { return aviso('❌ Senha errada.'); }
+    } else txt = o.texto || JSON.stringify(o);
+    const nova = await pedirSenha('🔑 NOVA senha de "' + n + '"', true); if (nova === null) return;
+    if (!nova && !o.texto && o.tiles) return aviso('Nada mudou.');
+    await dbPut('m:' + n, nova ? await cifrar(txt, nova) : { mosaico: 1, protegido: false, texto: txt });
+    aviso(nova ? '✅ Senha definida em "' + n + '" 🔒' : '✅ Senha removida de "' + n + '"');
+    await atualizarLista(); lista.value = n;
+  } catch { aviso('Não consegui alterar a senha.'); }
+};
+// ---- rolagem automática ----
+let rolando = false, sobra = 0, pausaAte = 0;
+const rolarBtn = document.getElementById('rolarBtn'), vel = document.getElementById('velRolar');
+function passoRolar(t) {
+  if (!rolando) return;
+  if (t > pausaAte) {
+    const fim = document.documentElement.scrollHeight - innerHeight - 2;
+    if (scrollY >= fim) { pausaAte = t + 1500; setTimeout(() => scrollTo({ top: 0 }), 1200); }
+    else { sobra += vel.value * 0.15; const px = Math.floor(sobra); sobra -= px; if (px) scrollBy(0, px); }
+  }
+  requestAnimationFrame(passoRolar);
+}
+rolarBtn.onclick = () => {
+  rolando = !rolando; rolarBtn.classList.toggle('ativo', rolando);
+  rolarBtn.textContent = rolando ? '⏸ Parar' : '⏬ Rolar';
+  if (rolando) requestAnimationFrame(passoRolar);
+};
+// ---- apresentação de slides ----
+const slides = document.getElementById('slides'), sMidia = document.getElementById('slideMidia');
+let sIdx = 0, sTimer = null, sTocando = true;
+function mostrarSlide(i) {
+  if (!tiles.length) return;
+  sIdx = (i + tiles.length) % tiles.length;
+  const t = tiles[sIdx]; sMidia.innerHTML = '';
+  let el;
+  if (t.kind === 'video') { el = document.createElement('video'); el.controls = true; el.autoplay = true; el.onended = () => sTocando && mostrarSlide(sIdx + 1); }
+  else if (t.kind === 'embed') { el = document.createElement('iframe'); el.allow = 'autoplay; encrypted-media; fullscreen'; }
+  else el = document.createElement('img');
+  el.src = t.src; sMidia.appendChild(el);
+  document.getElementById('sNum').textContent = (sIdx + 1) + ' / ' + tiles.length;
+  clearTimeout(sTimer);
+  // vídeos passam para o próximo quando terminam; o resto, pelo tempo escolhido
+  if (sTocando && t.kind !== 'video') sTimer = setTimeout(() => mostrarSlide(sIdx + 1), (+document.getElementById('segSlide').value || 5) * 1000);
+}
+function sair() { slides.classList.remove('on'); clearTimeout(sTimer); sMidia.innerHTML = ''; try { document.fullscreenElement && document.exitFullscreen(); } catch {} }
+document.getElementById('slideBtn').onclick = () => {
+  if (!tiles.length) return aviso('Coloque imagens no mosaico primeiro.');
+  sTocando = true; document.getElementById('sPlay').textContent = '⏸';
+  slides.classList.add('on'); try { slides.requestFullscreen().catch(() => {}); } catch {}
+  mostrarSlide(0);
+};
+document.getElementById('sPrev').onclick = () => mostrarSlide(sIdx - 1);
+document.getElementById('sNext').onclick = () => mostrarSlide(sIdx + 1);
+document.getElementById('sPlay').onclick = e => { sTocando = !sTocando; e.target.textContent = sTocando ? '⏸' : '▶'; mostrarSlide(sIdx); };
+document.getElementById('sSair').onclick = sair;
+document.addEventListener('keydown', e => {
+  if (!slides.classList.contains('on')) return;
+  if (e.key === 'ArrowRight') mostrarSlide(sIdx + 1);
+  if (e.key === 'ArrowLeft') mostrarSlide(sIdx - 1);
+  if (e.key === 'Escape') sair();
+  if (e.key === ' ') { e.preventDefault(); document.getElementById('sPlay').click(); }
+});
+let toqueX = null;
+slides.addEventListener('touchstart', e => toqueX = e.touches[0].clientX, { passive: true });
+slides.addEventListener('touchend', e => { if (toqueX === null) return; const dx = e.changedTouches[0].clientX - toqueX; toqueX = null;
+  if (Math.abs(dx) > 50) mostrarSlide(sIdx + (dx < 0 ? 1 : -1)); });
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && slides.classList.contains('on')) sair(); });
+// fecha os menus ao clicar fora
+document.addEventListener('click', e => document.querySelectorAll('details.menu[open]').forEach(d => { if (!d.contains(e.target)) d.open = false; }));
 // app Android: arquivo aberto pelo "Abrir com"
 window.abrirPendente = () => { const t = window.AndroidApp && AndroidApp.pegarPendente(); if (t) importarTexto(t); };
 
