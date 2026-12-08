@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mosaico de Imagens</title>
-<meta name="claude:search" content="Montador de mosaico de imagens: insira ou arraste imagens e elas se organizam lado a lado em uma grade automática. Aceita também vídeos do computador e links do YouTube e Vimeo. Cada item pode ser reordenada, redimensionada e ampliada. Inclui vários players de áudio que tocam juntos ou em sequência.">
+<meta name="claude:search" content="Montador de mosaico de imagens: insira ou arraste imagens e elas se organizam lado a lado em uma grade automática. Aceita também vídeos do computador e links do YouTube e Vimeo. Mosaicos podem ser salvos com ou sem senha. Cada item pode ser reordenado, redimensionada e ampliada. Inclui vários players de áudio que tocam juntos ou em sequência.">
 <style>
   :root { --cell: 260px; --gap: 6px; }
   * { box-sizing: border-box; }
@@ -53,6 +53,9 @@
   #sairFs { display: none; position: fixed; top: 10px; right: 10px; z-index: 40; opacity: .5; }
   #sairFs:hover { opacity: 1; }
   body.cheia #sairFs { display: block; }
+  /* celular / tela de toque: botões sempre visíveis */
+  @media (hover: none) { .tools { display: flex; } .handle, .size { display: block; } .tools button { padding: 6px 9px; } }
+  .handle { touch-action: none; }
 </style>
 </head>
 <body>
@@ -91,6 +94,15 @@
 <main id="grid"></main>
 <button id="sairFs">✕ Sair da tela cheia (Esc)</button>
 <div id="viewer"><img></div>
+<div id="modal" style="position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;align-items:center;justify-content:center;z-index:70">
+  <form id="mform" style="background:#262932;padding:20px;border-radius:10px;display:grid;gap:10px;width:min(340px,90vw)">
+    <b id="mtit"></b>
+    <input type="password" id="ms1" placeholder="Senha" autocomplete="new-password" style="padding:10px;font-size:16px;border-radius:6px;border:0">
+    <input type="password" id="ms2" placeholder="Repita a senha" autocomplete="new-password" style="padding:10px;font-size:16px;border-radius:6px;border:0">
+    <small id="mdica" style="color:#ebcb8b"></small>
+    <div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" id="mcancel">Cancelar</button><button type="submit" style="background:#5e81ac">OK</button></div>
+  </form>
+</div>
 
 <script>
 const grid = document.getElementById('grid');
@@ -174,13 +186,15 @@ function aplicar(e) {
   render();
 }
 let saveT;
-function save() { clearTimeout(saveT); saveT = setTimeout(() => dbPut('atual', estado()).catch(() => {}), 400); }
-async function load() {
-  try { const e = await dbGet('atual'); if (e) return aplicar(e); } catch {}
-  try { tiles = JSON.parse(localStorage.getItem(KEY)) || []; } catch { tiles = []; }
-  render();
-}
+function save() {} // sem salvamento automático: o mosaico só fica guardado quando você clica em Salvar
 
+function ajustar() {
+  const cell = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--cell')) || 260;
+  const gap = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--gap')) || 0;
+  const cols = Math.max(1, Math.floor((grid.clientWidth - 28 + gap) / (cell + gap)));
+  grid.querySelectorAll('.tile').forEach(el => { const t = tiles.find(x => x.id === el.dataset.id); if (t) el.style.gridColumn = `span ${Math.min(t.c, cols)}`; });
+}
+new ResizeObserver(() => ajustar()).observe(grid);
 function render() {
   grid.innerHTML = '';
   if (!tiles.length) {
@@ -200,14 +214,14 @@ function render() {
       <div class="tools">
         <button data-a="w-">◀</button><button data-a="w+">▶</button>
         <button data-a="h-">▲</button><button data-a="h+">▼</button>
-        <button data-a="first">⏫</button><button data-a="fit">⛶</button>
+        <button data-a="esq" title="Mover para trás">⬅</button><button data-a="dir" title="Mover para frente">➡</button><button data-a="first">⏫</button><button data-a="fit">⛶</button>
         ${t.orig ? `<a href="${t.orig.replace(/"/g, '&quot;')}" target="_blank" rel="noopener"><button title="Abrir no navegador">↗</button></a>` : ''}
         <button data-a="view">🔍</button><button data-a="del">✕</button>
       </div>
       <div class="size">${t.c}×${t.r}</div><div class="handle"></div>`;
     grid.appendChild(el);
   }
-  save();
+  ajustar(); save();
 }
 
 // ---- ações dos botões de cada imagem ----
@@ -221,6 +235,8 @@ grid.addEventListener('click', e => {
   if (a === 'h+') t.r = Math.min(t.r + 1, 8);
   if (a === 'h-') t.r = Math.max(t.r - 1, 1);
   if (a === 'fit') t.fit = !t.fit;
+  if (a === 'esq' && i > 0) [tiles[i - 1], tiles[i]] = [tiles[i], tiles[i - 1]];
+  if (a === 'dir' && i < tiles.length - 1) [tiles[i + 1], tiles[i]] = [tiles[i], tiles[i + 1]];
   if (a === 'first') { tiles.splice(i, 1); tiles.unshift(t); }
   if (a === 'del') tiles.splice(i, 1);
   if (a === 'view') { if (t.kind !== 'img') { e.target.closest('.tile').requestFullscreen?.(); return; } viewer.querySelector('img').src = t.src; viewer.style.display = 'flex'; return; }
@@ -365,7 +381,7 @@ document.getElementById('sairFs').onclick = () => telaCheia(false);
 document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) document.body.classList.remove('cheia'); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') telaCheia(false); });
 const root = document.documentElement.style;
-document.getElementById('cellSize').oninput = e => { root.setProperty('--cell', e.target.value + 'px'); save(); };
+document.getElementById('cellSize').oninput = e => { root.setProperty('--cell', e.target.value + 'px'); ajustar(); };
 document.getElementById('gapSize').oninput = e => { root.setProperty('--gap', e.target.value + 'px'); save(); };
 
 // ---- áudio ----
@@ -391,44 +407,125 @@ function addAudio(f, loop = false) {
 document.getElementById('audioInput').onchange = e => { [...e.target.files].forEach(addAudio); e.target.value = ''; };
 document.getElementById('stopAll').onclick = () => box.querySelectorAll('audio').forEach(a => { a.pause(); a.currentTime = 0; });
 
-// ---- mosaicos salvos com nome + arquivo ----
+// ---- mosaicos salvos com nome + arquivo (senha opcional, com criptografia AES) ----
 const lista = document.getElementById('salvos'), nomeIn = document.getElementById('nomeMos');
 async function atualizarLista() {
   try { const ks = (await dbKeys()).filter(k => k.startsWith('m:')).map(k => k.slice(2)).sort();
-    lista.innerHTML = '<option value="">📂 Mosaicos salvos…</option>' + ks.map(k => `<option>${k.replace(/</g, '&lt;')}</option>`).join('');
+    const tem = {}; for (const k of ks) { const v = await dbGet('m:' + k); tem[k] = v && v.salt; }
+    lista.innerHTML = '<option value="">📂 Mosaicos salvos…</option>' +
+      ks.map(k => `<option value="${k.replace(/"/g, '&quot;').replace(/</g, '&lt;')}">${tem[k] ? '🔒 ' : ''}${k.replace(/</g, '&lt;')}</option>`).join('');
   } catch { lista.innerHTML = '<option value="">(navegador não permite salvar)</option>'; }
+}
+// janela de senha (substitui o prompt do navegador)
+function pedirSenha(titulo, criar) {
+  return new Promise(ok => {
+    const m = document.getElementById('modal'), s1 = document.getElementById('ms1'), s2 = document.getElementById('ms2');
+    document.getElementById('mtit').textContent = titulo;
+    document.getElementById('mdica').textContent = criar ? 'Deixe em branco para salvar SEM senha.' : '';
+    s1.value = s2.value = ''; s2.style.display = criar ? '' : 'none'; m.style.display = 'flex'; s1.focus();
+    const fim = v => { m.style.display = 'none'; document.getElementById('mform').onsubmit = null; document.getElementById('mcancel').onclick = null; ok(v); };
+    document.getElementById('mform').onsubmit = ev => {
+      ev.preventDefault();
+      if (criar && s1.value !== s2.value) { document.getElementById('mdica').textContent = '⚠ As senhas não conferem.'; return; }
+      if (!criar && !s1.value) { document.getElementById('mdica').textContent = '⚠ Digite a senha.'; return; }
+      fim(s1.value);
+    };
+    document.getElementById('mcancel').onclick = () => fim(null);
+  });
+}
+const b64 = b => new Promise(ok => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(b); });
+const deB64 = async d => (await fetch(d)).blob();
+// mosaico -> texto JSON (arquivos viram base64)
+async function serializar() {
+  const e = estado();
+  for (const t of e.tiles) if (t.blob) { t.data = await b64(t.blob); t.type = t.blob.type; delete t.blob; }
+  for (const a of e.audios) { a.data = await b64(a.blob); a.type = a.blob.type; delete a.blob; }
+  e.mosaico = 1; return JSON.stringify(e);
+}
+async function abrirTexto(txt) {
+  const e = JSON.parse(txt);
+  for (const t of e.tiles || []) if (t.data) t.blob = await deB64(t.data);
+  for (const a of e.audios || []) a.blob = new File([await deB64(a.data)], a.name, { type: a.type });
+  aplicar(e);
+}
+async function chave(senha, salt) {
+  const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(senha), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: 150000, hash: 'SHA-256' }, k, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+}
+async function cifrar(txt, senha) {
+  const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+  const dados = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await chave(senha, salt), new TextEncoder().encode(txt));
+  const tb = u => btoa(String.fromCharCode(...u));
+  return { mosaico: 1, protegido: true, salt: tb(salt), iv: tb(iv), data: (await b64(new Blob([dados]))).split(',')[1] };
+}
+async function decifrar(o, senha) {
+  const fb = x => Uint8Array.from(atob(x), c => c.charCodeAt(0));
+  const bytes = new Uint8Array(await (await deB64('data:application/octet-stream;base64,' + o.data)).arrayBuffer());
+  const txt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fb(o.iv) }, await chave(senha, fb(o.salt)), bytes);
+  return new TextDecoder().decode(txt);
+}
+// empacota o mosaico atual: com senha (cifrado) ou sem senha (texto aberto)
+async function empacotar(titulo) {
+  const senha = await pedirSenha(titulo, true); if (senha === null) return null;
+  const txt = await serializar();
+  if (!senha) return { mosaico: 1, protegido: false, texto: txt };
+  if (!crypto.subtle) { aviso('Este navegador não permite criptografia; salvo SEM senha.'); return { mosaico: 1, protegido: false, texto: txt }; }
+  return cifrar(txt, senha);
+}
+// abre qualquer formato: protegido, sem senha, ou os formatos antigos
+async function abrirPacote(o, nome) {
+  if (o.protegido) {
+    for (;;) {
+      const senha = await pedirSenha('🔒 Senha do mosaico' + (nome ? ' "' + nome + '"' : ''), false); if (senha === null) return false;
+      let txt; try { txt = await decifrar(o, senha); } catch { aviso('❌ Senha errada.'); continue; }
+      await abrirTexto(txt); return true;
+    }
+  }
+  if (o.texto) { await abrirTexto(o.texto); return true; }
+  if (o.tiles) { if (o.tiles.some(t => t.data)) await abrirTexto(JSON.stringify(o)); else aplicar(o); return true; }
+  throw new Error('formato');
 }
 document.getElementById('salvarBtn').onclick = async () => {
   const n = nomeIn.value.trim() || lista.value; if (!n) return aviso('Digite um nome para o mosaico.');
-  try { await dbPut('m:' + n, estado()); aviso('✅ Mosaico "' + n + '" salvo.'); nomeIn.value = ''; await atualizarLista(); lista.value = n; }
-  catch { aviso('Não consegui salvar (arquivos grandes demais ou navegador bloqueou).'); }
+  try {
+    const pac = await empacotar('💾 Salvar "' + n + '" — senha (opcional)'); if (!pac) return;
+    await dbPut('m:' + n, pac); aviso('✅ Mosaico "' + n + '" salvo' + (pac.protegido ? ' com senha 🔒.' : ' sem senha.'));
+    nomeIn.value = ''; await atualizarLista(); lista.value = n;
+  } catch { aviso('Não consegui salvar (arquivos grandes demais ou navegador bloqueou).'); }
 };
-lista.onchange = async () => { if (lista.value) { aplicar(await dbGet('m:' + lista.value)); aviso('📂 Aberto: ' + lista.value); } };
+lista.onchange = async () => {
+  const n = lista.value; if (!n) return;
+  try { if (await abrirPacote(await dbGet('m:' + n), n)) aviso('📂 Aberto: ' + n); } catch { aviso('Não consegui abrir esse mosaico.'); }
+};
 document.getElementById('excluirBtn').onclick = async e => {
   if (!lista.value) return aviso('Escolha na lista o mosaico a excluir.');
   const b = e.target; if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Confirmar?'; setTimeout(() => { b.textContent = '🗑 Excluir'; delete b.dataset.sure; }, 3000); return; }
   await dbDel('m:' + lista.value); b.textContent = '🗑 Excluir'; delete b.dataset.sure; atualizarLista();
 };
-// arquivo .mosaico: cópia de segurança para abrir em outro PC/navegador
-const b64 = b => new Promise(ok => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(b); });
+// arquivo .mosaico.json: o mesmo formato serve no PC e no app Android
 document.getElementById('exportBtn').onclick = async () => {
-  const e = estado();
-  for (const t of e.tiles) if (t.blob) { t.data = await b64(t.blob); delete t.blob; }
-  for (const a of e.audios) { a.data = await b64(a.blob); a.type = a.blob.type; delete a.blob; }
-  const url = URL.createObjectURL(new Blob([JSON.stringify(e)], { type: 'application/json' }));
-  const a = document.createElement('a'); a.href = url; a.download = (nomeIn.value.trim() || lista.value || 'meu') + '.mosaico.json'; a.click();
+  const pac = await empacotar('⬇ Exportar — senha do arquivo (opcional)'); if (!pac) return;
+  const nome = (nomeIn.value.trim() || lista.value || 'meu') + '.mosaico.json', txt = JSON.stringify(pac);
+  if (window.AndroidApp) { aviso(AndroidApp.salvarArquivo(nome, txt)); return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'application/json' })); a.download = nome; a.click();
 };
+async function importarTexto(txt) {
+  try { if (await abrirPacote(JSON.parse(txt))) aviso('📂 Mosaico importado.'); } catch { aviso('Arquivo inválido.'); }
+}
 document.getElementById('importIn').onchange = async ev => {
-  const f = ev.target.files[0]; ev.target.value = ''; if (!f) return;
-  try {
-    const e = JSON.parse(await f.text());
-    for (const t of e.tiles) if (t.data) t.blob = await (await fetch(t.data)).blob();
-    for (const a of e.audios) a.blob = new File([await (await fetch(a.data)).blob()], a.name, { type: a.type });
-    aplicar(e); aviso('📂 Mosaico importado.');
-  } catch { aviso('Arquivo inválido.'); }
+  const f = ev.target.files[0]; ev.target.value = ''; if (f) importarTexto(await f.text());
 };
+// app Android: arquivo aberto pelo "Abrir com"
+window.abrirPendente = () => { const t = window.AndroidApp && AndroidApp.pegarPendente(); if (t) importarTexto(t); };
 
-load(); atualizarLista();
+if (innerWidth < 600) { root.setProperty('--cell', '150px'); document.getElementById('cellSize').value = 150; }
+if (window.AndroidApp) document.getElementById('dica').innerHTML = '💡 <b>No celular:</b> segure a imagem no navegador → <b>Baixar imagem</b> e depois use <b>➕ Imagens/Vídeos</b>. Para vídeo, cole o link no campo de link. <button onclick="this.parentNode.remove()" style="float:right;padding:2px 8px">✕</button>';
+// aviso se não estiver numa janela anônima (no PC, use o atalho "Abrir Mosaico (anonimo).bat")
+if (!window.AndroidApp && location.protocol === 'file:' && navigator.storage && navigator.storage.estimate)
+  navigator.storage.estimate().then(e => { if (e.quota > 5e9) aviso('⚠ Janela normal: isso fica no histórico. Use o atalho "Abrir Mosaico (anonimo)".'); }).catch(() => {});
+// começa sempre vazio: mosaicos salvos só abrem pela lista (com senha, se tiverem)
+dbDel('atual').catch(() => {});
+render(); atualizarLista(); abrirPendente();
 </script>
 </body>
 </html>
