@@ -55,13 +55,14 @@
   .tile.dragging { opacity: .35; }
   .tile.target { outline: 3px solid #ebcb8b; }
   .tools { position: absolute; top: 4px; right: 4px; display: none; gap: 3px; flex-wrap: wrap; justify-content: flex-end; }
-  .tile:hover .tools { display: flex; }
+  .tile.sel .tools { display: flex; }
+  .tile.sel { outline: 2px solid #88c0d0; }
   .tools button { padding: 3px 7px; font-size: 12px; background: rgba(0,0,0,.7); }
   .size { position: absolute; bottom: 4px; left: 4px; font-size: 11px; background: rgba(0,0,0,.6); padding: 2px 6px; border-radius: 4px; display: none; }
-  .tile:hover .size { display: block; }
+  .tile.sel .size { display: block; }
   .handle { position: absolute; right: 0; bottom: 0; width: 18px; height: 18px; cursor: nwse-resize;
             background: linear-gradient(135deg, transparent 50%, #ebcb8b 50%); display: none; }
-  .tile:hover .handle { display: block; }
+  .tile.sel .handle { display: block; }
   #viewer { position: fixed; inset: 0; background: rgba(0,0,0,.92); display: none; align-items: center; justify-content: center; z-index: 50; }
   #viewer img { max-width: 95vw; max-height: 95vh; }
   body.cheia header, body.cheia #dica, body.cheia #audios { display: none; }
@@ -70,7 +71,7 @@
   #sairFs:hover { opacity: 1; }
   body.cheia #sairFs { display: block; }
   /* celular / tela de toque: botões sempre visíveis */
-  @media (hover: none) { .tools { display: flex; } .handle, .size { display: block; } .tools button { padding: 6px 9px; } }
+  @media (hover: none) { .tools button { padding: 6px 9px; } }
   .handle { touch-action: none; }
 </style>
 </head>
@@ -138,7 +139,7 @@
 const grid = document.getElementById('grid');
 const KEY = 'mosaico-v1';
 let tiles = []; // {id, src, c, r, fit}
-let dragId = null;
+let dragId = null, selId = null;
 
 const uid = () => Math.random().toString(36).slice(2, 10);
 const randSpan = () => { const p = Math.random(); return p < .6 ? [1,1] : p < .75 ? [2,1] : p < .9 ? [1,2] : [2,2]; };
@@ -232,7 +233,7 @@ function render() {
   }
   for (const t of tiles) {
     const el = document.createElement('div');
-    el.className = 'tile' + (t.fit ? ' fit' : '');
+    el.className = 'tile' + (t.fit ? ' fit' : '') + (t.id === selId ? ' sel' : '');
     el.draggable = true;
     el.dataset.id = t.id;
     el.style.gridColumn = `span ${t.c}`;
@@ -256,7 +257,14 @@ function render() {
 
 // ---- ações dos botões de cada imagem ----
 grid.addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b || !b.dataset.a) return;
+  const b = e.target.closest('button');
+  if (!b) { // clique na imagem: mostra/esconde as opções dela
+    const el = e.target.closest('.tile');
+    selId = el && el.dataset.id !== selId ? el.dataset.id : null;
+    grid.querySelectorAll('.tile').forEach(x => x.classList.toggle('sel', x.dataset.id === selId));
+    return;
+  }
+  if (!b.dataset.a) return;
   const id = b.closest('.tile').dataset.id;
   const i = tiles.findIndex(t => t.id === id), t = tiles[i];
   const a = b.dataset.a;
@@ -619,6 +627,8 @@ slides.addEventListener('touchstart', e => toqueX = e.touches[0].clientX, { pass
 slides.addEventListener('touchend', e => { if (toqueX === null) return; const dx = e.changedTouches[0].clientX - toqueX; toqueX = null;
   if (Math.abs(dx) > 50) mostrarSlide(sIdx + (dx < 0 ? 1 : -1)); });
 document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && slides.classList.contains('on')) sair(); });
+// clique fora das imagens esconde as opções
+document.addEventListener('click', e => { if (selId && !e.target.closest('.tile')) { selId = null; grid.querySelectorAll('.tile.sel').forEach(x => x.classList.remove('sel')); } });
 // fecha os menus ao clicar fora
 document.addEventListener('click', e => document.querySelectorAll('details.menu[open]').forEach(d => { if (!d.contains(e.target)) d.open = false; }));
 // app Android: arquivo aberto pelo "Abrir com"
