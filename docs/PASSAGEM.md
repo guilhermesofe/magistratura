@@ -307,3 +307,4 @@ Uso pessoal de estudo.
 - Editor de conceitos: '📍 Escolher o lugar do numero' -> proximo clique na obra grava o ponto (superficie: true, numero colado na peca).
 - Apolo e Dafne girado 180 (rot 180): Dafne de frente para a porta. Numeros da obra arrastaveis (salva o ponto). Na obra: arrastar gira em volta do ponto, rodinha aproxima.
 - Apolo e Dafne: rot -150 (de lado; da porta se veem Dafne, Apolo e os putti).
+- Apolo e Dafne: textura em marmore de Carrara (apolo-cor-carrara.jpg) e pedestal de museu (rodape e tampo escuros, corpo de marmore claro, 0,5 m).
