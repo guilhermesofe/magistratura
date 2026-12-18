@@ -53,7 +53,7 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, onEditar, pedirPonto,
   }, []);
   const parado = pausado || ligacao || verSobre || !!rascunho;
   return (
-    <div className="absolute bottom-20 left-1/2 z-20 w-[720px] max-w-[calc(100%-2rem)] -translate-x-1/2 rounded-md bg-[#0f1f1a]/55 px-4 py-2.5 text-[#eef3ee] shadow-2xl backdrop-blur-sm [text-shadow:0_1px_2px_rgba(0,0,0,.6)]">
+    <div className="absolute bottom-3 left-1/2 z-20 max-h-[36%] overflow-y-auto w-[720px] max-w-[calc(100%-2rem)] -translate-x-1/2 rounded-md bg-[#0f1f1a]/55 px-4 py-2.5 text-[#eef3ee] shadow-2xl backdrop-blur-sm [text-shadow:0_1px_2px_rgba(0,0,0,.6)]">
       <div className="flex items-center gap-2 text-xs text-white/60">
         <span>{i + 1} de {itens.length}</span>
         <span className="flex-1" />

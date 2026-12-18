@@ -12,7 +12,7 @@ const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies(
 const doc = await io.read(sala), root = doc.getRoot(), cena = root.listScenes()[0], buf = root.listBuffers()[0];
 
 // Obra 100 (sculpture.100): Apolo e Dafne, de frente para quem entra pela porta (lado +x)
-export const OBRA = { x: 1.3, z: -3.4, rot: -150 };
+export const OBRA = { x: 1.5, z: -3.4, rot: -150 };
 const map = mergeDocuments(doc, await io.read(obra));
 const sub = map.get([...map.keys()].find((k) => k.propertyType === "Scene"));
 const pai = doc.createNode("sculpture.100");
@@ -23,7 +23,7 @@ pai.setRotation([0, Math.sin(a / 2), 0, Math.cos(a / 2)]).setTranslation([OBRA.x
 cena.addChild(pai);
 
 // pedestal e placa: peças padrão do museu (museu.mjs), iguais para todas as esculturas
-pedestal(doc, cena, buf, { pai, x: OBRA.x, z: OBRA.z, rotGraus: OBRA.rot, num: 100 });
+pedestal(doc, cena, buf, { pai, x: OBRA.x, z: OBRA.z, rotGraus: OBRA.rot, num: 100, altura: 0.4 });
 await placa(doc, cena, buf, { imagem: placaImg, x: OBRA.x + 0.75, z: OBRA.z + 1.25, rumoGraus: 0, num: 100 });
 
 // spot quente no teto, à frente da obra, apontado para ela

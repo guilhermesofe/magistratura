@@ -137,3 +137,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Caixa dos conceitos: transparente, retangular e horizontal, embaixo no centro, letra pequena.
 - Botão "Apostila" em toda galeria: abre a apostila da aula num quadro flutuante (a galeria continua inteira; o quadro troca de lado).
 - O conteúdo de cada galeria é a AULA certa (curso + nº da aula) — confirmar com o usuário antes de escrever os conceitos.
+
+## Teto, paredes e passeio
+- A obra (com pedestal) nunca passa do teto nem das paredes: conferir a folga com raios até o teto (mínimo 0,3 m). Civil: obra em x=1,5 (crista da abóbada), pedestal 0,4 m, folga 0,58 m.
+- Ao clicar na obra: passeio de ~16 s, só a câmera rodando em volta, aproximando e afastando proporcional ao tamanho da obra, sem atravessar paredes. Clique encerra o passeio. Depois vêm os conceitos.
+- A caixa dos conceitos fica embaixo e baixa; a câmera deixa o número na parte de cima da tela, nunca escondido pela caixa.

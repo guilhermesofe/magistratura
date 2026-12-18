@@ -24,7 +24,7 @@ import { dispositivosDeMaterial, tesesDe, type Jogo, type Material } from "./Are
 // entrada fixa de cada galeria: onde o personagem começa (x, z) e para onde olha (x, z)
 const ENTRADA: Record<string, { pe: [number, number]; olha: [number, number] }> = {
   "galerias/constitucional-1": { pe: [4.4, 8.5], olha: [-2, 8] },
-  "galerias/civil-1": { pe: [4.3, -3.5], olha: [1.3, -3.4] },
+  "galerias/civil-1": { pe: [4.3, -3.5], olha: [1.5, -3.4] },
 };
 // a aula de cada galeria: o botão "Apostila" abre o PDF dela durante a visita
 const AULA_DA_GALERIA: Record<string, { materia: string; curso: string; aula: number }> = {
@@ -156,6 +156,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     let caixaLoft = new THREE.Box3();
 
     // --- caminhar: os pés em "pe", os olhos a "olho" metros do piso; arrastar olha, setas/WASD andam, clique no chão vai até lá
+    let passeio: { c: THREE.Vector3; h: number; r: number; az0: number; t0: number; n: string } | null = null;
+    const PASSEIO = 16000;
     let foco: { de: THREE.Vector3; deOlhar: THREE.Vector3; ate: THREE.Vector3; olhar: THREE.Vector3; t0: number; orb?: { az: number; el: number; r: number } } | null = null;
     const dirFoco = new THREE.Vector3(1, 0, 0);
     // os números presos na obra (um por conceito); o atual fica dourado
@@ -422,11 +424,16 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       obraAtual = so; origemObra = origem;
       if (origem === "maquete") { frenteDaObra(so); porCamera(); }
       else { const c = new THREE.Box3().setFromObject(so).getCenter(new THREE.Vector3()); dirFoco.copy(pe).sub(c).setY(0).normalize(); }
-      setObraAberta(numeroObra(so)!);
+      // passeio: a câmera roda em volta da obra, aproximando e afastando; depois vêm os conceitos
+      const cx = new THREE.Box3().setFromObject(so), cc = cx.getCenter(new THREE.Vector3()), tam = cx.getSize(new THREE.Vector3());
+      passeio = { c: cc, h: tam.y, r: Math.max(tam.x, tam.z, tam.y * 0.6), az0: Math.atan2(dirFoco.x, dirFoco.z), t0: performance.now(), n: numeroObra(so)! };
+      foco = null;
     };
+    const fimPasseio = () => { if (!passeio) return; const n = passeio.n; passeio = null; setObraAberta(n); };
     // número preso na obra: pode ser arrastado para outro lugar da peça
     let marcaArrastada: THREE.Sprite | null = null;
     tela.addEventListener("pointerdown", (e) => {
+      if (passeio) { baixo = null; baixoMaq = null; fimPasseio(); return; }
       if (!andando) { baixoMaq = { x: e.clientX, y: e.clientY }; return; } baixo = { x: e.clientX, y: e.clientY }; arrastou = false;
       if (marcas.length) { raioTela(e); marcaArrastada = (rc.intersectObjects(marcas, false)[0]?.object as THREE.Sprite) ?? null; }
     });
@@ -926,7 +933,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (obraAtual && origemObra === "maquete") { obraAtual = null; porModo("maquete"); setModo("maquete"); desenhar(); return; }
         if (obraAtual) { frenteDaObra(obraAtual); obraAtual = null; } teclas.clear(); porCamera(); desenhar(); return; }
       const alvo = new THREE.Vector3(...p), olhoDe = cam.getWorldDirection(new THREE.Vector3()).multiplyScalar(2).add(cam.position);
-      foco = { de: cam.position.clone(), deOlhar: foco ? foco.olhar.clone() : olhoDe, ate: alvo.clone().addScaledVector(dirFoco, dist).add(new THREE.Vector3(0, dist * 0.12, 0)), olhar: alvo, t0: performance.now() };
+      foco = { de: cam.position.clone(), deOlhar: foco ? foco.olhar.clone() : olhoDe, ate: alvo.clone().addScaledVector(dirFoco, dist).add(new THREE.Vector3(0, dist * 0.12, 0)), olhar: alvo.clone().add(new THREE.Vector3(0, -dist * 0.35, 0)), t0: performance.now() };
     } };
 
     const urlGlb = arquivo.includes("/") ? `/${arquivo}.glb` : `/lofts/${arquivo}.glb`;
@@ -1009,6 +1016,20 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (!vivo) return;
       requestAnimationFrame(laco);
       passo();
+      if (passeio) {
+        const t = (performance.now() - passeio.t0) / PASSEIO;
+        if (t >= 1) fimPasseio();
+        else {
+          const az = passeio.az0 + t * Math.PI * 2, r = passeio.r * (1.15 + 0.6 * Math.cos(t * Math.PI * 4)), y = passeio.c.y + passeio.h * (0.05 + 0.3 * Math.sin(t * Math.PI * 3));
+          // nunca atravessa parede: encurta o raio até cair num lugar livre da sala
+          let rr = r; const livreEm = (x: number, z: number) => { if (!nav) return true; const i = Math.floor((x - nav.x0) / NAV), j = Math.floor((z - nav.z0) / NAV); return i >= 0 && j >= 0 && i < nav.nx && j < nav.nz && nav.livre[i * nav.nz + j] === 1; };
+          for (let k = 0; k < 12 && !livreEm(passeio.c.x + Math.sin(az) * rr, passeio.c.z + Math.cos(az) * rr); k++) rr *= 0.88;
+          const alvo = new THREE.Vector3(passeio.c.x + Math.sin(az) * rr, y, passeio.c.z + Math.cos(az) * rr);
+          cam.position.lerp(alvo, t < 0.06 ? 0.05 : 0.2);
+          cam.lookAt(passeio.c.x, passeio.c.y + passeio.h * 0.1 * Math.sin(t * Math.PI * 5), passeio.c.z);
+          precisa = true;
+        }
+      }
       if (foco) {
         // câmera da obra: desliza até o ponto do conceito (aproxima ou afasta)
         const t = Math.min(1, (performance.now() - foco.t0) / 1200), k = t * t * (3 - 2 * t);
