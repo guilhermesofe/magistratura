@@ -957,7 +957,15 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         await new Promise((ok) => setTimeout(ok, 8000));
       }
     };
-    esperarArquivo().then(() => new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(urlGlb + (import.meta.env.DEV ? `?v=${Date.now()}` : ""), (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
+    // se o arquivo trocar no meio (atualização chegando), espera e tenta de novo em vez de dar erro
+    const carregarGlb = async (): Promise<Awaited<ReturnType<GLTFLoader["loadAsync"]>>> => {
+      for (let n = 0; ; n++) {
+        await esperarArquivo();
+        try { return await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(urlGlb + (import.meta.env.DEV ? `?v=${Date.now()}` : ""), (e) => e.total && parte("loft", e.loaded / e.total)); }
+        catch (e) { if (n >= 20 || !vivo) throw e; setEtapa("A galeria nova ainda está chegando. Aguarde, eu tento de novo sozinho…"); await new Promise((ok) => setTimeout(ok, 5000)); }
+      }
+    };
+    carregarGlb().then(async (g) => {
       if (!vivo) return;
       // qualidade máxima: filtragem anisotrópica no máximo da placa em todas as texturas (nítidas vistas de lado)
       const aniso = renderer.capabilities.getMaxAnisotropy();
@@ -1018,7 +1026,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       porModo("maquete");
       if (import.meta.env.DEV) Object.assign(window, { __loft: { caminho, mapear, nav: () => nav, sentar, levantar, cama, deitar, assentoPerto, boneco: () => boneco, oculos: () => oculos, porOculos, tirarOculos, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
       setPronto(true);
-    })).catch((e) => setErro(String(e)));
+    }).catch((e) => setErro(String(e)));
 
     const laco = () => {
       if (!vivo) return;
