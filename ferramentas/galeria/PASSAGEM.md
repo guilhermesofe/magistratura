@@ -72,3 +72,4 @@ Pendente: pav2_mar_passagem_o_0 usa material de piso.
 Também: (4) paredes do Pav II com o mármore da parede da Constituição americana (portal_marmore_marbury_rev, UV em metros 2,686 x 2,84);
 (5) cornija lateral (portal_cornija_o/l, consoles, óvulos, cimalha) desceu 0,27 m e apoia no topo do mármore (2,85 m).
 Rodar sempre a partir do glb ORIGINAL (antes do conserto) — o script não é idempotente.
+Piso: placas 1,65 x 3,3 m com friso fino escuro de 2 px (igual floor_tiles).

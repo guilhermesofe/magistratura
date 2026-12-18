@@ -36,7 +36,7 @@ const tex = doc.createTexture("piso_pav2").setImage(fs.readFileSync(pisoJpg)).se
 const mat = doc.createMaterial("piso_pav2").setBaseColorTexture(tex).setRoughnessFactor(0.6).setMetallicFactor(0);
 mat.setExtension("KHR_materials_unlit", doc.createExtension(KHRMaterialsUnlit).createUnlit());
 mat.getBaseColorTextureInfo().setWrapS(10497).setWrapT(10497);
-const Y = 0.02, PLACA = 1.2; // 1 placa de 1,2 x 2,4 m por repetição (textura das outras salas)
+const Y = 0.02, PLACA = 1.65; // 1 placa de 1,65 x 3,3 m por repetição, frisos finos (como floor_tiles)
 const ret = [[-5.0, -2.31, -6.25, 12.16], [-2.31, -2.01, -2.0, 2.0], [-2.31, -2.03, 2.99, 3.69], [-5.45, -5.0, -1.0, 1.0], [-4.45, -2.85, -6.7, -6.25]];
 const pos = [], uv = [], idx = [];
 for (const [x0, x1, z0, z1] of ret) {
