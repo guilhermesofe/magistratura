@@ -7,7 +7,7 @@ export interface Conceito { id: string; numero: number; titulo: string; nota: st
 export const tempoDe = (c: Conceito) => Math.min(90000, 8000 + c.nota.length * 65);
 
 /** Os conceitos de uma obra, um após o outro: passa sozinho no tempo de leitura; pausa, volta e avança (botões, ← → e espaço). */
-export default function ConceitosObra({ itens, sobre, onFoco, onFechar }: { itens: Conceito[]; sobre?: Conceito; onFoco: (c: Conceito) => void; onFechar: () => void }) {
+export default function ConceitosObra({ itens, sobre, pedido, onFoco, onFechar }: { itens: Conceito[]; sobre?: Conceito; pedido?: { n: number; t: number } | null; onFoco: (c: Conceito, i: number) => void; onFechar: () => void }) {
   const [i, setI] = useState(0);
   const [pausado, setPausado] = useState(false);
   const [ligacao, setLigacao] = useState(false);
@@ -16,7 +16,9 @@ export default function ConceitosObra({ itens, sobre, onFoco, onFechar }: { iten
   const c = itens[i], total = tempoDe(c);
   const ir = (n: number) => { if (n < 0 || n >= itens.length) return; setI(n); setGasto(0); setLigacao(false); };
   const ref = useRef({ i, ir, onFechar, pausado }); ref.current = { i, ir, onFechar, pausado };
-  useEffect(() => { onFoco(c); }, [i]);
+  useEffect(() => { onFoco(c, i); }, [i]);
+  // clique num número preso na obra
+  useEffect(() => { if (pedido) ir(pedido.n); }, [pedido?.t]);
   // relógio: parado enquanto pausado ou com a ligação aberta; no fim, vai para o próximo (no último, fica)
   useEffect(() => {
     if (pausado || ligacao || verSobre) return;

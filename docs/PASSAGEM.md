@@ -302,3 +302,4 @@ Uso pessoal de estudo.
 - Galerias: botão "Apostila" (AULA_DA_GALERIA em Loft.tsx) abre o PDF da aula no Leitor durante a visita.
 - Loft espera o GLB chegar (confere "glTF" no começo; tenta de novo a cada 8 s) em vez de dar erro de JSON quando o ao-vivo ainda está baixando.
 - Apostila na galeria abre na metade direita (galeria segue visivel); carregar estavel (useCallback).
+- Clique na obra: nomes chegam sem ponto (sculpture100) — regex corrigida. Números (sprites) presos na obra, um por conceito; clicar vai ao conceito.

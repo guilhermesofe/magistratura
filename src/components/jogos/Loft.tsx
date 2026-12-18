@@ -55,6 +55,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [questoes, setQuestoes] = useState<QuestaoJogo[]>([]);
   const temConceitos = useRef<(n: string) => boolean>(() => false);
   const leitorAberto = useRef(false);
+  const [pedido, setPedido] = useState<{ n: number; t: number } | null>(null);
+  const pedirConceito = useRef<(n: number) => void>(() => {});
+  pedirConceito.current = (n) => setPedido({ n, t: Date.now() });
   const [prova, setProva] = useState<string | null>(null);
   const [aprovados, setAprovados] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem("verlex-pavilhoes-aprovados") || "[]"); } catch { return []; } });
   useEffect(() => {
@@ -89,7 +92,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [pronto, setPronto] = useState(false);
   const [erro, setErro] = useState("");
   const [modo, setModo] = useState<"maquete" | "dentro">("maquete");
-  const api = useRef<{ modo: (m: "maquete" | "dentro") => void; focar: (p: [number, number, number] | null, dist?: number) => void } | null>(null);
+  const api = useRef<{ modo: (m: "maquete" | "dentro") => void; marcar: (l: { numero: number; ponto: [number, number, number] }[], atual: number) => void; focar: (p: [number, number, number] | null, dist?: number) => void } | null>(null);
   // obra clicada (número da obra, ex.: "100"): os conceitos dela passam um a um
   const [obraAberta, setObraAberta] = useState<string | null>(null);
   const [apostila, setApostila] = useState<PdfDaBiblioteca | null>(null);
@@ -143,6 +146,16 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     // --- caminhar: os pés em "pe", os olhos a "olho" metros do piso; arrastar olha, setas/WASD andam, clique no chão vai até lá
     let foco: { de: THREE.Vector3; deOlhar: THREE.Vector3; ate: THREE.Vector3; olhar: THREE.Vector3; t0: number } | null = null;
     const dirFoco = new THREE.Vector3(1, 0, 0);
+    // os números presos na obra (um por conceito); o atual fica dourado
+    let marcas: THREE.Sprite[] = [];
+    const texNumero = (n: number, atual: boolean) => {
+      const c = document.createElement("canvas"); c.width = c.height = 128; const g = c.getContext("2d")!;
+      g.beginPath(); g.arc(64, 64, 56, 0, Math.PI * 2); g.fillStyle = atual ? "#e2b553" : "rgba(15,31,26,.85)"; g.fill();
+      g.lineWidth = 6; g.strokeStyle = atual ? "#0f1f1a" : "#e2b553"; g.stroke();
+      g.fillStyle = atual ? "#0f1f1a" : "#ffffff"; g.font = "bold 64px Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(String(n), 64, 68);
+      const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+    };
+    const limparMarcas = () => { for (const m of marcas) { m.material.map?.dispose(); m.material.dispose(); cena.remove(m); } marcas = []; };
     let andando = false, yaw = 0, pitch = 0, olho = 1.6, agachado = false, salto = 0, vSalto = 0; // salto: pulo (espaço)
     let sentado: THREE.Vector3 | null = null; // o assento onde está sentado (cadeira, sofá, banco, cama...)
     // --- sem personagem: você anda em primeira pessoa. As referências ficam vazias (sentar e deitar só mexem a câmera)
@@ -391,6 +404,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (baixo && !arrastou) {
         const r = tela.getBoundingClientRect();
         rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 60;
+        // número na obra: vai direto ao conceito
+        const mk = marcas.length ? rc.intersectObjects(marcas, false)[0] : undefined;
+        if (mk) { pedirConceito.current(mk.object.userData.indice as number); baixo = null; return; }
         const h = rc.intersectObjects(malhas, false)[0];
         // porta: abre/fecha girando na dobradiça (o objeto "porta_N" tem a origem na dobradiça)
         let pc: THREE.Object3D | null = h ? h.object : null;
@@ -413,8 +429,10 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         }
         // obra (sculpture.N): abre os conceitos dela
         let so: THREE.Object3D | null = h ? h.object : null;
-        while (so && !/^sculpture\.\d+$/.test(so.name)) so = so.parent;
-        if (h && so && h.distance < 10 && temConceitos.current(so.name.split(".")[1])) { const c = new THREE.Box3().setFromObject(so).getCenter(new THREE.Vector3()); dirFoco.copy(pe).sub(c).setY(0).normalize(); setObraAberta(so.name.split(".")[1]); baixo = null; return; }
+        // o carregador tira o ponto dos nomes: "sculpture.100" chega como "sculpture100"
+        const numObra = (o: THREE.Object3D) => /^sculpture[._]?(\d+)$/.exec(o.name)?.[1];
+        while (so && !numObra(so)) so = so.parent;
+        if (h && so && h.distance < 10 && temConceitos.current(numObra(so)!)) { const c = new THREE.Box3().setFromObject(so).getCenter(new THREE.Vector3()); dirFoco.copy(pe).sub(c).setY(0).normalize(); setObraAberta(numObra(so)!); baixo = null; return; }
         let pt: THREE.Object3D | null = h ? h.object : null;
         while (pt && !/^porta_/.test(pt.name)) pt = pt.parent;
         if (h && pt && h.distance < 3.5) { alternarPorta(pt); baixo = null; return; }
@@ -807,8 +825,16 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (chegada && destino === null) { const f = chegada; chegada = null; rota = []; f(true); }
       }
     };
-    api.current = { modo: porModo, focar: (p, dist = 2) => {
-      if (!p) { foco = null; teclas.clear(); porCamera(); desenhar(); return; }
+    api.current = { modo: porModo, marcar: (lista, atual) => {
+      limparMarcas();
+      lista.forEach((m, k) => {
+        const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texNumero(m.numero, k === atual), depthTest: false, transparent: true }));
+        sp.position.set(...m.ponto).addScaledVector(dirFoco, 0.45); sp.scale.setScalar(k === atual ? 0.17 : 0.13); sp.renderOrder = 999; sp.userData.indice = k;
+        cena.add(sp); marcas.push(sp);
+      });
+      desenhar();
+    }, focar: (p, dist = 2) => {
+      if (!p) { foco = null; limparMarcas(); teclas.clear(); porCamera(); desenhar(); return; }
       const alvo = new THREE.Vector3(...p), olhoDe = cam.getWorldDirection(new THREE.Vector3()).multiplyScalar(2).add(cam.position);
       foco = { de: cam.position.clone(), deOlhar: foco ? foco.olhar.clone() : olhoDe, ate: alvo.clone().addScaledVector(dirFoco, dist).add(new THREE.Vector3(0, dist * 0.12, 0)), olhar: alvo, t0: performance.now() };
     } };
@@ -914,13 +940,16 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const trocar = (md: "maquete" | "dentro") => { setModo(md); api.current?.modo(md); };
   const daObra = obraAberta ? obras.filter((o) => o.id.split("-")[0] === obraAberta).sort((a, b) => a.numero - b.numero) : [];
   const conceitos = daObra.filter((o) => o.numero > 0), sobreObra = daObra.find((o) => o.numero === 0);
-  const fecharObra = () => { setObraAberta(null); api.current?.focar(null); };
+  const fecharObra = () => { setObraAberta(null); setPedido(null); api.current?.focar(null); };
   return (
     <div className="absolute inset-0 z-10 bg-[#1b2421]">
       <div ref={caixa} className="absolute inset-0" />
       {conceitos.length > 0 && modo === "dentro" && (
         <ConceitosObra key={obraAberta} itens={conceitos} sobre={sobreObra} onFechar={fecharObra}
-          onFoco={(c) => c.ponto && api.current?.focar(c.ponto, c.dist)} />
+          pedido={pedido} onFoco={(c, k) => {
+            if (c.ponto) api.current?.focar(c.ponto, c.dist);
+            api.current?.marcar(conceitos.filter((x) => x.ponto).map((x) => ({ numero: x.numero, ponto: x.ponto! })), k);
+          }} />
       )}
       {!pronto && !erro && (
         <div className="absolute inset-0 grid place-items-center text-[#eef3ee]">
