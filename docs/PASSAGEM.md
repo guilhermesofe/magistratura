@@ -295,3 +295,4 @@ Uso pessoal de estudo.
 - Tela de carregamento refeita em PowerShell (scripts/carregando.ps1), sempre por cima (TopMost).
 - Janela principal nasce escondida (visible:false); main.tsx mostra apos desenhar; Rust mostra apos 90 s por garantia. Rust nao compilado aqui (sem gtk).
 - Galeria Civil: public/galerias/civil-1.glb = modelo vr_gallery_1 (parede branca); ligado ao predio Direito Civil (Cidade.tsx) com entrada em Loft.tsx.
+- Civil aberto para visita (SO_VISITA em palacio.ts). Modelo conferido: paredes e teto fechados (o ceu da foto era camera fora da sala).

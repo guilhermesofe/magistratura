@@ -18,8 +18,11 @@ export const prontaPara = (a: Aula) => PRONTOS.find((p) => p.completa && p.mater
 /** Partes começadas mas ainda não terminadas (dá para visitar, mas continuam na fila de construção). */
 export const emConstrucao = () => PRONTOS.filter((p) => !p.completa);
 
+/** Galerias ainda sem aula ligada, mas já abertas para visita. */
+const SO_VISITA = ["galerias/civil-1"];
+
 /** Galerias/lofts que já podem ser visitados na cidade. */
-export const galeriaPronta = (arquivo: string | undefined) => !!arquivo && PRONTOS.some((p) => p.galeria === arquivo || p.galeria.endsWith(`/${arquivo}`));
+export const galeriaPronta = (arquivo: string | undefined) => !!arquivo && (SO_VISITA.includes(arquivo) || PRONTOS.some((p) => p.galeria === arquivo || p.galeria.endsWith(`/${arquivo}`)));
 
 /** Separa as aulas em "prontas para percorrer" e "a construir" (na ordem recebida, que já é a da prioridade). */
 export function separar<T extends Aula>(aulas: T[]): { prontas: T[]; construir: T[] } {
