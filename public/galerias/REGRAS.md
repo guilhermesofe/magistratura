@@ -143,3 +143,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Ao clicar na obra: passeio de ~16 s, só a câmera rodando em volta, aproximando e afastando proporcional ao tamanho da obra, sem atravessar paredes. Clique encerra o passeio. Depois vêm os conceitos.
 - A caixa dos conceitos fica embaixo e baixa; a câmera deixa o número na parte de cima da tela, nunca escondido pela caixa.
 - Editar conceitos: um número por vez, com ◀ ▶; a câmera vai até o número; o painel fica ao lado da obra, nunca na frente (a imagem desliza para a esquerda), para facilitar arrastar os números.
+- Ler conceitos: caixa ao lado da obra (direita), nunca na frente. Na obra, ↑ ↓ sobem e descem a câmera.

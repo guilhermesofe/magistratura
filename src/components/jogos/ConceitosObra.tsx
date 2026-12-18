@@ -9,7 +9,7 @@ export const tempoDe = (c: Conceito) => Math.min(90000, 8000 + c.nota.length * 6
 /** Os conceitos de uma obra, um após o outro: passa sozinho no tempo de leitura; pausa, volta e avança (botões, ← → e espaço). */
 export default function ConceitosObra({ onEditando, itens, sobre, todos, pedido, onFoco, onFechar, onSalvar, pedirPonto }: { onEditando?: (e: boolean) => void; itens: Conceito[]; sobre?: Conceito; todos: Conceito[]; pedido?: { n: number; t: number } | null; onFoco: (c: Conceito, i: number) => void; onFechar: () => void; onSalvar: (l: Conceito[]) => Promise<void>; pedirPonto: (cb: ((p: [number, number, number]) => void) | null) => void }) {
   const [editando, setEditando] = useState(false);
-  useEffect(() => { onEditando?.(editando); return () => onEditando?.(false); }, [editando]);
+  useEffect(() => { onEditando?.(true); return () => onEditando?.(false); }, []);
   if (editando) return <EditarConceitos todos={todos} onVer={(c) => { const k = itens.findIndex((x) => x.id === c.id); if (k >= 0) onFoco(itens[k], k); }} pedirPonto={pedirPonto} onCancelar={() => { pedirPonto(null); setEditando(false); }} onSalvar={async (l) => { await onSalvar(l); setEditando(false); }} />;
   return <Mostrar itens={itens} sobre={sobre} pedido={pedido} onFoco={onFoco} onFechar={onFechar} onEditar={() => setEditando(true)}
     pedirPonto={pedirPonto} onSalvarUm={(c) => onSalvar(todos.map((x) => (x.id === c.id ? c : x)))} />;
@@ -54,7 +54,7 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, onEditar, pedirPonto,
   }, []);
   const parado = pausado || ligacao || verSobre || !!rascunho;
   return (
-    <div className="absolute bottom-3 left-1/2 z-20 max-h-[36%] overflow-y-auto w-[720px] max-w-[calc(100%-2rem)] -translate-x-1/2 rounded-md bg-[#0f1f1a]/55 px-4 py-2.5 text-[#eef3ee] shadow-2xl backdrop-blur-sm [text-shadow:0_1px_2px_rgba(0,0,0,.6)]">
+    <div className="absolute bottom-3 right-3 top-16 z-20 overflow-y-auto w-[340px] max-w-[calc(100%-2rem)] rounded-md bg-[#0f1f1a]/55 px-4 py-2.5 text-[#eef3ee] shadow-2xl backdrop-blur-sm [text-shadow:0_1px_2px_rgba(0,0,0,.6)]">
       <div className="flex items-center gap-2 text-xs text-white/60">
         <span>{i + 1} de {itens.length}</span>
         <span className="flex-1" />

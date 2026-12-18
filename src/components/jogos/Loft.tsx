@@ -545,6 +545,12 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (on) { teclas.add(k); if (!k.startsWith("arrow")) destino = null; if (sentado && !ocupado && !k.startsWith("arrow")) levantar(); } else teclas.delete(k);
       }
     };
+    // na obra: ↑ ↓ sobem e descem a câmera, para alcançar qualquer número
+    const sobe = (e: KeyboardEvent) => {
+      if (!foco || (e.key !== "ArrowUp" && e.key !== "ArrowDown")) return; e.preventDefault();
+      const d = e.key === "ArrowUp" ? 0.2 : -0.2; foco.olhar.y += d; foco.ate.y += d; foco.deOlhar.copy(foco.olhar); foco.de.copy(foco.ate); foco.t0 = 0; precisa = true;
+    };
+    window.addEventListener("keydown", sobe, true);
     const kd = (e: KeyboardEvent) => tecla(e, true), ku = (e: KeyboardEvent) => tecla(e, false);
     window.addEventListener("keydown", kd); window.addEventListener("keyup", ku);
     const portasAnimando = new Set<THREE.Object3D>();
@@ -935,7 +941,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (obraAtual && origemObra === "maquete") { obraAtual = null; porModo("maquete"); setModo("maquete"); desenhar(); return; }
         if (obraAtual) { frenteDaObra(obraAtual); obraAtual = null; } teclas.clear(); porCamera(); desenhar(); return; }
       const alvo = new THREE.Vector3(...p), olhoDe = cam.getWorldDirection(new THREE.Vector3()).multiplyScalar(2).add(cam.position);
-      foco = { de: cam.position.clone(), deOlhar: foco ? foco.olhar.clone() : olhoDe, ate: alvo.clone().addScaledVector(dirFoco, dist).add(new THREE.Vector3(0, dist * 0.12, 0)), olhar: alvo.clone().add(new THREE.Vector3(0, -dist * 0.35, 0)), t0: performance.now() };
+      foco = { de: cam.position.clone(), deOlhar: foco ? foco.olhar.clone() : olhoDe, ate: alvo.clone().addScaledVector(dirFoco, dist).add(new THREE.Vector3(0, dist * 0.12, 0)), olhar: alvo, t0: performance.now() };
     } };
 
     const urlGlb = arquivo.includes("/") ? `/${arquivo}.glb` : `/lofts/${arquivo}.glb`;
@@ -1045,7 +1051,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     };
     laco();
     return () => {
-      vivo = false; window.removeEventListener("keydown", kd); window.removeEventListener("keyup", ku); ro.disconnect(); ctl.dispose(); pm.dispose();
+      vivo = false; window.removeEventListener("keydown", kd); window.removeEventListener("keydown", sobe, true); window.removeEventListener("keyup", ku); ro.disconnect(); ctl.dispose(); pm.dispose();
       cena.traverse((o) => { const m = o as THREE.Mesh; m.geometry?.dispose(); const mt = m.material as THREE.Material | THREE.Material[] | undefined; (Array.isArray(mt) ? mt : mt ? [mt] : []).forEach((x) => { Object.values(x).forEach((v) => v instanceof THREE.Texture && v.dispose()); x.dispose(); }); });
       renderer.dispose(); renderer.domElement.remove();
     };
