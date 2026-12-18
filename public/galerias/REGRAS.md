@@ -101,3 +101,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - No teto da Galerie d'Apollon (Pavilhão II), o que faltar no escaneamento **pode ser preenchido com pintura/foto** (textura
   plana), sem modelar em 3D — inclusive esculturas e ornamentos. Fotos em boa qualidade (a de maior resolução disponível),
   na escala certa, sem emendas nem duplicações com o que já está no escaneamento. Fora do teto vale a regra geral (3D).
+
+## PADRÃO FIXO DE ARQUITETURA (decidido em 18/12/2026 — não mexer mais)
+- Cada galeria tem UM padrão de parede e o piso é SEMPRE o cinza (`ferramentas/galeria/piso-pav2.jpg`, placas 1,65 x 3,3 m, friso fino).
+- Constitucional: todas as paredes internas com o mármore claro da parede da Constituição dos EUA (`portal_marmore_marbury_rev`).
+- Soleira de mármore preto nas passagens entre salas.
+- Arquitetura está CONGELADA: o tempo vai para as OBRAS. Ideias visuais vão para uma lista "depois".

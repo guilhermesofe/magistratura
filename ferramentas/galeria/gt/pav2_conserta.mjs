@@ -89,5 +89,33 @@ for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|c
     .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array(i2)).setBuffer(buf));
   raiz.listScenes()[0].addChild(doc.createNode("soleiras_pav2").setMesh(doc.createMesh("soleiras_pav2").addPrimitive(pr)));
 }
+// (7) PADRÃO DA GALERIA CONSTITUCIONAL: todas as paredes internas com o mármore da parede americana e
+// todo piso interno com o cinza (piso_pav2). UV pelo mundo, em metros, escolhendo o plano pela normal de cada vértice.
+{
+  const paredes = /^(walls\.001|walls\.panels\.001|walls\.002|corr_par_[ns]|parede_salao_.*|parede_norte_.*|porta_ext_.*_(lado_[ab]|verga)|porta_batente_[ab]|porta_verga|portal_1_verga)$/;
+  const pisos = /^(floor_tiles|corr_piso|passagem_social_piso|porta_ext_.*_piso)$/;
+  for (const no of raiz.listNodes()) {
+    const nome = no.getName(); const ehP = paredes.test(nome), ehC = pisos.test(nome);
+    if ((!ehP && !ehC) || !no.getMesh()) continue;
+    const malha = no.getMesh().clone(); no.setMesh(malha); const w = no.getWorldMatrix();
+    for (const pr of malha.listPrimitives()) {
+      const P = pr.getAttribute("POSITION"), I = pr.getIndices(); const uv2 = new Float32Array(P.getCount() * 2);
+      const Q = []; for (let i = 0; i < P.getCount(); i++) { const v = P.getElement(i, []); Q.push([0, 1, 2].map((r) => w[r] * v[0] + w[4 + r] * v[1] + w[8 + r] * v[2] + w[12 + r])); }
+      const NV = Q.map(() => [0, 0, 0]); // normal por vértice = soma das normais dos triângulos (as malhas assadas não têm NORMAL)
+      for (let t = 0; t < I.getCount(); t += 3) {
+        const [a, b, c] = [0, 1, 2].map((k) => I.getScalar(t + k)); const u = Q[b].map((x, k) => x - Q[a][k]), v = Q[c].map((x, k) => x - Q[a][k]);
+        const f = [Math.abs(u[1] * v[2] - u[2] * v[1]), Math.abs(u[2] * v[0] - u[0] * v[2]), Math.abs(u[0] * v[1] - u[1] * v[0])];
+        for (const x of [a, b, c]) for (let k = 0; k < 3; k++) NV[x][k] += f[k];
+      }
+      for (let i = 0; i < P.getCount(); i++) {
+        const q = Q[i], n = NV[i];
+        if (ehC) { uv2[2 * i] = q[0] / PLACA; uv2[2 * i + 1] = q[2] / (2 * PLACA); continue; }
+        if (n[1] > n[0] && n[1] > n[2]) { uv2[2 * i] = q[0] / 2.686; uv2[2 * i + 1] = q[2] / 2.84; }
+        else { uv2[2 * i] = (n[0] > n[2] ? q[2] : q[0]) / 2.686; uv2[2 * i + 1] = (2.85 - q[1]) / 2.84; }
+      }
+      pr.setAttribute("TEXCOORD_0", doc.createAccessor().setType("VEC2").setArray(uv2).setBuffer(buf)).setMaterial(ehP ? marmore : mat);
+    }
+  }
+}
 await io.write(saida, doc);
 console.log("ok", saida);

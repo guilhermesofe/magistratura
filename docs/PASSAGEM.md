@@ -278,3 +278,4 @@ Uso pessoal de estudo.
   Piso do Pav II com a textura das placas das outras salas.
 - 18/12/2026: Pav II com o mármore da parede da Constituição americana e cornija descida até o topo do mármore.
 - 18/12/2026: Pav II com frisos finos no piso e soleiras de mármore preto nas passagens.
+- 18/12/2026: Constitucional inteiro com mármore americano nas paredes e piso cinza único. Padrão registrado em public/galerias/REGRAS.md (arquitetura congelada).
