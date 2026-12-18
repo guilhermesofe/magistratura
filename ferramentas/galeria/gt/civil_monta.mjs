@@ -11,7 +11,7 @@ const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies(
 const doc = await io.read(sala), root = doc.getRoot(), cena = root.listScenes()[0], buf = root.listBuffers()[0];
 
 // Obra 100 (sculpture.100): Apolo e Dafne, de frente para quem entra pela porta (lado +x)
-export const OBRA = { x: 0.3, z: -3.4, rot: -90 };
+export const OBRA = { x: 0.3, z: -3.4, rot: 180 };
 const map = mergeDocuments(doc, await io.read(obra));
 const sub = map.get([...map.keys()].find((k) => k.propertyType === "Scene"));
 const pai = doc.createNode("sculpture.100");

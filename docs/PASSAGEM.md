@@ -305,3 +305,4 @@ Uso pessoal de estudo.
 - Clique na obra: nomes chegam sem ponto (sculpture100) — regex corrigida. Números (sprites) presos na obra, um por conceito; clicar vai ao conceito.
 - Conceitos editaveis no app (botao Editar no painel da obra): escrever, acrescentar, retirar, zoom; salvos na preferencia galeria.conceitos.<galeria> e substituem os do obras.json por obra. Apostila aberta: galeria encolhe para a metade esquerda.
 - Editor de conceitos: '📍 Escolher o lugar do numero' -> proximo clique na obra grava o ponto (superficie: true, numero colado na peca).
+- Apolo e Dafne girado 180 (rot 180): Dafne de frente para a porta. Numeros da obra arrastaveis (salva o ponto). Na obra: arrastar gira em volta do ponto, rodinha aproxima.

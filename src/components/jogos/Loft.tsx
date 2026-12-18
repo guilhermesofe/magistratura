@@ -55,6 +55,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [questoes, setQuestoes] = useState<QuestaoJogo[]>([]);
   const temConceitos = useRef<(n: string) => boolean>(() => false);
   const leitorAberto = useRef(false);
+  const moverNumero = useRef<(k: number, p: [number, number, number]) => void>(() => {});
   const escolhaPonto = useRef<((p: [number, number, number]) => void) | null>(null);
   const [pedido, setPedido] = useState<{ n: number; t: number } | null>(null);
   const pedirConceito = useRef<(n: number) => void>(() => {});
@@ -150,7 +151,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     let caixaLoft = new THREE.Box3();
 
     // --- caminhar: os pés em "pe", os olhos a "olho" metros do piso; arrastar olha, setas/WASD andam, clique no chão vai até lá
-    let foco: { de: THREE.Vector3; deOlhar: THREE.Vector3; ate: THREE.Vector3; olhar: THREE.Vector3; t0: number } | null = null;
+    let foco: { de: THREE.Vector3; deOlhar: THREE.Vector3; ate: THREE.Vector3; olhar: THREE.Vector3; t0: number; orb?: { az: number; el: number; r: number } } | null = null;
     const dirFoco = new THREE.Vector3(1, 0, 0);
     // os números presos na obra (um por conceito); o atual fica dourado
     let marcas: THREE.Sprite[] = [];
@@ -399,14 +400,44 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     };
     const tela = renderer.domElement;
     let baixo: { x: number; y: number } | null = null, arrastou = false;
-    tela.addEventListener("pointerdown", (e) => { if (!andando) return; baixo = { x: e.clientX, y: e.clientY }; arrastou = false; });
+    const raioTela = (e: PointerEvent) => { const r = tela.getBoundingClientRect(); rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 60; };
+    // número preso na obra: pode ser arrastado para outro lugar da peça
+    let marcaArrastada: THREE.Sprite | null = null;
+    tela.addEventListener("pointerdown", (e) => {
+      if (!andando) return; baixo = { x: e.clientX, y: e.clientY }; arrastou = false;
+      if (marcas.length) { raioTela(e); marcaArrastada = (rc.intersectObjects(marcas, false)[0]?.object as THREE.Sprite) ?? null; }
+    });
+    // na obra: a rodinha aproxima e afasta
+    tela.addEventListener("wheel", (e) => {
+      if (!foco) return; e.preventDefault();
+      const v = foco.ate.clone().sub(foco.olhar), o = foco.orb ?? { az: Math.atan2(v.x, v.z), el: Math.asin(Math.max(-1, Math.min(1, v.y / v.length()))), r: v.length() };
+      foco.orb = { ...o, r: Math.max(0.35, Math.min(6, o.r * (e.deltaY > 0 ? 1.12 : 0.89))) };
+    }, { passive: false });
     tela.addEventListener("pointermove", (e) => {
       if (!andando || !baixo || !e.buttons) return;
       const dx = e.clientX - baixo.x, dy = e.clientY - baixo.y; if (Math.hypot(dx, dy) > 4) arrastou = true;
+      if (marcaArrastada) {
+        if (!arrastou) return;
+        raioTela(e); const hp = rc.intersectObjects(malhas, false)[0];
+        if (hp) { const n = hp.face ? hp.face.normal.clone().transformDirection(hp.object.matrixWorld) : new THREE.Vector3(); marcaArrastada.position.copy(hp.point).addScaledVector(n, 0.05); marcaArrastada.userData.ponto = hp.point.clone(); desenhar(); }
+        return;
+      }
+      if (foco) {
+        // na obra: arrastar gira em volta do ponto do conceito (a câmera continua mirando nele)
+        const o = foco.orb ?? (() => { const v = foco.ate.clone().sub(foco.olhar); return { az: Math.atan2(v.x, v.z), el: Math.asin(Math.max(-1, Math.min(1, v.y / v.length()))), r: v.length() }; })();
+        foco.orb = { az: o.az - dx * 0.006, el: Math.max(-1.2, Math.min(1.35, o.el + dy * 0.006)), r: o.r };
+        baixo = { x: e.clientX, y: e.clientY }; return;
+      }
       yaw -= dx * 0.004; pitch = Math.max(-1.3, Math.min(1.3, pitch - dy * 0.004)); baixo = { x: e.clientX, y: e.clientY }; porCamera();
     });
     tela.addEventListener("pointerup", (e) => {
       if (!andando) return;
+      if (marcaArrastada && arrastou) {
+        const p = marcaArrastada.userData.ponto as THREE.Vector3 | undefined;
+        if (p) moverNumero.current(marcaArrastada.userData.indice as number, [+p.x.toFixed(3), +p.y.toFixed(3), +p.z.toFixed(3)]);
+        marcaArrastada = null; baixo = null; return;
+      }
+      marcaArrastada = null;
       if (baixo && !arrastou) {
         const r = tela.getBoundingClientRect();
         rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 60;
@@ -930,6 +961,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (foco) {
         // câmera da obra: desliza até o ponto do conceito (aproxima ou afasta)
         const t = Math.min(1, (performance.now() - foco.t0) / 1200), k = t * t * (3 - 2 * t);
+        if (foco.orb) { const { az, el, r } = foco.orb; foco.ate.copy(foco.olhar).add(new THREE.Vector3(Math.sin(az) * Math.cos(el), Math.sin(el), Math.cos(az) * Math.cos(el)).multiplyScalar(r)); }
         cam.position.lerpVectors(foco.de, foco.ate, k);
         cam.lookAt(foco.deOlhar.clone().lerp(foco.olhar, k));
         precisa = true;
@@ -956,6 +988,12 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     const meus = JSON.parse((await lerPreferencia(chave).catch(() => null)) ?? "{}");
     meus[n] = nova; await salvarPreferencia(chave, JSON.stringify(meus));
     setObras((o) => [...o.filter((x) => x.id.split("-")[0] !== n), ...nova]);
+  };
+  // número arrastado na obra: grava o novo lugar (e o conceito passa a usar esse ponto)
+  moverNumero.current = (k, p) => {
+    const lista = daObra.map((c) => ({ ...c })), alvo = lista.filter((c) => c.numero > 0 && c.ponto)[k];
+    if (!alvo) return; alvo.ponto = p; alvo.superficie = true;
+    salvarConceitos(lista).catch(() => {});
   };
   const fecharObra = () => { setObraAberta(null); setPedido(null); escolhaPonto.current = null; api.current?.focar(null); };
   return (
