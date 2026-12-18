@@ -402,10 +402,28 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     const tela = renderer.domElement;
     let baixo: { x: number; y: number } | null = null, arrastou = false;
     const raioTela = (e: PointerEvent) => { const r = tela.getBoundingClientRect(); rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 60; };
+    let baixoMaq: { x: number; y: number } | null = null;
+    const numeroObra = (o: THREE.Object3D) => /^sculpture[._]?(\d+)$/.exec(o.name)?.[1];
+    // a obra aberta e de onde você veio (maquete ou caminhando): ao fechar os números, volta para lá
+    let obraAtual: THREE.Object3D | null = null, origemObra: "maquete" | "dentro" = "dentro";
+    // em pé de frente para a obra, a ~2,6 m, olhando para ela (a frente é o lado da entrada da galeria)
+    const frenteDaObra = (so: THREE.Object3D) => {
+      const cx = new THREE.Box3().setFromObject(so), c = cx.getCenter(new THREE.Vector3());
+      const ent = ENTRADA[arquivo], d = (ent ? new THREE.Vector3(ent.pe[0], 0, ent.pe[1]) : c.clone().add(new THREE.Vector3(1, 0, 0))).sub(c).setY(0).normalize();
+      const dist = Math.max(2.2, cx.getSize(new THREE.Vector3()).y * 1.1);
+      pe.set(c.x + d.x * dist, cx.min.y, c.z + d.z * dist); yaw = Math.atan2(d.x, d.z); pitch = 0.05; sentado = null;
+      dirFoco.copy(d);
+    };
+    const abrirObra = (so: THREE.Object3D, origem: "maquete" | "dentro") => {
+      obraAtual = so; origemObra = origem;
+      if (origem === "maquete") { frenteDaObra(so); porCamera(); }
+      else { const c = new THREE.Box3().setFromObject(so).getCenter(new THREE.Vector3()); dirFoco.copy(pe).sub(c).setY(0).normalize(); }
+      setObraAberta(numeroObra(so)!);
+    };
     // número preso na obra: pode ser arrastado para outro lugar da peça
     let marcaArrastada: THREE.Sprite | null = null;
     tela.addEventListener("pointerdown", (e) => {
-      if (!andando) return; baixo = { x: e.clientX, y: e.clientY }; arrastou = false;
+      if (!andando) { baixoMaq = { x: e.clientX, y: e.clientY }; return; } baixo = { x: e.clientX, y: e.clientY }; arrastou = false;
       if (marcas.length) { raioTela(e); marcaArrastada = (rc.intersectObjects(marcas, false)[0]?.object as THREE.Sprite) ?? null; }
     });
     // na obra: a rodinha aproxima e afasta
@@ -432,7 +450,16 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       yaw -= dx * 0.004; pitch = Math.max(-1.3, Math.min(1.3, pitch - dy * 0.004)); baixo = { x: e.clientX, y: e.clientY }; porCamera();
     });
     tela.addEventListener("pointerup", (e) => {
-      if (!andando) return;
+      if (!andando) {
+        // na maquete: clicar numa obra leva para a frente dela (caminhar) e abre os conceitos
+        const b = baixoMaq; baixoMaq = null;
+        if (!b || Math.hypot(e.clientX - b.x, e.clientY - b.y) > 5) return;
+        raioTela(e); rc.far = 500;
+        let so: THREE.Object3D | null = rc.intersectObjects(malhas, false)[0]?.object ?? null;
+        while (so && !numeroObra(so)) so = so.parent;
+        if (so && temConceitos.current(numeroObra(so)!)) { porModo("dentro"); setModo("dentro"); abrirObra(so, "maquete"); }
+        return;
+      }
       if (marcaArrastada && arrastou) {
         const p = marcaArrastada.userData.ponto as THREE.Vector3 | undefined;
         if (p) moverNumero.current(marcaArrastada.userData.indice as number, [+p.x.toFixed(3), +p.y.toFixed(3), +p.z.toFixed(3)]);
@@ -472,7 +499,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         // o carregador tira o ponto dos nomes: "sculpture.100" chega como "sculpture100"
         const numObra = (o: THREE.Object3D) => /^sculpture[._]?(\d+)$/.exec(o.name)?.[1];
         while (so && !numObra(so)) so = so.parent;
-        if (h && so && h.distance < 10 && temConceitos.current(numObra(so)!)) { const c = new THREE.Box3().setFromObject(so).getCenter(new THREE.Vector3()); dirFoco.copy(pe).sub(c).setY(0).normalize(); setObraAberta(numObra(so)!); baixo = null; return; }
+        if (h && so && h.distance < 10 && temConceitos.current(numObra(so)!)) { abrirObra(so, "dentro"); baixo = null; return; }
         let pt: THREE.Object3D | null = h ? h.object : null;
         while (pt && !/^porta_/.test(pt.name)) pt = pt.parent;
         if (h && pt && h.distance < 3.5) { alternarPorta(pt); baixo = null; return; }
@@ -874,7 +901,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       });
       desenhar();
     }, focar: (p, dist = 2) => {
-      if (!p) { foco = null; limparMarcas(); teclas.clear(); porCamera(); desenhar(); return; }
+      if (!p) {
+        foco = null; limparMarcas();
+        // fechou os números: volta à maquete (se veio de lá) ou fica de frente para a obra
+        if (obraAtual && origemObra === "maquete") { obraAtual = null; porModo("maquete"); setModo("maquete"); desenhar(); return; }
+        if (obraAtual) { frenteDaObra(obraAtual); obraAtual = null; } teclas.clear(); porCamera(); desenhar(); return; }
       const alvo = new THREE.Vector3(...p), olhoDe = cam.getWorldDirection(new THREE.Vector3()).multiplyScalar(2).add(cam.position);
       foco = { de: cam.position.clone(), deOlhar: foco ? foco.olhar.clone() : olhoDe, ate: alvo.clone().addScaledVector(dirFoco, dist).add(new THREE.Vector3(0, dist * 0.12, 0)), olhar: alvo, t0: performance.now() };
     } };

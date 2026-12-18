@@ -311,3 +311,4 @@ Uso pessoal de estudo.
 - Marmore da obra: patina natural (mistura do original clareado com branco envelhecido). Apostila na galeria: quadro flutuante (46vw), galeria inteira atras, botao troca de lado.
 - Pedestal proporcional a base da obra (+6 cm); regra gravada em REGRAS.md (pedestal, marmore com patina, obra virada para a porta).
 - Cada numero tem o seu lapis: edita so aquele conceito no proprio painel (texto, ligacao, lugar, zoom). O botao do topo virou 'Acrescentar ou retirar'.
+- Maquete: clicar numa obra leva para a frente dela (caminhar) e abre os conceitos; ao fechar, volta a maquete. Caminhando: ao fechar os numeros, fica de frente para a obra.
