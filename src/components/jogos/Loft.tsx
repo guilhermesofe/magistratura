@@ -6,7 +6,7 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { ArrowLeft, BookOpen, Eye, Home, X } from "lucide-react";
 import Leitor from "../Leitor";
-import { lerArquivo, listarPdfsDaBiblioteca, type PdfDaBiblioteca } from "../../db";
+import { lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, salvarPreferencia, type PdfDaBiblioteca } from "../../db";
 import Pegadinha from "./Pegadinha";
 import ProvaPavilhao, { type ObraProva } from "./ProvaPavilhao";
 import ConceitosObra, { type Conceito } from "./ConceitosObra";
@@ -62,7 +62,12 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [aprovados, setAprovados] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem("verlex-pavilhoes-aprovados") || "[]"); } catch { return []; } });
   useEffect(() => {
     if (!arquivo.startsWith("galerias/")) return;
-    fetch(`/${arquivo}.obras.json`).then((r) => r.json()).then(setObras).catch(() => setObras([]));
+    // conceitos editados por você (no app) substituem os do arquivo, obra a obra
+    Promise.all([fetch(`/${arquivo}.obras.json`).then((r) => r.json()).catch(() => []), lerPreferencia(`galeria.conceitos.${arquivo}`).catch(() => null)])
+      .then(([base, ed]) => {
+        const meus = JSON.parse(ed ?? "{}") as Record<string, (ObraProva & Conceito & { pavilhao: string })[]>;
+        setObras([...(base as (ObraProva & Conceito & { pavilhao: string })[]).filter((o) => !meus[o.id.split("-")[0]]), ...Object.values(meus).flat()]);
+      });
     // questões reais (FGV/Cebraspe, gabarito oficial, sem anuladas) da matéria desta galeria
     fetch(`/${arquivo}.questoes.json`).then((r) => r.json()).then(setQuestoes)
       .catch(() => questoesVistas().then((q) => setQuestoes(q.filter((x) => x.materia === nome))).catch(() => setQuestoes([])));
@@ -940,13 +945,23 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const trocar = (md: "maquete" | "dentro") => { setModo(md); api.current?.modo(md); };
   const daObra = obraAberta ? obras.filter((o) => o.id.split("-")[0] === obraAberta).sort((a, b) => a.numero - b.numero) : [];
   const conceitos = daObra.filter((o) => o.numero > 0), sobreObra = daObra.find((o) => o.numero === 0);
+  // salva a lista inteira de conceitos desta obra (o que você escreveu, acrescentou ou retirou)
+  const salvarConceitos = async (lista: Conceito[]) => {
+    const n = obraAberta!, pav = daObra[0]?.pavilhao ?? pavilhoes[0] ?? "";
+    const nova = lista.map((c) => ({ ...c, id: `${n}-${c.numero}`, pavilhao: pav }));
+    const chave = `galeria.conceitos.${arquivo}`;
+    const meus = JSON.parse((await lerPreferencia(chave).catch(() => null)) ?? "{}");
+    meus[n] = nova; await salvarPreferencia(chave, JSON.stringify(meus));
+    setObras((o) => [...o.filter((x) => x.id.split("-")[0] !== n), ...nova]);
+  };
   const fecharObra = () => { setObraAberta(null); setPedido(null); api.current?.focar(null); };
   return (
-    <div className="absolute inset-0 z-10 bg-[#1b2421]">
+    // com a apostila aberta, a galeria ocupa a metade esquerda da janela e a apostila a direita (lado a lado, sem cobrir a obra)
+    <div className={apostila ? "fixed inset-y-0 left-0 z-40 w-1/2 bg-[#1b2421]" : "absolute inset-0 z-10 bg-[#1b2421]"}>
       <div ref={caixa} className="absolute inset-0" />
       {conceitos.length > 0 && modo === "dentro" && (
-        <ConceitosObra key={obraAberta} itens={conceitos} sobre={sobreObra} onFechar={fecharObra}
-          pedido={pedido} onFoco={(c, k) => {
+        <ConceitosObra key={obraAberta} itens={conceitos} sobre={sobreObra} todos={daObra} onFechar={fecharObra}
+          pedido={pedido} onSalvar={salvarConceitos} onFoco={(c, k) => {
             if (c.ponto) api.current?.focar(c.ponto, c.dist);
             api.current?.marcar(conceitos.filter((x) => x.ponto).map((x) => ({ numero: x.numero, ponto: x.ponto! })), k);
           }} />
