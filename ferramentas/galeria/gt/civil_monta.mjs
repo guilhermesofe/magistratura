@@ -5,6 +5,7 @@ import { ALL_EXTENSIONS, KHRLightsPunctual } from "@gltf-transform/extensions";
 import { mergeDocuments, unpartition } from "@gltf-transform/functions";
 import { MeshoptDecoder, MeshoptEncoder } from "meshoptimizer";
 import fs from "fs";
+import sharp from "sharp";
 const [sala, obra, placa, saida, marmorePed, marmorePreto] = process.argv.slice(2);
 await MeshoptDecoder.ready; await MeshoptEncoder.ready;
 const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ "meshopt.decoder": MeshoptDecoder, "meshopt.encoder": MeshoptEncoder });
@@ -66,7 +67,8 @@ caixa("placa_obra_100_suporte", [px - 0.008, 0, pz - 0.008], [px + 0.008, 1.0, p
 caixa("placa_obra_100_base", [px - 0.09, 0, pz - 0.09], [px + 0.09, 0.012, pz + 0.09], escuro);
 const tex = doc.createTexture("placa").setImage(fs.readFileSync(placa)).setMimeType("image/jpeg");
 const mp = doc.createMaterial("placa_obra_100").setBaseColorTexture(tex).setRoughnessFactor(0.8).setMetallicFactor(0);
-const w = 0.36, h = 0.24, y0 = 1.0, y1 = y0 + h * 0.866, dz = h * 0.5; // inclinada 30° para trás, de frente para +x
+// a placa tem a proporção do texto (sem sobra): largura fixa de 30 cm, altura pela imagem
+const mt = await sharp(placa).metadata(); const w = 0.3, h = (w * mt.height) / mt.width, y0 = 1.0, y1 = y0 + h * 0.866, dz = h * 0.5; // inclinada 30° para trás, de frente para +x
 const P = [px, y0, pz + w / 2, px - dz, y1, pz + w / 2, px - dz, y1, pz - w / 2, px, y0, pz - w / 2];
 const pr = doc.createPrimitive().setMaterial(mp)
   .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(P)).setBuffer(buf))

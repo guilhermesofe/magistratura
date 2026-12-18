@@ -313,3 +313,4 @@ Uso pessoal de estudo.
 - Cada numero tem o seu lapis: edita so aquele conceito no proprio painel (texto, ligacao, lugar, zoom). O botao do topo virou 'Acrescentar ou retirar'.
 - Maquete: clicar numa obra leva para a frente dela (caminhar) e abre os conceitos; ao fechar, volta a maquete. Caminhando: ao fechar os numeros, fica de frente para a obra.
 - Civil: obra 1 m mais perto da porta (x 1,3); pedestal e suporte da placa em marmore preto (textura gerada marmore-preto.jpg); suporte fino. Com numeros abertos, clicar fora da obra fecha (sem andar).
+- Placa refeita do tamanho do texto, letra maior (30 cm de largura). Numeros sem lugar escolhido procuram a superficie da obra (raio de frente) — nunca no vazio. Regras gravadas.

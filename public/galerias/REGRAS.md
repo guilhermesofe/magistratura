@@ -119,3 +119,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Estilo de museu: rodapé e tampo em MÁRMORE PRETO com veios (Nero Marquina, `ferramentas/galeria/civil/marmore-preto.jpg`), com pequena aba; corpo em mármore claro; cerca de 50 cm. Suporte da placa bem fino (1,6 cm), também em mármore preto.
 - Mármore das esculturas: natural, com pátina (branco envelhecido, levemente amarelado, encardido nas dobras), nem branco puro nem bege.
 - A obra fica virada para a porta, de lado o bastante para que, ao entrar, se vejam todos os personagens.
+- Placa de legenda: do tamanho do texto (sem sobra), 30 cm de largura, letra grande e legível.
+- Números dos conceitos: SEMPRE presos numa parte da obra, sobre a superfície da peça, e acompanham essa parte. Nunca no espaço vazio.

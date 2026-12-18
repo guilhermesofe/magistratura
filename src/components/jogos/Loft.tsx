@@ -904,7 +904,14 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       limparMarcas();
       lista.forEach((m, k) => {
         const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texNumero(m.numero, k === atual), depthTest: false, transparent: true }));
-        sp.position.set(...m.ponto).addScaledVector(dirFoco, m.superficie ? 0.05 : 0.45); sp.scale.setScalar(k === atual ? 0.17 : 0.13); sp.renderOrder = 999; sp.userData.indice = k;
+        // o número fica sempre sobre a peça: sem lugar escolhido, procura a superfície da obra na frente do ponto
+        sp.position.set(...m.ponto);
+        if (m.superficie) sp.position.addScaledVector(dirFoco, 0.04);
+        else if (obraAtual) {
+          const de = sp.position.clone().addScaledVector(dirFoco, 3); rc.set(de, dirFoco.clone().negate()); rc.far = 6;
+          const hs = rc.intersectObject(obraAtual, true)[0];
+          if (hs) sp.position.copy(hs.point).addScaledVector(dirFoco, 0.04); else sp.position.addScaledVector(dirFoco, 0.3);
+        } sp.scale.setScalar(k === atual ? 0.17 : 0.13); sp.renderOrder = 999; sp.userData.indice = k;
         cena.add(sp); marcas.push(sp);
       });
       desenhar();
