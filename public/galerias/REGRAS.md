@@ -146,3 +146,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Ler conceitos: caixa ao lado da obra (direita), nunca na frente. Na obra, ↑ ↓ sobem e descem a câmera.
 - Nenhuma obra deixa ver por dentro: o zoom e a câmera param a 30 cm da superfície, e a obra é maciça (faces dos dois lados).
 - Com a obra aberta, somem os botões que não servem ali (Voltar à cidade, Maquete/Caminhar, Prova); fica só a Apostila.
+- Cena da obra: ao abrir, a câmera dá zoom em cada número junto com o seu conceito, um após o outro, e a sala em volta escurece (só a obra fica clara). Ao fechar, a sala clareia.
+- Apolo e Dafne: mármore em tom quente, levemente amarelado (fator [1, 0,9, 0,72]).

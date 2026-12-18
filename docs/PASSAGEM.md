@@ -322,3 +322,4 @@ Uso pessoal de estudo.
 - Caixa de conceitos também ao lado (direita, 340px), obra desliza à esquerda; ↑ ↓ sobem/descem a câmera na obra.
 - Tela de carregamento: não é mais TopMost; vira janela 'dona' do Prumo (fica por cima só dele).
 - Zoom não entra na obra (para a 30 cm); obras maciças (DoubleSide); botões escondidos com a obra aberta.
+- Cena da obra: zoom número a número (sem volta inteira), sala escurece; mármore do Apolo mais quente.

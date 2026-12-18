@@ -156,6 +156,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     let caixaLoft = new THREE.Box3();
 
     // --- caminhar: os pés em "pe", os olhos a "olho" metros do piso; arrastar olha, setas/WASD andam, clique no chão vai até lá
+    let escuro = 1, fundo: { m: THREE.MeshBasicMaterial; c: THREE.Color }[] | null = null;
     let passeio: { c: THREE.Vector3; h: number; r: number; az0: number; t0: number; n: string } | null = null;
     const PASSEIO = 16000;
     let foco: { de: THREE.Vector3; deOlhar: THREE.Vector3; ate: THREE.Vector3; olhar: THREE.Vector3; t0: number; orb?: { az: number; el: number; r: number } } | null = null;
@@ -427,12 +428,20 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       // passeio: a câmera roda em volta da obra, aproximando e afastando; depois vêm os conceitos
       const cx = new THREE.Box3().setFromObject(so), cc = cx.getCenter(new THREE.Vector3()), tam = cx.getSize(new THREE.Vector3());
       passeio = { c: cc, h: tam.y, r: Math.max(tam.x, tam.z, tam.y * 0.6), az0: Math.atan2(dirFoco.x, dirFoco.z), t0: performance.now(), n: numeroObra(so)! };
-      foco = null;
+      foco = null; fimPasseio();
     };
     const fimPasseio = () => { if (!passeio) return; const n = passeio.n; passeio = null; setObraAberta(n); };
     // número preso na obra: pode ser arrastado para outro lugar da peça
     let marcaArrastada: THREE.Sprite | null = null;
     tela.addEventListener("pointerdown", (e) => {
+      // obra aberta: a sala escurece aos poucos; ao fechar, volta a clarear
+      const alvoEsc = obraAtual && (foco || passeio) ? 0.28 : 1;
+      if (Math.abs(escuro - alvoEsc) > 0.005) {
+        escuro += (alvoEsc - escuro) * 0.08;
+        if (!fundo) { fundo = []; cena.traverse((o) => { const m = (o as THREE.Mesh).material as THREE.MeshBasicMaterial | undefined; if (!m || !m.color || o.type === "Sprite") return; let q: THREE.Object3D | null = o; while (q && !numeroObra(q)) q = q.parent; if (!q) fundo!.push({ m, c: m.color.clone() }); }); }
+        for (const f of fundo) f.m.color.copy(f.c).multiplyScalar(escuro);
+        precisa = true;
+      }
       if (passeio) { baixo = null; baixoMaq = null; fimPasseio(); return; }
       if (!andando) { baixoMaq = { x: e.clientX, y: e.clientY }; return; } baixo = { x: e.clientX, y: e.clientY }; arrastou = false;
       if (marcas.length) { raioTela(e); marcaArrastada = (rc.intersectObjects(marcas, false)[0]?.object as THREE.Sprite) ?? null; }
