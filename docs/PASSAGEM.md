@@ -284,3 +284,4 @@ Uso pessoal de estudo.
 - 18/12/2026: vidro nas aberturas do Pav I; Guernica e Pátria-Mãe Chama retirados (modelo e obras.json).
 - 18/12/2026: chão do Pav I restaurado (laje), vidros cobrindo os vãos inteiros, faixa cinza do teto do Pav II coberta com friso.
 - 18/12/2026: teto pintado do Pav II alargado até as paredes (era 22 cm mais estreito).
+- 18/12/2026: Pav II com o teto inteiro da Galerie d'Apollon (Louvre), bem mais alto; modelo em ferramentas/galeria/louvre/.

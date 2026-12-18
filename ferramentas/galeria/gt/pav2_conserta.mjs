@@ -75,6 +75,55 @@ for (const nm of ["portal_teto_apollon", "portal_teto_apollon_fundo"]) {
   const t = n.getTranslation(), sc = n.getScale();
   n.setScale([sc[0] * k, sc[1], sc[2]]).setTranslation([cx + (t[0] - cx) * k, t[1], t[2]]);
 }
+// (5d) TETO DO LOUVRE INTEIRO: a abóbada do modelo galerie_dapollon (só a parte acima da cornija, y >= 4,62 no
+// modelo) substitui o teto recortado; a cornija sobe 0,75 m (topo em 4,45 m) e o mármore sobe junto.
+if (process.env.APOLLON) {
+  const ap = await io.read(process.env.APOLLON);
+  for (const nm of ["portal_teto_apollon", "portal_teto_apollon_fundo", "teto_tampa"]) no(nm)?.dispose();
+  for (const n of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_[ol]|cimalha_[ol])(_console_\d+)?$/.test(n.getName())) { const t = n.getTranslation(); n.setTranslation([t[0], t[1] + 0.75, t[2]]); }
+  const img = fs.readFileSync(process.env.APOLLON_TEX); // textura reduzida para 4096
+  const tx = doc.createTexture("louvre_teto").setMimeType("image/jpeg").setImage(img);
+  const mt = doc.createMaterial("louvre_teto").setBaseColorTexture(tx).setDoubleSided(true);
+  mt.setExtension("KHR_materials_unlit", doc.createExtension(KHRMaterialsUnlit).createUnlit());
+  const Y0 = 4.62, base = 4.45, sx = 2.69 / 8.25, sz = 18.41 / 43.46, sy = 0.42, mzc = -4.545, mxc = 0.73, cx = -3.655, zc = 2.955;
+  const pos = [], uv = [], idx = [];
+  for (const n of ap.getRoot().listNodes()) { if (!n.getMesh()) continue; const w = n.getWorldMatrix();
+    for (const pr of n.getMesh().listPrimitives()) {
+      const P = pr.getAttribute("POSITION"), U = pr.getAttribute("TEXCOORD_0"), I = pr.getIndices(); const W = [];
+      for (let i = 0; i < P.getCount(); i++) { const v = P.getElement(i, []); W.push([0, 1, 2].map((r) => w[r] * v[0] + w[4 + r] * v[1] + w[8 + r] * v[2] + w[12 + r])); }
+      const mapa = new Map();
+      for (let t = 0; t < I.getCount(); t += 3) {
+        const tri = [0, 1, 2].map((k) => I.getScalar(t + k)); if (tri.some((i) => W[i][1] < Y0)) continue;
+        for (const i of tri) { if (!mapa.has(i)) { const [mx, my, mz] = W[i]; mapa.set(i, pos.length / 3);
+          pos.push(cx - (mz - mzc) * sx, base + (my - Y0) * sy, zc + (mx - mxc) * sz); uv.push(...U.getElement(i, [])); }
+          idx.push(mapa.get(i)); }
+      }
+    } }
+  // centraliza e ajusta a largura pela base da abóbada (faixa logo acima do corte) = vão interno da cornija (2,40 m)
+  { let a = 1e9, b = -1e9; for (let i = 0; i < pos.length; i += 3) if (pos[i + 1] < base + 0.08) { a = Math.min(a, pos[i]); b = Math.max(b, pos[i]); }
+    const m = (a + b) / 2, k = 2.40 / (b - a); console.log("base da abóbada:", a.toFixed(2), b.toFixed(2), "ajuste", k.toFixed(3));
+    for (let i = 0; i < pos.length; i += 3) pos[i] = cx + (pos[i] - m) * k; }
+  const prim = doc.createPrimitive().setMaterial(mt)
+    .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(pos)).setBuffer(buf))
+    .setAttribute("TEXCOORD_0", doc.createAccessor().setType("VEC2").setArray(new Float32Array(uv)).setBuffer(buf))
+    .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint32Array(idx)).setBuffer(buf));
+  raiz.listScenes()[0].addChild(doc.createNode("teto_louvre").setMesh(doc.createMesh("teto_louvre").addPrimitive(prim)));
+  console.log("teto do Louvre: vértices", pos.length / 3, "triângulos", idx.length / 3);
+  // pontas da sala fechadas com mármore de 2,85 m até 6,2 m
+  for (const [nome, q] of [["pav2_mar_ponta_n", [[-5.0, 2.85, -6.24], [-2.31, 2.85, -6.24], [-2.31, 6.2, -6.24], [-5.0, 6.2, -6.24]]],
+    ["pav2_mar_ponta_s", [[-5.0, 2.85, 12.15], [-2.31, 2.85, 12.15], [-2.31, 6.2, 12.15], [-5.0, 6.2, 12.15]]],
+    ["pav2_mar_alto_o", [[-4.99, 4.4, -6.25], [-4.99, 4.4, 12.16], [-4.99, 6.2, 12.16], [-4.99, 6.2, -6.25]]],
+    ["pav2_mar_alto_l", [[-2.32, 4.4, -6.25], [-2.32, 4.4, 12.16], [-2.32, 6.2, 12.16], [-2.32, 6.2, -6.25]]]]) {
+    const sinal = 1; const lateral = q[0][0] === q[1][0];
+    const u2 = q.flatMap(([x, y, z]) => [(lateral ? z : x) / 2.686, (2.85 - y) / 2.84]);
+    const pp = doc.createPrimitive().setMaterial(marmore)
+      .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(q.flat())).setBuffer(buf))
+      .setAttribute("TEXCOORD_0", doc.createAccessor().setType("VEC2").setArray(new Float32Array(u2)).setBuffer(buf))
+      .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array(sinal > 0 ? [0, 2, 1, 0, 3, 2] : [0, 1, 2, 0, 2, 3])).setBuffer(buf));
+    marmore.setDoubleSided(true);
+    raiz.listScenes()[0].addChild(doc.createNode(nome).setMesh(doc.createMesh(nome).addPrimitive(pp)));
+  }
+}
 // (5) cornija no lugar original (encostada na pintura, como na Galerie d'Apollon do Louvre): o mármore sobe até ela.
 // (6) soleiras de mármore escuro nas passagens entre salas: escondem a emenda dos pisos.
 {

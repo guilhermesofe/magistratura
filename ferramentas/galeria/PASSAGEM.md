@@ -89,3 +89,7 @@ REVISÃO (5): pelo modelo da Galerie d'Apollon (Louvre) a cornija fica encostada
 Desfeitos a descida de 0,27 m e a 2ª faixa; as faixas pav2_mar_faixa_* (2,85–4,45) agora são de mármore, então o mármore sobe até a cornija.
 O friso já é foto da cornija real (com mísulas); os consoles 3D ficam onde estavam.
 (5a) teto pintado (portal_teto_apollon e _fundo) alargado em x por 2,69/2,47 em torno de x=-3,655: agora encosta nas paredes; esculturas ficam sobre a cornija.
+(5d) TETO DO LOUVRE INTEIRO (rodar com APOLLON=../louvre/galerie-apollon.glb APOLLON_TEX=../louvre/teto-4096.jpg):
+abóbada do modelo (y>=4,62) no lugar do teto recortado; escala x 2,69/8,25 (ajustada à base = 2,40 m e centralizada), z 18,41/43,46, y 0,42.
+Cornija sobe 0,75 m (topo 4,45); teto_tampa removida; mármore nas pontas (2,85–6,2) e no alto das laterais (4,4–6,2).
+O (5a) de alargar o teto antigo ficou sem efeito (o teto antigo é apagado).

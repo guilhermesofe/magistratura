@@ -25,3 +25,4 @@ ferramentas/galeria/**/*.png filter=lfs diff=lfs merge=lfs -text
 *.sql text eol=lf
 src-tauri/dic/* -text
 prumo/apostilas/** filter=lfs diff=lfs merge=lfs -text
+ferramentas/galeria/**/*.glb filter=lfs diff=lfs merge=lfs -text
