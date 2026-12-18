@@ -15,7 +15,7 @@ const doc = await io.read(sala), root = doc.getRoot(), cena = root.listScenes()[
 export const OBRA = { x: 1.5, z: -3.4, rot: -150 };
 const map = mergeDocuments(doc, await io.read(obra));
 // mármore da obra em tom quente, levemente amarelado (pedido do usuário)
-for (const m of root.listMaterials()) if (m.getName() === "marmore_apolo") m.setBaseColorFactor([1, 0.9, 0.72, 1]);
+for (const m of root.listMaterials()) if (m.getName() === "marmore_apolo") m.setBaseColorFactor([0.92, 0.78, 0.56, 1]);
 const sub = map.get([...map.keys()].find((k) => k.propertyType === "Scene"));
 const pai = doc.createNode("sculpture.100");
 for (const c of sub.listChildren()) { c.setName("sculpture.100.marmore"); pai.addChild(c); }
