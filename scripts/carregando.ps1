@@ -1,12 +1,13 @@
-# Tela de carregamento do Prumo (ao vivo): fica sempre por cima ate o app desenhar a tela.
+# Tela de carregamento do Prumo (ao vivo): fica por cima so da janela do Prumo (nao de outros programas).
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+Add-Type -Namespace W -Name U -MemberDefinition '[DllImport("user32.dll")] public static extern System.IntPtr SetWindowLongPtr(System.IntPtr h, int i, System.IntPtr v);' 
 $raiz  = Split-Path -Parent $PSScriptRoot
 $sinal = Join-Path $raiz ".prumo-pronto"
 if (Test-Path $sinal) { Remove-Item $sinal -Force -ErrorAction SilentlyContinue }
 $ouro = [Drawing.Color]::FromArgb(212,175,55)
 
 $f = New-Object Windows.Forms.Form
-$f.FormBorderStyle = "None"; $f.StartPosition = "CenterScreen"; $f.TopMost = $true
+$f.FormBorderStyle = "None"; $f.StartPosition = "CenterScreen"; $f.TopMost = $false
 $f.Size = New-Object Drawing.Size(420,280); $f.BackColor = [Drawing.Color]::FromArgb(20,24,28)
 $f.Text = "Prumo"; $f.ShowInTaskbar = $true
 $ico = Join-Path $raiz "src-tauri\icons\icon.ico"
@@ -43,7 +44,11 @@ $tm.Add_Tick({
   if ($script:visto) { $pct = [Math]::Min(100, 90 + ($s - $script:visto) * 10); $m.Text = "Abrindo..." }
   else { $pct = 90 * (1 - [Math]::Exp(-$s / 60)); $m.Text = $(if ($s -lt 20) { "Atualizando..." } else { "Preparando o programa..." }) }
   $barra.Width = [int](3 * $pct)
-  $f.TopMost = $true; $f.BringToFront()
+  # quando a janela do Prumo existir, a tela vira "dona" dela: fica por cima do Prumo e some atras dos outros programas
+  if (-not $script:dono) {
+    $p = Get-Process prumo -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowHandle -ne 0 } | Select-Object -First 1
+    if ($p) { $script:dono = $p.MainWindowHandle; [W.U]::SetWindowLongPtr($f.Handle, -8, $script:dono) | Out-Null; $f.BringToFront() }
+  }
   if (($script:visto -and $s - $script:visto -gt 0.5) -or $s -gt 900) { $tm.Stop(); $f.Close() }
 })
 $tm.Start()

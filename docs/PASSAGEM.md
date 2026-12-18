@@ -320,3 +320,4 @@ Uso pessoal de estudo.
 - Civil: obra em x=1,5, pedestal 0,4 (folga do teto 0,58 m); passeio da câmera ao clicar na obra; caixa de conceitos menor e número acima dela.
 - Editor de conceitos: um número por vez (◀ ▶), câmera vai ao número, painel estreito ao lado e a obra desliza para a esquerda.
 - Caixa de conceitos também ao lado (direita, 340px), obra desliza à esquerda; ↑ ↓ sobem/descem a câmera na obra.
+- Tela de carregamento: não é mais TopMost; vira janela 'dona' do Prumo (fica por cima só dele).
