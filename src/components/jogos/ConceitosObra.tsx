@@ -139,11 +139,11 @@ function EditarConceitos({ todos, onVer, pedirPonto, onCancelar, onSalvar }: { t
     const k = (e: KeyboardEvent) => { if (e.key === "Escape") onCancelar(); e.stopImmediatePropagation(); };
     window.addEventListener("keydown", k, true); return () => window.removeEventListener("keydown", k, true);
   }, []);
-  const campo = "w-full rounded-md border border-white/15 bg-black/30 px-2 py-1 text-[13px] text-white outline-none focus:border-[#e2b553]";
+  const campo = "w-full rounded-md border border-white/15 bg-black/20 px-2 py-1 text-[12px] text-white outline-none focus:border-[#e2b553]";
   return (
-    <div className="absolute bottom-4 right-4 top-16 z-20 flex w-[340px] max-w-[calc(100%-2rem)] flex-col rounded-2xl bg-[#0f1f1a]/80 backdrop-blur-sm p-4 text-[#eef3ee] shadow-2xl">
+    <div className="absolute bottom-3 right-3 top-16 z-20 flex w-[340px] max-w-[calc(100%-2rem)] flex-col rounded-md bg-[#0f1f1a]/55 backdrop-blur-sm px-4 py-2.5 text-[12px] [text-shadow:0_1px_2px_rgba(0,0,0,.6)] text-[#eef3ee] shadow-2xl">
       <div className="flex items-center gap-2">
-        <h3 className="font-display text-lg text-[#e2b553]">Conceitos da obra</h3><span className="flex-1" />
+        <h3 className="font-display text-[15px] text-[#e2b553]">Conceitos da obra</h3><span className="flex-1" />
         <button onClick={onCancelar} className="rounded px-2 py-1 text-sm hover:bg-white/10">Cancelar</button>
         <button onClick={salvar} disabled={salvando} className="rounded-lg bg-[#e2b553] px-3 py-1 text-sm font-semibold text-[#0f1f1a]">{salvando ? "Salvando…" : "Salvar"}</button>
       </div>

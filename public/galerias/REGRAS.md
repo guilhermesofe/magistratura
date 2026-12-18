@@ -150,3 +150,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Apolo e Dafne: mármore em tom quente, levemente amarelado (fator [1, 0,9, 0,72]).
 - Cena estilo vídeo de museu: em cada número a câmera desliza devagar em arco e se aproxima; vinheta escura em volta. Arrastar/rodinha assume o controle.
 - Números com tamanho fixo na tela (não crescem no zoom) e sempre recolados na superfície da obra, mesmo se a obra mudar de lugar.
+- Uma tela só: o editor de conceitos tem o mesmo visual da caixa de leitura (transparente, mesmo lugar e tamanho).
