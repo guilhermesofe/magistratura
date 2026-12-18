@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mosaico de Imagens</title>
+<meta name="claude:search" content="Montador de mosaico de imagens: insira ou arraste imagens e elas se organizam lado a lado em uma grade automática. Aceita também vídeos do computador e links do YouTube e Vimeo. Tem apresentação de slides e rolagem automática. Mosaicos podem ser salvos com ou sem senha. Cada item pode ser reordenado, redimensionada e ampliada. Inclui vários players de áudio que tocam juntos ou em sequência.">
+<style>
+  :root { --cell: 260px; --gap: 6px; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, sans-serif; background: #1b1d22; color: #eee; }
+  header { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+           padding: 10px 14px; background: #262932; border-bottom: 1px solid #333; }
+  header { gap: 6px; padding: 6px 10px; }
+  .logo { font-size: 18px; }
+  button, label.btn, .menu summary { background: #3b4252; color: #eee; border: 0; padding: 5px 9px; border-radius: 6px; cursor: pointer; font-size: 13px; white-space: nowrap; }
+  .campo { background: #3b4252; color: #eee; border: 0; padding: 5px 8px; border-radius: 6px; font-size: 13px; min-width: 0; }
+  #urlIn { width: 190px; max-width: 45vw; }
+  .menu { position: relative; }
+  .menu summary { list-style: none; }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu[open] summary { background: #5e81ac; }
+  .menu > div { position: absolute; top: calc(100% + 6px); left: 0; z-index: 30; background: #2e3440; border: 1px solid #4c566a; border-radius: 8px;
+                padding: 10px; display: flex; flex-direction: column; align-items: stretch; gap: 8px; min-width: 220px; box-shadow: 0 8px 24px rgba(0,0,0,.5); }
+  @media (max-width: 600px) { .menu > div { position: fixed; left: 8px; right: 8px; top: auto; } }
+  #rolarBtn.ativo { background: #a3be8c; color: #1b1d22; }
+  #slides { position: fixed; inset: 0; background: #000; z-index: 60; display: none; flex-direction: column; }
+  #slides.on { display: flex; }
+  #slideMidia { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
+  #slideMidia img, #slideMidia video { max-width: 100%; max-height: 100%; object-fit: contain; }
+  #slideMidia iframe { width: 100%; height: 100%; border: 0; }
+  #slideBar { display: flex; gap: 8px; align-items: center; justify-content: center; padding: 8px; background: rgba(20,20,20,.9); }
+  #slideBar button { font-size: 16px; padding: 8px 14px; }
+  button:hover, label.btn:hover { background: #4c566a; }
+  input[type=file] { display: none; }
+  .ctrl { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+  audio { height: 32px; }
+  #audios { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 14px; }
+  #audios:not(:empty) { padding: 10px 14px; border-bottom: 1px solid #333; }
+  .trk { display: flex; align-items: center; gap: 6px; background: #262932; padding: 4px 8px; border-radius: 8px; font-size: 13px; }
+  .trk span { max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .trk.on { outline: 2px solid #a3be8c; }
+  .trk button { padding: 3px 7px; font-size: 12px; }
+  .trk .rep.ativo { background: #a3be8c; color: #1b1d22; font-weight: bold; }
+  #grid { display: grid; gap: var(--gap); padding: 14px; min-height: calc(100vh - 60px);
+          grid-template-columns: repeat(auto-fill, minmax(var(--cell), 1fr));
+          grid-auto-rows: var(--cell); grid-auto-flow: dense; }
+  #grid.dragover { outline: 3px dashed #88c0d0; outline-offset: -8px; }
+  .empty { grid-column: 1 / -1; grid-row: span 2; display: flex; align-items: center; justify-content: center;
+           border: 2px dashed #555; border-radius: 10px; color: #999; text-align: center; padding: 20px; }
+  .tile { position: relative; overflow: hidden; border-radius: 6px; background: #000; cursor: grab; }
+  .tile iframe, .tile video { width: 100%; height: calc(100% - 22px); margin-top: 22px; border: 0; display: block; background: #000; }
+  .tile img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+  .tile.fit img { object-fit: contain; }
+  .tile.dragging { opacity: .35; }
+  .tile.target { outline: 3px solid #ebcb8b; }
+  .tools { position: absolute; top: 4px; right: 4px; display: none; gap: 3px; flex-wrap: wrap; justify-content: flex-end; }
+  .tile.sel .tools { display: flex; }
+  .tile.sel { outline: 2px solid #88c0d0; }
+  .tools button { padding: 3px 7px; font-size: 12px; background: rgba(0,0,0,.7); }
+  .size { position: absolute; bottom: 4px; left: 4px; font-size: 11px; background: rgba(0,0,0,.6); padding: 2px 6px; border-radius: 4px; display: none; }
+  .tile.sel .size { display: block; }
+  .handle { position: absolute; right: 0; bottom: 0; width: 18px; height: 18px; cursor: nwse-resize;
+            background: linear-gradient(135deg, transparent 50%, #ebcb8b 50%); display: none; }
+  .tile.sel .handle { display: block; }
+  #viewer { position: fixed; inset: 0; background: rgba(0,0,0,.92); display: none; align-items: center; justify-content: center; z-index: 50; }
+  #viewer img { max-width: 95vw; max-height: 95vh; }
+  body.cheia header, body.cheia #dica, body.cheia #audios { display: none; }
+  body.cheia #grid { min-height: 100vh; }
+  #sairFs { display: none; position: fixed; top: 10px; right: 10px; z-index: 40; opacity: .5; }
+  #sairFs:hover { opacity: 1; }
+  body.cheia #sairFs { display: block; }
+  /* celular / tela de toque: botões sempre visíveis */
+  @media (hover: none) { .tools button { padding: 6px 9px; } }
+  .handle { touch-action: none; }
+</style>
+</head>
+<body>
+<header>
+  <b class="logo">🧩</b>
+  <label class="btn">➕ Adicionar<input type="file" id="imgInput" accept="image/*,video/*" multiple></label>
+  <button id="pasteBtn">📋 Colar</button>
+  <input id="urlIn" class="campo" placeholder="Link de imagem/vídeo + Enter">
+  <button id="slideBtn">🖼 Slides</button>
+  <button id="rolarBtn">⏬ Rolar</button>
+  <button id="fsBtn">⛶ Tela cheia</button>
+  <details class="menu"><summary>⚙ Layout</summary><div>
+    <label class="ctrl">Tamanho <input type="range" id="cellSize" min="100" max="600" value="260"></label>
+    <label class="ctrl">Espaço <input type="range" id="gapSize" min="0" max="30" value="6"></label>
+    <label class="ctrl">Velocidade da rolagem <input type="range" id="velRolar" min="1" max="20" value="4"></label>
+    <label class="ctrl">Segundos por slide <input type="number" id="segSlide" min="1" max="120" value="5" class="campo" style="width:64px"></label>
+    <button id="shuffleBtn">🔀 Embaralhar</button>
+    <button id="clearBtn">🗑️ Limpar</button>
+  </div></details>
+  <details class="menu"><summary>💾 Arquivo</summary><div>
+    <input id="nomeMos" class="campo" placeholder="Nome do mosaico">
+    <button id="salvarBtn">💾 Salvar</button>
+    <select id="salvos" class="campo"></select>
+    <button id="senhaBtn" title="Colocar, trocar ou tirar a senha do mosaico escolhido na lista">🔑 Senha</button>
+    <button id="excluirBtn">🗑 Excluir</button>
+    <button id="exportBtn" title="Gera um arquivo com o mosaico inteiro">⬇ Exportar</button>
+    <label class="btn" title="Abre um arquivo .mosaico.json">⬆ Importar<input type="file" id="importIn" accept=".json,application/json"></label>
+  </div></details>
+  <details class="menu"><summary>🎵 Áudios</summary><div>
+    <label class="btn">➕ Áudios<input type="file" id="audioInput" accept="audio/*" multiple></label>
+    <label class="ctrl"><input type="checkbox" id="seq"> Tocar em sequência</label>
+    <label class="ctrl"><input type="checkbox" id="repLista"> Repetir lista</label>
+    <button id="stopAll">⏹ Parar todos</button>
+  </div></details>
+</header>
+<div id="slides">
+  <div id="slideMidia"></div>
+  <div id="slideBar">
+    <button id="sPrev">⏮</button><button id="sPlay">⏸</button><button id="sNext">⏭</button>
+    <span id="sNum"></span><button id="sSair">✕ Sair</button>
+  </div>
+</div>
+
+<div id="dica" style="background:#2e3440;border-bottom:1px solid #3b4252;padding:8px 14px;font-size:14px;color:#d8dee9">
+  💡 <b>Pegar imagem de site:</b> aperte <b>Win + Shift + S</b>, selecione a foto, clique aqui e aperte <b>Ctrl+V</b>.
+  Ou: botão direito na imagem → <b>Copiar imagem</b> → <b>Ctrl+V</b>. Vídeo: cole o link (de qualquer site) no campo de link.
+  <button onclick="this.parentNode.remove()" style="float:right;padding:2px 8px">✕</button>
+</div>
+<div id="audios"></div>
+<main id="grid"></main>
+<button id="sairFs">✕ Sair da tela cheia (Esc)</button>
+<div id="viewer"><img></div>
+<div id="modal" style="position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;align-items:center;justify-content:center;z-index:70">
+  <form id="mform" style="background:#262932;padding:20px;border-radius:10px;display:grid;gap:10px;width:min(340px,90vw)">
+    <b id="mtit"></b>
+    <input type="password" id="ms1" placeholder="Senha" autocomplete="new-password" style="padding:10px;font-size:16px;border-radius:6px;border:0">
+    <input type="password" id="ms2" placeholder="Repita a senha" autocomplete="new-password" style="padding:10px;font-size:16px;border-radius:6px;border:0">
+    <small id="mdica" style="color:#ebcb8b"></small>
+    <div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" id="mcancel">Cancelar</button><button type="submit" style="background:#5e81ac">OK</button></div>
+  </form>
+</div>
+
+<script>
+const grid = document.getElementById('grid');
+const KEY = 'mosaico-v1';
+let tiles = []; // {id, src, c, r, fit}
+let dragId = null, selId = null;
+
+const uid = () => Math.random().toString(36).slice(2, 10);
+const randSpan = () => { const p = Math.random(); return p < .6 ? [1,1] : p < .75 ? [2,1] : p < .9 ? [1,2] : [2,2]; };
+
+function addImage(src, kind = 'img', extra = {}) {
+  const [c, r] = kind === 'img' ? randSpan() : [2, 2];
+  tiles.push({ id: uid(), src, c, r, fit: false, kind, ...extra });
+}
+// arquivo do computador: guarda o próprio arquivo para poder salvar o mosaico
+function addFile(f) {
+  addImage(URL.createObjectURL(f), (f.type || '').startsWith('video/') ? 'video' : 'img', { blob: f });
+}
+// reconhece links de vídeo: YouTube, Vimeo ou arquivo de vídeo direto
+function videoDe(u) {
+  let m = u.match(/(?:youtube\.com\/(?:watch\?.*v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);
+  if (m) return ['embed', 'https://www.youtube.com/embed/' + m[1]];
+  m = u.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  if (m) return ['embed', 'https://player.vimeo.com/video/' + m[1]];
+  m = u.match(/tiktok\.com\/.*\/video\/(\d+)/);
+  if (m) return ['embed', 'https://www.tiktok.com/embed/v2/' + m[1]];
+  m = u.match(/instagram\.com\/(p|reel|reels|tv)\/([\w-]+)/);
+  if (m) return ['embed', `https://www.instagram.com/${m[1] === 'reels' ? 'reel' : m[1]}/${m[2]}/embed`];
+  m = u.match(/dailymotion\.com\/video\/([a-z0-9]+)|dai\.ly\/([a-z0-9]+)/i);
+  if (m) return ['embed', 'https://www.dailymotion.com/embed/video/' + (m[1] || m[2])];
+  m = u.match(/drive\.google\.com\/file\/d\/([\w-]+)/);
+  if (m) return ['embed', `https://drive.google.com/file/d/${m[1]}/preview`];
+  if (/facebook\.com|fb\.watch/.test(u)) return ['embed', 'https://www.facebook.com/plugins/video.php?show_text=false&href=' + encodeURIComponent(u)];
+  if (/(twitter|x)\.com\/\w+\/status\/\d+/.test(u)) return ['embed', 'https://twitframe.com/show?url=' + encodeURIComponent(u)];
+  if (/\.(mp4|webm|ogv|mov|m4v)(\?|#|$)/i.test(u)) return ['video', u];
+  return null;
+}
+
+// testa o link antes: só entra no mosaico se realmente for uma imagem que carrega
+function addUrl(u) {
+  const v = videoDe(u);
+  if (v) { addImage(v[1], v[0], { orig: u }); render(); return; }
+  const im = new Image();
+  im.onload = () => { addImage(u); render(); };
+  // não é imagem: tenta como vídeo direto e, se não for, abre a página do link dentro do mosaico
+  im.onerror = () => {
+    const vd = document.createElement('video');
+    vd.onloadedmetadata = () => { addImage(u, 'video'); render(); };
+    vd.onerror = () => { addImage(u, 'embed', { orig: u }); render();
+      aviso('Link aberto dentro do mosaico. Se ficar em branco, o site não permite: use "↗" para abrir no navegador.'); };
+    vd.src = u;
+  };
+  im.src = u;
+}
+// ---- salvar: tudo (inclusive arquivos do PC) fica guardado no navegador (IndexedDB) ----
+function db() {
+  return new Promise((ok, no) => { const r = indexedDB.open('mosaico', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('m'); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+}
+async function dbOp(modo, fn) { const d = await db(); return new Promise((ok, no) => {
+  const tx = d.transaction('m', modo), q = fn(tx.objectStore('m')); tx.oncomplete = () => ok(q && q.result); tx.onerror = () => no(tx.error); }); }
+const dbGet = k => dbOp('readonly', st => st.get(k));
+const dbPut = (k, v) => dbOp('readwrite', st => st.put(v, k));
+const dbDel = k => dbOp('readwrite', st => st.delete(k));
+const dbKeys = () => dbOp('readonly', st => st.getAllKeys());
+
+function estado() {
+  return {
+    tiles: tiles.map(({ id, c, r, fit, kind, blob, src, orig }) => ({ id, c, r, fit, kind, blob, orig, src: blob ? null : src })),
+    audios: [...box.children].map(d => ({ name: d._f.name, blob: d._f, loop: d.querySelector('audio').loop })),
+    cell: getComputedStyle(document.documentElement).getPropertyValue('--cell').trim(),
+    gap: getComputedStyle(document.documentElement).getPropertyValue('--gap').trim()
+  };
+}
+function aplicar(e) {
+  box.querySelectorAll('audio').forEach(a => a.pause()); box.innerHTML = '';
+  tiles = (e.tiles || []).map(t => ({ ...t, src: t.blob ? URL.createObjectURL(t.blob) : t.src }));
+  (e.audios || []).forEach(a => addAudio(a.blob, a.loop));
+  if (e.cell) { root.setProperty('--cell', e.cell); cellSize.value = parseInt(e.cell); }
+  if (e.gap) { root.setProperty('--gap', e.gap); gapSize.value = parseInt(e.gap); }
+  render();
+}
+let saveT;
+function save() {} // sem salvamento automático: o mosaico só fica guardado quando você clica em Salvar
+
+function ajustar() {
+  const cell = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--cell')) || 260;
+  const gap = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--gap')) || 0;
+  const cols = Math.max(1, Math.floor((grid.clientWidth - 28 + gap) / (cell + gap)));
+  grid.querySelectorAll('.tile').forEach(el => { const t = tiles.find(x => x.id === el.dataset.id); if (t) el.style.gridColumn = `span ${Math.min(t.c, cols)}`; });
+}
+new ResizeObserver(() => ajustar()).observe(grid);
+function render() {
+  grid.innerHTML = '';
+  if (!tiles.length) {
+    grid.innerHTML = '<div class="empty">Arraste imagens para cá (do computador ou direto do navegador),<br>use “➕ Imagens” ou cole (Ctrl+V).</div>';
+  }
+  for (const t of tiles) {
+    const el = document.createElement('div');
+    el.className = 'tile' + (t.fit ? ' fit' : '') + (t.id === selId ? ' sel' : '');
+    el.draggable = true;
+    el.dataset.id = t.id;
+    el.style.gridColumn = `span ${t.c}`;
+    el.style.gridRow = `span ${t.r}`;
+    const src = t.src.replace(/"/g, '&quot;');
+    const midia = t.kind === 'embed' ? `<iframe src="${src}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`
+      : t.kind === 'video' ? `<video src="${src}" controls></video>` : `<img src="${src}" alt="">`;
+    el.innerHTML = `${midia}
+      <div class="tools">
+        <button data-a="w-">◀</button><button data-a="w+">▶</button>
+        <button data-a="h-">▲</button><button data-a="h+">▼</button>
+        <button data-a="esq" title="Mover para trás">⬅</button><button data-a="dir" title="Mover para frente">➡</button><button data-a="first">⏫</button><button data-a="fit">⛶</button>
+        ${t.orig ? `<a href="${t.orig.replace(/"/g, '&quot;')}" target="_blank" rel="noopener"><button title="Abrir no navegador">↗</button></a>` : ''}
+        <button data-a="view">🔍</button><button data-a="del">✕</button>
+      </div>
+      <div class="size">${t.c}×${t.r}</div><div class="handle"></div>`;
+    grid.appendChild(el);
+  }
+  ajustar(); save();
+}
+
+// ---- ações dos botões de cada imagem ----
+grid.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) { // clique na imagem: mostra/esconde as opções dela
+    const el = e.target.closest('.tile');
+    selId = el && el.dataset.id !== selId ? el.dataset.id : null;
+    grid.querySelectorAll('.tile').forEach(x => x.classList.toggle('sel', x.dataset.id === selId));
+    return;
+  }
+  if (!b.dataset.a) return;
+  const id = b.closest('.tile').dataset.id;
+  const i = tiles.findIndex(t => t.id === id), t = tiles[i];
+  const a = b.dataset.a;
+  if (a === 'w+') t.c = Math.min(t.c + 1, 8);
+  if (a === 'w-') t.c = Math.max(t.c - 1, 1);
+  if (a === 'h+') t.r = Math.min(t.r + 1, 8);
+  if (a === 'h-') t.r = Math.max(t.r - 1, 1);
+  if (a === 'fit') t.fit = !t.fit;
+  if (a === 'esq' && i > 0) [tiles[i - 1], tiles[i]] = [tiles[i], tiles[i - 1]];
+  if (a === 'dir' && i < tiles.length - 1) [tiles[i + 1], tiles[i]] = [tiles[i], tiles[i + 1]];
+  if (a === 'first') { tiles.splice(i, 1); tiles.unshift(t); }
+  if (a === 'del') tiles.splice(i, 1);
+  if (a === 'view') { if (t.kind !== 'img') { e.target.closest('.tile').requestFullscreen?.(); return; } viewer.querySelector('img').src = t.src; viewer.style.display = 'flex'; return; }
+  render();
+});
+const viewer = document.getElementById('viewer');
+viewer.onclick = () => viewer.style.display = 'none';
+
+// ---- redimensionar arrastando o canto ----
+grid.addEventListener('pointerdown', e => {
+  if (!e.target.classList.contains('handle')) return;
+  e.preventDefault();
+  const el = e.target.closest('.tile'), t = tiles.find(x => x.id === el.dataset.id);
+  const cell = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--cell'));
+  const sx = e.clientX, sy = e.clientY, c0 = t.c, r0 = t.r;
+  el.draggable = false;
+  const move = ev => {
+    t.c = Math.max(1, Math.min(8, c0 + Math.round((ev.clientX - sx) / cell)));
+    t.r = Math.max(1, Math.min(8, r0 + Math.round((ev.clientY - sy) / cell)));
+    el.style.gridColumn = `span ${t.c}`; el.style.gridRow = `span ${t.r}`;
+    el.querySelector('.size').textContent = `${t.c}×${t.r}`;
+  };
+  const up = () => { removeEventListener('pointermove', move); removeEventListener('pointerup', up); render(); };
+  addEventListener('pointermove', move); addEventListener('pointerup', up);
+});
+
+// ---- reordenar (arrastar uma imagem sobre outra) ----
+grid.addEventListener('dragstart', e => {
+  const el = e.target.closest('.tile'); if (!el) return;
+  dragId = el.dataset.id;
+  e.dataTransfer.setData('application/x-mosaico', dragId);
+  e.dataTransfer.effectAllowed = 'move';
+  el.classList.add('dragging');
+});
+grid.addEventListener('dragend', () => { dragId = null; render(); });
+
+grid.addEventListener('dragover', e => {
+  e.preventDefault();
+  grid.querySelectorAll('.target').forEach(x => x.classList.remove('target'));
+  if (dragId) {
+    const over = e.target.closest('.tile');
+    if (over && over.dataset.id !== dragId) over.classList.add('target');
+  } else grid.classList.add('dragover');
+});
+grid.addEventListener('dragleave', e => { if (e.target === grid) grid.classList.remove('dragover'); });
+
+grid.addEventListener('drop', e => {
+  e.preventDefault();
+  grid.classList.remove('dragover');
+  if (dragId) { // reordenação interna
+    const over = e.target.closest('.tile');
+    const from = tiles.findIndex(t => t.id === dragId);
+    const [t] = tiles.splice(from, 1);
+    const to = over ? tiles.findIndex(x => x.id === over.dataset.id) : tiles.length;
+    tiles.splice(to < 0 ? tiles.length : (from <= to && over ? to + 1 : to), 0, t);
+    dragId = null; render(); return;
+  }
+  importFromTransfer(e.dataTransfer);
+});
+
+// ---- importar: arquivos, imagens arrastadas do navegador, URLs ----
+function importFromTransfer(dt) {
+  let added = 0;
+  const link = (dt.getData('text/uri-list') || dt.getData('text/plain') || '').trim();
+  if (videoDe(link)) { addUrl(link); return; }
+  const files = [...(dt.files || [])];
+  if (!files.length && dt.items) for (const it of dt.items) { if (it.kind === 'file') { const f = it.getAsFile(); if (f) files.push(f); } }
+  for (const f of files) {
+    if (f.type.startsWith('image/') || f.type.startsWith('video/')) { addFile(f); added++; }
+    else if (f.type.startsWith('audio/')) addAudio(f);
+  }
+  if (!added) {
+    const html = dt.getData('text/html');
+    if (html) {
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      doc.querySelectorAll('img').forEach(img => {
+        const src = img.getAttribute('src') || img.getAttribute('data-src') || (img.getAttribute('srcset') || '').split(/[ ,]/)[0];
+        if (src && /^(https?:|data:image)/.test(src)) { addUrl(src); added++; }
+      });
+    }
+  }
+  if (!added) {
+    const txt = dt.getData('text/uri-list') || dt.getData('text/plain');
+    txt.split(/\s+/).filter(u => /^(https?:|data:image)/.test(u)).forEach(u => { addUrl(u); added++; });
+  }
+  if (added) render(); else if (!files.length) aviso('Não reconheci uma imagem. Tente: botão direito na imagem → "Copiar imagem" → Ctrl+V aqui.');
+}
+function aviso(msg) {
+  let a = document.getElementById('aviso');
+  if (!a) { a = document.createElement('div'); a.id = 'aviso'; a.style.cssText = 'position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#bf616a;color:#fff;padding:10px 16px;border-radius:8px;z-index:60;font-size:14px;max-width:90vw'; document.body.appendChild(a); }
+  a.textContent = msg; a.style.display = 'block'; clearTimeout(a._t); a._t = setTimeout(() => a.style.display = 'none', 6000);
+}
+grid.addEventListener('error', e => {
+  if (e.target.tagName !== 'IMG') return;
+  const el = e.target.closest('.tile'); if (!el) return;
+  tiles = tiles.filter(t => t.id !== el.dataset.id); render();
+  aviso('Essa imagem foi bloqueada pelo site/página. Use botão direito → "Copiar imagem" → Ctrl+V.');
+}, true);
+document.addEventListener('dragover', e => e.preventDefault());
+document.addEventListener('drop', e => { if (!grid.contains(e.target)) { e.preventDefault(); importFromTransfer(e.dataTransfer); } });
+document.addEventListener('paste', e => {
+  e.preventDefault();
+  const dt = e.clipboardData;
+  const tipos = [...(dt.types || [])].join(', ') || 'vazio', n = tiles.length;
+  importFromTransfer(dt);
+  if (tiles.length === n) aviso('A colagem chegou, mas sem imagem utilizável. Tipos recebidos: ' + tipos);
+});
+
+document.getElementById('imgInput').onchange = e => {
+  [...e.target.files].forEach(addFile); e.target.value = ''; render();
+};
+document.getElementById('urlIn').onkeydown = e => {
+  if (e.key === 'Enter' && e.target.value.trim()) { addUrl(e.target.value.trim()); e.target.value = ''; }
+};
+document.getElementById('shuffleBtn').onclick = () => {
+  for (let i = tiles.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [tiles[i], tiles[j]] = [tiles[j], tiles[i]]; }
+  tiles.forEach(t => [t.c, t.r] = randSpan()); render();
+};
+document.getElementById('clearBtn').onclick = e => {
+  const b = e.target; if (b.dataset.sure) { tiles = []; render(); b.textContent = '🗑️ Limpar'; delete b.dataset.sure; }
+  else { b.dataset.sure = 1; b.textContent = 'Confirmar?'; setTimeout(() => { b.textContent = '🗑️ Limpar'; delete b.dataset.sure; }, 3000); }
+};
+document.getElementById('pasteBtn').onclick = async () => {
+  try {
+    let n = 0;
+    for (const item of await navigator.clipboard.read()) {
+      const t = item.types.find(x => x.startsWith('image/'));
+      if (t) { addFile(await item.getType(t)); n++; }
+    }
+    n ? render() : aviso('Não há imagem copiada. Use botão direito na imagem → "Copiar imagem".');
+  } catch { aviso('Clique numa área vazia do mosaico e aperte Ctrl+V.'); }
+};
+function telaCheia(on) {
+  document.body.classList.toggle('cheia', on);
+  try {
+    if (on && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+    if (!on && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  } catch {}
+}
+document.getElementById('fsBtn').onclick = () => telaCheia(true);
+document.getElementById('sairFs').onclick = () => telaCheia(false);
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) document.body.classList.remove('cheia'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') telaCheia(false); });
+const root = document.documentElement.style;
+document.getElementById('cellSize').oninput = e => { root.setProperty('--cell', e.target.value + 'px'); ajustar(); };
+document.getElementById('gapSize').oninput = e => { root.setProperty('--gap', e.target.value + 'px'); save(); };
+
+// ---- áudio ----
+// Vários áudios: cada um com seu player; podem tocar juntos ou em sequência
+const box = document.getElementById('audios'), seq = document.getElementById('seq'), repLista = document.getElementById('repLista');
+function addAudio(f, loop = false) {
+  const d = document.createElement('div'); d.className = 'trk';
+  d.innerHTML = '<span></span><audio controls></audio><button class="rep" title="Repetir este áudio sem parar">🔁 Repetir: não</button><button title="Remover">✕</button>';
+  d._f = f; d.querySelector('span').textContent = '🎵 ' + f.name;
+  const au = d.querySelector('audio'); au.src = URL.createObjectURL(f);
+  const rep = d.querySelector('.rep');
+  rep.onclick = () => { au.loop = !au.loop; rep.textContent = '🔁 Repetir: ' + (au.loop ? 'SIM' : 'não'); rep.classList.toggle('ativo', au.loop); save(); };
+  d.querySelector('button:last-child').onclick = () => { au.pause(); d.remove(); save(); };
+  au.onplay = () => d.classList.add('on');
+  au.onpause = () => d.classList.remove('on');
+  au.onended = () => { d.classList.remove('on'); if (!seq.checked) return;
+    const prox = d.nextElementSibling || (repLista.checked ? box.firstElementChild : null);
+    if (prox) prox.querySelector('audio').play(); };
+  box.appendChild(d);
+  if (loop) rep.onclick();
+  save();
+}
+document.getElementById('audioInput').onchange = e => { [...e.target.files].forEach(addAudio); e.target.value = ''; };
+document.getElementById('stopAll').onclick = () => box.querySelectorAll('audio').forEach(a => { a.pause(); a.currentTime = 0; });
+
+// ---- mosaicos salvos com nome + arquivo (senha opcional, com criptografia AES) ----
+const lista = document.getElementById('salvos'), nomeIn = document.getElementById('nomeMos');
+async function atualizarLista() {
+  try { const ks = (await dbKeys()).filter(k => k.startsWith('m:')).map(k => k.slice(2)).sort();
+    const tem = {}; for (const k of ks) { const v = await dbGet('m:' + k); tem[k] = v && v.salt; }
+    lista.innerHTML = '<option value="">📂 Mosaicos salvos…</option>' +
+      ks.map(k => `<option value="${k.replace(/"/g, '&quot;').replace(/</g, '&lt;')}">${tem[k] ? '🔒 ' : ''}${k.replace(/</g, '&lt;')}</option>`).join('');
+  } catch { lista.innerHTML = '<option value="">(navegador não permite salvar)</option>'; }
+}
+// janela de senha (substitui o prompt do navegador)
+function pedirSenha(titulo, criar) {
+  return new Promise(ok => {
+    const m = document.getElementById('modal'), s1 = document.getElementById('ms1'), s2 = document.getElementById('ms2');
+    document.getElementById('mtit').textContent = titulo;
+    document.getElementById('mdica').textContent = criar ? 'Deixe em branco para salvar SEM senha.' : '';
+    s1.value = s2.value = ''; s2.style.display = criar ? '' : 'none'; m.style.display = 'flex'; s1.focus();
+    const fim = v => { m.style.display = 'none'; document.getElementById('mform').onsubmit = null; document.getElementById('mcancel').onclick = null; ok(v); };
+    document.getElementById('mform').onsubmit = ev => {
+      ev.preventDefault();
+      if (criar && s1.value !== s2.value) { document.getElementById('mdica').textContent = '⚠ As senhas não conferem.'; return; }
+      if (!criar && !s1.value) { document.getElementById('mdica').textContent = '⚠ Digite a senha.'; return; }
+      fim(s1.value);
+    };
+    document.getElementById('mcancel').onclick = () => fim(null);
+  });
+}
+const b64 = b => new Promise(ok => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(b); });
+const deB64 = async d => (await fetch(d)).blob();
+// mosaico -> texto JSON (arquivos viram base64)
+async function serializar() {
+  const e = estado();
+  for (const t of e.tiles) if (t.blob) { t.data = await b64(t.blob); t.type = t.blob.type; delete t.blob; }
+  for (const a of e.audios) { a.data = await b64(a.blob); a.type = a.blob.type; delete a.blob; }
+  e.mosaico = 1; return JSON.stringify(e);
+}
+async function abrirTexto(txt) {
+  const e = JSON.parse(txt);
+  for (const t of e.tiles || []) if (t.data) t.blob = await deB64(t.data);
+  for (const a of e.audios || []) a.blob = new File([await deB64(a.data)], a.name, { type: a.type });
+  aplicar(e);
+}
+async function chave(senha, salt) {
+  const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(senha), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: 150000, hash: 'SHA-256' }, k, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+}
+async function cifrar(txt, senha) {
+  const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+  const dados = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await chave(senha, salt), new TextEncoder().encode(txt));
+  const tb = u => btoa(String.fromCharCode(...u));
+  return { mosaico: 1, protegido: true, salt: tb(salt), iv: tb(iv), data: (await b64(new Blob([dados]))).split(',')[1] };
+}
+async function decifrar(o, senha) {
+  const fb = x => Uint8Array.from(atob(x), c => c.charCodeAt(0));
+  const bytes = new Uint8Array(await (await deB64('data:application/octet-stream;base64,' + o.data)).arrayBuffer());
+  const txt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fb(o.iv) }, await chave(senha, fb(o.salt)), bytes);
+  return new TextDecoder().decode(txt);
+}
+// empacota o mosaico atual: com senha (cifrado) ou sem senha (texto aberto)
+async function empacotar(titulo) {
+  const senha = await pedirSenha(titulo, true); if (senha === null) return null;
+  const txt = await serializar();
+  if (!senha) return { mosaico: 1, protegido: false, texto: txt };
+  if (!crypto.subtle) { aviso('Este navegador não permite criptografia; salvo SEM senha.'); return { mosaico: 1, protegido: false, texto: txt }; }
+  return cifrar(txt, senha);
+}
+// abre qualquer formato: protegido, sem senha, ou os formatos antigos
+async function abrirPacote(o, nome) {
+  if (o.protegido) {
+    for (;;) {
+      const senha = await pedirSenha('🔒 Senha do mosaico' + (nome ? ' "' + nome + '"' : ''), false); if (senha === null) return false;
+      let txt; try { txt = await decifrar(o, senha); } catch { aviso('❌ Senha errada.'); continue; }
+      await abrirTexto(txt); return true;
+    }
+  }
+  if (o.texto) { await abrirTexto(o.texto); return true; }
+  if (o.tiles) { if (o.tiles.some(t => t.data)) await abrirTexto(JSON.stringify(o)); else aplicar(o); return true; }
+  throw new Error('formato');
+}
+document.getElementById('salvarBtn').onclick = async () => {
+  const n = nomeIn.value.trim() || lista.value; if (!n) return aviso('Digite um nome para o mosaico.');
+  try {
+    const pac = await empacotar('💾 Salvar "' + n + '" — senha (opcional)'); if (!pac) return;
+    await dbPut('m:' + n, pac); aviso('✅ Mosaico "' + n + '" salvo' + (pac.protegido ? ' com senha 🔒.' : ' sem senha.'));
+    nomeIn.value = ''; await atualizarLista(); lista.value = n;
+  } catch { aviso('Não consegui salvar (arquivos grandes demais ou navegador bloqueou).'); }
+};
+lista.onchange = async () => {
+  const n = lista.value; if (!n) return;
+  try { if (await abrirPacote(await dbGet('m:' + n), n)) aviso('📂 Aberto: ' + n); } catch { aviso('Não consegui abrir esse mosaico.'); }
+};
+document.getElementById('excluirBtn').onclick = async e => {
+  if (!lista.value) return aviso('Escolha na lista o mosaico a excluir.');
+  const b = e.target; if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Confirmar?'; setTimeout(() => { b.textContent = '🗑 Excluir'; delete b.dataset.sure; }, 3000); return; }
+  await dbDel('m:' + lista.value); b.textContent = '🗑 Excluir'; delete b.dataset.sure; atualizarLista();
+};
+// arquivo .mosaico.json: o mesmo formato serve no PC e no app Android
+document.getElementById('exportBtn').onclick = async () => {
+  const pac = await empacotar('⬇ Exportar — senha do arquivo (opcional)'); if (!pac) return;
+  const nome = (nomeIn.value.trim() || lista.value || 'meu') + '.mosaico.json', txt = JSON.stringify(pac);
+  if (window.AndroidApp) { aviso(AndroidApp.salvarArquivo(nome, txt)); return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'application/json' })); a.download = nome; a.click();
+};
+async function importarTexto(txt) {
+  try { if (await abrirPacote(JSON.parse(txt))) aviso('📂 Mosaico importado.'); } catch { aviso('Arquivo inválido.'); }
+}
+document.getElementById('importIn').onchange = async ev => {
+  const f = ev.target.files[0]; ev.target.value = ''; if (f) importarTexto(await f.text());
+};
+// colocar / trocar / tirar senha de um mosaico já salvo
+document.getElementById('senhaBtn').onclick = async () => {
+  const n = lista.value; if (!n) return aviso('Escolha na lista o mosaico salvo.');
+  try {
+    const o = await dbGet('m:' + n);
+    let txt;
+    if (o.protegido) {
+      const atual = await pedirSenha('🔒 Senha ATUAL de "' + n + '"', false); if (atual === null) return;
+      try { txt = await decifrar(o, atual); } catch { return aviso('❌ Senha errada.'); }
+    } else txt = o.texto || JSON.stringify(o);
+    const nova = await pedirSenha('🔑 NOVA senha de "' + n + '"', true); if (nova === null) return;
+    if (!nova && !o.texto && o.tiles) return aviso('Nada mudou.');
+    await dbPut('m:' + n, nova ? await cifrar(txt, nova) : { mosaico: 1, protegido: false, texto: txt });
+    aviso(nova ? '✅ Senha definida em "' + n + '" 🔒' : '✅ Senha removida de "' + n + '"');
+    await atualizarLista(); lista.value = n;
+  } catch { aviso('Não consegui alterar a senha.'); }
+};
+// ---- rolagem automática ----
+let rolando = false, sobra = 0, pausaAte = 0;
+const rolarBtn = document.getElementById('rolarBtn'), vel = document.getElementById('velRolar');
+function passoRolar(t) {
+  if (!rolando) return;
+  if (t > pausaAte) {
+    const fim = document.documentElement.scrollHeight - innerHeight - 2;
+    if (scrollY >= fim) { pausaAte = t + 1500; setTimeout(() => scrollTo({ top: 0 }), 1200); }
+    else { sobra += vel.value * 0.15; const px = Math.floor(sobra); sobra -= px; if (px) scrollBy(0, px); }
+  }
+  requestAnimationFrame(passoRolar);
+}
+rolarBtn.onclick = () => {
+  rolando = !rolando; rolarBtn.classList.toggle('ativo', rolando);
+  rolarBtn.textContent = rolando ? '⏸ Parar' : '⏬ Rolar';
+  if (rolando) requestAnimationFrame(passoRolar);
+};
+// ---- apresentação de slides ----
+const slides = document.getElementById('slides'), sMidia = document.getElementById('slideMidia');
+let sIdx = 0, sTimer = null, sTocando = true;
+function mostrarSlide(i) {
+  if (!tiles.length) return;
+  sIdx = (i + tiles.length) % tiles.length;
+  const t = tiles[sIdx]; sMidia.innerHTML = '';
+  let el;
+  if (t.kind === 'video') { el = document.createElement('video'); el.controls = true; el.autoplay = true; el.onended = () => sTocando && mostrarSlide(sIdx + 1); }
+  else if (t.kind === 'embed') { el = document.createElement('iframe'); el.allow = 'autoplay; encrypted-media; fullscreen'; }
+  else el = document.createElement('img');
+  el.src = t.src; sMidia.appendChild(el);
+  document.getElementById('sNum').textContent = (sIdx + 1) + ' / ' + tiles.length;
+  clearTimeout(sTimer);
+  // vídeos passam para o próximo quando terminam; o resto, pelo tempo escolhido
+  if (sTocando && t.kind !== 'video') sTimer = setTimeout(() => mostrarSlide(sIdx + 1), (+document.getElementById('segSlide').value || 5) * 1000);
+}
+function sair() { slides.classList.remove('on'); clearTimeout(sTimer); sMidia.innerHTML = ''; try { document.fullscreenElement && document.exitFullscreen(); } catch {} }
+document.getElementById('slideBtn').onclick = () => {
+  if (!tiles.length) return aviso('Coloque imagens no mosaico primeiro.');
+  sTocando = true; document.getElementById('sPlay').textContent = '⏸';
+  slides.classList.add('on'); try { slides.requestFullscreen().catch(() => {}); } catch {}
+  mostrarSlide(0);
+};
+document.getElementById('sPrev').onclick = () => mostrarSlide(sIdx - 1);
+document.getElementById('sNext').onclick = () => mostrarSlide(sIdx + 1);
+document.getElementById('sPlay').onclick = e => { sTocando = !sTocando; e.target.textContent = sTocando ? '⏸' : '▶'; mostrarSlide(sIdx); };
+document.getElementById('sSair').onclick = sair;
+document.addEventListener('keydown', e => {
+  if (!slides.classList.contains('on')) return;
+  if (e.key === 'ArrowRight') mostrarSlide(sIdx + 1);
+  if (e.key === 'ArrowLeft') mostrarSlide(sIdx - 1);
+  if (e.key === 'Escape') sair();
+  if (e.key === ' ') { e.preventDefault(); document.getElementById('sPlay').click(); }
+});
+let toqueX = null;
+slides.addEventListener('touchstart', e => toqueX = e.touches[0].clientX, { passive: true });
+slides.addEventListener('touchend', e => { if (toqueX === null) return; const dx = e.changedTouches[0].clientX - toqueX; toqueX = null;
+  if (Math.abs(dx) > 50) mostrarSlide(sIdx + (dx < 0 ? 1 : -1)); });
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && slides.classList.contains('on')) sair(); });
+// clique fora das imagens esconde as opções
+document.addEventListener('click', e => { if (selId && !e.target.closest('.tile')) { selId = null; grid.querySelectorAll('.tile.sel').forEach(x => x.classList.remove('sel')); } });
+// fecha os menus ao clicar fora
+document.addEventListener('click', e => document.querySelectorAll('details.menu[open]').forEach(d => { if (!d.contains(e.target)) d.open = false; }));
+// app Android: arquivo aberto pelo "Abrir com"
+window.abrirPendente = () => { const t = window.AndroidApp && AndroidApp.pegarPendente(); if (t) importarTexto(t); };
+
+if (innerWidth < 600) { root.setProperty('--cell', '150px'); document.getElementById('cellSize').value = 150; }
+if (window.AndroidApp) document.getElementById('dica').innerHTML = '💡 <b>No celular:</b> segure a imagem no navegador → <b>Baixar imagem</b> e depois use <b>➕ Imagens/Vídeos</b>. Para vídeo, cole o link no campo de link. <button onclick="this.parentNode.remove()" style="float:right;padding:2px 8px">✕</button>';
+// aviso se não estiver numa janela anônima (no PC, use o atalho "Abrir Mosaico (anonimo).bat")
+if (!window.AndroidApp && location.protocol === 'file:' && navigator.storage && navigator.storage.estimate)
+  navigator.storage.estimate().then(e => { if (e.quota > 5e9) aviso('⚠ Janela normal: isso fica no histórico. Use o atalho "Abrir Mosaico (anonimo)".'); }).catch(() => {});
+// começa sempre vazio: mosaicos salvos só abrem pela lista (com senha, se tiverem)
+dbDel('atual').catch(() => {});
+render(); atualizarLista(); abrirPendente();
+</script>
+</body>
+</html>
