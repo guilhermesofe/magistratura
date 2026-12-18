@@ -7,6 +7,7 @@ import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment
 import { ArrowLeft, Eye, Home, X } from "lucide-react";
 import Pegadinha from "./Pegadinha";
 import ProvaPavilhao, { type ObraProva } from "./ProvaPavilhao";
+import ConceitosObra, { type Conceito } from "./ConceitosObra";
 import { questoesVistas, type QuestaoJogo } from "../../conteudo";
 import { acceleratedRaycast, computeBoundsTree, disposeBoundsTree } from "three-mesh-bvh";
 
@@ -20,7 +21,7 @@ import { dispositivosDeMaterial, tesesDe, type Jogo, type Material } from "./Are
 // entrada fixa de cada galeria: onde o personagem começa (x, z) e para onde olha (x, z)
 const ENTRADA: Record<string, { pe: [number, number]; olha: [number, number] }> = {
   "galerias/constitucional-1": { pe: [4.4, 8.5], olha: [-2, 8] },
-  "galerias/civil-1": { pe: [1, 3.5], olha: [1, -3] },
+  "galerias/civil-1": { pe: [4.3, -3.5], olha: [0.3, -3.4] },
 };
 const CORTE: Record<string, number> = { "formacao-humanistica": 4.4 };
 // galerias: corte da maquete em altura fixa (metros acima do piso), logo abaixo das vigas dos vãos
@@ -43,8 +44,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   // os jogos com o conteúdo só desta matéria (aulas vistas + jurisprudência vigente dela)
   const [jogo, setJogo] = useState(false);
   // galerias: a prova da saída de cada pavilhão (na prancheta)
-  const [obras, setObras] = useState<(ObraProva & { pavilhao: string })[]>([]);
+  const [obras, setObras] = useState<(ObraProva & Conceito & { pavilhao: string })[]>([]);
   const [questoes, setQuestoes] = useState<QuestaoJogo[]>([]);
+  const temConceitos = useRef<(n: string) => boolean>(() => false);
   const [prova, setProva] = useState<string | null>(null);
   const [aprovados, setAprovados] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem("verlex-pavilhoes-aprovados") || "[]"); } catch { return []; } });
   useEffect(() => {
@@ -55,6 +57,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       .catch(() => questoesVistas().then((q) => setQuestoes(q.filter((x) => x.materia === nome))).catch(() => setQuestoes([])));
   }, [arquivo, nome]);
   const pavilhoes = [...new Set(obras.map((o) => o.pavilhao))];
+  temConceitos.current = (n) => obras.some((o) => o.id.split("-")[0] === n);
   const materialDaMateria = (): Material | null => m ? ({ aulas: m.aulas.filter((a) => a.materia === nome), juris: m.juris.filter((j) => j.materia === nome) } as Material) : null;
   const jogosDaProva = (mm: Material): Jogo[] => [
     ...(tesesDe(mm).length >= 4 ? ["pegadinha" as Jogo] : []),
@@ -78,7 +81,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [pronto, setPronto] = useState(false);
   const [erro, setErro] = useState("");
   const [modo, setModo] = useState<"maquete" | "dentro">("maquete");
-  const api = useRef<{ modo: (m: "maquete" | "dentro") => void } | null>(null);
+  const api = useRef<{ modo: (m: "maquete" | "dentro") => void; focar: (p: [number, number, number] | null, dist?: number) => void } | null>(null);
+  // obra clicada (número da obra, ex.: "100"): os conceitos dela passam um a um
+  const [obraAberta, setObraAberta] = useState<string | null>(null);
 
   const abrirRef = useRef<() => void>(() => {});
   const sairRef = useRef<(estrelas: number | null) => void>(() => {});
@@ -115,6 +120,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     let caixaLoft = new THREE.Box3();
 
     // --- caminhar: os pés em "pe", os olhos a "olho" metros do piso; arrastar olha, setas/WASD andam, clique no chão vai até lá
+    let foco: { de: THREE.Vector3; deOlhar: THREE.Vector3; ate: THREE.Vector3; olhar: THREE.Vector3; t0: number } | null = null;
+    const dirFoco = new THREE.Vector3(1, 0, 0);
     let andando = false, yaw = 0, pitch = 0, olho = 1.6, agachado = false, salto = 0, vSalto = 0; // salto: pulo (espaço)
     let sentado: THREE.Vector3 | null = null; // o assento onde está sentado (cadeira, sofá, banco, cama...)
     // --- sem personagem: você anda em primeira pessoa. As referências ficam vazias (sentar e deitar só mexem a câmera)
@@ -383,6 +390,10 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
           u.aberta = !u.aberta; u.alvoP = u.aberta ? u.base.clone().add(u.mover!) : u.base.clone();
           (u as { t0?: number }).t0 = undefined; deslizando.add(correr); baixo = null; return;
         }
+        // obra (sculpture.N): abre os conceitos dela
+        let so: THREE.Object3D | null = h ? h.object : null;
+        while (so && !/^sculpture\.\d+$/.test(so.name)) so = so.parent;
+        if (h && so && h.distance < 10 && temConceitos.current(so.name.split(".")[1])) { const c = new THREE.Box3().setFromObject(so).getCenter(new THREE.Vector3()); dirFoco.copy(pe).sub(c).setY(0).normalize(); setObraAberta(so.name.split(".")[1]); baixo = null; return; }
         let pt: THREE.Object3D | null = h ? h.object : null;
         while (pt && !/^porta_/.test(pt.name)) pt = pt.parent;
         if (h && pt && h.distance < 3.5) { alternarPorta(pt); baixo = null; return; }
@@ -397,7 +408,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       baixo = null;
     });
     const tecla = (e: KeyboardEvent, on: boolean) => {
-      if (!andando) return;
+      if (!andando || foco) return;
       const k = e.key.toLowerCase();
       if (on && (k === "c" || k === "control")) { e.preventDefault(); agachado = !agachado; porCamera(); return; }
       // espaço: pula (só com os pés no chão)
@@ -775,7 +786,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (chegada && destino === null) { const f = chegada; chegada = null; rota = []; f(true); }
       }
     };
-    api.current = { modo: porModo };
+    api.current = { modo: porModo, focar: (p, dist = 2) => {
+      if (!p) { foco = null; teclas.clear(); porCamera(); desenhar(); return; }
+      const alvo = new THREE.Vector3(...p), olhoDe = cam.getWorldDirection(new THREE.Vector3()).multiplyScalar(2).add(cam.position);
+      foco = { de: cam.position.clone(), deOlhar: foco ? foco.olhar.clone() : olhoDe, ate: alvo.clone().addScaledVector(dirFoco, dist).add(new THREE.Vector3(0, dist * 0.12, 0)), olhar: alvo, t0: performance.now() };
+    } };
 
     new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync((arquivo.includes("/") ? `/${arquivo}.glb` : `/lofts/${arquivo}.glb`) + (import.meta.env.DEV ? `?v=${Date.now()}` : ""), (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
       if (!vivo) return;
@@ -844,6 +859,13 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (!vivo) return;
       requestAnimationFrame(laco);
       passo();
+      if (foco) {
+        // câmera da obra: desliza até o ponto do conceito (aproxima ou afasta)
+        const t = Math.min(1, (performance.now() - foco.t0) / 1200), k = t * t * (3 - 2 * t);
+        cam.position.lerpVectors(foco.de, foco.ate, k);
+        cam.lookAt(foco.deOlhar.clone().lerp(foco.olhar, k));
+        precisa = true;
+      }
       if (ctl.enabled && ctl.update()) precisa = true;
       if (precisa) { precisa = false; renderer.render(cena, cam); }
     };
@@ -856,9 +878,16 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   }, [arquivo]);
 
   const trocar = (md: "maquete" | "dentro") => { setModo(md); api.current?.modo(md); };
+  const daObra = obraAberta ? obras.filter((o) => o.id.split("-")[0] === obraAberta).sort((a, b) => a.numero - b.numero) : [];
+  const conceitos = daObra.filter((o) => o.numero > 0), sobreObra = daObra.find((o) => o.numero === 0);
+  const fecharObra = () => { setObraAberta(null); api.current?.focar(null); };
   return (
     <div className="absolute inset-0 z-10 bg-[#1b2421]">
       <div ref={caixa} className="absolute inset-0" />
+      {conceitos.length > 0 && modo === "dentro" && (
+        <ConceitosObra key={obraAberta} itens={conceitos} sobre={sobreObra} onFechar={fecharObra}
+          onFoco={(c) => c.ponto && api.current?.focar(c.ponto, c.dist)} />
+      )}
       {!pronto && !erro && (
         <div className="absolute inset-0 grid place-items-center text-[#eef3ee]">
           <div className="flex w-72 flex-col items-center gap-3">

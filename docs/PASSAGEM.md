@@ -296,3 +296,5 @@ Uso pessoal de estudo.
 - Janela principal nasce escondida (visible:false); main.tsx mostra apos desenhar; Rust mostra apos 90 s por garantia. Rust nao compilado aqui (sem gtk).
 - Galeria Civil: public/galerias/civil-1.glb = modelo vr_gallery_1 (parede branca); ligado ao predio Direito Civil (Cidade.tsx) com entrada em Loft.tsx.
 - Civil aberto para visita (SO_VISITA em palacio.ts). Modelo conferido: paredes e teto fechados (o ceu da foto era camera fora da sala).
+- Galeria Civil, obra 100 = Apolo e Dafne (Bernini), na entrada (x 0,3, z −3,4), pedestal, placa e spot. Montagem: ferramentas/galeria/gt/civil_obj.mjs (OBJ -> apolo-e-dafne.glb) e civil_monta.mjs (sala vr_gallery_1 + obra -> public/galerias/civil-1.glb). Entrada agora na porta (4,3; −3,5).
+- Conceitos da obra: clicar na escultura (sculpture.N) abre ConceitosObra: passam sozinhos (8 s + 65 ms/letra), pausa/espaço, ← →, Esc; câmera vai ao "ponto"/"dist" de cada conceito; "ligacao" abre com clique; numero 0 = "A obra" (mito + porquê), fora da sequência. Conteúdo: public/galerias/civil-1.obras.json (Civil Int. I Aula 1, Pessoa natural).
