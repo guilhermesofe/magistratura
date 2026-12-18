@@ -1072,7 +1072,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (dt > 1200 && !foco.manual) {
           if (!foco.base) { const v = foco.ate.clone().sub(foco.olhar); foco.base = { az: Math.atan2(v.x, v.z), el: Math.asin(Math.max(-1, Math.min(1, v.y / v.length()))), r: v.length() }; foco.de.copy(foco.ate); foco.deOlhar.copy(foco.olhar); }
           const e = (dt - 1200) / 1000, b = foco.base;
-          foco.orb = { az: b.az + 0.35 * Math.sin(e / 7), el: b.el + 0.06 * Math.sin(e / 11), r: b.r * (1 - 0.15 * Math.min(1, e / 20)) };
+          const suave = (x: number) => x * x * (3 - 2 * x), ida = suave(Math.min(1, e / 14));
+          foco.orb = { az: b.az - 0.55 + 1.1 * ida + 0.08 * Math.sin(e / 3), el: b.el + 0.15 * Math.sin(e / 5), r: b.r * (1.15 - 0.4 * ida) };
         }
         if (foco.orb) {
           const { az, el } = foco.orb, dir = new THREE.Vector3(Math.sin(az) * Math.cos(el), Math.sin(el), Math.cos(az) * Math.cos(el));
@@ -1135,7 +1136,12 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         </div>
       )}
       {erro && <p className="absolute inset-0 grid place-items-center p-6 text-center text-sm text-red-300">Não consegui abrir a galeria: {erro}</p>}
-      {obraAberta && <div className="pointer-events-none absolute inset-0 z-[5] bg-[radial-gradient(ellipse_at_40%_45%,transparent_35%,rgba(0,0,0,.75)_100%)] transition-opacity duration-1000" />}
+      {obraAberta && <>
+        {/* cinema: vinheta escura e faixas pretas em cima e embaixo */}
+        <div className="pointer-events-none absolute inset-0 z-[15] bg-[radial-gradient(ellipse_at_38%_50%,transparent_30%,rgba(0,0,0,.85)_100%)]" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 z-[15] h-[9%] bg-black" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[15] h-[9%] bg-black" />
+      </>}
       {!obraAberta && <div className="absolute left-4 top-4 flex items-center gap-2">
         <button onClick={onSair} className="flex items-center gap-2 rounded-xl bg-[#0f1f1a]/85 px-3 py-2 text-sm text-[#eef3ee] hover:bg-[#0f1f1a]"><ArrowLeft size={16} /> Voltar à cidade</button>
         <span className="rounded-xl bg-[#0f1f1a]/85 px-3 py-2 font-serif font-semibold text-[#f5d98f]">{nome}</span>

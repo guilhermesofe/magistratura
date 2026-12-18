@@ -325,3 +325,4 @@ Uso pessoal de estudo.
 - Cena da obra: zoom número a número (sem volta inteira), sala escurece; mármore do Apolo mais quente.
 - Câmera de cinema em cada número + vinheta (Loft.tsx, foco.base/manual).
 - Números: sizeAttenuation false + naObra() recola pontos salvos na superfície.
+- Conceitos: tela única (editar inline, + e lixeira), altura pelo texto; cinema mais forte com faixas pretas.

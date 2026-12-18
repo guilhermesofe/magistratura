@@ -151,3 +151,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Cena estilo vídeo de museu: em cada número a câmera desliza devagar em arco e se aproxima; vinheta escura em volta. Arrastar/rodinha assume o controle.
 - Números com tamanho fixo na tela (não crescem no zoom) e sempre recolados na superfície da obra, mesmo se a obra mudar de lugar.
 - Uma tela só: o editor de conceitos tem o mesmo visual da caixa de leitura (transparente, mesmo lugar e tamanho).
+- Uma tela só para ler e editar: lápis edita o número ali mesmo; "+ Acrescentar" cria um depois do atual; lixeira retira. A altura da caixa acompanha o tamanho do texto (não é fixa).
+- Efeito cinema em cada número (também ao clicar num número): câmera em arco lento com aproximação, faixas pretas em cima e embaixo, vinheta escura.
