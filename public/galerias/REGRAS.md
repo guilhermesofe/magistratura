@@ -121,3 +121,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - A obra fica virada para a porta, de lado o bastante para que, ao entrar, se vejam todos os personagens.
 - Placa de legenda: do tamanho do texto (sem sobra), 30 cm de largura, letra grande e legível.
 - Números dos conceitos: SEMPRE presos numa parte da obra, sobre a superfície da peça, e acompanham essa parte. Nunca no espaço vazio.
+- Pedestal, placa e suporte da placa estão GUARDADOS para as próximas esculturas: `ferramentas/galeria/gt/museu.mjs` (funções `pedestal` e `placa`), texturas em `ferramentas/galeria/museu/`, texto da placa gerado por `ferramentas/galeria/gt/placa.py`.
