@@ -21,5 +21,5 @@ timeout /t 30 /nobreak >nul
 if exist ".git\index.lock" del /f ".git\index.lock"
 git checkout -- src-tauri/Cargo.lock 2>nul
 git pull --ff-only -q origin %RAMO%
-git lfs pull
+git lfs pull || (if exist ".git\index.lock" del /f ".git\index.lock" & git lfs pull)
 goto loop

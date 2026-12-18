@@ -776,7 +776,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     };
     api.current = { modo: porModo };
 
-    new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(arquivo.includes("/") ? `/${arquivo}.glb` : `/lofts/${arquivo}.glb`, (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
+    new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync((arquivo.includes("/") ? `/${arquivo}.glb` : `/lofts/${arquivo}.glb`) + (import.meta.env.DEV ? `?v=${Date.now()}` : ""), (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
       if (!vivo) return;
       // qualidade máxima: filtragem anisotrópica no máximo da placa em todas as texturas (nítidas vistas de lado)
       const aniso = renderer.capabilities.getMaxAnisotropy();
