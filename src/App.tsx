@@ -4,7 +4,7 @@ import SyncCelular from "./components/SyncCelular";
 import EscolhaTema from "./components/EscolhaTema";
 import { backupNoDrive, sincronizar } from "./syncDb";
 import { AvisoSessao } from "./components/AvisoSessao";
-import { BookMarked, CircleCheck, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun } from "lucide-react";
+import { BookMarked, CircleCheck, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun, Landmark } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import RelogioTimer from "./components/RelogioTimer";
@@ -278,6 +278,14 @@ export default function App() {
             {aba === "edital" && <Edital onErro={setErro} />}
             {aba === "questoes" && <Questoes onErro={setErro} pedido={pedidoQuestoes} />}
             {aba === "jurisprudencia" && <Jurisprudencia />}
+            {aba === "jogos" && !palacioIds && (
+              <button onClick={() => setPalacioIds([])}
+                className="mb-5 flex w-full items-center gap-3 rounded-xl border border-brass/50 bg-surface px-5 py-4 text-left transition hover:border-brass">
+                <Landmark size={26} className="text-brass" />
+                <span><span className="block font-display text-[20px]">Entrar no museu</span>
+                  <span className="text-[12.5px] text-ink-3">Todas as galerias e pavilhões já construídos</span></span>
+              </button>
+            )}
             {aba === "jogos" && !palacioIds && <MapaPalacio />}
             {aba === "jogos" && (palacioIds ? <Arena key="palacio-hoje" itemIds={palacioIds.length ? palacioIds : undefined} inicial="cidade" onFim={() => setPalacioIds(null)} /> : <Arena key="todos" />)}
             {aba === "curiosidades" && <Curiosidades onErro={setErro} />}
