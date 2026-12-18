@@ -291,3 +291,4 @@ Uso pessoal de estudo.
 - ao-vivo: se o pull falhar por alteracao local, guarda (stash) e puxa de novo.
 - Atalho Prumo mostra tela de carregamento (scripts/carregando.hta) ate prumo.exe abrir.
 - Aula G7: cronometro do bloco escondido (so aparece na pausa).
+- Carregamento so termina quando o app desenha a tela: main.tsx chama /__prumo_pronto (plugin no vite.config), que grava .prumo-pronto; o HTA espera esse arquivo.

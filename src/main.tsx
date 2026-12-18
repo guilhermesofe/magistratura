@@ -21,3 +21,6 @@ createRoot(document.getElementById("root")!).render(
 import("@tauri-apps/api/core").then(({ invoke }) => {
   for (const id of ["g7", "dizer", "qconcursos"]) invoke("fechar_painel_site", { id }).catch(() => {});
 });
+
+// Ao-vivo: avisa a tela de carregamento que o app já está desenhado
+if (import.meta.env.DEV) setTimeout(() => fetch("/__prumo_pronto").catch(() => {}), 800);

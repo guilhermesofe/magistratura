@@ -12,17 +12,20 @@ p{margin:0;font-size:13px;color:#9aa4b2}
 window.resizeTo(420,220);
 window.moveTo((screen.availWidth-420)/2,(screen.availHeight-220)/2);
 var t0=new Date().getTime(), visto=0;
-function aberto(){var q=GetObject("winmgmts:").ExecQuery("select ProcessId from Win32_Process where Name='prumo.exe'");return q.Count>0;}
+var fso=new ActiveXObject("Scripting.FileSystemObject");
+var sinal=fso.GetParentFolderName(fso.GetParentFolderName(location.pathname.replace(/^\//,"").replace(/\//g,"\\")))+"\\.prumo-pronto";
+try{if(fso.FileExists(sinal))fso.DeleteFile(sinal);}catch(e){}
+function aberto(){return fso.FileExists(sinal);}
 function passo(){
   var s=(new Date().getTime()-t0)/1000;
   // avanca rapido no comeco e devagar depois, sem nunca chegar ao fim antes de abrir
-  var pct=visto?Math.min(100,90+(s-visto)*2):90*(1-Math.exp(-s/60));
+  var pct=visto?Math.min(100,90+(s-visto)*10):90*(1-Math.exp(-s/60));
   document.getElementById("b").style.width=pct+"%";
   document.getElementById("m").innerText=visto?"Abrindo...":(s<20?"Atualizando...":"Preparando o programa...");
   if(!visto&&aberto())visto=s;
-  if((visto&&s-visto>5)||s>900){window.close();return;}
+  if((visto&&s-visto>1)||s>900){window.close();return;}
   setTimeout(passo,500);
 }
 window.onload=function(){setTimeout(passo,300);};
 </script></head>
-<body><h1>Prumo</h1><p id="m">Carregando...</p><div class="trilho"><div class="barra" id="b"></div></div></body></html>
+<body onclick="window.close()" title="Clique para fechar"><h1>Prumo</h1><p id="m">Carregando...</p><div class="trilho"><div class="barra" id="b"></div></div></body></html>
