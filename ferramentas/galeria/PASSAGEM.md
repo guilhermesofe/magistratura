@@ -69,3 +69,6 @@ Atenção: mudar a malha de um objeto assado exige assá-lo de novo (incluir no 
 `gt/pav2_conserta.mjs <in> <out> piso-pav2.jpg`: troca malha de pav2_mar_o_n1_0/n2_0 pela de n2_1 (mármore),
 remove painéis de concreto de walls.panels.001 dentro do Pav II e cria nó "piso_pav2" (textura das placas das outras salas, 1,2 x 2,4 m, Y=0.02).
 Pendente: pav2_mar_passagem_o_0 usa material de piso.
+Também: (4) paredes do Pav II com o mármore da parede da Constituição americana (portal_marmore_marbury_rev, UV em metros 2,686 x 2,84);
+(5) cornija lateral (portal_cornija_o/l, consoles, óvulos, cimalha) desceu 0,27 m e apoia no topo do mármore (2,85 m).
+Rodar sempre a partir do glb ORIGINAL (antes do conserto) — o script não é idempotente.

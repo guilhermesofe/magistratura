@@ -51,5 +51,27 @@ const prim = doc.createPrimitive().setMaterial(mat)
   .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array(idx)).setBuffer(buf));
 const n = doc.createNode("piso_pav2").setMesh(doc.createMesh("piso_pav2").addPrimitive(prim));
 raiz.listScenes()[0].addChild(n);
+// (4) mármore das paredes = o mesmo da parede da Constituição americana (portal_marmore_marbury_rev),
+// com UV plano em metros: 2,686 m na horizontal e 2,84 m na vertical (como no portal).
+const marmore = raiz.listMaterials().find((m) => m.getName() === "portal_marmore_marbury_rev");
+for (const no of raiz.listNodes()) {
+  const nome = no.getName();
+  if (!/^pav2_mar_(?!faixa)|^passagem_social_lado_/.test(nome) || !no.getMesh()) continue;
+  const malha = no.getMesh().clone(); no.setMesh(malha);
+  const w = no.getWorldMatrix();
+  for (const pr of malha.listPrimitives()) {
+    const P = pr.getAttribute("POSITION"); const uv2 = new Float32Array(P.getCount() * 2);
+    const pts = []; for (let i = 0; i < P.getCount(); i++) { const v = P.getElement(i, []); pts.push([0, 1, 2].map((r) => w[r] * v[0] + w[4 + r] * v[1] + w[8 + r] * v[2] + w[12 + r])); }
+    const dx = Math.max(...pts.map((q) => q[0])) - Math.min(...pts.map((q) => q[0]));
+    const dz = Math.max(...pts.map((q) => q[2])) - Math.min(...pts.map((q) => q[2]));
+    pts.forEach((q, i) => { uv2[2 * i] = (dz >= dx ? q[2] : q[0]) / 2.686; uv2[2 * i + 1] = (2.85 - q[1]) / 2.84; });
+    const acc = doc.createAccessor().setType("VEC2").setArray(uv2).setBuffer(raiz.listBuffers()[0]);
+    pr.setAttribute("TEXCOORD_0", acc).setMaterial(marmore);
+  }
+}
+// (5) a cornija das laterais desce 0,27 m: passa a apoiar no topo do mármore (2,85 m), sem a faixa cinza embaixo.
+for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|cimalha_o|cimalha_l)(_console_\d+)?$/.test(no.getName())) {
+  const t = no.getTranslation(); no.setTranslation([t[0], t[1] - 0.27, t[2]]);
+}
 await io.write(saida, doc);
 console.log("ok", saida);
