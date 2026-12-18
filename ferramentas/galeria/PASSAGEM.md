@@ -82,3 +82,6 @@ Galeria dentro de uma caixa de 80 m (centro 7,1.6,3) com fotos da cidade tiradas
 Fotos em ferramentas/galeria/vista-constitucional/ (nx px nz pz ny py), feitas com cidade.html + cid.cjs (copiados para lá; servidor precisa de /pub/ e /nm/).
 (8b) Vidro também nas aberturas do Pav I: glass_vao_norte (z=-3.6, x -0.86..1.6, até 2.84) e glass_vao_leste_n/s (x=11.8, z -2.95..-2 e 2..3.15, até 3.56).
 (10) Retirados Guernica (sculpture.800.tela) e A Pátria-Mãe Chama (sculpture.810) + spots; obras 800-* e 810-* tiradas do obras.json.
+(5b) 2ª faixa do friso (portal_cornija_o/l_faixa2, +0,58 m) cobre o vão cinza entre a cornija e a pintura do teto.
+(9b) terraco_laje é chão de salas do Pav I: fica (com piso cinza), cortada só fora das salas. Caixa "dentro" do Pav I: x -2.35..11.85, z -3.65..10.1.
+Vidros dos vãos do Pav I com sobra, logo atrás da face externa (norte z=-3.63; leste x=11.83, até 5,2 m).

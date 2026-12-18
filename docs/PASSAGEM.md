@@ -282,3 +282,4 @@ Uso pessoal de estudo.
 - 18/12/2026: portas para fora com vidro do modelo public/modelos/portas/porta-vidro.glb.
 - 18/12/2026: galeria Constitucional sem o lado de fora; vista da cidade a partir da metade do prédio (ferramentas/galeria/vista-constitucional).
 - 18/12/2026: vidro nas aberturas do Pav I; Guernica e Pátria-Mãe Chama retirados (modelo e obras.json).
+- 18/12/2026: chão do Pav I restaurado (laje), vidros cobrindo os vãos inteiros, faixa cinza do teto do Pav II coberta com friso.

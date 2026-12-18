@@ -73,6 +73,11 @@ for (const no of raiz.listNodes()) {
 for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|cimalha_o|cimalha_l)(_console_\d+)?$/.test(no.getName())) {
   const t = no.getTranslation(); no.setTranslation([t[0], t[1] - 0.27, t[2]]);
 }
+// (5b) a faixa que sobrou entre a cornija (topo 3,43 m) e a borda da pintura (~3,73 m) recebe uma 2ª faixa do friso
+for (const nome of ["portal_cornija_o", "portal_cornija_l"]) {
+  const orig = no(nome); const c = doc.createNode(nome + "_faixa2").setMesh(orig.getMesh()).setRotation(orig.getRotation()).setScale(orig.getScale());
+  const t = orig.getTranslation(); c.setTranslation([t[0], t[1] + 0.58, t[2]]); (orig.getParentNode() || raiz.listScenes()[0]).addChild(c);
+}
 // (6) soleiras de mármore escuro nas passagens entre salas: escondem a emenda dos pisos.
 {
   const preto = raiz.listMaterials().find((m) => m.getName() === "marmore_preto_placa");
@@ -93,7 +98,7 @@ for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|c
 // todo piso interno com o cinza (piso_pav2). UV pelo mundo, em metros, escolhendo o plano pela normal de cada vértice.
 {
   const paredes = /^(walls\.001|walls\.panels\.001|walls\.002|corr_par_[ns]|parede_salao_.*|parede_norte_.*|porta_ext_.*_(lado_[ab]|verga)|porta_batente_[ab]|porta_verga|portal_1_verga)$/;
-  const pisos = /^(floor_tiles|corr_piso|passagem_social_piso|porta_ext_.*_piso)$/;
+  const pisos = /^(floor_tiles|terraco_laje|corr_piso|passagem_social_piso|porta_ext_.*_piso)$/;
   for (const no of raiz.listNodes()) {
     const nome = no.getName(); const ehP = paredes.test(nome), ehC = pisos.test(nome);
     if ((!ehP && !ehC) || !no.getMesh()) continue;
@@ -131,9 +136,10 @@ for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|c
     .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(q.flat())).setBuffer(buf))
     .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array([0, 1, 2, 0, 2, 3])).setBuffer(buf));
   // aberturas do Pavilhão I (medidas com raios): norte em z=-3.6 e leste (dos lados do corredor) em x=11.8
-  const vaos = { glass_vao_norte: [[-0.86, 0, -3.6], [1.6, 0, -3.6], [1.6, 2.84, -3.6], [-0.86, 2.84, -3.6]],
-    glass_vao_leste_n: [[11.8, 0, -2.95], [11.8, 0, -2.0], [11.8, 3.56, -2.0], [11.8, 3.56, -2.95]],
-    glass_vao_leste_s: [[11.8, 0, 2.0], [11.8, 0, 3.15], [11.8, 3.56, 3.15], [11.8, 3.56, 2.0]] };
+  // com sobra: ficam logo atrás da face externa da parede, então onde há parede o vidro some e no vão ele aparece inteiro
+  const vaos = { glass_vao_norte: [[-1.2, 0, -3.63], [2.0, 0, -3.63], [2.0, 3.3, -3.63], [-1.2, 3.3, -3.63]],
+    glass_vao_leste_n: [[11.83, 0, -3.62], [11.83, 0, -1.6], [11.83, 5.2, -1.6], [11.83, 5.2, -3.62]],
+    glass_vao_leste_s: [[11.83, 0, 1.6], [11.83, 0, 3.6], [11.83, 5.2, 3.6], [11.83, 5.2, 1.6]] };
   for (const [nome, qq] of Object.entries(vaos)) {
     const pv = doc.createPrimitive().setMaterial(vidro)
       .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(qq.flat())).setBuffer(buf))
@@ -145,10 +151,10 @@ for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|c
 // (9) VISTA DO ANDAR: some o lado de fora (muros, pátio, refletores) e a galeria fica dentro de uma caixa com as
 // fotos da cidade tiradas da metade do prédio do Constitucional (ferramentas/galeria/vista-constitucional/*.jpg).
 {
-  for (const no of [...raiz.listNodes()]) if (/^(walls\.outside(\.panels)?|terraco_laje|tampa_corte|portal_refletor_\d+_malha(\.\d+)?)$/.test(no.getName())) no.dispose();
+  for (const no of [...raiz.listNodes()]) if (/^(walls\.outside(\.panels)?|tampa_corte|portal_refletor_\d+_malha(\.\d+)?)$/.test(no.getName())) no.dispose();
   // piso de fora: tira os triângulos de floor_tiles/floor.001 que ficam fora das salas
-  const dentro = (x, z) => (x > -5.05 && x < -1.95 && z > -6.3 && z < 12.2) || (x > -2.35 && x < 11.85 && z > -3.65 && z < 3.2);
-  for (const nome of ["floor_tiles", "floor.001"]) {
+  const dentro = (x, z) => (x > -5.05 && x < -1.95 && z > -6.3 && z < 12.2) || (x > -2.35 && x < 11.85 && z > -3.65 && z < 10.1);
+  for (const nome of ["floor_tiles", "floor.001", "terraco_laje"]) {
     const nf = no(nome); if (!nf) continue; const w = nf.getWorldMatrix();
     for (const pr of nf.getMesh().listPrimitives()) {
       const P = pr.getAttribute("POSITION"), I = pr.getIndices(), fica = [];
