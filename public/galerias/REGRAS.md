@@ -122,3 +122,18 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Placa de legenda: do tamanho do texto (sem sobra), 30 cm de largura, letra grande e legível.
 - Números dos conceitos: SEMPRE presos numa parte da obra, sobre a superfície da peça, e acompanham essa parte. Nunca no espaço vazio.
 - Pedestal, placa e suporte da placa estão GUARDADOS para as próximas esculturas: `ferramentas/galeria/gt/museu.mjs` (funções `pedestal` e `placa`), texturas em `ferramentas/galeria/museu/`, texto da placa gerado por `ferramentas/galeria/gt/placa.py`.
+
+## Obra clicada: números e conceitos (decisões do usuário — valem para todas as galerias)
+- Clicar na obra abre os conceitos UM APÓS O OUTRO, cada um com tempo de leitura (8 s + ~65 ms por letra); dá para pausar
+  (botão ou espaço), voltar e avançar antes do tempo (botões ou ← →); Esc fecha.
+- A cada conceito a câmera aproxima ou afasta até o ponto da obra ligado a ele; na obra, arrastar gira em volta e a rodinha aproxima.
+- Fora do texto do conceito, "Como a obra se liga a este conceito" abre com um clique. "A obra" (mito/história e o porquê) fica
+  fora da sequência, no topo, também abrindo com um clique.
+- Os números ficam SEMPRE presos numa parte da obra e só se movem SOBRE ela (arrastar ou "📍 lugar do número"); fora da obra não vão.
+- Cada número tem o seu lápis (edita só aquele conceito: texto, ligação, lugar, zoom); "Acrescentar ou retirar" edita a lista.
+  O que o usuário escreve fica salvo no app e substitui o arquivo da galeria.
+- Clicar fora da obra fecha os números, sem andar. Ao fechar: caminhando, fica de frente para a obra; se veio da maquete, volta à maquete.
+- Na maquete, clicar numa obra leva para a frente dela (modo caminhar) e abre os conceitos.
+- Caixa dos conceitos: transparente, retangular e horizontal, embaixo no centro, letra pequena.
+- Botão "Apostila" em toda galeria: abre a apostila da aula num quadro flutuante (a galeria continua inteira; o quadro troca de lado).
+- O conteúdo de cada galeria é a AULA certa (curso + nº da aula) — confirmar com o usuário antes de escrever os conceitos.

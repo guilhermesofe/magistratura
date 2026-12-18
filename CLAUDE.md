@@ -27,3 +27,7 @@ Sempre que o usuário mandar foto de uma página de doutrina (livro), sem precis
 
 As notas aparecem abertas na margem DIREITA da página, na altura do trecho (Leitor → cartões em `Pagina`),
 com botão "Editar". O ícone da nota fica na margem esquerda, ao lado da linha.
+
+## Galerias (palácio da memória)
+Antes de mexer em qualquer galeria, obra, pedestal, placa ou nos números/conceitos, ler e seguir `public/galerias/REGRAS.md`
+(regras decididas pelo usuário; acrescentar lá cada regra nova que ele definir).
