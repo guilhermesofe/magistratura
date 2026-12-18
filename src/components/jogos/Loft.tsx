@@ -438,7 +438,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       const dx = e.clientX - baixo.x, dy = e.clientY - baixo.y; if (Math.hypot(dx, dy) > 4) arrastou = true;
       if (marcaArrastada) {
         if (!arrastou) return;
-        raioTela(e); const hp = rc.intersectObjects(malhas, false)[0];
+        // o número só anda sobre a obra: fora dela, fica onde estava
+        raioTela(e); const hp = obraAtual ? rc.intersectObject(obraAtual, true)[0] : undefined;
         if (hp) { const n = hp.face ? hp.face.normal.clone().transformDirection(hp.object.matrixWorld) : new THREE.Vector3(); marcaArrastada.position.copy(hp.point).addScaledVector(n, 0.05); marcaArrastada.userData.ponto = hp.point.clone(); desenhar(); }
         return;
       }
@@ -472,7 +473,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 60;
         // número na obra: vai direto ao conceito
         // escolhendo o lugar de um número: o clique na obra marca o ponto
-        if (escolhaPonto.current) { const hp = rc.intersectObjects(malhas, false)[0]; if (hp) { escolhaPonto.current([+hp.point.x.toFixed(3), +hp.point.y.toFixed(3), +hp.point.z.toFixed(3)]); escolhaPonto.current = null; } baixo = null; return; }
+        if (escolhaPonto.current) { const hp = obraAtual ? rc.intersectObject(obraAtual, true)[0] : undefined; if (hp) { escolhaPonto.current([+hp.point.x.toFixed(3), +hp.point.y.toFixed(3), +hp.point.z.toFixed(3)]); escolhaPonto.current = null; } baixo = null; return; }
         const mk = marcas.length ? rc.intersectObjects(marcas, false)[0] : undefined;
         if (mk) { pedirConceito.current(mk.object.userData.indice as number); baixo = null; return; }
         // com os números abertos, clicar fora da obra fecha

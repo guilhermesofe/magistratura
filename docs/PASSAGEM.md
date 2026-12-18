@@ -315,3 +315,4 @@ Uso pessoal de estudo.
 - Civil: obra 1 m mais perto da porta (x 1,3); pedestal e suporte da placa em marmore preto (textura gerada marmore-preto.jpg); suporte fino. Com numeros abertos, clicar fora da obra fecha (sem andar).
 - Placa refeita do tamanho do texto, letra maior (30 cm de largura). Numeros sem lugar escolhido procuram a superficie da obra (raio de frente) — nunca no vazio. Regras gravadas.
 - Pedestal/placa/suporte viraram modulo reutilizavel: gt/museu.mjs + gt/placa.py + museu/*.jpg; civil_monta.mjs usa o modulo.
+- Numeros: arrastar/escolher lugar so vale sobre a obra (raio so na obra aberta).
