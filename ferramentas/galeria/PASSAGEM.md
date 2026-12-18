@@ -73,3 +73,4 @@ Também: (4) paredes do Pav II com o mármore da parede da Constituição americ
 (5) cornija lateral (portal_cornija_o/l, consoles, óvulos, cimalha) desceu 0,27 m e apoia no topo do mármore (2,85 m).
 Rodar sempre a partir do glb ORIGINAL (antes do conserto) — o script não é idempotente.
 Piso: placas 1,65 x 3,3 m com friso fino escuro de 2 px (igual floor_tiles).
+(6) soleiras de mármore preto (marmore_preto_placa) nas 4 passagens do Pav II, escondendo a emenda dos pisos.

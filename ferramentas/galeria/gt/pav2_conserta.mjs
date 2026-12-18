@@ -73,5 +73,21 @@ for (const no of raiz.listNodes()) {
 for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|cimalha_o|cimalha_l)(_console_\d+)?$/.test(no.getName())) {
   const t = no.getTranslation(); no.setTranslation([t[0], t[1] - 0.27, t[2]]);
 }
+// (6) soleiras de mármore escuro nas passagens entre salas: escondem a emenda dos pisos.
+{
+  const preto = raiz.listMaterials().find((m) => m.getName() === "marmore_preto_placa");
+  const sol = [[-2.33, -1.99, -2.0, 2.0], [-2.33, -2.01, 2.99, 3.69], [-5.47, -4.98, -1.0, 1.0], [-4.45, -2.85, -6.72, -6.23]];
+  const p2 = [], u2 = [], i2 = [];
+  for (const [x0, x1, z0, z1] of sol) {
+    const b = p2.length / 3;
+    for (const [x, z] of [[x0, z0], [x1, z0], [x1, z1], [x0, z1]]) { p2.push(x, 0.026, z); u2.push(x / 2, z / 2); }
+    i2.push(b, b + 2, b + 1, b, b + 3, b + 2);
+  }
+  const pr = doc.createPrimitive().setMaterial(preto)
+    .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(p2)).setBuffer(buf))
+    .setAttribute("TEXCOORD_0", doc.createAccessor().setType("VEC2").setArray(new Float32Array(u2)).setBuffer(buf))
+    .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array(i2)).setBuffer(buf));
+  raiz.listScenes()[0].addChild(doc.createNode("soleiras_pav2").setMesh(doc.createMesh("soleiras_pav2").addPrimitive(pr)));
+}
 await io.write(saida, doc);
 console.log("ok", saida);
