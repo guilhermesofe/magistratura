@@ -272,3 +272,4 @@ Uso pessoal de estudo.
 - Migration 172: boleto do dentista 10/01 e 10/02/2027 (contas, sem repetir). Celular não abre mais sozinho a tela de "Aparecer sobre outros apps" (usuário liga à mão).
 - 18/12: botão "Entrar no museu" no topo de Palácio da memória (abre a Cidade com todas as galerias; antes o museu ficava escondido em "ver todos os jogos").
 - Cidade (museu): câmera inicial calcula a distância para enquadrar todos os prédios (folga 8%).
+- 18/12/2026: galeria Pav II com mármore em todas as paredes e piso uniforme (ferramentas/galeria/gt/pav2_conserta.mjs).

@@ -64,3 +64,8 @@ Atenção: mudar a malha de um objeto assado exige assá-lo de novo (incluir no 
 - Novos scripts: `relevo_faixa.py` (acanto + grade flor-de-lis em relevo 3D, foto `grade-flordelis-hd.jpg`), `relevo_base.py` (friso de medalhões + sofito com rosetas — PROVISÓRIO: o usuário está fazendo um modelo 3D da parte de baixo da cornija), `delacroix.py` e `pinturas.py` (pinturas em alta resolução encaixadas por SIFT: Delacroix, Primavera, Outono, ponta de Cibele), `previa.py`, `vistoria.py`, `vistas_teto.py`.
 - Mãe-Pátria trocada pelo `rodina_volgograd.stl` (concreto claro), junto ao início do Guernica, braço apontando para ele.
 - Falta: assar a luz (Cycles), gerar o `.glb` e trocar no visualizador; Inverno, Verão e Netuno (encaixe fraco); medalhões dos meses.
+
+## Pav II — conserto (18/12/2026)
+`gt/pav2_conserta.mjs <in> <out> piso-pav2.jpg`: troca malha de pav2_mar_o_n1_0/n2_0 pela de n2_1 (mármore),
+remove painéis de concreto de walls.panels.001 dentro do Pav II e cria nó "piso_pav2" (piso cinza uniforme, Y=0.02).
+Pendente: pav2_mar_passagem_o_0 usa material de piso.

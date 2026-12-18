@@ -1,0 +1,55 @@
+// Pavilhão II: (1) os painéis da parede oeste junto à porta de vidro (o_n1_0, o_n2_0) foram assados com a textura de
+// concreto; passam a usar a malha e a textura do painel vizinho de mármore (o_n2_1, mesmo tamanho).
+// (2) piso único em todo o pavilhão (inclusive soleiras), cobrindo os remendos de tons diferentes.
+// Uso: node pav2_conserta.mjs <entrada.glb> <saida.glb> <piso.jpg>
+import { NodeIO } from "@gltf-transform/core";
+import { ALL_EXTENSIONS, KHRMaterialsUnlit } from "@gltf-transform/extensions";
+import { MeshoptDecoder, MeshoptEncoder } from "meshoptimizer";
+import fs from "fs";
+await MeshoptDecoder.ready; await MeshoptEncoder.ready;
+const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ "meshopt.decoder": MeshoptDecoder, "meshopt.encoder": MeshoptEncoder });
+const [entrada, saida, pisoJpg] = process.argv.slice(2);
+const doc = await io.read(entrada);
+const raiz = doc.getRoot(), no = (n) => raiz.listNodes().find((x) => x.getName() === n);
+const bom = no("pav2_mar_o_n2_1");
+for (const n of ["pav2_mar_o_n2_0", "pav2_mar_o_n1_0"]) no(n).setMesh(bom.getMesh());
+
+// (3) painéis de concreto do prédio original que ficaram na frente do mármore dentro do pavilhão: some com eles
+const dentro = (x, y, z) => x > -5.06 && x < -2.25 && z > -6.3 && z < 12.2 && y < 2.95;
+for (const nome of ["walls.panels.001"]) {
+  const nd = no(nome), M = nd.getWorldMatrix();
+  for (const p of nd.getMesh().listPrimitives()) {
+    const P = p.getAttribute("POSITION"), I = p.getIndices(), v = [0, 0, 0], out = [];
+    const w = (i) => { P.getElement(i, v); return [M[0]*v[0]+M[4]*v[1]+M[8]*v[2]+M[12], M[1]*v[0]+M[5]*v[1]+M[9]*v[2]+M[13], M[2]*v[0]+M[6]*v[1]+M[10]*v[2]+M[14]]; };
+    let tirou = 0;
+    for (let t = 0; t < I.getCount(); t += 3) {
+      const a = I.getScalar(t), b = I.getScalar(t + 1), c = I.getScalar(t + 2), A = w(a), B = w(b), C = w(c);
+      if (dentro((A[0]+B[0]+C[0])/3, (A[1]+B[1]+C[1])/3, (A[2]+B[2]+C[2])/3)) { tirou++; continue; }
+      out.push(a, b, c);
+    }
+    I.setArray(P.getCount() > 65535 ? new Uint32Array(out) : new Uint16Array(out));
+    console.log(nome, "triângulos tirados:", tirou);
+  }
+}
+
+const tex = doc.createTexture("piso_pav2").setImage(fs.readFileSync(pisoJpg)).setMimeType("image/jpeg");
+const mat = doc.createMaterial("piso_pav2").setBaseColorTexture(tex).setRoughnessFactor(0.6).setMetallicFactor(0);
+mat.setExtension("KHR_materials_unlit", doc.createExtension(KHRMaterialsUnlit).createUnlit());
+mat.getBaseColorTextureInfo().setWrapS(10497).setWrapT(10497);
+const Y = 0.02, PLACA = 1.2; // 2 placas por repetição da textura
+const ret = [[-5.0, -2.31, -6.25, 12.16], [-2.31, -2.01, -2.0, 2.0], [-2.31, -2.03, 2.99, 3.69], [-5.45, -5.0, -1.0, 1.0], [-4.45, -2.85, -6.7, -6.25]];
+const pos = [], uv = [], idx = [];
+for (const [x0, x1, z0, z1] of ret) {
+  const b = pos.length / 3;
+  for (const [x, z] of [[x0, z0], [x1, z0], [x1, z1], [x0, z1]]) { pos.push(x, Y, z); uv.push(x / (2 * PLACA), z / (2 * PLACA)); }
+  idx.push(b, b + 2, b + 1, b, b + 3, b + 2);
+}
+const buf = raiz.listBuffers()[0];
+const prim = doc.createPrimitive().setMaterial(mat)
+  .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(pos)).setBuffer(buf))
+  .setAttribute("TEXCOORD_0", doc.createAccessor().setType("VEC2").setArray(new Float32Array(uv)).setBuffer(buf))
+  .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array(idx)).setBuffer(buf));
+const n = doc.createNode("piso_pav2").setMesh(doc.createMesh("piso_pav2").addPrimitive(prim));
+raiz.listScenes()[0].addChild(n);
+await io.write(saida, doc);
+console.log("ok", saida);
