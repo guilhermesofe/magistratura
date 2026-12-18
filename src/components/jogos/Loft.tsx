@@ -23,7 +23,7 @@ import { dispositivosDeMaterial, tesesDe, type Jogo, type Material } from "./Are
 // entrada fixa de cada galeria: onde o personagem começa (x, z) e para onde olha (x, z)
 const ENTRADA: Record<string, { pe: [number, number]; olha: [number, number] }> = {
   "galerias/constitucional-1": { pe: [4.4, 8.5], olha: [-2, 8] },
-  "galerias/civil-1": { pe: [4.3, -3.5], olha: [0.3, -3.4] },
+  "galerias/civil-1": { pe: [4.3, -3.5], olha: [1.3, -3.4] },
 };
 // a aula de cada galeria: o botão "Apostila" abre o PDF dela durante a visita
 const AULA_DA_GALERIA: Record<string, { materia: string; curso: string; aula: number }> = {
@@ -55,6 +55,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [questoes, setQuestoes] = useState<QuestaoJogo[]>([]);
   const temConceitos = useRef<(n: string) => boolean>(() => false);
   const leitorAberto = useRef(false);
+  const fecharObraRef = useRef<() => void>(() => {});
   const moverNumero = useRef<(k: number, p: [number, number, number]) => void>(() => {});
   const escolhaPonto = useRef<((p: [number, number, number]) => void) | null>(null);
   const [pedido, setPedido] = useState<{ n: number; t: number } | null>(null);
@@ -474,6 +475,13 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (escolhaPonto.current) { const hp = rc.intersectObjects(malhas, false)[0]; if (hp) { escolhaPonto.current([+hp.point.x.toFixed(3), +hp.point.y.toFixed(3), +hp.point.z.toFixed(3)]); escolhaPonto.current = null; } baixo = null; return; }
         const mk = marcas.length ? rc.intersectObjects(marcas, false)[0] : undefined;
         if (mk) { pedirConceito.current(mk.object.userData.indice as number); baixo = null; return; }
+        // com os números abertos, clicar fora da obra fecha
+        if (foco && obraAtual) {
+          let q: THREE.Object3D | null = rc.intersectObjects(malhas, false)[0]?.object ?? null;
+          while (q && q !== obraAtual) q = q.parent;
+          if (!q) fecharObraRef.current();
+          baixo = null; return;
+        }
         const h = rc.intersectObjects(malhas, false)[0];
         // porta: abre/fecha girando na dobradiça (o objeto "porta_N" tem a origem na dobradiça)
         let pc: THREE.Object3D | null = h ? h.object : null;
@@ -1028,6 +1036,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     salvarConceitos(lista).catch(() => {});
   };
   const fecharObra = () => { setObraAberta(null); setPedido(null); escolhaPonto.current = null; api.current?.focar(null); };
+  fecharObraRef.current = fecharObra;
   return (
     <div className="absolute inset-0 z-10 bg-[#1b2421]">
       <div ref={caixa} className="absolute inset-0" />

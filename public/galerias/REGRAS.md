@@ -116,6 +116,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Pedestal e mármore das esculturas (decisão do usuário)
 - O pedestal é PROPORCIONAL à obra: medido pela base da própria peça (já girada) + 6 cm de folga; nunca muito maior que ela.
-- Estilo de museu: rodapé e tampo escuros com pequena aba, corpo em mármore claro, cerca de 50 cm de altura.
+- Estilo de museu: rodapé e tampo em MÁRMORE PRETO com veios (Nero Marquina, `ferramentas/galeria/civil/marmore-preto.jpg`), com pequena aba; corpo em mármore claro; cerca de 50 cm. Suporte da placa bem fino (1,6 cm), também em mármore preto.
 - Mármore das esculturas: natural, com pátina (branco envelhecido, levemente amarelado, encardido nas dobras), nem branco puro nem bege.
 - A obra fica virada para a porta, de lado o bastante para que, ao entrar, se vejam todos os personagens.

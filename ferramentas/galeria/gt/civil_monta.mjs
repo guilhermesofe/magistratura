@@ -1,17 +1,17 @@
 // Galeria Civil (andar 1): sala vr_gallery_1 + Apolo e Dafne logo na entrada, com placa e spot.
-// uso: node civil_monta.mjs ../civil/vr_gallery_1.glb ../civil/apolo-e-dafne.glb ../civil/apolo-placa.jpg ../../../public/galerias/civil-1.glb ../civil/pedestal-marmore.jpg
+// uso: node civil_monta.mjs ../civil/vr_gallery_1.glb ../civil/apolo-e-dafne.glb ../civil/apolo-placa.jpg ../../../public/galerias/civil-1.glb ../civil/pedestal-marmore.jpg ../civil/marmore-preto.jpg
 import { NodeIO } from "@gltf-transform/core";
 import { ALL_EXTENSIONS, KHRLightsPunctual } from "@gltf-transform/extensions";
 import { mergeDocuments, unpartition } from "@gltf-transform/functions";
 import { MeshoptDecoder, MeshoptEncoder } from "meshoptimizer";
 import fs from "fs";
-const [sala, obra, placa, saida, marmorePed] = process.argv.slice(2);
+const [sala, obra, placa, saida, marmorePed, marmorePreto] = process.argv.slice(2);
 await MeshoptDecoder.ready; await MeshoptEncoder.ready;
 const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ "meshopt.decoder": MeshoptDecoder, "meshopt.encoder": MeshoptEncoder });
 const doc = await io.read(sala), root = doc.getRoot(), cena = root.listScenes()[0], buf = root.listBuffers()[0];
 
 // Obra 100 (sculpture.100): Apolo e Dafne, de frente para quem entra pela porta (lado +x)
-export const OBRA = { x: 0.3, z: -3.4, rot: -150 };
+export const OBRA = { x: 1.3, z: -3.4, rot: -150 };
 const map = mergeDocuments(doc, await io.read(obra));
 const sub = map.get([...map.keys()].find((k) => k.propertyType === "Scene"));
 const pai = doc.createNode("sculpture.100");
@@ -39,7 +39,8 @@ const caixa = (nome, [x0, y0, z0], [x1, y1, z1], mat) => {
     .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint32Array(I)).setBuffer(buf));
   const n = doc.createNode(nome).setMesh(doc.createMesh(nome).addPrimitive(pr)); cena.addChild(n); return n;
 };
-const escuro = doc.createMaterial("pedestal_escuro").setBaseColorFactor([0.09, 0.1, 0.095, 1]).setRoughnessFactor(0.28).setMetallicFactor(0);
+// mármore preto com veios brancos (Nero Marquina), polido
+const escuro = doc.createMaterial("marmore_preto").setBaseColorTexture(doc.createTexture("marmore_preto").setImage(fs.readFileSync(marmorePreto)).setMimeType("image/jpeg")).setRoughnessFactor(0.15).setMetallicFactor(0);
 const claro = doc.createMaterial("pedestal_marmore").setBaseColorTexture(doc.createTexture("pedestal_marmore").setImage(fs.readFileSync(marmorePed)).setMimeType("image/jpeg")).setRoughnessFactor(0.35).setMetallicFactor(0);
 // pedestal de museu em três partes: rodapé escuro, corpo de mármore claro e tampo escuro com aba
 // tamanho pela própria base da obra (girada): o pedestal acompanha a peça, com folga pequena
@@ -61,7 +62,8 @@ pai.setTranslation([OBRA.x, 0.5, OBRA.z]);
 
 // placa de legenda: num suporte preto ao lado da peça (lado da porta, à direita de quem chega)
 const px = OBRA.x + 0.75, pz = OBRA.z + 1.25;
-caixa("placa_obra_100_suporte", [px - 0.03, 0, pz - 0.03], [px + 0.03, 1.0, pz + 0.03], escuro);
+caixa("placa_obra_100_suporte", [px - 0.008, 0, pz - 0.008], [px + 0.008, 1.0, pz + 0.008], escuro);
+caixa("placa_obra_100_base", [px - 0.09, 0, pz - 0.09], [px + 0.09, 0.012, pz + 0.09], escuro);
 const tex = doc.createTexture("placa").setImage(fs.readFileSync(placa)).setMimeType("image/jpeg");
 const mp = doc.createMaterial("placa_obra_100").setBaseColorTexture(tex).setRoughnessFactor(0.8).setMetallicFactor(0);
 const w = 0.36, h = 0.24, y0 = 1.0, y1 = y0 + h * 0.866, dz = h * 0.5; // inclinada 30° para trás, de frente para +x

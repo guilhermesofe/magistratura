@@ -312,3 +312,4 @@ Uso pessoal de estudo.
 - Pedestal proporcional a base da obra (+6 cm); regra gravada em REGRAS.md (pedestal, marmore com patina, obra virada para a porta).
 - Cada numero tem o seu lapis: edita so aquele conceito no proprio painel (texto, ligacao, lugar, zoom). O botao do topo virou 'Acrescentar ou retirar'.
 - Maquete: clicar numa obra leva para a frente dela (caminhar) e abre os conceitos; ao fechar, volta a maquete. Caminhando: ao fechar os numeros, fica de frente para a obra.
+- Civil: obra 1 m mais perto da porta (x 1,3); pedestal e suporte da placa em marmore preto (textura gerada marmore-preto.jpg); suporte fino. Com numeros abertos, clicar fora da obra fecha (sem andar).
