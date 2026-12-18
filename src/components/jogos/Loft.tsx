@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
@@ -96,6 +96,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [avisoApostila, setAvisoApostila] = useState("");
   const aulaGaleria = AULA_DA_GALERIA[arquivo];
   leitorAberto.current = !!apostila;
+  // função estável: a galeria redesenha sempre e, sem isso, a apostila recarregava
+  const carregarApostila = useCallback(() => (apostila ? lerArquivo(apostila) : Promise.reject("sem apostila")), [apostila]);
   const abrirApostila = async () => {
     try {
       const a = aulaGaleria, lista = (await listarPdfsDaBiblioteca()).filter((p) => p.materia === a.materia && p.curso === a.curso && p.aula === a.aula);
@@ -984,10 +986,12 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         </div>
       )}
       {avisoApostila && <div className="absolute right-4 top-16 rounded-lg bg-[#0f1f1a]/90 px-3 py-2 text-sm text-[#eef3ee]">{avisoApostila}</div>}
-      {apostila && (
+      {apostila && (<>
+        {/* a apostila ocupa a metade direita: a galeria continua visível e usável à esquerda */}
+        <style>{"[data-leitor]{left:50% !important;box-shadow:-8px 0 24px rgba(0,0,0,.35)}"}</style>
         <Leitor arquivo={apostila} titulo={[apostila.materia, apostila.curso, apostila.aula != null ? `Aula ${apostila.aula}` : null, apostila.titulo].filter(Boolean).join(" · ")}
-          carregar={() => lerArquivo(apostila)} onFechar={() => setApostila(null)} />
-      )}
+          carregar={carregarApostila} onFechar={() => setApostila(null)} />
+      </>)}
     </div>
   );
 }
