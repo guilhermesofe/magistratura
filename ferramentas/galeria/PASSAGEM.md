@@ -76,3 +76,4 @@ Piso: placas 1,65 x 3,3 m com friso fino escuro de 2 px (igual floor_tiles).
 (6) soleiras de mármore preto (marmore_preto_placa) nas 4 passagens do Pav II, escondendo a emenda dos pisos.
 (7) Padrão: todas as paredes internas (walls.001, walls.panels.001, walls.002, corr_par_*, parede_*, portas) com o mármore americano;
 pisos (floor_tiles, corr_piso, passagem_social_piso, porta_ext_*_piso) com o cinza. Normais calculadas dos triângulos (malhas assadas não têm NORMAL).
+(8) Vidro das portas para fora (glass_porta_oeste/norte + glass_porta_corredor em x=20.9) com o material do modelo porta-vidro.glb.

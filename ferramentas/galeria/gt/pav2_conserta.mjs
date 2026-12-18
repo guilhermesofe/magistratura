@@ -117,5 +117,18 @@ for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|c
     }
   }
 }
+// (8) PORTAS PARA FORA: vidro do modelo public/modelos/portas/porta-vidro.glb (cor verde-azulada, transparente).
+{
+  const vidro = doc.createMaterial("porta_vidro").setBaseColorFactor([0.1932, 0.2856, 0.2986, 0.35])
+    .setAlphaMode("BLEND").setDoubleSided(true).setMetallicFactor(0).setRoughnessFactor(0.05);
+  for (const no of raiz.listNodes()) if (/^glass_porta_(oeste|norte)$/.test(no.getName()))
+    for (const pr of no.getMesh().listPrimitives()) pr.setMaterial(vidro);
+  // fim do corredor (x = 20.9), que dava direto para fora
+  const q = [[20.9, 0, -1.7], [20.9, 0, 1.7], [20.9, 3.2, 1.7], [20.9, 3.2, -1.7]];
+  const pr = doc.createPrimitive().setMaterial(vidro)
+    .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(q.flat())).setBuffer(buf))
+    .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array([0, 1, 2, 0, 2, 3])).setBuffer(buf));
+  raiz.listScenes()[0].addChild(doc.createNode("glass_porta_corredor").setMesh(doc.createMesh("glass_porta_corredor").addPrimitive(pr)));
+}
 await io.write(saida, doc);
 console.log("ok", saida);
