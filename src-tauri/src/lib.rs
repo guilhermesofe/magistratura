@@ -1051,6 +1051,10 @@ pub fn run() {
     tauri::Builder::default()
         .setup(|app| {
             use tauri::Manager;
+            // A janela nasce escondida e a tela mostra quando estiver desenhada; isto é só a garantia se o aviso falhar
+            if let Some(j) = app.get_webview_window("main") {
+                std::thread::spawn(move || { std::thread::sleep(std::time::Duration::from_secs(90)); let _ = j.show(); });
+            }
             let lista = migrations();
             let pares: Vec<(i64, &str)> = lista.iter().map(|m| (m.version, m.sql)).collect();
             for dir in [app.path().app_config_dir(), app.path().app_data_dir()].into_iter().flatten() {

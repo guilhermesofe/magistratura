@@ -44,7 +44,7 @@ $tm.Add_Tick({
   else { $pct = 90 * (1 - [Math]::Exp(-$s / 60)); $m.Text = $(if ($s -lt 20) { "Atualizando..." } else { "Preparando o programa..." }) }
   $barra.Width = [int](3 * $pct)
   $f.TopMost = $true; $f.BringToFront()
-  if (($script:visto -and $s - $script:visto -gt 1) -or $s -gt 900) { $tm.Stop(); $f.Close() }
+  if (($script:visto -and $s - $script:visto -gt 0.5) -or $s -gt 900) { $tm.Stop(); $f.Close() }
 })
 $tm.Start()
 [Windows.Forms.Application]::Run($f)

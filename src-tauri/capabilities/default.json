@@ -5,6 +5,8 @@
   "windows": ["main", "vademecum", "mapajuris"],
   "permissions": [
     "core:default",
+    "core:window:allow-show",
+    "core:window:allow-set-focus",
     "sql:default",
     "sql:allow-execute",
     "opener:default",

@@ -22,5 +22,8 @@ import("@tauri-apps/api/core").then(({ invoke }) => {
   for (const id of ["g7", "dizer", "qconcursos"]) invoke("fechar_painel_site", { id }).catch(() => {});
 });
 
-// Ao-vivo: avisa a tela de carregamento que o app já está desenhado
-if (import.meta.env.DEV) setTimeout(() => fetch("/__prumo_pronto").catch(() => {}), 800);
+// A janela principal nasce escondida: só aparece já desenhada (sem tela branca). No ao-vivo, avisa a tela de carregamento.
+setTimeout(() => {
+  if (!window.location.hash) import("@tauri-apps/api/window").then(({ getCurrentWindow }) => { const j = getCurrentWindow(); j.show().then(() => j.setFocus()).catch(() => {}); }).catch(() => {});
+  if (import.meta.env.DEV) fetch("/__prumo_pronto").catch(() => {});
+}, 800);
