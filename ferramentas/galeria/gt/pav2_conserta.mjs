@@ -56,7 +56,7 @@ raiz.listScenes()[0].addChild(n);
 const marmore = raiz.listMaterials().find((m) => m.getName() === "portal_marmore_marbury_rev");
 for (const no of raiz.listNodes()) {
   const nome = no.getName();
-  if (!/^pav2_mar_(?!faixa)|^passagem_social_lado_/.test(nome) || !no.getMesh()) continue;
+  if (!/^pav2_mar_|^passagem_social_lado_/.test(nome) || !no.getMesh()) continue;
   const malha = no.getMesh().clone(); no.setMesh(malha);
   const w = no.getWorldMatrix();
   for (const pr of malha.listPrimitives()) {
@@ -69,15 +69,7 @@ for (const no of raiz.listNodes()) {
     pr.setAttribute("TEXCOORD_0", acc).setMaterial(marmore);
   }
 }
-// (5) a cornija das laterais desce 0,27 m: passa a apoiar no topo do mármore (2,85 m), sem a faixa cinza embaixo.
-for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|cimalha_o|cimalha_l)(_console_\d+)?$/.test(no.getName())) {
-  const t = no.getTranslation(); no.setTranslation([t[0], t[1] - 0.27, t[2]]);
-}
-// (5b) a faixa que sobrou entre a cornija (topo 3,43 m) e a borda da pintura (~3,73 m) recebe uma 2ª faixa do friso
-for (const nome of ["portal_cornija_o", "portal_cornija_l"]) {
-  const orig = no(nome); const c = doc.createNode(nome + "_faixa2").setMesh(orig.getMesh()).setRotation(orig.getRotation()).setScale(orig.getScale());
-  const t = orig.getTranslation(); c.setTranslation([t[0], t[1] + 0.58, t[2]]); (orig.getParentNode() || raiz.listScenes()[0]).addChild(c);
-}
+// (5) cornija no lugar original (encostada na pintura, como na Galerie d'Apollon do Louvre): o mármore sobe até ela.
 // (6) soleiras de mármore escuro nas passagens entre salas: escondem a emenda dos pisos.
 {
   const preto = raiz.listMaterials().find((m) => m.getName() === "marmore_preto_placa");

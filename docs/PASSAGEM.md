@@ -276,7 +276,7 @@ Uso pessoal de estudo.
 - 18/12/2026: TUDO PASSA A SER NO MAIN. Juntados os branches claude/jolly-mccarthy (Mosaico) e main (apostilas → prumo/apostilas).
   ao-vivo.bat, instalar.bat e o CI do celular agora usam `main`. Instalador Windows só roda manual (o usuário usa o ao-vivo).
   Piso do Pav II com a textura das placas das outras salas.
-- 18/12/2026: Pav II com o mármore da parede da Constituição americana e cornija descida até o topo do mármore.
+- 18/12/2026: Pav II com o mármore da parede da Constituição americana; cornija no lugar original (sob a pintura), mármore sobe até ela.
 - 18/12/2026: Pav II com frisos finos no piso e soleiras de mármore preto nas passagens.
 - 18/12/2026: Constitucional inteiro com mármore americano nas paredes e piso cinza único. Padrão registrado em public/galerias/REGRAS.md (arquitetura congelada).
 - 18/12/2026: portas para fora com vidro do modelo public/modelos/portas/porta-vidro.glb.

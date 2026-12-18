@@ -85,3 +85,6 @@ Fotos em ferramentas/galeria/vista-constitucional/ (nx px nz pz ny py), feitas c
 (5b) 2ª faixa do friso (portal_cornija_o/l_faixa2, +0,58 m) cobre o vão cinza entre a cornija e a pintura do teto.
 (9b) terraco_laje é chão de salas do Pav I: fica (com piso cinza), cortada só fora das salas. Caixa "dentro" do Pav I: x -2.35..11.85, z -3.65..10.1.
 Vidros dos vãos do Pav I com sobra, logo atrás da face externa (norte z=-3.63; leste x=11.83, até 5,2 m).
+REVISÃO (5): pelo modelo da Galerie d'Apollon (Louvre) a cornija fica encostada na pintura do teto (3,12–3,70 m, lugar original).
+Desfeitos a descida de 0,27 m e a 2ª faixa; as faixas pav2_mar_faixa_* (2,85–4,45) agora são de mármore, então o mármore sobe até a cornija.
+O friso já é foto da cornija real (com mísulas); os consoles 3D ficam onde estavam.
