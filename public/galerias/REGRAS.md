@@ -103,7 +103,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
   na escala certa, sem emendas nem duplicações com o que já está no escaneamento. Fora do teto vale a regra geral (3D).
 
 ## PADRÃO FIXO DE ARQUITETURA (decidido em 18/12/2026 — não mexer mais)
-- Cada galeria tem UM padrão de parede e o piso é SEMPRE o cinza (`ferramentas/galeria/piso-pav2.jpg`, placas 1,65 x 3,3 m, friso fino).
+- Cada galeria tem UM padrão de parede e usa o PISO DO PRÓPRIO MODELO, igual em todas as salas dela (Constitucional: o cinza das salas, `ferramentas/galeria/piso-pav2.jpg`, placas 1,65 x 3,3 m, friso fino).
 - Constitucional: todas as paredes internas com o mármore claro da parede da Constituição dos EUA (`portal_marmore_marbury_rev`).
 - Soleira de mármore preto nas passagens entre salas.
 - Arquitetura está CONGELADA: o tempo vai para as OBRAS. Ideias visuais vão para uma lista "depois".
@@ -112,4 +112,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Parede de cada galeria
 - Constitucional: mármore claro da parede da Constituição dos EUA.
-- Civil: parede branca lisa do modelo vr_gallery_1, trilhos de luz. Piso de MADEIRA (exceção à regra do piso cinza, decidida pelo usuário). Arquivo: `civil-1.glb`.
+- Civil: parede branca lisa do modelo vr_gallery_1, trilhos de luz. Piso de madeira (o do próprio modelo). Arquivo: `civil-1.glb`.
