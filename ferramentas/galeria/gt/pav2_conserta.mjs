@@ -69,6 +69,12 @@ for (const no of raiz.listNodes()) {
     pr.setAttribute("TEXCOORD_0", acc).setMaterial(marmore);
   }
 }
+// (5a) o teto pintado era 22 cm mais estreito que a sala (2,47 x 2,69 m): alarga em x até encostar nas paredes.
+for (const nm of ["portal_teto_apollon", "portal_teto_apollon_fundo"]) {
+  const n = no(nm); if (!n) continue; const k = 2.69 / 2.47, cx = -3.655;
+  const t = n.getTranslation(), sc = n.getScale();
+  n.setScale([sc[0] * k, sc[1], sc[2]]).setTranslation([cx + (t[0] - cx) * k, t[1], t[2]]);
+}
 // (5) cornija no lugar original (encostada na pintura, como na Galerie d'Apollon do Louvre): o mármore sobe até ela.
 // (6) soleiras de mármore escuro nas passagens entre salas: escondem a emenda dos pisos.
 {

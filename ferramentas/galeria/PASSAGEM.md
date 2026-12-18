@@ -88,3 +88,4 @@ Vidros dos vãos do Pav I com sobra, logo atrás da face externa (norte z=-3.63;
 REVISÃO (5): pelo modelo da Galerie d'Apollon (Louvre) a cornija fica encostada na pintura do teto (3,12–3,70 m, lugar original).
 Desfeitos a descida de 0,27 m e a 2ª faixa; as faixas pav2_mar_faixa_* (2,85–4,45) agora são de mármore, então o mármore sobe até a cornija.
 O friso já é foto da cornija real (com mísulas); os consoles 3D ficam onde estavam.
+(5a) teto pintado (portal_teto_apollon e _fundo) alargado em x por 2,69/2,47 em torno de x=-3,655: agora encosta nas paredes; esculturas ficam sobre a cornija.
