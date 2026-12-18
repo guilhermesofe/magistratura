@@ -17,7 +17,7 @@ git fetch origin %RAMO%
 REM Se a copia local divergiu (download interrompido etc.), guarda qualquer alteracao local e alinha com o GitHub
 git merge-base --is-ancestor HEAD origin/%RAMO% || (git stash push -u -m "ao-vivo: guardado automaticamente" & git checkout -B %RAMO% origin/%RAMO%)
 git checkout %RAMO% 2>nul || git checkout -B %RAMO% origin/%RAMO%
-git pull --ff-only origin %RAMO%
+git pull --ff-only origin %RAMO% || (git stash push -u -m "ao-vivo: guardado automaticamente" & git pull --ff-only origin %RAMO%)
 git lfs pull
 call npm install >nul 2>&1
 if "%1"=="oculto" (start "" /b cmd /c npm run tauri dev) else (start "Prumo" cmd /k npm run tauri dev)
@@ -25,6 +25,6 @@ if "%1"=="oculto" (start "" /b cmd /c npm run tauri dev) else (start "Prumo" cmd
 timeout /t 30 /nobreak >nul
 if exist ".git\index.lock" del /f ".git\index.lock"
 git checkout -- src-tauri/Cargo.lock 2>nul
-git pull --ff-only -q origin %RAMO%
+git pull --ff-only -q origin %RAMO% || (git stash push -u -q -m "ao-vivo: guardado automaticamente" & git pull --ff-only -q origin %RAMO%)
 git lfs pull || (if exist ".git\index.lock" del /f ".git\index.lock" & git lfs pull)
 goto loop

@@ -288,3 +288,4 @@ Uso pessoal de estudo.
 - Leitor: popup do (i) agora abre fora do cartão (portal, posição fixa); não fica mais cortado.
 - Galeria: GLB carregado com ?v= no modo dev (sem cache velho); ao-vivo repete git lfs pull se falhar.
 - ao-vivo sem prompt: scripts/Prumo.vbs abre ao-vivo.bat oculto; ao-vivo.bat cria atalho 'Prumo' na Area de Trabalho com icone.
+- ao-vivo: se o pull falhar por alteracao local, guarda (stash) e puxa de novo.
