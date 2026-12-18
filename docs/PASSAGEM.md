@@ -304,3 +304,4 @@ Uso pessoal de estudo.
 - Apostila na galeria abre na metade direita (galeria segue visivel); carregar estavel (useCallback).
 - Clique na obra: nomes chegam sem ponto (sculpture100) — regex corrigida. Números (sprites) presos na obra, um por conceito; clicar vai ao conceito.
 - Conceitos editaveis no app (botao Editar no painel da obra): escrever, acrescentar, retirar, zoom; salvos na preferencia galeria.conceitos.<galeria> e substituem os do obras.json por obra. Apostila aberta: galeria encolhe para a metade esquerda.
+- Editor de conceitos: '📍 Escolher o lugar do numero' -> proximo clique na obra grava o ponto (superficie: true, numero colado na peca).

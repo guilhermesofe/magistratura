@@ -1,15 +1,15 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Pause, Pencil, Play, Plus, Trash2, X } from "lucide-react";
 
-export interface Conceito { id: string; numero: number; titulo: string; nota: string; ligacao?: string; ponto?: [number, number, number]; dist?: number }
+export interface Conceito { id: string; numero: number; titulo: string; nota: string; ligacao?: string; ponto?: [number, number, number]; dist?: number; superficie?: boolean }
 
 /** Tempo de leitura: 8 s + ~65 ms por letra (texto longo fica mais tempo). */
 export const tempoDe = (c: Conceito) => Math.min(90000, 8000 + c.nota.length * 65);
 
 /** Os conceitos de uma obra, um após o outro: passa sozinho no tempo de leitura; pausa, volta e avança (botões, ← → e espaço). */
-export default function ConceitosObra({ itens, sobre, todos, pedido, onFoco, onFechar, onSalvar }: { itens: Conceito[]; sobre?: Conceito; todos: Conceito[]; pedido?: { n: number; t: number } | null; onFoco: (c: Conceito, i: number) => void; onFechar: () => void; onSalvar: (l: Conceito[]) => Promise<void> }) {
+export default function ConceitosObra({ itens, sobre, todos, pedido, onFoco, onFechar, onSalvar, pedirPonto }: { itens: Conceito[]; sobre?: Conceito; todos: Conceito[]; pedido?: { n: number; t: number } | null; onFoco: (c: Conceito, i: number) => void; onFechar: () => void; onSalvar: (l: Conceito[]) => Promise<void>; pedirPonto: (cb: ((p: [number, number, number]) => void) | null) => void }) {
   const [editando, setEditando] = useState(false);
-  if (editando) return <EditarConceitos todos={todos} onCancelar={() => setEditando(false)} onSalvar={async (l) => { await onSalvar(l); setEditando(false); }} />;
+  if (editando) return <EditarConceitos todos={todos} pedirPonto={pedirPonto} onCancelar={() => { pedirPonto(null); setEditando(false); }} onSalvar={async (l) => { await onSalvar(l); setEditando(false); }} />;
   return <Mostrar itens={itens} sobre={sobre} pedido={pedido} onFoco={onFoco} onFechar={onFechar} onEditar={() => setEditando(true)} />;
 }
 
@@ -84,7 +84,13 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, onEditar }: { itens: 
 const DIST = [{ r: "Perto", d: 1 }, { r: "Médio", d: 1.8 }, { r: "Obra inteira", d: 3.4 }];
 
 /** Editor: você escreve os números e conceitos da obra, acrescenta e retira. O nº 0 é "A obra" (fica fora da sequência). */
-function EditarConceitos({ todos, onCancelar, onSalvar }: { todos: Conceito[]; onCancelar: () => void; onSalvar: (l: Conceito[]) => Promise<void> }) {
+function EditarConceitos({ todos, pedirPonto, onCancelar, onSalvar }: { todos: Conceito[]; pedirPonto: (cb: ((p: [number, number, number]) => void) | null) => void; onCancelar: () => void; onSalvar: (l: Conceito[]) => Promise<void> }) {
+  const [escolhendo, setEscolhendo] = useState<number | null>(null);
+  const escolher = (k: number) => {
+    if (escolhendo === k) { setEscolhendo(null); pedirPonto(null); return; }
+    setEscolhendo(k);
+    pedirPonto((p) => { mudar(k, { ponto: p, superficie: true }); setEscolhendo(null); });
+  };
   const [lista, setLista] = useState<Conceito[]>(() => todos.map((c) => ({ ...c })));
   const [salvando, setSalvando] = useState(false);
   const mudar = (k: number, m: Partial<Conceito>) => setLista((l) => l.map((c, j) => (j === k ? { ...c, ...m } : c)));
@@ -122,6 +128,9 @@ function EditarConceitos({ todos, onCancelar, onSalvar }: { todos: Conceito[]; o
             <textarea value={c.nota} onChange={(e) => mudar(k, { nota: e.target.value })} rows={4} placeholder="O conceito" className={`${campo} mt-1`} />
             {c.numero !== 0 && <>
               <textarea value={c.ligacao ?? ""} onChange={(e) => mudar(k, { ligacao: e.target.value })} rows={2} placeholder="Como a obra se liga a este conceito" className={`${campo} mt-1`} />
+              <button onClick={() => escolher(k)} className={`mt-1 w-full rounded-md px-2 py-1 text-left text-xs ${escolhendo === k ? "bg-[#e2b553] text-[#0f1f1a]" : "border border-white/15 hover:border-[#e2b553]"}`}>
+                {escolhendo === k ? "Agora clique na obra, no lugar do número… (clique aqui para cancelar)" : c.superficie ? "📍 Número no lugar escolhido · mudar lugar" : "📍 Escolher o lugar do número na obra"}
+              </button>
               <div className="mt-1 flex items-center gap-1 text-xs text-white/70">Zoom:
                 {DIST.map((o) => <button key={o.r} onClick={() => mudar(k, { dist: o.d })} className={`rounded px-2 py-0.5 ${Math.abs((c.dist ?? 1.8) - o.d) < 0.3 ? "bg-[#e2b553] text-[#0f1f1a]" : "hover:bg-white/10"}`}>{o.r}</button>)}
               </div>

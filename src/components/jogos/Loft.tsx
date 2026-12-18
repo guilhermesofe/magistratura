@@ -55,6 +55,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [questoes, setQuestoes] = useState<QuestaoJogo[]>([]);
   const temConceitos = useRef<(n: string) => boolean>(() => false);
   const leitorAberto = useRef(false);
+  const escolhaPonto = useRef<((p: [number, number, number]) => void) | null>(null);
   const [pedido, setPedido] = useState<{ n: number; t: number } | null>(null);
   const pedirConceito = useRef<(n: number) => void>(() => {});
   pedirConceito.current = (n) => setPedido({ n, t: Date.now() });
@@ -97,7 +98,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [pronto, setPronto] = useState(false);
   const [erro, setErro] = useState("");
   const [modo, setModo] = useState<"maquete" | "dentro">("maquete");
-  const api = useRef<{ modo: (m: "maquete" | "dentro") => void; marcar: (l: { numero: number; ponto: [number, number, number] }[], atual: number) => void; focar: (p: [number, number, number] | null, dist?: number) => void } | null>(null);
+  const api = useRef<{ modo: (m: "maquete" | "dentro") => void; marcar: (l: { numero: number; ponto: [number, number, number]; superficie?: boolean }[], atual: number) => void; focar: (p: [number, number, number] | null, dist?: number) => void } | null>(null);
   // obra clicada (número da obra, ex.: "100"): os conceitos dela passam um a um
   const [obraAberta, setObraAberta] = useState<string | null>(null);
   const [apostila, setApostila] = useState<PdfDaBiblioteca | null>(null);
@@ -410,6 +411,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         const r = tela.getBoundingClientRect();
         rc.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam); rc.far = 60;
         // número na obra: vai direto ao conceito
+        // escolhendo o lugar de um número: o clique na obra marca o ponto
+        if (escolhaPonto.current) { const hp = rc.intersectObjects(malhas, false)[0]; if (hp) { escolhaPonto.current([+hp.point.x.toFixed(3), +hp.point.y.toFixed(3), +hp.point.z.toFixed(3)]); escolhaPonto.current = null; } baixo = null; return; }
         const mk = marcas.length ? rc.intersectObjects(marcas, false)[0] : undefined;
         if (mk) { pedirConceito.current(mk.object.userData.indice as number); baixo = null; return; }
         const h = rc.intersectObjects(malhas, false)[0];
@@ -834,7 +837,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       limparMarcas();
       lista.forEach((m, k) => {
         const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texNumero(m.numero, k === atual), depthTest: false, transparent: true }));
-        sp.position.set(...m.ponto).addScaledVector(dirFoco, 0.45); sp.scale.setScalar(k === atual ? 0.17 : 0.13); sp.renderOrder = 999; sp.userData.indice = k;
+        sp.position.set(...m.ponto).addScaledVector(dirFoco, m.superficie ? 0.05 : 0.45); sp.scale.setScalar(k === atual ? 0.17 : 0.13); sp.renderOrder = 999; sp.userData.indice = k;
         cena.add(sp); marcas.push(sp);
       });
       desenhar();
@@ -954,16 +957,16 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     meus[n] = nova; await salvarPreferencia(chave, JSON.stringify(meus));
     setObras((o) => [...o.filter((x) => x.id.split("-")[0] !== n), ...nova]);
   };
-  const fecharObra = () => { setObraAberta(null); setPedido(null); api.current?.focar(null); };
+  const fecharObra = () => { setObraAberta(null); setPedido(null); escolhaPonto.current = null; api.current?.focar(null); };
   return (
     // com a apostila aberta, a galeria ocupa a metade esquerda da janela e a apostila a direita (lado a lado, sem cobrir a obra)
     <div className={apostila ? "fixed inset-y-0 left-0 z-40 w-1/2 bg-[#1b2421]" : "absolute inset-0 z-10 bg-[#1b2421]"}>
       <div ref={caixa} className="absolute inset-0" />
       {conceitos.length > 0 && modo === "dentro" && (
         <ConceitosObra key={obraAberta} itens={conceitos} sobre={sobreObra} todos={daObra} onFechar={fecharObra}
-          pedido={pedido} onSalvar={salvarConceitos} onFoco={(c, k) => {
+          pedido={pedido} onSalvar={salvarConceitos} pedirPonto={(cb) => { escolhaPonto.current = cb; }} onFoco={(c, k) => {
             if (c.ponto) api.current?.focar(c.ponto, c.dist);
-            api.current?.marcar(conceitos.filter((x) => x.ponto).map((x) => ({ numero: x.numero, ponto: x.ponto! })), k);
+            api.current?.marcar(conceitos.filter((x) => x.ponto).map((x) => ({ numero: x.numero, ponto: x.ponto!, superficie: x.superficie })), k);
           }} />
       )}
       {!pronto && !erro && (
