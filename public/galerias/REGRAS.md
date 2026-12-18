@@ -113,3 +113,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 ## Parede de cada galeria
 - Constitucional: mármore claro da parede da Constituição dos EUA.
 - Civil: parede branca lisa do modelo vr_gallery_1, trilhos de luz. Piso de madeira (o do próprio modelo). Arquivo: `civil-1.glb`.
+
+## Pedestal e mármore das esculturas (decisão do usuário)
+- O pedestal é PROPORCIONAL à obra: medido pela base da própria peça (já girada) + 6 cm de folga; nunca muito maior que ela.
+- Estilo de museu: rodapé e tampo escuros com pequena aba, corpo em mármore claro, cerca de 50 cm de altura.
+- Mármore das esculturas: natural, com pátina (branco envelhecido, levemente amarelado, encardido nas dobras), nem branco puro nem bege.
+- A obra fica virada para a porta, de lado o bastante para que, ao entrar, se vejam todos os personagens.

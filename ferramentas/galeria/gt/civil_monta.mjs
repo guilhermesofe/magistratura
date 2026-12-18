@@ -42,11 +42,21 @@ const caixa = (nome, [x0, y0, z0], [x1, y1, z1], mat) => {
 const escuro = doc.createMaterial("pedestal_escuro").setBaseColorFactor([0.09, 0.1, 0.095, 1]).setRoughnessFactor(0.28).setMetallicFactor(0);
 const claro = doc.createMaterial("pedestal_marmore").setBaseColorTexture(doc.createTexture("pedestal_marmore").setImage(fs.readFileSync(marmorePed)).setMimeType("image/jpeg")).setRoughnessFactor(0.35).setMetallicFactor(0);
 // pedestal de museu em três partes: rodapé escuro, corpo de mármore claro e tampo escuro com aba
-const PX = OBRA.x, PZ = OBRA.z, R = (a, y0, y1, m, nome) => caixa(nome, [PX - a, y0, PZ - a], [PX + a, y1, PZ + a], m);
-R(0.95, 0, 0.08, escuro, "pedestal_obra_100_rodape");
-R(0.88, 0.08, 0.11, escuro, "pedestal_obra_100_friso");
-R(0.82, 0.11, 0.44, claro, "pedestal_obra_100_corpo");
-R(0.88, 0.44, 0.50, escuro, "pedestal_obra_100_tampo");
+// tamanho pela própria base da obra (girada): o pedestal acompanha a peça, com folga pequena
+let bx0 = 1e9, bx1 = -1e9, bz0 = 1e9, bz1 = -1e9;
+for (const c of pai.listChildren()) for (const p of c.getMesh().listPrimitives()) {
+  const A = p.getAttribute("POSITION"), v = [];
+  for (let i = 0; i < A.getCount(); i++) { A.getElement(i, v); if (v[1] > 0.3) continue;
+    const x = v[0] * Math.cos(a) + v[2] * Math.sin(a), z = -v[0] * Math.sin(a) + v[2] * Math.cos(a);
+    bx0 = Math.min(bx0, x); bx1 = Math.max(bx1, x); bz0 = Math.min(bz0, z); bz1 = Math.max(bz1, z); }
+}
+const PX = OBRA.x + (bx0 + bx1) / 2, PZ = OBRA.z + (bz0 + bz1) / 2, HX = (bx1 - bx0) / 2 + 0.06, HZ = (bz1 - bz0) / 2 + 0.06;
+console.log("base da obra", (bx1 - bx0).toFixed(2), "x", (bz1 - bz0).toFixed(2));
+const R = (m0, y0, y1, m, nome) => caixa(nome, [PX - HX - m0, y0, PZ - HZ - m0], [PX + HX + m0, y1, PZ + HZ + m0], m);
+R(0.07, 0, 0.06, escuro, "pedestal_obra_100_rodape");
+R(0.03, 0.06, 0.08, escuro, "pedestal_obra_100_friso");
+R(0, 0.08, 0.44, claro, "pedestal_obra_100_corpo");
+R(0.03, 0.44, 0.50, escuro, "pedestal_obra_100_tampo");
 pai.setTranslation([OBRA.x, 0.5, OBRA.z]);
 
 // placa de legenda: num suporte preto ao lado da peça (lado da porta, à direita de quem chega)
