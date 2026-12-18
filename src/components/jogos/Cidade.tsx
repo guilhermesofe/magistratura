@@ -119,8 +119,16 @@ export default function Cidade({ m }: { m: Material; onFim?: (e: number, xp: num
         const dest = b.userData.destino as Destino | null;
         if (dest) { const f = faixa(dest.nome.replace(/^Direito (d[aoe]s? )?/, "").replace(/^Processual /, "Proc. ")); f.position.set(b.position.x, lista.chao + p.h + 5, b.position.z); cena.add(f); }
       }
-      const bb = new THREE.Box3().setFromObject(gltf.scene), c = bb.getCenter(new THREE.Vector3()), s = bb.getSize(new THREE.Vector3());
-      inicio = { alvo: c.clone().setY(lista.chao), cam: c.clone().add(new THREE.Vector3(s.x * 0.45, Math.max(s.x, s.z) * 0.55, s.z * 0.9).multiplyScalar(1.7).clampLength(0, 950)) };
+      const bb = new THREE.Box3().setFromObject(gltf.scene), s = bb.getSize(new THREE.Vector3());
+      // Enquadra todos os prédios: distância que faz caber o conjunto na tela, com uma folga pequena
+      const pb = new THREE.Box3();
+      for (const p of lista.predios) { pb.expandByPoint(new THREE.Vector3(p.x0, lista.chao, p.z0)); pb.expandByPoint(new THREE.Vector3(p.x1, lista.chao + p.h, p.z1)); }
+      const caixa = pb.isEmpty() ? bb : pb;
+      const centro = caixa.getCenter(new THREE.Vector3()), raioP = caixa.getSize(new THREE.Vector3()).length() / 2;
+      const el = renderer.domElement, aspecto = el.clientWidth && el.clientHeight ? el.clientWidth / el.clientHeight : 16 / 9;
+      const meioV = THREE.MathUtils.degToRad(cam.fov / 2), meioH = Math.atan(Math.tan(meioV) * aspecto);
+      const dist = THREE.MathUtils.clamp((raioP * 1.08) / Math.sin(Math.min(meioV, meioH)), ctl.minDistance, ctl.maxDistance);
+      inicio = { alvo: centro.clone().setY(lista.chao), cam: centro.clone().setY(lista.chao).add(new THREE.Vector3(s.x * 0.45, Math.max(s.x, s.z) * 0.55, s.z * 0.9).setLength(dist)) };
       ctl.target.copy(inicio.alvo); cam.position.copy(inicio.cam); ctl.update();
       if (import.meta.env.DEV) Object.assign(window, { __cidade: { cena, cam, alvos, ctl, renderer } });
       setPronta(true); desenhar();
