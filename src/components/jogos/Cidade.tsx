@@ -120,7 +120,7 @@ export default function Cidade({ m }: { m: Material; onFim?: (e: number, xp: num
         if (dest) { const f = faixa(dest.nome.replace(/^Direito (d[aoe]s? )?/, "").replace(/^Processual /, "Proc. ")); f.position.set(b.position.x, lista.chao + p.h + 5, b.position.z); cena.add(f); }
       }
       const bb = new THREE.Box3().setFromObject(gltf.scene), c = bb.getCenter(new THREE.Vector3()), s = bb.getSize(new THREE.Vector3());
-      inicio = { alvo: c.clone().setY(lista.chao), cam: c.clone().add(new THREE.Vector3(s.x * 0.45, Math.max(s.x, s.z) * 0.55, s.z * 0.9)) };
+      inicio = { alvo: c.clone().setY(lista.chao), cam: c.clone().add(new THREE.Vector3(s.x * 0.45, Math.max(s.x, s.z) * 0.55, s.z * 0.9).multiplyScalar(1.7).clampLength(0, 950)) };
       ctl.target.copy(inicio.alvo); cam.position.copy(inicio.cam); ctl.update();
       if (import.meta.env.DEV) Object.assign(window, { __cidade: { cena, cam, alvos, ctl, renderer } });
       setPronta(true); desenhar();

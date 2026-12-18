@@ -271,3 +271,4 @@ Uso pessoal de estudo.
 - Celular: faixa discreta por cima de todos os apps durante a sessão (android-extra/PrumoSessao.kt: alarme → serviço em primeiro plano + janela TYPE_APPLICATION_OVERLAY, pílula vinho 12sp no topo). Sessões vão no prumo-widget.json (`sessoes`). Pede "Aparecer sobre outros apps" 1 vez ao abrir. Celular usa horário padrão se o PC ainda não mandou as sessões.
 - Migration 172: boleto do dentista 10/01 e 10/02/2027 (contas, sem repetir). Celular não abre mais sozinho a tela de "Aparecer sobre outros apps" (usuário liga à mão).
 - 18/12: botão "Entrar no museu" no topo de Palácio da memória (abre a Cidade com todas as galerias; antes o museu ficava escondido em "ver todos os jogos").
+- Cidade (museu): câmera inicial 1,7× mais longe.
