@@ -2,7 +2,7 @@
  {
   "id": "100-0",
   "numero": 0,
-  "pavilhao": "Pavilhão I · Da pessoa natural",
+  "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva",
   "titulo": "A obra: Apolo e Dafne (Bernini)",
   "ponto": [
    0.3,
@@ -10,46 +10,46 @@
    -3.4
   ],
   "dist": 3.4,
-  "nota": "O mito: atingido por uma flecha de ouro de Eros, Apolo persegue obsessivamente a ninfa Dafne, que fora atingida por uma flecha de chumbo, a da repulsa ao amor. Sem saída às margens do rio, Dafne pede socorro ao pai, o deus-rio Peneu, que a transforma em um loureiro no exato instante em que Apolo a toca.\n\nPor que esta obra: Bernini esculpiu o instante em que uma pessoa deixa de ser pessoa. A pele vira casca, os dedos viram folhas, os pés viram raízes. É a imagem do tema do pavilhão: quando a personalidade começa, o que ela protege e quando termina."
+  "nota": "O mito: atingido por uma flecha de ouro de Eros, Apolo persegue obsessivamente a ninfa Dafne, que fora atingida por uma flecha de chumbo, a da repulsa ao amor. Sem saída às margens do rio, Dafne pede socorro ao pai, o deus-rio Peneu, que a transforma em um loureiro no exato instante em que Apolo a toca.\n\nPor que esta obra: Bernini esculpiu, num só instante, os três pressupostos da responsabilidade civil subjetiva: a CONDUTA (a perseguição de Apolo), o NEXO (a mão que toca) e o DANO (o corpo de Dafne virando árvore). Cada parte da peça guarda um ponto da aula."
  },
  {
   "id": "100-1",
   "numero": 1,
-  "pavilhao": "Pavilhão I · Da pessoa natural",
-  "titulo": "Direito objetivo e direito subjetivo",
-  "nota": "Direito objetivo: o complexo de normas que regula as relações, fixado em abstrato (ex.: art. 186 do CC — quem causa dano a outrem comete ato ilícito).\nDireito subjetivo: a projeção ou manifestação individual da norma. Quando o carro na contramão bate no meu, saio do mundo objetivo e entro no subjetivo.",
-  "ligacao": "A flecha de Eros é a regra que vale para todos, em abstrato. O toque da mão de Apolo em Dafne é o fato concreto: ali a regra vira caso.",
+  "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva",
+  "titulo": "Espécies de responsabilidade",
+  "nota": "Penal (viola norma penal) x CIVIL (viola norma civil).\nCivil CONTRATUAL: viola cláusula de contrato (arts. 389 e ss. do CC). EXTRACONTRATUAL ou AQUILIANA: viola um preceito geral de Direito (arts. 927 e ss.).\nPrescrição da reparação: EREsp 1.281.594 (Corte Especial, j. 15/05/2019) — contratual 10 anos (art. 205); extracontratual 3 anos (art. 206, §3º, V). Não existe prescrição gradual: demorar a processar não reduz a indenização (REsp 1.677.773-RJ). Demora não é perdão tácito.\nSUBJETIVA: o dever de reparar se funda na CULPA lato sensu (a vítima prova a culpa). OBJETIVA: funda-se no dano, independe de culpa. A subjetiva é a REGRA.",
+  "ligacao": "Entre Apolo e Dafne não há contrato nenhum. Ele viola o dever geral de não lesar: é responsabilidade extracontratual, aquiliana.",
   "ponto": [
    0.3,
    1.4,
    -3.4
   ],
-  "dist": 1.5
+  "dist": 3.4
  },
  {
   "id": "100-2",
   "numero": 2,
-  "pavilhao": "Pavilhão I · Da pessoa natural",
-  "titulo": "Elementos do direito subjetivo",
-  "nota": "Trilogia: SUJEITO (Livro I, arts. 1º e ss.), OBJETO (Livro II, arts. 79 e ss.) e RELAÇÃO JURÍDICA (Livro III, arts. 104 e ss.). Estudar a parte geral do CC é estudar cada um desses elementos.\nSujeitos: pessoa natural, pessoa jurídica e entes despersonalizados.",
-  "ligacao": "A obra tem os três: dois sujeitos (Apolo e Dafne), um objeto disputado e a relação que nasce no ponto em que um alcança o outro.",
+  "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva",
+  "titulo": "Pressupostos e o neminem laedere",
+  "nota": "Pressupostos da responsabilidade subjetiva: 1) CONDUTA humana antijurídica; 2) DANO; 3) NEXO causal.\nPrincípio geral: NEMINEM LAEDERE — a ninguém é dado lesar a outrem.",
+  "ligacao": "A mão de Apolo na cintura de Dafne: a conduta chega ao corpo da vítima. Conduta, toque (nexo) e transformação (dano) estão no mesmo ponto.",
   "ponto": [
    0.3,
-   1.5,
+   1.35,
    -3.4
   ],
-  "dist": 2.4
+  "dist": 1.3
  },
  {
   "id": "100-3",
   "numero": 3,
-  "pavilhao": "Pavilhão I · Da pessoa natural",
-  "titulo": "Pessoa natural e personalidade",
-  "nota": "Pessoa natural é o ser humano, sem qualquer adjetivo (idade, sexo, raça, religião). Evite \"pessoa física\": o CC só usa \"pessoa natural\" (despatrimonialização).\nPERSONALIDADE JURÍDICA: aptidão genérica, reconhecida a toda pessoa, para titularizar relações jurídicas e reclamar a proteção dos direitos da personalidade.\nNão confunda com DIREITOS DA PERSONALIDADE: direitos aos atributos fundamentais (honra, imagem, intimidade, integridade física).",
-  "ligacao": "O rosto de Dafne, ainda humano, é a personalidade. O que ela tenta proteger ao fugir (o corpo, a integridade) são os direitos da personalidade.",
+  "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva",
+  "titulo": "Dolo e culpa",
+  "nota": "Formas de violar o neminem laedere: DOLO (o agente quer o resultado) e CULPA em sentido estrito (não busca o resultado).\nModalidades de culpa: NEGLIGÊNCIA (falta de cuidado necessário; omissão — carro sem farol e sem freio); IMPRUDÊNCIA (assume risco desnecessário; ação — avançar sinais, dirigir embriagado); IMPERÍCIA (falha técnica de quem tem habilitação — o cirurgião que erra).\nCULPA LATO SENSU = dolo + culpa estrita.",
+  "ligacao": "Olhe o rosto de Apolo: decidido, sem hesitar. Ele quer alcançar Dafne. Quem busca o resultado age com dolo.",
   "ponto": [
    0.3,
-   2.0,
+   2.05,
    -3.4
   ],
   "dist": 1.0
@@ -57,13 +57,13 @@
  {
   "id": "100-4",
   "numero": 4,
-  "pavilhao": "Pavilhão I · Da pessoa natural",
-  "titulo": "Teoria natalista (art. 2º, 1ª parte, CC)",
-  "nota": "A personalidade começa do NASCIMENTO COM VIDA. Nascimento: separação do ventre materno (não precisa cortar o cordão). Vida: primeira respiração (troca oxicarbônica fora do ventre). Autores: Caio Mário, Silvio Rodrigues.\nRegistro da pessoa natural é DECLARATÓRIO; o da pessoa jurídica é CONSTITUTIVO.\nNeomorto: nasceu, respirou e morreu (adquiriu personalidade; 2 registros). Natimorto: nasceu morto (não adquiriu; registro no Livro C auxiliar).",
-  "ligacao": "Olhe os pés de Dafne virando raízes, presos ao chão: é ali, na base, que tudo começa. Para os natalistas, a pessoa só começa quando sai e respira.",
+  "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva",
+  "titulo": "Culpa concorrente",
+  "nota": "A vítima também colabora com parcela de culpa para o dano (pedestre que atravessa em local proibido e é atropelado por quem corre).\nEfeito: REDUÇÃO da indenização. Art. 945: a indenização é fixada pela gravidade da culpa da vítima em confronto com a do autor.",
+  "ligacao": "Eros, o pequeno aos pés da cena, disparou as flechas que empurraram Apolo. Quando mais de um contribui para o dano, a conta se divide pela gravidade da culpa de cada um.",
   "ponto": [
    0.3,
-   0.5,
+   0.9,
    -3.4
   ],
   "dist": 1.3
@@ -71,66 +71,66 @@
  {
   "id": "100-5",
   "numero": 5,
-  "pavilhao": "Pavilhão I · Da pessoa natural",
-  "titulo": "Nascituro e personalidade condicional",
-  "nota": "Nascituro: concebido e ainda não nascido. Art. 2º, 2ª parte: a lei põe a salvo, desde a concepção, os seus direitos.\nPersonalidade condicional (Washington de Barros, Serpa Lopes): começa na concepção, mas sob a CONDIÇÃO de nascer com vida. Maria Helena Diniz: personalidade FORMAL (direitos da personalidade, desde a concepção) e MATERIAL (direitos patrimoniais, com o nascimento com vida). É a teoria menos adotada (\"em cima do muro\").",
-  "ligacao": "O pequeno Eros aos pés da cena lembra o que ainda não nasceu para o mundo, mas já está na história e já é protegido.",
+  "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva",
+  "titulo": "Excludentes de ilicitude e ato lícito que indeniza",
+  "nota": "Art. 188: não são ilícitos a LEGÍTIMA DEFESA, o EXERCÍCIO REGULAR de direito (e o estrito cumprimento de dever legal) e o ESTADO DE NECESSIDADE (destruir coisa alheia ou lesar pessoa para remover perigo iminente, só no limite do indispensável). São as mesmas do Direito Penal; em regra afastam a responsabilidade.\nEXCEÇÃO — responsabilidade por ato LÍCITO (art. 929): se o lesado não causou o perigo, tem direito à indenização. Ex.: desviar de árvore e destruir cerca e horta da fazenda; se um terceiro causou o perigo, quem indenizou volta-se contra ele (regresso).",
+  "ligacao": "Peneu transforma a própria filha para afastar o perigo iminente: é estado de necessidade, um ato lícito. Mas Dafne não causou o perigo — por isso, mesmo lícito, o ato gera dever de reparar (art. 929).",
   "ponto": [
    0.3,
-   1.0,
+   0.45,
    -3.4
   ],
-  "dist": 1.4
+  "dist": 1.2
  },
  {
   "id": "100-6",
   "numero": 6,
-  "pavilhao": "Pavilhão I · Da pessoa natural",
-  "titulo": "Teoria concepcionista",
-  "nota": "A personalidade começa da CONCEPÇÃO, sem condição. Adeptos: Francisco Amaral, Silmara Chinellato, Cristiano Chaves, Rosenvald, Pablo Stolze, Tartuce.\nArgumentos: reconhecimento de paternidade do nascituro (art. 1.609, p.ú.); legitimidade para suceder (art. 1.798); curador ao nascituro (art. 1.779); doação ao nascituro (art. 542); ECA art. 8º; aborto como crime contra a pessoa; alimentos gravídicos (Lei 11.804/08).\nSTJ: dano moral ao nascituro (REsp 931.556-RS); REsp 1.415.727-SC (Rel. Min. Luis Felipe Salomão, j. 04/09/2014) — o ordenamento alinhou-se à concepcionista.\nEnunciado 1 CJF: a proteção alcança o NATIMORTO quanto a nome, imagem e sepultura.",
-  "ligacao": "Os ramos de louro brotando das mãos de Dafne: a vida já está lá antes de aparecer por inteiro. É a ideia concepcionista, protege desde o primeiro broto.",
+  "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva",
+  "titulo": "Dano material",
+  "nota": "Sem DANO não há responsabilidade civil (exceção: Direito Ambiental, pela prevenção e precaução).\nDano: lesão a bem jurídico patrimonial ou moral.\nDANO EMERGENTE (positivo): o que a vítima efetivamente perdeu (conserto, hospital, remédios). LUCRO CESSANTE (negativo): o que razoavelmente deixou de ganhar (taxista parado dois meses). Art. 402. Tartuce: à luz da CF, perdas e danos abrangem também o dano moral.",
+  "ligacao": "As folhas e a casca: o que Dafne efetivamente perdeu (o corpo) é dano emergente; tudo o que ela deixaria de viver é o lucro cessante.",
   "ponto": [
    0.3,
-   2.25,
+   2.3,
    -3.4
   ],
-  "dist": 1.6
+  "dist": 1.1
  },
  {
   "id": "100-7",
   "numero": 7,
-  "pavilhao": "Pavilhão I · Da pessoa natural",
-  "titulo": "Para a prova",
-  "nota": "Múltipla escolha: \"o CC adota o nascimento com vida (art. 2º)\" = VERDADEIRO. \"A doutrina contemporânea é concepcionista\" = também VERDADEIRO.\nDiscursiva/oral: apresentar as três teorias, dizer que o art. 2º, 1ª parte, adota a natalista, citar os autores de cada uma e a visão atual do STJ (concepcionista).",
-  "ligacao": "Afaste-se e veja a obra inteira: a prova pede o quadro completo, do pé (natalista) ao ramo (concepcionista).",
+  "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva",
+  "titulo": "Perda de uma chance",
+  "nota": "Perda de uma oportunidade SÉRIA e REAL de obter vantagem ou evitar prejuízo (dano material para uns, dano autônomo para outros; Venosa: entre emergente e lucro cessante). Meras expectativas não bastam (a aposta na mega-sena).\nExemplos: candidato que não chega à 3ª fase; cavalo que não corre; advogado que perde o recurso.\nINDENIZAÇÃO por JUÍZO DE PROBABILIDADE: \"Show do Milhão\" (REsp 788.459-BA) — R$ 125 mil (1/4 de R$ 500 mil).\nSTJ também aplica: seara médica; células-tronco (REsp 1.291.247); câncer de mama (REsp 1.254.141); banco que vende ações (REsp 1.540.153); advogado inerte (REsp 1.877.375).",
+  "ligacao": "A mão de Apolo já toca Dafne e, nesse mesmo instante, a chance se perde. Não era sonho: era uma chance séria e real, desfeita no último segundo.",
   "ponto": [
    0.3,
-   1.3,
+   1.45,
    -3.4
   ],
-  "dist": 3.4
+  "dist": 0.9
  },
  {
   "id": "100-8",
   "numero": 8,
-  "pavilhao": "Pavilhão I · Da pessoa natural",
-  "titulo": "Morte: fim da personalidade",
-  "nota": "Art. 6º: a existência da pessoa natural termina com a morte (presume-se, quanto aos ausentes, quando a lei autoriza a sucessão definitiva).\nA morte põe fim à PERSONALIDADE, mas NÃO aos direitos da personalidade, que se projetam além da morte (imagem, honra do morto).",
-  "ligacao": "Dafne deixa de ser pessoa no instante do toque, mas a obra preserva a sua imagem para sempre. Assim os direitos da personalidade sobrevivem à morte.",
+  "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva",
+  "titulo": "Dano moral: conceito, funções e prova",
+  "nota": "Dano moral: ofensa aos direitos da personalidade (honra, imagem, intimidade, integridade física). Arts. 5º, V e X, CF; 6º, VI e VII, CDC; 186, CC.\nFunções: compensatória; punitiva (desestímulo; punitive damages); STJ: compensatória + punitiva = DESESTÍMULO MITIGADO. En. 379 CJF.\nPROVADO x PRESUMIDO (in re ipsa): Súm. 370 (cheque pré-datado antecipado), 388 (devolução indevida de cheque), 403 (imagem com fins comerciais); En. 587 (imagem); mero coadjuvante não gera dano automático (REsp 1.631.329). Presumido também: agressão a criança, recusa de tratamento emergencial, corpo estranho em alimento, violência doméstica. A PRESUNÇÃO É RELATIVA. Súm. 385 (inscrição preexistente).\nNÃO presumido: vazamento de dados comuns (AREsp 2.130.619), disponibilização de dados (REsp 2.221.650, j. 4/11/2025), fila de banco (REsp 1.962.275, tese), atraso ou cancelamento de voo.",
+  "ligacao": "O rosto de Dafne em pânico: a ofensa é à integridade e à liberdade dela. Ninguém pede prova de que isso dói: é a imagem do dano in re ipsa.",
   "ponto": [
    0.3,
-   2.35,
+   2.1,
    -3.4
   ],
-  "dist": 1.0
+  "dist": 0.9
  },
  {
   "id": "100-9",
   "numero": 9,
-  "pavilhao": "Pavilhão I · Da pessoa natural",
-  "titulo": "Espécies de morte",
-  "nota": "REAL: há corpo e cessação das funções vitais; atestado e registro. Para doação de órgãos (Lei 9.434/97) basta cessar a função ENCEFÁLICA (mais ampla que a cerebral).\nCIVIL/FICTÍCIA: tratar vivo como morto; fere a dignidade (art. 1º, III, CF), não existe no Brasil. Resquícios: exclusão por indignidade e deserdação.\nPRESUMIDA: sem corpo. Lei 9.140/95 (desaparecidos políticos da ditadura); art. 7º do CC (perigo de vida; desaparecido em campanha ou prisioneiro, até 2 anos após a guerra), após esgotadas as buscas, com a sentença fixando a data provável; e a ausência (arts. 22 a 39).",
-  "ligacao": "Não há corpo de Dafne para enterrar: ela não morreu de fato, sumiu na árvore. É a imagem da morte presumida, sem corpo, só a certeza de que a pessoa não está mais lá.",
+  "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva",
+  "titulo": "Dano reflexo, planos do dano e dano estético",
+  "nota": "DIRETO: a própria vítima reclama. REFLEXO (ricochete, indireto): quem reclama é outro (a mãe e a esposa de quem morre). REsp 1.734.536-RS: o dano reflexo NÃO exige a morte da vítima direta; são indenizações autônomas.\nPlanos: físico, psíquico e moral — por isso o termo melhor é dano EXTRAPATRIMONIAL. En. 159 (mero aborrecimento não é dano moral) e En. 445 (não exige dor ou sofrimento).\nDANO ESTÉTICO: ofensa física de grande monta, desequilíbrio externo na aparência (perna menor, cicatriz no rosto).",
+  "ligacao": "Peneu, o pai, perde a filha: é o dano por ricochete. E Dafne, com a aparência transformada para sempre, é a imagem do dano estético.",
   "ponto": [
    0.3,
    1.6,

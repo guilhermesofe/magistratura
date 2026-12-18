@@ -4,7 +4,9 @@ import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
-import { ArrowLeft, Eye, Home, X } from "lucide-react";
+import { ArrowLeft, BookOpen, Eye, Home, X } from "lucide-react";
+import Leitor from "../Leitor";
+import { lerArquivo, listarPdfsDaBiblioteca, type PdfDaBiblioteca } from "../../db";
 import Pegadinha from "./Pegadinha";
 import ProvaPavilhao, { type ObraProva } from "./ProvaPavilhao";
 import ConceitosObra, { type Conceito } from "./ConceitosObra";
@@ -22,6 +24,11 @@ import { dispositivosDeMaterial, tesesDe, type Jogo, type Material } from "./Are
 const ENTRADA: Record<string, { pe: [number, number]; olha: [number, number] }> = {
   "galerias/constitucional-1": { pe: [4.4, 8.5], olha: [-2, 8] },
   "galerias/civil-1": { pe: [4.3, -3.5], olha: [0.3, -3.4] },
+};
+// a aula de cada galeria: o botão "Apostila" abre o PDF dela durante a visita
+const AULA_DA_GALERIA: Record<string, { materia: string; curso: string; aula: number }> = {
+  "galerias/constitucional-1": { materia: "Direito Constitucional", curso: "Intensivo I", aula: 1 },
+  "galerias/civil-1": { materia: "Direito Civil", curso: "Intensivo II", aula: 1 },
 };
 const CORTE: Record<string, number> = { "formacao-humanistica": 4.4 };
 // galerias: corte da maquete em altura fixa (metros acima do piso), logo abaixo das vigas dos vãos
@@ -47,6 +54,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [obras, setObras] = useState<(ObraProva & Conceito & { pavilhao: string })[]>([]);
   const [questoes, setQuestoes] = useState<QuestaoJogo[]>([]);
   const temConceitos = useRef<(n: string) => boolean>(() => false);
+  const leitorAberto = useRef(false);
   const [prova, setProva] = useState<string | null>(null);
   const [aprovados, setAprovados] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem("verlex-pavilhoes-aprovados") || "[]"); } catch { return []; } });
   useEffect(() => {
@@ -84,6 +92,17 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const api = useRef<{ modo: (m: "maquete" | "dentro") => void; focar: (p: [number, number, number] | null, dist?: number) => void } | null>(null);
   // obra clicada (número da obra, ex.: "100"): os conceitos dela passam um a um
   const [obraAberta, setObraAberta] = useState<string | null>(null);
+  const [apostila, setApostila] = useState<PdfDaBiblioteca | null>(null);
+  const [avisoApostila, setAvisoApostila] = useState("");
+  const aulaGaleria = AULA_DA_GALERIA[arquivo];
+  leitorAberto.current = !!apostila;
+  const abrirApostila = async () => {
+    try {
+      const a = aulaGaleria, lista = (await listarPdfsDaBiblioteca()).filter((p) => p.materia === a.materia && p.curso === a.curso && p.aula === a.aula);
+      const pdf = lista.find((p) => p.tipo === "apostila") ?? lista[0];
+      if (pdf) { setAvisoApostila(""); setApostila(pdf); } else setAvisoApostila("A apostila desta aula ainda não está na biblioteca.");
+    } catch (e) { setAvisoApostila(String(e)); }
+  };
 
   const abrirRef = useRef<() => void>(() => {});
   const sairRef = useRef<(estrelas: number | null) => void>(() => {});
@@ -408,7 +427,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       baixo = null;
     });
     const tecla = (e: KeyboardEvent, on: boolean) => {
-      if (!andando || foco) return;
+      if (!andando || foco || leitorAberto.current) return;
       const k = e.key.toLowerCase();
       if (on && (k === "c" || k === "control")) { e.preventDefault(); agachado = !agachado; porCamera(); return; }
       // espaço: pula (só com os pés no chão)
@@ -792,7 +811,20 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       foco = { de: cam.position.clone(), deOlhar: foco ? foco.olhar.clone() : olhoDe, ate: alvo.clone().addScaledVector(dirFoco, dist).add(new THREE.Vector3(0, dist * 0.12, 0)), olhar: alvo, t0: performance.now() };
     } };
 
-    new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync((arquivo.includes("/") ? `/${arquivo}.glb` : `/lofts/${arquivo}.glb`) + (import.meta.env.DEV ? `?v=${Date.now()}` : ""), (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
+    const urlGlb = arquivo.includes("/") ? `/${arquivo}.glb` : `/lofts/${arquivo}.glb`;
+    // o arquivo só vale se começar com "glTF": se ainda não chegou (ao-vivo baixando, ou só o ponteiro do LFS), espera e tenta de novo
+    const esperarArquivo = async () => {
+      for (let n = 0; vivo; n++) {
+        try {
+          const r = await fetch(urlGlb + `?checar=${Date.now()}`, { cache: "no-store" });
+          const leitor = r.body?.getReader(); const pedaco = leitor ? (await leitor.read()).value : undefined; leitor?.cancel().catch(() => {});
+          if (r.ok && pedaco && pedaco.length >= 4 && String.fromCharCode(...pedaco.slice(0, 4)) === "glTF") return;
+        } catch { /* tenta de novo */ }
+        setEtapa("A galeria nova ainda está chegando. Aguarde, eu tento de novo sozinho…");
+        await new Promise((ok) => setTimeout(ok, 8000));
+      }
+    };
+    esperarArquivo().then(() => new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(urlGlb + (import.meta.env.DEV ? `?v=${Date.now()}` : ""), (e) => e.total && parte("loft", e.loaded / e.total)).then(async (g) => {
       if (!vivo) return;
       // qualidade máxima: filtragem anisotrópica no máximo da placa em todas as texturas (nítidas vistas de lado)
       const aniso = renderer.capabilities.getMaxAnisotropy();
@@ -853,7 +885,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       porModo("maquete");
       if (import.meta.env.DEV) Object.assign(window, { __loft: { caminho, mapear, nav: () => nav, sentar, levantar, cama, deitar, assentoPerto, boneco: () => boneco, oculos: () => oculos, porOculos, tirarOculos, cam, pe, malhas, porModo, desenhar, corte, ctl, setYaw: (y: number) => { yaw = y; porCamera(); } } });
       setPronto(true);
-    }).catch((e) => setErro(String(e)));
+    })).catch((e) => setErro(String(e)));
 
     const laco = () => {
       if (!vivo) return;
@@ -948,7 +980,13 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         <div className="absolute right-4 top-4 flex gap-1 rounded-xl bg-[#0f1f1a]/85 p-1">
           <button onClick={() => trocar("maquete")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "maquete" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Home size={15} /> Maquete</button>
           <button onClick={() => trocar("dentro")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "dentro" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Eye size={15} /> Caminhar</button>
+          {aulaGaleria && <button onClick={abrirApostila} title="Abrir a apostila desta aula" className="flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm text-[#eef3ee] hover:bg-white/10"><BookOpen size={15} /> Apostila</button>}
         </div>
+      )}
+      {avisoApostila && <div className="absolute right-4 top-16 rounded-lg bg-[#0f1f1a]/90 px-3 py-2 text-sm text-[#eef3ee]">{avisoApostila}</div>}
+      {apostila && (
+        <Leitor arquivo={apostila} titulo={[apostila.materia, apostila.curso, apostila.aula != null ? `Aula ${apostila.aula}` : null, apostila.titulo].filter(Boolean).join(" · ")}
+          carregar={() => lerArquivo(apostila)} onFechar={() => setApostila(null)} />
       )}
     </div>
   );

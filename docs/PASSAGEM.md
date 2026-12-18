@@ -298,3 +298,6 @@ Uso pessoal de estudo.
 - Civil aberto para visita (SO_VISITA em palacio.ts). Modelo conferido: paredes e teto fechados (o ceu da foto era camera fora da sala).
 - Galeria Civil, obra 100 = Apolo e Dafne (Bernini), na entrada (x 0,3, z −3,4), pedestal, placa e spot. Montagem: ferramentas/galeria/gt/civil_obj.mjs (OBJ -> apolo-e-dafne.glb) e civil_monta.mjs (sala vr_gallery_1 + obra -> public/galerias/civil-1.glb). Entrada agora na porta (4,3; −3,5).
 - Conceitos da obra: clicar na escultura (sculpture.N) abre ConceitosObra: passam sozinhos (8 s + 65 ms/letra), pausa/espaço, ← →, Esc; câmera vai ao "ponto"/"dist" de cada conceito; "ligacao" abre com clique; numero 0 = "A obra" (mito + porquê), fora da sequência. Conteúdo: public/galerias/civil-1.obras.json (Civil Int. I Aula 1, Pessoa natural).
+- Civil-1 corrigido: a galeria é do Intensivo II, Aula 1 (Responsabilidade civil: espécies e subjetiva). obras.json refeito (9 conceitos + "A obra").
+- Galerias: botão "Apostila" (AULA_DA_GALERIA em Loft.tsx) abre o PDF da aula no Leitor durante a visita.
+- Loft espera o GLB chegar (confere "glTF" no começo; tenta de novo a cada 8 s) em vez de dar erro de JSON quando o ao-vivo ainda está baixando.
