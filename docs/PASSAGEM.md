@@ -289,6 +289,7 @@ Uso pessoal de estudo.
 - Galeria: GLB carregado com ?v= no modo dev (sem cache velho); ao-vivo repete git lfs pull se falhar.
 - ao-vivo sem prompt: scripts/Prumo.vbs abre ao-vivo.bat oculto; ao-vivo.bat cria atalho 'Prumo' na Area de Trabalho com icone.
 - ao-vivo: se o pull falhar por alteracao local, guarda (stash) e puxa de novo.
-- Atalho Prumo mostra tela de carregamento (scripts/carregando.hta) ate prumo.exe abrir.
+- Atalho Prumo mostra tela de carregamento (scripts/carregando.ps1) ate prumo.exe abrir.
 - Aula G7: cronometro do bloco escondido (so aparece na pausa).
 - Carregamento so termina quando o app desenha a tela: main.tsx chama /__prumo_pronto (plugin no vite.config), que grava .prumo-pronto; o HTA espera esse arquivo.
+- Tela de carregamento refeita em PowerShell (scripts/carregando.ps1), sempre por cima (TopMost).

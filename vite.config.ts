@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { writeFileSync } from "node:fs";
 
-// Ao-vivo: o app avisa quando a tela apareceu; a janela de carregamento (scripts/carregando.hta) espera este arquivo
+// Ao-vivo: o app avisa quando a tela apareceu; a janela de carregamento (scripts/carregando.ps1) espera este arquivo
 const avisoPronto = {
   name: "prumo-pronto",
   configureServer(server: { middlewares: { use: (p: string, f: (q: unknown, r: { end: () => void }) => void) => void } }) {
