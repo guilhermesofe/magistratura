@@ -290,3 +290,4 @@ Uso pessoal de estudo.
 - ao-vivo sem prompt: scripts/Prumo.vbs abre ao-vivo.bat oculto; ao-vivo.bat cria atalho 'Prumo' na Area de Trabalho com icone.
 - ao-vivo: se o pull falhar por alteracao local, guarda (stash) e puxa de novo.
 - Atalho Prumo mostra tela de carregamento (scripts/carregando.hta) ate prumo.exe abrir.
+- Aula G7: cronometro do bloco escondido (so aparece na pausa).

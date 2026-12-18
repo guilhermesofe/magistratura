@@ -130,9 +130,9 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
         </div>
         {fase.tipo !== "parado" ? (
           <div className="flex items-center gap-2">
-            <span className={`flex items-center gap-1.5 font-display text-[28px] tabular-nums ${fase.tipo === "pausa" ? "text-ink-3" : ""}`}>
-              {fase.tipo === "pausa" && <Coffee size={18} />}{mmss}
-            </span>
+            {fase.tipo === "pausa" && (
+              <span className="flex items-center gap-1.5 font-display text-[28px] tabular-nums text-ink-3"><Coffee size={18} />{mmss}</span>
+            )}
             <button onClick={() => setG7(!g7)} title="Abrir o G7 aqui dentro" className="rounded-md border border-line px-3 py-2 text-[13px] text-ink-2 hover:border-brass">{g7 ? "Fechar G7" : "G7"}</button>
             <button onClick={pausar} title={fase.restante == null ? "Pausar" : "Continuar"} className="rounded-md border border-line p-2">{fase.restante == null ? <Pause size={15} /> : <Play size={15} />}</button>
             {fase.tipo === "bloco"
@@ -151,10 +151,8 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
         <div className="fixed inset-0 z-50 flex flex-col bg-paper">
           <div className="flex items-center gap-3 border-b border-line px-4 py-2">
             <span className="eyebrow">Bloco {Math.min(feitos + 1, 5)} de 5{proxima ? ` · ${proxima.materia} · Aula ${proxima.aula}` : ""}</span>
-            {fase.tipo !== "parado" && (
-              <span className={`flex items-center gap-1.5 font-display text-[22px] tabular-nums ${fase.tipo === "pausa" ? "text-ink-3" : ""}`}>
-                {fase.tipo === "pausa" && <Coffee size={16} />}{mmss}
-              </span>
+            {fase.tipo === "pausa" && (
+              <span className="flex items-center gap-1.5 font-display text-[22px] tabular-nums text-ink-3"><Coffee size={16} />{mmss}</span>
             )}
             <span className="flex-1" />
             {fase.tipo === "parado" && <button onClick={comecar} className="flex items-center gap-1.5 rounded-md bg-brand px-3 py-1.5 text-[13px] font-semibold text-brand-ink"><Play size={13} /> Começar bloco {feitos + 1}</button>}
