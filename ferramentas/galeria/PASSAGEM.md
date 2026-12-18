@@ -80,3 +80,5 @@ pisos (floor_tiles, corr_piso, passagem_social_piso, porta_ext_*_piso) com o cin
 (9) Vista do andar: removidos walls.outside*, terraco_laje, tampa_corte, refletores e o piso de fora (floor_tiles/floor.001 fora das salas).
 Galeria dentro de uma caixa de 80 m (centro 7,1.6,3) com fotos da cidade tiradas a 81 m de altura (metade do prédio 0 = Constitucional).
 Fotos em ferramentas/galeria/vista-constitucional/ (nx px nz pz ny py), feitas com cidade.html + cid.cjs (copiados para lá; servidor precisa de /pub/ e /nm/).
+(8b) Vidro também nas aberturas do Pav I: glass_vao_norte (z=-3.6, x -0.86..1.6, até 2.84) e glass_vao_leste_n/s (x=11.8, z -2.95..-2 e 2..3.15, até 3.56).
+(10) Retirados Guernica (sculpture.800.tela) e A Pátria-Mãe Chama (sculpture.810) + spots; obras 800-* e 810-* tiradas do obras.json.

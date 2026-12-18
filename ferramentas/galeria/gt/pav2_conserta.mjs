@@ -130,6 +130,16 @@ for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|c
   const pr = doc.createPrimitive().setMaterial(vidro)
     .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(q.flat())).setBuffer(buf))
     .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array([0, 1, 2, 0, 2, 3])).setBuffer(buf));
+  // aberturas do Pavilhão I (medidas com raios): norte em z=-3.6 e leste (dos lados do corredor) em x=11.8
+  const vaos = { glass_vao_norte: [[-0.86, 0, -3.6], [1.6, 0, -3.6], [1.6, 2.84, -3.6], [-0.86, 2.84, -3.6]],
+    glass_vao_leste_n: [[11.8, 0, -2.95], [11.8, 0, -2.0], [11.8, 3.56, -2.0], [11.8, 3.56, -2.95]],
+    glass_vao_leste_s: [[11.8, 0, 2.0], [11.8, 0, 3.15], [11.8, 3.56, 3.15], [11.8, 3.56, 2.0]] };
+  for (const [nome, qq] of Object.entries(vaos)) {
+    const pv = doc.createPrimitive().setMaterial(vidro)
+      .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(qq.flat())).setBuffer(buf))
+      .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array([0, 1, 2, 0, 2, 3])).setBuffer(buf));
+    raiz.listScenes()[0].addChild(doc.createNode(nome).setMesh(doc.createMesh(nome).addPrimitive(pv)));
+  }
   raiz.listScenes()[0].addChild(doc.createNode("glass_porta_corredor").setMesh(doc.createMesh("glass_porta_corredor").addPrimitive(pr)));
 }
 // (9) VISTA DO ANDAR: some o lado de fora (muros, pátio, refletores) e a galeria fica dentro de uma caixa com as
@@ -171,5 +181,7 @@ for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|c
     raiz.listScenes()[0].addChild(doc.createNode("vista_" + n).setMesh(doc.createMesh("vista_" + n).addPrimitive(pr)));
   }
 }
+// (10) obras retiradas a pedido: Guernica (sculpture.800.tela) e A Pátria-Mãe Chama (sculpture.810), com os spots.
+for (const n of [...raiz.listNodes()]) if (/^(sculpture\.800\.tela|sculpture\.810|spot_obra_guernica|spot_obra_patria)$/.test(n.getName())) n.dispose();
 await io.write(saida, doc);
 console.log("ok", saida);
