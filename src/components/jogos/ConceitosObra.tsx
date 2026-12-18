@@ -47,7 +47,7 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, onEditar }: { itens: 
   }, []);
   const parado = pausado || ligacao || verSobre;
   return (
-    <div className="absolute bottom-4 right-4 z-20 w-[420px] max-w-[calc(100%-2rem)] rounded-2xl bg-[#0f1f1a]/55 p-4 text-[#eef3ee] shadow-2xl backdrop-blur-sm [text-shadow:0_1px_2px_rgba(0,0,0,.6)]">
+    <div className="absolute bottom-20 left-1/2 z-20 w-[720px] max-w-[calc(100%-2rem)] -translate-x-1/2 rounded-md bg-[#0f1f1a]/55 px-4 py-2.5 text-[#eef3ee] shadow-2xl backdrop-blur-sm [text-shadow:0_1px_2px_rgba(0,0,0,.6)]">
       <div className="flex items-center gap-2 text-xs text-white/60">
         <span>{i + 1} de {itens.length}</span>
         <span className="flex-1" />
@@ -61,18 +61,18 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, onEditar }: { itens: 
           {verSobre && <p className="mt-1 max-h-[30vh] overflow-auto whitespace-pre-line text-[13px] leading-relaxed text-white/85">{sobre.nota}</p>}
         </div>
       )}
-      <h3 className="mt-1 font-display text-lg text-[#e2b553]">{c.titulo}</h3>
-      <p className="mt-2 max-h-[38vh] overflow-auto whitespace-pre-line text-[14px] leading-relaxed">{c.nota}</p>
+      <h3 className="font-display text-[15px] text-[#e2b553]">{c.titulo}</h3>
+      <p className="mt-1 max-h-[22vh] overflow-auto whitespace-pre-line text-[12px] leading-snug">{c.nota}</p>
       {c.ligacao && (
         <div className="mt-3">
-          <button onClick={() => setLigacao(!ligacao)} className="text-[13px] text-[#e2b553] underline-offset-2 hover:underline">
+          <button onClick={() => setLigacao(!ligacao)} className="text-[12px] text-[#e2b553] underline-offset-2 hover:underline">
             {ligacao ? "▾" : "▸"} Como a obra se liga a este conceito
           </button>
-          {ligacao && <p className="mt-1 rounded-lg bg-white/5 p-2 text-[13px] leading-relaxed text-white/85">{c.ligacao}</p>}
+          {ligacao && <p className="mt-1 rounded bg-white/5 p-2 text-[12px] leading-snug text-white/85">{c.ligacao}</p>}
         </div>
       )}
-      <div className="mt-3 h-1 overflow-hidden rounded bg-white/15"><div className="h-full bg-[#e2b553]" style={{ width: `${Math.min(100, (gasto / total) * 100)}%` }} /></div>
-      <div className="mt-3 flex items-center justify-center gap-2">
+      <div className="mt-2 h-0.5 overflow-hidden rounded bg-white/15"><div className="h-full bg-[#e2b553]" style={{ width: `${Math.min(100, (gasto / total) * 100)}%` }} /></div>
+      <div className="mt-1.5 flex items-center justify-center gap-2">
         <button onClick={() => ir(i - 1)} disabled={i === 0} title="Anterior (←)" className="rounded-lg p-2 hover:bg-white/10 disabled:opacity-30"><ChevronLeft size={18} /></button>
         <button onClick={() => setPausado(!pausado)} title={parado ? "Continuar (espaço)" : "Pausar (espaço)"} className="rounded-lg bg-[#e2b553] p-2 text-[#0f1f1a]">{parado ? <Play size={18} /> : <Pause size={18} />}</button>
         <button onClick={() => ir(i + 1)} disabled={i === itens.length - 1} title="Próximo (→)" className="rounded-lg p-2 hover:bg-white/10 disabled:opacity-30"><ChevronRight size={18} /></button>
