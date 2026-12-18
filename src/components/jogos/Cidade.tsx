@@ -15,7 +15,7 @@ interface Destino { nome: string; tipo: "materia" | "area"; loft?: string }
 
 // o loft de cada matéria (public/lofts/*.glb) ou a galeria (public/galerias/*.glb, um arquivo por andar)
 const LOFT: Record<string, string> = {
-  "Direito Constitucional": "galerias/constitucional-1", "Direito Penal": "penal", "Direito Empresarial": "empresarial",
+  "Direito Constitucional": "galerias/constitucional-1", "Direito Civil": "galerias/civil-1", "Direito Penal": "penal", "Direito Empresarial": "empresarial",
   "Direitos Humanos": "direitos-humanos", "Formação Humanística": "formacao-humanistica", "Direito Tributário": "tributario",
   "Direito da Criança e do Adolescente": "eca", "Direito Eleitoral": "eleitoral", "Direito Previdenciário": "previdenciario",
   "Direito Econômico": "economico", "Direito Urbanístico": "urbanistico", "Direito Internacional": "internacional",

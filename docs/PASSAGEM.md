@@ -294,3 +294,4 @@ Uso pessoal de estudo.
 - Carregamento so termina quando o app desenha a tela: main.tsx chama /__prumo_pronto (plugin no vite.config), que grava .prumo-pronto; o HTA espera esse arquivo.
 - Tela de carregamento refeita em PowerShell (scripts/carregando.ps1), sempre por cima (TopMost).
 - Janela principal nasce escondida (visible:false); main.tsx mostra apos desenhar; Rust mostra apos 90 s por garantia. Rust nao compilado aqui (sem gtk).
+- Galeria Civil: public/galerias/civil-1.glb = modelo vr_gallery_1 (parede branca); ligado ao predio Direito Civil (Cidade.tsx) com entrada em Loft.tsx.

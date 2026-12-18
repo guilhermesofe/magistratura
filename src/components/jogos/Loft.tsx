@@ -20,6 +20,7 @@ import { dispositivosDeMaterial, tesesDe, type Jogo, type Material } from "./Are
 // entrada fixa de cada galeria: onde o personagem começa (x, z) e para onde olha (x, z)
 const ENTRADA: Record<string, { pe: [number, number]; olha: [number, number] }> = {
   "galerias/constitucional-1": { pe: [4.4, 8.5], olha: [-2, 8] },
+  "galerias/civil-1": { pe: [1, 3.5], olha: [1, -3] },
 };
 const CORTE: Record<string, number> = { "formacao-humanistica": 4.4 };
 // galerias: corte da maquete em altura fixa (metros acima do piso), logo abaixo das vigas dos vãos
