@@ -122,7 +122,9 @@ for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|c
   const vidro = doc.createMaterial("porta_vidro").setBaseColorFactor([0.1932, 0.2856, 0.2986, 0.35])
     .setAlphaMode("BLEND").setDoubleSided(true).setMetallicFactor(0).setRoughnessFactor(0.05);
   for (const no of raiz.listNodes()) if (/^glass_porta_(oeste|norte)$/.test(no.getName()))
-    for (const pr of no.getMesh().listPrimitives()) pr.setMaterial(vidro);
+    { for (const pr of no.getMesh().listPrimitives()) pr.setMaterial(vidro);
+      // vidro na face EXTERNA da parede (oeste: x -5.22 -> -5.44; norte: z -6.48 -> -6.69)
+      const t = no.getTranslation(); no.setTranslation(no.getName().endsWith("oeste") ? [t[0] - 0.22, t[1], t[2]] : [t[0], t[1], t[2] - 0.21]); }
   // fim do corredor (x = 20.9), que dava direto para fora
   const q = [[20.9, 0, -1.7], [20.9, 0, 1.7], [20.9, 3.2, 1.7], [20.9, 3.2, -1.7]];
   const pr = doc.createPrimitive().setMaterial(vidro)
