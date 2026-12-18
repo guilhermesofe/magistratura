@@ -104,6 +104,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [obraAberta, setObraAberta] = useState<string | null>(null);
   const [apostila, setApostila] = useState<PdfDaBiblioteca | null>(null);
   const [avisoApostila, setAvisoApostila] = useState("");
+  const [ladoApostila, setLadoApostila] = useState<"dir" | "esq">("dir");
   const aulaGaleria = AULA_DA_GALERIA[arquivo];
   leitorAberto.current = !!apostila;
   // função estável: a galeria redesenha sempre e, sem isso, a apostila recarregava
@@ -997,8 +998,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   };
   const fecharObra = () => { setObraAberta(null); setPedido(null); escolhaPonto.current = null; api.current?.focar(null); };
   return (
-    // com a apostila aberta, a galeria ocupa a metade esquerda da janela e a apostila a direita (lado a lado, sem cobrir a obra)
-    <div className={apostila ? "fixed inset-y-0 left-0 z-40 w-1/2 bg-[#1b2421]" : "absolute inset-0 z-10 bg-[#1b2421]"}>
+    <div className="absolute inset-0 z-10 bg-[#1b2421]">
       <div ref={caixa} className="absolute inset-0" />
       {conceitos.length > 0 && modo === "dentro" && (
         <ConceitosObra key={obraAberta} itens={conceitos} sobre={sobreObra} todos={daObra} onFechar={fecharObra}
@@ -1073,7 +1073,11 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       {avisoApostila && <div className="absolute right-4 top-16 rounded-lg bg-[#0f1f1a]/90 px-3 py-2 text-sm text-[#eef3ee]">{avisoApostila}</div>}
       {apostila && (<>
         {/* a apostila ocupa a metade direita: a galeria continua visível e usável à esquerda */}
-        <style>{"[data-leitor]{left:50% !important;box-shadow:-8px 0 24px rgba(0,0,0,.35)}"}</style>
+        {/* a apostila é um quadro flutuante: a galeria continua inteira atrás; o botão troca o quadro de lado */}
+        <style>{`[data-leitor]{top:4.5rem !important;bottom:1rem !important;${ladoApostila === "dir" ? "left:auto !important;right:1rem !important" : "right:auto !important;left:1rem !important"};width:min(46vw,760px) !important;border-radius:16px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.45)}`}</style>
+        <button onClick={() => setLadoApostila((l) => (l === "dir" ? "esq" : "dir"))} className="fixed top-4 z-[61] rounded-lg bg-[#0f1f1a]/90 px-3 py-1.5 text-sm text-[#eef3ee]" style={ladoApostila === "dir" ? { right: "1rem" } : { left: "1rem" }}>
+          {ladoApostila === "dir" ? "← Apostila para a esquerda" : "Apostila para a direita →"}
+        </button>
         <Leitor arquivo={apostila} titulo={[apostila.materia, apostila.curso, apostila.aula != null ? `Aula ${apostila.aula}` : null, apostila.titulo].filter(Boolean).join(" · ")}
           carregar={carregarApostila} onFechar={() => setApostila(null)} />
       </>)}

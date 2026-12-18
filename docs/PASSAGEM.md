@@ -308,3 +308,4 @@ Uso pessoal de estudo.
 - Apolo e Dafne girado 180 (rot 180): Dafne de frente para a porta. Numeros da obra arrastaveis (salva o ponto). Na obra: arrastar gira em volta do ponto, rodinha aproxima.
 - Apolo e Dafne: rot -150 (de lado; da porta se veem Dafne, Apolo e os putti).
 - Apolo e Dafne: textura em marmore de Carrara (apolo-cor-carrara.jpg) e pedestal de museu (rodape e tampo escuros, corpo de marmore claro, 0,5 m).
+- Marmore da obra: patina natural (mistura do original clareado com branco envelhecido). Apostila na galeria: quadro flutuante (46vw), galeria inteira atras, botao troca de lado.
