@@ -112,4 +112,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Parede de cada galeria
 - Constitucional: mármore claro da parede da Constituição dos EUA.
-- Civil: parede branca lisa do modelo vr_gallery_1 (galeria clara, piso de madeira, trilhos de luz). Arquivo: `civil-1.glb`.
+- Civil: parede branca lisa do modelo vr_gallery_1, trilhos de luz. Piso de MADEIRA (exceção à regra do piso cinza, decidida pelo usuário). Arquivo: `civil-1.glb`.
