@@ -941,6 +941,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (obraAtual && origemObra === "maquete") { obraAtual = null; porModo("maquete"); setModo("maquete"); desenhar(); return; }
         if (obraAtual) { frenteDaObra(obraAtual); obraAtual = null; } teclas.clear(); porCamera(); desenhar(); return; }
       const alvo = new THREE.Vector3(...p), olhoDe = cam.getWorldDirection(new THREE.Vector3()).multiplyScalar(2).add(cam.position);
+      if (obraAtual) { const dd = dirFoco.clone().add(new THREE.Vector3(0, 0.12, 0)).normalize(); rc.set(alvo.clone().addScaledVector(dd, 8), dd.clone().negate()); rc.far = 8; const h = rc.intersectObject(obraAtual, true)[0]; rc.far = Infinity; if (h) dist = Math.max(dist, 8 - h.distance + 0.3); }
       foco = { de: cam.position.clone(), deOlhar: foco ? foco.olhar.clone() : olhoDe, ate: alvo.clone().addScaledVector(dirFoco, dist).add(new THREE.Vector3(0, dist * 0.12, 0)), olhar: alvo, t0: performance.now() };
     } };
 
@@ -973,6 +974,8 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined;
         if (!m) return;
         if ("envMapIntensity" in m) m.envMapIntensity = 0.5;
+        // obra é maciça: os dois lados das faces aparecem, nunca dá para ver o oco por dentro
+        for (let q: THREE.Object3D | null = o; q; q = q.parent) if (numeroObra(q)) { m.side = THREE.DoubleSide; break; }
         // galeria com a luz do Cycles assada na textura: mostra a cor como está, sem tone mapping
         if ((m as unknown as THREE.MeshBasicMaterial).isMeshBasicMaterial) m.toneMapped = false;
         for (const t of [m.map, m.normalMap, m.roughnessMap, m.metalnessMap, m.aoMap, m.emissiveMap]) if (t) { t.anisotropy = aniso; t.needsUpdate = true; }
@@ -1049,7 +1052,12 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (foco) {
         // câmera da obra: desliza até o ponto do conceito (aproxima ou afasta)
         const t = Math.min(1, (performance.now() - foco.t0) / 1200), k = t * t * (3 - 2 * t);
-        if (foco.orb) { const { az, el, r } = foco.orb; foco.ate.copy(foco.olhar).add(new THREE.Vector3(Math.sin(az) * Math.cos(el), Math.sin(el), Math.cos(az) * Math.cos(el)).multiplyScalar(r)); }
+        if (foco.orb) {
+          const { az, el } = foco.orb, dir = new THREE.Vector3(Math.sin(az) * Math.cos(el), Math.sin(el), Math.cos(az) * Math.cos(el));
+          // zoom nunca entra na obra: a câmera para a 30 cm da superfície, vindo de fora
+          if (obraAtual) { rc.set(foco.olhar.clone().addScaledVector(dir, 8), dir.clone().negate()); rc.far = 8; const h = rc.intersectObject(obraAtual, true)[0]; rc.far = Infinity; if (h) foco.orb.r = Math.max(foco.orb.r, 8 - h.distance + 0.3); }
+          foco.ate.copy(foco.olhar).addScaledVector(dir, foco.orb.r);
+        }
         cam.position.lerpVectors(foco.de, foco.ate, k);
         cam.lookAt(foco.deOlhar.clone().lerp(foco.olhar, k));
         precisa = true;
@@ -1105,10 +1113,10 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         </div>
       )}
       {erro && <p className="absolute inset-0 grid place-items-center p-6 text-center text-sm text-red-300">Não consegui abrir a galeria: {erro}</p>}
-      <div className="absolute left-4 top-4 flex items-center gap-2">
+      {!obraAberta && <div className="absolute left-4 top-4 flex items-center gap-2">
         <button onClick={onSair} className="flex items-center gap-2 rounded-xl bg-[#0f1f1a]/85 px-3 py-2 text-sm text-[#eef3ee] hover:bg-[#0f1f1a]"><ArrowLeft size={16} /> Voltar à cidade</button>
         <span className="rounded-xl bg-[#0f1f1a]/85 px-3 py-2 font-serif font-semibold text-[#f5d98f]">{nome}</span>
-      </div>
+      </div>}
       {jogo && (
         // a visão do óculos: o jogo numa janela com a moldura das lentes (realidade virtual)
         <div className="absolute inset-0 z-20 grid place-items-center bg-black/70 p-3" style={{ backdropFilter: "blur(3px)" }}>
@@ -1138,7 +1146,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
           </div>
         );
       })()}
-      {pronto && pavilhoes.length > 0 && (
+      {pronto && !obraAberta && pavilhoes.length > 0 && (
         <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 flex-wrap justify-center gap-1 rounded-xl bg-[#0f1f1a]/85 p-1">
           {pavilhoes.map((p, k) => {
             const ok = aprovados.includes(`${arquivo}|${p}`), aberto = k === 0 || aprovados.includes(`${arquivo}|${pavilhoes[k - 1]}`);
@@ -1153,8 +1161,10 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       )}
       {pronto && (
         <div className="absolute right-4 top-4 flex gap-1 rounded-xl bg-[#0f1f1a]/85 p-1">
+          {!obraAberta && <>
           <button onClick={() => trocar("maquete")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "maquete" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Home size={15} /> Maquete</button>
           <button onClick={() => trocar("dentro")} className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm ${modo === "dentro" ? "bg-[#e2b553] text-[#0f1f1a]" : "text-[#eef3ee]"}`}><Eye size={15} /> Caminhar</button>
+          </>}
           {aulaGaleria && <button onClick={abrirApostila} title="Abrir a apostila desta aula" className="flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm text-[#eef3ee] hover:bg-white/10"><BookOpen size={15} /> Apostila</button>}
         </div>
       )}

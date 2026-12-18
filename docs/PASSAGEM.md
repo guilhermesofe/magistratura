@@ -321,3 +321,4 @@ Uso pessoal de estudo.
 - Editor de conceitos: um número por vez (◀ ▶), câmera vai ao número, painel estreito ao lado e a obra desliza para a esquerda.
 - Caixa de conceitos também ao lado (direita, 340px), obra desliza à esquerda; ↑ ↓ sobem/descem a câmera na obra.
 - Tela de carregamento: não é mais TopMost; vira janela 'dona' do Prumo (fica por cima só dele).
+- Zoom não entra na obra (para a 30 cm); obras maciças (DoubleSide); botões escondidos com a obra aberta.
