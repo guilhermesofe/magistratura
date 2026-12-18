@@ -310,3 +310,4 @@ Uso pessoal de estudo.
 - Apolo e Dafne: textura em marmore de Carrara (apolo-cor-carrara.jpg) e pedestal de museu (rodape e tampo escuros, corpo de marmore claro, 0,5 m).
 - Marmore da obra: patina natural (mistura do original clareado com branco envelhecido). Apostila na galeria: quadro flutuante (46vw), galeria inteira atras, botao troca de lado.
 - Pedestal proporcional a base da obra (+6 cm); regra gravada em REGRAS.md (pedestal, marmore com patina, obra virada para a porta).
+- Cada numero tem o seu lapis: edita so aquele conceito no proprio painel (texto, ligacao, lugar, zoom). O botao do topo virou 'Acrescentar ou retirar'.
