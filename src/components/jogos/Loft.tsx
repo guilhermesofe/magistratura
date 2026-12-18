@@ -159,7 +159,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     let escuro = 1, fundo: { m: THREE.MeshBasicMaterial; c: THREE.Color }[] | null = null;
     let passeio: { c: THREE.Vector3; h: number; r: number; az0: number; t0: number; n: string } | null = null;
     const PASSEIO = 16000;
-    let foco: { de: THREE.Vector3; deOlhar: THREE.Vector3; ate: THREE.Vector3; olhar: THREE.Vector3; t0: number; orb?: { az: number; el: number; r: number } } | null = null;
+    let foco: { de: THREE.Vector3; deOlhar: THREE.Vector3; ate: THREE.Vector3; olhar: THREE.Vector3; t0: number; orb?: { az: number; el: number; r: number }; base?: { az: number; el: number; r: number }; manual?: boolean } | null = null;
     const dirFoco = new THREE.Vector3(1, 0, 0);
     // os números presos na obra (um por conceito); o atual fica dourado
     let marcas: THREE.Sprite[] = [];
@@ -450,7 +450,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     tela.addEventListener("wheel", (e) => {
       if (!foco) return; e.preventDefault();
       const v = foco.ate.clone().sub(foco.olhar), o = foco.orb ?? { az: Math.atan2(v.x, v.z), el: Math.asin(Math.max(-1, Math.min(1, v.y / v.length()))), r: v.length() };
-      foco.orb = { ...o, r: Math.max(0.35, Math.min(6, o.r * (e.deltaY > 0 ? 1.12 : 0.89))) };
+      foco.manual = true; foco.orb = { ...o, r: Math.max(0.35, Math.min(6, o.r * (e.deltaY > 0 ? 1.12 : 0.89))) };
     }, { passive: false });
     tela.addEventListener("pointermove", (e) => {
       if (!andando || !baixo || !e.buttons) return;
@@ -465,7 +465,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (foco) {
         // na obra: arrastar gira em volta do ponto do conceito (a câmera continua mirando nele)
         const o = foco.orb ?? (() => { const v = foco.ate.clone().sub(foco.olhar); return { az: Math.atan2(v.x, v.z), el: Math.asin(Math.max(-1, Math.min(1, v.y / v.length()))), r: v.length() }; })();
-        foco.orb = { az: o.az - dx * 0.006, el: Math.max(-1.2, Math.min(1.35, o.el + dy * 0.006)), r: o.r };
+        foco.manual = true; foco.orb = { az: o.az - dx * 0.006, el: Math.max(-1.2, Math.min(1.35, o.el + dy * 0.006)), r: o.r };
         baixo = { x: e.clientX, y: e.clientY }; return;
       }
       yaw -= dx * 0.004; pitch = Math.max(-1.3, Math.min(1.3, pitch - dy * 0.004)); baixo = { x: e.clientX, y: e.clientY }; porCamera();
@@ -1061,6 +1061,13 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       if (foco) {
         // câmera da obra: desliza até o ponto do conceito (aproxima ou afasta)
         const t = Math.min(1, (performance.now() - foco.t0) / 1200), k = t * t * (3 - 2 * t);
+        // como vídeo de museu: chegando ao número, a câmera desliza bem devagar em arco e se aproxima um pouco
+        const dt = performance.now() - foco.t0;
+        if (dt > 1200 && !foco.manual) {
+          if (!foco.base) { const v = foco.ate.clone().sub(foco.olhar); foco.base = { az: Math.atan2(v.x, v.z), el: Math.asin(Math.max(-1, Math.min(1, v.y / v.length()))), r: v.length() }; foco.de.copy(foco.ate); foco.deOlhar.copy(foco.olhar); }
+          const e = (dt - 1200) / 1000, b = foco.base;
+          foco.orb = { az: b.az + 0.35 * Math.sin(e / 7), el: b.el + 0.06 * Math.sin(e / 11), r: b.r * (1 - 0.15 * Math.min(1, e / 20)) };
+        }
         if (foco.orb) {
           const { az, el } = foco.orb, dir = new THREE.Vector3(Math.sin(az) * Math.cos(el), Math.sin(el), Math.cos(az) * Math.cos(el));
           // zoom nunca entra na obra: a câmera para a 30 cm da superfície, vindo de fora
@@ -1122,6 +1129,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         </div>
       )}
       {erro && <p className="absolute inset-0 grid place-items-center p-6 text-center text-sm text-red-300">Não consegui abrir a galeria: {erro}</p>}
+      {obraAberta && <div className="pointer-events-none absolute inset-0 z-[5] bg-[radial-gradient(ellipse_at_40%_45%,transparent_35%,rgba(0,0,0,.75)_100%)] transition-opacity duration-1000" />}
       {!obraAberta && <div className="absolute left-4 top-4 flex items-center gap-2">
         <button onClick={onSair} className="flex items-center gap-2 rounded-xl bg-[#0f1f1a]/85 px-3 py-2 text-sm text-[#eef3ee] hover:bg-[#0f1f1a]"><ArrowLeft size={16} /> Voltar à cidade</button>
         <span className="rounded-xl bg-[#0f1f1a]/85 px-3 py-2 font-serif font-semibold text-[#f5d98f]">{nome}</span>

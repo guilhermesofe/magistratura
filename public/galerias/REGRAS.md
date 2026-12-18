@@ -148,3 +148,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Com a obra aberta, somem os botões que não servem ali (Voltar à cidade, Maquete/Caminhar, Prova); fica só a Apostila.
 - Cena da obra: ao abrir, a câmera dá zoom em cada número junto com o seu conceito, um após o outro, e a sala em volta escurece (só a obra fica clara). Ao fechar, a sala clareia.
 - Apolo e Dafne: mármore em tom quente, levemente amarelado (fator [1, 0,9, 0,72]).
+- Cena estilo vídeo de museu: em cada número a câmera desliza devagar em arco e se aproxima; vinheta escura em volta. Arrastar/rodinha assume o controle.

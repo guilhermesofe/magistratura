@@ -323,3 +323,4 @@ Uso pessoal de estudo.
 - Tela de carregamento: não é mais TopMost; vira janela 'dona' do Prumo (fica por cima só dele).
 - Zoom não entra na obra (para a 30 cm); obras maciças (DoubleSide); botões escondidos com a obra aberta.
 - Cena da obra: zoom número a número (sem volta inteira), sala escurece; mármore do Apolo mais quente.
+- Câmera de cinema em cada número + vinheta (Loft.tsx, foco.base/manual).
