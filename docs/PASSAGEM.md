@@ -280,3 +280,4 @@ Uso pessoal de estudo.
 - 18/12/2026: Pav II com frisos finos no piso e soleiras de mármore preto nas passagens.
 - 18/12/2026: Constitucional inteiro com mármore americano nas paredes e piso cinza único. Padrão registrado em public/galerias/REGRAS.md (arquitetura congelada).
 - 18/12/2026: portas para fora com vidro do modelo public/modelos/portas/porta-vidro.glb.
+- 18/12/2026: galeria Constitucional sem o lado de fora; vista da cidade a partir da metade do prédio (ferramentas/galeria/vista-constitucional).

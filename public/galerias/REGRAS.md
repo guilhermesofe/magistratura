@@ -108,3 +108,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Soleira de mármore preto nas passagens entre salas.
 - Arquitetura está CONGELADA: o tempo vai para as OBRAS. Ideias visuais vão para uma lista "depois".
 - Portas para fora: vidro de `public/modelos/portas/porta-vidro.glb` (sempre na face EXTERNA da parede; cor 0.193,0.286,0.299, alfa 0.35, BLEND; textura guardada em porta-vidro-textura.png).
+- Lado de fora: sem muros nem pátio; vista da cidade tirada da metade do prédio da matéria (caixa de fotos de 80 m em volta).

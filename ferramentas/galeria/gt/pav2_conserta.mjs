@@ -132,5 +132,44 @@ for (const no of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_o|ovulos_l|c
     .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array([0, 1, 2, 0, 2, 3])).setBuffer(buf));
   raiz.listScenes()[0].addChild(doc.createNode("glass_porta_corredor").setMesh(doc.createMesh("glass_porta_corredor").addPrimitive(pr)));
 }
+// (9) VISTA DO ANDAR: some o lado de fora (muros, pátio, refletores) e a galeria fica dentro de uma caixa com as
+// fotos da cidade tiradas da metade do prédio do Constitucional (ferramentas/galeria/vista-constitucional/*.jpg).
+{
+  for (const no of [...raiz.listNodes()]) if (/^(walls\.outside(\.panels)?|terraco_laje|tampa_corte|portal_refletor_\d+_malha(\.\d+)?)$/.test(no.getName())) no.dispose();
+  // piso de fora: tira os triângulos de floor_tiles/floor.001 que ficam fora das salas
+  const dentro = (x, z) => (x > -5.05 && x < -1.95 && z > -6.3 && z < 12.2) || (x > -2.35 && x < 11.85 && z > -3.65 && z < 3.2);
+  for (const nome of ["floor_tiles", "floor.001"]) {
+    const nf = no(nome); if (!nf) continue; const w = nf.getWorldMatrix();
+    for (const pr of nf.getMesh().listPrimitives()) {
+      const P = pr.getAttribute("POSITION"), I = pr.getIndices(), fica = [];
+      for (let t = 0; t < I.getCount(); t += 3) {
+        let x = 0, z = 0; for (let k = 0; k < 3; k++) { const v = P.getElement(I.getScalar(t + k), []); x += (w[0] * v[0] + w[4] * v[1] + w[8] * v[2] + w[12]) / 3; z += (w[2] * v[0] + w[6] * v[1] + w[10] * v[2] + w[14]) / 3; }
+        if (dentro(x, z)) fica.push(I.getScalar(t), I.getScalar(t + 1), I.getScalar(t + 2));
+      }
+      console.log(nome, "triângulos de fora tirados:", (I.getCount() - fica.length) / 3);
+      pr.setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint32Array(fica)).setBuffer(buf));
+    }
+  }
+  const C = [7, 1.6, 3], R = 80, dir = new URL("../vista-constitucional/", import.meta.url);
+  const faces = { px: [[1, 0, 0], [0, 1, 0]], nx: [[-1, 0, 0], [0, 1, 0]], pz: [[0, 0, 1], [0, 1, 0]], nz: [[0, 0, -1], [0, 1, 0]],
+    py: [[0, 1, 0], [0, 0, -1]], ny: [[0, -1, 0], [0, 0, 1]] };
+  const cx = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+  for (const [n, [d, up]] of Object.entries(faces)) {
+    const rt = cx(d, up); const pos = [], uv = [];
+    for (const [s2, t] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) {
+      for (let k = 0; k < 3; k++) pos.push(C[k] + R * (d[k] + s2 * rt[k] + t * up[k]));
+      uv.push((s2 + 1) / 2, (1 - t) / 2);
+    }
+    const tx = doc.createTexture("vista_" + n).setMimeType("image/jpeg").setImage(fs.readFileSync(new URL(n + ".jpg", dir)));
+    const m = doc.createMaterial("vista_" + n).setBaseColorTexture(tx);
+    m.setExtension("KHR_materials_unlit", doc.createExtension(KHRMaterialsUnlit).createUnlit());
+    m.getBaseColorTextureInfo().setWrapS(33071).setWrapT(33071);
+    const pr = doc.createPrimitive().setMaterial(m)
+      .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(pos)).setBuffer(buf))
+      .setAttribute("TEXCOORD_0", doc.createAccessor().setType("VEC2").setArray(new Float32Array(uv)).setBuffer(buf))
+      .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint16Array([0, 1, 2, 0, 2, 3])).setBuffer(buf));
+    raiz.listScenes()[0].addChild(doc.createNode("vista_" + n).setMesh(doc.createMesh("vista_" + n).addPrimitive(pr)));
+  }
+}
 await io.write(saida, doc);
 console.log("ok", saida);

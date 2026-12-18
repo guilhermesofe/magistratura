@@ -77,3 +77,6 @@ Piso: placas 1,65 x 3,3 m com friso fino escuro de 2 px (igual floor_tiles).
 (7) Padrão: todas as paredes internas (walls.001, walls.panels.001, walls.002, corr_par_*, parede_*, portas) com o mármore americano;
 pisos (floor_tiles, corr_piso, passagem_social_piso, porta_ext_*_piso) com o cinza. Normais calculadas dos triângulos (malhas assadas não têm NORMAL).
 (8) Vidro das portas para fora (glass_porta_oeste/norte + glass_porta_corredor em x=20.9) com o material do modelo porta-vidro.glb.
+(9) Vista do andar: removidos walls.outside*, terraco_laje, tampa_corte, refletores e o piso de fora (floor_tiles/floor.001 fora das salas).
+Galeria dentro de uma caixa de 80 m (centro 7,1.6,3) com fotos da cidade tiradas a 81 m de altura (metade do prédio 0 = Constitucional).
+Fotos em ferramentas/galeria/vista-constitucional/ (nx px nz pz ny py), feitas com cidade.html + cid.cjs (copiados para lá; servidor precisa de /pub/ e /nm/).
