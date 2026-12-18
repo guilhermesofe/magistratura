@@ -928,18 +928,24 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     };
     // painel aberto ao lado: a imagem desliza para a obra ficar livre na outra metade
     const deslocar = (px: number) => { const w = tela.clientWidth, h = tela.clientHeight; if (px) cam.setViewOffset(w, h, px, 0, w, h); else cam.clearViewOffset(); precisa = true; };
+    // ponto sempre colado na superfície da obra (mesmo se a obra mudou de lugar depois de salvo)
+    const naObra = (p: THREE.Vector3) => {
+      if (!obraAtual) return p;
+      const c = new THREE.Box3().setFromObject(obraAtual).getCenter(new THREE.Vector3()); c.y = p.y;
+      const raios: [THREE.Vector3, THREE.Vector3][] = [[p.clone().addScaledVector(dirFoco, 3), dirFoco.clone().negate()]];
+      const paraC = c.clone().sub(p); if (paraC.lengthSq() > 1e-6) { paraC.normalize(); raios.push([p.clone().addScaledVector(paraC, -3), paraC]); }
+      let melhor: THREE.Vector3 | null = null, dm = Infinity; rc.far = 6;
+      for (const [de, d] of raios) { rc.set(de, d); for (const h of rc.intersectObject(obraAtual, true)) { const dd = h.point.distanceTo(p); if (dd < dm) { dm = dd; melhor = h.point.clone(); } } }
+      rc.far = Infinity; return melhor ?? p;
+    };
     api.current = { deslocar, modo: porModo, marcar: (lista, atual) => {
       limparMarcas();
       lista.forEach((m, k) => {
         const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texNumero(m.numero, k === atual), depthTest: false, transparent: true }));
         // o número fica sempre sobre a peça: sem lugar escolhido, procura a superfície da obra na frente do ponto
-        sp.position.set(...m.ponto);
-        if (m.superficie) sp.position.addScaledVector(dirFoco, 0.04);
-        else if (obraAtual) {
-          const de = sp.position.clone().addScaledVector(dirFoco, 3); rc.set(de, dirFoco.clone().negate()); rc.far = 6;
-          const hs = rc.intersectObject(obraAtual, true)[0];
-          if (hs) sp.position.copy(hs.point).addScaledVector(dirFoco, 0.04); else sp.position.addScaledVector(dirFoco, 0.3);
-        } sp.scale.setScalar(k === atual ? 0.17 : 0.13); sp.renderOrder = 999; sp.userData.indice = k;
+        sp.position.copy(naObra(new THREE.Vector3(...m.ponto))).addScaledVector(dirFoco, 0.03);
+        // tamanho fixo na tela: não cresce quando a câmera chega perto
+        sp.material.sizeAttenuation = false; sp.scale.setScalar(k === atual ? 0.07 : 0.05); sp.renderOrder = 999; sp.userData.indice = k;
         cena.add(sp); marcas.push(sp);
       });
       desenhar();
@@ -949,7 +955,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         // fechou os números: volta à maquete (se veio de lá) ou fica de frente para a obra
         if (obraAtual && origemObra === "maquete") { obraAtual = null; porModo("maquete"); setModo("maquete"); desenhar(); return; }
         if (obraAtual) { frenteDaObra(obraAtual); obraAtual = null; } teclas.clear(); porCamera(); desenhar(); return; }
-      const alvo = new THREE.Vector3(...p), olhoDe = cam.getWorldDirection(new THREE.Vector3()).multiplyScalar(2).add(cam.position);
+      const alvo = naObra(new THREE.Vector3(...p)), olhoDe = cam.getWorldDirection(new THREE.Vector3()).multiplyScalar(2).add(cam.position);
       if (obraAtual) { const dd = dirFoco.clone().add(new THREE.Vector3(0, 0.12, 0)).normalize(); rc.set(alvo.clone().addScaledVector(dd, 8), dd.clone().negate()); rc.far = 8; const h = rc.intersectObject(obraAtual, true)[0]; rc.far = Infinity; if (h) dist = Math.max(dist, 8 - h.distance + 0.3); }
       foco = { de: cam.position.clone(), deOlhar: foco ? foco.olhar.clone() : olhoDe, ate: alvo.clone().addScaledVector(dirFoco, dist).add(new THREE.Vector3(0, dist * 0.12, 0)), olhar: alvo, t0: performance.now() };
     } };
