@@ -142,3 +142,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - A obra (com pedestal) nunca passa do teto nem das paredes: conferir a folga com raios até o teto (mínimo 0,3 m). Civil: obra em x=1,5 (crista da abóbada), pedestal 0,4 m, folga 0,58 m.
 - Ao clicar na obra: passeio de ~16 s, só a câmera rodando em volta, aproximando e afastando proporcional ao tamanho da obra, sem atravessar paredes. Clique encerra o passeio. Depois vêm os conceitos.
 - A caixa dos conceitos fica embaixo e baixa; a câmera deixa o número na parte de cima da tela, nunca escondido pela caixa.
+- Editar conceitos: um número por vez, com ◀ ▶; a câmera vai até o número; o painel fica ao lado da obra, nunca na frente (a imagem desliza para a esquerda), para facilitar arrastar os números.

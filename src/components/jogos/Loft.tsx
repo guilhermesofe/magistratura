@@ -103,7 +103,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [modo, setModo] = useLembrado<"maquete" | "dentro">(`galeria.modo.${arquivo}`, "maquete");
   // atualizou caminhando: volta caminhando (a cena começa na maquete)
   useEffect(() => { if (pronto && modo === "dentro") api.current?.modo("dentro"); }, [pronto]);
-  const api = useRef<{ modo: (m: "maquete" | "dentro") => void; marcar: (l: { numero: number; ponto: [number, number, number]; superficie?: boolean }[], atual: number) => void; focar: (p: [number, number, number] | null, dist?: number) => void } | null>(null);
+  const api = useRef<{ deslocar: (px: number) => void; modo: (m: "maquete" | "dentro") => void; marcar: (l: { numero: number; ponto: [number, number, number]; superficie?: boolean }[], atual: number) => void; focar: (p: [number, number, number] | null, dist?: number) => void } | null>(null);
   // obra clicada (número da obra, ex.: "100"): os conceitos dela passam um a um
   const [obraAberta, setObraAberta] = useState<string | null>(null);
   const [apostila, setApostila] = useState<PdfDaBiblioteca | null>(null);
@@ -911,7 +911,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (chegada && destino === null) { const f = chegada; chegada = null; rota = []; f(true); }
       }
     };
-    api.current = { modo: porModo, marcar: (lista, atual) => {
+    // painel aberto ao lado: a imagem desliza para a obra ficar livre na outra metade
+    const deslocar = (px: number) => { const w = tela.clientWidth, h = tela.clientHeight; if (px) cam.setViewOffset(w, h, px, 0, w, h); else cam.clearViewOffset(); precisa = true; };
+    api.current = { deslocar, modo: porModo, marcar: (lista, atual) => {
       limparMarcas();
       lista.forEach((m, k) => {
         const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texNumero(m.numero, k === atual), depthTest: false, transparent: true }));
@@ -1073,7 +1075,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
     <div className="absolute inset-0 z-10 bg-[#1b2421]">
       <div ref={caixa} className="absolute inset-0" />
       {conceitos.length > 0 && modo === "dentro" && (
-        <ConceitosObra key={obraAberta} itens={conceitos} sobre={sobreObra} todos={daObra} onFechar={fecharObra}
+        <ConceitosObra key={obraAberta} onEditando={(e) => api.current?.deslocar(e ? 190 : 0)} itens={conceitos} sobre={sobreObra} todos={daObra} onFechar={fecharObra}
           pedido={pedido} onSalvar={salvarConceitos} pedirPonto={(cb) => { escolhaPonto.current = cb; }} onFoco={(c, k) => {
             if (c.ponto) api.current?.focar(c.ponto, c.dist);
             api.current?.marcar(conceitos.filter((x) => x.ponto).map((x) => ({ numero: x.numero, ponto: x.ponto!, superficie: x.superficie })), k);
