@@ -36,12 +36,12 @@ const tex = doc.createTexture("piso_pav2").setImage(fs.readFileSync(pisoJpg)).se
 const mat = doc.createMaterial("piso_pav2").setBaseColorTexture(tex).setRoughnessFactor(0.6).setMetallicFactor(0);
 mat.setExtension("KHR_materials_unlit", doc.createExtension(KHRMaterialsUnlit).createUnlit());
 mat.getBaseColorTextureInfo().setWrapS(10497).setWrapT(10497);
-const Y = 0.02, PLACA = 1.2; // 2 placas por repetição da textura
+const Y = 0.02, PLACA = 1.2; // 1 placa de 1,2 x 2,4 m por repetição (textura das outras salas)
 const ret = [[-5.0, -2.31, -6.25, 12.16], [-2.31, -2.01, -2.0, 2.0], [-2.31, -2.03, 2.99, 3.69], [-5.45, -5.0, -1.0, 1.0], [-4.45, -2.85, -6.7, -6.25]];
 const pos = [], uv = [], idx = [];
 for (const [x0, x1, z0, z1] of ret) {
   const b = pos.length / 3;
-  for (const [x, z] of [[x0, z0], [x1, z0], [x1, z1], [x0, z1]]) { pos.push(x, Y, z); uv.push(x / (2 * PLACA), z / (2 * PLACA)); }
+  for (const [x, z] of [[x0, z0], [x1, z0], [x1, z1], [x0, z1]]) { pos.push(x, Y, z); uv.push(x / PLACA, z / (2 * PLACA)); }
   idx.push(b, b + 2, b + 1, b, b + 3, b + 2);
 }
 const buf = raiz.listBuffers()[0];

@@ -3,7 +3,7 @@ REM Prumo ao vivo: abre o app em modo de desenvolvimento e puxa do GitHub as mud
 REM A tela se atualiza sozinha. Mudancas no banco (migracoes) ou no Rust pedem fechar e abrir de novo.
 REM Feche o GitHub Desktop antes de rodar (os dois mexendo na mesma pasta travam o git).
 cd /d "%~dp0.."
-set RAMO=ccr-b5a87aa4-n1fyc3-vpz323
+set RAMO=main
 if exist ".git\index.lock" del /f ".git\index.lock"
 git lfs install >nul
 REM O Cargo.lock muda sozinho ao compilar e travava o pull: volta ao do GitHub antes de puxar

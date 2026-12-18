@@ -273,3 +273,6 @@ Uso pessoal de estudo.
 - 18/12: botão "Entrar no museu" no topo de Palácio da memória (abre a Cidade com todas as galerias; antes o museu ficava escondido em "ver todos os jogos").
 - Cidade (museu): câmera inicial calcula a distância para enquadrar todos os prédios (folga 8%).
 - 18/12/2026: galeria Pav II com mármore em todas as paredes e piso uniforme (ferramentas/galeria/gt/pav2_conserta.mjs).
+- 18/12/2026: TUDO PASSA A SER NO MAIN. Juntados os branches claude/jolly-mccarthy (Mosaico) e main (apostilas → prumo/apostilas).
+  ao-vivo.bat, instalar.bat e o CI do celular agora usam `main`. Instalador Windows só roda manual (o usuário usa o ao-vivo).
+  Piso do Pav II com a textura das placas das outras salas.

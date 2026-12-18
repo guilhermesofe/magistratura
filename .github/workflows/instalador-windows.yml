@@ -1,7 +1,5 @@
 name: Instalador Windows
 on:
-  push:
-    branches: [ccr-b5a87aa4-n1fyc3-vpz323]
   workflow_dispatch:
 concurrency:
   group: instalador

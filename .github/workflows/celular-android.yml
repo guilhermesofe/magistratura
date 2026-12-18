@@ -1,7 +1,7 @@
 name: Prumo Celular (Android)
 on:
   push:
-    branches: [ccr-b5a87aa4-n1fyc3-vpz323]
+    branches: [main]
     paths: ["celular/**", ".github/workflows/celular-android.yml"]
   workflow_dispatch:
 concurrency:

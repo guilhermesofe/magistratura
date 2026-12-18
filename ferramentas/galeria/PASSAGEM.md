@@ -67,5 +67,5 @@ Atenção: mudar a malha de um objeto assado exige assá-lo de novo (incluir no 
 
 ## Pav II — conserto (18/12/2026)
 `gt/pav2_conserta.mjs <in> <out> piso-pav2.jpg`: troca malha de pav2_mar_o_n1_0/n2_0 pela de n2_1 (mármore),
-remove painéis de concreto de walls.panels.001 dentro do Pav II e cria nó "piso_pav2" (piso cinza uniforme, Y=0.02).
+remove painéis de concreto de walls.panels.001 dentro do Pav II e cria nó "piso_pav2" (textura das placas das outras salas, 1,2 x 2,4 m, Y=0.02).
 Pendente: pav2_mar_passagem_o_0 usa material de piso.

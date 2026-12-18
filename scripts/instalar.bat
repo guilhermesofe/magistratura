@@ -2,7 +2,7 @@
 REM Instala o Prumo de verdade no PC (atalho no Menu Iniciar), compilando aqui mesmo.
 REM Leva uns 10-20 min na primeira vez. Os seus dados (verlex.db) continuam os mesmos.
 cd /d "%~dp0.."
-set RAMO=ccr-b5a87aa4-n1fyc3-vpz323
+set RAMO=main
 taskkill /f /im node.exe >nul 2>&1
 taskkill /f /im verlex.exe >nul 2>&1
 taskkill /f /im prumo.exe >nul 2>&1
