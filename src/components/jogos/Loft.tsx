@@ -990,7 +990,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
         if (!m) return;
         if ("envMapIntensity" in m) m.envMapIntensity = 0.5;
         // obra é maciça: os dois lados das faces aparecem, nunca dá para ver o oco por dentro
-        for (let q: THREE.Object3D | null = o; q; q = q.parent) if (numeroObra(q)) { m.side = THREE.DoubleSide; break; }
+        for (let q: THREE.Object3D | null = o; q; q = q.parent) if (numeroObra(q)) { m.side = THREE.DoubleSide; if ("envMapIntensity" in m) m.envMapIntensity = 0.15; break; }
         // galeria com a luz do Cycles assada na textura: mostra a cor como está, sem tone mapping
         if ((m as unknown as THREE.MeshBasicMaterial).isMeshBasicMaterial) m.toneMapped = false;
         for (const t of [m.map, m.normalMap, m.roughnessMap, m.metalnessMap, m.aoMap, m.emissiveMap]) if (t) { t.anisotropy = aniso; t.needsUpdate = true; }

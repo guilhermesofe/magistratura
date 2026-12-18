@@ -30,7 +30,7 @@ await placa(doc, cena, buf, { imagem: placaImg, x: OBRA.x + 0.75, z: OBRA.z + 1.
 
 // spot quente no teto, à frente da obra, apontado para ela
 const ext = doc.createExtension(KHRLightsPunctual);
-const luz = ext.createLight("spot_obra_100").setType("spot").setColor([1, 0.84, 0.64]).setIntensity(25).setRange(12).setInnerConeAngle(0.25).setOuterConeAngle(0.45);
+const luz = ext.createLight("spot_obra_100").setType("spot").setColor([1, 0.84, 0.64]).setIntensity(10).setRange(12).setInnerConeAngle(0.25).setOuterConeAngle(0.45);
 const de = [OBRA.x + 2.0, 3.3, OBRA.z], para = [OBRA.x, 1.7, OBRA.z];
 const d = de.map((v, i) => para[i] - v), L = Math.hypot(...d), u = d.map((v) => v / L);
 // a luz aponta para -Z local: gira -Z até u
