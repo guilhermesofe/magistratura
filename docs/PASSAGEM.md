@@ -316,3 +316,4 @@ Uso pessoal de estudo.
 - Placa refeita do tamanho do texto, letra maior (30 cm de largura). Numeros sem lugar escolhido procuram a superficie da obra (raio de frente) — nunca no vazio. Regras gravadas.
 - Pedestal/placa/suporte viraram modulo reutilizavel: gt/museu.mjs + gt/placa.py + museu/*.jpg; civil_monta.mjs usa o modulo.
 - Numeros: arrastar/escolher lugar so vale sobre a obra (raio so na obra aberta).
+- Atualizacao do ao-vivo: tela animada do Prumo (lembrar.ts, vite:beforeFullReload) e o app volta a mesma tela (useLembrado em sessionStorage: aba, jogo, predio da cidade, modo da galeria). public/icone.png = icone do app.

@@ -1,5 +1,6 @@
 import { abrirVadeMecum } from "./components/BotaoVadeMecum";
 import { useCallback, useEffect, useState } from "react";
+import { useLembrado } from "./lembrar";
 import SyncCelular from "./components/SyncCelular";
 import EscolhaTema from "./components/EscolhaTema";
 import { backupNoDrive, sincronizar } from "./syncDb";
@@ -72,7 +73,7 @@ export interface Painel {
 }
 
 export default function App() {
-  const [aba, setAba] = useState<Aba>("hoje");
+  const [aba, setAba] = useLembrado<Aba>("aba", "hoje");
   const [menu, setMenu] = useState(false); // modo guiado: o menu fica escondido
   const [palacioIds, setPalacioIds] = useState<number[] | null>(null);
   const abas = ABAS.filter(({ id }) => !NO_G7.has(id));

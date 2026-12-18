@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useLembrado } from "../../lembrar";
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
@@ -59,7 +60,7 @@ export default function Cidade({ m }: { m: Material; onFim?: (e: number, xp: num
   const [sobre, setSobre] = useState<{ nome: string; x: number; y: number } | null>(null);
   const [escolhido, setEscolhido] = useState<{ predio: Predio; destino: Destino | null } | null>(null);
   const api = useRef<{ voltar: () => void; zoom: (fator: number) => void } | null>(null);
-  const [dentro, setDentro] = useState<Destino | null>(null);
+  const [dentro, setDentro] = useLembrado<Destino | null>("cidade.dentro", null);
 
   useEffect(() => {
     const el = caixa.current!;

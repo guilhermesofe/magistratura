@@ -6,6 +6,7 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { ArrowLeft, BookOpen, Eye, Home, X } from "lucide-react";
 import Leitor from "../Leitor";
+import { useLembrado } from "../../lembrar";
 import { lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, salvarPreferencia, type PdfDaBiblioteca } from "../../db";
 import Pegadinha from "./Pegadinha";
 import ProvaPavilhao, { type ObraProva } from "./ProvaPavilhao";
@@ -99,7 +100,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [etapa, setEtapa] = useState("");
   const [pronto, setPronto] = useState(false);
   const [erro, setErro] = useState("");
-  const [modo, setModo] = useState<"maquete" | "dentro">("maquete");
+  const [modo, setModo] = useLembrado<"maquete" | "dentro">(`galeria.modo.${arquivo}`, "maquete");
+  // atualizou caminhando: volta caminhando (a cena começa na maquete)
+  useEffect(() => { if (pronto && modo === "dentro") api.current?.modo("dentro"); }, [pronto]);
   const api = useRef<{ modo: (m: "maquete" | "dentro") => void; marcar: (l: { numero: number; ponto: [number, number, number]; superficie?: boolean }[], atual: number) => void; focar: (p: [number, number, number] | null, dist?: number) => void } | null>(null);
   // obra clicada (número da obra, ex.: "100"): os conceitos dela passam um a um
   const [obraAberta, setObraAberta] = useState<string | null>(null);

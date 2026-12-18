@@ -1,3 +1,4 @@
+import { useLembrado } from "../../lembrar";
 import { useEffect, useMemo, useState } from "react";
 import { Building2, FileQuestion, FileSignature, Shuffle, Hourglass, Landmark, Layers, PenLine } from "lucide-react";
 import { aulasVistas, conteudoDe, embaralhar, jurisVigentes, type AulaVista, type ConteudoAula, type JurisJogo } from "../../conteudo";
@@ -75,7 +76,10 @@ export const prazos = (m: Material): Rodada[] => dispositivosDeMaterial(m).flatM
 /** Arena: escolha o jogo. Na revisão, 3 jogos sorteados em sequência com o conteúdo da aula revisada. */
 export default function Arena({ itemIds, sorteio, onFim, inicial }: { itemIds?: number[]; sorteio?: number; onFim?: (estrelas: number) => void; inicial?: Jogo }) {
   const m = useMaterial(itemIds);
-  const [escolhido, setEscolhido] = useState<Jogo | null>(inicial ?? null);
+  // sem jogo pedido, lembra o jogo aberto (atualizar não volta para a lista)
+  const [escolhidoL, setEscolhidoL] = useLembrado<Jogo | null>("jogo", null);
+  const [escolhidoS, setEscolhidoS] = useState<Jogo | null>(inicial ?? null);
+  const [escolhido, setEscolhido] = inicial || itemIds ? [escolhidoS, setEscolhidoS] as const : [escolhidoL, setEscolhidoL] as const;
   const [verTodos, setVerTodos] = useState(false);
   // Sorteia só jogos que têm conteúdo suficiente nas aulas já vistas (nenhum fica travado sem material)
   const sequencia = useMemo(() => {
