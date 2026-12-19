@@ -1,0 +1,6 @@
+[
+  { "galeria": "galerias/constitucional-1", "pavilhao": "Pavilhão I · Constitucionalismo Antigo", "materia": "Direito Constitucional", "curso": "Intensivo I", "aula": 1, "trecho": "Constitucionalismo Antigo" },
+  { "galeria": "galerias/constitucional-1", "pavilhao": "Pavilhão II · Constitucionalismo Moderno", "materia": "Direito Constitucional", "curso": "Intensivo I", "aula": 1, "trecho": "Constitucionalismo Moderno" },
+  { "galeria": "galerias/constitucional-1", "pavilhao": "Pavilhão III · Constitucionalismo Contemporâneo", "materia": "Direito Constitucional", "curso": "Intensivo I", "aula": 1, "trecho": "Constitucionalismo Contemporâneo" },
+  { "galeria": "galerias/civil-1", "pavilhao": "Pavilhão I · Responsabilidade civil: espécies e responsabilidade subjetiva", "materia": "Direito Civil", "curso": "Intensivo II", "aula": 1, "trecho": "responsabilidade civil subjetiva" }
+]

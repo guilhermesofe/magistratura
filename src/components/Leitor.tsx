@@ -8,6 +8,8 @@ import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRigh
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
+import { itemFilaPorId, lerPreferencia } from "../db";
+import { cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
 import { ancorar, type Ancora, type PaginaTexto } from "../ancoras";
@@ -186,7 +188,22 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
     (async () => {
       const extras = await extrasDoItem(arquivo.item_id);
       const doutrina = (await anotacoesDoItem(arquivo.item_id).catch(() => [])).filter((a) => a.texto.startsWith("📖") && a.texto.includes("🔎"));
-      if (!extras.length && !doutrina.length) return;
+      // Obras do palácio desta aula: cada uma vira cartão na margem, ao lado do trecho do seu tema
+      const obras = await (async () => {
+        const item = await itemFilaPorId(arquivo.item_id).catch(() => null);
+        if (!item) return [];
+        const mapa = await fetch("/galerias/obras-apostila.json").then((r) => r.json() as Promise<PavilhaoNaApostila[]>).catch(() => []);
+        const pavs = pavilhoesDaAula(mapa, { materia: item.materia, curso: item.curso ?? null, aula: item.aula ?? null });
+        const out: { texto: string; trecho: string }[] = [];
+        for (const g of [...new Set(pavs.map((p) => p.galeria))]) {
+          const [base, ed] = await Promise.all([fetch(`/${g}.obras.json`).then((r) => r.json() as Promise<NumeroObra[]>).catch(() => []), lerPreferencia(`galeria.conceitos.v2.${g}`).catch(() => null)]);
+          const meus = JSON.parse(ed ?? "{}") as Record<string, NumeroObra[]>;
+          const numeros = [...base.filter((o) => !meus[o.id.split("-")[0]]), ...Object.values(meus).flat()];
+          for (const p of pavs.filter((x) => x.galeria === g)) out.push(...cartoesDasObras(numeros, p));
+        }
+        return out;
+      })().catch(() => []);
+      if (!extras.length && !doutrina.length && !obras.length) return;
       const paginas: PaginaTexto[] = [];
       for (let n = 1; n <= doc.numPages && vivo; n++) {
         const p = await doc.getPage(n);
@@ -217,6 +234,22 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
           if (!lugar || !vivo) continue;
           if (existente && existente.pagina === lugar.pagina && Math.abs(existente.y - lugar.y) < 0.01) continue;
           await gravarNota({ id: existente?.id, pagina: lugar.pagina, x: 0.01, y: lugar.y, texto });
+        }
+      }
+      if (obras.length) {
+        const sem = (t: string) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/\s+/g, " ");
+        const ja = await listarNotasPdf(arquivo.arquivo).catch(() => [] as NotaPdf[]);
+        let semLugar = 0;
+        for (const o of obras) {
+          const existente = ja.find((n) => n.texto.split("\n")[0] === o.texto.split("\n")[0]);
+          const alvo = sem(o.trecho);
+          let lugar: { pagina: number; y: number } | null = null;
+          for (const p of paginas) for (const l of p.linhas) if (sem(l.texto).includes(alvo)) lugar = { pagina: p.pagina, y: l.y };
+          // trecho não achado: a obra fica no alto da 1ª página
+          if (!lugar) lugar = { pagina: 1, y: Math.min(0.9, 0.04 + 0.06 * semLugar++) };
+          if (!vivo) return;
+          if (existente && existente.texto === o.texto && existente.pagina === lugar.pagina && Math.abs(existente.y - lugar.y) < 0.01) continue;
+          await gravarNota({ id: existente?.id, pagina: lugar.pagina, x: 0.01, y: lugar.y, texto: o.texto });
         }
       }
       if (!extras.length) return;
