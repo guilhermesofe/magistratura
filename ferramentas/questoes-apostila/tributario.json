@@ -1,26 +1,774 @@
-{"materia": "Direito Tributário", "curso": "Intensivo II", "aulas": {
+{
+"materia": "Direito Tributário",
+"curso": "Intensivo II",
+"aulas": {
 "1": [
-{"e": "Pelo art. 103 do CTN, salvo disposição em contrário, entram em vigor:", "a": {"A": "os atos normativos das autoridades administrativas, 30 dias após a publicação.", "B": "as decisões de órgãos de jurisdição administrativa com eficácia normativa, na data da publicação.", "C": "os convênios entre os entes, na data neles prevista.", "D": "os convênios, na data da assinatura.", "E": "as práticas reiteradas, 45 dias após a primeira aplicação."}, "g": "C", "c": "Art. 103: atos normativos (art. 100, I) na data da publicação; decisões com eficácia normativa (II) 30 dias após a publicação; convênios (IV) na data neles prevista. Caiu no TJ-RJ 2025 (VUNESP)."},
-{"e": "Segundo o STJ (AREsp 2.554.882), as decisões do CARF:", "a": {"A": "são práticas reiteradamente observadas (art. 100, III, CTN).", "B": "não se enquadram como práticas reiteradas; só são normas complementares se a lei lhes atribuir eficácia normativa (art. 100, II).", "C": "têm sempre eficácia normativa.", "D": "revogam atos normativos da Receita.", "E": "vinculam o Judiciário."}, "g": "B", "c": "Muitas decisões do CARF mostram, na verdade, instabilidade do entendimento da Administração. Por isso o art. 100, II, exige lei atribuindo eficácia normativa."},
-{"e": "Na ausência de disposição expressa, a ordem de integração do art. 108 do CTN é:", "a": {"A": "equidade, analogia, princípios gerais de direito tributário e de direito público.", "B": "analogia, princípios gerais de direito tributário, princípios gerais de direito público e equidade.", "C": "costumes, analogia e equidade.", "D": "princípios gerais de direito público, analogia e equidade.", "E": "analogia, costumes e princípios gerais do direito."}, "g": "B", "c": "Art. 108. A analogia não pode gerar tributo não previsto em lei (§1º). A equidade não pode dispensar tributo devido (§2º)."},
-{"e": "Interpreta-se literalmente (art. 111 do CTN) a legislação tributária que disponha sobre:", "a": {"A": "extinção do crédito tributário.", "B": "suspensão ou exclusão do crédito, outorga de isenção e dispensa de obrigações acessórias.", "C": "penalidades, sempre a favor do Fisco.", "D": "fato gerador dos impostos.", "E": "competência tributária."}, "g": "B", "c": "O art. 111 não alcança a extinção (art. 156). STJ (REsp 2.018.676, Info 869): a interpretação literal não impede ponderar a finalidade. A isenção de IPI do taxista não exige o exercício prévio da atividade, basta a autorização prévia do Poder Público."},
-{"e": "Sobre a isenção de IR do art. 6º, XIV, da Lei 7.713/88 (doença grave), o STF (ADI 6025) decidiu que:", "a": {"A": "deve ser estendida aos trabalhadores em atividade, pela isonomia.", "B": "não pode ser estendida pelo Judiciário aos trabalhadores em atividade, sob pena de atuar como legislador positivo.", "C": "é inconstitucional.", "D": "só vale se a doença for anterior à aposentadoria.", "E": "alcança qualquer rendimento do doente."}, "g": "B", "c": "Os critérios são cumulativos: inatividade e doença grave, ainda que contraída após a aposentadoria. O Judiciário não amplia benefício fiscal."},
-{"e": "Sobre a obrigação tributária acessória, assinale a correta.", "a": {"A": "Tem natureza pecuniária.", "B": "Pelo simples fato da inobservância, converte-se em principal relativamente à penalidade pecuniária.", "C": "O contribuinte isento fica dispensado de emitir nota fiscal.", "D": "Só pode ser criada por lei em sentido estrito.", "E": "Estados com imunidade recíproca não precisam cumpri-la."}, "g": "B", "c": "Art. 113, §3º. Há autonomia (cisão): o isento continua obrigado a emitir nota. STF (ACO 1098): a imunidade recíproca não afasta obrigações acessórias, que podem vir de atos infralegais."},
-{"e": "No Tema 487 (RE 640.452), o STF fixou que a multa isolada por descumprimento de obrigação acessória, em percentual:", "a": {"A": "não pode passar de 20% do tributo, ou 30% com agravantes.", "B": "não pode passar de 60% do tributo ou crédito vinculado, ou 100% com agravantes; sem tributo vinculado, 20% do valor da operação (30% com agravantes).", "C": "não tem limite constitucional.", "D": "não pode passar de 100% em nenhum caso, mesmo sem agravantes.", "E": "aplica-se igualmente às multas aduaneiras."}, "g": "B", "c": "Tese do Tema 487 (julgado em 17/12/2025). Deve ser observada a consunção. Os limites não se aplicam às multas de natureza predominantemente administrativa, como as aduaneiras."},
-{"e": "Pelo art. 117 do CTN, os negócios jurídicos condicionais reputam-se perfeitos e acabados:", "a": {"A": "na condição suspensiva, desde a celebração; na resolutória, desde o implemento.", "B": "na condição suspensiva, desde o implemento da condição; na resolutória, desde a prática do ato ou a celebração do negócio.", "C": "sempre na data do registro.", "D": "sempre no implemento da condição.", "E": "na data do lançamento."}, "g": "B", "c": "Ex.: promessa de doação se a filha passar em concurso (suspensiva): o ITCMD incide na aprovação. Doação com reversão em caso de divórcio (resolutória): incide desde a doação. TJ-PR 2019."},
-{"e": "Sobre a norma antielisiva (art. 116, parágrafo único, CTN), assinale a correta.", "a": {"A": "O STF a declarou inconstitucional, por violar a legalidade.", "B": "Permite cobrar tributo por analogia ou por interpretação econômica.", "C": "É constitucional (ADI 2446), mas a desconsideração depende de lei ordinária que fixe o procedimento (STJ, Info 888).", "D": "Proíbe todo planejamento tributário.", "E": "É autoaplicável."}, "g": "C", "c": "Elisão (planejamento lícito, com propósito negocial) é diferente de evasão (sonegação) e de elusão (planejamento abusivo). A norma combate a dissimulação. Sem a lei ordinária do procedimento, a desconsideração é ilegal."},
-{"e": "Sobre sujeito ativo e capacidade tributária, assinale a correta.", "a": {"A": "A competência tributária é delegável; a capacidade ativa, não.", "B": "A capacidade tributária ativa (cobrar) é delegável; a competência é indelegável.", "C": "Pessoa física pode ser sujeito ativo.", "D": "Ente desmembrado deve criar sua legislação antes de cobrar tributos.", "E": "A capacidade passiva depende da capacidade civil."}, "g": "B", "c": "Art. 119: o sujeito ativo é pessoa jurídica de direito público. Art. 120: o ente desmembrado aplica a legislação do anterior até ter a própria (ex.: Tocantins). Art. 126: a capacidade passiva independe da capacidade civil e da regularidade da pessoa jurídica."},
-{"e": "Pela LC 225/26 (Código de Defesa do Contribuinte), no âmbito federal, a inadimplência é SUBSTANCIAL quando os créditos irregulares:", "a": {"A": "superam R$ 1 milhão.", "B": "são iguais ou superiores a R$ 15 milhões e superiores a 100% do patrimônio conhecido do devedor.", "C": "superam 50% do faturamento anual.", "D": "estão inscritos há mais de 5 anos.", "E": "superam R$ 15 milhões, independentemente do patrimônio."}, "g": "B", "c": "Art. 11, §2º, I, a. Reiteração: 4 períodos consecutivos ou 6 alternados em 12 meses. Também é preciso mora injustificada. Estados e Municípios fixam seus próprios valores. Sanções (art. 13): sem transação, CNPJ inapto, exclusão de licitações, lista pública; vedação à recuperação judicial (discutida na ADI 7943)."}
+{
+"e": "Pelo art. 103 do CTN, salvo disposição em contrário, entram em vigor:",
+"a": {
+"A": "os atos normativos das autoridades administrativas, 30 dias após a publicação.",
+"B": "as decisões de órgãos de jurisdição administrativa com eficácia normativa, na data da publicação.",
+"C": "os convênios entre os entes, na data neles prevista.",
+"D": "os convênios, na data da assinatura.",
+"E": "as práticas reiteradas, 45 dias após a primeira aplicação."
+},
+"g": "C",
+"c": "Art. 103: atos normativos (art. 100, I) na data da publicação; decisões com eficácia normativa (II) 30 dias após a publicação; convênios (IV) na data neles prevista. Caiu no TJ-RJ 2025 (VUNESP)."
+},
+{
+"e": "Segundo o STJ (AREsp 2.554.882), as decisões do CARF:",
+"a": {
+"A": "são práticas reiteradamente observadas (art. 100, III, CTN).",
+"B": "não se enquadram como práticas reiteradas; só são normas complementares se a lei lhes atribuir eficácia normativa (art. 100, II).",
+"C": "têm sempre eficácia normativa.",
+"D": "revogam atos normativos da Receita.",
+"E": "vinculam o Judiciário."
+},
+"g": "B",
+"c": "Muitas decisões do CARF mostram, na verdade, instabilidade do entendimento da Administração. Por isso o art. 100, II, exige lei atribuindo eficácia normativa."
+},
+{
+"e": "Na ausência de disposição expressa, a ordem de integração do art. 108 do CTN é:",
+"a": {
+"A": "equidade, analogia, princípios gerais de direito tributário e de direito público.",
+"B": "analogia, princípios gerais de direito tributário, princípios gerais de direito público e equidade.",
+"C": "costumes, analogia e equidade.",
+"D": "princípios gerais de direito público, analogia e equidade.",
+"E": "analogia, costumes e princípios gerais do direito."
+},
+"g": "B",
+"c": "Art. 108. A analogia não pode gerar tributo não previsto em lei (§1º). A equidade não pode dispensar tributo devido (§2º)."
+},
+{
+"e": "Interpreta-se literalmente (art. 111 do CTN) a legislação tributária que disponha sobre:",
+"a": {
+"A": "extinção do crédito tributário.",
+"B": "suspensão ou exclusão do crédito, outorga de isenção e dispensa de obrigações acessórias.",
+"C": "penalidades, sempre a favor do Fisco.",
+"D": "fato gerador dos impostos.",
+"E": "competência tributária."
+},
+"g": "B",
+"c": "O art. 111 não alcança a extinção (art. 156). STJ (REsp 2.018.676, Info 869): a interpretação literal não impede ponderar a finalidade. A isenção de IPI do taxista não exige o exercício prévio da atividade, basta a autorização prévia do Poder Público."
+},
+{
+"e": "Sobre a isenção de IR do art. 6º, XIV, da Lei 7.713/88 (doença grave), o STF (ADI 6025) decidiu que:",
+"a": {
+"A": "deve ser estendida aos trabalhadores em atividade, pela isonomia.",
+"B": "não pode ser estendida pelo Judiciário aos trabalhadores em atividade, sob pena de atuar como legislador positivo.",
+"C": "é inconstitucional.",
+"D": "só vale se a doença for anterior à aposentadoria.",
+"E": "alcança qualquer rendimento do doente."
+},
+"g": "B",
+"c": "Os critérios são cumulativos: inatividade e doença grave, ainda que contraída após a aposentadoria. O Judiciário não amplia benefício fiscal."
+},
+{
+"e": "Sobre a obrigação tributária acessória, assinale a correta.",
+"a": {
+"A": "Tem natureza pecuniária.",
+"B": "Pelo simples fato da inobservância, converte-se em principal relativamente à penalidade pecuniária.",
+"C": "O contribuinte isento fica dispensado de emitir nota fiscal.",
+"D": "Só pode ser criada por lei em sentido estrito.",
+"E": "Estados com imunidade recíproca não precisam cumpri-la."
+},
+"g": "B",
+"c": "Art. 113, §3º. Há autonomia (cisão): o isento continua obrigado a emitir nota. STF (ACO 1098): a imunidade recíproca não afasta obrigações acessórias, que podem vir de atos infralegais."
+},
+{
+"e": "No Tema 487 (RE 640.452), o STF fixou que a multa isolada por descumprimento de obrigação acessória, em percentual:",
+"a": {
+"A": "não pode passar de 20% do tributo, ou 30% com agravantes.",
+"B": "não pode passar de 60% do tributo ou crédito vinculado, ou 100% com agravantes; sem tributo vinculado, 20% do valor da operação (30% com agravantes).",
+"C": "não tem limite constitucional.",
+"D": "não pode passar de 100% em nenhum caso, mesmo sem agravantes.",
+"E": "aplica-se igualmente às multas aduaneiras."
+},
+"g": "B",
+"c": "Tese do Tema 487 (julgado em 17/12/2025). Deve ser observada a consunção. Os limites não se aplicam às multas de natureza predominantemente administrativa, como as aduaneiras."
+},
+{
+"e": "Pelo art. 117 do CTN, os negócios jurídicos condicionais reputam-se perfeitos e acabados:",
+"a": {
+"A": "na condição suspensiva, desde a celebração; na resolutória, desde o implemento.",
+"B": "na condição suspensiva, desde o implemento da condição; na resolutória, desde a prática do ato ou a celebração do negócio.",
+"C": "sempre na data do registro.",
+"D": "sempre no implemento da condição.",
+"E": "na data do lançamento."
+},
+"g": "B",
+"c": "Ex.: promessa de doação se a filha passar em concurso (suspensiva): o ITCMD incide na aprovação. Doação com reversão em caso de divórcio (resolutória): incide desde a doação. TJ-PR 2019."
+},
+{
+"e": "Sobre a norma antielisiva (art. 116, parágrafo único, CTN), assinale a correta.",
+"a": {
+"A": "O STF a declarou inconstitucional, por violar a legalidade.",
+"B": "Permite cobrar tributo por analogia ou por interpretação econômica.",
+"C": "É constitucional (ADI 2446), mas a desconsideração depende de lei ordinária que fixe o procedimento (STJ, Info 888).",
+"D": "Proíbe todo planejamento tributário.",
+"E": "É autoaplicável."
+},
+"g": "C",
+"c": "Elisão (planejamento lícito, com propósito negocial) é diferente de evasão (sonegação) e de elusão (planejamento abusivo). A norma combate a dissimulação. Sem a lei ordinária do procedimento, a desconsideração é ilegal."
+},
+{
+"e": "Sobre sujeito ativo e capacidade tributária, assinale a correta.",
+"a": {
+"A": "A competência tributária é delegável; a capacidade ativa, não.",
+"B": "A capacidade tributária ativa (cobrar) é delegável; a competência é indelegável.",
+"C": "Pessoa física pode ser sujeito ativo.",
+"D": "Ente desmembrado deve criar sua legislação antes de cobrar tributos.",
+"E": "A capacidade passiva depende da capacidade civil."
+},
+"g": "B",
+"c": "Art. 119: o sujeito ativo é pessoa jurídica de direito público. Art. 120: o ente desmembrado aplica a legislação do anterior até ter a própria (ex.: Tocantins). Art. 126: a capacidade passiva independe da capacidade civil e da regularidade da pessoa jurídica."
+},
+{
+"e": "Pela LC 225/26 (Código de Defesa do Contribuinte), no âmbito federal, a inadimplência é SUBSTANCIAL quando os créditos irregulares:",
+"a": {
+"A": "superam R$ 1 milhão.",
+"B": "são iguais ou superiores a R$ 15 milhões e superiores a 100% do patrimônio conhecido do devedor.",
+"C": "superam 50% do faturamento anual.",
+"D": "estão inscritos há mais de 5 anos.",
+"E": "superam R$ 15 milhões, independentemente do patrimônio."
+},
+"g": "B",
+"c": "Art. 11, §2º, I, a. Reiteração: 4 períodos consecutivos ou 6 alternados em 12 meses. Também é preciso mora injustificada. Estados e Municípios fixam seus próprios valores. Sanções (art. 13): sem transação, CNPJ inapto, exclusão de licitações, lista pública; vedação à recuperação judicial (discutida na ADI 7943)."
+}
 ],
 "2": [
-{"e": "Sobre o devedor contumaz, o STF (ADI 7513, 2026) decidiu que o regime especial de fiscalização de ICMS paulista:", "a": {"A": "é sanção política inconstitucional (Súmulas 70, 323 e 547).", "B": "é constitucional, se houver critérios objetivos, processo administrativo, defesa e proporcionalidade, pois combate quem usa a inadimplência como vantagem concorrencial.", "C": "só vale para tributos federais.", "D": "dispensa processo administrativo.", "E": "viola a livre iniciativa em qualquer caso."}, "g": "B", "c": "A medida tem amparo na livre concorrência (art. 170, IV), na capacidade contributiva e na isonomia. Restrição só é inconstitucional se desproporcional (ADI 173)."},
-{"e": "Sobre a inoponibilidade das convenções particulares ao Fisco (art. 123 do CTN), assinale a correta.", "a": {"A": "O locatário que assumiu o IPTU no contrato vira contribuinte.", "B": "O locatário não tem legitimidade para discutir o IPTU nem para repetir o indébito (Súmula 614 do STJ).", "C": "O acordo de pensão pode transferir à alimentada a dedução no IR.", "D": "As convenções particulares podem alterar o sujeito passivo, desde que registradas.", "E": "O possuidor a qualquer título do art. 34 inclui o locatário."}, "g": "B", "c": "O possuidor do art. 34 é só o que tem posse ad usucapionem. Pensão: deve constar na declaração do alimentante, apesar do acordo (AgInt no REsp 1.614.328). Não incide IR sobre a pensão recebida (ADI 5422)."},
-{"e": "Sobre a solidariedade tributária, assinale a correta.", "a": {"A": "Comporta benefício de ordem.", "B": "A interrupção da prescrição contra um dos obrigados prejudica os demais.", "C": "A isenção pessoal a um dos devedores exonera todos.", "D": "Só existe quando há interesse comum.", "E": "Integrar o mesmo grupo econômico gera, por si só, solidariedade no IBS/CBS."}, "g": "B", "c": "Arts. 124 e 125. Solidariedade natural (interesse comum) ou legal; sem benefício de ordem; o pagamento de um aproveita a todos; isenção ou remissão pessoal deixa os demais pelo saldo. LC 214/25, art. 24, §3º: o mero grupo econômico não gera solidariedade. PC-CE 2025."},
-{"e": "Sobre o domicílio tributário, assinale a correta.", "a": {"A": "O sujeito passivo nunca pode escolhê-lo.", "B": "A regra é a eleição pelo sujeito passivo; a autoridade pode recusá-la se dificultar a arrecadação ou a fiscalização.", "C": "Para a pessoa jurídica de direito público, é só a sede do governo.", "D": "Filial com CNPJ próprio obtém certidão negativa mesmo com débito da matriz.", "E": "O IPVA pode ser pago no Estado de licenciamento, mesmo com domicílio em outro."}, "g": "B", "c": "Art. 127 e §2º. STJ (desde 2019): matriz e filiais são a mesma pessoa jurídica para a certidão; a matriz pode pedir restituição de indébitos das filiais. Tema 708/STF: o IPVA é do Estado do domicílio."},
-{"e": "Segundo o STJ, o simples fechamento de uma filial, com a matriz em atividade:", "a": {"A": "legitima o redirecionamento da execução aos sócios (Súmula 435).", "B": "não basta para incluir o sócio no polo passivo, pois não há dissolução irregular da pessoa jurídica.", "C": "extingue a execução.", "D": "gera solidariedade de todos os sócios.", "E": "transfere a dívida à matriz por sucessão."}, "g": "B", "c": "AgInt no REsp 1.925.113. A Súmula 435 exige que a empresa deixe de funcionar no domicílio fiscal sem comunicar os órgãos competentes."},
-{"e": "Sobre a responsabilidade tributária, assinale a correta.", "a": {"A": "A lei pode eleger qualquer terceiro como responsável.", "B": "O responsável deve estar vinculado ao fato gerador (art. 128), e as normas gerais sobre o tema exigem lei complementar (RE 562.276).", "C": "Na substituição, a responsabilidade é derivada, de 2º grau.", "D": "Na transferência, o débito nasce já no responsável.", "E": "As plataformas digitais nunca respondem pelo IBS/CBS."}, "g": "B", "c": "Transferência: débito alheio deslocado por fato novo (sucessão, terceiros, infrações), responsabilidade derivada. Substituição: débito próprio por lei, originária. Art. 156-A, §3º, CF e art. 22 da LC 214/25: plataformas digitais respondem em certas hipóteses."},
-{"e": "Na arrematação de imóvel em hasta pública, os tributos anteriores à arrematação:", "a": {"A": "passam ao arrematante, se o edital assim previr.", "B": "sub-rogam-se no preço; é inválida a cláusula do edital que atribui essa responsabilidade ao arrematante (Tema 1134/STJ).", "C": "são extintos.", "D": "devem ser pagos antes do registro da carta.", "E": "têm natureza propter rem e seguem o bem."}, "g": "B", "c": "Art. 130, parágrafo único, CTN. Na compra comum, o adquirente responde, salvo se o título trouxer a prova de quitação (certidão negativa). Caiu no ENAC 2026 (FGV)."},
-{"e": "Pelo art. 131 do CTN, o sucessor a qualquer título e o cônjuge meeiro respondem pelos tributos do de cujus:", "a": {"A": "sem limite.", "B": "até a data da partilha ou adjudicação, limitada ao quinhão, legado ou meação.", "C": "até a abertura da sucessão, sem limite.", "D": "só pelos tributos lançados antes do óbito.", "E": "subsidiariamente ao espólio, sem limite."}, "g": "B", "c": "O espólio responde até a abertura da sucessão (III). O adquirente responde pelos tributos dos bens adquiridos (I): no IPVA, não importa o exercício do fato gerador (REsp 1.306.407). Na sucessão importa a data do fato gerador, não a do lançamento (art. 129)."},
-{"e": "No trespasse (art. 133 do CTN), o adquirente responde subsidiariamente com o alienante quando este:", "a": {"A": "cessa a exploração de qualquer atividade.", "B": "prossegue na exploração ou inicia, em 6 meses, nova atividade no mesmo ou em outro ramo.", "C": "inicia nova atividade após 1 ano.", "D": "vende o estabelecimento em falência.", "E": "é parente do adquirente."}, "g": "B", "c": "Se o alienante cessa a exploração, a responsabilidade é integral. Não há sucessão na alienação judicial em falência ou de filial/UPI em recuperação (§1º), salvo adquirente sócio, parente até 4º grau ou laranja (§2º). Súmula 554/STJ: a sucessão abrange multas moratórias e punitivas. A cisão também gera sucessão (REsp 970.585)."},
-{"e": "Sobre os arts. 134 e 135 do CTN, assinale a correta.", "a": {"A": "A responsabilidade do art. 134 alcança multas punitivas.", "B": "Apesar do texto 'solidariamente', o art. 134 traz responsabilidade subsidiária e só alcança penalidades moratórias.", "C": "O mero inadimplemento gera responsabilidade do sócio-gerente.", "D": "Todo sócio, mesmo sem gestão, responde pelo art. 135.", "E": "A dissolução irregular não autoriza o redirecionamento."}, "g": "B", "c": "STJ (EREsp 446.955): a responsabilidade do art. 134 é subsidiária. O art. 135 exige poder de gestão e ato com excesso de poderes ou infração de lei/contrato. Súmula 430: o inadimplemento não basta. Súmula 435 e Tema 630: a dissolução irregular legitima o redirecionamento, também para dívida não tributária."}
-]}}
+{
+"e": "Sobre o devedor contumaz, o STF (ADI 7513, 2026) decidiu que o regime especial de fiscalização de ICMS paulista:",
+"a": {
+"A": "é sanção política inconstitucional (Súmulas 70, 323 e 547).",
+"B": "é constitucional, se houver critérios objetivos, processo administrativo, defesa e proporcionalidade, pois combate quem usa a inadimplência como vantagem concorrencial.",
+"C": "só vale para tributos federais.",
+"D": "dispensa processo administrativo.",
+"E": "viola a livre iniciativa em qualquer caso."
+},
+"g": "B",
+"c": "A medida tem amparo na livre concorrência (art. 170, IV), na capacidade contributiva e na isonomia. Restrição só é inconstitucional se desproporcional (ADI 173)."
+},
+{
+"e": "Sobre a inoponibilidade das convenções particulares ao Fisco (art. 123 do CTN), assinale a correta.",
+"a": {
+"A": "O locatário que assumiu o IPTU no contrato vira contribuinte.",
+"B": "O locatário não tem legitimidade para discutir o IPTU nem para repetir o indébito (Súmula 614 do STJ).",
+"C": "O acordo de pensão pode transferir à alimentada a dedução no IR.",
+"D": "As convenções particulares podem alterar o sujeito passivo, desde que registradas.",
+"E": "O possuidor a qualquer título do art. 34 inclui o locatário."
+},
+"g": "B",
+"c": "O possuidor do art. 34 é só o que tem posse ad usucapionem. Pensão: deve constar na declaração do alimentante, apesar do acordo (AgInt no REsp 1.614.328). Não incide IR sobre a pensão recebida (ADI 5422)."
+},
+{
+"e": "Sobre a solidariedade tributária, assinale a correta.",
+"a": {
+"A": "Comporta benefício de ordem.",
+"B": "A interrupção da prescrição contra um dos obrigados prejudica os demais.",
+"C": "A isenção pessoal a um dos devedores exonera todos.",
+"D": "Só existe quando há interesse comum.",
+"E": "Integrar o mesmo grupo econômico gera, por si só, solidariedade no IBS/CBS."
+},
+"g": "B",
+"c": "Arts. 124 e 125. Solidariedade natural (interesse comum) ou legal; sem benefício de ordem; o pagamento de um aproveita a todos; isenção ou remissão pessoal deixa os demais pelo saldo. LC 214/25, art. 24, §3º: o mero grupo econômico não gera solidariedade. PC-CE 2025."
+},
+{
+"e": "Sobre o domicílio tributário, assinale a correta.",
+"a": {
+"A": "O sujeito passivo nunca pode escolhê-lo.",
+"B": "A regra é a eleição pelo sujeito passivo; a autoridade pode recusá-la se dificultar a arrecadação ou a fiscalização.",
+"C": "Para a pessoa jurídica de direito público, é só a sede do governo.",
+"D": "Filial com CNPJ próprio obtém certidão negativa mesmo com débito da matriz.",
+"E": "O IPVA pode ser pago no Estado de licenciamento, mesmo com domicílio em outro."
+},
+"g": "B",
+"c": "Art. 127 e §2º. STJ (desde 2019): matriz e filiais são a mesma pessoa jurídica para a certidão; a matriz pode pedir restituição de indébitos das filiais. Tema 708/STF: o IPVA é do Estado do domicílio."
+},
+{
+"e": "Segundo o STJ, o simples fechamento de uma filial, com a matriz em atividade:",
+"a": {
+"A": "legitima o redirecionamento da execução aos sócios (Súmula 435).",
+"B": "não basta para incluir o sócio no polo passivo, pois não há dissolução irregular da pessoa jurídica.",
+"C": "extingue a execução.",
+"D": "gera solidariedade de todos os sócios.",
+"E": "transfere a dívida à matriz por sucessão."
+},
+"g": "B",
+"c": "AgInt no REsp 1.925.113. A Súmula 435 exige que a empresa deixe de funcionar no domicílio fiscal sem comunicar os órgãos competentes."
+},
+{
+"e": "Sobre a responsabilidade tributária, assinale a correta.",
+"a": {
+"A": "A lei pode eleger qualquer terceiro como responsável.",
+"B": "O responsável deve estar vinculado ao fato gerador (art. 128), e as normas gerais sobre o tema exigem lei complementar (RE 562.276).",
+"C": "Na substituição, a responsabilidade é derivada, de 2º grau.",
+"D": "Na transferência, o débito nasce já no responsável.",
+"E": "As plataformas digitais nunca respondem pelo IBS/CBS."
+},
+"g": "B",
+"c": "Transferência: débito alheio deslocado por fato novo (sucessão, terceiros, infrações), responsabilidade derivada. Substituição: débito próprio por lei, originária. Art. 156-A, §3º, CF e art. 22 da LC 214/25: plataformas digitais respondem em certas hipóteses."
+},
+{
+"e": "Na arrematação de imóvel em hasta pública, os tributos anteriores à arrematação:",
+"a": {
+"A": "passam ao arrematante, se o edital assim previr.",
+"B": "sub-rogam-se no preço; é inválida a cláusula do edital que atribui essa responsabilidade ao arrematante (Tema 1134/STJ).",
+"C": "são extintos.",
+"D": "devem ser pagos antes do registro da carta.",
+"E": "têm natureza propter rem e seguem o bem."
+},
+"g": "B",
+"c": "Art. 130, parágrafo único, CTN. Na compra comum, o adquirente responde, salvo se o título trouxer a prova de quitação (certidão negativa). Caiu no ENAC 2026 (FGV)."
+},
+{
+"e": "Pelo art. 131 do CTN, o sucessor a qualquer título e o cônjuge meeiro respondem pelos tributos do de cujus:",
+"a": {
+"A": "sem limite.",
+"B": "até a data da partilha ou adjudicação, limitada ao quinhão, legado ou meação.",
+"C": "até a abertura da sucessão, sem limite.",
+"D": "só pelos tributos lançados antes do óbito.",
+"E": "subsidiariamente ao espólio, sem limite."
+},
+"g": "B",
+"c": "O espólio responde até a abertura da sucessão (III). O adquirente responde pelos tributos dos bens adquiridos (I): no IPVA, não importa o exercício do fato gerador (REsp 1.306.407). Na sucessão importa a data do fato gerador, não a do lançamento (art. 129)."
+},
+{
+"e": "No trespasse (art. 133 do CTN), o adquirente responde subsidiariamente com o alienante quando este:",
+"a": {
+"A": "cessa a exploração de qualquer atividade.",
+"B": "prossegue na exploração ou inicia, em 6 meses, nova atividade no mesmo ou em outro ramo.",
+"C": "inicia nova atividade após 1 ano.",
+"D": "vende o estabelecimento em falência.",
+"E": "é parente do adquirente."
+},
+"g": "B",
+"c": "Se o alienante cessa a exploração, a responsabilidade é integral. Não há sucessão na alienação judicial em falência ou de filial/UPI em recuperação (§1º), salvo adquirente sócio, parente até 4º grau ou laranja (§2º). Súmula 554/STJ: a sucessão abrange multas moratórias e punitivas. A cisão também gera sucessão (REsp 970.585)."
+},
+{
+"e": "Sobre os arts. 134 e 135 do CTN, assinale a correta.",
+"a": {
+"A": "A responsabilidade do art. 134 alcança multas punitivas.",
+"B": "Apesar do texto 'solidariamente', o art. 134 traz responsabilidade subsidiária e só alcança penalidades moratórias.",
+"C": "O mero inadimplemento gera responsabilidade do sócio-gerente.",
+"D": "Todo sócio, mesmo sem gestão, responde pelo art. 135.",
+"E": "A dissolução irregular não autoriza o redirecionamento."
+},
+"g": "B",
+"c": "STJ (EREsp 446.955): a responsabilidade do art. 134 é subsidiária. O art. 135 exige poder de gestão e ato com excesso de poderes ou infração de lei/contrato. Súmula 430: o inadimplemento não basta. Súmula 435 e Tema 630: a dissolução irregular legitima o redirecionamento, também para dívida não tributária."
+}
+],
+"3": [
+{
+"e": "Segundo o STJ, para redirecionar a execução fiscal ao sócio-gerente com base no art. 135, III, do CTN:",
+"a": {
+"A": "é sempre obrigatório o incidente de desconsideração da personalidade jurídica.",
+"B": "em regra, é dispensável o incidente, por se tratar de responsabilidade legal; mas ele é necessário para atingir outra empresa do grupo econômico que não consta da CDA nem se enquadra nos arts. 134 e 135.",
+"C": "o incidente é sempre vedado na execução fiscal.",
+"D": "basta que a empresa pertença ao mesmo grupo econômico.",
+"E": "exige-se prévia condenação criminal do sócio."
+},
+"g": "B",
+"c": "REsp 1.775.269 (Info 643). Se a outra pessoa jurídica já consta da CDA, o incidente é dispensável. A compatibilidade geral do incidente com a execução fiscal está afetada no Tema 1209."
+},
+{
+"e": "No redirecionamento fundado na dissolução irregular (Temas 981 e 962 do STJ), responde:",
+"a": {
+"A": "o sócio que geria a empresa na data do fato gerador, mesmo que tenha saído regularmente antes da dissolução.",
+"B": "o sócio ou terceiro com poderes de administração na data em que configurada ou presumida a dissolução irregular, ainda que não fosse gestor no fato gerador.",
+"C": "qualquer sócio, com ou sem gestão.",
+"D": "somente quem era gestor nas duas datas.",
+"E": "apenas o contador da empresa."
+},
+"g": "B",
+"c": "Tema 981: importa a gestão na data da dissolução irregular. Tema 962: quem geria no fato gerador, mas saiu regularmente sem dar causa à dissolução, não responde."
+},
+{
+"e": "Lei estadual que atribui responsabilidade solidária a advogado ou contabilista por infrações tributárias do cliente, de forma diversa do CTN, é:",
+"a": {
+"A": "constitucional, pois o Estado legisla sobre direito tributário (art. 24, I).",
+"B": "formalmente inconstitucional, por invadir a competência da lei complementar para normas gerais (art. 146, III, b).",
+"C": "inconstitucional por tratar de regulamentação de profissão (art. 22, XVI).",
+"D": "constitucional se houver dolo.",
+"E": "válida só para o ICMS."
+},
+"g": "B",
+"c": "ADI 4845 e ADI 6284: é inconstitucional lei estadual que discipline a responsabilidade de terceiros por infrações de forma diversa da matriz geral do CTN."
+},
+{
+"e": "Sobre a responsabilidade por infrações tributárias, assinale a correta.",
+"a": {
+"A": "Depende da intenção do agente.",
+"B": "Salvo disposição de lei em contrário, independe da intenção do agente e da efetividade, natureza e extensão dos efeitos do ato (art. 136).",
+"C": "É subjetiva, como na esfera penal.",
+"D": "A boa-fé nunca é considerada.",
+"E": "Falha em obrigação acessória de empresa sempre zelosa afasta a multa."
+},
+"g": "B",
+"c": "Responsabilidade objetiva (MPRJ 2024: gabarito 'é aplicada devido à materialidade do ato'). Mas a Súmula 509/STJ considera a boa-fé: o comerciante de boa-fé aproveita o crédito de ICMS de nota depois declarada inidônea, se provada a compra e venda."
+},
+{
+"e": "Sobre a denúncia espontânea (art. 138 do CTN), assinale a correta.",
+"a": {
+"A": "O parcelamento do débito configura denúncia espontânea.",
+"B": "Exclui as multas moratória e punitiva, se acompanhada do pagamento do tributo e dos juros, antes de qualquer procedimento fiscal.",
+"C": "Alcança o atraso na entrega de declarações (obrigação acessória).",
+"D": "Aplica-se ao tributo por homologação declarado e pago com atraso.",
+"E": "Pode ocorrer após o início da fiscalização."
+},
+"g": "B",
+"c": "Parcelamento não gera denúncia espontânea (REsp 1.102.577; art. 155-A, §1º; Súmula 208/TFR). Não alcança infrações formais (AgRg no REsp 884.939). Súmula 360/STJ: não se aplica ao tributo declarado e pago a destempo. Mas a retificação que revela diferença, paga junto, antes de qualquer procedimento, configura denúncia espontânea (MPSC 2024)."
+},
+{
+"e": "Sobre a substituição tributária para frente (art. 150, §7º, CF), o STF decidiu que:",
+"a": {
+"A": "é inconstitucional.",
+"B": "se a base de cálculo efetiva for inferior à presumida, é devida a restituição da diferença (Temas 201 e 228).",
+"C": "o fato gerador presumido é provisório e sempre gera complementação.",
+"D": "a substituição progressiva do ICMS pode ser instituída por lei ordinária estadual.",
+"E": "só há restituição se o fato gerador ocorrer."
+},
+"g": "B",
+"c": "RE 213.396: é constitucional. A ADI 1851 (presunção absoluta) foi superada pelos Temas 201 (ICMS) e 228 (PIS/COFINS). Tema 456: a mera antecipação sem substituição exige lei em sentido estrito; a substituição progressiva do ICMS exige lei complementar federal."
+},
+{
+"e": "Sobre o lançamento e os crimes tributários, assinale a correta.",
+"a": {
+"A": "O crime material do art. 1º, I a IV, da Lei 8.137/90 tipifica-se antes do lançamento definitivo.",
+"B": "A apropriação indébita previdenciária (art. 168-A, §1º, I, CP) é delito material e só se consuma com a constituição definitiva do crédito (Tema 1166/STJ).",
+"C": "A discussão judicial sobre o lançamento tranca o inquérito policial.",
+"D": "Há continuidade delitiva entre os arts. 168-A e 337-A do CP.",
+"E": "O devedor contumaz pode extinguir a punibilidade pelo pagamento, como qualquer agente."
+},
+"g": "B",
+"c": "SV 24. STJ (RHC 199.649): a discussão judicial não impede o inquérito (independência das instâncias). Tema 1353/STJ: não há continuidade delitiva entre os arts. 168-A e 337-A. A LC 225/26 afastou a extinção da punibilidade para o devedor contumaz declarado em decisão definitiva e inscrito no Cadin. Súmula 658/STJ: a apropriação indébita tributária ocorre em operações próprias ou por substituição."
+},
+{
+"e": "Uma liminar judicial que suspende a exigibilidade do crédito tributário:",
+"a": {
+"A": "impede o lançamento.",
+"B": "não impede o lançamento, que é vinculado e obrigatório e deve ser feito para evitar a decadência; impede apenas os atos de cobrança.",
+"C": "interrompe o prazo decadencial.",
+"D": "extingue o crédito.",
+"E": "obriga a Fazenda a aguardar o trânsito em julgado para lançar."
+},
+"g": "B",
+"c": "Art. 142, parágrafo único (lançamento vinculado e obrigatório, sob pena de responsabilidade funcional). REsp 1.140.956 (repetitivo) e REsp 1.129.450."
+},
+{
+"e": "Sobre o lançamento (arts. 143 a 146 do CTN), assinale a correta.",
+"a": {
+"A": "Rege-se pela lei vigente na data do lançamento.",
+"B": "Valor em moeda estrangeira converte-se pelo câmbio do dia do lançamento.",
+"C": "A mudança de critério jurídico só se aplica, para o mesmo sujeito passivo, a fatos geradores posteriores; o erro de direito não autoriza revisão.",
+"D": "O lançamento notificado é imutável.",
+"E": "O erro de fato nunca autoriza revisão."
+},
+"g": "C",
+"c": "Art. 144: lei da data do fato gerador. Art. 143: câmbio do dia do fato gerador. Art. 145: alteração por impugnação, recurso de ofício ou de ofício (art. 149). Art. 146 e Súmula 227/TFR. Erro de fato permite revisão (art. 149, VIII). STJ (AREsp 1.688.160): se muda a prática reiterada de não cobrar, a cobrança só vale para fatos geradores posteriores."
+},
+{
+"e": "Sobre as modalidades de lançamento, assinale a correta.",
+"a": {
+"A": "O arbitramento (art. 148) é modalidade autônoma de lançamento e penalidade.",
+"B": "A pauta fiscal equivale ao arbitramento e é legal no ICMS.",
+"C": "No IPTU, a notificação se dá pelo envio do carnê, e cabe ao contribuinte provar que não o recebeu.",
+"D": "No lançamento por declaração, o pagamento é antecipado sem exame do Fisco.",
+"E": "As anuidades de conselhos profissionais são lançadas por homologação."
+},
+"g": "C",
+"c": "Súmula 397/STJ e Tema 248. O arbitramento é técnica para achar a base de cálculo, com contraditório (Tema 1371/STJ: vale para o ITCMD). Súmula 431/STJ: a pauta fiscal é ilegal. Na declaração (art. 147), o pagamento vem depois do exame; na homologação, é antecipado. As anuidades são lançadas de ofício."
+}
+],
+"4": [
+{
+"e": "Na ADI 7.943 (2026), o STF decidiu que o art. 13, I, d, da LC 225/26, que impede o devedor contumaz de propor ou prosseguir em recuperação judicial:",
+"a": {
+"A": "é sanção política inconstitucional.",
+"B": "é constitucional, pois é restrição legítima e proporcional, aplicada após processo administrativo com contraditório.",
+"C": "viola a inafastabilidade da jurisdição.",
+"D": "gera falência automática.",
+"E": "só vale para tributos estaduais."
+},
+"g": "B",
+"c": "Julgamento unânime em 21/08/2026. Não há falência automática: a convolação depende de pedido da Fazenda e de prévia qualificação administrativa (art. 12 da LC 225/26)."
+},
+{
+"e": "Sobre o lançamento por homologação, assinale a correta.",
+"a": {
+"A": "A declaração do contribuinte reconhecendo o débito não constitui o crédito.",
+"B": "A entrega de declaração reconhecendo débito constitui o crédito, dispensada outra providência do Fisco; declarado e não pago, é legítima a recusa de certidão (Súmulas 436 e 446).",
+"C": "A declaração retificadora não pode ser entregue durante a fiscalização.",
+"D": "A GFIP é exemplo porque o FGTS é tributo.",
+"E": "O pagamento antecipado extingue o crédito de modo definitivo, sem condição."
+},
+"g": "B",
+"c": "O pagamento antecipado extingue o crédito sob condição resolutória da homologação (art. 150, §1º). STJ (AgInt no REsp 1.798.667): cabe retificadora durante a fiscalização, pois ainda não houve lançamento. FGTS não é tributo (Súmula 353); a GFIP serve de exemplo pelas contribuições previdenciárias."
+},
+{
+"e": "Constituem o crédito tributário, dispensando lançamento pelo Fisco, segundo o STJ:",
+"a": {
+"A": "apenas o auto de infração.",
+"B": "a confissão para parcelamento, a declaração de compensação, a DCTF e o depósito judicial em tributo por homologação.",
+"C": "somente a sentença judicial.",
+"D": "a simples propositura de ação anulatória.",
+"E": "o pedido de restituição."
+},
+"g": "B",
+"c": "AgRg no REsp 1.428.784; art. 74, §6º, Lei 9.430/96; REsp 1.826.743 (Info 774); REsp 1.637.092. Caiu na FGV 2024 (Câmara dos Deputados)."
+},
+{
+"e": "Sobre a multa isolada pela não homologação de compensação, o STF decidiu que:",
+"a": {
+"A": "é sempre constitucional.",
+"B": "é inconstitucional quando aplicada pela mera negativa de homologação, sem má-fé, falsidade, dolo ou fraude (ADI 4.905 e Tema 736).",
+"C": "só é válida para tributos estaduais.",
+"D": "deve ser de 100% do débito.",
+"E": "é constitucional se prevista em instrução normativa."
+},
+"g": "B",
+"c": "A declaração de compensação é exercício do direito de petição (art. 5º, XXXIV, a, CF). Puni-la automaticamente fere a proporcionalidade."
+},
+{
+"e": "Após a LC 236/2026, no tributo por homologação, assinale a correta sobre a decadência.",
+"a": {
+"A": "Com pagamento parcial, o prazo conta do 1º dia do exercício seguinte.",
+"B": "Com dolo, fraude ou simulação, o prazo conta na forma do art. 173, I; com pagamento parcial, conta do fato gerador.",
+"C": "Não há mais homologação tácita.",
+"D": "O prazo é de 10 anos.",
+"E": "Com dolo, não há prazo decadencial."
+},
+"g": "B",
+"c": "Art. 150, §§4º a 6º, CTN (§§5º e 6º incluídos pela LC 236/26). Regra: 5 anos do fato gerador; expirado o prazo, homologação tácita e extinção (art. 156, VII)."
+},
+{
+"e": "Após a LC 236/2026, são causas de suspensão da exigibilidade (art. 151 do CTN), EXCETO:",
+"a": {
+"A": "proposta de transação aceita pela administração.",
+"B": "acordo decorrente de mediação, até sua dissolução.",
+"C": "instituição da arbitragem especial tributária e aduaneira.",
+"D": "aceitação, pelo credor, de seguro garantia ou fiança bancária oferecidos em execução fiscal.",
+"E": "anistia."
+},
+"g": "E",
+"c": "A anistia é causa de exclusão (art. 175). A LC 236/26 incluiu os incisos VII a X. Questões antigas tratavam a transação só como extinção; hoje a proposta aceita também suspende. O rol é taxativo (arts. 141 e 111, I)."
+},
+{
+"e": "Sobre a suspensão da exigibilidade, assinale a correta.",
+"a": {
+"A": "Dispensa o cumprimento das obrigações acessórias.",
+"B": "Permite certidão positiva com efeito de negativa (art. 206) e suspende o registro no Cadin; as obrigações acessórias continuam.",
+"C": "Exige caução para impugnação administrativa.",
+"D": "Impede o lançamento.",
+"E": "Extingue o crédito."
+},
+"g": "B",
+"c": "Art. 151, §1º (autonomia das acessórias) e §2º (proibida caução para impugnar ou recorrer). Também a SV 21 e a Súmula 373/STJ."
+},
+{
+"e": "Sobre a moratória, assinale a correta.",
+"a": {
+"A": "A individual gera direito adquirido.",
+"B": "A lei pode restringi-la a uma região ou a uma classe ou categoria de sujeitos passivos.",
+"C": "Abrange, em regra, créditos ainda não lançados.",
+"D": "Aproveita aos casos de dolo e fraude.",
+"E": "A isenção heterônoma é permitida, como a moratória heterônoma."
+},
+"g": "B",
+"c": "Art. 152, parágrafo único (PGDF 2022). Moratória geral: autônoma ou heterônoma (art. 152, I, b; a recepção é controvertida). A isenção heterônoma é vedada (art. 151, III, CF). Art. 154: abrange créditos constituídos ou com lançamento iniciado; não aproveita a dolo, fraude ou simulação."
+},
+{
+"e": "Revogada moratória individual por dolo ou simulação do beneficiado (art. 155 do CTN):",
+"a": {
+"A": "cobra-se o crédito sem penalidade, e o tempo conta para a prescrição.",
+"B": "cobra-se o crédito com juros e penalidade, e o tempo entre a concessão e a revogação não conta para a prescrição.",
+"C": "o crédito é remitido.",
+"D": "aplica-se só a multa, sem juros.",
+"E": "a revogação só pode ocorrer após a prescrição."
+},
+"g": "B",
+"c": "Sem dolo: sem penalidade, e a revogação só antes da prescrição. A mesma lógica vale para parcelamento, remissão, isenção e anistia individuais."
+},
+{
+"e": "Sobre o depósito do montante integral (art. 151, II), assinale a correta.",
+"a": {
+"A": "Pode ser feito em títulos ou bens.",
+"B": "É faculdade do contribuinte; se vencido, o depósito é convertido em renda e o crédito se extingue; deve ser integral e em dinheiro (Súmula 112).",
+"C": "É requisito para ajuizar ação contra o crédito.",
+"D": "A penhora e a caução equivalem ao depósito.",
+"E": "Extinto o processo sem mérito, o contribuinte sempre levanta o valor."
+},
+"g": "B",
+"c": "TJ-SP 2023. SV 28: é inconstitucional exigir depósito prévio para ação. Extinção sem mérito: converte-se em renda, salvo se o réu não for o sujeito ativo. Fiança não equivale ao depósito (Tema 378), mas hoje a aceitação de fiança ou seguro suspende pelo inciso X. Tema 264/STJ: a mera discussão judicial não impede o Cadin."
+},
+{
+"e": "Sobre o novo processo administrativo fiscal (LC 236/2026) e as liminares, assinale a correta.",
+"a": {
+"A": "A impugnação deve ser apresentada em 30 dias corridos.",
+"B": "Impugnação, recurso voluntário e recurso especial: 20 dias; embargos: 5 dias; prazos em dias úteis, suspensos de 20/12 a 20/1.",
+"C": "Ação judicial com o mesmo objeto não afeta o processo administrativo.",
+"D": "No lançamento para prevenir decadência com exigibilidade suspensa por liminar, cabe multa de ofício.",
+"E": "Revogada a liminar, a prescrição só volta a correr após o trânsito em julgado."
+},
+"g": "B",
+"c": "Art. 208-D. Art. 208-E, parágrafo único: a ação com mesmo objeto importa renúncia ao recurso administrativo. Art. 142, §§2º e 3º: sem multa no lançamento preventivo, se a suspensão foi anterior a qualquer procedimento de ofício. EAREsp 407.940: revogada a liminar, a prescrição volta a correr, sem esperar o trânsito."
+}
+],
+"5": [
+{
+"e": "Sobre o parcelamento (art. 155-A do CTN), assinale a correta.",
+"a": {
+"A": "Em regra, exclui juros e multas.",
+"B": "Não se aplicam a ele as normas da moratória.",
+"C": "O pedido de parcelamento, ainda que indeferido, interrompe a prescrição (Súmula 653).",
+"D": "Equivale à moratória.",
+"E": "Pode ser concedido por decisão judicial, sem lei."
+},
+"g": "C",
+"c": "DPE-SP 2023 (FCC). Exige lei específica; não exclui juros e multas (§1º); a moratória aplica-se subsidiariamente (§2º). Tema 997/STJ: o teto do parcelamento simplificado pode vir de ato infralegal, salvo se a lei fixou valor maior."
+},
+{
+"e": "Na falta de lei específica de parcelamento para o devedor em recuperação judicial (art. 155-A, §4º):",
+"a": {
+"A": "o devedor não pode parcelar.",
+"B": "aplicam-se as leis gerais de parcelamento do ente, com prazo não inferior ao da lei federal específica.",
+"C": "o juiz da recuperação fixa o prazo livremente.",
+"D": "aplica-se o Código Civil.",
+"E": "o crédito tributário fica suspenso até a lei."
+},
+"g": "B",
+"c": "No plano federal (art. 10-A da Lei 10.522/02, alterado pela Lei 14.112/20): até 120 parcelas. É a preservação da empresa (Lei 11.101/05) aplicada ao campo tributário."
+},
+{
+"e": "Concedido o parcelamento DEPOIS do bloqueio via BACENJUD (Tema 1012/STJ):",
+"a": {
+"A": "o bloqueio é levantado automaticamente.",
+"B": "o bloqueio é mantido, ressalvada a substituição excepcional por fiança ou seguro, se provada a necessidade (menor onerosidade).",
+"C": "a execução é extinta.",
+"D": "a CDA perde liquidez.",
+"E": "o bloqueio cai após a 1ª parcela."
+},
+"g": "B",
+"c": "Se o parcelamento é anterior à constrição, o bloqueio é levantado. CGE-SC 2023 (FGV). O parcelamento suspende, não extingue."
+},
+{
+"e": "Sobre o Refis e os parcelamentos, assinale a correta.",
+"a": {
+"A": "A suspensão por parcelamento independe de homologação do pedido.",
+"B": "Excluir o contribuinte do Refis exige intimação prévia (Tema 668/STF); a notificação da exclusão pelo Diário Oficial ou pela Internet é válida (Súmula 355).",
+"C": "Lei municipal pode isentar honorários de sucumbência de quem aderir ao parcelamento.",
+"D": "Telas de sistemas não provam o parcelamento.",
+"E": "No Refis acima de R$ 500 mil, basta a homologação tácita."
+},
+"g": "B",
+"c": "REsp 957.509: depende de homologação expressa ou tácita. Súmula 437: acima de R$ 500 mil, homologação expressa e arrolamento. ADPF 1.066: a isenção municipal de honorários é inconstitucional (art. 22, I). Tema 527/STJ: telas são prova válida, com presunção relativa."
+},
+{
+"e": "São causas de extinção do crédito tributário (art. 156 do CTN):",
+"a": {
+"A": "moratória, parcelamento e remissão.",
+"B": "pagamento, decadência, prescrição e transação.",
+"C": "isenção, anistia e compensação.",
+"D": "imunidade e decisão judicial transitada em julgado.",
+"E": "dação em pagamento de bens móveis."
+},
+"g": "B",
+"c": "MPPE 2022. Isenção e anistia excluem; moratória e parcelamento suspendem. A dação prevista é só em bens IMÓVEIS (XI). A LC 236/26 incluiu a sentença arbitral favorável (XII) e o cumprimento do acordo de mediação (XIII)."
+},
+{
+"e": "Segundo o STF, novas causas de extinção do crédito tributário:",
+"a": {
+"A": "podem ser criadas por qualquer ente por lei ordinária.",
+"B": "só podem ser criadas por lei complementar federal (art. 146, III, b); lei distrital de dação de bens móveis e lei estadual de 'decadência' por demora no julgamento administrativo são inconstitucionais.",
+"C": "podem ser criadas por decreto.",
+"D": "são livres desde a ADI 2.405, entendimento ainda vigente.",
+"E": "dependem só de convênio do Confaz."
+},
+"g": "B",
+"c": "ADI 1.917 (DF, dação de bens móveis: também viola a licitação), que superou a ADI 2.405. ADI 124 (SC). STJ: não há prescrição intercorrente no processo administrativo fiscal (AgInt no REsp 2.109.509)."
+},
+{
+"e": "Sobre o pagamento (arts. 157 a 163 do CTN), assinale a correta.",
+"a": {
+"A": "A quitação da última parcela presume pagas as anteriores, como no art. 322 do CC.",
+"B": "Sem prazo fixado, o vencimento ocorre 30 dias após a notificação do lançamento; a alteração do prazo de recolhimento não se sujeita à anterioridade (SV 50).",
+"C": "Na pendência de consulta tempestiva, sempre correm juros de mora.",
+"D": "Desconto por antecipação exige lei em sentido estrito.",
+"E": "A penalidade substitui o tributo."
+},
+"g": "B",
+"c": "Art. 158: não há presunção de pagamento. Art. 161, §2º: a consulta tempestiva suspende a mora. Art. 160, parágrafo único: a 'legislação' pode conceder desconto. Art. 157: a penalidade não afasta o pagamento integral. A SELIC não se cumula com outro índice. LC 236/26 (art. 161, §3º): liminar interrompe a multa de mora até 30 dias após a decisão que considerar devido o tributo."
+},
+{
+"e": "Na imputação do pagamento (art. 163 do CTN), a autoridade observa, nesta ordem:",
+"a": {
+"A": "débitos de responsabilidade, depois os próprios; impostos, taxas e contribuições de melhoria.",
+"B": "débitos próprios antes dos de responsabilidade; contribuições de melhoria, taxas e impostos; ordem crescente da prescrição; ordem decrescente dos montantes.",
+"C": "primeiro os juros, depois o capital (art. 354 do CC).",
+"D": "ordem crescente dos montantes.",
+"E": "livre escolha do contribuinte."
+},
+"g": "B",
+"c": "PGM Niterói 2023 (FGV) e MPPA 2023. Súmula 464/STJ: o art. 354 do CC não se aplica à compensação tributária."
+},
+{
+"e": "Sobre a repetição do indébito, assinale a correta.",
+"a": {
+"A": "Exige prova de erro ou pagamento sob protesto.",
+"B": "Independe de prévio protesto; nos tributos indiretos exige prova de ter assumido o encargo ou autorização de quem o suportou (art. 166; Súmula 546/STF).",
+"C": "O contribuinte de fato tem, em regra, legitimidade.",
+"D": "Não cabe para crédito prescrito.",
+"E": "O locatário pode repetir o IPTU que pagou."
+},
+"g": "B",
+"c": "Art. 165. Em regra, o contribuinte de fato não tem legitimidade (REsp 903.394), salvo o consumidor de energia contra a concessionária (REsp 1.299.303). Cabe repetir crédito decaído ou prescrito. Súmula 614. LC 214/25, art. 38: no IBS/CBS, só se a operação não gerou crédito ao adquirente e observado o art. 166."
+},
+{
+"e": "Na ação de restituição de contribuições ao Sistema S:",
+"a": {
+"A": "as entidades do Sistema S são litisconsortes necessárias.",
+"B": "a legitimidade passiva segue a capacidade tributária ativa: as entidades meras destinatárias não têm legitimidade (Súmula 666/STJ).",
+"C": "só o SESI responde.",
+"D": "a ação deve ir à Justiça do Trabalho.",
+"E": "o indébito só pode ser recebido por precatório."
+},
+"g": "B",
+"c": "EREsp 1.619.954. Súmula 461: o contribuinte pode optar entre precatório e compensação do indébito reconhecido por sentença declaratória transitada em julgado. Art. 165-A (LC 236/26): o indébito é atualizado pelos mesmos índices dos créditos do ente."
+}
+],
+"6": [
+{
+"e": "Na repetição do indébito tributário, assinale a correta.",
+"a": {
+"A": "Juros de mora e correção monetária correm desde o pagamento indevido.",
+"B": "A correção monetária corre desde o pagamento indevido (Súmula 162) e os juros de mora desde o trânsito em julgado (Súmula 188).",
+"C": "Os juros correm da citação.",
+"D": "A SELIC pode ser cumulada com juros de 1% ao mês.",
+"E": "O indébito reconhecido em juízo pode ser restituído na via administrativa."
+},
+"g": "B",
+"c": "Art. 167, parágrafo único. Súmula 523: a SELIC não se cumula com outro índice. Tema 1262/STF: a restituição do indébito judicial segue precatório ou RPV (art. 100 da CF), ou a compensação (Súmula 461)."
+},
+{
+"e": "Pagamento indevido de tributo sujeito a lançamento por homologação. O prazo para repetir é:",
+"a": {
+"A": "10 anos (tese dos 'cinco mais cinco').",
+"B": "5 anos, contados do pagamento antecipado (art. 3º da LC 118/05).",
+"C": "5 anos, contados da declaração de inconstitucionalidade pelo STF.",
+"D": "5 anos, contados da homologação tácita.",
+"E": "2 anos, contados do pagamento."
+},
+"g": "B",
+"c": "Art. 168, I. A LC 118/05 foi um efeito backlash contra o STJ. REsp 1.110.578: a declaração de inconstitucionalidade é irrelevante para o termo inicial. Para o STJ, o prazo é prescricional (REsp 1.274.495). LC 236/26: na habilitação administrativa do título judicial, o prazo conta da certificação do trânsito em julgado (art. 168, §§ 2º e 3º)."
+},
+{
+"e": "(TRF1 2023, FGV, adaptada) Uma lei ordinária federal fixou em 3 anos o prazo da ação anulatória da decisão administrativa que nega a restituição. João foi notificado da negativa em 10/03/2021 e procurou advogado em 10/06/2023. Assinale a correta.",
+"a": {
+"A": "O prazo é de 5 anos, e a lei ordinária não podia alterá-lo.",
+"B": "A ação já estava prescrita: o prazo é de 2 anos (art. 169), e a lei ordinária não pode alterá-lo.",
+"C": "O prazo conta do 1º dia do exercício seguinte à declaração.",
+"D": "Por ser imposto de renda, a lei ordinária podia mudar o prazo.",
+"E": "A lei respeita a anterioridade, pois reduziu o prazo."
+},
+"g": "B",
+"c": "Prescrição exige lei complementar (art. 146, III, b). O prazo do art. 169 é interrompido pelo ajuizamento e recomeça pela metade. Quem vai direto à Justiça tem 5 anos contados do pagamento."
+},
+{
+"e": "Sobre a compensação tributária, assinale a correta.",
+"a": {
+"A": "O art. 170 do CTN é autoaplicável e dá direito subjetivo.",
+"B": "Exige lei específica do ente e admite crédito vincendo do contribuinte, ao contrário do art. 368 do CC.",
+"C": "Pode decorrer de simples acordo entre fisco e contribuinte.",
+"D": "A liminar que autoriza a compensação extingue o crédito.",
+"E": "Aplica-se a regra do art. 354 do CC (primeiro os juros)."
+},
+"g": "B",
+"c": "Art. 170-A: a extinção exige trânsito em julgado. ADI 4296: é inconstitucional vedar liminar de compensação em MS (art. 7º, §2º, Lei 12.016), mas essa liminar só SUSPENDE a exigibilidade. A Súmula 212/STJ foi cancelada em 2022. Súmula 464: o art. 354 do CC não se aplica."
+},
+{
+"e": "Sobre o mandado de segurança e a compensação, assinale a correta.",
+"a": {
+"A": "O MS serve para convalidar a compensação já feita pelo contribuinte.",
+"B": "O MS é adequado para DECLARAR o direito à compensação (Súmula 213), mas não para CONVALIDAR a compensação já realizada (Súmula 460).",
+"C": "Não cabe MS em matéria de compensação.",
+"D": "No MS, o juiz nunca pode exigir caução.",
+"E": "O MS tem prazo decadencial de 180 dias."
+},
+"g": "B",
+"c": "A palavra-chave é o verbo. ADI 4296 declarou constitucionais: a caução facultativa (art. 7º, III), o prazo de 120 dias (art. 23; Súmula 632) e a ausência de honorários (art. 25; Súmula 512)."
+},
+{
+"e": "Assinale a correta sobre compensação e prescrição.",
+"a": {
+"A": "A multa isolada pela mera não homologação da DCOMP é constitucional.",
+"B": "O pedido administrativo de compensação ou de restituição não interrompe a prescrição da ação de repetição (Súmula 625).",
+"C": "Lei não pode impor limites mensais à compensação de créditos judiciais.",
+"D": "A compensação de ofício pelo fisco é vedada.",
+"E": "A DCOMP é feita pelo fisco."
+},
+"g": "B",
+"c": "Tema 736 e ADI 4905: a multa isolada sem má-fé é inconstitucional (direito de petição). ADI 7.587 e 7.609 (2026): o limite mensal para créditos judiciais acima de R$ 10 milhões é constitucional. A compensação de ofício existe (art. 73 da Lei 9.430). REsp 2.176.108 (2026) reafirma a Súmula 625."
+},
+{
+"e": "Sobre a transação tributária (art. 171 do CTN), assinale a correta.",
+"a": {
+"A": "Admite transação preventiva, antes de qualquer litígio.",
+"B": "Exige lei do ente competente e litígio (judicial ou administrativo), com concessões mútuas que terminam o litígio.",
+"C": "Na falta de previsão na lei da transação, a Fazenda pode cobrar honorários com base no art. 90 do CPC.",
+"D": "Caracteriza renúncia de receita para fins do art. 14 da LRF.",
+"E": "Dispensa lei, como no art. 840 do CC."
+},
+"g": "B",
+"c": "Leia 'terminação' de litígio. Lei 13.988/20 (federal). REsp 2.032.814 (2025): cobrar honorários sem previsão viola a boa-fé e a confiança. LC 236/26: arbitragem com sentença vinculante (171-A), mediação (171-B), e nenhuma delas é renúncia de receita (171-C)."
+},
+{
+"e": "Sobre a remissão, assinale a correta.",
+"a": {
+"A": "Pode ser concedida por decreto, se a lei delegar os requisitos ao regulamento.",
+"B": "Exige lei específica (art. 150, §6º, da CF), estimativa de impacto (art. 113 do ADCT e art. 14 da LRF) e pode abranger tributo e/ou multa.",
+"C": "Abrange só a multa, como a anistia.",
+"D": "O despacho que a concede gera direito adquirido.",
+"E": "É causa de exclusão do crédito."
+},
+"g": "B",
+"c": "ADI 3462 veda o regulamento delegado. ADI 7.633 (2026). A isenção abrange só o tributo e a anistia só a multa; ambas EXCLUEM o crédito (art. 175), enquanto a remissão o extingue. Art. 172, parágrafo único: não gera direito adquirido. Remissão (perdão) não é remição (pagamento)."
+},
+{
+"e": "O art. 172, IV, do CTN admite remissão por equidade, e o art. 108, §2º, veda que a equidade dispense tributo devido. Como se concilia?",
+"a": {
+"A": "O art. 108 revogou o art. 172, IV.",
+"B": "O art. 108, §2º, dirige-se ao aplicador (fisco e juiz, ao integrar lacuna); o art. 172, IV, ao legislador, que pode prever a equidade como hipótese de remissão.",
+"C": "Ambos dirigem-se ao juiz.",
+"D": "A equidade só vale para multas.",
+"E": "Prevalece sempre a equidade."
+},
+"g": "B",
+"c": "A integração (art. 108) segue: analogia, princípios de direito tributário, princípios de direito público, equidade. STJ (AREsp 3.090.386, 2026): cancelada a CDA por causa do fisco antes da sentença (art. 26 da LEF), a Fazenda paga honorários por equidade (causalidade)."
+},
+{
+"e": "Sobre a decadência tributária, assinale a correta.",
+"a": {
+"A": "Lei ordinária pode fixar prazo decenal para as contribuições previdenciárias.",
+"B": "Decai o direito de LANÇAR; prescreve o direito de COBRAR. A regra geral conta 5 anos do 1º dia do exercício seguinte (art. 173, I), e a medida preparatória notificada só ANTECIPA essa contagem.",
+"C": "O crédito decaído pode ser reavivado por confissão de dívida em parcelamento.",
+"D": "A anulação do lançamento por vício material reabre o prazo.",
+"E": "A decadência não pode ser conhecida de ofício."
+},
+"g": "B",
+"c": "SV 8 (lei complementar). REsp 1.355.947: o crédito decaído não renasce por DCTF, GIA, DCOMP ou confissão; a decadência se conhece de ofício. Art. 173, II: só o vício FORMAL reabre o prazo (em prova: interrupção da decadência)."
+},
+{
+"e": "Sigma Ltda. declarou e pagou IPI a menor, de boa-fé. Para lançar a diferença, o fisco tem:",
+"a": {
+"A": "prazo prescricional de 5 anos da constituição definitiva.",
+"B": "prazo decadencial de 5 anos do 1º dia do exercício seguinte.",
+"C": "prazo decadencial de 5 anos do fato gerador (art. 150, §4º; novo §6º).",
+"D": "nenhum prazo, pois a declaração constitui o crédito.",
+"E": "prazo prescricional de 5 anos do fato gerador."
+},
+"g": "C",
+"c": "Receita Federal 2023 (FGV). Sem declaração nem pagamento, ou com dolo, fraude ou simulação: art. 173, I (Súmula 555; novo §5º do art. 150). Declarado e não pago: não há decadência, pois a declaração constitui o crédito (Súmula 436)."
+}
+]
+}
+}

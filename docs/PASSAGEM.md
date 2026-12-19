@@ -347,3 +347,5 @@ Uso pessoal de estudo.
 - 19/12: aula nova = só leitura da apostila (sem blocos de vídeo; emVideo() false em agenda.ts) + 30 min 'Questões da apostila lida' (LEITURA_QUESTOES). Videoaula G7 saiu da sessão. Questões do Intensivo II escritas pelo Claude entram por migration (prova 'Apostila · Intensivo II', ligadas à aula por questao_itens).
 - Migration 173 = 24 questões da apostila de Administrativo Intensivo II (aulas 1–3). Fonte: ferramentas/questoes-apostila/administrativo.json; gerar com gera.mjs. Faltam: Civil 8, Constitucional 12, Penal 8, Proc. Civil 8, Proc. Penal 12, Tributário 6.
 - 19/12: cartão do 'Agora' (BlocosAula.tsx) virou 'Leitura da apostila → Questões da apostila lida' (2 passos; chaves aula.leitura.item.<id> e aula.leitura.<dia>; abre a apostila do item direto; questões via QuestoesDaSessao). ordens.ts e celular (syncDb) ajustados; G7 saiu.
+
+- Migration 174: 63 questões da apostila de Tributário, Intensivo II (aulas 1 a 6), feitas com ferramentas/questoes-apostila/gera.mjs a partir de tributario.json.
