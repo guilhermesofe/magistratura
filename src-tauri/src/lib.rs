@@ -1079,6 +1079,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/178_questoes_apostila_constitucional.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 179,
+            description: "questoes da apostila: processo penal intensivo II",
+            sql: include_str!("../migrations/179_questoes_apostila_processo_penal.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
