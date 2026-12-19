@@ -68,9 +68,10 @@ export default function CorredorObras({ raiz, rolagem, obras, onNovoNumero }: {
         pivo.rotation.y = lado * -Math.PI / 2 - giro; // frente para o centro do corredor
         const tam = new THREE.Box3().setFromObject(pivo).getSize(new THREE.Vector3());
         const suporte = new THREE.Group(); suporte.add(pivo);
-        const plana = tam.x < 0.3; // pintura: pendurada na parede, a 1 m do chão
+        // pintura (fina em relação ao tamanho, ou nós .tela/.moldura): pendurada na parede, centro na altura dos olhos (1,60 m)
+        const plana = tam.x < 0.2 * Math.max(tam.y, tam.z) || /tela|moldura/i.test(grupo.children.map((c) => c.name).join(' '));
         suporte.position.x = lado * (LARG / 2 - tam.x / 2 - (plana ? 0.02 : 0.35));
-        if (plana) suporte.position.y = 1.0;
+        if (plana) suporte.position.y = Math.max(0.3, 1.6 - tam.y / 2);
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
         const spot = new THREE.SpotLight(0xffd6a3, 25, tam.y * 5, Math.PI / 6, 0.5, 1.5);
         spot.position.set(-lado * (tam.x + 1.5), tam.y + 2.2, 0); spot.target.position.set(0, tam.y * 0.5, 0);
