@@ -9,7 +9,8 @@ import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
 import { itemFilaPorId, lerPreferencia } from "../db";
-import { cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import ObraEm3D from "./ObraEm3D";
+import { cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
 import { ancorar, type Ancora, type PaginaTexto } from "../ancoras";
@@ -168,6 +169,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   }
   const [notas, setNotas] = useState<NotaPdf[]>([]);
   const [ancoras, setAncoras] = useState<Ancora[]>([]);
+  const [obras3d, setObras3d] = useState<Record<string, { galeria: string; obra: string }>>({});
   useEffect(() => {
     listarNotasPdf(arquivo.arquivo).then(setNotas).catch(() => setNotas([]));
   }, [arquivo.arquivo]);
@@ -194,7 +196,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         if (!item) return [];
         const mapa = await fetch("/galerias/obras-apostila.json").then((r) => r.json() as Promise<PavilhaoNaApostila[]>).catch(() => []);
         const pavs = pavilhoesDaAula(mapa, { materia: item.materia, curso: item.curso ?? null, aula: item.aula ?? null });
-        const out: { texto: string; trecho: string }[] = [];
+        const out: { texto: string; trecho: string; galeria: string; obra: string }[] = [];
         for (const g of [...new Set(pavs.map((p) => p.galeria))]) {
           const [base, ed] = await Promise.all([fetch(`/${g}.obras.json`).then((r) => r.json() as Promise<NumeroObra[]>).catch(() => []), lerPreferencia(`galeria.conceitos.v2.${g}`).catch(() => null)]);
           const meus = JSON.parse(ed ?? "{}") as Record<string, NumeroObra[]>;
@@ -203,6 +205,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         }
         return out;
       })().catch(() => []);
+      if (vivo) setObras3d(Object.fromEntries(obras.map((o) => [cabecalho(o.texto), { galeria: o.galeria, obra: o.obra }])));
       if (!extras.length && !doutrina.length && !obras.length) return;
       const paginas: PaginaTexto[] = [];
       for (let n = 1; n <= doc.numPages && vivo; n++) {
@@ -457,12 +460,12 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
-          <div className={`flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${ancoras.length || (notas.length && notasVisiveis) ? (recolhidos && !(notas.length && notasVisiveis) ? "lg:pr-[52px]" : "lg:pr-[300px]") : ""}`}>
+          <div className={`flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${notas.length && notasVisiveis ? "lg:pr-[300px]" : ""}`}>
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
                 notas={notas.filter((n) => n.pagina === i + 1)} onNota={gravarNota} onApagarNota={apagarNota}
-                ancoras={ancoras.filter((a) => a.pagina === i + 1)} recolhidos={recolhidos}
+                ancoras={ancoras.filter((a) => a.pagina === i + 1)} recolhidos={recolhidos} obras3d={obras3d}
                 notasVisiveis={notasVisiveis} onCitar={(inserir) => setEscolhendo({ modo: "citar", inserir })} onAbrirCitacao={onAbrir} />
             ))}
           </div>
@@ -476,7 +479,8 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   );
 }
 
-function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, ancoras, recolhidos, notasVisiveis, onCitar, onAbrirCitacao }: {
+function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, obras3d, notasVisiveis, onCitar, onAbrirCitacao }: {
+  obras3d: Record<string, { galeria: string; obra: string }>;
   doc: PDFDocumentProxy;
   numero: number;
   escala: number;
@@ -597,6 +601,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
           <button onClick={() => setEditandoNota(n.id)} className="float-right ml-2 flex items-center gap-1 rounded border border-brass/50 px-1.5 py-0.5 text-[11.5px] text-ink-2 hover:bg-brass/15 hover:text-ink">
             <Pencil size={11} /> Editar
           </button>
+          {obras3d[cabecalho(n.texto)] && <div className="clear-both mb-2 pt-1"><ObraEm3D {...obras3d[cabecalho(n.texto)]} /></div>}
           <TextoDaNota texto={n.texto} onAbrirCitacao={onAbrirCitacao} />
         </div>
       ))}
@@ -606,7 +611,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
           onSalvar={async (texto) => { await onNota({ pagina: numero, x: rascunho.x, y: rascunho.y, texto }); setRascunho(null); }}
           onApagar={() => setRascunho(null)} />
       )}
-      {espalhar(ancoras, tamanho ? 74 / tamanho.h : 0.08).map((a, k) => <CaixaExtra key={k} ancora={a} recolhida={recolhidos} />)}
+      {/* Margem só para as obras e as notas: jurisprudência e curiosidades saíram daqui (pedido do usuário) */}
       {ret && ferramenta.tipo === "marcar" && (
         <div className="pointer-events-none absolute mix-blend-multiply"
           style={{ left: `${ret.x * 100}%`, top: `${ret.y * 100}%`, width: `${ret.w * 100}%`, height: `${ret.h * 100}%`, background: CORES[ferramenta.cor].fundo }} />
@@ -683,7 +688,7 @@ function NotaNaPagina({ nota, novo = false, editar = false, onEditado, onCitar, 
 }
 
 /** Caixas muito próximas na mesma página descem um pouco, para não ficarem uma sobre a outra. */
-function espalhar(ancoras: Ancora[], passo: number): Ancora[] {
+export function espalhar(ancoras: Ancora[], passo: number): Ancora[] {
   let ultimo = -1;
   return [...ancoras].sort((a, b) => a.y - b.y).map((a) => {
     const y = Math.max(a.y, ultimo + passo);
@@ -693,7 +698,7 @@ function espalhar(ancoras: Ancora[], passo: number): Ancora[] {
 }
 
 /** Caixa de curiosidade, mnemônico ou termo ao lado do trecho da página que fala dele. */
-function CaixaExtra({ ancora, recolhida }: { ancora: Ancora; recolhida: boolean }) {
+export function CaixaExtra({ ancora, recolhida }: { ancora: Ancora; recolhida: boolean }) {
   const [aberta, setAberta] = useState(false);
   const e = estiloDe(ancora.extra);
   // Recolhida: só o ícone ao lado da página; o clique abre o cartão por cima, sem ocupar espaço fixo

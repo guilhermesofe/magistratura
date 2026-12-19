@@ -4,7 +4,7 @@
 export interface PavilhaoNaApostila { galeria: string; pavilhao: string; materia: string; curso: string; aula: number; trecho: string }
 /** Um número da obra (id "100-3": obra 100, número 3; número 0 = a obra e o porquê dela). */
 export interface NumeroObra { id: string; numero: number; pavilhao: string; titulo?: string; nota?: string; trecho?: string }
-export interface ObraNaMargem { obra: string; texto: string; trecho: string }
+export interface ObraNaMargem { obra: string; galeria: string; texto: string; trecho: string }
 
 export const MARCA_OBRA = "🖼";
 
@@ -30,7 +30,10 @@ export function cartoesDasObras(numeros: NumeroObra[], pav: PavilhaoNaApostila):
     const linhas = [`${MARCA_OBRA} ${titulo || `Obra ${obra}`} · ${pav.pavilhao}`];
     if (capa?.nota) linhas.push(capa.nota.trim());
     for (const n of resto) linhas.push(`${n.numero}. ${[n.titulo, n.nota].filter(Boolean).join(" — ").trim()}`);
-    out.push({ obra, texto: linhas.join("\n\n"), trecho: l.find((x) => x.trecho)?.trecho ?? pav.trecho });
+    out.push({ obra, galeria: pav.galeria, texto: linhas.join("\n\n"), trecho: l.find((x) => x.trecho)?.trecho ?? pav.trecho });
   }
   return out;
 }
+
+/** 1ª linha do cartão: identifica a obra na nota gravada (para mostrar o 3D). */
+export const cabecalho = (texto: string) => texto.split("\n")[0];
