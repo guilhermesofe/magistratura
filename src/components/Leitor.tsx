@@ -174,6 +174,12 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   const [fios, setFios] = useState<FiosPorObra>({});
   const [ligando, setLigando] = useState<{ chave: string; n: number; p: [number, number, number] } | null>(null);
   useEffect(() => { lerPreferencia(CHAVE_FIOS).then((v) => setFios(JSON.parse(v ?? "{}"))).catch(() => {}); }, []);
+  // galeria e muro desta apostila (escolhidos no alto da galeria; sem escolha: automático pelo número da aula)
+  const [visual, setVisual] = useState<{ sala: number; muro: number }>({ sala: arquivo.item_id, muro: arquivo.item_id });
+  useEffect(() => {
+    lerPreferencia(`galeria.visual.item.${arquivo.item_id}`).then((v) => setVisual(v ? JSON.parse(v) : { sala: arquivo.item_id, muro: arquivo.item_id })).catch(() => {});
+  }, [arquivo.item_id]);
+  const trocarVisual = (v: { sala: number; muro: number }) => { setVisual(v); salvarPreferencia(`galeria.visual.item.${arquivo.item_id}`, JSON.stringify(v)).catch(() => {}); };
   const guardarFios = (f: FiosPorObra) => { setFios(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); };
   const ligar = (pagina: number, x: number, y: number) => {
     if (!ligando) return;
@@ -493,7 +499,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         {doc && (
           <div ref={conteudo} className={`relative flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${corredor.length ? "lg:pr-[340px]" : ""}`}>
             <Fios raiz={conteudo} fios={fios} arquivo={arquivo.arquivo} />
-            {corredor.length > 0 && <CorredorObras muro={arquivo.item_id} sala={arquivo.item_id} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
+            {corredor.length > 0 && <CorredorObras muro={visual.muro} sala={visual.sala} onTrocar={trocarVisual} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}

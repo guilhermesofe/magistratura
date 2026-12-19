@@ -45,9 +45,9 @@ function prepararSala(g: THREE.Object3D) {
   return { modelo: raizSala, comprimento: t.z, largura: t.x };
 }
 
-export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0, onNovoNumero }: {
+export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0, onTrocar, onNovoNumero }: {
   raiz: React.RefObject<HTMLDivElement | null>; rolagem: React.RefObject<HTMLDivElement | null>;
-  obras: ObraNoCorredor[]; muro?: number; sala?: number; onNovoNumero: (chave: string, p: [number, number, number]) => void;
+  obras: ObraNoCorredor[]; muro?: number; sala?: number; onTrocar?: (v: { sala: number; muro: number }) => void; onNovoNumero: (chave: string, p: [number, number, number]) => void;
 }) {
   const caixa = useRef<HTMLDivElement>(null);
   const rotulos = useRef<Record<string, HTMLDivElement | null>>({});
@@ -205,6 +205,21 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
 
   return (
     <div className="pointer-events-none absolute right-0 top-0 hidden h-full w-[340px] lg:block">
+      {onTrocar && (
+        <div className="pointer-events-auto sticky top-0 z-20 flex h-0 justify-end gap-1 pr-1 pt-1 text-[11px]">
+          {([["sala", "Galeria", SALAS.length], ["muro", "Muro", MUROS.length]] as const).map(([k, rot, n]) => {
+            const atual = (k === "sala" ? sala : muro) % n;
+            const ir = (d: number) => onTrocar({ sala: sala % SALAS.length, muro: muro % MUROS.length, [k]: (atual + d + n) % n });
+            return (
+              <div key={k} className="mt-1 flex h-6 items-center rounded bg-black/55 text-white">
+                <button onClick={() => ir(-1)} className="px-1.5 hover:text-brass" aria-label={`${rot} anterior`}>‹</button>
+                <span>{rot} {atual + 1}</span>
+                <button onClick={() => ir(1)} className="px-1.5 hover:text-brass" aria-label={`Próximo ${rot.toLowerCase()}`}>›</button>
+              </div>
+            );
+          })}
+        </div>
+      )}
       <div ref={caixa} className="pointer-events-auto sticky top-0 h-[calc(100vh-56px)] w-full cursor-pointer" title="Clique numa obra para abri-la">
         {obras.flatMap((o) => o.numeros.map((nn) => (
           <div key={`${o.chave}|${nn.n}`} ref={(d) => { rotulos.current[`${o.chave}|${nn.n}`] = d; }} data-fio-num={`${o.chave}|${nn.n}`}
