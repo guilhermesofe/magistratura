@@ -8,13 +8,14 @@ export interface ObraNoCorredor { chave: string; galeria: string; obra: string; 
 
 const LARG = 5.5;         // largura do corredor (m)
 const PAREDE = 3.2;       // altura das paredes (corte da maquete, sem teto)
-const INCL = 0.85;        // câmera no alto, olhando ao longo do corredor (rad a partir do horizontal)
-const LADO = -0.06;       // um pouco de lado (giro em volta da vertical)
 const M_POR_PX = 0.034;   // 1 px da apostila = 3,4 cm de corredor (o corredor cabe na faixa)
 // Cada apostila é uma galeria: um modelo (public/galerias/salas) do início ao fim da apostila.
 const NUM_SALAS = [1, 2, 4];
 const ALTURA_CORTE = [0.72, 0.72, 0.45]; // altura do corte do teto (fração da altura), por galeria; a 4 corta abaixo das luminárias
-const CORTE = [0.11, 0.1, 0.03]; // fração do comprimento cortada em cada ponta, por galeria
+// Uma galeria para cada disciplina, nesta ordem (quando chegarem mais modelos, cada disciplina ganha a sua; até lá, repete).
+export const MATERIAS = ["Direito Constitucional", "Direito Civil", "Direito Processual Penal", "Direito Penal", "Direito Processual Civil", "Direito Administrativo",
+  "Direito Tributário", "Direito Empresarial", "Direito Financeiro", "Direito Ambiental", "Direito Econômico", "Direito Internacional", "Direito Previdenciário"];
+export const salaDaMateria = (materia: string) => { const i = MATERIAS.indexOf(materia); return i < 0 ? 0 : i % NUM_SALAS.length; };
 export const SALAS = NUM_SALAS.map((n) => `galerias/salas/sala-${n}`); // só as galerias escolhidas pelo usuário
 
 // Muros de tijolo: fazem a passagem que liga uma sala à próxima. Cada apostila tem o seu muro (nunca os dois juntos).
@@ -44,7 +45,9 @@ function prepararSala(g: THREE.Object3D, alturaCorte = 0.72) {
   t = bb.getSize(new THREE.Vector3());
   const corte = new THREE.Plane(new THREE.Vector3(0, -1, 0), Math.min(t.y * alturaCorte, PAREDE)); // sem teto (abaixo das luminárias)
   raizSala.traverse((m) => { const ms = m as THREE.Mesh; if (!ms.isMesh) return; ms.receiveShadow = true;
-    for (const mt of ([] as THREE.Material[]).concat(ms.material)) { mt.clippingPlanes = [corte]; mt.side = THREE.DoubleSide; } });
+    for (const mt of ([] as THREE.Material[]).concat(ms.material)) { mt.clippingPlanes = [corte]; mt.side = THREE.DoubleSide;
+      // meia luz: a sala escurece (inclusive a luz que vem gravada na textura)
+      const mm = mt as THREE.MeshStandardMaterial; if (mm.emissive) mm.emissiveIntensity = (mm.emissiveIntensity ?? 1) * 0.25; if (mm.color) mm.color.multiplyScalar(0.55); } });
   return { modelo: raizSala, comprimento: t.z, largura: t.x };
 }
 
@@ -69,11 +72,11 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
     Object.assign(r.domElement.style, { position: "absolute", inset: "0", width: "100%", height: "100%" });
 
     const cena = new THREE.Scene();
-    cena.add(new THREE.HemisphereLight(0xffffff, 0x8a7d6a, 1.5));
-    const sol = new THREE.DirectionalLight(0xfff4e0, 1.6); sol.position.set(6, 14, 4); sol.castShadow = true;
+    cena.add(new THREE.HemisphereLight(0xffffff, 0x3a332a, 0.45));
+    const sol = new THREE.DirectionalLight(0xfff4e0, 0.35); sol.position.set(6, 14, 4); sol.castShadow = true;
     sol.shadow.mapSize.set(2048, 2048); Object.assign(sol.shadow.camera, { left: -12, right: 12, top: 12, bottom: -12, far: 60 });
     cena.add(sol, sol.target);
-    const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 400);
+    const cam = new THREE.PerspectiveCamera(60, 1, 0.1, 400);
     const mundo = new THREE.Group(); cena.add(mundo);
     const parede = new THREE.MeshStandardMaterial({ color: 0xefece5, roughness: 0.9 });
     const chao = new THREE.MeshStandardMaterial({ color: 0xb98a5a, roughness: 0.75 });
@@ -100,15 +103,11 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
           const piso = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, PASSAGEM), chao); piso.position.set(0, -0.05, -z - PASSAGEM / 2); mundo.add(piso);
         };
         passagem(PASSAGEM * -1);
-        // a mesma galeria segue até o fim, sem esticar; as paredes de separação entre as cópias são cortadas, e elas se juntam numa só
-        const d = s0.comprimento * CORTE[sala % CORTE.length]; // quanto cortar de cada ponta (parede do fundo)
+        // a mesma galeria segue até o fim, sem esticar; as cópias se alternam espelhadas, para que as portas de uma encontrem as portas da outra
         let z = 0;
-        for (; z < L; z += s0.comprimento - 2 * d) {
-          const m = s0.modelo.clone(true); const pos = -z + d; m.position.z = pos;
-          const planos = [new THREE.Plane(new THREE.Vector3(0, 0, -1), pos - d), new THREE.Plane(new THREE.Vector3(0, 0, 1), -(pos - s0.comprimento + d))];
-          m.traverse((o) => { const ms = o as THREE.Mesh; if (!ms.isMesh) return;
-            const corta = (mt: THREE.Material) => { const c = mt.clone(); c.clippingPlanes = [...(mt.clippingPlanes ?? []), ...planos]; return c; };
-            ms.material = Array.isArray(ms.material) ? ms.material.map(corta) : corta(ms.material); });
+        for (let i = 0; z < L; i++, z += s0.comprimento) {
+          const m = s0.modelo.clone(true);
+          if (i % 2) { m.scale.z = -1; m.position.z = -z - s0.comprimento; } else m.position.z = -z;
           mundo.add(m);
         }
         passagem(z);
@@ -145,7 +144,7 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
         suporte.position.x = lado * (LARG / 2 - tam.x / 2 - (plana ? 0.02 : 0.35));
         if (plana) suporte.position.y = Math.max(0.3, 1.6 - tam.y / 2);
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
-        const spot = new THREE.SpotLight(0xffd6a3, 25, tam.y * 5, Math.PI / 6, 0.5, 1.5);
+        const spot = new THREE.SpotLight(0xffd6a3, 90, tam.y * 6, Math.PI / 7, 0.45, 1.5) // holofote virado para a obra;
         spot.position.set(-lado * (tam.x + 1.5), tam.y + 2.2, 0); spot.target.position.set(0, tam.y * 0.5, 0);
         suporte.add(spot, spot.target);
         cena.add(suporte);
@@ -189,13 +188,12 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
       // câmera: o meio da faixa visível mostra o trecho que está no meio da tela
       const meioDoc = el.getBoundingClientRect().top + h / 2 - topoDoc;
       const zMeio = -meioDoc * M_POR_PX;
-      const altMundo = h * M_POR_PX * Math.sin(INCL); // ortográfica: 1 px na tela = 1 px de apostila ao longo do corredor
-      const larMundo = altMundo * (w / h);
-      Object.assign(cam, { left: -larMundo / 2, right: larMundo / 2, top: altMundo / 2, bottom: -altMundo / 2 });
-      cam.updateProjectionMatrix();
-      const dir = new THREE.Vector3(Math.sin(LADO) * Math.cos(INCL), Math.sin(INCL), -Math.cos(LADO) * Math.cos(INCL)).normalize();
-      const alvo = new THREE.Vector3(0, 0.8, zMeio);
-      cam.up.set(0, 1, 0); cam.position.copy(alvo).addScaledVector(dir, 60); cam.lookAt(alvo);
+      // câmera no meio da galeria, por cima, olhando para baixo: vê as paredes dos dois lados.
+      // O piso fica paralelo à tela, então 1 px na tela = 1 px de apostila ao longo da galeria (no nível do piso).
+      const ALT_CAM = 14;
+      cam.aspect = w / h; cam.fov = (2 * Math.atan((h * M_POR_PX / 2) / ALT_CAM) * 180) / Math.PI; cam.updateProjectionMatrix();
+      const alvo = new THREE.Vector3(0, 0, zMeio);
+      cam.position.set(0, ALT_CAM, zMeio); cam.up.set(0, 0, -1); cam.lookAt(alvo);
       sol.position.set(alvo.x + 6, 14, alvo.z + 4); sol.target.position.copy(alvo);
       r.render(cena, cam);
       // números presos nas obras
@@ -220,13 +218,13 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
     <div className="pointer-events-none absolute right-0 top-0 hidden h-full w-[340px] lg:block">
       {onTrocar && (
         <div className="pointer-events-auto sticky top-0 z-20 flex h-0 justify-end gap-1 pr-1 pt-1 text-[11px]">
-          {([["sala", "Galeria", SALAS.length], ["muro", "Muro", MUROS.length]] as const).map(([k, rot, n]) => {
-            const atual = (k === "sala" ? sala : muro) % n;
-            const ir = (d: number) => onTrocar({ sala: sala % SALAS.length, muro: muro % MUROS.length, [k]: (atual + d + n) % n });
+          {([["muro", "Muro", MUROS.length]] as const).map(([k, rot, n]) => {
+            const atual = muro % n;
+            const ir = (d: number) => onTrocar({ sala, [k]: (atual + d + n) % n });
             return (
               <div key={k} className="mt-1 flex h-6 items-center rounded bg-black/55 text-white">
                 <button onClick={() => ir(-1)} className="px-1.5 hover:text-brass" aria-label={`${rot} anterior`}>‹</button>
-                <span>{rot} {k === "sala" ? NUM_SALAS[atual] : atual + 1}</span>
+                <span>{rot} {atual + 1}</span>
                 <button onClick={() => ir(1)} className="px-1.5 hover:text-brass" aria-label={`Próximo ${rot.toLowerCase()}`}>›</button>
               </div>
             );

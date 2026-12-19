@@ -374,3 +374,4 @@ Uso pessoal de estudo.
 - 19/12: galeria colada à direita da página (conteúdo centralizado com largura da página; antes ficava na borda da tela).
 - 19/12: ficam só as galerias 1, 2 e 4; paredes de separação entre as cópias cortadas (CORTE por galeria) para formar uma galeria contínua. Print: docs/exemplo-galerias-juntas.png.
 - 19/12: galeria 4 com corte do teto mais baixo (ALTURA_CORTE 0.45) para tirar as luminárias brancas.
+- 19/12: galeria por disciplina (salaDaMateria); câmera perspectiva no meio, por cima; cópias espelhadas (portas se encontram); meia luz + holofote por obra; botão de galeria retirado (fica só o de muro). Print: docs/exemplo-galeria-meia-luz.png.

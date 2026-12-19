@@ -9,7 +9,7 @@ import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
 import { itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
-import CorredorObras from "./CorredorObras";
+import CorredorObras, { salaDaMateria } from "./CorredorObras";
 import { CHAVE_FIOS, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
@@ -177,7 +177,11 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   // galeria e muro desta apostila (escolhidos no alto da galeria; sem escolha: automático pelo número da aula)
   const [visual, setVisual] = useState<{ sala: number; muro: number }>({ sala: arquivo.item_id, muro: arquivo.item_id });
   useEffect(() => {
-    lerPreferencia(`galeria.visual.item.${arquivo.item_id}`).then((v) => setVisual(v ? JSON.parse(v) : { sala: arquivo.item_id, muro: arquivo.item_id })).catch(() => {});
+    // galeria: uma por disciplina (fixa); muro: um por apostila
+    Promise.all([itemFilaPorId(arquivo.item_id).catch(() => null), lerPreferencia(`galeria.visual.item.${arquivo.item_id}`).catch(() => null)]).then(([item, v]) => {
+      const muro = v ? (JSON.parse(v).muro ?? arquivo.item_id) : arquivo.item_id;
+      setVisual({ sala: salaDaMateria(item?.materia ?? ""), muro });
+    });
   }, [arquivo.item_id]);
   const trocarVisual = (v: { sala: number; muro: number }) => { setVisual(v); salvarPreferencia(`galeria.visual.item.${arquivo.item_id}`, JSON.stringify(v)).catch(() => {}); };
   const guardarFios = (f: FiosPorObra) => { setFios(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); };

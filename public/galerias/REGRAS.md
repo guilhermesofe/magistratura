@@ -165,4 +165,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - O muro fica SEMPRE colado por fora das paredes externas e forma a passagem de ligação nas pontas (modelo de ligação entre galerias).
 - Ao lado da apostila fica só a galeria. Comentários ficam fechados: só o ícone sobre o trecho; abrem no clique.
 - Só as galerias 1 (Louvre), 2 (branca moderna) e 4 (tijolo e madeira). As outras saíram.
-- As cópias da galeria se juntam: as paredes de separação entre elas são cortadas.
+- (substituído) As cópias se juntam pelas portas, espelhadas.
+- Uma galeria por DISCIPLINA (não por apostila): ordem em `MATERIAS` (CorredorObras.tsx). Enquanto houver menos modelos que disciplinas, repete. O usuário vai mandar mais modelos até cada disciplina ter a sua.
+- Câmera no meio da galeria, por cima, olhando para baixo (vê as paredes dos dois lados).
+- As cópias da galeria são espelhadas para as portas se encontrarem (não cortar paredes).
+- Galeria em meia luz; cada obra com holofote virado para ela.
