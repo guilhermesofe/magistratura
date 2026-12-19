@@ -1,0 +1,874 @@
+{
+"materia": "Direito Civil",
+"curso": "Intensivo II",
+"aulas": {
+"1": [
+{
+"e": "Sobre as espécies de responsabilidade civil, assinale a correta.",
+"a": {
+"A": "A responsabilidade objetiva é a regra no Código Civil.",
+"B": "A responsabilidade extracontratual (aquiliana) decorre da violação de cláusula contratual.",
+"C": "A responsabilidade subjetiva funda-se na culpa lato sensu e é a regra; a objetiva funda-se no dano e é excepcional.",
+"D": "Para o STJ, quanto mais a vítima demora a processar, menor deve ser a indenização (prescrição gradual).",
+"E": "A demora em ajuizar a ação por dano moral configura perdão tácito."
+},
+"g": "C",
+"c": "Contratual: arts. 389 e ss.; extracontratual: arts. 927 e ss. Prescrição: EREsp 1.281.594 (contratual 10 anos; extracontratual 3 anos). REsp 1.677.773: não existe prescrição gradual."
+},
+{
+"e": "A negligência, a imprudência e a imperícia distinguem-se assim:",
+"a": {
+"A": "negligência é ação arriscada; imprudência é omissão de cuidado.",
+"B": "negligência é falta de cuidado necessário (omissão); imprudência é assumir risco desnecessário (ação); imperícia é falha técnica de quem tem habilitação.",
+"C": "as três são formas de dolo.",
+"D": "imperícia só existe para quem não tem habilitação.",
+"E": "culpa em sentido estrito engloba o dolo."
+},
+"g": "B",
+"c": "Culpa lato sensu = dolo + culpa estrita; culpa estrita = negligência, imprudência, imperícia. Dirigir sem freio: negligência. Avançar sinal ou dirigir embriagado: imprudência."
+},
+{
+"e": "Motorista desvia de árvore caída, invade uma fazenda e destrói a cerca e a horta. O fazendeiro não causou o perigo. Assinale a correta.",
+"a": {
+"A": "Não há dever de indenizar, pois o estado de necessidade torna o ato lícito.",
+"B": "Há dever de indenizar, embora o ato seja lícito (art. 929), com regresso contra o terceiro que causou o perigo (art. 930).",
+"C": "Só há indenização se o motorista agiu com dolo.",
+"D": "O fazendeiro só pode cobrar do Estado.",
+"E": "A culpa concorrente exclui a indenização."
+},
+"g": "B",
+"c": "Art. 188, II: estado de necessidade não é ato ilícito. Mas a responsabilidade pode decorrer de ato lícito (art. 929). Se o próprio fazendeiro causou a queda, não há indenização. Culpa concorrente apenas reduz (art. 945)."
+},
+{
+"e": "Sobre a perda de uma chance, assinale a correta.",
+"a": {
+"A": "Basta mera expectativa, como deixar de apostar na loteria.",
+"B": "Exige chance séria e real, e a indenização segue juízo de probabilidade, como no caso do 'Show do Milhão' (R$ 125 mil).",
+"C": "O STJ não a admite na seara médica.",
+"D": "A indenização equivale sempre ao valor total da vantagem perdida.",
+"E": "Não se aplica a advogados."
+},
+"g": "B",
+"c": "REsp 788.459: 1/4 do prêmio. Aplicada também ao erro médico (REsp 1.254.141), às células-tronco (REsp 1.291.247), a banco (REsp 1.540.153) e a escritório de advocacia omisso (REsp 1.877.375). Há divergência sobre a natureza: dano material, dano autônomo ou meio-termo (Venosa)."
+},
+{
+"e": "Quanto às funções da reparação do dano moral, o STJ adota:",
+"a": {
+"A": "apenas a função compensatória.",
+"B": "apenas a função punitiva (punitive damages).",
+"C": "as funções compensatória e punitiva, na 'teoria do desestímulo mitigada'.",
+"D": "apenas a função preventiva.",
+"E": "nenhuma função, pois o dano moral é irreparável."
+},
+"g": "C",
+"c": "Enunciado 379 do CJF: o art. 944 não afasta a função punitiva ou pedagógica."
+},
+{
+"e": "É hipótese de dano moral presumido (in re ipsa) segundo súmula do STJ:",
+"a": {
+"A": "o atraso de voo.",
+"B": "a demora em fila de banco acima do prazo da lei local.",
+"C": "o vazamento de dados pessoais comuns.",
+"D": "a apresentação antecipada de cheque pré-datado.",
+"E": "a inscrição irregular de quem já tem inscrição legítima preexistente."
+},
+"g": "D",
+"c": "Súmula 370. Também: devolução indevida de cheque (388) e uso não autorizado de imagem com fim comercial (403). Não presumem dano: atraso de voo, fila de banco (REsp 1.962.275, tese), dados comuns (AREsp 2.130.619; REsp 2.221.650). Súmula 385: inscrição legítima preexistente afasta o dano, mas cabe cancelar a irregular."
+},
+{
+"e": "Sobre o dano moral, assinale a INCORRETA.",
+"a": {
+"A": "A presunção do dano in re ipsa é relativa.",
+"B": "A aparição rápida e acidental de alguém em obra (mero coadjuvante) não gera dano moral automático.",
+"C": "O dano moral reflexo (por ricochete) exige a morte da vítima direta.",
+"D": "O dano moral não pressupõe dor ou sofrimento (Enunciado 445).",
+"E": "O mero aborrecimento ligado a prejuízo material não caracteriza dano moral (Enunciado 159)."
+},
+"g": "C",
+"c": "REsp 1.734.536: o dano reflexo prescinde da morte da vítima; são indenizações autônomas. Coadjuvante: REsp 1.631.329. Exemplo da presunção relativa: mãe que abandonou o filho."
+},
+{
+"e": "Segundo o STJ, configuram dano moral presumido, EXCETO:",
+"a": {
+"A": "agressão à criança.",
+"B": "recusa do plano de saúde a tratamento emergencial.",
+"C": "corpo estranho em alimento.",
+"D": "violência doméstica contra a mulher.",
+"E": "cancelamento de voo."
+},
+"g": "E",
+"c": "REsp 1.642.318; 1.839.506; 1.899.304; 1.675.874. Atraso ou cancelamento de voo não gera dano presumido (AgInt no AREsp 2.150.150). Enunciado 587: o dano à imagem é in re ipsa."
+}
+],
+"2": [
+{
+"e": "Sobre a cumulação de danos e a pessoa jurídica, assinale a correta.",
+"a": {
+"A": "Dano estético e dano moral não se cumulam.",
+"B": "Dano material e moral do mesmo fato são cumuláveis (Súmula 37), assim como o estético e o moral (Súmula 387); a pessoa jurídica pode sofrer dano moral (Súmula 227).",
+"C": "Pessoa jurídica de direito público nunca sofre dano moral.",
+"D": "O Enunciado 286 do CJF afirma que a pessoa jurídica é titular de direitos da personalidade.",
+"E": "O dano estético é dano no plano psíquico."
+},
+"g": "B",
+"c": "REsp 1.722.423: PJ de direito público pode sofrer dano moral se a credibilidade institucional for fortemente agredida. Enunciado 286 nega a titularidade (Tepedino: 'dano institucional'). O dano estético é ofensa de grande monta no plano físico."
+},
+{
+"e": "O dano existencial:",
+"a": {
+"A": "decorre automaticamente da prova de horas extras.",
+"B": "ofende o projeto de vida ou a vida de relações e exige prova do efetivo prejuízo; não se restringe à esfera trabalhista.",
+"C": "é sinônimo de dano temporal.",
+"D": "é presumido em toda relação de emprego.",
+"E": "não é admitido no Brasil."
+},
+"g": "B",
+"c": "TST, RR 1392-42.2014.5.12.0028. Exemplos civis: perder um filho em acidente, ficar estéril."
+},
+{
+"e": "Sobre o dano temporal (desvio produtivo), segundo o STJ:",
+"a": {
+"A": "é dano autônomo e cumulável com o moral.",
+"B": "é espécie de dano existencial.",
+"C": "é tratado como dano moral, e sua aplicação a relações não consumeristas exige cautela, para não virar fonte fácil de renda.",
+"D": "aplica-se a qualquer relação civil, sem restrição.",
+"E": "é dano material."
+},
+"g": "C",
+"c": "REsp 2.017.194 (cessionário de direitos hereditários que espera 10 anos pelo inventário). Dessaune mudou de posição entre as edições: 1ª ed. dano moral; 2ª ed. dano existencial."
+},
+{
+"e": "Segundo o STJ, NÃO configura dano moral coletivo:",
+"a": {
+"A": "infidelidade de bandeira de posto de combustível.",
+"B": "tráfego de veículos com excesso de peso.",
+"C": "exploração comercial de bingo.",
+"D": "estacionar, sem outras peculiaridades, em vaga reservada a pessoa com deficiência.",
+"E": "protestos sem aviso que obstruem vias de acesso à capital por tempo considerável."
+},
+"g": "D",
+"c": "AREsp 1.927.324: mera infração de trânsito. Também não: declarações em trote universitário (REsp 2.060.852). Sim: REsp 1.487.046; 1.574.350; 1.567.123; protestos (REsp 2.026.929, in re ipsa). O dano moral coletivo é autônomo e não subsidiário."
+},
+{
+"e": "Na indenização por homicídio (art. 948 do CC), assinale a correta.",
+"a": {
+"A": "O rol do art. 948 é taxativo.",
+"B": "A pensão, segundo a jurisprudência, é de 2/3 da renda da vítima e, para filhos, vai em regra até os 24 anos; não cabe prisão civil por esses alimentos.",
+"C": "Cabe prisão civil pelo inadimplemento dos alimentos indenizatórios.",
+"D": "A pensão é sempre vitalícia.",
+"E": "Despesas com funeral não são indenizáveis."
+},
+"g": "B",
+"c": "HC 523.357 (STJ). X Jornada (2026): Enunciado 705 (rol exemplificativo) e 707 (tabela do IBGE para a vida provável). Vítima além da expectativa: sobrevida de 2 a 5 anos."
+},
+{
+"e": "A vítima de dano moral morre antes de propor a ação. Os herdeiros:",
+"a": {
+"A": "não podem propô-la, por ser direito personalíssimo.",
+"B": "só podem prosseguir se a vítima já tivesse ajuizado.",
+"C": "podem ajuizá-la ou prosseguir nela (Súmula 642; art. 943; Enunciado 454).",
+"D": "só podem pedir dano material.",
+"E": "dependem de autorização judicial."
+},
+"g": "C",
+"c": "O direito de exigir reparação e a obrigação de prestá-la transmitem-se com a herança."
+},
+{
+"e": "Sobre o art. 944 do CC, assinale a correta.",
+"a": {
+"A": "Havendo desproporção entre culpa e dano, o juiz pode majorar ou reduzir a indenização.",
+"B": "A indenização mede-se pela extensão do dano; a excessiva desproporção entre culpa e dano autoriza apenas reduzir, por equidade.",
+"C": "A indenização mede-se pelo grau de culpa.",
+"D": "O parágrafo único é inaplicável à culpa leve.",
+"E": "O princípio da reparação integral foi revogado."
+},
+"g": "B",
+"c": "Exemplo: idoso que cochila fumando e incendeia o prédio (dano grande, culpa pequena)."
+},
+{
+"e": "'A' dá um soco leve em 'B', que morre por fraqueza óssea preexistente. 'A' responde segundo quais teorias do nexo causal?",
+"a": {
+"A": "Só a causalidade adequada.",
+"B": "Equivalência das condições e danos diretos e imediatos; pela causalidade adequada, não responde.",
+"C": "Nenhuma.",
+"D": "Todas as três.",
+"E": "Só a equivalência das condições."
+},
+"g": "B",
+"c": "O CC não adota a equivalência das condições (levaria a responsabilizar o fabricante da arma). Cavalieri defende a causalidade adequada."
+},
+{
+"e": "Assinale a correta sobre as excludentes do nexo causal.",
+"a": {
+"A": "O fortuito interno exclui a responsabilidade da empresa.",
+"B": "A culpa concorrente exclui o nexo causal.",
+"C": "Só o fortuito externo exclui o nexo; banco responde por fraudes de terceiros em operações bancárias (fortuito interno, Súmula 479).",
+"D": "Pela teoria do corpo neutro, o carro empurrado por caminhão sem freio responde solidariamente.",
+"E": "As excludentes do nexo causal são as mesmas do art. 188 do CC."
+},
+"g": "C",
+"c": "Infarto do motorista de ônibus: fortuito interno. Tremor de terra: externo. Súmula 130 (estacionamento). Culpa concorrente só reduz (art. 945). Corpo neutro = fato de terceiro. Não confundir excludentes de ilicitude (art. 188) com as do nexo."
+}
+],
+"3": [
+{
+"e": "Sobre as teorias do risco, assinale a correta.",
+"a": {
+"A": "O art. 927, parágrafo único, adota o risco integral.",
+"B": "O risco integral não admite excludentes e aplica-se excepcionalmente, como em danos nucleares e ambientais.",
+"C": "A locadora de veículos não responde pelos danos do locatário.",
+"D": "No risco criado, as excludentes do nexo não se aplicam.",
+"E": "A atividade de risco é definida em rol taxativo da lei."
+},
+"g": "B",
+"c": "Art. 927, parágrafo único: risco criado (a atividade de risco é definida pelo juiz). Súmula 492/STF: locadora responde solidariamente (risco proveito; criticada por prever solidariedade sem lei)."
+},
+{
+"e": "Sobre a responsabilidade por fato de terceiro (arts. 932 a 934), assinale a correta.",
+"a": {
+"A": "Pais respondem só se provada a culpa in vigilando.",
+"B": "É objetiva indireta: os responsáveis respondem sem culpa própria, mas exige-se culpa do causador do dano; o pai que paga não tem regresso contra o filho incapaz.",
+"C": "O empregador responde subjetivamente pelos empregados.",
+"D": "O modelo de culpa presumida ainda vigora (Enunciado 451).",
+"E": "Quem paga nunca tem regresso."
+},
+"g": "B",
+"c": "Art. 933. Art. 934: regresso, salvo contra descendente absoluta ou relativamente incapaz (solidariedade familiar). Enunciado 451: superado o modelo de culpa presumida."
+},
+{
+"e": "O incapaz que causa dano:",
+"a": {
+"A": "nunca responde.",
+"B": "responde solidariamente com os pais, sempre.",
+"C": "responde subsidiariamente, se os responsáveis não tiverem obrigação ou meios, por indenização equitativa que não o prive do necessário.",
+"D": "responde só por dano moral.",
+"E": "responde integralmente, sem limite."
+},
+"g": "C",
+"c": "Art. 928 e parágrafo único (patrimônio mínimo). A solidariedade do art. 942, parágrafo único, é lida sem os incisos dos incapazes."
+},
+{
+"e": "Sobre a responsabilidade por fato da coisa e do animal, assinale a correta.",
+"a": {
+"A": "O dono do animal responde subjetivamente.",
+"B": "A responsabilidade pela ruína do edifício (art. 937) é subjetiva, por exigir 'falta de reparos manifesta'.",
+"C": "Se a coisa cair de condomínio e não se souber a unidade, responde o condomínio, com regresso (Enunciado 557).",
+"D": "O fato de terceiro não exclui a responsabilidade do dono do animal.",
+"E": "Pelas coisas lançadas de prédio responde sempre o proprietário."
+},
+"g": "C",
+"c": "Art. 936: objetiva, excluída por culpa da vítima ou força maior, e também por fato de terceiro (Enunciado 452). Art. 937 é objetiva (Enunciado 556). Art. 938: responde quem HABITA o prédio."
+},
+{
+"e": "Sobre o abuso de direito (art. 187), assinale a correta.",
+"a": {
+"A": "Exige prova de culpa do titular.",
+"B": "Gera responsabilidade objetiva, pelo critério objetivo-finalístico (Enunciado 37); 'sham litigation' é abuso processual.",
+"C": "Só ocorre com dolo.",
+"D": "Os limites são apenas a lei e o contrato.",
+"E": "Reproduzir fato público em contexto acadêmico de boa-fé sempre é abuso."
+},
+"g": "B",
+"c": "Limites: fim econômico ou social, boa-fé, bons costumes. REsp 1.817.845 (sham litigation). REsp 2.208.312 (2025): uso acadêmico de boa-fé não é abuso."
+},
+{
+"e": "A absolvição criminal vincula o juízo cível quando fundada em:",
+"a": {
+"A": "falta de provas.",
+"B": "inexistência do fato ou negativa de autoria.",
+"C": "atipicidade.",
+"D": "prescrição.",
+"E": "qualquer fundamento."
+},
+"g": "B",
+"c": "Art. 935. Art. 200: se o fato deve ser apurado no crime, a prescrição cível não corre antes da sentença definitiva."
+},
+{
+"e": "Sobre veículos e responsabilidade civil, assinale a correta.",
+"a": {
+"A": "O antigo dono responde se não fez a transferência no DETRAN.",
+"B": "No carro emprestado, o STJ entende que comodante e comodatário respondem solidariamente.",
+"C": "O dono do carro furtado responde pelo acidente do ladrão.",
+"D": "Na carona gratuita, o motorista responde objetivamente.",
+"E": "Dividir a gasolina torna o transporte gratuito."
+},
+"g": "B",
+"c": "Súmula 132: sem registro, o antigo dono não responde. Furto transfere a guarda. Súmula 145: carona pura, só dolo ou culpa grave. Art. 736, parágrafo único: vantagem indireta = transporte oneroso, responsabilidade objetiva."
+},
+{
+"e": "Sobre o menor emancipado e a responsabilidade civil, assinale a correta.",
+"a": {
+"A": "Na emancipação voluntária, os pais deixam de responder.",
+"B": "Na emancipação voluntária, os pais continuam respondendo; o Enunciado 41 foi suprimido pelo Enunciado 660, pois o adolescente pode ser devedor solidário com outros autores (art. 942).",
+"C": "A emancipação afasta o ECA.",
+"D": "O emancipado pode dirigir.",
+"E": "O Enunciado 41 continua vigente."
+},
+"g": "B",
+"c": "Enunciado 530: a emancipação não afasta o ECA."
+},
+{
+"e": "Quem demanda por dívida já paga, sem ressalvar o que recebeu:",
+"a": {
+"A": "paga o dobro do cobrado, mesmo de boa-fé.",
+"B": "paga o dobro do cobrado se houver má-fé, o que o réu pode pedir na própria defesa (Tema 622), sem reconvenção.",
+"C": "só responde em ação autônoma.",
+"D": "paga custas em dobro e espera o vencimento.",
+"E": "não sofre sanção se desistir após a contestação."
+},
+"g": "B",
+"c": "Art. 940; Súmula 159/STF. Art. 939 (dívida vincenda): espera o vencimento, desconta juros e paga custas em dobro. Art. 941: desistência ANTES da contestação afasta as penas."
+}
+],
+"4": [
+{
+"e": "Sobre direitos reais e obrigacionais, assinale a correta.",
+"a": {
+"A": "Os direitos reais são relativos e os obrigacionais, absolutos.",
+"B": "Os direitos reais são oponíveis erga omnes, têm sequela e preferência e são numerus clausus; os obrigacionais admitem contratos atípicos (art. 425).",
+"C": "Os direitos obrigacionais têm sequela.",
+"D": "Ainda é possível constituir novas enfiteuses.",
+"E": "O direito do promitente comprador não é direito real."
+},
+"g": "B",
+"c": "Direito das coisas = direitos reais + vizinhança + posse. Art. 1.225 (incluído o XIV pela Lei 14.620/23: imissão provisória na posse concedida a entes públicos). Art. 2.038: proibidas novas enfiteuses."
+},
+{
+"e": "Sobre a propriedade, assinale a correta.",
+"a": {
+"A": "Os poderes do proprietário são usar, gozar e dispor, sem direito de reaver.",
+"B": "A propriedade do solo abrange jazidas e potenciais hidráulicos.",
+"C": "O §2º do art. 1.228 (atos emulativos) interpreta-se restritivamente, em harmonia com o art. 187 (Enunciado 49).",
+"D": "O proprietário pode opor-se a qualquer atividade no espaço aéreo.",
+"E": "A função social é mera recomendação."
+},
+"g": "C",
+"c": "Art. 1.228 caput: usar, gozar, dispor e reaver. Art. 1.229: espaço aéreo e subsolo em altura e profundidade úteis. Art. 1.230: não abrange jazidas, minas, potenciais hidráulicos e monumentos arqueológicos."
+},
+{
+"e": "Sobre a desapropriação judicial indireta (art. 1.228, §§4º e 5º), assinale a correta.",
+"a": {
+"A": "Não há indenização ao proprietário.",
+"B": "Exige extensa área, posse ininterrupta e de boa-fé por mais de 5 anos, por considerável número de pessoas, com obras de interesse social e econômico relevante, e justa indenização.",
+"C": "Só pode ser alegada em ação autônoma.",
+"D": "Exige animus domini.",
+"E": "A indenização é sempre paga pelo Estado."
+},
+"g": "B",
+"c": "Possuidores de baixa renda: paga a Administração (Enunciado 308); se não, os próprios possuidores (Enunciado 84: aquisição compulsória onerosa). Pode ser defesa ou ação autônoma (Enunciado 496). REsp 1.442.440 (Acre/Rio Branco)."
+},
+{
+"e": "Diferença correta entre a desapropriação judicial indireta e a usucapião coletiva (art. 10 do Estatuto da Cidade):",
+"a": {
+"A": "A usucapião coletiva exige boa-fé; a desapropriação não.",
+"B": "A desapropriação abrange imóveis urbanos e rurais e exige boa-fé e indenização; a usucapião coletiva é urbana, exige animus domini, dispensa boa-fé e indenização, e área menor que 250 m² por possuidor.",
+"C": "Ambas exigem indenização.",
+"D": "A usucapião coletiva admite imóvel rural.",
+"E": "São o mesmo instituto."
+},
+"g": "B",
+"c": "Na usucapião coletiva, os possuidores não podem ser donos de outro imóvel."
+},
+{
+"e": "Quem acha coisa alheia perdida (descoberta):",
+"a": {
+"A": "torna-se dono após 30 dias.",
+"B": "deve devolvê-la e tem direito a recompensa (achádego) não inferior a 5% do valor.",
+"C": "tem direito a 50% do valor.",
+"D": "não tem direito a nada.",
+"E": "pode ficar com a coisa se o dono não aparecer em 24 horas."
+},
+"g": "B",
+"c": "Arts. 1.233 a 1.237."
+},
+{
+"e": "Sobre o registro imobiliário, assinale a correta.",
+"a": {
+"A": "O Brasil adota o sistema francês: o contrato transfere a propriedade.",
+"B": "Adota-se o sistema romano (título + registro); o registro gera presunção relativa, salvo o Registro Torrens (rural) e o registro da sentença de usucapião, que geram presunção absoluta.",
+"C": "O registro gera sempre presunção absoluta.",
+"D": "Antes do registro, o comprador já é dono.",
+"E": "A anulação do título não afeta o registro."
+},
+"g": "B",
+"c": "Art. 1.245 e §1º. Art. 1.247, parágrafo único: cancelado o registro, o dono reivindica, ainda que o terceiro esteja de boa-fé."
+},
+{
+"e": "'A' comprou de 'B' por escritura em 2023 e só prenotou em abril de 2026. 'B' vendeu de novo a 'C', que prenotou em março de 2026. Quem tem prioridade?",
+"a": {
+"A": "'A', por ter a escritura mais antiga.",
+"B": "'C', pela ordem de prenotação (princípio da prioridade, art. 1.246).",
+"C": "Nenhum: o registro é nulo.",
+"D": "Quem pagou mais.",
+"E": "'A', pois o registro tem efeito ex tunc."
+},
+"g": "B",
+"c": "O registro é eficaz desde a prenotação. Constitutividade: efeito ex nunc; a sentença de usucapião e o formal de partilha têm efeito ex tunc."
+},
+{
+"e": "Associe o princípio registral ao conteúdo correto:",
+"a": {
+"A": "Instância: o oficial age de ofício.",
+"B": "Especialidade: o imóvel deve ser individualizado, sem registro de universalidades.",
+"C": "Publicidade: a certidão exige motivo do pedido.",
+"D": "Territorialidade: registra-se em qualquer cartório.",
+"E": "Legalidade: o oficial não confere o título com a matrícula."
+},
+"g": "B",
+"c": "Instância: só por provocação (art. 13 LRP). Publicidade: certidão sem motivo (art. 17). Territorialidade: na circunscrição do imóvel. Legalidade: confere o título com a matrícula (continuidade)."
+},
+{
+"e": "A usucapião é modo originário de aquisição. Consequência:",
+"a": {
+"A": "incide ITBI.",
+"B": "não incide ITBI e o imóvel chega livre de ônus anteriores, como hipoteca e servidão.",
+"C": "o usucapiente responde pelas dívidas do antigo dono.",
+"D": "exige anuência do antigo proprietário.",
+"E": "só se aplica à propriedade."
+},
+"g": "B",
+"c": "Não há relação jurídica com o dono anterior (STF). A usucapião serve também para outros direitos reais."
+}
+],
+"5": [
+{
+"e": "Sobre a usucapião como prescrição aquisitiva, assinale a correta.",
+"a": {
+"A": "As causas que impedem, suspendem ou interrompem a prescrição não se aplicam à usucapião.",
+"B": "Aplicam-se à usucapião as causas que obstam, suspendem ou interrompem a prescrição (art. 1.244); por isso, o prazo não corre contra o dono absolutamente incapaz.",
+"C": "Bens públicos podem ser usucapidos.",
+"D": "Bem com cláusula de inalienabilidade não pode ser usucapido.",
+"E": "Imóvel em Registro Torrens não pode ser usucapido."
+},
+"g": "B",
+"c": "Lei 14.010/20 suspendeu os prazos de 12/06 a 30/10/2020. Bens públicos: arts. 183, §3º, e 191 da CF. Cláusulas restritivas caem com a usucapião. Torrens: REsp 1.542.820, admite."
+},
+{
+"e": "Sobre a usucapião extraordinária, assinale a correta.",
+"a": {
+"A": "Exige justo título e boa-fé.",
+"B": "Prazo de 15 anos, reduzido a 10 se houver moradia habitual ou obras e serviços produtivos; a sentença é declaratória e a usucapião pode ser alegada em defesa (Súmula 237/STF).",
+"C": "Prazo de 20 anos.",
+"D": "A sentença é constitutiva e requisito da aquisição.",
+"E": "Arguida em defesa, dispensa sempre a ação de usucapião para o registro."
+},
+"g": "B",
+"c": "Art. 1.238. Na extraordinária, a alegação em defesa não dispensa a ação para registrar; nas constitucionais, a sentença de improcedência da reivindicatória pode ser registrada."
+},
+{
+"e": "Sobre a usucapião ordinária, assinale a correta.",
+"a": {
+"A": "Dispensa justo título.",
+"B": "Exige justo título e boa-fé: prazo de 10 anos, ou 5 anos se a aquisição foi onerosa, com registro depois cancelado, e houver moradia ou investimento; o STJ aceita recibo ou compromisso não registrado como justo título.",
+"C": "O justo título deve estar sempre registrado.",
+"D": "Prazo de 15 anos.",
+"E": "A boa-fé exigida é a objetiva."
+},
+"g": "B",
+"c": "Art. 1.242. REsp 2.215.421 (2026). Boa-fé subjetiva; quem tem justo título presume-se de boa-fé (art. 1.201, parágrafo único)."
+},
+{
+"e": "Sobre a usucapião constitucional urbana, assinale a correta.",
+"a": {
+"A": "Considera-se a área construída, não o terreno.",
+"B": "Não se admite para apartamento.",
+"C": "O uso de parte do imóvel para comércio não impede a usucapião da totalidade.",
+"D": "Pode ser exercida por meio de possuidor direto ou detentor.",
+"E": "Pessoa jurídica pode usá-la."
+},
+"g": "C",
+"c": "REsp 1.777.404. Mede-se o terreno (até 250 m²); no apartamento, a área exclusiva (Enunciado 85). Exige moradia pessoal; PJ tem sede, não moradia. Rural: até 50 ha (a Lei 6.969/81 não foi recepcionada nos 25 ha)."
+},
+{
+"e": "(MPE-TO 2022, adaptada) Joaquina, vítima de violência doméstica, deixou o lar e foi para casa-abrigo. Reinaldo ficou 4 anos no imóvel de 120 m². Sobre a usucapião familiar, assinale a correta.",
+"a": {
+"A": "Reinaldo usucapiu, pois houve abandono do lar.",
+"B": "O prazo é de 5 anos.",
+"C": "Não há usucapião familiar: a violência doméstica descaracteriza a voluntariedade do abandono.",
+"D": "O prazo só corre após o divórcio.",
+"E": "Reinaldo não tinha direito por o imóvel estar só no nome dela."
+},
+"g": "C",
+"c": "Art. 1.240-A: 2 anos, imóvel urbano até 250 m² dividido com ex-cônjuge que abandonou o lar, moradia, sem outro imóvel, uma só vez. REsp 1.949.761 (2026): a área TOTAL não pode passar de 250 m²."
+},
+{
+"e": "Sobre a soma das posses na usucapião, assinale a correta.",
+"a": {
+"A": "A accessio possessionis (título singular) é obrigatória.",
+"B": "A successio possessionis (título universal) é obrigatória e cabe na usucapião constitucional; a accessio é facultativa e não cabe na constitucional (Enunciado 317).",
+"C": "Nenhuma soma é admitida na usucapião ordinária.",
+"D": "A accessio cabe na usucapião constitucional.",
+"E": "O herdeiro começa posse nova."
+},
+"g": "B",
+"c": "Arts. 1.207 e 1.243. A constitucional exige pessoalidade; a sucessão universal protege a família."
+},
+{
+"e": "Segundo o STJ, assinale a correta.",
+"a": {
+"A": "Ex-cônjuge que fica com a posse exclusiva de imóvel não partilhado nunca pode usucapir.",
+"B": "A ex-esposa que exerceu posse exclusiva, com ânimo de dona, por mais de 20 anos sobre imóveis não partilhados pode usucapir a fração do ex-marido.",
+"C": "Não cabe usucapião em loteamento irregular.",
+"D": "O herdeiro que mora no imóvel por tolerância dos demais tem posse ad usucapionem.",
+"E": "O registro da sentença é pressuposto da usucapião."
+},
+"g": "B",
+"c": "REsp 1.840.561. Loteamento irregular: cabe (REsp 1.818.564, Planaltina). Herdeiro por tolerância: mera detenção (STJ 2026)."
+},
+{
+"e": "Na acessão natural, há dever de indenizar em qual hipótese?",
+"a": {
+"A": "Aluvião própria.",
+"B": "Aluvião imprópria.",
+"C": "Avulsão.",
+"D": "Álveo abandonado.",
+"E": "Formação de ilhas."
+},
+"g": "C",
+"c": "Art. 1.251: a avulsão (porção destacada de forma violenta) gera indenização ou permite a retirada. Aluvião e álveo: acréscimos sem indenização."
+},
+{
+"e": "'A' compra terreno de estelionatário por R$ 200 mil, de boa-fé, e constrói casa de R$ 2 milhões. Assinale a correta.",
+"a": {
+"A": "O dono do terreno fica com a casa sem indenizar.",
+"B": "Há acessão inversa: 'A' adquire o solo mediante indenização (art. 1.255, parágrafo único).",
+"C": "'A' perde a casa por ter agido de má-fé.",
+"D": "A acessão inversa dispensa boa-fé.",
+"E": "Se ambos agiram de má-fé, o construtor fica com o terreno."
+},
+"g": "B",
+"c": "Regra: o acessório segue o principal e presume-se que o dono fez a obra (art. 1.253); quem constrói de boa-fé é indenizado (art. 1.255). Má-fé de ambos: o dono do terreno fica com a obra e indeniza (art. 1.256); presume-se a má-fé do dono se a obra foi feita em sua presença sem impugnação."
+}
+],
+"6": [
+{
+"e": "Prazos da usucapião de bens móveis:",
+"a": {
+"A": "Ordinária 5 anos; extraordinária 10 anos.",
+"B": "Ordinária 3 anos (justo título e boa-fé); extraordinária 5 anos.",
+"C": "Ambas 3 anos.",
+"D": "Ordinária 2 anos; extraordinária 5 anos.",
+"E": "Bens móveis não são usucapíveis."
+},
+"g": "B",
+"c": "Arts. 1.260 e 1.261. Art. 1.262: aplicam-se a soma das posses (1.243) e as causas da prescrição (1.244)."
+},
+{
+"e": "Tesouro achado casualmente por terceiro em terreno alheio:",
+"a": {
+"A": "pertence por inteiro a quem achou.",
+"B": "divide-se por igual entre o dono do prédio e quem achou.",
+"C": "pertence ao Estado.",
+"D": "pertence ao dono do prédio, mesmo se achado casualmente.",
+"E": "pertence a quem achou se o dono do prédio não o reclamar em 1 ano."
+},
+"g": "B",
+"c": "Art. 1.264. Art. 1.265: é todo do dono se ele mesmo achar, se mandou pesquisar ou se achado por terceiro não autorizado."
+},
+{
+"e": "O proprietário vende o carro e, no mesmo ato, passa a alugá-lo do comprador. Ocorreu:",
+"a": {
+"A": "tradição real.",
+"B": "tradição simbólica.",
+"C": "constituto possessório (tradição ficta).",
+"D": "traditio brevi manu.",
+"E": "especificação."
+},
+"g": "C",
+"c": "Traditio brevi manu é o inverso: o possuidor (ex.: locatário) compra a coisa. Simbólica: entrega da chave."
+},
+{
+"e": "Sobre especificação e mistura de coisas, assinale a correta.",
+"a": {
+"A": "Na especificação, a espécie nova é sempre do dono da matéria-prima.",
+"B": "Se o valor da obra exceder consideravelmente o da matéria-prima (pintura sobre tela, escultura), a espécie nova é do especificador.",
+"C": "Confusão é a mistura de coisas secas.",
+"D": "Comistão é a justaposição de coisas.",
+"E": "Coisas misturadas que podem ser separadas sem deterioração passam ao dono da principal."
+},
+"g": "B",
+"c": "Art. 1.270, §2º. Confusão: líquidos; comistão: sólidos e secos; adjunção: justaposição (anel com diamante). Art. 1.272: separáveis, continuam dos donos."
+},
+{
+"e": "Sobre a perda da propriedade (art. 1.275), assinale a correta.",
+"a": {
+"A": "O simples não uso caracteriza abandono.",
+"B": "A renúncia é ato unilateral expresso; o abandono é tácito e exige ânimo de abandonar.",
+"C": "A renúncia é bilateral.",
+"D": "O perecimento não extingue a propriedade.",
+"E": "A desapropriação não é causa de perda."
+},
+"g": "B",
+"c": "Causas: alienação, renúncia, abandono, perecimento e desapropriação."
+},
+{
+"e": "Três irmãos herdam todo o patrimônio do pai, sem dividi-lo. O condomínio é:",
+"a": {
+"A": "voluntário, particular e pro diviso.",
+"B": "eventual, universal e pro indiviso; se um quiser vender sua fração a estranho, os demais têm preferência.",
+"C": "legal, particular e pro diviso.",
+"D": "edilício.",
+"E": "voluntário e universal, sem preferência."
+},
+"g": "B",
+"c": "Art. 504: preferência no condomínio pro indiviso; não existe no pro diviso."
+},
+{
+"e": "Sobre o condomínio edilício, assinale a correta.",
+"a": {
+"A": "A vaga de garagem pode ser alugada livremente a estranhos.",
+"B": "A vaga com matrícula própria pode ser penhorada (Súmula 449), mas mesmo em hasta pública não pode ir a estranho sem autorização da convenção.",
+"C": "A multa por atraso pode chegar a 10%.",
+"D": "Alterar a convenção exige unanimidade.",
+"E": "Assembleia eletrônica é proibida."
+},
+"g": "B",
+"c": "Art. 1.331, §1º; REsp 2.095.402. Multa até 2% (art. 1.336, §1º, redação da Lei 14.905/24). Lei 14.405/22: 2/3 para alterar a convenção ou a destinação. Lei 14.309/22: assembleia eletrônica, se a convenção não vedar."
+},
+{
+"e": "Sobre a taxa de associação de moradores em loteamento (Tema 492/STF), assinale a correta.",
+"a": {
+"A": "É devida por todos, desde sempre.",
+"B": "Antes da Lei 13.465/17 (ou de lei municipal anterior), não podia ser cobrada de não associado; depois, é devida por quem aderir ou pelo novo adquirente se o ato constitutivo estiver registrado.",
+"C": "É sempre inconstitucional.",
+"D": "No loteamento de acesso controlado é possível proibir a entrada de não residentes identificados.",
+"E": "Condomínio de lotes tem vias públicas."
+},
+"g": "B",
+"c": "RE 695.911. Art. 36-A da Lei 6.766/79. Loteamento de acesso controlado: vias públicas, não pode barrar pedestre identificado (art. 2º, §8º). Condomínio de lotes (art. 1.358-A): vias particulares."
+},
+{
+"e": "Sobre Airbnb e multipropriedade, assinale a correta.",
+"a": {
+"A": "Para vedar o Airbnb, a convenção precisa proibi-lo expressamente.",
+"B": "Se a convenção prevê destinação residencial, a locação de curta temporada profissionalizada fica vedada sem proibição expressa (REsp 2.121.055).",
+"C": "Na multipropriedade, a fração mínima é de 15 dias.",
+"D": "O multiproprietário precisa da anuência dos demais para vender sua fração.",
+"E": "A multipropriedade se extingue se todas as frações forem de um só."
+},
+"g": "B",
+"c": "Tema 1.443 afetado (2026). Multipropriedade (Lei 13.777/18): mínimo 7 dias, seguidos ou intercalados, fixos ou flutuantes; venda sem anuência e sem preferência, salvo previsão (art. 1.358-L); não se extingue automaticamente (art. 1.358-C, parágrafo único)."
+}
+],
+"7": [
+{
+"e": "Sobre as teorias da posse, assinale a correta.",
+"a": {
+"A": "O CC adota, como regra, a teoria subjetiva de Savigny.",
+"B": "O CC adota, como regra, a teoria objetiva de Ihering (posse = visibilidade do domínio, art. 1.196), mas exige o animus de Savigny na usucapião.",
+"C": "Para Savigny, o locatário é possuidor.",
+"D": "As teorias sociológicas subordinam a posse à propriedade.",
+"E": "O CC ignora as teorias sociológicas."
+},
+"g": "B",
+"c": "Savigny: corpus + animus (crítica: o ladrão seria possuidor, o locatário não). Teorias sociológicas (Hernández Gil, Perozzi): posse autônoma, ligada à função social; aparecem nos arts. 1.228, §§4º e 5º, 1.238, parágrafo único, e 1.242, parágrafo único."
+},
+{
+"e": "Sobre o desdobramento da posse, assinale a correta.",
+"a": {
+"A": "O possuidor direto não pode defender a posse contra o indireto.",
+"B": "A posse direta não anula a indireta, e um pode defender a posse contra o outro (art. 1.197).",
+"C": "O locatário pode usucapir o imóvel locado.",
+"D": "Composse é sinônimo de desdobramento.",
+"E": "Todo condomínio implica composse."
+},
+"g": "B",
+"c": "Locatário, comodatário e usufrutuário: possuidores diretos, sem usucapião. Composse (art. 1.199): posse simultânea no mesmo nível. Há condomínio sem composse (só um herdeiro mora) e composse sem condomínio (famílias que ocupam um terreno)."
+},
+{
+"e": "É hipótese de detenção, e não de posse:",
+"a": {
+"A": "o locatário.",
+"B": "o comodatário.",
+"C": "o caseiro que cuida do sítio em nome do patrão.",
+"D": "o usufrutuário.",
+"E": "o ocupante de bem público dominical."
+},
+"g": "C",
+"c": "Fâmulo da posse (art. 1.198). Também detenção: atos de permissão ou tolerância, violência ou clandestinidade enquanto não cessadas (art. 1.208) e ocupação de bem público de uso comum ou especial. No bem dominical há posse, mas não usucapião. O detentor não usucape nem tem ações possessórias, mas pode usar a autotutela."
+},
+{
+"e": "O locatário que não devolve o imóvel ao fim do contrato tem posse:",
+"a": {
+"A": "violenta.",
+"B": "clandestina.",
+"C": "precária (injusta).",
+"D": "justa.",
+"E": "de boa-fé, sempre."
+},
+"g": "C",
+"c": "Vícios objetivos: violência, clandestinidade e precariedade. Clandestina: ocupar a casa de praia fora da temporada."
+},
+{
+"e": "A posse de boa-fé passa a ser de má-fé, segundo a apostila:",
+"a": {
+"A": "só com o trânsito em julgado.",
+"B": "desde quando as circunstâncias façam presumir que o possuidor sabe que possui indevidamente, como ocorre com a citação.",
+"C": "nunca.",
+"D": "com a sentença de primeiro grau.",
+"E": "após 1 ano e 1 dia."
+},
+"g": "B",
+"c": "Art. 1.202."
+},
+{
+"e": "Sobre os efeitos da posse, assinale a correta.",
+"a": {
+"A": "O possuidor de boa-fé responde pela perda da coisa, ainda que acidental.",
+"B": "O possuidor de má-fé responde pela perda ou deterioração, ainda que acidentais, salvo se provar que ocorreriam também com o reivindicante.",
+"C": "A autotutela pode ser exercida a qualquer tempo e sem limite.",
+"D": "O detentor não pode usar a autotutela.",
+"E": "O possuidor de má-fé não responde pelos frutos que deixou de colher."
+},
+"g": "B",
+"c": "Arts. 1.217 e 1.218. Autotutela (art. 1.210, §1º): logo e com proporcionalidade. Art. 1.216: o de má-fé responde também pelos frutos que deixou de perceber por culpa, mas recebe as despesas de produção e custeio."
+},
+{
+"e": "Sobre os frutos, assinale a correta.",
+"a": {
+"A": "O possuidor de boa-fé fica com os frutos pendentes ao fim da boa-fé.",
+"B": "O possuidor de boa-fé tem direito aos frutos percebidos; restitui os pendentes e os colhidos por antecipação, deduzidas as despesas; os frutos civis percebem-se dia a dia.",
+"C": "Os frutos naturais percebem-se dia a dia.",
+"D": "Juros e aluguéis são frutos naturais.",
+"E": "O possuidor de má-fé não recebe as despesas de custeio."
+},
+"g": "B",
+"c": "Arts. 1.214 e 1.215."
+},
+{
+"e": "Sobre as benfeitorias, assinale a correta.",
+"a": {
+"A": "O possuidor de má-fé tem retenção pelas benfeitorias necessárias.",
+"B": "O possuidor de boa-fé é indenizado pelas necessárias e úteis, com retenção, e pode levantar as voluptuárias; o de má-fé recebe só as necessárias, sem retenção, e o reivindicante escolhe entre o valor atual e o custo.",
+"C": "O possuidor de boa-fé é indenizado pelas voluptuárias.",
+"D": "As benfeitorias não se compensam com danos.",
+"E": "Ao possuidor de boa-fé, indeniza-se pelo custo."
+},
+"g": "B",
+"c": "Arts. 1.219 a 1.222. Ao de boa-fé, paga-se o valor atual. No art. 1.221, 'evicção' deveria ser 'reivindicação'."
+},
+{
+"e": "O proprietário que nunca teve a posse e quer obtê-la deve usar:",
+"a": {
+"A": "reintegração de posse.",
+"B": "ação reivindicatória.",
+"C": "imissão na posse.",
+"D": "interdito proibitório.",
+"E": "manutenção de posse."
+},
+"g": "C",
+"c": "Ações petitórias (base: propriedade): imissão (posse que nunca teve) e reivindicatória (posse que perdeu). Possessórias (base: fato da posse): reintegração, manutenção e interdito proibitório."
+}
+],
+"8": [
+{
+"e": "Vizinho abre janela que incomoda a posse de 'B', sem retirá-lo do imóvel. A ação cabível é:",
+"a": {
+"A": "reintegração de posse.",
+"B": "manutenção de posse (turbação).",
+"C": "interdito proibitório.",
+"D": "imissão na posse.",
+"E": "reivindicatória."
+},
+"g": "B",
+"c": "Esbulho (perda da posse): reintegração. Turbação (incômodo): manutenção. Ameaça: interdito proibitório (art. 567 do CPC: mandado proibitório com pena pecuniária). 'Interdito possessório' é o gênero."
+},
+{
+"e": "Sobre as singularidades das ações possessórias, assinale a correta.",
+"a": {
+"A": "Não há fungibilidade entre elas.",
+"B": "Há fungibilidade (art. 554 do CPC), natureza dúplice (art. 556) e cumulação com perdas e danos e frutos (art. 555); é vedada a exceção de domínio (art. 557).",
+"C": "O réu precisa reconvir para pedir proteção possessória.",
+"D": "O proprietário réu pode vencer alegando só a propriedade.",
+"E": "Na pendência da possessória, pode-se propor ação de domínio contra o autor."
+},
+"g": "B",
+"c": "Art. 557: na pendência da possessória, é vedada a ação de domínio entre as partes, salvo contra terceiro. Exemplo: o comodante que expulsa o comodatário antes do prazo não pode alegar que é dono."
+},
+{
+"e": "Ação possessória ajuizada mais de ano e dia após o esbulho:",
+"a": {
+"A": "é de força nova, com liminar do procedimento especial.",
+"B": "é de força velha: segue o procedimento comum, sem a liminar possessória específica.",
+"C": "é incabível.",
+"D": "converte-se em reivindicatória.",
+"E": "exige caução."
+},
+"g": "B",
+"c": "Força nova: até ano e dia, procedimento especial com liminar."
+},
+{
+"e": "Sobre o direito de superfície, assinale a correta.",
+"a": {
+"A": "Constitui-se por instrumento particular, sem registro.",
+"B": "Exige escritura pública registrada, por tempo determinado no CC; a transferência é livre e não pode exigir pagamento; há preferência recíproca entre proprietário e superficiário.",
+"C": "O CC revogou a superfície do Estatuto da Cidade.",
+"D": "O concedente pode cobrar laudêmio na transferência.",
+"E": "Extinta a concessão, o proprietário sempre indeniza a construção."
+},
+"g": "B",
+"c": "Arts. 1.369, 1.372, 1.373. Enunciado 93: o Estatuto da Cidade continua. Solarium = remuneração. Art. 1.375: sem indenização, salvo ajuste. Art. 1.374: destinação diversa resolve a concessão."
+},
+{
+"e": "Ainda sobre a superfície, assinale a INCORRETA.",
+"a": {
+"A": "Pode ser objeto de hipoteca, limitada à duração da concessão.",
+"B": "Pode ser adquirida por usucapião.",
+"C": "Admite constituição por cisão (Enunciado 250).",
+"D": "Na desapropriação, a indenização cabe só ao proprietário.",
+"E": "Terreno e construção formam patrimônios autônomos, salvo as obrigações fiscais (Enunciado 321)."
+},
+"g": "D",
+"c": "Art. 1.376: indenização ao proprietário e ao superficiário, conforme o direito de cada um. Subsolo: art. 1.369, parágrafo único, salvo se inerente; Enunciado 568 admite subsolo, espaço aéreo e sobrelevação, conforme o contrato."
+},
+{
+"e": "Sobre as servidões, assinale a correta.",
+"a": {
+"A": "Os prédios podem ser do mesmo dono.",
+"B": "Só a servidão aparente admite usucapião e proteção possessória; a usucapião com título leva 10 anos e, sem título, o CC fala em 20 anos, mas o Enunciado 251 limita a 15.",
+"C": "A servidão de não construir acima de certa altura é aparente e positiva.",
+"D": "A servidão interpreta-se ampliativamente.",
+"E": "A ação negatória é do dono do prédio dominante."
+},
+"g": "B",
+"c": "Art. 1.379; art. 1.213. Não construir acima de certa altura: não aparente e negativa. Interpretação restritiva (art. 1.385). Confessória: prédio dominante; negatória: prédio serviente. Continuada (ventilação) x descontinuada (trânsito)."
+},
+{
+"e": "Sobre o usufruto, assinale a correta.",
+"a": {
+"A": "O direito de usufruto pode ser alienado.",
+"B": "Não se aliena o usufruto, mas seu exercício pode ser cedido; o de pessoa jurídica dura no máximo 30 anos; o usufruto de imóvel por negócio jurídico exige registro.",
+"C": "O usufruto não alcança os acessórios.",
+"D": "Usufruto impróprio recai sobre bens infungíveis.",
+"E": "Os pais não têm usufruto legal dos bens dos filhos."
+},
+"g": "B",
+"c": "Arts. 1.393, 1.410, III, 1.391, 1.392 e 1.689, I. Impróprio: bens fungíveis e consumíveis. Doação com reserva de usufruto evita a doação universal."
+},
+{
+"e": "Sobre os direitos de uso e de habitação, assinale a correta.",
+"a": {
+"A": "O usuário pode vender os frutos.",
+"B": "O uso é personalíssimo e limitado às necessidades do usuário e da família; o habitante não pode alugar nem emprestar o imóvel.",
+"C": "A habitação é onerosa.",
+"D": "O uso transmite-se aos herdeiros.",
+"E": "O cotitular da habitação que mora sozinho deve aluguel aos demais."
+},
+"g": "B",
+"c": "Arts. 1.412, 1.414 e 1.415. A habitação é o mais limitado dos direitos reais de gozo."
+},
+{
+"e": "Sobre o direito real de habitação do cônjuge ou companheiro sobrevivente (art. 1.831), segundo o STJ:",
+"a": {
+"A": "Depende do regime de bens.",
+"B": "Não cabe ao companheiro.",
+"C": "Os herdeiros podem cobrar aluguel do sobrevivente e exigir a venda do imóvel.",
+"D": "Não existe se o imóvel já era, antes do óbito, em copropriedade com terceiro estranho à sucessão.",
+"E": "Recai sobre o imóvel de maior valor do espólio."
+},
+"g": "D",
+"c": "STJ 2020. Vale para o companheiro (Enunciado 117). Herdeiros não cobram aluguel nem exigem extinção do condomínio (2021). Pode ser estendido a herdeiro vulnerável e incapaz; recai sobre o último imóvel residencial do casal (2025)."
+}
+]
+}
+}

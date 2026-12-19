@@ -1055,6 +1055,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/174_questoes_apostila_tributario.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 175,
+            description: "questoes da apostila: civil intensivo II",
+            sql: include_str!("../migrations/175_questoes_apostila_civil.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

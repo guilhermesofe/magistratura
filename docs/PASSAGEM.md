@@ -349,3 +349,4 @@ Uso pessoal de estudo.
 - 19/12: cartão do 'Agora' (BlocosAula.tsx) virou 'Leitura da apostila → Questões da apostila lida' (2 passos; chaves aula.leitura.item.<id> e aula.leitura.<dia>; abre a apostila do item direto; questões via QuestoesDaSessao). ordens.ts e celular (syncDb) ajustados; G7 saiu.
 
 - Migration 174: 63 questões da apostila de Tributário, Intensivo II (aulas 1 a 6), feitas com ferramentas/questoes-apostila/gera.mjs a partir de tributario.json.
+- Migration 175: 71 questões da apostila de Civil, Intensivo II (aulas 1 a 8), de civil.json.
