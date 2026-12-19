@@ -1381,7 +1381,7 @@ export async function anotacoesDoItem(itemId: number): Promise<{ id: number; tip
   return (await db()).select("SELECT id, tipo, texto FROM anotacoes WHERE item_id = $1 ORDER BY id", [itemId]);
 }
 
-export interface ProximaAula { id: number; materia: string; curso: string; aula: number; titulo: string }
+export interface ProximaAula { id: number; materia: string; materia_id: number; curso: string; aula: number; titulo: string }
 
 /**
  * Próxima aula nova do curso do dia (pref aula.semana): Intensivo II pela ordem das aulas;
@@ -1390,7 +1390,7 @@ export interface ProximaAula { id: number; materia: string; curso: string; aula:
 export async function proximaAulaNova(curso: string): Promise<ProximaAula | null> {
   const filtro = curso === "Intensivo II" ? "i.curso = 'Intensivo II'" : "i.curso NOT IN ('Intensivo I', 'Intensivo II')";
   const linhas = await (await db()).select<ProximaAula[]>(
-    `SELECT i.id, m.nome AS materia, i.curso, i.aula, i.titulo FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
+    `SELECT i.id, m.nome AS materia, i.materia_id, i.curso, i.aula, i.titulo FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
       WHERE ${filtro} AND i.aula IS NOT NULL AND i.data_zero IS NULL AND COALESCE(s.status, '') <> 'revisao'
       ORDER BY i.aula, m.nome`);
   if (curso === "Intensivo II") return linhas[0] ?? null;
@@ -1400,15 +1400,15 @@ export async function proximaAulaNova(curso: string): Promise<ProximaAula | null
 }
 
 /**
- * Aula de hoje: se uma aula do mesmo curso do dia foi começada e não terminou (1 a 4 blocos), ela continua.
+ * Aula de hoje: se uma aula do mesmo curso do dia foi lida e ainda faltam as questões, ela continua.
  * Complementar parada espera o fim de semana; Intensivo II parado espera o próximo dia útil.
  * Só depois vem a próxima aula nova do curso do dia.
  */
 export async function aulaDoDia(curso: string | null | undefined): Promise<ProximaAula | null> {
   const comecada = await (await db()).select<ProximaAula[]>(
-    `SELECT i.id, m.nome AS materia, i.curso, i.aula, i.titulo FROM preferencias p
-      JOIN itens i ON i.id = CAST(substr(p.chave, 18) AS INTEGER) JOIN materias m ON m.id = i.materia_id
-      WHERE p.chave LIKE 'aula.blocos.item.%' AND CAST(p.valor AS INTEGER) BETWEEN 1 AND 4 AND i.data_zero IS NULL
+    `SELECT i.id, m.nome AS materia, i.materia_id, i.curso, i.aula, i.titulo FROM preferencias p
+      JOIN itens i ON i.id = CAST(substr(p.chave, 19) AS INTEGER) JOIN materias m ON m.id = i.materia_id
+      WHERE p.chave LIKE 'aula.leitura.item.%' AND CAST(p.valor AS INTEGER) = 1 AND i.data_zero IS NULL
         AND ($1 IS NULL OR ($1 = 'Intensivo II') = (i.curso = 'Intensivo II'))
       ORDER BY i.id LIMIT 1`, [curso ?? null]);
   if (comecada[0]) return comecada[0];

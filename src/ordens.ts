@@ -5,7 +5,7 @@ export interface Ordem { foco: Foco; ordem: string; detalhe: string; ate: string
 
 const h = (hh: number, mm = 0) => hh * 60 + mm;
 
-/** dia: 0 = domingo … 6 = sábado. temAula: há aula nova do G7 neste dia. */
+/** dia: 0 = domingo … 6 = sábado. temAula: há aula nova neste dia. */
 export function ordemDoMomento(min: number, dia: number, temAula: boolean): Ordem {
   const util = dia >= 1 && dia <= 5;
   if (min < h(5)) return { foco: "dormir", ordem: "Vá dormir agora.", detalhe: "O sono é quando a memória se fixa. Amanhã continua.", ate: "" };
@@ -17,8 +17,8 @@ export function ordemDoMomento(min: number, dia: number, temAula: boolean): Orde
     if (min < h(18, 30)) return { foco: "prova", ordem: "Faça a prova escrita.", detalhe: "Uma questão discursiva, sem colar, contra o relógio.", ate: "18h30" };
     if (min < h(20)) return { foco: "revisoes", ordem: "Faça as revisões do dia.", detalhe: "10 min de jogo com o conteúdo do dia, as aulas do ciclo e o Caderno de erros.", ate: "20h00" };
   } else {
-    // Aula em duas partes: 3 blocos de manhã, 2 à noite
-    if (min < h(10, 40)) return { foco: "aula", ordem: "Assista à aula do G7.", detalhe: "3 blocos de manhã (30 min, pausa de 3). Os outros 2 ficam para a noite.", ate: "10h40" };
+    // Aula nova: leitura da apostila e, logo depois, as questões sobre ela
+    if (min < h(10, 40)) return { foco: "aula", ordem: "Leia a apostila da aula de hoje.", detalhe: "Depois da leitura, as questões sobre o que você leu.", ate: "10h40" };
     if (min < h(10, 55)) return { foco: "ideias", ordem: "Anote 3 ideias da aula de hoje.", detalhe: "Sem olhar: as 3 coisas mais importantes que você aprendeu.", ate: "10h55" };
     if (min < h(11, 25)) return { foco: "prova", ordem: "Faça a prova escrita.", detalhe: "Uma questão discursiva, sem colar, contra o relógio.", ate: "11h25" };
     if (dia === 6) {
@@ -27,9 +27,9 @@ export function ordemDoMomento(min: number, dia: number, temAula: boolean): Orde
     } else if (util) {
       if (min < h(13)) return { foco: "livre", ordem: "Almoce.", detalhe: "Às 13h, trabalho.", ate: "13h00" };
       if (min < h(18)) return { foco: "trabalho", ordem: "Trabalho na Prefeitura.", detalhe: "Estudo volta às 18h15.", ate: "18h00" };
-    } else if (min < h(18)) return { foco: "folga", ordem: "Tarde livre.", detalhe: "Às 18h15, os 2 últimos blocos da aula.", ate: "18h00" };
-    if (min < h(18, 15)) return { foco: "livre", ordem: "Lanche e pausa.", detalhe: "Às 18h15, os 2 últimos blocos da aula.", ate: "18h15" };
-    if (min < h(19, 20)) return { foco: "aula", ordem: "Termine a aula do G7.", detalhe: "Blocos 4 e 5, com pausa de 3.", ate: "19h20" };
+    } else if (min < h(18)) return { foco: "folga", ordem: "Tarde livre.", detalhe: "Às 18h15, termine a leitura e as questões, se faltar.", ate: "18h00" };
+    if (min < h(18, 15)) return { foco: "livre", ordem: "Lanche e pausa.", detalhe: "Às 18h15, termine a leitura e as questões, se faltar.", ate: "18h15" };
+    if (min < h(19, 20)) return { foco: "aula", ordem: "Termine a aula de hoje.", detalhe: "Leitura da apostila e questões sobre ela.", ate: "19h20" };
     if (min < h(20)) return { foco: "revisoes", ordem: "Faça as revisões do dia.", detalhe: "10 min de jogo com o conteúdo do dia, as aulas do ciclo e o Caderno de erros.", ate: "20h00" };
   }
   if (min < h(20, 45)) return { foco: "casa", ordem: "Cuide do Jimmy e da casa.", detalhe: "A tarefa de hoje está no Dia a dia.", ate: "20h45" };
@@ -48,7 +48,7 @@ const INTOCAVEIS: Foco[] = ["dormir", "telas", "manha", "trabalho", "simulado"];
 export function comPendencias(o: Ordem, p: { aula: boolean; revisao: boolean }): Ordem {
   if (INTOCAVEIS.includes(o.foco)) return o;
   if (p.aula && o.foco !== "aula")
-    return { foco: "aula", ordem: "Termine a aula do G7 de hoje.", detalhe: "Ela vem antes de tudo: o resto do dia espera. Um bloco de 30 min por vez.", ate: "" };
+    return { foco: "aula", ordem: "Termine a aula de hoje.", detalhe: "Ela vem antes de tudo: leia a apostila e depois faça as questões sobre ela.", ate: "" };
   if (!p.aula && p.revisao && !["aula", "revisoes", "ciclo"].includes(o.foco))
     return { foco: "revisoes", ordem: "Faça as revisões pendentes.", detalhe: "Vêm antes do resto: primeiro as aulas do ciclo, depois o Caderno de erros.", ate: "" };
   return o;

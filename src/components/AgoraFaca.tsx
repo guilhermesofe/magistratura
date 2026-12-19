@@ -25,9 +25,9 @@ export default function AgoraFaca({ passos, todos }: { passos: Partial<Record<Fo
   useEffect(() => {
     if (temAula === null) return;
     Promise.all([
-      lerPreferencia(`aula.blocos.${dataLocal()}`).then((v) => Number(v) || 0).catch(() => BLOCOS),
+      lerPreferencia(`aula.leitura.${dataLocal()}`).then((v) => Number(v) || 0).catch(() => BLOCOS),
       cicloDeHoje().then((d) => d.vencidas.length + d.novas.length).catch(() => 0),
-    ]).then(([blocos, revisoes]) => setPend({ aula: temAula && blocos < (min >= 18 * 60 + 15 ? BLOCOS : 3), revisao: revisoes > 0 }));
+    ]).then(([blocos, revisoes]) => setPend({ aula: temAula && blocos < BLOCOS, revisao: revisoes > 0 }));
   }, [min, temAula]);
   if (temAula === null) return null;
   const o = comPendencias(ordemDoMomento(min, new Date().getDay(), temAula), pend);

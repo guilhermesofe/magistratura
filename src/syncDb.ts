@@ -18,7 +18,7 @@ async function resumo(recebidos: string[], feitasRecebidas: number[]): Promise<R
   const semana = JSON.parse((await lerPreferencia("aula.semana")) ?? "{}") as Record<string, string>;
   const curso = semana[String(new Date().getDay())];
   const prox = await aulaDoDia(curso).catch(() => null);
-  const blocos = prox ? Number(await lerPreferencia(`aula.blocos.item.${prox.id}`)) || 0 : 0;
+  const blocos = prox ? Number(await lerPreferencia(`aula.leitura.item.${prox.id}`)) || 0 : 0;
   const ciclo = await cicloDeHoje().catch(() => ({ vencidas: [], novas: [] }));
   const tarefas = await tarefasAbertas().catch(() => []);
   const comp = await compromissosDe(hoje, somarDias(hoje, 14)).catch(() => []);
@@ -75,13 +75,14 @@ async function rodada(): Promise<{ chegaram: number } | null> {
 /** Bloco assistido ou revisão feita no celular: o PC registra como se tivesse sido feito aqui. */
 async function aplicar(a: Acao) {
   if (a.tipo === "bloco") {
-    const chave = `aula.blocos.item.${a.id}`;
+    // aula nova = leitura da apostila (1) e questões da apostila (2)
+    const chave = `aula.leitura.item.${a.id}`;
     const antes = Number(await lerPreferencia(chave)) || 0;
-    if (antes >= 5) return;
+    if (antes >= 2) return;
     const n = antes + 1;
     await salvarPreferencia(chave, String(n));
-    await salvarPreferencia(`aula.blocos.${dataLocal()}`, String(n));
-    if (n >= 5) await concluirInedita(a.id);
+    await salvarPreferencia(`aula.leitura.${dataLocal()}`, String(n));
+    if (n >= 2) await concluirInedita(a.id);
   } else if (a.tipo === "casa") {
     const hoje = dataLocal();
     const feita = (await casaDoDia(hoje)).find((t) => t.id === a.chave)?.feito;
