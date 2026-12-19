@@ -238,6 +238,8 @@ if (process.env.APOLLON) {
 // DESLIGADO a pedido (travava): só roda com VISTA=1. O lado de fora volta a ser o do modelo.
 // refletores velhos do lado de fora (pontinhos soltos na maquete): sempre saem.
 for (const no of [...raiz.listNodes()]) if (/^portal_refletor_\d+_malha(\.\d+)?$/.test(no.getName())) no.dispose();
+// luminárias pretas dos spots (tracinhos no teto): saem; a luz fica.
+for (const no of [...raiz.listNodes()]) if (/(\.luminaria$|^ceiling_lights_rail$)/.test(no.getName())) no.dispose();
 if (process.env.VISTA) {
   for (const no of [...raiz.listNodes()]) if (/^(walls\.outside(\.panels)?|tampa_corte|portal_refletor_\d+_malha(\.\d+)?)$/.test(no.getName())) no.dispose();
   // piso de fora: tira os triângulos de floor_tiles/floor.001 que ficam fora das salas
