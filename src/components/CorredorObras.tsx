@@ -13,6 +13,7 @@ const LADO = -0.06;       // um pouco de lado (giro em volta da vertical)
 const M_POR_PX = 0.034;   // 1 px da apostila = 3,4 cm de corredor (o corredor cabe na faixa)
 // Cada apostila é uma galeria: um modelo (public/galerias/salas) do início ao fim da apostila.
 const NUM_SALAS = [1, 2, 4];
+const ALTURA_CORTE = [0.72, 0.72, 0.45]; // altura do corte do teto (fração da altura), por galeria; a 4 corta abaixo das luminárias
 const CORTE = [0.11, 0.1, 0.03]; // fração do comprimento cortada em cada ponta, por galeria
 export const SALAS = NUM_SALAS.map((n) => `galerias/salas/sala-${n}`); // só as galerias escolhidas pelo usuário
 
@@ -33,7 +34,7 @@ function prepararMuro(g: THREE.Object3D) {
 }
 
 // Deixa a sala com o lado comprido ao longo do corredor, na largura do corredor, piso em y=0 e começando em z=0 (indo para −z).
-function prepararSala(g: THREE.Object3D) {
+function prepararSala(g: THREE.Object3D, alturaCorte = 0.72) {
   const raizSala = new THREE.Group(), giro = new THREE.Group(); giro.add(g); raizSala.add(giro);
   let bb = new THREE.Box3().setFromObject(giro); let t = bb.getSize(new THREE.Vector3());
   if (t.x > t.z) { giro.rotation.y = Math.PI / 2; bb = new THREE.Box3().setFromObject(giro); t = bb.getSize(new THREE.Vector3()); }
@@ -41,7 +42,7 @@ function prepararSala(g: THREE.Object3D) {
   bb = new THREE.Box3().setFromObject(giro); const c = bb.getCenter(new THREE.Vector3());
   giro.position.set(-c.x, -bb.min.y, -bb.max.z);
   t = bb.getSize(new THREE.Vector3());
-  const corte = new THREE.Plane(new THREE.Vector3(0, -1, 0), Math.min(t.y * 0.72, PAREDE)); // sem teto
+  const corte = new THREE.Plane(new THREE.Vector3(0, -1, 0), Math.min(t.y * alturaCorte, PAREDE)); // sem teto (abaixo das luminárias)
   raizSala.traverse((m) => { const ms = m as THREE.Mesh; if (!ms.isMesh) return; ms.receiveShadow = true;
     for (const mt of ([] as THREE.Material[]).concat(ms.material)) { mt.clippingPlanes = [corte]; mt.side = THREE.DoubleSide; } });
   return { modelo: raizSala, comprimento: t.z, largura: t.x };
@@ -83,7 +84,7 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
     let salasProntas = false;
     let mu: ReturnType<typeof prepararMuro> | null = null;
     carregar(MUROS[muro % MUROS.length]).then((g) => { if (!vivo) return; mu = prepararMuro(g.scene.clone(true)); comprimento = 0; }).catch(() => {});
-    Promise.all([SALAS[sala % SALAS.length]].map((s) => carregar(s).then((g) => prepararSala(g.scene.clone(true))).catch(() => null))).then((rs) => {
+    Promise.all([SALAS[sala % SALAS.length]].map((s) => carregar(s).then((g) => prepararSala(g.scene.clone(true), ALTURA_CORTE[sala % ALTURA_CORTE.length])).catch(() => null))).then((rs) => {
       if (!vivo) return; for (const x of rs) if (x) salas.push(x);
       if (salas.length) { salasProntas = true; comprimento = 0; larg = Math.max(2.5, salas[0].largura * 0.85); }
     });

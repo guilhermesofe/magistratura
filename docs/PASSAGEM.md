@@ -373,3 +373,4 @@ Uso pessoal de estudo.
 - 19/12: galeria aparece em TODAS as apostilas (antes só nas que tinham obras).
 - 19/12: galeria colada à direita da página (conteúdo centralizado com largura da página; antes ficava na borda da tela).
 - 19/12: ficam só as galerias 1, 2 e 4; paredes de separação entre as cópias cortadas (CORTE por galeria) para formar uma galeria contínua. Print: docs/exemplo-galerias-juntas.png.
+- 19/12: galeria 4 com corte do teto mais baixo (ALTURA_CORTE 0.45) para tirar as luminárias brancas.
