@@ -329,3 +329,4 @@ Uso pessoal de estudo.
 - 19/12: Constitucional: teto do Louvre assenta na nossa cornija (corte reto), cornija também nas pontas; vista da cidade desligada (volta o lado de fora do modelo); galeria mais leve (1,74 mi triângulos, 55 MB) com ferramentas/galeria/gt/leve.mjs.
 - 19/12: cornija do Constitucional subiu +15 cm (SOBE=0.15, subir aos poucos até o usuário dizer pare); cantos sem cruzamento.
 - 19/12: cornija do Constitucional +30 cm (SOBE=0.30).
+- 19/12: cornija do Constitucional +60 cm (SOBE=0.60), mármore do alto acompanha.

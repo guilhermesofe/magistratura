@@ -132,10 +132,10 @@ if (process.env.APOLLON) {
       raiz.listScenes()[0].addChild(doc.createNode(`portal_cornija_${lado}_${pc}`).setMesh(mesh).setMatrix(m));
     } }
   // pontas da sala fechadas com mármore de 2,85 m até 6,2 m
-  for (const [nome, q] of [["pav2_mar_ponta_n", [[-5.0, 2.85, -6.24], [-2.31, 2.85, -6.24], [-2.31, 6.2, -6.24], [-5.0, 6.2, -6.24]]],
-    ["pav2_mar_ponta_s", [[-5.0, 2.85, 12.15], [-2.31, 2.85, 12.15], [-2.31, 6.2, 12.15], [-5.0, 6.2, 12.15]]],
-    ["pav2_mar_alto_o", [[-4.99, 4.4, -6.25], [-4.99, 4.4, 12.16], [-4.99, 6.2, 12.16], [-4.99, 6.2, -6.25]]],
-    ["pav2_mar_alto_l", [[-2.32, 4.4, -6.25], [-2.32, 4.4, 12.16], [-2.32, 6.2, 12.16], [-2.32, 6.2, -6.25]]]]) {
+  for (const [nome, q] of [["pav2_mar_ponta_n", [[-5.0, 2.85, -6.24], [-2.31, 2.85, -6.24], [-2.31, 6.2 + SOBE, -6.24], [-5.0, 6.2 + SOBE, -6.24]]],
+    ["pav2_mar_ponta_s", [[-5.0, 2.85, 12.15], [-2.31, 2.85, 12.15], [-2.31, 6.2 + SOBE, 12.15], [-5.0, 6.2 + SOBE, 12.15]]],
+    ["pav2_mar_alto_o", [[-4.99, 4.4, -6.25], [-4.99, 4.4, 12.16], [-4.99, 6.2 + SOBE, 12.16], [-4.99, 6.2 + SOBE, -6.25]]],
+    ["pav2_mar_alto_l", [[-2.32, 4.4, -6.25], [-2.32, 4.4, 12.16], [-2.32, 6.2 + SOBE, 12.16], [-2.32, 6.2 + SOBE, -6.25]]]]) {
     const sinal = 1; const lateral = q[0][0] === q[1][0];
     const u2 = q.flatMap(([x, y, z]) => [(lateral ? z : x) / 2.686, (2.85 - y) / 2.84]);
     const pp = doc.createPrimitive().setMaterial(marmore)
