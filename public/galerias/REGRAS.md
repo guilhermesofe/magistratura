@@ -164,3 +164,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Cada apostila tem o seu muro (`muro-1` ou `muro-2`), NUNCA os dois.
 - O muro fica SEMPRE colado por fora das paredes externas e forma a passagem de ligação nas pontas (modelo de ligação entre galerias).
 - Ao lado da apostila fica só a galeria. Comentários ficam fechados: só o ícone sobre o trecho; abrem no clique.
+- Só as galerias 1 (Louvre), 2 (branca moderna) e 4 (tijolo e madeira). As outras saíram.
+- As cópias da galeria se juntam: as paredes de separação entre elas são cortadas.

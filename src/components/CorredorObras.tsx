@@ -12,7 +12,9 @@ const INCL = 0.85;        // câmera no alto, olhando ao longo do corredor (rad 
 const LADO = -0.06;       // um pouco de lado (giro em volta da vertical)
 const M_POR_PX = 0.034;   // 1 px da apostila = 3,4 cm de corredor (o corredor cabe na faixa)
 // Cada apostila é uma galeria: um modelo (public/galerias/salas) do início ao fim da apostila.
-export const SALAS = [1, 2, 3, 4, 5, 6, 7].map((n) => `galerias/salas/sala-${n}`);
+const NUM_SALAS = [1, 2, 4];
+const CORTE = [0.11, 0.1, 0.03]; // fração do comprimento cortada em cada ponta, por galeria
+export const SALAS = NUM_SALAS.map((n) => `galerias/salas/sala-${n}`); // só as galerias escolhidas pelo usuário
 
 // Muros de tijolo: fazem a passagem que liga uma sala à próxima. Cada apostila tem o seu muro (nunca os dois juntos).
 export const MUROS = ["galerias/salas/muro-1", "galerias/salas/muro-2"];
@@ -97,7 +99,17 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
           const piso = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, PASSAGEM), chao); piso.position.set(0, -0.05, -z - PASSAGEM / 2); mundo.add(piso);
         };
         passagem(PASSAGEM * -1);
-        let z = 0; for (; z < L; z += s0.comprimento) { const m = s0.modelo.clone(true); m.position.z = -z; mundo.add(m); } // a mesma galeria segue até o fim (comprimento proporcional à apostila), sem esticar
+        // a mesma galeria segue até o fim, sem esticar; as paredes de separação entre as cópias são cortadas, e elas se juntam numa só
+        const d = s0.comprimento * CORTE[sala % CORTE.length]; // quanto cortar de cada ponta (parede do fundo)
+        let z = 0;
+        for (; z < L; z += s0.comprimento - 2 * d) {
+          const m = s0.modelo.clone(true); const pos = -z + d; m.position.z = pos;
+          const planos = [new THREE.Plane(new THREE.Vector3(0, 0, -1), pos - d), new THREE.Plane(new THREE.Vector3(0, 0, 1), -(pos - s0.comprimento + d))];
+          m.traverse((o) => { const ms = o as THREE.Mesh; if (!ms.isMesh) return;
+            const corta = (mt: THREE.Material) => { const c = mt.clone(); c.clippingPlanes = [...(mt.clippingPlanes ?? []), ...planos]; return c; };
+            ms.material = Array.isArray(ms.material) ? ms.material.map(corta) : corta(ms.material); });
+          mundo.add(m);
+        }
         passagem(z);
         if (muroAtual) for (const lado of [-1, 1]) for (let zz = 0; zz < z; zz += muroAtual.comprimento) { // muro colado por fora das paredes externas
           const w = muroAtual.modelo.clone(true); w.position.set(lado * (s0.largura / 2 + muroAtual.espessura / 2), 0, -zz); mundo.add(w); }
@@ -213,7 +225,7 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
             return (
               <div key={k} className="mt-1 flex h-6 items-center rounded bg-black/55 text-white">
                 <button onClick={() => ir(-1)} className="px-1.5 hover:text-brass" aria-label={`${rot} anterior`}>‹</button>
-                <span>{rot} {atual + 1}</span>
+                <span>{rot} {k === "sala" ? NUM_SALAS[atual] : atual + 1}</span>
                 <button onClick={() => ir(1)} className="px-1.5 hover:text-brass" aria-label={`Próximo ${rot.toLowerCase()}`}>›</button>
               </div>
             );

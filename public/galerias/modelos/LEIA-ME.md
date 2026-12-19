@@ -27,5 +27,5 @@ Anotar abaixo: arquivo · origem/licença · em quais apostilas usar.
 CC-BY exige crédito (autor + link) na tela de créditos do app. Entra no git só o que for usado, otimizado.
 
 ## Salas em uso no corredor (`public/galerias/salas/`, otimizadas: meshopt + webp 1024)
-sala-1 louvre_scene (Dessertfox) · sala-2 vr_art_gallery_01 (D86) · sala-3 vr_gallery (Maxim Mavrichev) · sala-4 vr_gallery (1) (Andrey 3D) · sala-5 vr_gallery_1 (Maxim Mavrichev) · sala-6 vr_exhibition_gallery_baked (ida61xq) · sala-7 vr_round_art_gallery (Maxim Mavrichev). Todas CC-BY-4.0.
+sala-1 louvre_scene (Dessertfox) · sala-2 vr_art_gallery_01 (D86) · sala-4 vr_gallery (1) (Andrey 3D). CC-BY-4.0. (salas 3, 5, 6 e 7 retiradas; originais no acervo)
 muro-1 brick_wall_1 (Iansnezhich) · muro-2 brick_wall (Asif Janjua). CC-BY-4.0.
