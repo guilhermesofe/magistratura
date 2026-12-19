@@ -345,3 +345,4 @@ Uso pessoal de estudo.
 - Galerias: números zerados a pedido (obras.json só com o registro 0 de cada obra; chave de edição agora `galeria.conceitos.v2.*`, a antiga fica guardada no banco). Obra sem números abre e mostra "+ Acrescentar".
 - Conceitos: botão "Lugar do número" retirado; número novo nasce no centro da obra (api.centro) e é arrastado.
 - 19/12: aula nova = só leitura da apostila (sem blocos de vídeo; emVideo() false em agenda.ts) + 30 min 'Questões da apostila lida' (LEITURA_QUESTOES). Videoaula G7 saiu da sessão. Questões do Intensivo II escritas pelo Claude entram por migration (prova 'Apostila · Intensivo II', ligadas à aula por questao_itens).
+- Migration 173 = 24 questões da apostila de Administrativo Intensivo II (aulas 1–3). Fonte: ferramentas/questoes-apostila/administrativo.json; gerar com gera.mjs. Faltam: Civil 8, Constitucional 12, Penal 8, Proc. Civil 8, Proc. Penal 12, Tributário 6.
