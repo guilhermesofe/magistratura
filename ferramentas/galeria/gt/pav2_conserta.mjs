@@ -107,7 +107,7 @@ if (process.env.APOLLON) {
     } }
   // centraliza e ajusta a largura pela base da abóbada (faixa logo acima do corte) = vão interno da cornija (2,40 m)
   { let a = 1e9, b = -1e9; for (let i = 0; i < pos.length; i += 3) if (pos[i + 1] < base + 0.08) { a = Math.min(a, pos[i]); b = Math.max(b, pos[i]); }
-    const m = (a + b) / 2, k = 2.40 / (b - a); console.log("base da abóbada:", a.toFixed(2), b.toFixed(2), "ajuste", k.toFixed(3));
+    const m = (a + b) / 2, k = Number(process.env.LARGURA ?? 2.40) / (b - a); console.log("base da abóbada:", a.toFixed(2), b.toFixed(2), "ajuste", k.toFixed(3));
     for (let i = 0; i < pos.length; i += 3) pos[i] = cx + (pos[i] - m) * k; }
   // comprimento: as pontas do teto encostam na face de dentro da cornija das pontas (sem vão branco em cima dela)
   { let a = 1e9, b = -1e9; for (let i = 2; i < pos.length; i += 3) { a = Math.min(a, pos[i]); b = Math.max(b, pos[i]); }

@@ -332,3 +332,4 @@ Uso pessoal de estudo.
 - 19/12: cornija do Constitucional +60 cm (SOBE=0.60), mármore do alto acompanha.
 - 19/12: Constitucional: teto parado em +60; só a cornija subiu +20 cm (SOBE_COR=0.20).
 - 19/12: cornija +30 cm sobre o teto (SOBE_COR=0.30).
+- 19/12: Constitucional: cornija na altura da cornija pintada do teto (SOBE_COR=0.37) e teto 2,62 m de largura (borda atrás da nossa cornija).
