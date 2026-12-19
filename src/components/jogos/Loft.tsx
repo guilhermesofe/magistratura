@@ -67,7 +67,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   useEffect(() => {
     if (!arquivo.startsWith("galerias/")) return;
     // conceitos editados por você (no app) substituem os do arquivo, obra a obra
-    Promise.all([fetch(`/${arquivo}.obras.json`).then((r) => r.json()).catch(() => []), lerPreferencia(`galeria.conceitos.${arquivo}`).catch(() => null)])
+    Promise.all([fetch(`/${arquivo}.obras.json`).then((r) => r.json()).catch(() => []), lerPreferencia(`galeria.conceitos.v2.${arquivo}`).catch(() => null)])
       .then(([base, ed]) => {
         const meus = JSON.parse(ed ?? "{}") as Record<string, (ObraProva & Conceito & { pavilhao: string })[]>;
         setObras([...(base as (ObraProva & Conceito & { pavilhao: string })[]).filter((o) => !meus[o.id.split("-")[0]]), ...Object.values(meus).flat()]);
@@ -1103,7 +1103,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const salvarConceitos = async (lista: Conceito[]) => {
     const n = obraAberta!, pav = daObra[0]?.pavilhao ?? pavilhoes[0] ?? "";
     const nova = lista.map((c) => ({ ...c, id: `${n}-${c.numero}`, pavilhao: pav }));
-    const chave = `galeria.conceitos.${arquivo}`;
+    const chave = `galeria.conceitos.v2.${arquivo}`;
     const meus = JSON.parse((await lerPreferencia(chave).catch(() => null)) ?? "{}");
     meus[n] = nova; await salvarPreferencia(chave, JSON.stringify(meus));
     setObras((o) => [...o.filter((x) => x.id.split("-")[0] !== n), ...nova]);
@@ -1119,7 +1119,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   return (
     <div className="absolute inset-0 z-10 bg-[#1b2421]">
       <div ref={caixa} className="absolute inset-0" />
-      {conceitos.length > 0 && modo === "dentro" && (
+      {obraAberta && modo === "dentro" && (
         <ConceitosObra key={obraAberta} onEditando={(e) => api.current?.deslocar(e ? 190 : 0)} itens={conceitos} sobre={sobreObra} todos={daObra} onFechar={fecharObra}
           pedido={pedido} onSalvar={salvarConceitos} pedirPonto={(cb) => { escolhaPonto.current = cb; }} onFoco={(c, k) => {
             if (c.ponto) api.current?.focar(c.ponto, c.dist);

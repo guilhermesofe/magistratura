@@ -1,261 +1,74 @@
 [
  {
-  "id": "100-1",
-  "numero": 1,
+  "id": "100-0",
+  "numero": 0,
   "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Moisés · Constitucionalismo antigo",
-  "nota": "ele é o legislador que desce do Sinai com a Lei, uma norma acima de todos, inclusive dos governantes. É a imagem da primeira ideia do constitucionalismo: o poder limitado por uma lei superior."
+  "titulo": "",
+  "nota": "",
+  "dist": 3.4
  },
  {
-  "id": "100-2",
-  "numero": 2,
+  "id": "200-0",
+  "numero": 0,
+  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
+  "titulo": "",
+  "nota": "",
+  "dist": 3.4
+ },
+ {
+  "id": "300-0",
+  "numero": 0,
   "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Moisés · Estado hebreu",
-  "nota": "As Tábuas da Lei, com os Dez Mandamentos. Para muitos autores, a primeira experiência constitucional: um Estado teocrático em que os dogmas religiosos limitavam não apenas os súditos, mas também o soberano."
+  "titulo": "",
+  "nota": "",
+  "dist": 3.4
  },
  {
-  "id": "100-3",
-  "numero": 3,
+  "id": "400-0",
+  "numero": 0,
+  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
+  "titulo": "",
+  "nota": "",
+  "dist": 3.4
+ },
+ {
+  "id": "500-0",
+  "numero": 0,
   "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Moisés · Sem constituição escrita",
-  "nota": "Não havia constituição escrita: as constituições eram costumeiras ou consuetudinárias, baseadas nos costumes, em precedentes judiciais ou até em documentos escritos esparsos. Não existia um documento formal e sistematizado como conhecemos hoje."
+  "titulo": "",
+  "nota": "",
+  "dist": 3.4
  },
  {
-  "id": "100-4",
-  "numero": 4,
+  "id": "600-0",
+  "numero": 0,
+  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
+  "titulo": "",
+  "nota": "",
+  "dist": 3.4
+ },
+ {
+  "id": "700-0",
+  "numero": 0,
   "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Moisés · Supremacia do parlamento",
-  "nota": "A supremacia não era da constituição, mas do parlamento, e o guardião da constituição era o Poder Legislativo. A Constituição imperial brasileira de 1824 seguiu esse modelo francês."
+  "titulo": "",
+  "nota": "",
+  "dist": 3.4
  },
  {
-  "id": "100-5",
-  "numero": 5,
-  "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Moisés · Inglaterra",
-  "nota": "Constituição consuetudinária, mas com documentos escritos importantes que a integram: Magna Charta (1215), outorgada por João Sem Terra; Petition of Rights (1628), entre o parlamento e Carlos I; Habeas Corpus Act (1679); Bill of Rights (1689); Act of Settlement (1701). Depois do Human Rights Act (2000), autores como Virgílio Afonso da Silva questionam se ainda é flexível e consuetudinária."
- },
- {
-  "id": "200-1",
-  "numero": 6,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade guiando o povo · Constitucionalismo moderno",
-  "nota": "Delacroix pinta o povo em armas guiado pela Liberdade, o valor central das revoluções liberais que deram origem às constituições escritas. Do século XVIII à 2ª Guerra Mundial."
- },
- {
-  "id": "200-2",
-  "numero": 7,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade guiando o povo · Experiência francesa",
-  "nota": "Declaração dos Direitos do Homem e do Cidadão (1789), art. 16: “Toda sociedade na qual não é assegurada a garantia dos direitos, nem determinada a separação dos poderes, não possui Constituição”."
- },
- {
-  "id": "200-3",
-  "numero": 8,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade guiando o povo · Direitos de 1ª geração",
-  "nota": "Constituições liberais: direitos da burguesia — vida, liberdade, propriedade e igualdade meramente formal. Valor central: a liberdade."
- },
- {
-  "id": "200-4",
-  "numero": 9,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade guiando o povo · Poder constituinte (Sieyès)",
-  "nota": "Em “O que é o Terceiro Estado?”, Sieyès distingue poder constituinte originário e derivado. A titularidade pertence ao povo e à nação e é inalienável; o exercício pode ser usurpado por minorias — daí constituições legítimas e ilegítimas."
- },
- {
-  "id": "200-5",
-  "numero": 10,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade guiando o povo · Experiência estadunidense",
-  "nota": "Constituição dos EUA (1787): a primeira escrita, em vigor até hoje. Rigidez e supremacia da constituição; controle difuso de constitucionalidade (Marbury v."
- },
- {
-  "id": "200-6",
-  "numero": 11,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade guiando o povo · Estado de Direito (liberal)",
-  "nota": "Premissa: o império da lei. Rule of Law, Rechtsstaat, État légal."
- },
- {
-  "id": "200-7",
-  "numero": 12,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade guiando o povo · Crise e constituições sociais",
-  "nota": "Com a 1ª Guerra e as crises econômicas, o liberalismo não responde às demandas sociais. Surgem as constituições sociais — México (1917) e Weimar (1919) — e o Estado social, intervencionista, com os direitos de 2ª geração (sociais, econômicos e culturais) e garantias institucionais."
- },
- {
-  "id": "300-1",
-  "numero": 13,
-  "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Os Tiranicidas (Harmódio e Aristogíton) · Grécia",
-  "nota": "em 514 a.C., Harmódio e Aristogíton mataram Hiparco, irmão do tirano Hípias, e Atenas os honrou com estátuas e culto oficial como libertadores. Viraram o principal símbolo da identidade democrática ateniense."
- },
- {
-  "id": "300-2",
-  "numero": 14,
-  "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Os Tiranicidas (Harmódio e Aristogíton) · Limitação do poder",
-  "nota": "A ideia central do constitucionalismo já aparece aqui: a recusa ao poder absoluto. A tirania era a referência negativa; a democracia, a liberdade."
- },
- {
-  "id": "300-3",
-  "numero": 15,
-  "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Os Tiranicidas (Harmódio e Aristogíton) · Símbolo, não só fato",
-  "nota": "Pelas fontes (Heródoto, Tucídides e Aristóteles, na Constituição de Atenas), o ato teve motivo pessoal e a tirania durou mais quatro anos: Hípias só caiu em 510 a.C., com os espartanos e os alcmeônidas, e a democracia veio com Clístenes (508/7 a.C.). Ainda assim, os dois viraram o símbolo: o juramento ateniense prometia, a quem matasse um aspirante a tirano, as mesmas honras dadas a Harmódio e Aristogíton."
- },
- {
-  "id": "400-1",
-  "numero": 16,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "Marbury contra Madison · Por que esta inscrição",
-  "nota": "“É enfaticamente a competência e o dever do Poder Judiciário dizer o que é o direito” (no original: “It is emphatically the province and duty of the judicial department to say what the law is”) — John Marshall, no voto de Marbury v. Madison (1803)."
- },
- {
-  "id": "400-2",
-  "numero": 17,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "Marbury contra Madison · O caso",
-  "nota": "No fim do governo John Adams, William Marbury foi nomeado juiz de paz do Distrito de Columbia; a nomeação foi assinada e selada, mas o ato não foi entregue. O novo Secretário de Estado, James Madison, por ordem de Jefferson, não o entregou."
- },
- {
-  "id": "400-3",
-  "numero": 18,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "Marbury contra Madison · A decisão",
-  "nota": "Marshall respondeu a três perguntas: Marbury tinha direito à nomeação; a lei lhe dava remédio; mas a Suprema Corte não podia concedê-lo originariamente. O art."
- },
- {
-  "id": "400-4",
-  "numero": 19,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "Marbury contra Madison · Supremacia e controle difuso",
-  "nota": "Na experiência estadunidense há rigidez e supremacia da constituição, e o controle difuso de constitucionalidade, cujo marco é Marbury v. Madison (juiz John Marshall)."
- },
- {
-  "id": "500-1",
-  "numero": 20,
-  "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Busto de Júlio César · Por que César: Roma",
-  "nota": "A democracia romana foi uma espécie de retrospecto da experiência grega. A República tinha limites ao poder — magistraturas anuais e colegiadas, o Senado."
- },
- {
-  "id": "500-2",
-  "numero": 21,
-  "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Busto de Júlio César · Coluna partida",
-  "nota": "A coluna quebrada que sustenta o busto: a República que ruiu. Depois dela, o Império — o poder concentrado em uma pessoa, o oposto do que o constitucionalismo busca."
- },
- {
-  "id": "600-1",
-  "numero": 22,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade e a Igualdade · projeto de frontão para o Hôtel de Ville de Lyon · Por que esta obra",
-  "nota": "Um escultor da Revolução Francesa resume em pedra o ideário de 1789: a Liberdade e a Igualdade, de mãos dadas, sustentam juntas a República. É o constitucionalismo moderno francês — direitos do homem e lei republicana como fundamentos do poder."
- },
- {
-  "id": "600-2",
-  "numero": 23,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade e a Igualdade · projeto de frontão para o Hôtel de Ville de Lyon · Droits de l’Homme",
-  "nota": "A tábua da esquerda lembra a Declaração dos Direitos do Homem e do Cidadão (26 de agosto de 1789). Art."
- },
- {
-  "id": "600-3",
-  "numero": 24,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade e a Igualdade · projeto de frontão para o Hôtel de Ville de Lyon · Loix républicaines",
-  "nota": "A tábua da direita: as leis republicanas. Na Declaração, a lei é “a expressão da vontade geral” (art."
- },
- {
-  "id": "600-4",
-  "numero": 25,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade e a Igualdade · projeto de frontão para o Hôtel de Ville de Lyon · O feixe (fasces)",
-  "nota": "As duas figuras seguram juntas o feixe de varas amarradas, símbolo da unidade: a República “una e indivisível”, como proclamou a Constituição francesa de 1793."
- },
- {
-  "id": "600-5",
-  "numero": 26,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade e a Igualdade · projeto de frontão para o Hôtel de Ville de Lyon · Uma obra destruída",
-  "nota": "Em 1793, Chinard propôs à municipalidade de Lyon trocar a estátua de Luís XIV do frontão da prefeitura por este relevo; a ideia foi aprovada em 11 de abril e a obra inaugurada em setembro, durante o cerco de Lyon. Em 1810, já sob o Império, o prefeito Bondy mandou destruí-la para “acabar com os últimos vestígios de anarquia”."
- },
- {
-  "id": "600-6",
-  "numero": 27,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "A Liberdade e a Igualdade · projeto de frontão para o Hôtel de Ville de Lyon · Liberté · Égalité",
-  "nota": "Os nomes gravados na base identificam as figuras: à esquerda a Liberdade, com a coroa de louros; à direita a Igualdade. São dois dos três termos do lema da República francesa."
- },
- {
-  "id": "700-1",
-  "numero": 28,
-  "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Magna Charta · Por que esta obra",
-  "nota": "A Magna Charta de 1215 é o grande marco da limitação do poder do rei: pela primeira vez o monarca se obriga, por escrito, a respeitar direitos dos súditos (barões, Igreja, homens livres). É a semente do constitucionalismo: o poder passa a ter limites que não dependem da vontade de quem governa."
- },
- {
-  "id": "700-2",
-  "numero": 29,
-  "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Magna Charta · O devido processo legal",
-  "nota": "Na cláusula 39, o rei promete que nenhum homem livre será preso, despojado de seus bens ou exilado senão pelo julgamento legal de seus pares ou pela lei da terra (“law of the land”). É a raiz do devido processo legal — hoje no art."
- },
- {
-  "id": "700-3",
-  "numero": 30,
-  "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Magna Charta · Um pacto escrito",
-  "nota": "Diante da revolta dos barões, João Sem Terra aceitou a carta em Runnymede, às margens do Tâmisa. Existem quatro exemplares originais de 1215; este é o Cotton MS Augustus II.106, da British Library."
- },
- {
-  "id": "700-4",
-  "numero": 31,
-  "pavilhao": "Pavilhão I · Constitucionalismo Antigo",
-  "titulo": "Magna Charta · O Grande Selo",
-  "nota": "Cartas reais não eram assinadas: valiam pelo selo de cera do rei, preso ao pergaminho por cordões. O Grande Selo de João mostra o rei em majestade, sentado no trono, com espada e cetro — o próprio poder que a carta passou a limitar."
- },
- {
-  "id": "820-1",
-  "numero": 38,
+  "id": "820-0",
+  "numero": 0,
   "pavilhao": "Pavilhão III · Constitucionalismo Contemporâneo",
-  "titulo": "Memorial Soviético de Treptow · Por que esta obra",
-  "nota": "O soldado soviético carrega uma criança resgatada e, com a espada, parte a suástica sob seus pés: o nazismo esmagado. Homenageia os soldados mortos na Batalha de Berlim, em 1945."
+  "titulo": "",
+  "nota": "",
+  "dist": 3.4
  },
  {
-  "id": "820-2",
-  "numero": 39,
-  "pavilhao": "Pavilhão III · Constitucionalismo Contemporâneo",
-  "titulo": "Memorial Soviético de Treptow · A suástica partida",
-  "nota": "Aos pés do soldado, a suástica despedaçada: a derrota do nazismo em 1945. É a experiência das atrocidades nazistas que leva as constituições do mundo inteiro a consagrar a dignidade da pessoa humana como valor constitucional supremo, núcleo axiológico da ordem constitucional."
- },
- {
-  "id": "900-1",
-  "numero": 40,
+  "id": "900-0",
+  "numero": 0,
   "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "Constituição dos Estados Unidos da América · Por que esta obra",
-  "nota": "É a primeira constituição escrita: havia documentos escritos antes — como na Inglaterra —, mas nenhum documento formal, rígido e dotado de supremacia como o dos EUA, de 1787. É a constituição nacional escrita mais antiga ainda em vigor."
- },
- {
-  "id": "900-2",
-  "numero": 41,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "Constituição dos Estados Unidos da América · Constituição escrita",
-  "nota": "O que marca o constitucionalismo moderno é o surgimento das constituições escritas: até então elas não eram escritas. A Constituição dos EUA é o marco desse momento, no século XVIII, com as revoluções liberais."
- },
- {
-  "id": "900-3",
-  "numero": 42,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "Constituição dos Estados Unidos da América · Rígida",
-  "nota": "Rigidez constitucional: alterar a constituição exige um processo mais dificultoso do que o da lei ordinária. Essa ideia vem do direito norte-americano."
- },
- {
-  "id": "900-4",
-  "numero": 43,
-  "pavilhao": "Pavilhão II · Constitucionalismo Moderno",
-  "titulo": "Constituição dos Estados Unidos da América · Dotada de supremacia",
-  "nota": "A supremacia decorre de um raciocínio lógico: a constituição determina quem manda, como manda e até onde manda; por isso, tem de estar acima desses poderes e dos atos que eles praticam, como as leis do parlamento. Da supremacia nasce o controle de constitucionalidade — ao lado, Marbury v."
+  "titulo": "",
+  "nota": "",
+  "dist": 3.4
  }
 ]

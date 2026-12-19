@@ -30,7 +30,9 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, pedirPonto, onSalvarU
   const [ligacao, setLigacao] = useState(false);
   const [verSobre, setVerSobre] = useState(false);
   const [gasto, setGasto] = useState(0);
-  const c = itens[i], total = tempoDe(c);
+  const vazia = itens.length === 0;
+  // obra sem números: um conceito "vazio" só para a câmera mostrar a obra inteira e o "+ Acrescentar" criar o nº 1
+  const c: Conceito = itens[i] ?? { id: "", numero: 0, titulo: "", nota: "", ponto: sobre?.ponto, dist: 3.4 }, total = tempoDe(c);
   const ir = (n: number) => { if (n < 0 || n >= itens.length) return; setI(n); setGasto(0); setLigacao(false); };
   const ref = useRef({ i, ir, onFechar, pausado, editandoUm: false }); ref.current = { i, ir, onFechar, pausado, editandoUm: !!rascunho };
   useEffect(() => { onFoco(c, i); }, [i]);
@@ -61,14 +63,14 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, pedirPonto, onSalvarU
   return (
     <div className="absolute right-3 top-16 z-20 max-h-[calc(100%-5rem)] overflow-y-auto w-[340px] max-w-[calc(100%-2rem)] rounded-md bg-[#0f1f1a]/55 px-4 py-2.5 text-[#eef3ee] shadow-2xl backdrop-blur-sm [text-shadow:0_1px_2px_rgba(0,0,0,.6)]">
       <div className="flex items-center gap-2 text-xs text-white/60">
-        <span>{i + 1} de {itens.length}</span>
+        {!vazia && <span>{i + 1} de {itens.length}</span>}
         <span className="flex-1" />
         <button onClick={() => { setNovo(true); setRascunho({ id: `c${Date.now()}`, numero: c.numero + 1, titulo: "", nota: "", ligacao: "", ponto: c.ponto, superficie: c.superficie, dist: 1.8 }); }} title="Acrescentar um conceito depois deste" className="flex items-center gap-1 rounded px-1.5 py-1 hover:bg-white/10"><Plus size={13} /> Acrescentar</button>
-        <button onClick={async () => { if (!confirm(`Retirar o conceito ${c.numero}?`)) return; await onRetirar(c); setI((k) => Math.max(0, Math.min(k, itens.length - 2))); }} title="Retirar este conceito" className="rounded p-1 hover:bg-white/10 hover:text-red-300"><Trash2 size={13} /></button>
+        {!vazia && <button onClick={async () => { if (!confirm(`Retirar o conceito ${c.numero}?`)) return; await onRetirar(c); setI((k) => Math.max(0, Math.min(k, itens.length - 2))); }} title="Retirar este conceito" className="rounded p-1 hover:bg-white/10 hover:text-red-300"><Trash2 size={13} /></button>}
         <button onClick={onFechar} title="Fechar (Esc)" className="rounded p-1 hover:bg-white/10"><X size={16} /></button>
       </div>
       {/* fora dos conceitos: a obra e o porquê de ela estar aqui (abre com um clique) */}
-      {sobre && (
+      {sobre?.titulo && (
         <div className="mb-2 border-b border-white/10 pb-2">
           <button onClick={() => setVerSobre(!verSobre)} className="text-[13px] font-semibold text-[#e2b553]">{verSobre ? "▾" : "▸"} {sobre.titulo}</button>
           {verSobre && <p className="mt-1 max-h-[30vh] overflow-auto whitespace-pre-line text-[13px] leading-relaxed text-white/85">{sobre.nota}</p>}
@@ -90,7 +92,7 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, pedirPonto, onSalvarU
             <button onClick={async () => { await onSalvarUm(rascunho, novo ? c : undefined); if (novo) ir(i + 1); setRascunho(null); setNovo(false); setEscolhendo(false); pedirPonto(null); }} className="rounded bg-[#e2b553] px-2 py-0.5 font-semibold text-[#0f1f1a]">Salvar</button>
           </div>
         </div>
-      ) : <>
+      ) : vazia ? null : <>
       <div className="flex items-center gap-2"><h3 className="font-display text-[15px] text-[#e2b553]">{c.numero}. {c.titulo}</h3>
         <button onClick={() => setRascunho({ ...c })} title="Editar este conceito" className="rounded p-0.5 text-white/60 hover:bg-white/10 hover:text-white"><Pencil size={12} /></button></div>
       <p className="mt-1 max-h-[22vh] overflow-auto whitespace-pre-line text-[12px] leading-snug">{c.nota}</p>
@@ -103,12 +105,14 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, pedirPonto, onSalvarU
         </div>
       )}
       </>}
+      {!vazia && <>
       <div className="mt-2 h-0.5 overflow-hidden rounded bg-white/15"><div className="h-full bg-[#e2b553]" style={{ width: `${Math.min(100, (gasto / total) * 100)}%` }} /></div>
       <div className="mt-1.5 flex items-center justify-center gap-2">
         <button onClick={() => ir(i - 1)} disabled={i === 0} title="Anterior (←)" className="rounded-lg p-2 hover:bg-white/10 disabled:opacity-30"><ChevronLeft size={18} /></button>
         <button onClick={() => setPausado(!pausado)} title={parado ? "Continuar (espaço)" : "Pausar (espaço)"} className="rounded-lg bg-[#e2b553] p-2 text-[#0f1f1a]">{parado ? <Play size={18} /> : <Pause size={18} />}</button>
         <button onClick={() => ir(i + 1)} disabled={i === itens.length - 1} title="Próximo (→)" className="rounded-lg p-2 hover:bg-white/10 disabled:opacity-30"><ChevronRight size={18} /></button>
       </div>
+      </>}
     </div>
   );
 }

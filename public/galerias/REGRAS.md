@@ -154,3 +154,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Uma tela só para ler e editar: lápis edita o número ali mesmo; "+ Acrescentar" cria um depois do atual; lixeira retira. A altura da caixa acompanha o tamanho do texto (não é fixa).
 - Efeito cinema em cada número (também ao clicar num número): câmera em arco lento com aproximação, faixas pretas em cima e embaixo, vinheta escura.
 - Galeria leve: malhas acima de 45 mil triângulos são simplificadas e texturas no máximo 4096 (ferramentas/galeria/gt/leve.mjs), para não travar. Nada de cenário de cidade em volta (travava).
+- Os números, títulos e legendas dos conceitos são colocados pelo próprio usuário (não preencher por ele). Obra sem números abre com "+ Acrescentar" para criar o nº 1.
