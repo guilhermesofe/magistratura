@@ -334,3 +334,4 @@ Uso pessoal de estudo.
 - 19/12: cornija +30 cm sobre o teto (SOBE_COR=0.30).
 - 19/12: Constitucional: cornija na altura da cornija pintada do teto (SOBE_COR=0.37) e teto 2,62 m de largura (borda atrás da nossa cornija).
 - 19/12: Constitucional: tirada a parte do teto atrás da cornija.
+- 19/12: Constitucional: cornija +11 cm até encostar na beirada da pintura (SOBE_COR=0.48, corte em 0.37).
