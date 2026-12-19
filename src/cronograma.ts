@@ -1,10 +1,10 @@
 /**
- * Cronograma do Sucesso: o edital inteiro (TJMG + TJBA) em 12 meses, a partir de 19/11/2026.
+ * Cronograma do Sucesso: o edital inteiro (TJMG + TJBA) em 12 meses, a partir de 19/12/2026 (recomeço).
  * Base (meses 1–4) → Cobertura (5–8) → Consolidação (9–11) → Reta final (12).
  * Simulado (chefão completo) no 1º sábado de cada mês; foco ENAM nas 6 semanas antes de cada edição.
  */
-export const INICIO = "2026-11-19";
-export const FIM = "2027-11-18";
+export const INICIO = "2026-12-19";
+export const FIM = "2027-12-18";
 
 export interface FaseAno { id: "base" | "cobertura" | "consolidacao" | "reta"; nome: string; meses: [number, number]; foco: string }
 export const FASES_ANO: FaseAno[] = [

@@ -1415,6 +1415,17 @@ export async function aulaDoDia(curso: string | null | undefined): Promise<Proxi
   return curso ? proximaAulaNova(curso) : null;
 }
 
+/** Todas as aulas (Intensivo II e complementares), para abrir qualquer uma fora da ordem do dia. */
+export async function listarAulas(): Promise<(ProximaAula & { vista: number; questoes: number })[]> {
+  return (await db()).select(
+    `SELECT i.id, m.nome AS materia, i.materia_id, i.curso, i.aula, i.titulo,
+       (i.data_zero IS NOT NULL OR COALESCE(s.status, '') = 'revisao') AS vista,
+       (SELECT COUNT(*) FROM questao_itens qi WHERE qi.item_id = i.id) AS questoes
+     FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
+     WHERE i.aula IS NOT NULL AND i.curso IS NOT NULL AND i.curso <> 'Intensivo I'
+     ORDER BY i.curso = 'Intensivo II' DESC, m.nome, i.curso, i.aula`);
+}
+
 /** Lê um pacote JSON; pacotes antigos ("verlex-…") valem como "prumo-…". */
 function lerPacoteJson(texto: string) {
   const p = JSON.parse(texto);

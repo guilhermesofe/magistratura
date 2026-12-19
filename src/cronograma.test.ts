@@ -3,13 +3,13 @@ import { faseDoAno, focoEnam, mesDoAno, pesos, primeiroSabado, ritmoNecessario }
 
 describe("cronograma do sucesso", () => {
   it("meses e fases", () => {
-    expect(mesDoAno("2026-11-19")).toBe(1);
-    expect(mesDoAno("2027-03-18")).toBe(4);
-    expect(mesDoAno("2027-03-19")).toBe(5);
-    expect(faseDoAno("2026-12-01").id).toBe("base");
-    expect(faseDoAno("2027-05-01").id).toBe("cobertura");
-    expect(faseDoAno("2027-09-01").id).toBe("consolidacao");
-    expect(faseDoAno("2027-11-01").id).toBe("reta");
+    expect(mesDoAno("2026-12-19")).toBe(1);
+    expect(mesDoAno("2027-04-18")).toBe(4);
+    expect(mesDoAno("2027-04-19")).toBe(5);
+    expect(faseDoAno("2027-01-01").id).toBe("base");
+    expect(faseDoAno("2027-06-01").id).toBe("cobertura");
+    expect(faseDoAno("2027-10-01").id).toBe("consolidacao");
+    expect(faseDoAno("2027-12-01").id).toBe("reta");
   });
   it("1º sábado do mês", () => {
     expect(primeiroSabado("2026-12-05")).toBe(true);

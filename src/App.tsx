@@ -5,7 +5,7 @@ import SyncCelular from "./components/SyncCelular";
 import EscolhaTema from "./components/EscolhaTema";
 import { backupNoDrive, sincronizar } from "./syncDb";
 import { AvisoSessao } from "./components/AvisoSessao";
-import { BookMarked, CircleCheck, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Gamepad2, Sun, Landmark } from "lucide-react";
+import { BookMarked, CircleCheck, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Sun, Landmark } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import RelogioTimer from "./components/RelogioTimer";
@@ -54,7 +54,6 @@ const ABAS = [
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
   { id: "edital", rotulo: "Editais TJMG e TJBA", Icone: MapaIcone },
   { id: "questoes", rotulo: "Questões comentadas", Icone: ListChecks },
-  { id: "jogos", rotulo: "Palácio da memória", Icone: Gamepad2 },
   { id: "jurisprudencia", rotulo: "Jurisprudência STF/STJ", Icone: Scale },
   { id: "curiosidades", rotulo: "Curiosidades", Icone: Lightbulb },
   { id: "cadastro", rotulo: "Cadastrar", Icone: PlusCircle },

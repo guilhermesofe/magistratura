@@ -1091,6 +1091,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/180_corrige_alternativas_apostila.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 181,
+            description: "recomeco da contagem",
+            sql: include_str!("../migrations/181_recomeco_contagem.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

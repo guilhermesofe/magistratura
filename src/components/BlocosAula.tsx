@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { BookOpen, Check, ListChecks } from "lucide-react";
-import { concluirInedita, lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, aulaDoDia, salvarPreferencia, type PdfDaBiblioteca, type ProximaAula } from "../db";
+import { concluirInedita, lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, aulaDoDia, salvarPreferencia, listarAulas, anotacoesDoItem, type PdfDaBiblioteca, type ProximaAula } from "../db";
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import { abrirVadeMecum } from "./BotaoVadeMecum";
@@ -20,6 +20,17 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
   const [proxima, setProxima] = useState<ProximaAula | null>(null);
   useEffect(() => { if (curso !== undefined) aulaDoDia(curso).then(setProxima).catch(() => setProxima(null)); }, [curso]);
 
+  // Outra aula: qualquer uma, fora da ordem do dia
+  const [aulas, setAulas] = useState<Awaited<ReturnType<typeof listarAulas>> | null>(null);
+  const [buscaAula, setBuscaAula] = useState("");
+  const abrirLista = () => listarAulas().then((l) => { setBuscaAula(""); setAulas(l); }).catch((e) => onErro(String(e)));
+  const [jaVista, setJaVista] = useState(false);
+  const escolher = (a: ProximaAula & { vista?: number }) => { setJaVista(!!a.vista); setAulas(null); setApostila(null); setPdfs(null); setFicha(null); setProxima(a); };
+
+  // Ficha da aula: as anotações presas a ela (doutrina, resumos)
+  const [ficha, setFicha] = useState<{ id: number; tipo: string; texto: string }[] | null>(null);
+  const verFicha = () => { if (ficha) { setFicha(null); return; } if (proxima) anotacoesDoItem(proxima.id).then(setFicha).catch((e) => onErro(String(e))); };
+
   // Passo da aula: guardado na aula (continua no outro dia) e no dia (o "Agora" sabe se terminou)
   const chaveDia = `aula.leitura.${dataLocal()}`;
   const chaveAula = proxima ? `aula.leitura.item.${proxima.id}` : null;
@@ -34,7 +45,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
       await salvarPreferencia(chaveDia, String(n));
       if (chaveAula) await salvarPreferencia(chaveAula, String(n));
       // Questões feitas: aula concluída (Data Zero) e a 1ª revisão fica agendada
-      if (proxima && n >= BLOCOS && feitos < BLOCOS) await concluirInedita(proxima.id);
+      if (proxima && !jaVista && n >= BLOCOS && feitos < BLOCOS) await concluirInedita(proxima.id);
     } catch (e) { onErro(String(e)); }
   };
 
@@ -61,7 +72,12 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
   const [pendentes, setPendentes] = useState(0);
   const onPendentes = useCallback((n: number) => setPendentes(n), []);
 
-  if (!curso && !proxima) return null; // hoje não é dia de aula nova
+  if (!curso && !proxima) return (
+    <section className="mb-8">
+      <button onClick={abrirLista} className="rounded-md border border-line px-3 py-2 text-[13px] text-ink-2 hover:border-brass">Abrir uma aula</button>
+      {aulas && <ListaAulas aulas={aulas} busca={buscaAula} setBusca={setBuscaAula} escolher={escolher} />}
+    </section>
+  );
   const terminou = feitos >= BLOCOS;
   return (
     <section className="mb-8 rounded-lg border border-line bg-surface p-5">
@@ -92,6 +108,15 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
         )}
       </div>
 
+      {aulas && <ListaAulas aulas={aulas} busca={buscaAula} setBusca={setBuscaAula} escolher={escolher} />}
+
+      {ficha && (
+        <div className="mt-3 max-h-[50vh] overflow-auto rounded-md border border-line bg-paper px-4 py-3 text-[13.5px]">
+          {ficha.length === 0 ? <div className="text-ink-3">Esta aula ainda não tem anotações.</div>
+            : ficha.map((n) => <div key={n.id} className="mb-3 whitespace-pre-wrap border-b border-line pb-3 last:border-0">{n.texto.replace(/\n?🔎.*$/s, "")}</div>)}
+        </div>
+      )}
+
       {pdfs && (
         <div className="mt-3 max-h-[50vh] overflow-auto rounded-md border border-line bg-surface px-4 py-2 text-[13px]">
           <input autoFocus value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Qual apostila? Digite a matéria ou o tema"
@@ -119,6 +144,9 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
       <div className="mt-3 flex flex-wrap gap-2 text-[12.5px]">
         {[
           ...(feitos > 0 ? [{ rotulo: "← Voltar à leitura", fazer: () => salvar(0) }] : []),
+          { rotulo: "Outra aula", fazer: abrirLista },
+          { rotulo: ficha ? "Fechar a ficha" : "Ficha da aula", fazer: verFicha },
+          ...(feitos !== 1 && proxima ? [{ rotulo: "Questões", fazer: () => salvar(1) }] : []),
           { rotulo: "Vade Mecum", fazer: () => abrirVadeMecum() },
           { rotulo: "Dizer o Direito", fazer: () => abrirSite("dizer", SITES.dizer.inicio).catch((e) => onErro(String(e))) },
         ].map((b) => (
@@ -131,5 +159,27 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
         ))}
       </div>
     </section>
+  );
+}
+
+const semAcento = (t: string) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+
+function ListaAulas({ aulas, busca, setBusca, escolher }: {
+  aulas: (ProximaAula & { vista: number; questoes: number })[]; busca: string; setBusca: (s: string) => void; escolher: (a: ProximaAula) => void;
+}) {
+  const t = semAcento(busca.trim());
+  const lista = aulas.filter((a) => !t || t.split(/\s+/).every((w) => semAcento(`${a.materia} ${a.curso} aula ${a.aula} ${a.titulo}`).includes(w)));
+  return (
+    <div className="mt-3 max-h-[50vh] overflow-auto rounded-md border border-line bg-surface px-4 py-2 text-[13px]">
+      <input autoFocus value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Matéria, curso ou número da aula"
+        className="mb-2 w-full rounded-md border border-line bg-paper px-2 py-1.5" />
+      {lista.slice(0, 300).map((a) => (
+        <button key={a.id} onClick={() => escolher(a)} className="flex w-full items-center gap-2 rounded px-2 py-1 text-left hover:bg-sunken">
+          <span className={`h-2 w-2 shrink-0 rounded-full ${a.vista ? "bg-brass" : "bg-sunken"}`} title={a.vista ? "vista" : "pendente"} />
+          <span className="flex-1">{a.materia} · {a.curso === "Intensivo II" ? "Intensivo II" : a.curso} · Aula {a.aula}{a.titulo && !/^aula\s*\d+$/i.test(a.titulo.trim()) ? ` · ${a.titulo}` : ""}</span>
+          {a.questoes > 0 && <span className="text-[11.5px] text-ink-3">{a.questoes} questões</span>}
+        </button>
+      ))}
+    </div>
   );
 }
