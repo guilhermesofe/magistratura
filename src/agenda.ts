@@ -158,6 +158,11 @@ export function ordenarRevisaoGeral<T extends ItemAgenda>(itens: T[]): T[] {
  * com a mente descansada; à noite: bateria ENAM ou treino, questões da aula do dia,
  * revisões do SM-2 e, no tempo que sobrar, a revisão geral das aulas vistas antes do app.
  */
+/** Minutos, no fim do tempo da aula, para as questões sobre a apostila que acabou de ler. */
+export const LEITURA_QUESTOES = 30;
+/** Desde 19/12/2026 a aula nova é só leitura da apostila (sem vídeo em blocos). */
+const emVideo = (): boolean => false;
+
 export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[], revisoes: ItemAgenda[], revisaoGeral: ItemAgenda[] = []) {
   if (cfg.diaFixo) return montarDiaFixo(cfg, dia, ineditas, revisoes, revisaoGeral);
   const ids = new Set(revisoes.map((r) => r.id));
@@ -177,7 +182,7 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
       blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Simulado ENAM semanal (40 questões, proporção da prova)", detalhe: "Aba Questões comentadas › Simulado ENAM · depois, corrigir e anotar os erros" });
       continue;
     }
-    if (p.aulaNova && cfg.blocosPorAula && novas.length) {
+    if (p.aulaNova && emVideo() && cfg.blocosPorAula && novas.length) {
       // Bloco a bloco: cada bloco de vídeo + 5 min de pausa; ao fim da aula, 10 min de fixação
       const passo = (cfg.minutosBloco ?? 30) + 5;
       while (novas.length && fim - t >= passo) {
@@ -199,7 +204,9 @@ export function montarAgenda(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda[
     if (p.aulaNova && fim - t >= cfg.minutosAula && novas.length) {
       const a = novas.shift()!;
       aulasHoje.push(a);
-      blocos.push({ inicio: hora(t), fim: hora(t + cfg.minutosAula), tipo: "aula", titulo: a.titulo, detalhe: `${a.materia}${a.curso ? ` · ${a.curso}` : ""} · videoaula em blocos de 30 min (5 ou 6), com 5 min de pausa entre eles`, itemId: a.id });
+      const ler = cfg.minutosAula - LEITURA_QUESTOES;
+      blocos.push({ inicio: hora(t), fim: hora(t + ler), tipo: "aula", titulo: a.titulo, detalhe: `${a.materia}${a.curso ? ` · ${a.curso}` : ""} · leitura da apostila; fechar com resumo de 5 linhas`, itemId: a.id });
+      blocos.push({ inicio: hora(t + ler), fim: hora(t + cfg.minutosAula), tipo: "questoes", titulo: "Questões da apostila lida", detalhe: a.titulo, itemId: a.id });
       t += cfg.minutosAula;
       if (fim - t >= 10) blocos.push({ inicio: hora(t), fim: hora(fim), tipo: "questoes", titulo: "Fixação: resumo de 5 linhas e técnica de memorização da aula" });
       continue;
@@ -268,7 +275,7 @@ export function montarDiaFixo(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda
   const a = ineditas[0];
   if (a) {
     aulasHoje.push(a);
-    if (cfg.blocosPorAula) {
+    if (emVideo() && cfg.blocosPorAula) {
       // Em blocos de vídeo: o que faltar da aula continua amanhã, no mesmo horário (continua sendo 1 aula por dia)
       const passo = (cfg.minutosBloco ?? 30) + f.pausa;
       let k = a.blocosVistos ?? 0;
@@ -280,7 +287,9 @@ export function montarDiaFixo(cfg: ConfigAgenda, dia: Date, ineditas: ItemAgenda
       }
       if (manha + f.aula - t >= 10) blocos.push({ inicio: hora(t), fim: hora(manha + f.aula), tipo: "questoes", titulo: "Fixação: resumo de 5 linhas e técnica de memorização" });
     } else {
-      blocos.push({ inicio: hora(t), fim: hora(t + f.aula), tipo: "aula", titulo: a.titulo, detalhe: `${a.materia}${a.curso ? ` · ${a.curso}` : ""} · blocos de 30 min com 5 min de pausa; fechar com resumo de 5 linhas`, itemId: a.id });
+      const ler = f.aula - LEITURA_QUESTOES;
+      blocos.push({ inicio: hora(t), fim: hora(t + ler), tipo: "aula", titulo: a.titulo, detalhe: `${a.materia}${a.curso ? ` · ${a.curso}` : ""} · leitura da apostila; fechar com resumo de 5 linhas`, itemId: a.id });
+      blocos.push({ inicio: hora(t + ler), fim: hora(t + f.aula), tipo: "questoes", titulo: "Questões da apostila lida", detalhe: a.titulo, itemId: a.id });
     }
   }
   t = manha + f.aula;

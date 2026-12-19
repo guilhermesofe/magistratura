@@ -344,3 +344,4 @@ Uso pessoal de estudo.
 - Constitucional: tracinhos pretos do teto (ceiling_lights_rail e luminárias spot_obra_*.luminaria) removidos em pav2_conserta.mjs; as luzes continuam.
 - Galerias: números zerados a pedido (obras.json só com o registro 0 de cada obra; chave de edição agora `galeria.conceitos.v2.*`, a antiga fica guardada no banco). Obra sem números abre e mostra "+ Acrescentar".
 - Conceitos: botão "Lugar do número" retirado; número novo nasce no centro da obra (api.centro) e é arrastado.
+- 19/12: aula nova = só leitura da apostila (sem blocos de vídeo; emVideo() false em agenda.ts) + 30 min 'Questões da apostila lida' (LEITURA_QUESTOES). Videoaula G7 saiu da sessão. Questões do Intensivo II escritas pelo Claude entram por migration (prova 'Apostila · Intensivo II', ligadas à aula por questao_itens).

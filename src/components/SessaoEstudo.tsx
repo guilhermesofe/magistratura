@@ -13,7 +13,6 @@ import FluxoRevisao from "./FluxoRevisao";
 import MnemonicosDaAula from "./Mnemonicos";
 import Anotacoes from "./Anotacoes";
 import { metodoDaRevisao } from "../metodos";
-import VideoaulaG7 from "./VideoaulaG7";
 import { lerPreferencia } from "../db";
 import { abrirSite, destino, type IdSite } from "../sites";
 import { CHAVE_MODELO } from "./SitesContas";
@@ -163,7 +162,6 @@ export default function SessaoEstudo({ item, onEncerrar, onErro }: {
                 titulo="Abrir PDF vinculado" detalhe={item.caminho_pdf} />
             )}
             {item.status === "revisao" && <FluxoRevisao />}
-            <VideoaulaG7 item={item} onErro={onErro} />
             <MaterialDaAula itemId={item.id} titulo={item.titulo} onErro={onErro} />
           </div>
         )}

@@ -10,7 +10,8 @@ describe("agenda", () => {
   it("dia útil: aula nova de manhã, questões e revisões à noite", () => {
     const seg = new Date(2026, 9, 26); // segunda
     const { blocos } = montarAgenda(SEM_ENAM, seg, [it_(1, "Direito Civil", "Intensivo I", 25)], [it_(2, "Direito Penal", "Intensivo I", 3, "revisao")]);
-    expect(blocos[0]).toMatchObject({ inicio: "09:00", fim: "12:25", tipo: "aula", itemId: 1 });
+    expect(blocos[0]).toMatchObject({ inicio: "09:00", fim: "11:55", tipo: "aula", itemId: 1 });
+    expect(blocos[1]).toMatchObject({ inicio: "11:55", fim: "12:25", tipo: "questoes", titulo: "Questões da apostila lida", itemId: 1 });
     expect(blocos.find((b) => b.inicio === "19:00")?.titulo).toMatch(/Treino diário/);
     expect(blocos.find((b) => b.tipo === "questoes" && b.inicio === "19:45")).toBeTruthy();
     expect(blocos.find((b) => b.tipo === "revisao")).toMatchObject({ inicio: "20:15", itemId: 2 });
@@ -65,15 +66,16 @@ describe("diluir atraso", () => {
   });
 });
 
-describe("aula nova em blocos", () => {
-  it("preenche a manhã bloco a bloco e continua a aula no dia seguinte", async () => {
+describe("aula nova só com leitura (sem blocos de vídeo)", () => {
+  it("mesmo com blocosPorAula salvo, a aula vira leitura + questões da apostila", async () => {
     const { montarAgenda, AGENDA_PADRAO } = await import("./agenda");
     const cfg = { ...AGENDA_PADRAO, enamAte: null, diaFixo: false, revisarAntes: false, blocosPorAula: 5, minutosBloco: 30,
       util: [{ inicio: "08:30", fim: "12:30", aulaNova: true }] };
     const a = (id: number, vistos = 0) => ({ id, titulo: `Aula ${id} · x`, materia: "Direito Civil", curso: "Intensivo II", aula: id, status: "inedita" as const, blocosVistos: vistos });
     const { blocos } = montarAgenda(cfg, new Date(2026, 11, 2), [a(1, 3), a(2)], []);
     const aulas = blocos.filter((b) => b.tipo === "aula");
-    expect(aulas.map((b) => `${b.itemId}:${b.bloco}`)).toEqual(["1:4", "1:5", "2:1", "2:2", "2:3", "2:4"]);
+    expect(aulas.every((b) => b.bloco === undefined)).toBe(true);
+    expect(blocos.some((b) => b.titulo === "Questões da apostila lida" && b.itemId === 1)).toBe(true);
   });
 });
 
