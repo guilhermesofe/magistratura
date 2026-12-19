@@ -327,3 +327,4 @@ Uso pessoal de estudo.
 - Números: sizeAttenuation false + naObra() recola pontos salvos na superfície.
 - Conceitos: tela única (editar inline, + e lixeira), altura pelo texto; cinema mais forte com faixas pretas.
 - 19/12: Constitucional: teto do Louvre assenta na nossa cornija (corte reto), cornija também nas pontas; vista da cidade desligada (volta o lado de fora do modelo); galeria mais leve (1,74 mi triângulos, 55 MB) com ferramentas/galeria/gt/leve.mjs.
+- 19/12: cornija do Constitucional subiu +15 cm (SOBE=0.15, subir aos poucos até o usuário dizer pare); cantos sem cruzamento.

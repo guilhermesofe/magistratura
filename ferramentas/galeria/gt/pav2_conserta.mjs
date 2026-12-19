@@ -77,15 +77,17 @@ for (const nm of ["portal_teto_apollon", "portal_teto_apollon_fundo"]) {
 }
 // (5d) TETO DO LOUVRE INTEIRO: a abóbada do modelo galerie_dapollon (só a parte acima da cornija, y >= 4,62 no
 // modelo) substitui o teto recortado; a cornija sobe 0,75 m (topo em 4,45 m) e o mármore sobe junto.
+// SOBE: quanto a cornija (e o teto junto) sobe além do lugar de 18/12, em metros (o usuário diz onde parar)
+const SOBE = Number(process.env.SOBE ?? 0);
 if (process.env.APOLLON) {
   const ap = await io.read(process.env.APOLLON);
   for (const nm of ["portal_teto_apollon", "portal_teto_apollon_fundo", "teto_tampa"]) no(nm)?.dispose();
-  for (const n of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_[ol]|cimalha_[ol])(_console_\d+)?$/.test(n.getName())) { const t = n.getTranslation(); n.setTranslation([t[0], t[1] + 0.75, t[2]]); }
+  for (const n of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_[ol]|cimalha_[ol])(_console_\d+)?$/.test(n.getName())) { const t = n.getTranslation(); n.setTranslation([t[0], t[1] + 0.75 + SOBE, t[2]]); }
   const img = fs.readFileSync(process.env.APOLLON_TEX); // textura reduzida para 4096
   const tx = doc.createTexture("louvre_teto").setMimeType("image/jpeg").setImage(img);
   const mt = doc.createMaterial("louvre_teto").setBaseColorTexture(tx).setDoubleSided(true);
   mt.setExtension("KHR_materials_unlit", doc.createExtension(KHRMaterialsUnlit).createUnlit());
-  const Y0 = 4.62, base = 4.43, sx = 2.69 / 8.25, sz = 18.41 / 43.46, sy = 0.42, mzc = -4.545, mxc = 0.73, cx = -3.655, zc = 2.955;
+  const Y0 = 4.62, base = 4.43 + SOBE, sx = 2.69 / 8.25, sz = 18.41 / 43.46, sy = 0.42, mzc = -4.545, mxc = 0.73, cx = -3.655, zc = 2.955;
   const pos = [], uv = [], idx = [];
   for (const n of ap.getRoot().listNodes()) { if (!n.getMesh()) continue; const w = n.getWorldMatrix();
     for (const pr of n.getMesh().listPrimitives()) {
@@ -116,7 +118,7 @@ if (process.env.APOLLON) {
   raiz.listScenes()[0].addChild(doc.createNode("teto_louvre").setMesh(doc.createMesh("teto_louvre").addPrimitive(prim)));
   console.log("teto do Louvre: vértices", pos.length / 3, "triângulos", idx.length / 3);
   // cornija também nas duas pontas (norte e sul), igual à das laterais: o teto assenta nela em volta toda
-  { const k = 2.69 / 18.41;
+  { const k = 2.35 / 18.41; // cabe entre as cornijas laterais (faces da frente em x −4,83 e −2,48): junção de topo, sem cruzar
     for (const [lado, pecas] of [["n", ["o", "ovulos_o", "cimalha_o"]], ["s", ["l", "ovulos_l", "cimalha_l"]]]) for (const pc of pecas) {
       const orig = no("portal_cornija_" + pc); if (!orig) continue;
       const T = orig.getTranslation(), sc = orig.getScale()[0];
@@ -125,7 +127,7 @@ if (process.env.APOLLON) {
         const U2 = U.clone(); for (let i = 0; i < U2.getCount(); i++) { const u = U2.getElement(i, []); U2.setElement(i, [u[0] * k, u[1]]); } pr.setAttribute("TEXCOORD_0", U2); }
       // parede da ponta: comprimento da lateral (z) vira a largura da sala (x); o recuo da parede (x) vira recuo da ponta (z)
       const zParede = lado === "n" ? -6.25 : 12.16, xParede = lado === "n" ? -5.0 : -2.31, sinal = lado === "n" ? 1 : 1;
-      const tx = -2.31 - 6.25 * k - k * T[2], tz = zParede + sinal * (T[0] - xParede);
+      const tx = -2.48 - 6.25 * k - k * T[2], tz = zParede + sinal * (T[0] - xParede);
       const m = [0, 0, sc * sinal, 0, 0, sc, 0, 0, -sc * k, 0, 0, 0, tx, T[1], tz, 1];
       raiz.listScenes()[0].addChild(doc.createNode(`portal_cornija_${lado}_${pc}`).setMesh(mesh).setMatrix(m));
     } }
