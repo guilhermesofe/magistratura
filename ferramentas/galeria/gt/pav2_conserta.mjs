@@ -141,7 +141,7 @@ if (process.env.APOLLON) {
       // parede da ponta: comprimento da lateral (z) vira a largura da sala (x); o recuo da parede (x) vira recuo da ponta (z)
       const zParede = lado === "n" ? -6.25 : 12.16, xParede = lado === "n" ? -5.0 : -2.31, sinal = lado === "n" ? 1 : 1;
       const tx = -2.48 - APERTA - 6.25 * k - k * T[2], tz = zParede + sinal * (T[0] - xParede);
-      const m = [0, 0, sc * sinal, 0, 0, sc, 0, 0, -sc * k, 0, 0, 0, tx, T[1], tz, 1];
+      const m = [0, 0, sc * sinal, 0, 0, sc, 0, 0, -sc * k, 0, 0, 0, tx, T[1] - Number(process.env.DESCE_PONTA ?? 0), tz, 1];
       raiz.listScenes()[0].addChild(doc.createNode(`portal_cornija_${lado}_${pc}`).setMesh(mesh).setMatrix(m));
     } }
   // pontas da sala fechadas com mármore de 2,85 m até 6,2 m

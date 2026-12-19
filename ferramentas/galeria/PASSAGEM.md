@@ -107,3 +107,4 @@ Comando completo: APOLLON=../louvre/galerie-apollon.glb APOLLON_TEX=../louvre/te
 (5i) Corte do teto atrás da cornija guarda uma faixa de 30 cm achatada no topo (fecha a faixa branca das pontas).
 (5j) Sem faixa achatada: CORTE_COR=0.37 (corte do teto fica) e cornija SOBE_COR=0.48 encosta na beirada da pintura. Comando atual: CORTE_COR=0.37 LARGURA=2.62 SOBE=0.60 SOBE_COR=0.48 APOLLON=... node pav2_conserta.mjs
 (5k) APERTA=0.06: cornija e mármore de cima (desde 2,85 m, com degrau) 6 cm mais perto de cada lado; sem buracos junto ao teto. Comando atual: APERTA=0.06 CORTE_COR=0.37 LARGURA=2.62 SOBE=0.60 SOBE_COR=0.48 APOLLON=../louvre/galerie-apollon.glb APOLLON_TEX=../louvre/teto-4096.jpg node pav2_conserta.mjs <orig> <saida> ../piso-pav2.jpg; depois LIMITE=45000 node leve.mjs.
+(5l) DESCE_PONTA=0.10: cornija das pontas 10 cm mais baixa, alinhada às laterais.
