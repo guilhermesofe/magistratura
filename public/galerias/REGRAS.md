@@ -156,3 +156,11 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Galeria leve: malhas acima de 45 mil triângulos são simplificadas e texturas no máximo 4096 (ferramentas/galeria/gt/leve.mjs), para não travar. Nada de cenário de cidade em volta (travava).
 - Os números, títulos e legendas dos conceitos são colocados pelo próprio usuário (não preencher por ele). Obra sem números abre com "+ Acrescentar" para criar o nº 1.
 - Botão "📍 Lugar do número" retirado: o número novo nasce no meio da obra e você arrasta até o lugar.
+
+## Galeria ao lado da apostila (decidido pelo usuário em 19/12/2026 — SEMPRE)
+- Cada apostila é UMA galeria, com o seu modelo (`public/galerias/salas`). Mais de uma só quando o usuário pedir.
+- O comprimento acompanha a apostila: o modelo é DUPLICADO até o fim, nunca esticado.
+- Cada galeria mantém a sua forma (pode ser mais estreita ou maior que as outras).
+- Cada apostila tem o seu muro (`muro-1` ou `muro-2`), NUNCA os dois.
+- O muro fica SEMPRE colado por fora das paredes externas e forma a passagem de ligação nas pontas (modelo de ligação entre galerias).
+- Ao lado da apostila fica só a galeria. Comentários ficam fechados: só o ícone sobre o trecho; abrem no clique.

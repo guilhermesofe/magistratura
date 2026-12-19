@@ -4,7 +4,7 @@ import { createPortal } from "react-dom";
 import * as pdfjs from "pdfjs-dist";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
-import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRightClose, PanelRightOpen, Search, Tags, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Pencil, Trash2, X } from "lucide-react";
+import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRightClose, PanelRightOpen, Search, Tags, MoveUpRight, ExternalLink, Highlighter, Lightbulb, Minus, Plus, Sparkles, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
@@ -491,9 +491,9 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
-          <div ref={conteudo} className={`relative flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${corredor.length ? "lg:pr-[660px]" : notas.length && notasVisiveis ? "lg:pr-[300px]" : ""}`}>
+          <div ref={conteudo} className={`relative flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${corredor.length ? "lg:pr-[340px]" : ""}`}>
             <Fios raiz={conteudo} fios={fios} arquivo={arquivo.arquivo} />
-            {corredor.length > 0 && <CorredorObras raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
+            {corredor.length > 0 && <CorredorObras muro={arquivo.item_id} sala={arquivo.item_id} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
@@ -630,19 +630,10 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
           className={`absolute rounded-[2px] mix-blend-multiply ${ferramenta.tipo === "apagar" ? "cursor-pointer hover:outline hover:outline-2 hover:outline-q1" : "pointer-events-none"}`}
           style={{ left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100}%`, height: `${m.h * 100}%`, background: CORES[m.cor]?.fundo }} />
       ))}
-      {notas.map((n) => <NotaNaPagina key={n.id} nota={n} visivel={notasVisiveis} editar={editandoNota === n.id} onEditado={() => setEditandoNota(null)} onCitar={onCitar} onAbrirCitacao={onAbrirCitacao}
+      {notas.filter((n) => !obras3d[cabecalho(n.texto)]).map((n) => <NotaNaPagina key={n.id} nota={n} visivel={notasVisiveis} editar={editandoNota === n.id} onEditado={() => setEditandoNota(null)} onCitar={onCitar} onAbrirCitacao={onAbrirCitacao}
         onSalvar={(texto) => onNota({ ...n, texto })} onApagar={() => onApagarNota(n.id)} />)}
-      {notasVisiveis && notas.filter((n) => n.texto && !obras3d[cabecalho(n.texto)]).map((n) => (
-        // Anotação aberta na margem direita, na altura do trecho (como os termos); rola por dentro se for longa
-        <div key={`c${n.id}`} className="absolute left-full z-20 ml-3 hidden max-h-[60vh] w-[280px] overflow-auto whitespace-pre-wrap rounded-md border border-brass/60 bg-[#fff8dc] px-3 py-2 text-left text-[13px] leading-relaxed text-ink shadow-md lg:block"
-          style={{ top: `${n.y * 100}%` }} onPointerDown={(e) => e.stopPropagation()}>
-          <button onClick={() => setEditandoNota(n.id)} className="float-right ml-2 flex items-center gap-1 rounded border border-brass/50 px-1.5 py-0.5 text-[11.5px] text-ink-2 hover:bg-brass/15 hover:text-ink">
-            <Pencil size={11} /> Editar
-          </button>
-          <TextoDaNota texto={n.texto} onAbrirCitacao={onAbrirCitacao} />
-        </div>
-      ))}
-      {Object.entries(fios).flatMap(([ch, l]) => l.filter((f) => f.arquivo === arquivoNome && f.pagina === numero).map((f) => (
+      {/* comentários: só o ícone sobre o trecho; o texto abre no clique (a margem direita é da galeria) */}
+{Object.entries(fios).flatMap(([ch, l]) => l.filter((f) => f.arquivo === arquivoNome && f.pagina === numero).map((f) => (
         <button key={`${ch}|${f.n}`} data-fio-alvo={`${ch}|${f.n}`} title="Número da obra (clique para tirar)"
           onPointerDown={(e) => e.stopPropagation()} onClick={() => { if (confirm(`Tirar o número ${f.n} desta obra?`)) onTirarFio(ch, f.n); }}
           className="absolute z-20 grid h-[16px] w-[16px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white text-[9.5px] font-bold text-white shadow"
