@@ -338,3 +338,5 @@ Uso pessoal de estudo.
 - 19/12: Constitucional Pav II: paredes de cima 6 cm mais perto de cada lado (sem buracos no teto).
 - 19/12: Constitucional: teto e cornijas desceram juntos 45 cm (SOBE=0.15).
 - 19/12: Constitucional: sem a linha do degrau (paredes no lugar), azulejos contínuos; teto mais largo fecha os buracos.
+
+- Constitucional: refletores velhos de fora (pontinhos soltos na maquete) agora sempre removidos em pav2_conserta.mjs. Placas de mármore conferidas: mesma escala do original (2,69 × 2,84 m por UV) em todas as paredes.

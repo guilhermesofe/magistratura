@@ -236,6 +236,8 @@ if (process.env.APOLLON) {
 // (9) VISTA DO ANDAR: some o lado de fora (muros, pátio, refletores) e a galeria fica dentro de uma caixa com as
 // fotos da cidade tiradas da metade do prédio do Constitucional (ferramentas/galeria/vista-constitucional/*.jpg).
 // DESLIGADO a pedido (travava): só roda com VISTA=1. O lado de fora volta a ser o do modelo.
+// refletores velhos do lado de fora (pontinhos soltos na maquete): sempre saem.
+for (const no of [...raiz.listNodes()]) if (/^portal_refletor_\d+_malha(\.\d+)?$/.test(no.getName())) no.dispose();
 if (process.env.VISTA) {
   for (const no of [...raiz.listNodes()]) if (/^(walls\.outside(\.panels)?|tampa_corte|portal_refletor_\d+_malha(\.\d+)?)$/.test(no.getName())) no.dispose();
   // piso de fora: tira os triângulos de floor_tiles/floor.001 que ficam fora das salas
