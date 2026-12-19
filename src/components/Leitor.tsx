@@ -497,9 +497,9 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
-          <div ref={conteudo} className={`relative flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${corredor.length ? "lg:pr-[340px]" : ""}`}>
+          <div ref={conteudo} className={`relative flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 lg:pr-[340px]`}>
             <Fios raiz={conteudo} fios={fios} arquivo={arquivo.arquivo} />
-            {corredor.length > 0 && <CorredorObras muro={visual.muro} sala={visual.sala} onTrocar={trocarVisual} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
+            {<CorredorObras muro={visual.muro} sala={visual.sala} onTrocar={trocarVisual} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
