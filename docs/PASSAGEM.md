@@ -351,6 +351,6 @@ Uso pessoal de estudo.
 - Migration 174: 63 questões da apostila de Tributário, Intensivo II (aulas 1 a 6), feitas com ferramentas/questoes-apostila/gera.mjs a partir de tributario.json.
 - Migration 175: 71 questões da apostila de Civil, Intensivo II (aulas 1 a 8), de civil.json.
 - Migration 176: 68 questões da apostila de Penal, Intensivo II (aulas 1 a 8), de penal.json.
-- Migration 177: 73 questões da apostila de Processo Civil, Intensivo II (aulas 1, 2, 3, 4, 5, 7, 8, 12 — as que têm apostila), de processo-civil.json.
+- Migration 177 (refeita): 170 questões de Processo Civil, Intensivo II, aulas 1 a 12, escritas lendo cada apostila INTEIRA (não o sumário). Fonte: processo-civil.json.
 - Migration 178: 72 questões da apostila de Constitucional, Intensivo II (aulas 1 a 8 e 12 a 15 — as que têm apostila), de constitucional.json.
 - Migration 179: 71 questões da apostila de Processo Penal, Intensivo II (aulas 1 a 12), de processo-penal.json. Intensivo II completo: migrations 173 a 179.

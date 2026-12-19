@@ -504,394 +504,1566 @@
 ],
 "5": [
 {
-"e": "Sobre as medidas executivas atípicas (art. 139, IV), segundo o STF (ADI 5941) e o STJ, assinale a correta.",
+"e": "Segundo o Tema 1137 do STJ, os meios executivos atípicos nas execuções cíveis exigem, cumulativamente:",
 "a": {
-"A": "São inconstitucionais.",
-"B": "São constitucionais, mas subsidiárias, fundamentadas, proporcionais, com contraditório e diante de indícios de patrimônio oculto.",
-"C": "Podem ser a primeira medida em qualquer execução.",
-"D": "Não alcançam CNH nem passaporte.",
-"E": "Dependem de pedido do executado."
+"A": "só requerimento do credor.",
+"B": "ponderação entre efetividade e menor onerosidade, uso prioritariamente subsidiário, fundamentação adequada ao caso e respeito ao contraditório, à proporcionalidade e à razoabilidade, inclusive quanto ao tempo de vigência.",
+"C": "prova de que o devedor tem bens ocultos, apenas.",
+"D": "autorização do tribunal.",
+"E": "que o devedor seja pessoa jurídica."
 },
 "g": "B",
-"c": "Apreensão de CNH e passaporte é possível em tese, observados esses requisitos (STJ, Tema 1137)."
+"c": "A ADI 5941 julgou constitucionais, em abstrato, CNH, passaporte e proibição de concursos/licitações; a proporcionalidade se verifica no caso concreto."
 },
 {
-"e": "O princípio da patrimonialidade (art. 789) significa que:",
+"e": "Pelo princípio da especificidade (art. 499), a conversão em perdas e danos ocorre:",
 "a": {
-"A": "o devedor responde com o corpo.",
-"B": "o devedor responde com seus bens presentes e futuros, salvo restrições legais.",
-"C": "só bens presentes respondem.",
-"D": "só bens imóveis respondem.",
-"E": "a prisão civil é regra."
+"A": "sempre que o devedor quiser.",
+"B": "se o autor requerer ou se impossível a tutela específica ou o resultado prático equivalente; nas hipóteses da Lei 14.833/2024 (vícios, empreitada, seguro, responsabilidade solidária/subsidiária), o juiz antes dá ao réu a faculdade de cumprir a tutela específica.",
+"C": "só por decisão do tribunal.",
+"D": "nunca nas obrigações de fazer.",
+"E": "automaticamente após 30 dias."
 },
 "g": "B",
-"c": "Exceção: prisão do devedor de alimentos (CF, art. 5º, LXVII; SV 25 veda a do depositário infiel)."
+"c": "Art. 499 e parágrafo único."
 },
 {
-"e": "Sobre a responsabilidade e a disponibilidade da execução, assinale a correta.",
+"e": "Desistência da execução (art. 775) com embargos pendentes:",
 "a": {
-"A": "A execução provisória não gera responsabilidade.",
-"B": "O exequente responde objetivamente pelos danos se a obrigação for declarada inexistente (art. 776), e pode desistir da execução a qualquer tempo, total ou parcialmente (art. 775).",
-"C": "A desistência sempre depende de concordância do executado.",
-"D": "A responsabilidade do exequente é subjetiva.",
-"E": "A disponibilidade não se aplica à execução."
+"A": "sempre extingue os embargos.",
+"B": "extingue os embargos que tratam só de questões processuais (exequente paga custas e honorários); se tratam de mérito (pagamento, prescrição), a extinção depende da concordância do embargante.",
+"C": "depende sempre da concordância do executado.",
+"D": "é vedada após os embargos.",
+"E": "não gera honorários."
 },
 "g": "B",
-"c": "Na desistência, os embargos que versem só sobre questões processuais são extintos; nos demais casos, a extinção depende da concordância do embargante (art. 775, p.ú.)."
+"c": "O executado pode querer decisão definitiva sobre a dívida."
 },
 {
-"e": "Na execução de título extrajudicial, a competência:",
+"e": "Sobre a legitimidade na execução, assinale a correta.",
 "a": {
-"A": "é sempre do domicílio do exequente.",
-"B": "segue foros concorrentes do art. 781 (domicílio do executado, eleição, situação dos bens); na execução fiscal, foros do art. 46, §5º.",
-"C": "é absoluta do lugar do pagamento.",
-"D": "é do juízo que homologou o título.",
-"E": "é sempre da capital."
+"A": "O cessionário só executa com concordância do devedor.",
+"B": "O MP tem legitimidade extraordinária (ex.: ACP, se a associação não executar em 60 dias); após a partilha, cada herdeiro responde nos limites da herança e na proporção do quinhão; fiador e titular do bem dado em garantia real podem ser executados.",
+"C": "O herdeiro responde com patrimônio próprio pelo saldo.",
+"D": "O fiador de título extrajudicial não é legitimado passivo.",
+"E": "O novo devedor responde mesmo sem consentimento do credor."
 },
 "g": "B",
-"c": "Execução civil: foros concorrentes, à escolha do exequente."
+"c": "Arts. 778, 779 e 796. Cessão independe de concordância do devedor, mas só o vincula após notificação."
 },
 {
-"e": "São requisitos para a execução e caracteres do título:",
+"e": "Sobre a cumulação de execuções (art. 780), assinale a correta.",
 "a": {
-"A": "só o título.",
-"B": "inadimplemento e título executivo, que deve ser certo, líquido e exigível (art. 783).",
-"C": "citação prévia e sentença.",
-"D": "protesto e título.",
-"E": "garantia do juízo."
+"A": "Sentença e cheque contra o mesmo devedor podem ser cumulados.",
+"B": "Exige mesmo executado, mesmo juízo competente e mesmo procedimento; dez cheques do mesmo devedor podem ser cumulados; nos alimentos, o STJ admite cumular rito da prisão e da expropriação.",
+"C": "Obrigação de fazer e de pagar do mesmo contrato vão numa só execução.",
+"D": "Basta o mesmo credor.",
+"E": "Títulos diferentes nunca podem ser cumulados."
 },
 "g": "B",
-"c": "Nulla executio sine titulo; título sem esses atributos gera nulidade (art. 803, I)."
+"c": "Sentença e cheque: mudam competência e procedimento."
 },
 {
-"e": "Sobre os títulos executivos extrajudiciais, assinale a correta.",
+"e": "Quanto à intervenção de terceiros na execução, segundo a apostila:",
 "a": {
-"A": "Só a lei federal cria títulos, e o rol do art. 784 é taxativo no sentido de não admitir leis especiais.",
-"B": "São títulos, entre outros, cheque, nota promissória, escritura pública, documento particular assinado pelo devedor e duas testemunhas, contrato de seguro de vida e crédito de condomínio aprovado em assembleia; leis especiais podem criar outros.",
-"C": "Documento particular sem testemunhas é sempre título.",
-"D": "Contrato de abertura de crédito é título.",
-"E": "Duplicata nunca é título."
+"A": "cabe denunciação da lide.",
+"B": "o IDPJ é admitido (suspende o processo, salvo se pedido na inicial); assistência e amicus curiae são possíveis, mas raros; denunciação e chamamento não cabem.",
+"C": "cabe chamamento ao processo do fiador.",
+"D": "nenhuma intervenção cabe.",
+"E": "o IDPJ dispensa os requisitos legais se não houver bens."
 },
 "g": "B",
-"c": "Art. 784, I a XII. Contrato de abertura de crédito não é título (Súmula 233/STJ), mas serve à monitória (Súmula 247). O STJ admite flexibilizar as testemunhas em contrato eletrônico."
+"c": "Art. 134. Simples inexistência de bens não basta para desconsiderar."
+},
+{
+"e": "Sobre a competência na execução de título extrajudicial, assinale a correta.",
+"a": {
+"A": "É absoluta.",
+"B": "Execução civil: competência relativa, foros concorrentes (eleição, domicílio do executado, situação dos bens, lugar do ato/fato); execução fiscal: foros sucessivos (domicílio, residência, onde encontrado), e, para Estados e Municípios, limitada ao território do ente ou ao local do fato gerador (ADI 5492).",
+"C": "Na execução fiscal, a Fazenda escolhe livremente.",
+"D": "O foro de eleição é proibido.",
+"E": "Segue o art. 516."
+},
+"g": "B",
+"c": "Art. 516 é do cumprimento de sentença."
+},
+{
+"e": "Sobre o inadimplemento e os caracteres do título, assinale a correta.",
+"a": {
+"A": "O credor deve provar que não houve pagamento.",
+"B": "Basta o credor alegar o inadimplemento; nos contratos bilaterais, deve provar que cumpriu sua contraprestação (art. 787); a necessidade de cálculos aritméticos não retira a liquidez; a exigibilidade antecede o inadimplemento.",
+"C": "Liquidez é atributo de todas as obrigações.",
+"D": "Título extrajudicial ilíquido pode ser liquidado.",
+"E": "Exigibilidade surge após o inadimplemento."
+},
+"g": "B",
+"c": "Prevalece a teoria do ato/fato documentado. Título extrajudicial sem valor não é título (não há liquidação de título extrajudicial)."
+},
+{
+"e": "Sobre os títulos extrajudiciais em geral, segundo a apostila, assinale a correta.",
+"a": {
+"A": "O rol do art. 784 é taxativo.",
+"B": "O rol é exemplificativo (art. 784, XII), mas exige lei; o professor rejeita criar título por negócio processual; título estrangeiro dispensa homologação, se formado conforme a lei local e indicar o Brasil como lugar de cumprimento; cabe execução de título extrajudicial contra a Fazenda (Súmula 279; embargos em 30 dias).",
+"C": "Título estrangeiro exige homologação pelo STJ.",
+"D": "Não cabe execução de alimentos por título extrajudicial.",
+"E": "Cambiais são títulos abertos."
+},
+"g": "B",
+"c": "Abertos (contrato, escritura) × fechados (cambiais). Alimentos: arts. 911 a 913."
+},
+{
+"e": "Sobre títulos em espécie, assinale a correta.",
+"a": {
+"A": "Contrato de abertura de crédito com extrato é título executivo.",
+"B": "Confissão de dívida originária de abertura de crédito é título (Súmula 300); duplicata sem aceite é executável se protestada, com prova da entrega e sem recusa legítima; seguro de vida só é título no caso de morte.",
+"C": "Seguro por invalidez é título.",
+"D": "Nota promissória vinculada a abertura de crédito é autônoma.",
+"E": "Título eletrônico sempre exige testemunhas."
+},
+"g": "B",
+"c": "Súmulas 233, 258. Título eletrônico: dispensa testemunhas se a integridade for conferida por provedor de assinatura (art. 784, §4º). Transação referendada por advogados, MP, DP ou mediador credenciado é título (inciso IV)."
 },
 {
 "e": "Sobre a responsabilidade patrimonial, assinale a correta.",
 "a": {
-"A": "Todos os bens do devedor respondem, sem exceção.",
-"B": "Bens impenhoráveis ou inalienáveis não respondem (art. 832); e bens de terceiros podem responder nas hipóteses do art. 790 (sócio, cônjuge, alienação em fraude).",
-"C": "Bens de terceiros nunca respondem.",
-"D": "Bem de família responde por qualquer dívida.",
-"E": "Salário é sempre penhorável."
+"A": "Bem de família convencional e legal são iguais.",
+"B": "O bem de família legal (Lei 8.009) incide automaticamente e não protege a má-fé; havendo vários imóveis usados pela família, protege o de menor valor; salários e poupança até 40 salários mínimos são impenhoráveis, salvo para alimentos ou no que exceder 50 salários mínimos mensais.",
+"C": "A prisão civil é pena.",
+"D": "Bens públicos desafetados são impenhoráveis.",
+"E": "A impenhorabilidade é oponível à dívida do próprio bem."
 },
 "g": "B",
-"c": "Responsabilidade primária (devedor) e secundária (terceiros, art. 790)."
-},
-{
-"e": "A execução específica significa que:",
-"a": {
-"A": "a execução sempre se converte em perdas e danos.",
-"B": "o credor tem direito à prestação devida, sendo a conversão em perdas e danos exceção (a pedido do credor ou se impossível).",
-"C": "o devedor escolhe como pagar.",
-"D": "só se aplica à quantia.",
-"E": "o juiz escolhe a prestação."
-},
-"g": "B",
-"c": "Arts. 497, 499 e 816."
+"c": "Arts. 833, §§1º e 2º; 836 (penhora inútil). Bens públicos afetados (inclusive de concessionárias) são impenhoráveis."
 }
 ],
 "7": [
 {
-"e": "Na execução por quantia de título extrajudicial, o executado é citado para:",
+"e": "Na execução por quantia de título extrajudicial, o prazo de 3 dias para pagar (art. 829):",
 "a": {
-"A": "contestar em 15 dias.",
-"B": "pagar em 3 dias, com honorários de 10% reduzidos à metade se pagar no prazo (arts. 827 e 829).",
-"C": "pagar em 15 dias, sob multa de 10%.",
-"D": "nomear bens em 24 horas.",
-"E": "comparecer à audiência de conciliação."
+"A": "conta da juntada do mandado e em dias corridos.",
+"B": "conta da própria citação e em dias úteis, por ter natureza processual.",
+"C": "conta da intimação do advogado.",
+"D": "é de 15 dias.",
+"E": "não admite redução de honorários."
 },
 "g": "B",
-"c": "Multa de 10% é do cumprimento de sentença (art. 523). Honorários podem ir a 20% se rejeitados os embargos."
+"c": "Pagamento integral no prazo reduz os honorários de 10% para 5% (sanção premial). Embargos: 15 dias úteis pelos marcos do art. 231."
+},
+{
+"e": "O oficial não encontra o executado, mas acha bens. Então:",
+"a": {
+"A": "devolve o mandado sem fazer nada.",
+"B": "faz o arresto executivo; nos 10 dias seguintes procura o executado 2 vezes e, havendo suspeita de ocultação, cita por hora certa; frustradas, o exequente requer edital; citado e passado o prazo, o arresto vira penhora sem termo.",
+"C": "penhora imediatamente.",
+"D": "suspende a execução.",
+"E": "nomeia curador logo após o arresto."
+},
+"g": "B",
+"c": "Art. 830. Curador especial só com citação ficta + revelia (Súmula 196/STJ)."
+},
+{
+"e": "Sobre a prescrição intercorrente (art. 921), assinale a correta.",
+"a": {
+"A": "Exige que não se encontrem nem o executado nem bens.",
+"B": "Não localizados o executado ou bens, suspende-se a execução por 1 ano (suspensa a prescrição uma única vez); o marco inicial é a ciência da primeira tentativa infrutífera; findo o prazo, a prescrição corre mesmo sem decisão de arquivamento; o juiz pode reconhecê-la de ofício, ouvidas as partes em 15 dias, sem ônus.",
+"C": "Só corre após o despacho de arquivamento.",
+"D": "Não pode ser reconhecida de ofício.",
+"E": "Gera honorários para o executado sempre."
+},
+"g": "B",
+"c": "Extinção por sentença (arts. 924, V, e 925)."
+},
+{
+"e": "Sobre o parcelamento do art. 916, segundo a apostila, assinale a correta.",
+"a": {
+"A": "A renúncia aos embargos só ocorre se o executado atrasar.",
+"B": "Exige reconhecer o crédito e depositar 30% com custas e honorários no prazo dos embargos; o exequente é ouvido sobre os requisitos, mas a mera preferência por receber à vista não impede o deferimento; a opção importa renúncia aos embargos.",
+"C": "O credor pode recusar só porque quer à vista.",
+"D": "Aplica-se ao cumprimento de sentença.",
+"E": "Juros de 2% ao mês."
+},
+"g": "B",
+"c": "Atraso: vencimento das demais, reinício dos atos e multa de 10% sobre as parcelas não pagas. Indeferido, o depósito vira penhora."
 },
 {
 "e": "Sobre os embargos à execução, assinale a correta.",
 "a": {
-"A": "Exigem garantia do juízo.",
-"B": "Independem de penhora, prazo de 15 dias da juntada do mandado de citação, e em regra não têm efeito suspensivo, que depende de requerimento, requisitos da tutela provisória e garantia.",
-"C": "Têm sempre efeito suspensivo.",
-"D": "São contestação nos próprios autos.",
-"E": "Prazo de 30 dias."
+"A": "São contestação nos próprios autos.",
+"B": "São ação autônoma incidental, distribuída por dependência e autuada em apartado; prazo de 15 dias úteis; cada executado conta da juntada de seu comprovante, salvo cônjuges (do último); não há prazo em dobro para litisconsortes com advogados diferentes.",
+"C": "Exigem garantia do juízo.",
+"D": "O prazo conta da citação.",
+"E": "Cônjuges têm prazos separados."
 },
 "g": "B",
-"c": "Arts. 914, 915 e 919. Litisconsortes com advogados diferentes não têm prazo em dobro (art. 915, §3º)."
+"c": "Arts. 914 e 915."
 },
 {
-"e": "A exceção de pré-executividade:",
+"e": "Sobre a matéria e os efeitos dos embargos à execução, assinale a correta.",
 "a": {
-"A": "exige garantia do juízo e prazo de 15 dias.",
-"B": "é incidente de defesa sem previsão expressa, para matérias de ordem pública ou cognoscíveis de ofício que não exijam dilação probatória (Súmula 393/STJ).",
-"C": "admite ampla produção de provas.",
-"D": "só cabe na execução fiscal.",
-"E": "substitui obrigatoriamente os embargos."
+"A": "O rol do art. 917 é taxativo.",
+"B": "Cabe qualquer matéria de defesa do processo de conhecimento; alegando excesso sem indicar o valor e o demonstrativo, os embargos são rejeitados liminarmente se for o único fundamento; o efeito suspensivo exige requerimento, garantia suficiente (penhora, depósito ou caução), probabilidade do direito e perigo de dano.",
+"C": "O efeito suspensivo é automático.",
+"D": "A garantia deve ser em dinheiro.",
+"E": "O efeito suspensivo impede reforço da penhora."
 },
 "g": "B",
-"c": "Art. 803, p.ú. reconhece que nulidades se alegam sem embargos."
+"c": "Art. 919: efeito parcial deixa prosseguir o resto; efeito concedido a um executado não beneficia outros se o fundamento lhe for exclusivo."
 },
 {
-"e": "Sobre a penhora, assinale a correta.",
+"e": "Sobre a exceção de pré-executividade, assinale a correta.",
 "a": {
-"A": "Dinheiro é o último bem na ordem.",
-"B": "Dinheiro em espécie ou depósito tem preferência (art. 835, I), com penhora on-line sem ciência prévia do executado (art. 854).",
-"C": "A ordem do art. 835 é absoluta em tudo.",
-"D": "A penhora on-line exige intimação prévia.",
-"E": "Não se averba penhora de imóvel."
+"A": "Exige garantia e prazo de 15 dias.",
+"B": "É incidente por simples petição, sem custas de nova ação nem prazo fixo; cabe para matérias cognoscíveis de ofício e fatos extintivos com prova pré-constituída, sem dilação probatória; não suspende automaticamente a execução.",
+"C": "Admite perícia.",
+"D": "Tem efeito suspensivo automático.",
+"E": "Só cabe antes da citação."
 },
 "g": "B",
-"c": "A prioridade do dinheiro é a única absoluta; a averbação no registro gera presunção absoluta de conhecimento de terceiros (art. 844)."
+"c": "Fundamento: art. 803, p.ú. Complementar documentos preexistentes não é dilação probatória."
 },
 {
-"e": "São meios de expropriação (art. 825):",
+"e": "Sobre a penhora on-line (art. 854), assinale a correta.",
 "a": {
-"A": "só o leilão.",
-"B": "adjudicação, alienação (por iniciativa particular ou leilão) e apropriação de frutos e rendimentos.",
-"C": "penhora e depósito.",
-"D": "arresto e sequestro.",
-"E": "remição e anticrese."
+"A": "Exige intimação prévia do executado.",
+"B": "O juiz determina a indisponibilidade sem ciência prévia do executado; cancela o excesso em 24h; o executado tem 5 dias para provar impenhorabilidade ou excesso; rejeitada ou não apresentada a manifestação, converte-se em penhora sem termo.",
+"C": "O prazo do executado é de 15 dias.",
+"D": "A conversão exige termo de penhora.",
+"E": "O banco nunca responde por bloqueio excessivo."
 },
 "g": "B",
-"c": "A adjudicação é preferencial. Antes da adjudicação ou alienação, o executado pode remir a execução pagando tudo (art. 826)."
+"c": "Partido político: só ativos do órgão que contraiu a dívida (§9º)."
 },
 {
-"e": "Sobre o parcelamento do art. 916, assinale a correta.",
+"e": "Não encontrados bens, intimado o executado para indicá-los, ele se omite. Consequência:",
 "a": {
-"A": "Aplica-se ao cumprimento de sentença.",
-"B": "Exige reconhecimento do crédito e depósito de 30% (com custas e honorários) no prazo dos embargos, restante em até 6 parcelas com juros de 1% ao mês, e importa renúncia aos embargos.",
-"C": "Depende de concordância do exequente.",
-"D": "Admite 12 parcelas.",
-"E": "Não gera multa se houver atraso."
+"A": "nenhuma.",
+"B": "ato atentatório à dignidade da justiça, com multa de até 20% do débito atualizado, revertida ao exequente (arts. 774, V, e p.ú.).",
+"C": "prisão civil.",
+"D": "multa de 10% revertida ao Estado.",
+"E": "extinção da execução."
 },
 "g": "B",
-"c": "Inadimplemento: vencimento antecipado e multa de 10% (§5º). Não se aplica ao cumprimento de sentença (§7º)."
+"c": "O juiz também pode requisitar informações de terceiros (art. 772, III)."
 },
 {
-"e": "A execução se extingue, entre outras hipóteses (art. 924):",
+"e": "Sobre a ordem de penhora e a avaliação, assinale a correta.",
 "a": {
-"A": "com a penhora.",
-"B": "quando a petição inicial for indeferida, a obrigação satisfeita, o executado obtiver extinção da dívida, o exequente renunciar ao crédito ou ocorrer a prescrição intercorrente.",
-"C": "com a oposição de embargos.",
-"D": "com a avaliação.",
-"E": "com a desistência dos embargos."
+"A": "A ordem do art. 835 é absolutamente rígida.",
+"B": "Só a prioridade do dinheiro é absoluta; fiança bancária e seguro garantia equiparam-se a dinheiro para substituição se cobrirem o débito + 30%; a avaliação é feita, em regra, pelo oficial de justiça, dispensada se a parte aceitar a estimativa da outra ou houver cotação oficial/mercado.",
+"C": "O juiz nunca pode alterar a ordem.",
+"D": "Avaliação sempre por perito.",
+"E": "Na garantia real, a penhora recai em qualquer bem."
 },
 "g": "B",
-"c": "A extinção só produz efeito quando declarada por sentença (art. 925)."
+"c": "Na execução com garantia real, a penhora recai sobre a coisa dada em garantia, intimando-se o terceiro garantidor (§3º)."
 },
 {
-"e": "Sobre a avaliação e a intimação da penhora, assinale a correta.",
+"e": "Sobre a formalização e a averbação da penhora, assinale a correta.",
 "a": {
-"A": "A avaliação é sempre feita por perito.",
-"B": "Em regra, o oficial de justiça avalia; o executado é intimado da penhora na pessoa do advogado ou pessoalmente, se não tiver; recaindo sobre imóvel, intima-se o cônjuge, salvo separação absoluta de bens.",
-"C": "O cônjuge nunca é intimado.",
-"D": "Não há intimação da penhora.",
-"E": "A avaliação é dispensada sempre."
+"A": "A averbação do art. 844 é igual à premonitória.",
+"B": "A penhora se considera feita com apreensão e depósito; o auto contém data/local, partes, descrição dos bens e depositário; a averbação da penhora pelo exequente gera presunção absoluta de conhecimento por terceiros.",
+"C": "A averbação depende de mandado judicial.",
+"D": "O valor da avaliação é requisito do auto de penhora.",
+"E": "O depositário deve sempre retirar o bem do executado."
 },
 "g": "B",
-"c": "Arts. 841, 842 e 870."
+"c": "Premonitória (art. 828) divulga a execução; a do art. 844, a constrição já feita."
+},
+{
+"e": "Penhorado imóvel do executado casado, assinale a correta.",
+"a": {
+"A": "O cônjuge só é intimado na comunhão universal.",
+"B": "Intima-se o cônjuge, salvo separação absoluta de bens; ele pode opor embargos de terceiro para defender a meação e, ainda, embargos à execução (Súmula 134/STJ); bem indivisível pode ser alienado inteiro, reservando-se a quota do alheio à execução, calculada sobre a avaliação.",
+"C": "O cônjuge vira devedor com a intimação.",
+"D": "Bem indivisível não pode ser alienado.",
+"E": "A quota é calculada pelo preço do leilão."
+},
+"g": "B",
+"c": "Arts. 842 e 843. Terceiros com direito real devem ser intimados (art. 799), sob pena de ineficácia da alienação perante eles (art. 804)."
+},
+{
+"e": "Sobre os meios de expropriação, assinale a correta.",
+"a": {
+"A": "O leilão é o primeiro meio.",
+"B": "A adjudicação é preferencial, pelo valor da avaliação, por exequente, credores concorrentes, cônjuge, companheiro, descendentes e ascendentes do executado; depois, alienação particular; por fim, leilão; a apropriação de frutos independe do esgotamento das anteriores.",
+"C": "A adjudicação pode ser por qualquer valor.",
+"D": "Remição é perdão da dívida.",
+"E": "Os parentes do credor podem adjudicar."
+},
+"g": "B",
+"c": "Empate na adjudicação: preferência do cônjuge, companheiro, descendente e ascendente, nessa ordem. Crédito menor que o bem: credor deposita a diferença."
+},
+{
+"e": "Sobre o leilão judicial, assinale a correta.",
+"a": {
+"A": "O advogado de qualquer das partes pode dar lance.",
+"B": "Preço vil é o inferior ao mínimo do edital ou, sem ele, a 50% da avaliação; imóvel de incapaz exige lance de 80% da avaliação, sob pena de adiamento até 1 ano; os interessados do art. 889 devem ser cientificados com 5 dias de antecedência.",
+"C": "Preço vil é inferior a 80% da avaliação para qualquer bem.",
+"D": "O leilão eletrônico é vedado; só se admite leilão presencial.",
+"E": "Executado revel sem advogado nunca é intimado."
+},
+"g": "B",
+"c": "Art. 890: vedados tutores, mandatários, juiz/MP/DP/servidores na localidade, leiloeiros e advogados das partes. Revel sem endereço: intimado pelo próprio edital."
+},
+{
+"e": "Sobre a satisfação do crédito e o concurso de preferências, assinale a correta.",
+"a": {
+"A": "A primeira penhora sempre garante prioridade absoluta.",
+"B": "As preferências de direito material (tributária, trabalhista) prevalecem sobre a da penhora; entre credores sem privilégio vale a anterioridade da penhora; antes de pagar o preferencial, deduzem-se as despesas do exequente com a expropriação.",
+"C": "O saldo fica com o exequente.",
+"D": "O exequente não dá quitação.",
+"E": "Concurso só existe na insolvência."
+},
+"g": "B",
+"c": "Arts. 904 a 909. Saldo vai ao executado (art. 907)."
 }
 ],
 "8": [
 {
-"e": "Sobre o rol do art. 927 do CPC, assinale a correta.",
+"e": "Segundo a apostila, sobre civil law, common law e o Brasil, assinale a correta.",
 "a": {
-"A": "Inclui todas as decisões do STJ.",
-"B": "Inclui decisões do STF em controle concentrado, súmulas vinculantes, acórdãos em IAC, IRDR e repetitivos, súmulas do STF (constitucional) e do STJ (infraconstitucional) e orientação do plenário ou órgão especial a que vinculados.",
-"C": "Inclui só súmulas vinculantes.",
-"D": "Não inclui o IRDR.",
-"E": "É meramente persuasivo."
+"A": "O Brasil passa por 'commonlização'.",
+"B": "Há convergência entre os sistemas: na common law cresce a lei escrita; na civil law, o direito jurisprudencial; a principal razão da importação de técnicas é a nova forma de legislar, com cláusulas abertas.",
+"C": "Na common law o precedente sempre nasceu vinculante.",
+"D": "Na civil law o juiz cria normas gerais e abstratas.",
+"E": "O stare decisis é da tradição romano-germânica."
 },
 "g": "B",
-"c": "Juízes e tribunais 'observarão'."
+"c": "Na common law, o precedente passa a vincular com o stare decisis. Para concurso, evite 'commonlização'."
 },
 {
-"e": "O dever de os tribunais manterem a jurisprudência estável, íntegra e coerente está no:",
+"e": "A tese do duplo discurso (Marinoni, Mitidiero, Arenhart) afirma que:",
 "a": {
-"A": "art. 489.",
-"B": "art. 926.",
-"C": "art. 1.040.",
-"D": "art. 332.",
-"E": "art. 976."
+"A": "a sentença tem relatório e dispositivo.",
+"B": "a decisão tem um discurso para o caso concreto (fundamentação, dirigida às partes) e outro para a ordem jurídica (precedente, dirigido à sociedade); STF e STJ são cortes proativas de precedentes; TJs e TRFs, cortes reativas.",
+"C": "só o STF faz precedente.",
+"D": "o juiz de 1º grau forma precedente vinculante.",
+"E": "cortes de justiça são proativas."
 },
 "g": "B",
-"c": "Art. 926: coerência e integridade."
+"c": "Função nomofilácica (uniformidade) × dicelógica (justiça do caso)."
 },
 {
-"e": "Overruling e overriding significam, respectivamente:",
+"e": "Sobre os deveres do art. 926, assinale a correta.",
 "a": {
-"A": "distinção e superação.",
-"B": "superação total do precedente e superação parcial (restrição de seu âmbito).",
-"C": "aplicação e afastamento.",
-"D": "modulação e distinção.",
-"E": "sinalização e revogação."
+"A": "Estabilidade significa imutabilidade.",
+"B": "Uniformizar é harmonizar; estabilidade admite mudança sem ferir confiança; coerência exige aplicar as mesmas razões a casos similares; integridade (Dworkin, romance em cadeia) impõe decidir pelo direito e não por crenças pessoais, com dever de autorreferência.",
+"C": "Integridade autoriza o juiz a decidir por sua consciência.",
+"D": "Coerência vale só para casos idênticos.",
+"E": "O art. 926 só se aplica ao STF."
 },
 "g": "B",
-"c": "Distinguishing é distinção do caso concreto. A alteração de tese exige fundamentação adequada e permite modular efeitos (art. 927, §§3º e 4º)."
+"c": "ENAM 2024: gabarito I, II e III."
 },
 {
-"e": "O IRDR cabe quando houver, simultaneamente:",
+"e": "Precedente, jurisprudência e súmula, segundo a apostila:",
 "a": {
-"A": "só repetição de processos.",
-"B": "efetiva repetição de processos sobre a mesma questão unicamente de direito e risco de ofensa à isonomia e à segurança jurídica.",
-"C": "questão de fato repetitiva.",
-"D": "relevante questão sem repetição.",
-"E": "divergência entre turmas do STJ."
+"A": "são sinônimos.",
+"B": "precedente é uma única decisão cuja ratio decidendi se universaliza; jurisprudência é um conjunto de decisões (visão quantitativa); súmula é extrato da jurisprudência e deve ater-se às circunstâncias fáticas dos precedentes (art. 926, §2º).",
+"C": "precedente é um conjunto de decisões.",
+"D": "súmula dispensa base fática.",
+"E": "jurisprudência é qualitativa."
 },
 "g": "B",
-"c": "Art. 976. Questão de direito relevante sem repetição: IAC (art. 947). Não cabe IRDR se tribunal superior já afetou recurso repetitivo sobre a questão (art. 976, §4º)."
+"c": "Para achar a verdadeira ratio, é preciso ler o julgado inteiro."
 },
 {
-"e": "Têm legitimidade para pedir a instauração do IRDR:",
+"e": "Precedente vinculante é fonte do direito no Brasil?",
 "a": {
-"A": "só as partes.",
-"B": "juiz ou relator (por ofício), partes (petição), MP e Defensoria (petição).",
-"C": "só o MP.",
-"D": "qualquer cidadão.",
-"E": "só o presidente do tribunal."
+"A": "Sim, fonte primária.",
+"B": "É fonte formal e secundária (de segundo grau): produz direito a partir da interpretação de outras fontes; precedente é norma geral e concreta, lei é geral e abstrata.",
+"C": "Não tem nenhuma relevância normativa.",
+"D": "É fonte primária do direito costumeiro.",
+"E": "É a principal fonte do direito positivo."
 },
 "g": "B",
-"c": "Art. 977. O MP intervém obrigatoriamente e assume a titularidade em caso de desistência ou abandono (art. 976, §2º)."
+"c": "TJSP 2024: 'fonte formal e secundária do direito'. Art. 8º CPC fala em 'ordenamento jurídico'."
 },
 {
-"e": "Sobre o IRDR, assinale a correta.",
+"e": "A ratio decidendi, segundo a apostila:",
 "a": {
-"A": "A desistência do processo impede o julgamento do mérito do incidente.",
-"B": "A inadmissão por falta de pressuposto impede novo pedido.",
-"C": "Não há custas; admitido, suspendem-se os processos pendentes na área do tribunal; deve ser julgado em 1 ano, com preferência.",
-"D": "A tese só vale para o processo originário.",
-"E": "Cabe IRDR em tribunal superior apenas."
-},
-"g": "C",
-"c": "Arts. 976, §§1º, 3º e 5º; 980; 982. A tese aplica-se a todos os processos presentes e futuros na área do tribunal (art. 985); cabe reclamação."
-},
-{
-"e": "A função nomofilácica das cortes superiores consiste em:",
-"a": {
-"A": "julgar fatos.",
-"B": "uniformizar a interpretação do direito e garantir sua aplicação isonômica.",
-"C": "rever provas.",
-"D": "julgar ações originárias.",
-"E": "criar leis."
+"A": "é o dispositivo.",
+"B": "são os fundamentos determinantes da decisão, extraídos da leitura conjugada das circunstâncias fáticas relevantes, da interpretação dada às normas e da conclusão; se a maioria chega ao mesmo resultado por fundamentos diferentes, não se forma ratio.",
+"C": "é qualquer argumento do voto.",
+"D": "é o obiter dictum.",
+"E": "é sempre igual à tese."
 },
 "g": "B",
-"c": "Base da teoria dos precedentes."
+"c": "Modelo seriatim (votos individuais, dominante no Brasil) × per curiam. Obiter dictum não vincula, mas pode ajudar na futura superação."
 },
 {
-"e": "Na teoria dos precedentes, ratio decidendi é:",
+"e": "São eficácias do precedente qualificado:",
 "a": {
-"A": "o comentário de passagem do julgador.",
-"B": "os fundamentos jurídicos determinantes para a decisão, que vinculam.",
-"C": "o dispositivo da sentença.",
-"D": "a ementa do acórdão.",
-"E": "o voto vencido."
+"A": "só a vinculante e a persuasiva.",
+"B": "vinculante (horizontal e vertical, conhecível de ofício observado o art. 10), obstativa (art. 332; art. 932, IV), autorizante (art. 311, II; art. 932, V), rescindente (arts. 525, §§12-15, e 535) e persuasiva.",
+"C": "só a rescindente.",
+"D": "a obstativa impede conhecer do recurso.",
+"E": "a autorizante dispensa contraditório."
 },
 "g": "B",
-"c": "Obiter dictum não vincula."
+"c": "Pela AR 2876, a inexigibilidade pode ser alegada na impugnação, seja a decisão do STF anterior ou posterior ao trânsito, salvo preclusão; depois, rescisória."
+},
+{
+"e": "Sobre o rol do art. 927 e a reclamação, assinale a correta.",
+"a": {
+"A": "Cabe reclamação de qualquer súmula do STJ.",
+"B": "Controle concentrado, súmula vinculante, IRDR e IAC têm eficácia forte (reclamação direta); repetitivos e REsp com relevância, intermediária (reclamação após esgotar as instâncias ordinárias ou contra ato manifestamente contrário, Lei 15.484/2026); súmulas do inciso IV e orientação do plenário, fraca.",
+"C": "Reclamação contra ato administrativo que viola SV dispensa esgotar a via administrativa.",
+"D": "Súmula vinculante vincula o Legislativo.",
+"E": "Cabe reclamação contra lei que contrarie SV."
+},
+"g": "B",
+"c": "ENAM 2026.1: só a afirmativa I (esgotar via administrativa) estava correta."
+},
+{
+"e": "Sobre a distinção (distinguishing), assinale a correta.",
+"a": {
+"A": "Só o tribunal que formou o precedente pode distinguir.",
+"B": "Qualquer juiz pode distinguir, fundamentadamente, por circunstância fática distinta ou questão jurídica não considerada; vale para casos similares, podendo ampliar ou afastar a aplicação; é vedada distinção genérica.",
+"C": "A distinção gera superação.",
+"D": "O juiz deve suspender o processo até o tribunal decidir.",
+"E": "Repetitivo vincula só tribunais."
+},
+"g": "B",
+"c": "Art. 489, §1º, V e VI. Inércia argumentativa: quem aplica o precedente tem carga menor. Omissão sobre tese gera embargos (art. 1.022, p.ú., I)."
+},
+{
+"e": "Sobre a superação de precedentes, assinale a correta.",
+"a": {
+"A": "Admite-se superação implícita.",
+"B": "Exige fundamentação adequada e específica (art. 927, §4º), podendo ter audiências públicas; só o próprio tribunal supera seu precedente (vedada a superação antecipada por órgão inferior); a eficácia é, em regra, retroativa, com modulação só pelo órgão prolator, inclusive de ofício.",
+"C": "O TRF pode modular a superação feita pelo STJ.",
+"D": "A eficácia da revogação é sempre prospectiva.",
+"E": "Overriding é igual a distinguishing no Brasil."
+},
+"g": "B",
+"c": "Fundamentos: mudança da realidade, revogação da lei, erro manifesto. Overriding = revogação parcial; transformation (revogação implícita) não é admitido. Sinalização: art. 23 LINDB."
+},
+{
+"e": "Sobre o IRDR, segundo a apostila, assinale a correta.",
+"a": {
+"A": "O Brasil adota pura causa-modelo.",
+"B": "Adota-se a causa-piloto como regra; a causa-modelo só na desistência/abandono e na revisão de tese; integra microssistema com os repetitivos (aplicação subsidiária, como o pedido de distinção).",
+"C": "O tribunal escolhe livremente o modelo.",
+"D": "IRDR não é precedente para concurso.",
+"E": "A exposição de motivos indica a causa-piloto alemã."
+},
+"g": "B",
+"c": "REsp 2.023.892/AP. Musterverfahren inspirou, mas o CPC adotou causa-piloto."
+},
+{
+"e": "São requisitos do IRDR, segundo a apostila:",
+"a": {
+"A": "risco potencial de repetição (IRDR preventivo).",
+"B": "efetiva repetição de processos, questão unicamente de direito (material ou processual), risco à isonomia e à segurança, ao menos uma causa pendente no tribunal, e inexistência de afetação de repetitivo sobre a matéria por tribunal superior (marco: a decisão de afetação).",
+"C": "questão de fato comum.",
+"D": "causa já julgada no tribunal com embargos pendentes.",
+"E": "admissão do recurso pelo presidente do tribunal como marco negativo."
+},
+"g": "B",
+"c": "AREsp 1.470.017: não cabe se o julgamento já se encerrou. O marco negativo é a afetação no tribunal superior."
+},
+{
+"e": "Sobre legitimidade, competência e admissibilidade do IRDR, assinale a correta.",
+"a": {
+"A": "O presidente do tribunal faz a admissibilidade.",
+"B": "Pedem juiz ou relator (ofício), partes, MP e DP (petição); julga o órgão do regimento responsável pela uniformização, que também julga a causa de origem; a admissibilidade é do colegiado; não há custas; a decisão que admite ou inadmite é irrecorrível (salvo embargos), podendo ser renovado o pedido.",
+"C": "Turma isolada pode julgar o IRDR.",
+"D": "Cabe IRDR no STF.",
+"E": "No STJ cabe em qualquer recurso especial."
+},
+"g": "B",
+"c": "No STJ só em competência recursal ordinária ou originária. MP intimado obrigatoriamente e assume se houver desistência ou abandono; admitido, não se desiste do IRDR."
 }
 ],
 "12": [
 {
-"e": "Sobre desistência, renúncia e aquiescência recursais, assinale a correta.",
+"e": "Sobre a desistência do recurso (art. 998), assinale a correta.",
 "a": {
-"A": "A desistência depende da anuência do recorrido.",
-"B": "A desistência e a renúncia independem da anuência da outra parte e dos litisconsortes (arts. 998 e 999); a aquiescência expressa ou tácita impede recorrer (art. 1.000).",
-"C": "A renúncia ocorre após interpor o recurso.",
-"D": "A desistência impede analisar questão com repercussão geral já reconhecida.",
-"E": "Aquiescência só pode ser expressa."
+"A": "Depende da anuência do recorrido após as contrarrazões.",
+"B": "Pode ser feita até o encerramento do julgamento, independe de homologação e é irretratável.",
+"C": "Pode ser feita antes da interposição.",
+"D": "Impede sempre a fixação de tese em repetitivo.",
+"E": "Exige concordância dos litisconsortes."
 },
 "g": "B",
-"c": "Renúncia é antes de recorrer; desistência, depois. A desistência não impede a análise da questão com repercussão geral ou de repetitivo (art. 998, p.ú.)."
+"c": "Ato unilateral, efeitos imediatos; termo inicial é a interposição. A desistência não impede a análise de questão com repercussão geral, relevância ou repetitivo (art. 998, p.ú.)."
 },
 {
-"e": "Sobre a tempestividade, assinale a correta.",
+"e": "Segundo o STJ (Info 839, 2025), a homologação da desistência recursal:",
 "a": {
-"A": "Recurso antes da publicação é intempestivo.",
-"B": "É tempestivo o ato praticado antes do início do prazo (art. 218, §4º); feriado local deve ser comprovado no ato de interposição, admitida correção do vício (art. 1.003, §6º, com a Lei 14.939/2024).",
-"C": "Feriado local nunca precisa ser comprovado.",
-"D": "O prazo recursal geral é de 10 dias.",
-"E": "Recurso pelo correio vale pela data de chegada."
+"A": "Nunca pode ser indeferida.",
+"B": "Pode ser indeferida se houver indício de estratagema para evitar jurisprudência contrária, mesmo antes da inclusão em pauta.",
+"C": "Só pode ser indeferida após o início do julgamento.",
+"D": "Depende sempre de anuência do MP.",
+"E": "É vedada no STJ."
 },
 "g": "B",
-"c": "Prazo geral de 15 dias, salvo embargos de declaração (5). Pelo correio vale a data de postagem (art. 1.003, §4º). Decisão em audiência: prazo corre da audiência."
+"c": "Além das hipóteses legais, o STJ admite recusar a desistência por má-fé ou interesse público na uniformização."
+},
+{
+"e": "A Fazenda Pública não apelou da sentença; o TJ a manteve em remessa necessária. Segundo o STJ:",
+"a": {
+"A": "Houve aquiescência; não cabe REsp.",
+"B": "Pode interpor REsp/RE: a omissão em apelar não gera preclusão lógica para os recursos extraordinários.",
+"C": "Só cabe ação rescisória.",
+"D": "Só pode recorrer se tiver havido reformatio in pejus.",
+"E": "Precisa pedir desistência da remessa."
+},
+"g": "B",
+"c": "EREsp 853.618 (Corte Especial). Aquiescência (art. 1.000) exige aceitação expressa ou ato incompatível."
+},
+{
+"e": "Sobre prazos recursais, assinale a correta.",
+"a": {
+"A": "No ECA, o prazo de 10 dias conta-se em dias úteis.",
+"B": "No ECA, o MP tem prazo em dobro, mas a Defensoria não.",
+"C": "No ECA, prazos correm em dias corridos, sem dobro para o MP; o STJ admite o dobro para a Defensoria.",
+"D": "Os embargos de declaração no CPC têm 15 dias.",
+"E": "O recurso inominado do JEC tem 15 dias."
+},
+"g": "C",
+"c": "ECA arts. 198, II, e 152, §2º; HC 475.610 (Info 647); Info 870."
+},
+{
+"e": "Para o STJ, a perda do prazo recursal gera:",
+"a": {
+"A": "Apenas preclusão temporal.",
+"B": "Preclusão temporal e também lógica.",
+"C": "Apenas preclusão consumativa.",
+"D": "Preclusão pro judicato.",
+"E": "Nenhuma preclusão."
+},
+"g": "B",
+"c": "AgRg no AREsp 208.414: não recorrer no momento oportuno gera preclusão lógica e temporal (pergunta de prova oral)."
+},
+{
+"e": "Sobre o início do prazo recursal, assinale a INCORRETA.",
+"a": {
+"A": "Havendo intimação pelo portal eletrônico e pelo DJe, prevalece o portal.",
+"B": "Para o MP, o prazo conta da entrega dos autos na repartição do órgão, ainda que intimado em audiência (Tema 959).",
+"C": "No litisconsórcio passivo, o prazo para agravar de liminar anterior à citação conta-se da última citação, como na contestação.",
+"D": "É tempestivo o recurso interposto antes do termo inicial (art. 218, §4º).",
+"E": "No recurso pelo correio vale a data da postagem."
+},
+"g": "C",
+"c": "REsp 1.897.379/2025: o prazo para recorrer conta-se individualmente para cada réu; o art. 231, §1º, é restrito à contestação."
+},
+{
+"e": "Sobre o feriado local (art. 1.003, §6º, Lei 14.939/2024), assinale a correta.",
+"a": {
+"A": "Se não comprovado na interposição, o recurso é inadmitido de plano.",
+"B": "O tribunal determina a correção do vício ou pode desconsiderá-lo se a informação já constar dos autos eletrônicos.",
+"C": "A lei nova não se aplica a recursos anteriores.",
+"D": "Basta remeter a link do site do tribunal.",
+"E": "Prints na petição bastam para provar a intempestividade alheia."
+},
+"g": "B",
+"c": "QO no AREsp 2.638.376 (Info 841): aplica-se também a recursos anteriores. Link não basta (Info 715); prints não bastam (Info 853); calendário do site serve (Info 771)."
 },
 {
 "e": "Sobre o preparo, assinale a correta.",
 "a": {
-"A": "Preparo insuficiente gera deserção imediata.",
-"B": "Insuficiência: intima-se para complementar em 5 dias; não comprovado o recolhimento, intima-se para pagar em dobro, sob deserção (art. 1.007, §§2º e 4º).",
-"C": "O MP e a Fazenda pagam preparo.",
+"A": "Basta pagar; a comprovação pode vir depois.",
+"B": "Recolhimento insuficiente leva à deserção imediata.",
+"C": "Sem comprovação, o recorrente é intimado para recolher em dobro; se recolher a menor, não pode complementar.",
 "D": "Embargos de declaração exigem preparo.",
-"E": "Justo impedimento não releva a deserção."
+"E": "O erro no preenchimento da guia gera deserção."
 },
-"g": "B",
-"c": "Dispensados: MP, entes públicos, beneficiários da gratuidade; embargos de declaração e agravo em RE/REsp independem de preparo."
-},
-{
-"e": "A técnica de julgamento ampliado (art. 942) aplica-se:",
-"a": {
-"A": "a qualquer acórdão não unânime.",
-"B": "à apelação não unânime (qualquer resultado), à rescisória não unânime que rescinde a sentença e ao agravo de instrumento não unânime que reforma decisão de mérito parcial.",
-"C": "só ao IRDR.",
-"D": "à remessa necessária.",
-"E": "aos julgamentos do plenário."
-},
-"g": "B",
-"c": "Não se aplica a IAC, IRDR, remessa necessária e julgamentos do plenário ou órgão especial (§4º)."
+"g": "C",
+"c": "Art. 1.007, §§4º e 5º. Insuficiência: complementa em 5 dias (§2º). ED e agravo em REsp/RE dispensam preparo; erro na guia: intimação (§7º)."
 },
 {
-"e": "Sobre o julgamento no tribunal, assinale a correta.",
+"e": "Sobre o preparo, é INCORRETO afirmar:",
 "a": {
-"A": "O relator não pode conceder prazo para sanar vício.",
-"B": "Constatado vício sanável, o relator concede prazo de 5 dias para correção antes de inadmitir (art. 932, p.ú.); fato superveniente ou questão de ofício não discutida exige ouvir as partes em 5 dias (art. 933).",
-"C": "Vista dos autos é por prazo indefinido.",
-"D": "O voto vencido não integra o acórdão.",
-"E": "Preliminar rejeitada impede o voto de mérito do vencido."
+"A": "Interposto o recurso após o expediente bancário, o preparo pode ser feito no dia útil seguinte (Súm. 484 STJ).",
+"B": "Vale a data do pagamento no correspondente bancário, não a da compensação.",
+"C": "A Defensoria, como curadora especial, é dispensada de preparo.",
+"D": "Provado justo impedimento, o relator releva a deserção por decisão irrecorrível e dá 5 dias.",
+"E": "O porte de remessa e retorno é exigido também nos autos eletrônicos."
 },
-"g": "B",
-"c": "Vista: até 10 dias (art. 940). O voto vencido integra o acórdão, inclusive para prequestionamento (art. 941, §3º). Rejeitada a preliminar, todos votam no mérito (art. 939)."
+"g": "E",
+"c": "Art. 1.007, §3º: dispensado nos autos eletrônicos."
 },
 {
-"e": "Sobre a apelação, assinale a correta.",
+"e": "Recurso interposto no STJ sem procuração; intimado, o advogado junta mandato outorgado após a interposição, sem urgência. Segundo o STJ (Info 872):",
 "a": {
-"A": "Cabe contra qualquer decisão interlocutória.",
-"B": "Cabe contra sentença, e nela se impugnam as interlocutórias não agraváveis (art. 1.009, §1º); em regra tem efeito suspensivo, salvo exceções do art. 1.012, §1º.",
-"C": "Não tem efeito suspensivo como regra.",
-"D": "O juízo de admissibilidade é feito em 1º grau.",
-"E": "Prazo de 10 dias."
+"A": "O recurso é conhecido, pois o vício foi sanado.",
+"B": "O recurso não é conhecido: o mandato deve ser anterior à interposição, salvo urgência.",
+"C": "Aplica-se a fungibilidade.",
+"D": "O relator deve dar novo prazo.",
+"E": "O vício é irrelevante em tribunal superior."
 },
 "g": "B",
-"c": "Exceções: homologa divisão, condena a alimentos, extingue sem resolução ou julga improcedentes embargos do executado, julga procedente a arbitragem, confirma ou concede tutela provisória, decreta interdição. Admissibilidade: só no tribunal (art. 1.010, §3º)."
+"c": "AgInt no EAREsp 1.742.202 (Corte Especial, 2025)."
 },
 {
-"e": "Pela teoria da causa madura (art. 1.013, §3º), o tribunal julga desde logo o mérito quando:",
+"e": "Sobre a ordem dos processos nos tribunais, assinale a correta.",
 "a": {
-"A": "o réu pedir.",
-"B": "o processo estiver em condições de imediato julgamento e, por ex., reformar sentença terminativa, decretar nulidade por incongruência ou omissão, ou reconhecer falta de fundamentação.",
-"C": "houver prova pendente.",
-"D": "for remessa necessária apenas.",
-"E": "o juiz de 1º grau concordar."
+"A": "Entre a publicação da pauta e a sessão deve haver ao menos 15 dias.",
+"B": "O voto pode ser alterado até a proclamação do resultado, salvo o de juiz afastado ou substituído.",
+"C": "O juiz vencido na preliminar não vota no mérito.",
+"D": "A vista dos autos é de 30 dias.",
+"E": "O primeiro julgado na sessão é o processo com pedido de preferência."
 },
 "g": "B",
-"c": "Também afastada prescrição ou decadência (§4º)."
+"c": "Art. 941, §1º. Pauta: 5 dias (art. 935); vencido na preliminar vota no mérito (art. 939); vista: 10 dias + 10 (art. 940); ordem: primeiro os com sustentação oral (art. 936)."
 },
 {
-"e": "Preclusão lógica no campo recursal ocorre quando a parte:",
+"e": "Sobre o voto vencido (art. 941, §3º), assinale a correta.",
 "a": {
-"A": "perde o prazo.",
-"B": "pratica ato incompatível com a vontade de recorrer (ex.: cumpre espontaneamente a decisão).",
-"C": "já recorreu antes.",
-"D": "não paga preparo.",
-"E": "usa recurso errado."
+"A": "É declarado só se o vencido quiser.",
+"B": "Integra o acórdão para todos os fins, inclusive prequestionamento.",
+"C": "Integra o acórdão, salvo para prequestionamento.",
+"D": "Sua falta anula o julgamento inteiro.",
+"E": "Só existe em apelação."
 },
 "g": "B",
-"c": "Perda do prazo é preclusão temporal; recorrer de novo, consumativa."
+"c": "REsp 1.729.143: a falta anula a lavratura do acórdão (error in procedendo), não o julgamento, se o resultado refletir os votos."
+},
+{
+"e": "Constatada questão apreciável de ofício durante a vista dos autos, o juiz que pediu vista deve:",
+"a": {
+"A": "Intimar as partes para se manifestarem em 5 dias.",
+"B": "Encaminhar os autos ao relator, que intimará as partes.",
+"C": "Decidir a questão sozinho.",
+"D": "Suspender o processo por 30 dias.",
+"E": "Remeter ao plenário."
+},
+"g": "B",
+"c": "Art. 933, §2º. MPRS 2021 considerou errada a assertiva de que o juiz da vista intima as partes."
+},
+{
+"e": "Sobre as intercorrências no julgamento (art. 938), assinale a correta.",
+"a": {
+"A": "Vício sanável sempre leva à anulação e retorno ao 1º grau.",
+"B": "Constatado vício sanável, o relator determina a realização ou renovação do ato, no tribunal ou em 1º grau, e, se possível, prossegue no julgamento.",
+"C": "Necessária prova, o relator deve anular a sentença.",
+"D": "Só o relator pode converter em diligência.",
+"E": "O tribunal nunca produz provas."
+},
+"g": "B",
+"c": "§§1º a 4º; o órgão colegiado também pode determinar as providências."
+},
+{
+"e": "Sobre a técnica de julgamento ampliado (art. 942), assinale a correta.",
+"a": {
+"A": "Na apelação, só cabe se o resultado for de reforma da sentença.",
+"B": "Não se aplica à apelação em mandado de segurança.",
+"C": "Na apelação, aplica-se a qualquer resultado não unânime, inclusive no juízo de admissibilidade.",
+"D": "Os julgadores que já votaram não podem rever seus votos.",
+"E": "Os novos julgadores ficam limitados à matéria da divergência."
+},
+"g": "C",
+"c": "REsp 1.733.820; Info 659; MS: Info 695. Podem rever votos (§2º) e o colegiado ampliado analisa todas as razões."
+},
+{
+"e": "A técnica do art. 942 aplica-se ao agravo de instrumento quando:",
+"a": {
+"A": "O resultado for não unânime em qualquer sentido.",
+"B": "Houver provimento por maioria para reformar decisão que julgou parcialmente o mérito.",
+"C": "O agravo for desprovido por maioria.",
+"D": "O agravo for provido por maioria para anular a decisão.",
+"E": "Nunca."
+},
+"g": "B",
+"c": "Art. 942, §3º, II; REsp 1.960.580. Também na liquidação que valida cálculos do credor (Info 844)."
+},
+{
+"e": "NÃO se aplica a técnica do julgamento ampliado:",
+"a": {
+"A": "À ação rescisória com resultado de rescisão parcial, por maioria.",
+"B": "À remessa necessária, ao IRDR, ao IAC e aos julgamentos do plenário ou corte especial.",
+"C": "Aos embargos de declaração quando o voto vencido nele surgido puder alterar o resultado.",
+"D": "À apelação em mandado de segurança.",
+"E": "À apelação não unânime que mantém a sentença."
+},
+"g": "B",
+"c": "Art. 942, §4º. Rescisão parcial: Enunciado 63 CJF; ED: Info 678."
+},
+{
+"e": "Sobre o cabimento da apelação, assinale a correta.",
+"a": {
+"A": "Interlocutórias não agraváveis precluem se não houver protesto.",
+"B": "O vencedor pode apelar de interlocutória cuja sucumbência não foi absorvida pela sentença, como multa processual.",
+"C": "O capítulo da sentença sobre tutela provisória é impugnado por agravo.",
+"D": "Da sentença em causa de Estado estrangeiro contra Município cabe apelação ao TRF.",
+"E": "Suscitada questão nas contrarrazões, o apelante não é ouvido."
+},
+"g": "B",
+"c": "Preclusão elástica (art. 1.009, §1º). Tutela na sentença: apelação (art. 1.013, §5º). Estado estrangeiro: ROC ao STJ. Contrarrazões: apelante ouvido em 15 dias (§2º)."
+},
+{
+"e": "As contrarrazões que impugnam o indeferimento de perícia, quando a parte venceu e o adversário apelou, são:",
+"a": {
+"A": "Recurso adesivo.",
+"B": "Impugnação duplamente subordinada: dependem do conhecimento e do provimento da apelação.",
+"C": "Inadmissíveis por preclusão.",
+"D": "Apelação autônoma.",
+"E": "Embargos de declaração."
+},
+"g": "B",
+"c": "Sucumbência jurídica conjectural; o adesivo depende só da admissibilidade do principal."
+},
+{
+"e": "Sobre a teoria da causa madura, assinale a INCORRETA.",
+"a": {
+"A": "Independe de pedido da parte.",
+"B": "Aplica-se ao agravo de instrumento e ao recurso ordinário constitucional.",
+"C": "Aplica-se ao recurso especial, mesmo sem prequestionamento.",
+"D": "Permite julgar o pedido omitido na sentença citra petita.",
+"E": "Reformada a sentença de prescrição, o tribunal julga o mérito se possível."
+},
+"g": "C",
+"c": "REsp 1.896.174: não se aplica ao REsp, por exigir prequestionamento. Art. 1.013, §§3º e 4º."
+},
+{
+"e": "O juiz de 1º grau, no processo de conhecimento, nega seguimento à apelação por intempestividade. Cabe (Tema 1.267):",
+"a": {
+"A": "Agravo de instrumento.",
+"B": "Reclamação, por usurpação da competência do tribunal.",
+"C": "Mandado de segurança.",
+"D": "Embargos de declaração com efeito infringente.",
+"E": "Nova apelação."
+},
+"g": "B",
+"c": "Art. 1.010, §3º. Na execução ou cumprimento de sentença cabe também agravo de instrumento (art. 1.015, p.ú.)."
+},
+{
+"e": "NÃO admite agravo de instrumento, segundo o STJ:",
+"a": {
+"A": "Decisão que afasta a prescrição.",
+"B": "Decisão que indefere efeito suspensivo aos embargos à execução.",
+"C": "Decisão que indefere a exclusão de litisconsorte.",
+"D": "Decisão que indefere a redistribuição do ônus da prova.",
+"E": "Decisão que define a competência."
+},
+"g": "C",
+"c": "REsp 1.724.453: só a que exclui. As demais são agraváveis (Info 643; AgInt REsp 1.847.449; REsp 1.802.025; Info 705)."
+},
+{
+"e": "Sobre o agravo de instrumento, assinale a correta.",
+"a": {
+"A": "Da decisão que acolhe a convenção de arbitragem cabe agravo.",
+"B": "A decisão que corrige de ofício o valor da causa é agravável.",
+"C": "Toda decisão no IDPJ é agravável, por ser incidente.",
+"D": "Cabe agravo contra todas as interlocutórias na recuperação judicial e na falência (Tema 1022).",
+"E": "Nos autos eletrônicos são obrigatórias as cópias do art. 1.017, I."
+},
+"g": "D",
+"c": "Acolher arbitragem é sentença (apelação); valor da causa: Info 849; IDPJ: só rol ou Tema 988 (Info 26 ext.); autos eletrônicos dispensam peças."
+},
+{
+"e": "Nos autos físicos, o agravante não comunicou ao juízo a interposição do agravo em 3 dias. Consequência:",
+"a": {
+"A": "Não conhecimento automático.",
+"B": "Inadmissibilidade, desde que o agravado alegue e prove o descumprimento.",
+"C": "Nenhuma.",
+"D": "Multa de 1% a 5%.",
+"E": "Conversão em agravo retido."
+},
+"g": "B",
+"c": "Art. 1.018, §§2º e 3º."
+},
+{
+"e": "Sobre o agravo interno, assinale a correta.",
+"a": {
+"A": "A multa de 1% a 5% cabe sempre que o agravo for desprovido.",
+"B": "A multa exige agravo manifestamente inadmissível ou improcedente em votação unânime.",
+"C": "Fazenda e beneficiário da gratuidade estão isentos da multa.",
+"D": "É sempre exigido o depósito da multa, mesmo para recurso que só discute a própria multa.",
+"E": "O relator não pode reproduzir os fundamentos da decisão agravada em nenhuma hipótese."
+},
+"g": "B",
+"c": "Art. 1.021, §4º. Fazenda/gratuidade pagam ao final (§5º); Info 902 dispensa depósito para discutir a multa; Tema 1306 admite reproduzir se não houver argumento novo."
+},
+{
+"e": "Segundo o Tema 1.201 do STJ (revisão do Tema 434), o agravo interno para exaurir instância contra decisão baseada em precedente qualificado do STJ/STF:",
+"a": {
+"A": "Nunca gera multa.",
+"B": "Autoriza a multa do art. 1.021, §4º, salvo se alegada fundamentadamente distinção ou superação.",
+"C": "Gera multa mesmo se a decisão se apoiar em julgado de 2º grau.",
+"D": "É incabível.",
+"E": "Gera multa automática de 10%."
+},
+"g": "B",
+"c": "Info 857. Sem multa também quando a decisão agravada se apoia em julgado de tribunal de 2º grau."
+}
+],
+"6": [
+{
+"e": "Sobre o bem de família, assinale a correta.",
+"a": {
+"A": "Bem de família legal depende de registro.",
+"B": "O legal (Lei 8.009) decorre da lei e não exige registro; o convencional (CC, arts. 1.711 a 1.722) exige instituição por escritura ou testamento, até 1/3 do patrimônio líquido, e registro.",
+"C": "O convencional dispensa registro.",
+"D": "Ambos exigem escritura.",
+"E": "Só o convencional protege móveis."
+},
+"g": "B",
+"c": "Lei 8.009, art. 1º, p.ú.: abrange construções, benfeitorias e móveis quitados que guarnecem a casa."
+},
+{
+"e": "Devedor insolvente compra de má-fé imóvel mais valioso e muda a família para ele. Pela Lei 8.009 (art. 4º):",
+"a": {
+"A": "o novo imóvel fica protegido.",
+"B": "o juiz pode transferir a impenhorabilidade para a moradia anterior ou anular a venda, liberando o imóvel mais valioso.",
+"C": "nenhum imóvel fica protegido para sempre.",
+"D": "só cabe ação pauliana.",
+"E": "o credor deve aceitar a troca."
+},
+"g": "B",
+"c": "A lei não protege a má-fé. Imóvel rural: proteção só da sede de moradia (§2º)."
+},
+{
+"e": "Sobre as súmulas do STJ quanto ao bem de família, assinale a correta.",
+"a": {
+"A": "Solteiro morando sozinho não tem proteção.",
+"B": "Abrange solteiros, separados e viúvos (364); o único imóvel locado a terceiros é impenhorável se a renda for para subsistência ou moradia da família (486); vaga de garagem com matrícula própria pode ser penhorada (449).",
+"C": "Imóvel locado perde sempre a proteção.",
+"D": "Vaga de garagem é sempre protegida.",
+"E": "A proteção depende de filhos."
+},
+"g": "B",
+"c": "Por isso se fala em 'bem de moradia'."
+},
+{
+"e": "Sobre a impenhorabilidade de até 40 salários mínimos, segundo o STJ, assinale a correta.",
+"a": {
+"A": "Deve ser reconhecida de ofício.",
+"B": "Não é matéria de ordem pública: deve ser alegada pelo executado na primeira oportunidade, nos embargos ou na impugnação, sob pena de preclusão (Tema 1235); em conta corrente ou outras aplicações, o devedor deve provar que é reserva para o mínimo existencial (REsp 1.677.144).",
+"C": "Na poupança, o devedor deve provar a destinação.",
+"D": "Qualquer saldo abaixo de 40 salários está protegido automaticamente em qualquer aplicação.",
+"E": "O limite é de 50 salários mínimos."
+},
+"g": "B",
+"c": "Na poupança há presunção. Tema 1285 discute papel-moeda, conta corrente e fundos."
+},
+{
+"e": "Sobre a penhora de salário, segundo o STJ, assinale a correta.",
+"a": {
+"A": "Honorários sucumbenciais entram na exceção da prestação alimentícia.",
+"B": "A impenhorabilidade pode ser mitigada para dívida não alimentar, mesmo com renda inferior a 50 salários mínimos, se inviáveis outros meios e comprovado que não compromete a subsistência digna, cabendo ao devedor esse ônus (Tema 1230); honorários sucumbenciais não se enquadram na exceção de prestação alimentícia (Tema 1153).",
+"C": "Só a renda acima de 50 salários pode ser penhorada, sem exceção.",
+"D": "O credor deve provar que a penhora não compromete a subsistência.",
+"E": "A penhora de 50% é automática para quem ganha 40 salários."
+},
+"g": "B",
+"c": "O professor critica o Tema 1230 como ativista. Verba de natureza alimentar ≠ prestação alimentícia."
+},
+{
+"e": "São exceções às impenhorabilidades, segundo a apostila:",
+"a": {
+"A": "dívida de condomínio contra o salário, sem limite.",
+"B": "dívida relativa ao próprio bem, inclusive a de sua aquisição (art. 833, §1º; Lei 8.009, art. 3º, II); prestação alimentícia contra salário e poupança; seguro de vida recebido, no que exceder 40 salários (REsp 1.361.354, precedente de turma); bem de família do fiador de locação residencial ou comercial (Tema 1127/STF).",
+"C": "bem de família do fiador só na locação residencial.",
+"D": "qualquer dívida trabalhista contra a poupança do autônomo.",
+"E": "o taxista pode opor a impenhorabilidade ao financiamento do próprio carro."
+},
+"g": "B",
+"c": "Máquinas agrícolas financiadas e dadas em garantia não são protegidas (art. 833, §3º)."
+},
+{
+"e": "Sobre os bens de terceiros que respondem à execução (art. 790), assinale a correta.",
+"a": {
+"A": "O sócio nunca tem benefício de ordem.",
+"B": "O sócio pode exigir a prévia excussão dos bens sociais, indicando bens na mesma comarca, livres e suficientes (art. 795); o fiador tem benefício semelhante, salvo renúncia (art. 794); quem paga pode executar o devedor nos mesmos autos.",
+"C": "O redirecionamento pelo art. 135 do CTN exige sempre IDPJ.",
+"D": "Bens do devedor em poder de terceiro não respondem.",
+"E": "A meação do cônjuge sempre responde por ilícito."
+},
+"g": "B",
+"c": "Súmula 251/STJ: a meação só responde pelo ilícito se o credor provar que o enriquecimento aproveitou ao casal. O professor critica os incisos III e VI do art. 790."
+},
+{
+"e": "Sobre a fraude à execução, assinale a correta.",
+"a": {
+"A": "Gera nulidade do negócio.",
+"B": "Gera ineficácia da alienação perante o exequente; para bens com registro, exige registro da penhora ou prova de má-fé do adquirente (Súmula 375), mas a doação a descendente após a citação presume má-fé (AREsp 2.847.102); para bens sem registro, o adquirente deve provar que tirou certidões.",
+"C": "Exige sempre ação pauliana.",
+"D": "No crédito tributário, depende do registro da penhora.",
+"E": "Só ocorre após a penhora."
+},
+"g": "B",
+"c": "Tributário: basta a inscrição em dívida ativa a partir de 09/06/2005 (art. 185 CTN; Tema 290), não a inclusão no CADIN, salvo reserva de bens suficientes. Também é ato atentatório (art. 774, I)."
+},
+{
+"e": "Sobre a fraude contra credores e o art. 790, VI, segundo a apostila:",
+"a": {
+"A": "dispensa ação própria.",
+"B": "exige, em regra, ação autônoma (pauliana); pela lei, o negócio é anulável; há precedentes do STJ que tratam o efeito como ineficácia relativa, limitada à proteção do credor.",
+"C": "torna o negócio nulo de pleno direito.",
+"D": "é igual à fraude à execução.",
+"E": "só se aplica a bens móveis."
+},
+"g": "B",
+"c": "Corrigir a afirmação de que 'a venda será nula'."
+},
+{
+"e": "Sobre a petição inicial e a admissão da execução por quantia, assinale a correta.",
+"a": {
+"A": "Sem indicação de bens penhoráveis, a execução é inadmissível.",
+"B": "Instrui-se com título, demonstrativo atualizado (índice, juros, termos, capitalização, descontos) e prova de condição/termo ou de contraprestação; vício sanável impõe emenda em 15 dias (art. 801); o juiz fixa honorários de 10%, reduzidos à metade se pagar em 3 dias, e majoráveis até 20%.",
+"C": "A emenda é mera faculdade do juiz.",
+"D": "Os honorários iniciais são de 20%.",
+"E": "O valor da causa é o do título original sem correção."
+},
+"g": "B",
+"c": "Arts. 798, 801 e 827. Valor da causa: principal corrigido + juros vencidos + penalidades (art. 292, I)."
+},
+{
+"e": "Sobre os efeitos da admissão da execução, assinale a correta.",
+"a": {
+"A": "O 'cite-se' por juízo incompetente não interrompe a prescrição.",
+"B": "O despacho que ordena a citação interrompe a prescrição, retroagindo à propositura, ainda que de juízo incompetente, se o exequente promover a citação (arts. 802 e 240, §2º); o exequente pode obter certidão para averbação premonitória, comunicando-a em 10 dias, e a alienação posterior presume-se em fraude (art. 828).",
+"C": "A averbação premonitória é penhora.",
+"D": "A averbação indevida não gera indenização.",
+"E": "Feita a penhora suficiente, as averbações dos demais bens ficam mantidas."
+},
+"g": "B",
+"c": "Deve cancelar as averbações dos bens não penhorados em 10 dias, sob pena de indenizar (§§2º e 5º)."
+}
+],
+"9": [
+{
+"e": "Admitido o IRDR, sobre a suspensão dos processos, assinale a correta.",
+"a": {
+"A": "É automática e exige os requisitos da tutela de urgência.",
+"B": "Não é automática (o relator ou o colegiado decide sua conveniência), mas, se determinada, dispensa os requisitos da tutela provisória; é irrecorrível; limita-se ao Estado ou região do tribunal; o relator pode, em vez de suspender, fixar interpretação provisória (aí sim com requisitos da tutela provisória).",
+"C": "Alcança todo o território nacional automaticamente.",
+"D": "Cabe agravo interno contra a suspensão.",
+"E": "Abrange só a comarca do processo-piloto."
+},
+"g": "B",
+"c": "Enunciado 140 da II Jornada × Enunciado 92 do FPPC. FGV/MPMT 2026: a suspensão não se limita à comarca."
+},
+{
+"e": "Sobre a ampliação da suspensão do IRDR para todo o país, assinale a correta.",
+"a": {
+"A": "O juiz pode pedi-la ao STJ.",
+"B": "Podem pedi-la ao STF/STJ as partes, o MP e a DP (art. 977, II e III), e qualquer parte de processo com a mesma questão, ainda que em outro Estado; o STJ exige lei federal, repetição em outros Estados e divergência entre ao menos dois tribunais (SIRDR 7); cessa se não houver REsp/RE contra o acórdão do IRDR.",
+"C": "O relator do IRDR decreta a suspensão nacional.",
+"D": "Basta a relevância da questão.",
+"E": "Vale mesmo sem recurso aos tribunais superiores."
+},
+"g": "B",
+"c": "Art. 982, §§3º a 5º; RISTJ, art. 271-A exige ainda prova da inadmissão do IRDR no tribunal da parte requerente."
+},
+{
+"e": "Sobre os processos suspensos pelo IRDR, assinale a correta.",
+"a": {
+"A": "O pedido de distinção vai ao relator do IRDR.",
+"B": "O pedido de distinção vai ao juiz (ou relator, no tribunal de origem) do processo sobrestado, pelo procedimento dos repetitivos (art. 1.037, §§8º a 13); da decisão cabe agravo de instrumento ou agravo interno; tutela de urgência é pedida ao juízo do processo suspenso; pode haver suspensão parcial e modulada.",
+"C": "O pedido é de overruling.",
+"D": "Não se homologam acordos durante a suspensão.",
+"E": "Novas ações não podem ser ajuizadas."
+},
+"g": "B",
+"c": "UFG 2024: distinguishing, pelo procedimento dos repetitivos. Não corre prescrição intercorrente nos processos suspensos, mas corre a prescrição das ações não ajuizadas."
+},
+{
+"e": "Sobre o prazo e o julgamento do IRDR, assinale a correta.",
+"a": {
+"A": "O prazo de 1 ano conta do pedido de instauração.",
+"B": "Prazo de 1 ano contado da admissão, com preferência (salvo réu preso e HC), cessando a suspensão depois, salvo decisão fundamentada; partes do processo originário e MP sustentam por 30 minutos; demais interessados, 30 minutos divididos, com inscrição 2 dias antes; o acórdão deve analisar todos os fundamentos (saturação).",
+"C": "Sustentação oral de 15 minutos.",
+"D": "A inscrição vai até o início da sessão.",
+"E": "O acórdão só precisa analisar os argumentos vencedores."
+},
+"g": "B",
+"c": "Arts. 980 e 984. Prazo impróprio. Partes de processos sobrestados não ingressam como assistentes (STJ)."
+},
+{
+"e": "Sobre a aplicação da tese do IRDR, assinale a correta.",
+"a": {
+"A": "É preciso aguardar o trânsito em julgado.",
+"B": "Aplica-se aos processos presentes e futuros na área do tribunal, inclusive juizados; não precisa aguardar o trânsito, mas, interposto REsp/RE (com efeito suspensivo automático), a suspensão só cessa com o julgamento desses recursos; descumprida ou mal aplicada, cabe reclamação, sem prejuízo do recurso.",
+"C": "Não alcança os juizados especiais.",
+"D": "Só vale para processos já ajuizados.",
+"E": "Cabe só recurso, nunca reclamação."
+},
+"g": "B",
+"c": "REsp 1.869.867/SC. Também gera tutela da evidência, improcedência liminar, dispensa de remessa necessária e de caução, julgamento monocrático."
+},
+{
+"e": "Publicado o acórdão paradigma, o autor de ação idêntica em 1º grau desiste antes da sentença. Então:",
+"a": {
+"A": "depende sempre da concordância do réu.",
+"B": "a desistência independe do consentimento do réu, mesmo após a contestação; se antes da contestação, fica isento de custas e honorários (art. 1.040, §§1º a 3º).",
+"C": "paga honorários em dobro.",
+"D": "só pode desistir no tribunal.",
+"E": "não pode desistir."
+},
+"g": "B",
+"c": "Regra dos repetitivos aplicada ao IRDR."
+},
+{
+"e": "Sobre a revisão de tese, agências reguladoras e recursos no IRDR, assinale a correta.",
+"a": {
+"A": "A revisão de tese não pode ser feita de ofício.",
+"B": "A revisão pode ser de ofício ou a pedido do MP/DP (e, para a doutrina, das partes), adotando-se causa-modelo; a agência reguladora é comunicada do resultado, não intimada a participar; o REsp/RE tem efeito suspensivo e presume-se a repercussão geral; a tese ganha alcance nacional só se o mérito do recurso for apreciado.",
+"C": "A agência deve ser intimada para intervir.",
+"D": "Basta interpor REsp para a tese valer em todo o país.",
+"E": "Na revisão de tese cabe REsp."
+},
+"g": "B",
+"c": "FGV/TJSE 2025: gabarito D (overriding; não usar distinguishing como via indireta de superação). Revisão ou desistência = sem 'causa decidida' → não cabe REsp (REsp 1.798.374)."
+},
+{
+"e": "Sobre recurso e IRDR, segundo a apostila, assinale a correta.",
+"a": {
+"A": "Quem venceu no IRDR nunca tem interesse recursal.",
+"B": "Há 'sucumbência jurídica': quem venceu pode recorrer para ampliar a tese ao âmbito nacional (ARE 1.307.386); o amicus curiae pode recorrer; IRDR julgado com mandado de segurança originário denegado desafia recurso ordinário, não REsp.",
+"C": "Cabe REsp do acórdão de IRDR originado de MS denegado.",
+"D": "O amicus nunca recorre no IRDR.",
+"E": "As partes dos processos suspensos são pacificamente legitimadas."
+},
+"g": "B",
+"c": "AgInt no REsp 2.056.198 (Info 832)."
+},
+{
+"e": "Diferencie processo coletivo e IRDR, segundo a apostila.",
+"a": {
+"A": "São iguais.",
+"B": "O processo coletivo tem legitimados extraordinários, começa em 1º grau, gera coisa julgada coletiva e permite autoexclusão (art. 104 CDC); o IRDR é técnica individual com repercussão coletiva, vincula pela ratio, não permite autoexclusão e sempre forma precedente qualificado.",
+"C": "O IRDR permite autoexclusão.",
+"D": "O processo coletivo sempre forma precedente vinculante.",
+"E": "O IRDR gera coisa julgada erga omnes."
+},
+"g": "B",
+"c": "Enunciado 44 ENFAM admite IRDR nos juizados, julgado por órgão de uniformização do sistema."
+},
+{
+"e": "Sobre o IAC, assinale a correta.",
+"a": {
+"A": "Exige repetição em múltiplos processos.",
+"B": "Cabe em recurso, remessa ou processo originário com relevante questão de direito e grande repercussão social (jurídica, econômica ou política), sem repetição em múltiplos processos, ou para prevenir/compor divergência interna (IAC preventivo); propõe o relator, de ofício, ou a parte, o MP e a DP — não o juiz; o colegiado decide.",
+"C": "O juiz pode suscitar o IAC.",
+"D": "Não cabe IAC preventivo.",
+"E": "O relator decide sozinho a assunção."
+},
+"g": "B",
+"c": "IRDR: não preventivo, juiz pode suscitar. IAC: preventivo, juiz não pode. Prova (incorreta): 'desde que haja efetiva repetição'."
+},
+{
+"e": "Sobre o IAC nos tribunais superiores e sua eficácia, assinale a correta.",
+"a": {
+"A": "Cabe IAC em recurso extraordinário.",
+"B": "No STF cabe em competência originária (inclusive reclamação) ou recursal ordinária, não em RE (Rcl 73.295, 2025); a repetição não impede o IAC se houver relevância própria; o acórdão vincula juízes e órgãos fracionários, com reclamação; o STJ não aplica a suspensão do IRDR ao IAC.",
+"C": "O IAC integra o microssistema de demandas repetitivas.",
+"D": "Do IAC no STJ cabe novo REsp.",
+"E": "O IAC não vincula."
+},
+"g": "B",
+"c": "IAC integra o microssistema de precedentes qualificados. Desistência do recurso não impede a análise (Enunciado 65 CJF)."
+},
+{
+"e": "Sobre o incidente de arguição de inconstitucionalidade, assinale a correta.",
+"a": {
+"A": "O órgão especial julga também a apelação.",
+"B": "Rejeitada a arguição pela turma, segue o julgamento; acolhida, vai ao plenário/órgão especial, que julga só a inconstitucionalidade (cisão funcional); dispensa-se se já houver pronunciamento deles ou do plenário do STF; o RE é interposto contra o acórdão da turma que completa o julgamento (Súmula 513).",
+"C": "A reserva de plenário vale para declarar constitucionalidade.",
+"D": "Cabe RE da decisão do órgão especial.",
+"E": "Não se admite amicus curiae."
+},
+"g": "B",
+"c": "Arts. 948 a 950; CF, art. 97."
+},
+{
+"e": "Sobre a reclamação, assinale a correta.",
+"a": {
+"A": "É mero direito de petição.",
+"B": "Tem natureza de ação: cita-se o beneficiário (15 dias), requisitam-se informações (10 dias), o MP tem vista por 5 dias; não cabe após o trânsito em julgado, mas a proposta antes não perde o objeto com o trânsito superveniente; pode ser proposta em qualquer tribunal, julgando o órgão cuja autoridade se quer garantir.",
+"C": "Tem efeito suspensivo automático.",
+"D": "Cabe após o trânsito, como rescisória.",
+"E": "O beneficiário não é citado."
+},
+"g": "B",
+"c": "Arts. 988 a 993. Procedente: cassa a decisão ou determina medida adequada."
+},
+{
+"e": "O juiz de 1º grau nega seguimento à apelação por intempestividade. Segundo o Tema 1267/STJ:",
+"a": {
+"A": "cabe agravo de instrumento em qualquer processo.",
+"B": "há usurpação da competência do tribunal: cabe reclamação; em execução ou cumprimento de sentença, também agravo de instrumento; a fungibilidade com correição/MS valeu só até a publicação do tema.",
+"C": "cabe correição parcial sempre.",
+"D": "a decisão é válida.",
+"E": "cabe mandado de segurança como regra."
+},
+"g": "B",
+"c": "Art. 1.010, §3º: admissibilidade só no tribunal."
+},
+{
+"e": "Sobre a reclamação e os precedentes de RE/REsp, assinale a correta.",
+"a": {
+"A": "Cabe sempre, diretamente.",
+"B": "Pela lei, só esgotadas as instâncias ordinárias ou contra ato manifestamente contrário (Lei 15.484/2026); o STF admite sem esgotar se houver perecimento do direito (Rcl 65.976); o STJ não admite para repetitivos mesmo esgotadas (Rcl 36.476), ressalvado o REsp com relevância em casos excepcionais.",
+"C": "O STJ admite amplamente.",
+"D": "O STF nunca relativiza.",
+"E": "Não há previsão para REsp com relevância."
+},
+"g": "B",
+"c": "Não cabe reclamação por transcendência dos motivos determinantes (STF, Rcl 8168). Honorários: o STJ admite na reclamação indeferida com comparecimento espontâneo (Rcl 41.569)."
+}
+],
+"10": [
+{
+"e": "Sobre a natureza e o objeto da ação rescisória, assinale a correta.",
+"a": {
+"A": "É recurso.",
+"B": "É ação autônoma de impugnação, de competência originária de tribunal, contra decisão de mérito (art. 487, I e II) transitada em julgado — sentença, interlocutória, acórdão ou monocrática —, ainda que não esgotados os recursos (Súmula 514/STF); pode atingir só um capítulo.",
+"C": "Exige o esgotamento dos recursos.",
+"D": "Cabe contra homologação de acordo.",
+"E": "O juízo rescisório é sempre desconstitutivo."
+},
+"g": "B",
+"c": "Juízo rescindente: desconstitutivo; rescisório: depende do caso. Cabe rescisória de rescisória, da questão prejudicial (art. 503, §1º), da liquidação e da monitória não embargada."
+},
+{
+"e": "Cabe rescisória de decisão terminativa?",
+"a": {
+"A": "Nunca.",
+"B": "Sim, se presente hipótese do art. 966 e a decisão impedir nova propositura da demanda (casos do art. 486, §1º) ou a admissibilidade do recurso; neste caso, só para 'destravar' o recurso.",
+"C": "Só no juizado.",
+"D": "Sempre que extinguir sem mérito.",
+"E": "Só contra acórdão do STJ."
+},
+"g": "B",
+"c": "Art. 966, §2º."
+},
+{
+"e": "Não cabe ação rescisória, segundo a apostila:",
+"a": {
+"A": "contra sentença de investigação de paternidade.",
+"B": "contra acordo homologado (cabe anulatória, mesmo após o trânsito — REsp 2.230.360, 2026), decisão de controle concentrado, sentença de estabilização da tutela antecedente, decisão de suspensão de segurança e causas dos juizados (onde o Tema 100 admite simples petição no prazo da rescisória).",
+"C": "contra acórdão do STJ que julgou o mérito.",
+"D": "contra decisão interlocutória de mérito.",
+"E": "contra decisão em homologação de sentença estrangeira, para controlar a validade do processo."
+},
+"g": "B",
+"c": "O STJ (Inf. 902) admite rescisória em homologação de decisão estrangeira, só para requisitos de validade."
+},
+{
+"e": "Sobre os incisos I a IV do art. 966, assinale a correta.",
+"a": {
+"A": "Exige-se condenação penal do juiz peitado.",
+"B": "Não se exige prévia ação penal; em colegiado, o voto do juiz corrupto ou impedido deve ter sido decisivo; impedimento e incompetência absoluta autorizam rescisória mesmo se não alegados (suspeição e incompetência relativa, não); o dolo deve causar diretamente a decisão.",
+"C": "A suspeição autoriza rescisória.",
+"D": "A incompetência relativa autoriza rescisória.",
+"E": "Basta voto vencido de juiz impedido."
+},
+"g": "B",
+"c": "Ofensa à coisa julgada: eficácia negativa ou positiva."
+},
+{
+"e": "Havendo duas coisas julgadas conflitantes, segundo o STJ:",
+"a": {
+"A": "prevalece sempre a primeira.",
+"B": "prevalece a segunda enquanto não rescindida (EAREsp 600.811); mas, se a primeira já foi executada ou teve execução iniciada, ela prevalece (AgInt nos EDcl no REsp 1.930.955).",
+"C": "ambas são nulas.",
+"D": "prevalece a mais favorável ao réu.",
+"E": "depende de querela nullitatis."
+},
+"g": "B",
+"c": "Passado o prazo da rescisória, a segunda vale para sempre."
+},
+{
+"e": "Sobre a violação manifesta de norma jurídica (inciso V), assinale a correta.",
+"a": {
+"A": "Abrange só texto literal de lei.",
+"B": "Norma inclui princípios e precedentes vinculantes; cabe 'rescisória por distinção' (decisão baseada em súmula/repetitivo sem considerar distinção, demonstrada sob pena de inépcia); para a Súmula 343, considera-se a pacificação na data da publicação da decisão rescindenda, não do trânsito.",
+"C": "A Súmula 343 deixou de valer após o CPC/2015.",
+"D": "O tribunal reexamina toda a decisão, mesmo violações não alegadas.",
+"E": "Considera-se a pacificação no trânsito em julgado."
+},
+"g": "B",
+"c": "EREsp 1.711.942 (Inf. 840). MPRS 2025: gabarito B. Não se reexaminam violações não alegadas (REsp 1.663.326)."
+},
+{
+"e": "Sobre rescisória e precedentes supervenientes, assinale a correta.",
+"a": {
+"A": "Decisão em harmonia com o Plenário do STF à época é rescindível se o precedente for superado.",
+"B": "Não cabe rescisória se o julgado seguia o Plenário do STF à época, ainda que superado depois (Tema 136); cabe rescisória para adequar decisão à modulação de tese de repercussão geral (Tema 1338); para precedente superveniente do STJ, a 1ª Seção contou o prazo do trânsito da última decisão (AgInt na AR 7.954, 2026).",
+"C": "A decisão do STF rescinde automaticamente as sentenças anteriores.",
+"D": "Precedente do STJ abre novo prazo bienal.",
+"E": "Não cabe rescisória por decisão posterior do STF."
+},
+"g": "B",
+"c": "Relações instantâneas: precisa de rescisória (Tema 733)."
+},
+{
+"e": "Pela tese da AR 2876, o STF:",
+"a": {
+"A": "mantém o §14 do art. 525.",
+"B": "pode definir caso a caso os efeitos temporais de seus precedentes e se cabem rescisórias; no silêncio, a rescisória deve ser proposta em 2 anos do trânsito da decisão do STF, com retroação limitada a 5 anos do ajuizamento; e a inexigibilidade pode ser alegada na impugnação seja a decisão do STF anterior ou posterior ao trânsito, salvo preclusão.",
+"C": "proíbe rescisória por decisão do STF.",
+"D": "fixa retroação ilimitada.",
+"E": "só admite impugnação se a decisão do STF for anterior."
+},
+"g": "B",
+"c": "Declarou inconstitucionais o §14 do art. 525 e o §7º do art. 535. ENAM 2026: rescisória cabível respeitados os limites da modulação."
+},
+{
+"e": "Nas relações jurídicas de trato sucessivo, sobrevindo precedente vinculante contrário:",
+"a": {
+"A": "é sempre necessária rescisória.",
+"B": "a coisa julgada perde eficácia automaticamente para o futuro (art. 505, I; Temas 881 e 885 do STF), respeitadas as anterioridades no tributário; o STJ estendeu aos repetitivos (REsp 2.166.724, 2026) e afasta a Súmula 343 da ação revisional; a rescisória ainda é útil para efeitos ex tunc (AR 5.541).",
+"C": "a coisa julgada é imutável.",
+"D": "a decisão do STF anterior à repercussão geral também cessa os efeitos automaticamente.",
+"E": "nem revisão nem rescisória cabem."
+},
+"g": "B",
+"c": "Temas 881/885 operam na eficácia; a rescisória, na validade."
+},
+{
+"e": "Sobre prova falsa, prova nova e erro de fato, assinale a correta.",
+"a": {
+"A": "Prova nova é a produzida após o trânsito.",
+"B": "Prova falsa pode ser apurada no crime ou na própria rescisória, e a decisão deve se fundar nela; prova nova já existia, era ignorada ou não pôde ser usada, é obtida após o trânsito, sozinha garante resultado favorável e pode ser de qualquer espécie; erro de fato deve ser verificável pelos autos, sem controvérsia nem pronunciamento sobre ele.",
+"C": "Prova nova só pode ser documento.",
+"D": "Erro de fato admite novas provas na rescisória.",
+"E": "Prova nova serve para provar fato novo."
+},
+"g": "B",
+"c": "Arts. 966, VI a VIII, e §1º. REsp 1.770.123: inclusive testemunhal."
+},
+{
+"e": "Sobre o prazo da ação rescisória, assinale a correta.",
+"a": {
+"A": "É prescricional e não se prorroga.",
+"B": "É de 2 anos (decadencial), do trânsito da última decisão do processo, prorrogável ao primeiro dia útil; prova nova: da descoberta, no máximo 5 anos do trânsito; simulação/colusão: para terceiro e MP que não interveio, da ciência, sem limite máximo; é comum às partes.",
+"C": "Conta-se do trânsito de cada capítulo.",
+"D": "Na simulação conta da data do ato.",
+"E": "O recurso manifestamente intempestivo de má-fé amplia o prazo."
+},
+"g": "B",
+"c": "Art. 975; Súmula 401/STJ. Polo passivo só pode ser alterado dentro do biênio."
+},
+{
+"e": "Sobre competência e legitimidade na rescisória, assinale a correta.",
+"a": {
+"A": "Ajuíza-se em 1º grau.",
+"B": "Se o STF/STJ não conheceu do recurso, sem apreciar a questão, a competência é do tribunal local; se apreciou a questão de fundo, é do tribunal superior (Súmula 249/STF); erro de competência leva à emenda e remessa; o MP é legitimado se não foi ouvido quando obrigatório ou em colusão, e só intervém nas hipóteses do art. 178.",
+"C": "O MP intervém em todas as rescisórias.",
+"D": "Terceiro incluído indevidamente no cumprimento pode rescindir o título.",
+"E": "Na paternidade com genitor falecido, o réu é o espólio."
+},
+"g": "B",
+"c": "Rescindente: litisconsórcio unitário; rescisório: simples. Herdeiros são os réus (REsp 1.667.576). CVM e CADE podem propor."
+},
+{
+"e": "Sobre o procedimento da rescisória, assinale a correta.",
+"a": {
+"A": "O depósito de 5% pode ser por fiança bancária.",
+"B": "O depósito é de 5% do valor da causa, em dinheiro, até 1.000 salários mínimos, dispensado para entes públicos, MP, DP e beneficiários da gratuidade; vira multa só se, por unanimidade, a ação for inadmissível ou improcedente; extinta monocraticamente por indeferimento, pode ser levantado.",
+"C": "Município deve fazer o depósito.",
+"D": "A rescisória suspende automaticamente o cumprimento.",
+"E": "O réu revel sofre presunção de veracidade."
+},
+"g": "B",
+"c": "Art. 968. Tutela provisória pode suspender o cumprimento (art. 969). Contestação: 15 a 30 dias, sem audiência de conciliação; reconvenção exige depósito. Técnica do art. 942 se não unânime a procedência."
+},
+{
+"e": "Sobre a querela nullitatis, assinale a correta.",
+"a": {
+"A": "É julgada pelo tribunal, em 2 anos.",
+"B": "Serve a vícios transrescisórios (como falta ou nulidade de citação), sem prazo e sem depósito; é julgada pelo juízo que proferiu a decisão; pode ser arguida por ação declaratória, defesa, cumprimento de sentença ou mandado de segurança.",
+"C": "Exige depósito de 5%.",
+"D": "Só pode ser proposta no STJ.",
+"E": "Trata de vícios de validade como o impedimento."
+},
+"g": "B",
+"c": "REsp 2.095.463. Impedimento é plano da validade: rescisória."
+},
+{
+"e": "Sobre o conceito de recurso e os sucedâneos, assinale a correta.",
+"a": {
+"A": "Recurso pode ser criado por negócio processual.",
+"B": "Recurso é voluntário, previsto em lei federal, na mesma relação processual, para anular, reformar, integrar ou esclarecer; a remessa necessária não é recurso (sem voluntariedade, taxatividade, dialeticidade e prazo), sendo dispensada abaixo de 1.000/500/100 salários mínimos ou se a sentença seguir súmula, repetitivo, IRDR/IAC ou orientação administrativa do ente.",
+"C": "Remessa necessária é recurso.",
+"D": "Pedido de reconsideração interrompe o prazo.",
+"E": "Correição parcial é recurso."
+},
+"g": "B",
+"c": "Error in procedendo → anulação; in judicando → reforma. O pedido de esclarecimentos do art. 357, §1º, adia o início do prazo do agravo (REsp 1.703.571)."
+},
+{
+"e": "Sobre a classificação e o recurso subordinado, assinale a correta.",
+"a": {
+"A": "Recurso total impugna toda a decisão.",
+"B": "Recurso total impugna toda a parcela que gerou sucumbência; RE, REsp e ED são de fundamentação vinculada; são subordinados o adesivo e a impugnação de interlocutória não agravável nas contrarrazões; se a vitória absorveu a sucumbência da interlocutória, o recurso nas contrarrazões é duplamente subordinado.",
+"C": "Embargos de divergência são recursos ordinários.",
+"D": "Recursos extraordinários protegem imediatamente o interesse das partes.",
+"E": "Contrarrazões nunca veiculam recurso."
+},
+"g": "B",
+"c": "Art. 1.009, §1º. Ex.: venceu, mas teve perícia indeferida."
+}
+],
+"11": [
+{
+"e": "Sobre o recurso adesivo no CPC, assinale a correta.",
+"a": {
+"A": "Cabe em qualquer recurso, inclusive agravo de instrumento, por previsão expressa.",
+"B": "Exige sucumbência recíproca e é interposto no prazo de que a parte dispõe para responder.",
+"C": "Pode complementar razões esquecidas no recurso principal.",
+"D": "Supre recurso principal interposto fora do prazo.",
+"E": "Depende de a parte já ter recorrido de forma principal."
+},
+"g": "B",
+"c": "Art. 997, §§1º e 2º, I: sucumbência recíproca, prazo das contrarrazões; cabe em apelação, REsp e RE. Não serve para complementar nem para suprir intempestividade."
+},
+{
+"e": "Segundo o STJ (REsp 1.899.732/2023), a renúncia expressa ao prazo do recurso principal:",
+"a": {
+"A": "Estende-se automaticamente ao adesivo.",
+"B": "Não se estende, de forma presumida, ao prazo do recurso adesivo.",
+"C": "Torna o adesivo intempestivo.",
+"D": "Só vale se homologada pelo juiz.",
+"E": "Impede também as contrarrazões."
+},
+"g": "B",
+"c": "O direito ao adesivo só se exerce após a intimação para contrarrazões; a renúncia ao principal não o alcança."
+},
+{
+"e": "Sobre o recurso adesivo, é INCORRETO afirmar:",
+"a": {
+"A": "O FONAJE (Enunciado 88) não admite adesivo no Juizado Especial.",
+"B": "O STJ admite o recurso especial adesivo cruzado ao recurso extraordinário da parte contrária.",
+"C": "A doutrina majoritária admite adesivo no recurso ordinário das causas internacionais.",
+"D": "O autor que pediu danos morais maiores que os fixados pode aderir (Tema 459).",
+"E": "Adesivo e contrarrazões não precisam ser simultâneos, bastando o prazo de resposta."
+},
+"g": "B",
+"c": "O STJ exige que o adesivo seja da mesma espécie do principal; rejeita o adesivo cruzado (REsp 1.645.625)."
+},
+{
+"e": "Quanto à subordinação do recurso adesivo (art. 997, §2º), assinale a correta.",
+"a": {
+"A": "O adesivo fica limitado à matéria do recurso principal.",
+"B": "A gratuidade do recorrente principal dispensa o preparo do adesivo.",
+"C": "Concedida tutela antecipada no adesivo, o STJ não admite a desistência do recurso principal.",
+"D": "O não conhecimento do principal não afeta o adesivo.",
+"E": "A desistência do principal nunca prejudica o adesivo."
+},
+"g": "C",
+"c": "REsp 1.285.405 (boa-fé). O adesivo pode impugnar capítulo diverso; a gratuidade não se estende; inadmitido ou desistido o principal, o adesivo não é conhecido."
+},
+{
+"e": "Sobre o duplo grau de jurisdição, assinale a correta.",
+"a": {
+"A": "É garantia constitucional expressa e absoluta.",
+"B": "Exige sempre órgão de hierarquia superior.",
+"C": "Os embargos infringentes da LEF, julgados pelo próprio juiz, configuram duplo grau horizontal.",
+"D": "Não tem previsão no Pacto de San José.",
+"E": "A Turma Recursal é exemplo de duplo grau vertical."
+},
+"g": "C",
+"c": "Duplo grau é a exigência de revisão; é princípio constitucional implícito e relativizável; art. 8.2.h da CADH. Turma Recursal = horizontal; apelação = vertical."
+},
+{
+"e": "O relator, verificando que o recurso não impugnou especificamente os fundamentos da decisão:",
+"a": {
+"A": "Deve dar 5 dias para complementar a fundamentação.",
+"B": "Não conhece do recurso; o prazo do art. 932, p.ú., serve só para vício formal ou documentação.",
+"C": "Remete ao colegiado obrigatoriamente.",
+"D": "Converte o recurso em agravo interno.",
+"E": "Julga o mérito de ofício."
+},
+"g": "B",
+"c": "Art. 932, III; STF ARE 953.221 (Info 829): o prazo de 5 dias não serve para complementar fundamentação."
+},
+{
+"e": "Sobre os poderes do relator (art. 932), assinale a correta.",
+"a": {
+"A": "Só o colegiado pode homologar acordo no tribunal.",
+"B": "Pode dar provimento ao recurso contra decisão contrária a súmula do STJ sem ouvir o recorrido.",
+"C": "Pode negar provimento a recurso contrário a tese de IRDR ou IAC.",
+"D": "Suas decisões monocráticas são irrecorríveis.",
+"E": "Não aprecia tutela provisória recursal."
+},
+"g": "C",
+"c": "Art. 932, IV, c. Homologa acordo (I); dar provimento exige contrarrazões facultadas (V); cabe agravo interno."
+},
+{
+"e": "Sobre taxatividade e voluntariedade, assinale a correta.",
+"a": {
+"A": "Negócio processual (art. 190) pode criar recurso.",
+"B": "A interposição de recurso inexistente gera preclusão consumativa.",
+"C": "A técnica de julgamento ampliado (art. 942) não é recurso, por ser automática e não prevista no rol legal.",
+"D": "A remessa necessária é recurso.",
+"E": "O rol do art. 994 é exauriente; não há outros recursos."
+},
+"g": "C",
+"c": "REsp 1.733.820. Recurso inexistente não gera preclusão (Info 820). Há recurso inominado e embargos infringentes da LEF fora do art. 994."
+},
+{
+"e": "Sobre a singularidade (unirrecorribilidade), assinale a correta.",
+"a": {
+"A": "Proíbe um único agravo contra duas interlocutórias.",
+"B": "Admite interposição simultânea de REsp e RE quando o acórdão tem fundamentos constitucional e infraconstitucional suficientes.",
+"C": "Na interposição conjunta, os autos vão primeiro ao STF.",
+"D": "Permite apelar e depois agravar da mesma decisão no prazo.",
+"E": "A última palavra sobre a prejudicialidade entre REsp e RE é do STJ."
+},
+"g": "B",
+"c": "Súm. 126 STJ e 283 STF; art. 1.031 (autos vão primeiro ao STJ; STF decide a prejudicialidade). Um agravo pode atacar duas decisões (Info 503)."
+},
+{
+"e": "Decisão do presidente do tribunal que nega seguimento a REsp por conformidade com tema repetitivo:",
+"a": {
+"A": "Desafia agravo em recurso especial.",
+"B": "Desafia agravo interno, sem fungibilidade com o AREsp.",
+"C": "É irrecorrível.",
+"D": "Desafia embargos de divergência.",
+"E": "Desafia mandado de segurança."
+},
+"g": "B",
+"c": "Art. 1.030, §2º, e 1.042; STJ AgInt no AREsp 2.148.444: erro grosseiro. Fundamentos mistos admitem os dois agravos (Enunciado 77 CJF)."
+},
+{
+"e": "São requisitos gerais da fungibilidade recursal, construídos pela jurisprudência:",
+"a": {
+"A": "Dúvida subjetiva da parte e boa-fé.",
+"B": "Dúvida objetiva, inexistência de erro grosseiro e interposição no prazo menor.",
+"C": "Previsão legal expressa e preparo.",
+"D": "Concordância da parte contrária.",
+"E": "Apenas a tempestividade."
+},
+"g": "B",
+"c": "A dúvida objetiva pode ser relativizada quando o erro decorre de ato do próprio órgão julgador (Info 613). O prazo menor perdeu relevância com prazos de 15 dias."
+},
+{
+"e": "Sobre a fungibilidade, assinale a INCORRETA.",
+"a": {
+"A": "Apelação contra decisão que julga a liquidação é erro grosseiro.",
+"B": "Apelação contra a decisão que julga procedente a 1ª fase da ação de exigir contas, em regra, é erro grosseiro (Tema 1281).",
+"C": "Os embargos de declaração podem ser conhecidos como agravo interno, com intimação para complementar em 5 dias.",
+"D": "O STF pode remeter ao STJ o RE com ofensa reflexa, para julgamento como REsp.",
+"E": "A fungibilidade típica exige sempre, além do texto legal, os três requisitos gerais."
+},
+"g": "E",
+"c": "Prevalece na jurisprudência que a fungibilidade típica segue só os requisitos do próprio artigo (arts. 1.024, §3º, 1.032 e 1.033)."
+},
+{
+"e": "A proibição da reformatio in pejus NÃO impede:",
+"a": {
+"A": "Que o tribunal reduza a condenação em recurso só do autor, sem matéria de ordem pública.",
+"B": "Que o tribunal reconheça de ofício a prescrição em recurso só do autor (efeito translativo).",
+"C": "Que o tribunal agrave a situação sem recurso da outra parte por mera revaloração das provas.",
+"D": "Que o tribunal aumente pena de multa a pedido do próprio recorrente.",
+"E": "Nenhuma exceção é admitida."
+},
+"g": "B",
+"c": "Exceções: causa madura (art. 1.013, §3º, I), honorários na improcedência liminar, efeito translativo e juros/correção."
+},
+{
+"e": "Genésio apelou da decisão que rejeitou a impugnação ao cumprimento de sentença e, ainda no prazo, interpôs agravo de instrumento. O tribunal deve:",
+"a": {
+"A": "Conhecer do agravo, recurso correto.",
+"B": "Aplicar a fungibilidade à apelação.",
+"C": "Não conhecer de nenhum, por preclusão consumativa e erro grosseiro.",
+"D": "Conhecer dos dois.",
+"E": "Considerar a decisão irrecorrível."
+},
+"g": "C",
+"c": "FGV/MPGO 2024: consumação e unirrecorribilidade; erro grosseiro afasta a fungibilidade."
+},
+{
+"e": "Sobre a complementariedade, é exceção legal à vedação de complementar razões:",
+"a": {
+"A": "O protesto por razões no tribunal.",
+"B": "A complementação nos limites da modificação, em 15 dias, após embargos de declaração acolhidos com efeito modificativo (art. 1.024, §4º).",
+"C": "A juntada de novos fundamentos até o julgamento.",
+"D": "A substituição da apelação por agravo.",
+"E": "O aditamento livre em sustentação oral."
+},
+"g": "B",
+"c": "Outras exceções: conversão REsp→RE (15 dias, art. 1.032) e ED→agravo interno (5 dias)."
+},
+{
+"e": "Sobre o efeito devolutivo, assinale a correta.",
+"a": {
+"A": "Na dimensão vertical vigora o princípio dispositivo.",
+"B": "A dimensão horizontal é definida pelo recorrente; na vertical, o tribunal conhece de todas as questões do capítulo impugnado, ainda que não decididas.",
+"C": "A remessa necessária limita-se ao que o ente público impugnou.",
+"D": "Contrarrazões podem devolver capítulos desfavoráveis ao vencedor.",
+"E": "Os §§1º e 2º do art. 1.013 só valem para a apelação."
+},
+"g": "B",
+"c": "Tantum devolutum quantum appellatum; remessa necessária devolve tudo; capítulo desfavorável exige adesivo (REsp 2.150.706); §§1º e 2º valem para todos os recursos."
+},
+{
+"e": "Sobre o efeito translativo, prevalece na jurisprudência que:",
+"a": {
+"A": "Alcança capítulos não impugnados.",
+"B": "Fica limitado ao capítulo impugnado e não se aplica aos recursos excepcionais, que exigem prequestionamento.",
+"C": "Aplica-se ao REsp mesmo sem prequestionamento, em matéria de ordem pública.",
+"D": "Não existe no processo civil.",
+"E": "Só se aplica na remessa necessária."
+},
+"g": "B",
+"c": "REsp 1.998.498; AgInt no AREsp 1.370.035; Corte Especial: ordem pública também precisa de prequestionamento."
+},
+{
+"e": "Sobre o efeito suspensivo, assinale a correta.",
+"a": {
+"A": "Os embargos de declaração têm efeito suspensivo automático.",
+"B": "A apelação contra sentença que rejeita embargos à monitória tem efeito suspensivo automático.",
+"C": "O efeito suspensivo ope judicis pode fundar-se só na probabilidade de provimento (evidência).",
+"D": "Antes do juízo de admissibilidade na origem, o STF concede cautelar para dar efeito suspensivo ao RE.",
+"E": "A hipoteca judiciária depende do fim do efeito suspensivo."
+},
+"g": "C",
+"c": "Art. 1.012, §4º, aplicável a todos os recursos. ED só interrompem; monitória: sem efeito suspensivo (REsp 2.235.316); Súm. 634 STF."
+},
+{
+"e": "O efeito expansivo subjetivo (art. 1.005), segundo o STJ (REsp 1.993.772):",
+"a": {
+"A": "Aplica-se só ao litisconsórcio unitário.",
+"B": "Aplica-se ao unitário e a outras hipóteses em que a falta de tratamento igual gere situação aberrante.",
+"C": "Nunca se aplica à solidariedade passiva.",
+"D": "Depende de pedido do litisconsorte omisso.",
+"E": "É vedado pela proibição da reformatio in pejus."
+},
+"g": "B",
+"c": "Amplia o art. 1.005 além do unitário."
+},
+{
+"e": "Sobre os efeitos regressivo e substitutivo, assinale a correta.",
+"a": {
+"A": "Não há retratação na apelação contra sentença terminativa.",
+"B": "No agravo interno quem se retrata é o juiz de 1º grau.",
+"C": "Recurso não conhecido substitui a decisão recorrida.",
+"D": "Há efeito substitutivo quando o tribunal conhece e mantém ou reforma a decisão; não quando anula e devolve os autos.",
+"E": "Apelação intempestiva obriga o juiz a se retratar na improcedência liminar."
+},
+"g": "D",
+"c": "Art. 1.008. Retratação: art. 485, §7º, e 332, §3º; no agravo interno, o relator."
+},
+{
+"e": "Sobre legitimidade e interesse recursal, assinale a INCORRETA.",
+"a": {
+"A": "Parte e advogado têm legitimidade concorrente quanto aos honorários.",
+"B": "O MP pode recorrer como fiscal da ordem jurídica, ainda que a parte não recorra (Súm. 99 STJ).",
+"C": "O amicus curiae pode opor ED em RE com repercussão geral.",
+"D": "O terceiro prejudicado deve demonstrar prejuízo jurídico, não interesse econômico reflexo.",
+"E": "O réu tem interesse em apelar da sentença sem resolução de mérito para obter julgamento de mérito."
+},
+"g": "C",
+"c": "STF, Tema 881 (Info 1131): amicus curiae não tem legitimidade para ED em RE com repercussão geral; pode recorrer da decisão do IRDR."
+},
+{
+"e": "Há interesse recursal, excepcionalmente, para recorrer só da fundamentação:",
+"a": {
+"A": "Em qualquer sentença de improcedência.",
+"B": "Na ação civil pública julgada improcedente por insuficiência de provas (coisa julgada secundum eventum probationis).",
+"C": "Quando o autor vence e concorda com a sentença.",
+"D": "Na cumulação alternativa acolhida.",
+"E": "Quando acolhido o pedido principal na cumulação subsidiária."
+},
+"g": "B",
+"c": "O réu quer improcedência por inexistência do direito, que gera coisa julgada material."
 }
 ]
 }
