@@ -11,6 +11,23 @@ const PAREDE = 3.2;       // altura das paredes (corte da maquete, sem teto)
 const INCL = 0.85;        // câmera no alto, olhando ao longo do corredor (rad a partir do horizontal)
 const LADO = -0.06;       // um pouco de lado (giro em volta da vertical)
 const M_POR_PX = 0.034;   // 1 px da apostila = 3,4 cm de corredor (o corredor cabe na faixa)
+// Salas ligadas em linha reta: os modelos de galeria (public/galerias/salas) se repetem em fila do início ao fim da apostila.
+export const SALAS = [1, 2, 3, 4, 5, 6, 7].map((n) => `galerias/salas/sala-${n}`);
+
+// Deixa a sala com o lado comprido ao longo do corredor, na largura do corredor, piso em y=0 e começando em z=0 (indo para −z).
+function prepararSala(g: THREE.Object3D) {
+  const raizSala = new THREE.Group(), giro = new THREE.Group(); giro.add(g); raizSala.add(giro);
+  let bb = new THREE.Box3().setFromObject(giro); let t = bb.getSize(new THREE.Vector3());
+  if (t.x > t.z) { giro.rotation.y = Math.PI / 2; bb = new THREE.Box3().setFromObject(giro); t = bb.getSize(new THREE.Vector3()); }
+  const k = (LARG + 0.5) / t.x; giro.scale.setScalar(k);
+  bb = new THREE.Box3().setFromObject(giro); const c = bb.getCenter(new THREE.Vector3());
+  giro.position.set(-c.x, -bb.min.y, -bb.max.z);
+  t = bb.getSize(new THREE.Vector3());
+  const corte = new THREE.Plane(new THREE.Vector3(0, -1, 0), Math.min(t.y * 0.72, PAREDE)); // sem teto
+  raizSala.traverse((m) => { const ms = m as THREE.Mesh; if (!ms.isMesh) return; ms.receiveShadow = true;
+    for (const mt of ([] as THREE.Material[]).concat(ms.material)) { mt.clippingPlanes = [corte]; mt.side = THREE.DoubleSide; } });
+  return { modelo: raizSala, comprimento: t.z };
+}
 
 export default function CorredorObras({ raiz, rolagem, obras, onNovoNumero }: {
   raiz: React.RefObject<HTMLDivElement | null>; rolagem: React.RefObject<HTMLDivElement | null>;
@@ -28,6 +45,7 @@ export default function CorredorObras({ raiz, rolagem, obras, onNovoNumero }: {
     r.setPixelRatio(Math.min(devicePixelRatio, 2));
     r.outputColorSpace = THREE.SRGBColorSpace;
     r.shadowMap.enabled = true;
+    r.localClippingEnabled = true;
     el.prepend(r.domElement);
     Object.assign(r.domElement.style, { position: "absolute", inset: "0", width: "100%", height: "100%" });
 
@@ -42,8 +60,18 @@ export default function CorredorObras({ raiz, rolagem, obras, onNovoNumero }: {
     const chao = new THREE.MeshStandardMaterial({ color: 0xb98a5a, roughness: 0.75 });
     const rodape = new THREE.MeshStandardMaterial({ color: 0x2f3a34, roughness: 0.5 });
     let comprimento = 0;
+    const salas: { modelo: THREE.Group; comprimento: number }[] = [];
+    let salasProntas = false;
+    Promise.all(SALAS.map((s) => carregar(s).then((g) => prepararSala(g.scene.clone(true))).catch(() => null))).then((rs) => {
+      if (!vivo) return; for (const x of rs) if (x) salas.push(x);
+      if (salas.length) { salasProntas = true; comprimento = 0; }
+    });
     const montarCorredor = (L: number) => {
       mundo.clear(); comprimento = L;
+      if (salasProntas) { // fila de salas, uma ligada à outra
+        for (let z = 0, i = 0; z < L; i++) { const s = salas[i % salas.length]; const m = s.modelo.clone(true); m.position.z = -z; mundo.add(m); z += s.comprimento; }
+        return;
+      }
       const piso = new THREE.Mesh(new THREE.BoxGeometry(LARG, 0.12, L), chao); piso.position.set(0, -0.06, -L / 2); piso.receiveShadow = true; mundo.add(piso);
       for (const x of [-LARG / 2 - 0.12, LARG / 2 + 0.12]) {
         const p = new THREE.Mesh(new THREE.BoxGeometry(0.24, PAREDE, L), parede); p.position.set(x, PAREDE / 2, -L / 2); p.castShadow = p.receiveShadow = true; mundo.add(p);
