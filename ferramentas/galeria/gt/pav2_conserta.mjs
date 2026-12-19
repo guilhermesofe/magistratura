@@ -115,8 +115,12 @@ if (process.env.APOLLON) {
     for (let i = 2; i < pos.length; i += 3) pos[i] = z0 + (pos[i] - a) * (z1 - z0) / (b - a); }
   // some a parte do teto que fica atrás da nossa cornija (abaixo do topo dela): corte reto no topo da cimalha
   { const topo = 4.45 + SOBE + SOBE_COR, fica = [];
-    for (let t = 0; t < idx.length; t += 3) { const tri = [idx[t], idx[t + 1], idx[t + 2]]; if (tri.every((i) => pos[i * 3 + 1] < topo)) continue; fica.push(tri[0], tri[1], tri[2]); }
+    for (let t = 0; t < idx.length; t += 3) { const tri = [idx[t], idx[t + 1], idx[t + 2]]; if (tri.every((i) => pos[i * 3 + 1] < topo - 0.3)) continue; fica.push(tri[0], tri[1], tri[2]); }
     for (let i = 1; i < pos.length; i += 3) if (pos[i] < topo) pos[i] = topo;
+    // pontas: estica a pintura até encostar na frente da cornija das pontas (sem faixa branca)
+    if (process.env.ESTICA) { let a = 1e9, b = -1e9; for (let i = 0; i < pos.length; i += 3) if (pos[i + 1] > topo + 0.05) { a = Math.min(a, pos[i + 2]); b = Math.max(b, pos[i + 2]); }
+      const z0 = -6.25 + 0.15, z1 = 12.16 - 0.15; console.log("pintura em z:", a.toFixed(2), b.toFixed(2), "->", z0, z1);
+      for (let i = 2; i < pos.length; i += 3) pos[i] = z0 + (pos[i] - a) * (z1 - z0) / (b - a); }
     console.log("teto atrás da cornija tirado:", (idx.length - fica.length) / 3, "triângulos"); idx.length = 0; for (const v of fica) idx.push(v); }
   const prim = doc.createPrimitive().setMaterial(mt)
     .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(pos)).setBuffer(buf))

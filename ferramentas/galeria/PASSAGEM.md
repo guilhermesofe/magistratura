@@ -104,3 +104,4 @@ Comando completo: APOLLON=../louvre/galerie-apollon.glb APOLLON_TEX=../louvre/te
 (5f) SOBE=<m> sobe cornija e teto juntos (usuário diz onde parar). Agora SOBE=0.60 (mármore do alto sobe junto: 6,2+SOBE). Pontas da cornija com junção de topo (2,35 m entre as laterais).
 (5g) SOBE_COR=<m>: só a cornija sobe (teto fica). Agora LARGURA=2.62 SOBE=0.60 SOBE_COR=0.37 (teto mais largo: a borda dele fica atrás da nossa cornija, que chega à altura da cornija pintada).
 (5h) Parte do teto abaixo do topo da nossa cimalha (4,45+SOBE+SOBE_COR) é tirada (corte reto).
+(5i) Corte do teto atrás da cornija guarda uma faixa de 30 cm achatada no topo (fecha a faixa branca das pontas).
