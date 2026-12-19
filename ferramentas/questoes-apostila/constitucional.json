@@ -1236,11 +1236,11 @@
 {
 "e": "Sobre a medida provisória que trata de matéria já regulada em lei, é correto afirmar:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "A MP revoga a lei anterior desde sua edição.",
+"B": "A MP apenas suspende a eficácia da lei; rejeitada a MP, a lei volta a produzir efeitos (efeito repristinatório tácito).",
+"C": "A lei anterior só volta a valer se houver lei expressa nesse sentido.",
+"D": "A MP não pode tratar de matéria já regulada em lei.",
+"E": "Rejeitada a MP, a lei anterior fica definitivamente revogada."
 },
 "g": "B",
 "c": "A MP não revoga a lei: suspende sua eficácia. Rejeitada ou caducada, a lei suspensa volta a produzir efeitos."
@@ -1248,11 +1248,11 @@
 {
 "e": "O Presidente da República editou MP e, arrependido, quer retirá-la do Congresso. Segundo o STF:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Pode retirá-la por simples mensagem ao Congresso.",
+"B": "Não pode retirá-la; pode apenas editar nova MP que revogue a anterior (MP ab-rogadora), suspendendo-a até a deliberação.",
+"C": "Pode retirá-la por decreto.",
+"D": "Precisa de autorização do STF.",
+"E": "A MP perde a eficácia automaticamente com o pedido."
 },
 "g": "B",
 "c": "Editada a MP, o Presidente não pode retirá-la. Cabe editar MP ab-rogadora, que suspende a primeira até o Congresso deliberar."
@@ -1260,11 +1260,11 @@
 {
 "e": "Quanto aos limites materiais das medidas provisórias (art. 62, §1º, CF), assinale a correta:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "É livre a abertura de crédito extraordinário por MP, sem controle judicial.",
+"B": "No julgamento da ADI 4.048, o STF admitiu controlar MP de crédito extraordinário que não atendia à imprevisibilidade e urgência exigidas pelo art. 167, §3º.",
+"C": "MP pode tratar de direito penal, desde que benéfico, por expressa previsão constitucional.",
+"D": "MP pode regulamentar matéria reservada a lei complementar.",
+"E": "MP pode tratar de organização do Poder Judiciário."
 },
 "g": "B",
 "c": "ADI 4.048: crédito extraordinário só para despesas imprevisíveis e urgentes (guerra, comoção, calamidade). O STF controlou a MP."
@@ -1272,11 +1272,11 @@
 {
 "e": "MP que institui ou majora imposto:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Produz efeitos no exercício seguinte ao da edição, em qualquer caso.",
+"B": "Só produz efeitos no exercício seguinte se convertida em lei até o último dia daquele em que foi editada, salvo II, IE, IPI, IOF e impostos extraordinários.",
+"C": "É vedada pela Constituição.",
+"D": "Produz efeitos imediatos, sem anterioridade.",
+"E": "Depende de autorização do Senado."
 },
 "g": "B",
 "c": "Art. 62, §2º: precisa ser convertida em lei até o fim do exercício. Exceções: II, IE, IPI, IOF e art. 154, II."
@@ -1284,11 +1284,11 @@
 {
 "e": "Sobre o controle judicial dos pressupostos de relevância e urgência da MP:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "É vedado em qualquer hipótese, por ser juízo político.",
+"B": "É excepcional, admitido quando a falta dos pressupostos for evidente (ADI 1.753).",
+"C": "É a regra, cabendo ao juiz reavaliar a urgência em cada caso.",
+"D": "Só pode ser feito pelo Congresso.",
+"E": "Só cabe após a conversão em lei."
 },
 "g": "B",
 "c": "Juízo inicial é político, mas o STF admite controle excepcional em caso de abuso manifesto."
@@ -1296,11 +1296,11 @@
 {
 "e": "Quanto às medidas provisórias estaduais e municipais:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "São vedadas aos Estados, por falta de previsão na CF.",
+"B": "Estados podem editá-las se previstas na Constituição estadual, observado o modelo federal (ADI 2.391).",
+"C": "Estados podem editá-las mesmo sem previsão na Constituição estadual.",
+"D": "Municípios podem sempre editá-las, por autonomia.",
+"E": "Dependem de lei complementar federal."
 },
 "g": "B",
 "c": "STF admite MP estadual prevista na Constituição do Estado e simétrica ao art. 62."
@@ -1308,11 +1308,11 @@
 {
 "e": "Sobre a lei delegada (art. 68 CF), assinale a correta:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "A delegação se faz por decreto legislativo.",
+"B": "A delegação se faz por resolução do Congresso; se ela exigir apreciação do projeto pelo Congresso, este o fará em votação única, vedada emenda.",
+"C": "Pode tratar de direitos individuais.",
+"D": "Pode tratar de matéria de lei complementar.",
+"E": "O Congresso não pode sustar a lei delegada."
 },
 "g": "B",
 "c": "Art. 68, §§2º e 3º: resolução; delegação atípica com votação única e sem emendas."
@@ -1320,11 +1320,11 @@
 {
 "e": "O Congresso entende que o Presidente exorbitou dos limites da delegação legislativa. Pode:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Ajuizar ADI apenas.",
+"B": "Sustar o ato por decreto legislativo (art. 49, V), com efeitos ex nunc.",
+"C": "Sustar o ato por resolução, com efeitos ex tunc.",
+"D": "Anular o ato por lei ordinária, com efeitos retroativos.",
+"E": "Nada fazer, pois a delegação é irrevogável."
 },
 "g": "B",
 "c": "Art. 49, V: sustação dos atos que exorbitem do poder regulamentar ou dos limites da delegação. Efeito ex nunc."
@@ -1332,11 +1332,11 @@
 {
 "e": "Ocorrendo dupla vacância dos cargos de Presidente e Vice nos dois últimos anos do mandato:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Haverá eleição direta em 90 dias.",
+"B": "Haverá eleição indireta pelo Congresso em 30 dias, e os eleitos completam o mandato.",
+"C": "Assume o Presidente da Câmara até o fim do mandato.",
+"D": "Assume o Presidente do STF até o fim do mandato.",
+"E": "Haverá eleição direta em 30 dias."
 },
 "g": "B",
 "c": "Art. 81, §1º: últimos dois anos, eleição indireta em 30 dias; primeiros dois anos, direta em 90 dias. Mandato-tampão."
@@ -1344,11 +1344,11 @@
 {
 "e": "Sobre a dupla vacância no âmbito estadual, segundo o STF:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "O Estado deve copiar obrigatoriamente o modelo do art. 81.",
+"B": "O Estado tem autonomia para definir o modo de eleição, mas deve realizar alguma eleição; não pode haver eleição isolada só para vice.",
+"C": "O Estado pode prever que o Presidente da Assembleia complete o mandato sem eleição.",
+"D": "A matéria é de competência privativa da União.",
+"E": "Basta a nomeação pelo TJ."
 },
 "g": "B",
 "c": "ADI 1.057 e 4.298: autonomia; ADI 7137/7142: tem de haver eleição; ADI 999: vedada eleição isolada para vice."
@@ -1356,11 +1356,11 @@
 {
 "e": "O Presidente da Câmara dos Deputados tornou-se réu em ação penal no STF. Segundo a ADPF 402:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Deve ser afastado da Presidência da Câmara.",
+"B": "Não pode substituir interinamente o Presidente da República, mas pode continuar presidindo a Câmara.",
+"C": "Pode substituir o Presidente da República normalmente.",
+"D": "Perde o mandato de deputado.",
+"E": "Fica impedido apenas após o trânsito em julgado."
 },
 "g": "B",
 "c": "Réu (após recebimento da denúncia) não assume a Presidência da República, mas segue chefiando sua Casa."
@@ -1368,11 +1368,11 @@
 {
 "e": "No processo de impeachment do Presidente da República:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "A Câmara autoriza por maioria absoluta e o Senado julga por maioria simples.",
+"B": "A Câmara autoriza por 2/3; o Senado instaura por maioria simples, o Presidente fica afastado até 180 dias e a condenação exige 2/3, sob a presidência do Presidente do STF.",
+"C": "O STF julga, após autorização do Senado.",
+"D": "O Senado não pode recusar a instauração após a autorização da Câmara.",
+"E": "A renúncia no curso do julgamento extingue sempre o processo."
 },
 "g": "B",
 "c": "Arts. 51, I, 52, I e parágrafo único, 86. ADPF 378: o Senado faz novo juízo de admissibilidade."
@@ -1380,11 +1380,11 @@
 {
 "e": "Sobre a irresponsabilidade penal relativa do Presidente (art. 86, §4º):",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Abrange ações civis e tributárias.",
+"B": "Só alcança a esfera penal e é exclusiva do Presidente; não se estende a Governadores (ADI 4.791) nem a Prefeitos.",
+"C": "Pode ser estendida a Governadores pela Constituição estadual.",
+"D": "Impede até a investigação de crimes funcionais.",
+"E": "Admite prisão cautelar do Presidente."
 },
 "g": "B",
 "c": "Inq 672: interpretação estrita, só penal. Sem prisão antes de sentença condenatória (§3º)."
@@ -1392,11 +1392,11 @@
 {
 "e": "Governador acusado de crime de responsabilidade:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "É julgado pela Assembleia Legislativa, conforme a Constituição estadual.",
+"B": "É julgado por Tribunal Especial (5 deputados e 5 desembargadores, presidido pelo Presidente do TJ), com inabilitação de 5 anos (Lei 1.079/50).",
+"C": "É julgado pelo STJ, com inabilitação de 8 anos.",
+"D": "É julgado pelo TJ, com inabilitação de 8 anos.",
+"E": "Depende de autorização da Assembleia por 2/3 para crimes comuns."
 },
 "g": "B",
 "c": "ADI 1.628: o prazo de 8 anos é só federal. ADI 3.466 e SV 46: Estado não pode atribuir o julgamento à Assembleia."
@@ -1404,11 +1404,11 @@
 {
 "e": "Sobre reeleição e inelegibilidade, segundo o STF:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Prefeito com dois mandatos seguidos pode disputar um terceiro em outro Município.",
+"B": "É inelegível para terceiro mandato consecutivo o 'prefeito itinerante' (RE 637.485), e não há vedação a parentes ocuparem a chefia do Executivo e a presidência da Casa Legislativa (ADPF 1.089).",
+"C": "Parentes não podem ocupar ao mesmo tempo a chefia do Executivo e a presidência do Legislativo local.",
+"D": "Quem cumpriu dois mandatos pode concorrer a vice na eleição seguinte.",
+"E": "O recall é previsto na CF/88."
 },
 "g": "B",
 "c": "RE 637.485 veda o prefeito profissional; ADPF 1.089 interpreta restritivamente o art. 14, §7º."
@@ -1418,11 +1418,11 @@
 {
 "e": "Nos processos estruturais, a técnica em que o juiz declara a omissão institucional mas entrega aos atores políticos e à população afetada a construção conjunta da solução (caso Olivia Road, África do Sul) é:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Strong-form judicial review.",
+"B": "Structural injunction.",
+"C": "Democratic experimentalism, por meio do compromisso significativo.",
+"D": "Autocontenção judicial pura.",
+"E": "Jurisprudência de crise."
 },
 "g": "C",
 "c": "O compromisso significativo é exemplo de democratic experimentalism: o juiz atua como mediador."
@@ -1430,11 +1430,11 @@
 {
 "e": "Sobre o estado de coisas inconstitucional no sistema carcerário (ADPF 347), é correto afirmar:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "O STF formulou sozinho a política pública a ser executada.",
+"B": "União, Estados e DF, com o DMF/CNJ, elaboraram planos submetidos à homologação do STF, e o plano Pena Justa foi homologado.",
+"C": "O STF negou a existência de estado de coisas inconstitucional.",
+"D": "A decisão limitou-se a recomendações, sem plano.",
+"E": "Coube apenas ao CNJ elaborar o plano, sem homologação."
 },
 "g": "B",
 "c": "Modelo dialógico (weak-form): planos dos entes, homologação pelo STF; Pena Justa homologado em 19/12/2024 (Info 1164)."
@@ -1442,11 +1442,11 @@
 {
 "e": "A 'reserva de consistência' na judicialização de políticas públicas exige do juiz:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Fundamentar a decisão sobretudo na dignidade da pessoa humana.",
+"B": "Fundamentação robusta, explicitando motivos, buscando dados empíricos, ampliando a participação social e ponderando vantagens e desvantagens.",
+"C": "Abster-se de intervir em qualquer política pública.",
+"D": "Seguir a vontade majoritária da sociedade.",
+"E": "Decidir apenas com base em argumentos jurídicos."
 },
 "g": "B",
 "c": "Reserva de consistência (Marmelstein): fundamentação robusta, sem uso retórico da dignidade como panaceia."
@@ -1454,11 +1454,11 @@
 {
 "e": "Sobre a vitaliciedade dos magistrados, assinale a correta:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "É adquirida após três anos de exercício por todos os juízes.",
+"B": "No 1º grau é adquirida após dois anos; quem ingressa pelo quinto, STJ ou STF a adquire na posse; e não impede aposentadoria compulsória nem disponibilidade.",
+"C": "Impede a aposentadoria compulsória aos 75 anos.",
+"D": "Permite a perda do cargo por processo administrativo após adquirida.",
+"E": "Não se aplica a Ministros do TCU."
 },
 "g": "B",
 "c": "Art. 95, I. Após vitalício, perde o cargo só por sentença transitada em julgado."
@@ -1466,11 +1466,11 @@
 {
 "e": "A inamovibilidade:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Só protege o juiz titular.",
+"B": "Protege também o juiz substituto (MS 27.958), admitida remoção por interesse público por maioria absoluta do tribunal ou do CNJ, assegurada ampla defesa.",
+"C": "Admite remoção por interesse público por decisão do presidente do tribunal.",
+"D": "É absoluta, sem exceções.",
+"E": "Exige maioria de 2/3 do tribunal para remoção compulsória."
 },
 "g": "B",
 "c": "Art. 95, II c/c 93, VIII."
@@ -1478,11 +1478,11 @@
 {
 "e": "A irredutibilidade de subsídio dos magistrados:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Assegura a reposição inflacionária anual.",
+"B": "Protege o valor nominal, não o real; aumento de alíquota do IR não a ofende.",
+"C": "Impede a incidência de imposto de renda.",
+"D": "Permite superar o teto constitucional.",
+"E": "Não se aplica ao Ministério Público."
 },
 "g": "B",
 "c": "Garantia do valor nominal, ressalvados arts. 37, X e XI, 39, §4º, 150, II, 153, III e §2º, I."
@@ -1490,11 +1490,11 @@
 {
 "e": "Sobre as vedações aos magistrados e a quarentena:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "O juiz pode exercer coaching, por ser forma de magistério.",
+"B": "É vedado exercer a advocacia no juízo ou tribunal do qual se afastou antes de 3 anos do afastamento por aposentadoria ou exoneração.",
+"C": "A quarentena é de 5 anos.",
+"D": "Após a EC 45/2004, membro do MP pode candidatar-se só se desincompatibilizando, sem exoneração.",
+"E": "O juiz pode exercer mais de uma função de magistério sem limite."
 },
 "g": "B",
 "c": "Art. 95, parágrafo único, V. CNJ veda coaching. Após a EC 45, é preciso exonerar-se para concorrer."
@@ -1502,11 +1502,11 @@
 {
 "e": "A EC 130/2023 ('EC da Permuta') passou a admitir:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Permuta entre juiz estadual e juiz do trabalho.",
+"B": "Permuta externa entre magistrados de igual entrância, do mesmo segmento de justiça, vinculados a tribunais diversos, inclusive desembargadores.",
+"C": "Permuta entre juiz e desembargador.",
+"D": "Permuta entre entrâncias diferentes.",
+"E": "Apenas permuta interna na Justiça Estadual."
 },
 "g": "B",
 "c": "Art. 93, VIII-B: mesma entrância e mesmo segmento; aplica-se ao MP (art. 129, §4º), com regulamentação."
@@ -1514,11 +1514,11 @@
 {
 "e": "Sobre o órgão especial dos tribunais (art. 93, XI):",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Pode ser criado em qualquer tribunal, com até 11 membros.",
+"B": "Cabe em tribunais com mais de 25 julgadores, com 11 a 25 membros, metade por antiguidade e metade por eleição, recebendo funções jurisdicionais e administrativas delegadas.",
+"C": "Pode receber a função de eleger o presidente do tribunal.",
+"D": "Pode elaborar o regimento interno por delegação.",
+"E": "Todos os seus membros são escolhidos por antiguidade."
 },
 "g": "B",
 "c": "Funções legislativas e políticas não se delegam ao órgão especial."
@@ -1526,11 +1526,11 @@
 {
 "e": "Sobre o quinto constitucional:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Aplica-se ao STF e ao TSE.",
+"B": "Exige mais de 10 anos de carreira (MP) ou de efetiva atividade (advogados); a classe forma lista sêxtupla, o tribunal reduz a tríplice e o Executivo nomeia; a Constituição estadual não pode exigir aprovação da Assembleia (ADI 4.150).",
+"C": "O STJ é composto 1/5 por advogados e membros do MP.",
+"D": "Se a composição não for divisível por cinco, arredonda-se para baixo.",
+"E": "É inconstitucional exigir do advogado inscrição há mais de 5 anos na seccional do tribunal."
 },
 "g": "B",
 "c": "STJ: 1/3. Arredonda-se para cima (AO 493). ADI 6.810 valida a exigência de 5 anos de inscrição na seccional."
@@ -1538,11 +1538,11 @@
 {
 "e": "A EC 134/2024, sobre eleição dos órgãos diretivos dos Tribunais de Justiça, prevê:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Eleição direta por todos os juízes do Estado, em qualquer TJ.",
+"B": "Nos TJs com mais de 170 desembargadores, eleição entre os membros do pleno, por maioria absoluta, voto direto e secreto, mandato de 2 anos, vedada mais de uma recondução sucessiva.",
+"C": "Mandato de 4 anos, sem recondução.",
+"D": "Aplicação a todos os TJs do país.",
+"E": "Eleição pelo órgão especial."
 },
 "g": "B",
 "c": "Hoje alcança TJSP e TJRJ."
@@ -1550,11 +1550,11 @@
 {
 "e": "Sobre o Conselho Nacional de Justiça, assinale a correta:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Pode cassar decisões judiciais e fiscalizar ministros do STF.",
+"B": "É órgão administrativo de caráter nacional; tem competência autônoma (não subsidiária) às corregedorias, poder normativo primário (ADC 12) e pode afastar incidentalmente lei inconstitucional.",
+"C": "Estados podem criar conselhos de justiça semelhantes.",
+"D": "Seus membros têm foro no STF por crimes comuns.",
+"E": "Seu rol de competências é taxativo."
 },
 "g": "B",
 "c": "ADI 3.367, MS 28.513, Pet 4.656, ADC 12; Pet 3.857 nega foro aos conselheiros."
@@ -1562,11 +1562,11 @@
 {
 "e": "Quanto à composição e aos membros do CNJ:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "São 11 membros com mandato de 3 anos.",
+"B": "São 15 membros, mandato de 2 anos com uma recondução, presidido pelo Presidente do STF, com Ministro do STJ como Corregedor; advogados e cidadãos membros não podem advogar nem ter atividade político-partidária.",
+"C": "Há representantes da Justiça Militar e Eleitoral.",
+"D": "O Corregedor precisa de autorização judicial para quebrar sigilo bancário de juízes.",
+"E": "O CNJ não pode afastar cautelarmente magistrado."
 },
 "g": "B",
 "c": "Art. 103-B; ADI 4.709 dispensa autorização judicial; MS 32.721 admite afastamento cautelar."
@@ -1574,11 +1574,11 @@
 {
 "e": "Ação ordinária impugna ato do CNJ de caráter normativo que fixa política nacional para o Judiciário. Segundo o entendimento atual do STF (Rcl 15.564 AgR):",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Compete à Justiça Federal de 1º grau, com a União no polo passivo.",
+"B": "Compete ao STF, por se tratar de ato de cunho finalístico do CNJ.",
+"C": "Compete ao STJ.",
+"D": "Compete ao TRF da 1ª Região.",
+"E": "Não cabe ação ordinária contra ato do CNJ."
 },
 "g": "B",
 "c": "Atos finalísticos (normativos, que desconstituem ato de tribunal, que tratam de direitos de toda a magistratura, serventias) vão ao STF."
@@ -1586,11 +1586,11 @@
 {
 "e": "Sobre a reclamação constitucional, segundo o STF:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Tem natureza de recurso.",
+"B": "Situa-se no direito de petição (ADI 2.212); não cabe após o trânsito em julgado (Súmula 734), nem de forma preventiva, nem para súmula sem efeito vinculante; o STF não adota a transcendência dos motivos determinantes.",
+"C": "Cabe per saltum para garantir tese de repercussão geral, sem esgotar instâncias.",
+"D": "Só o STF pode julgar reclamação.",
+"E": "O Ministério Público não tem legitimidade para propô-la."
 },
 "g": "B",
 "c": "CPC art. 988: todos os tribunais e MP legitimado; §5º, II exige esgotar as instâncias ordinárias."
@@ -1598,11 +1598,11 @@
 {
 "e": "Sobre recurso extraordinário e recurso especial, assinale a correta:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "A repercussão geral é exigida também no recurso especial.",
+"B": "Cabe RE contra decisão de turma recursal de juizado (Súmula 640), mas não contra acórdão que defere liminar (Súmula 735); o prequestionamento se considera feito com embargos de declaração, ainda que rejeitados, se o tribunal superior vir o vício (art. 1.025 CPC).",
+"C": "Cabe RE contra acórdão do STJ em REsp sobre questão constitucional já decidida no tribunal de origem.",
+"D": "O STJ não pode exercer controle de constitucionalidade no REsp.",
+"E": "O sobrestamento por repercussão geral suspende automaticamente a prescrição penal."
 },
 "g": "B",
 "c": "AI 145.589: RE do REsp só se a questão constitucional surgir no STJ; STJ faz controle incidental. Tema 1.303: não suspende a prescrição."
@@ -1610,11 +1610,11 @@
 {
 "e": "A repercussão geral do recurso extraordinário:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Só pode ser recusada pela maioria absoluta do STF.",
+"B": "Só pode ser recusada por 2/3 dos membros do STF e é presumida quando o acórdão contraria súmula ou jurisprudência dominante do STF ou declara inconstitucional tratado ou lei federal.",
+"C": "Não é exigida em matéria criminal.",
+"D": "Impede o julgamento se o caso concreto ficar prejudicado.",
+"E": "É requisito extrínseco, analisado por último."
 },
 "g": "B",
 "c": "Art. 102, §3º e CPC 1.035, §3º. ARE 1.054.490: prejuízo do caso concreto não impede fixar a tese."
@@ -1624,11 +1624,11 @@
 {
 "e": "Sobre o requisito da relevância no recurso especial (art. 105, §§2º e 3º, CF):",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Também se aplica ao recurso extraordinário.",
+"B": "O STJ só pode recusar o REsp por esse motivo pelo voto de 2/3 dos membros do órgão julgador; a relevância é presumida em ações penais, de improbidade, de valor acima de 500 salários mínimos, que possam gerar inelegibilidade e quando o acórdão contraria jurisprudência dominante do STJ.",
+"C": "Toda ação civil pública tem relevância presumida.",
+"D": "Ato normativo do STJ pode criar novas hipóteses de presunção.",
+"E": "Foi exigida desde a promulgação da EC, sem lei."
 },
 "g": "B",
 "c": "Rol exemplificativo; novas hipóteses só por lei formal. Regulamentação: Lei 15.484/2026."
@@ -1636,11 +1636,11 @@
 {
 "e": "A Lei 15.484/2026, que regulamentou a relevância no REsp, prevê:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Vedação de manifestação de terceiros.",
+"B": "Manifestação de terceiros por advogado, possibilidade de suspensão nacional de processos por 6 meses prorrogáveis e julgamento do mérito da relevância em sessão presencial (salvo decisões monocráticas de rejeição ou reafirmação).",
+"C": "Julgamento sempre em plenário virtual.",
+"D": "Suspensão de processos por 1 ano improrrogável.",
+"E": "Dispensa da preliminar de relevância."
 },
 "g": "B",
 "c": "Três destaques da lei: terceiros, sobrestamento nacional e presencialidade."
@@ -1648,11 +1648,11 @@
 {
 "e": "Sobre o cabimento do recurso extraordinário (art. 102, III):",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Cabe RE pela alínea 'b' contra acórdão que decide pela não recepção de lei pré-constitucional.",
+"B": "Na alínea 'b', dispensa-se prequestionamento e recorre-se do acórdão do órgão fracionário que completa o julgamento (Súmula 513), não da decisão do plenário no incidente.",
+"C": "Cabe RE pela alínea 'c' quando a decisão julga inválida lei local em face da CF.",
+"D": "Violação a tratado comum enseja RE.",
+"E": "Cabe RE por ofensa reflexa à Constituição."
 },
 "g": "B",
 "c": "Não recepção não é declaração de inconstitucionalidade (RE 289.533). Tratado só enseja RE se equivalente a EC."
@@ -1660,11 +1660,11 @@
 {
 "e": "Decisão de TJ julga válida lei municipal contestada em face de lei federal. O recurso cabível é:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Recurso especial, porque a lei federal é hierarquicamente superior.",
+"B": "Recurso extraordinário (art. 102, III, d), porque se trata de conflito de competências federativas, não de hierarquia.",
+"C": "Recurso ordinário ao STJ.",
+"D": "Reclamação ao STF.",
+"E": "Recurso especial pela alínea 'b'."
 },
 "g": "B",
 "c": "Lei local x lei federal resolve-se por repartição de competências: STF. Ato de governo local x lei federal: STJ (105, III, b)."
@@ -1672,11 +1672,11 @@
 {
 "e": "Sobre os princípios institucionais do Ministério Público:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "O promotor natural está expresso no art. 127, §1º.",
+"B": "São expressos a unidade, a indivisibilidade e a independência funcional; o promotor natural é implícito, reconhecido pelo STF (HC 67.759), e veda o acusador de exceção.",
+"C": "A independência funcional submete o membro à hierarquia do PGJ na atividade-fim.",
+"D": "A unidade impede que o MP estadual atue diretamente no STF.",
+"E": "A indivisibilidade impede a substituição de membros."
 },
 "g": "B",
 "c": "Rcl 7.358: MP estadual tem legitimidade autônoma perante os tribunais superiores."
@@ -1684,11 +1684,11 @@
 {
 "e": "O Ministério Público junto ao Tribunal de Contas:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Integra o Ministério Público da União ou dos Estados.",
+"B": "Integra a estrutura da Corte de Contas; membros do MP estadual não podem substituí-lo (ADIs 798 e 3.192), e não tem autonomia administrativa e orçamentária (ADI 5.254), embora seus membros tenham independência funcional.",
+"C": "Tem autonomia financeira própria por previsão constitucional.",
+"D": "Pode ser substituído por procuradores de justiça em caso de falta de membros.",
+"E": "É ramo do MP Eleitoral."
 },
 "g": "B",
 "c": "Arts. 130 e 75 da CF."
@@ -1696,11 +1696,11 @@
 {
 "e": "Sobre as funções institucionais do MP (art. 129), assinale a correta:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "O MP pode fazer a consultoria jurídica de autarquias.",
+"B": "O MP pode investigar crimes por autoridade própria (RE 593.727) e propor ação coletiva para interesses individuais homogêneos de relevante caráter social, ainda que disponíveis.",
+"C": "O MP só investiga por meio de inquérito policial.",
+"D": "O MP pode defender qualquer interesse individual homogêneo.",
+"E": "A ação penal pública é concorrente entre MP e vítima."
 },
 "g": "B",
 "c": "Art. 129, I, III, VIII e IX; RE 401.482."
@@ -1708,11 +1708,11 @@
 {
 "e": "Sobre o Conselho Nacional do Ministério Público:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Tem 15 membros, presidido pelo Presidente do STF.",
+"B": "Tem 14 membros, presidido pelo PGR, mandato de 2 anos com uma recondução; não faz controle de constitucionalidade (MS 27.744) e sua competência revisora alcança apenas processos disciplinares de membros, não de servidores (MS 28.827).",
+"C": "Pode afastar lei por inconstitucionalidade, como o CNJ.",
+"D": "Pode rever processos disciplinares de servidores do MP.",
+"E": "Não tem juízes em sua composição."
 },
 "g": "B",
 "c": "Art. 130-A: PGR, 4 MPU, 3 MPE, 2 juízes, 2 advogados, 2 cidadãos."
@@ -1720,11 +1720,11 @@
 {
 "e": "Comparando PGR e PGJ:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Ambos são escolhidos em lista tríplice obrigatória.",
+"B": "O PGR é escolhido livremente pelo Presidente, aprovado pela maioria absoluta do Senado, sem limite de reconduções; o PGJ é escolhido pelo Governador em lista tríplice, sem aprovação da Assembleia, com uma recondução.",
+"C": "O PGJ depende de aprovação da Assembleia Legislativa.",
+"D": "O PGR admite apenas uma recondução.",
+"E": "O substituto do Procurador destituído cumpre mandato-tampão."
 },
 "g": "B",
 "c": "Após destituição, o novo nomeado exerce mandato novo de 2 anos."
@@ -1732,11 +1732,11 @@
 {
 "e": "Conflito de atribuições entre membro do MP estadual e membro do MPF é dirimido:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Pelo STF.",
+"B": "Pelo CNMP (ACO 843 e Pet 4.575).",
+"C": "Pelo STJ.",
+"D": "Pelo PGR.",
+"E": "Pela Câmara de Coordenação e Revisão."
 },
 "g": "B",
 "c": "MPE x MPE do mesmo Estado: PGJ; MPF x MPF: CCR; ramos do MPU: PGR; MPE x MPF e MPEs de Estados diversos: CNMP."
@@ -1744,11 +1744,11 @@
 {
 "e": "Segundo o STF, sobre o Ministério Público, é correto afirmar:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "O MP vencido deve pagar honorários de sucumbência.",
+"B": "O MP não pode ser condenado em custas e honorários (Tema 1.382), mas custeia a perícia que requerer com suas dotações; e são constitucionais leis e resoluções que criam e disciplinam GAECOs.",
+"C": "É constitucional lei que obriga o promotor a comunicar à Corregedoria toda ausência da comarca.",
+"D": "Constituição estadual pode dar ao PGJ atribuição exclusiva para ACP contra membros de outros Poderes.",
+"E": "Membro do MP estadual só tem foro no TJ por crimes ligados ao cargo."
 },
 "g": "B",
 "c": "ADI 6.845, ADI 5.281/5.324 e Rcl 84.738 (foro no TJ mesmo em crime sem relação com o cargo)."
@@ -1756,11 +1756,11 @@
 {
 "e": "Sobre o estado de calamidade pública de âmbito nacional (EC 109/21):",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Integra o sistema constitucional de crises, como estado de defesa e de sítio.",
+"B": "É decretado pelo Congresso por iniciativa privativa do Presidente, instaura regime extraordinário fiscal, financeiro e de contratações e não restringe direitos fundamentais.",
+"C": "É decretado pelo Presidente, com posterior aprovação do Congresso.",
+"D": "Permite suspender a liberdade de reunião.",
+"E": "Exige oitiva do Conselho da República."
 },
 "g": "B",
 "c": "Art. 167-B. Medida de exceção fora do sistema de crises."
@@ -1768,11 +1768,11 @@
 {
 "e": "O 'constitucionalismo abusivo' (David Landau) consiste em:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Uso do estado de sítio por prazo superior ao permitido.",
+"B": "Uso de mudanças constitucionais e normativas para erodir gradualmente a democracia, como o decreto que dificultou a participação civil no Conanda (ADPF 622).",
+"C": "Excesso de emendas formais sem efeito prático.",
+"D": "Ativismo judicial do STF.",
+"E": "Controle de constitucionalidade abstrato abusivo."
 },
 "g": "B",
 "c": "Erosão democrática pela via constitucional, sem golpes armados."
@@ -1780,11 +1780,11 @@
 {
 "e": "Sobre o estado de defesa (art. 136):",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Depende de autorização prévia do Congresso.",
+"B": "É decretado pelo Presidente, ouvidos (sem vinculação) os Conselhos da República e de Defesa, por até 30 dias prorrogáveis uma vez, submetido ao Congresso em 24 horas para aprovação por maioria absoluta.",
+"C": "Pode durar enquanto persistir a crise, sem limite de prorrogações.",
+"D": "Permite busca e apreensão domiciliar e suspensão da liberdade de imprensa.",
+"E": "Admite prisão por mais de 10 dias sem autorização judicial."
 },
 "g": "B",
 "c": "Medidas do §1º: restrição a reunião, sigilo de correspondência e comunicações; ocupação temporária de bens. Prisão até 10 dias salvo autorização judicial."
@@ -1792,11 +1792,11 @@
 {
 "e": "Sobre o estado de sítio:",
 "a": {
-"A": "A",
-"B": "B",
-"C": "C",
-"D": "D",
-"E": "E"
+"A": "Dispensa autorização do Congresso em caso de guerra.",
+"B": "Exige autorização prévia do Congresso por maioria absoluta; no caso de comoção grave ou ineficácia do estado de defesa dura 30 dias, prorrogáveis de 30 em 30 sem limite; no caso de guerra, dura enquanto ela perdurar.",
+"C": "Pode ser decretado por 60 dias improrrogáveis.",
+"D": "No caso do art. 137, I, admite qualquer medida sem rol.",
+"E": "Durante o recesso, o Congresso tem 30 dias para se reunir."
 },
 "g": "B",
 "c": "Arts. 137 a 139. No recesso, convocação em 5 dias. No art. 137, I, rol taxativo do art. 139; na guerra, sistema flexível."

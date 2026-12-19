@@ -354,3 +354,5 @@ Uso pessoal de estudo.
 - Migration 177 (refeita): 170 questões de Processo Civil, Intensivo II, aulas 1 a 12, escritas lendo cada apostila INTEIRA (não o sumário). Fonte: processo-civil.json.
 - Migration 178 (refeita): 161 questões de Constitucional, Intensivo II, aulas 1 a 8 e 11 a 15, escritas lendo cada apostila INTEIRA. Fonte: constitucional.json.
 - Migration 179 (refeita): 186 questões de Processo Penal, Intensivo II, aulas 1 a 12, escritas lendo cada apostila INTEIRA. Fonte: processo-penal.json.
+- Migration 180: corrige as alternativas de 47 questões de Constitucional (aulas 13 a 15) e das 186 de Processo Penal, que tinham ficado só com as letras. Reaplica 178 e 179 (ON CONFLICT atualiza).
+- FILA: obras do palácio na margem da própria apostila (cada apostila vira a sua galeria), presas a um trecho exato como as notas de doutrina. Ler public/galerias/REGRAS.md antes.
