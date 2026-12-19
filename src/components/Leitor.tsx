@@ -9,7 +9,7 @@ import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
 import { itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
-import ObraEm3D from "./ObraEm3D";
+import CorredorObras from "./CorredorObras";
 import { CHAVE_FIOS, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
@@ -188,6 +188,12 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
     window.addEventListener("keydown", esc); return () => window.removeEventListener("keydown", esc);
   }, [ligando]);
   const conteudo = useRef<HTMLDivElement>(null);
+  // Obras desta apostila no corredor ao lado (a nota "🖼" guarda onde cada obra fica)
+  const corredor = notas.flatMap((n) => {
+    const o = obras3d[cabecalho(n.texto)]; if (!o) return [];
+    const chave = chaveObra(o.galeria, o.obra);
+    return [{ chave, galeria: o.galeria, obra: o.obra, pagina: n.pagina, y: n.y, texto: n.texto, cor: corDaObra(chave), numeros: fios[chave] ?? [] }];
+  });
   useEffect(() => {
     listarNotasPdf(arquivo.arquivo).then(setNotas).catch(() => setNotas([]));
   }, [arquivo.arquivo]);
@@ -485,8 +491,9 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
-          <div ref={conteudo} className={`relative flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${notas.length && notasVisiveis ? "lg:pr-[300px]" : ""}`}>
+          <div ref={conteudo} className={`relative flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${corredor.length ? "lg:pr-[660px]" : notas.length && notasVisiveis ? "lg:pr-[300px]" : ""}`}>
             <Fios raiz={conteudo} fios={fios} arquivo={arquivo.arquivo} />
+            {corredor.length > 0 && <CorredorObras raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
@@ -506,7 +513,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   );
 }
 
-function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, obras3d, fios, arquivoNome, ligando, onLigar, onTirarFio, onNovoNumero, notasVisiveis, onCitar, onAbrirCitacao }: {
+function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, obras3d, fios, arquivoNome, ligando, onLigar, onTirarFio, notasVisiveis, onCitar, onAbrirCitacao }: {
   obras3d: Record<string, { galeria: string; obra: string }>;
   fios: FiosPorObra; arquivoNome: string; ligando: boolean;
   onLigar: (pagina: number, x: number, y: number) => void; onTirarFio: (chave: string, n: number) => void;
@@ -625,17 +632,13 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
       ))}
       {notas.map((n) => <NotaNaPagina key={n.id} nota={n} visivel={notasVisiveis} editar={editandoNota === n.id} onEditado={() => setEditandoNota(null)} onCitar={onCitar} onAbrirCitacao={onAbrirCitacao}
         onSalvar={(texto) => onNota({ ...n, texto })} onApagar={() => onApagarNota(n.id)} />)}
-      {notasVisiveis && notas.filter((n) => n.texto).map((n) => (
+      {notasVisiveis && notas.filter((n) => n.texto && !obras3d[cabecalho(n.texto)]).map((n) => (
         // Anotação aberta na margem direita, na altura do trecho (como os termos); rola por dentro se for longa
         <div key={`c${n.id}`} className="absolute left-full z-20 ml-3 hidden max-h-[60vh] w-[280px] overflow-auto whitespace-pre-wrap rounded-md border border-brass/60 bg-[#fff8dc] px-3 py-2 text-left text-[13px] leading-relaxed text-ink shadow-md lg:block"
           style={{ top: `${n.y * 100}%` }} onPointerDown={(e) => e.stopPropagation()}>
           <button onClick={() => setEditandoNota(n.id)} className="float-right ml-2 flex items-center gap-1 rounded border border-brass/50 px-1.5 py-0.5 text-[11.5px] text-ink-2 hover:bg-brass/15 hover:text-ink">
             <Pencil size={11} /> Editar
           </button>
-          {obras3d[cabecalho(n.texto)] && (() => {
-            const o = obras3d[cabecalho(n.texto)], ch = chaveObra(o.galeria, o.obra);
-            return <div className="clear-both mb-2 pt-1"><ObraEm3D {...o} chave={ch} cor={corDaObra(ch)} numeros={fios[ch] ?? []} onNovoNumero={(p) => onNovoNumero(ch, p)} /></div>;
-          })()}
           <TextoDaNota texto={n.texto} onAbrirCitacao={onAbrirCitacao} />
         </div>
       ))}

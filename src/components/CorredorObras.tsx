@@ -1,0 +1,158 @@
+// A galeria ao lado da apostila: um corredor reto, sem teto, visto de cima e um pouco de lado (maquete).
+// Ele desce junto com a apostila: cada obra fica na altura do seu trecho. Clicar numa obra abre a tela cheia.
+import { useEffect, useRef, useState } from "react";
+import * as THREE from "three";
+import { carregar, ObraTelaCheia, pecasDaObra, type NumeroNaObra } from "./ObraEm3D";
+
+export interface ObraNoCorredor { chave: string; galeria: string; obra: string; pagina: number; y: number; texto: string; cor: string; numeros: NumeroNaObra[] }
+
+const LARG = 5.5;         // largura do corredor (m)
+const PAREDE = 3.2;       // altura das paredes (corte da maquete, sem teto)
+const INCL = 0.85;        // câmera no alto, olhando ao longo do corredor (rad a partir do horizontal)
+const LADO = -0.06;       // um pouco de lado (giro em volta da vertical)
+const M_POR_PX = 0.034;   // 1 px da apostila = 3,4 cm de corredor (o corredor cabe na faixa)
+
+export default function CorredorObras({ raiz, rolagem, obras, onNovoNumero }: {
+  raiz: React.RefObject<HTMLDivElement | null>; rolagem: React.RefObject<HTMLDivElement | null>;
+  obras: ObraNoCorredor[]; onNovoNumero: (chave: string, p: [number, number, number]) => void;
+}) {
+  const caixa = useRef<HTMLDivElement>(null);
+  const rotulos = useRef<Record<string, HTMLDivElement | null>>({});
+  const lista = useRef(obras); lista.current = obras;
+  const [aberta, setAberta] = useState<ObraNoCorredor | null>(null);
+  const chaves = obras.map((o) => `${o.galeria}#${o.obra}`).join("|");
+
+  useEffect(() => {
+    const el = caixa.current!;
+    const r = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    r.setPixelRatio(Math.min(devicePixelRatio, 2));
+    r.outputColorSpace = THREE.SRGBColorSpace;
+    r.shadowMap.enabled = true;
+    el.prepend(r.domElement);
+    Object.assign(r.domElement.style, { position: "absolute", inset: "0", width: "100%", height: "100%" });
+
+    const cena = new THREE.Scene();
+    cena.add(new THREE.HemisphereLight(0xffffff, 0x8a7d6a, 1.5));
+    const sol = new THREE.DirectionalLight(0xfff4e0, 1.6); sol.position.set(6, 14, 4); sol.castShadow = true;
+    sol.shadow.mapSize.set(2048, 2048); Object.assign(sol.shadow.camera, { left: -12, right: 12, top: 12, bottom: -12, far: 60 });
+    cena.add(sol, sol.target);
+    const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 400);
+    const mundo = new THREE.Group(); cena.add(mundo);
+    const parede = new THREE.MeshStandardMaterial({ color: 0xefece5, roughness: 0.9 });
+    const chao = new THREE.MeshStandardMaterial({ color: 0xb98a5a, roughness: 0.75 });
+    const rodape = new THREE.MeshStandardMaterial({ color: 0x2f3a34, roughness: 0.5 });
+    let comprimento = 0;
+    const montarCorredor = (L: number) => {
+      mundo.clear(); comprimento = L;
+      const piso = new THREE.Mesh(new THREE.BoxGeometry(LARG, 0.12, L), chao); piso.position.set(0, -0.06, -L / 2); piso.receiveShadow = true; mundo.add(piso);
+      for (const x of [-LARG / 2 - 0.12, LARG / 2 + 0.12]) {
+        const p = new THREE.Mesh(new THREE.BoxGeometry(0.24, PAREDE, L), parede); p.position.set(x, PAREDE / 2, -L / 2); p.castShadow = p.receiveShadow = true; mundo.add(p);
+        const rd = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.18, L), rodape); rd.position.set(x + (x < 0 ? 0.145 : -0.145), 0.09, -L / 2); mundo.add(rd);
+      }
+    };
+    const pecas = new Map<string, { grupo: THREE.Group; altura: number }>();
+    const alvos: THREE.Object3D[] = [];
+    let vivo = true, quadro = 0;
+
+    // obras: alternando as paredes (esquerda, direita…), na ordem da apostila, de frente para o corredor, com um spot só para ela
+    const ordem = [...lista.current].sort((a, b) => a.pagina - b.pagina || a.y - b.y);
+    ordem.forEach((o, idx) => {
+      const lado = idx % 2 ? 1 : -1;
+      carregar(o.galeria).then((g) => {
+        if (!vivo) return;
+        const { grupo, vazio, giro } = pecasDaObra(g, o.obra);
+        if (vazio) return;
+        const bb = new THREE.Box3().setFromObject(grupo), c = bb.getCenter(new THREE.Vector3());
+        grupo.position.set(-c.x, -bb.min.y, -c.z);
+        const pivo = new THREE.Group(); pivo.add(grupo);
+        pivo.rotation.y = lado * -Math.PI / 2 - giro; // frente para o centro do corredor
+        const tam = new THREE.Box3().setFromObject(pivo).getSize(new THREE.Vector3());
+        const suporte = new THREE.Group(); suporte.add(pivo);
+        const plana = tam.x < 0.3; // pintura: pendurada na parede, a 1 m do chão
+        suporte.position.x = lado * (LARG / 2 - tam.x / 2 - (plana ? 0.02 : 0.35));
+        if (plana) suporte.position.y = 1.0;
+        suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
+        const spot = new THREE.SpotLight(0xffd6a3, 25, tam.y * 5, Math.PI / 6, 0.5, 1.5);
+        spot.position.set(-lado * (tam.x + 1.5), tam.y + 2.2, 0); spot.target.position.set(0, tam.y * 0.5, 0);
+        suporte.add(spot, spot.target);
+        cena.add(suporte);
+        pecas.set(`${o.galeria}#${o.obra}`, { grupo: suporte, altura: tam.y });
+        alvos.push(suporte);
+      }).catch(() => {});
+    });
+
+    // clique numa obra: abre
+    const ray = new THREE.Raycaster();
+    let ini: { x: number; y: number } | null = null;
+    const baixo = (e: PointerEvent) => { ini = { x: e.clientX, y: e.clientY }; };
+    const cima = (e: PointerEvent) => {
+      if (!ini || Math.hypot(e.clientX - ini.x, e.clientY - ini.y) > 5) return;
+      const b = r.domElement.getBoundingClientRect();
+      ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam);
+      const hit = ray.intersectObjects(alvos, true)[0];
+      const ch = hit?.object.userData.chave as string | undefined;
+      const o = ch && lista.current.find((x) => `${x.galeria}#${x.obra}` === ch);
+      if (o) setAberta(o);
+    };
+    r.domElement.addEventListener("pointerdown", baixo); r.domElement.addEventListener("pointerup", cima);
+
+    const v = new THREE.Vector3();
+    const passo = () => {
+      quadro = requestAnimationFrame(passo);
+      const conteudo = raiz.current, rol = rolagem.current; if (!conteudo || !rol) return;
+      const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return;
+      if (r.domElement.width !== Math.round(w * r.getPixelRatio()) || r.domElement.height !== Math.round(h * r.getPixelRatio())) r.setSize(w, h, false);
+      const total = conteudo.scrollHeight;
+      if (Math.abs(total * M_POR_PX - comprimento) > 0.5) montarCorredor(total * M_POR_PX + 4);
+      // posição de cada obra: a altura do seu trecho na apostila, em metros de corredor
+      const topoDoc = conteudo.getBoundingClientRect().top;
+      for (const o of lista.current) {
+        const pc = pecas.get(`${o.galeria}#${o.obra}`), pg = conteudo.querySelector<HTMLElement>(`[data-pagina="${o.pagina}"]`);
+        if (!pc || !pg) continue;
+        const yDoc = pg.getBoundingClientRect().top - topoDoc + o.y * pg.clientHeight;
+        pc.grupo.position.z = -yDoc * M_POR_PX;
+      }
+      // câmera: o meio da faixa visível mostra o trecho que está no meio da tela
+      const meioDoc = el.getBoundingClientRect().top + h / 2 - topoDoc;
+      const zMeio = -meioDoc * M_POR_PX;
+      const altMundo = h * M_POR_PX * Math.sin(INCL); // ortográfica: 1 px na tela = 1 px de apostila ao longo do corredor
+      const larMundo = altMundo * (w / h);
+      Object.assign(cam, { left: -larMundo / 2, right: larMundo / 2, top: altMundo / 2, bottom: -altMundo / 2 });
+      cam.updateProjectionMatrix();
+      const dir = new THREE.Vector3(Math.sin(LADO) * Math.cos(INCL), Math.sin(INCL), -Math.cos(LADO) * Math.cos(INCL)).normalize();
+      const alvo = new THREE.Vector3(0, 0.8, zMeio);
+      cam.up.set(0, 1, 0); cam.position.copy(alvo).addScaledVector(dir, 60); cam.lookAt(alvo);
+      sol.position.set(alvo.x + 6, 14, alvo.z + 4); sol.target.position.copy(alvo);
+      r.render(cena, cam);
+      // números presos nas obras
+      for (const o of lista.current) {
+        const pc = pecas.get(`${o.galeria}#${o.obra}`);
+        for (const nn of o.numeros) {
+          const d = rotulos.current[`${o.chave}|${nn.n}`]; if (!d) continue;
+          if (!pc) { d.style.display = "none"; continue; }
+          const g = pc.grupo.children[0] as THREE.Group; // pivô → grupo da obra (pontos gravados no grupo)
+          v.set(...nn.p); (g.children[0] as THREE.Object3D).localToWorld(v); v.project(cam);
+          const fora = Math.abs(v.x) > 1.05 || Math.abs(v.y) > 1.05;
+          d.style.display = fora ? "none" : "grid";
+          d.style.transform = `translate(${(v.x * 0.5 + 0.5) * w - 9}px, ${(-v.y * 0.5 + 0.5) * h - 9}px)`;
+        }
+      }
+    };
+    passo();
+    return () => { vivo = false; cancelAnimationFrame(quadro); r.domElement.removeEventListener("pointerdown", baixo); r.domElement.removeEventListener("pointerup", cima); r.dispose(); r.domElement.remove(); };
+  }, [chaves, raiz, rolagem]);
+
+  return (
+    <div className="pointer-events-none absolute right-0 top-0 hidden h-full w-[340px] lg:block">
+      <div ref={caixa} className="pointer-events-auto sticky top-0 h-[calc(100vh-56px)] w-full cursor-pointer" title="Clique numa obra para abri-la">
+        {obras.flatMap((o) => o.numeros.map((nn) => (
+          <div key={`${o.chave}|${nn.n}`} ref={(d) => { rotulos.current[`${o.chave}|${nn.n}`] = d; }} data-fio-num={`${o.chave}|${nn.n}`}
+            className="pointer-events-none absolute left-0 top-0 z-10 h-[18px] w-[18px] place-items-center rounded-full border border-white/80 text-[10.5px] font-bold text-white shadow"
+            style={{ background: o.cor, display: "none" }}>{nn.n}</div>
+        )))}
+      </div>
+      {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto} cor={aberta.cor} numeros={aberta.numeros}
+        onNovoNumero={(p) => { const o = aberta; setAberta(null); onNovoNumero(o.chave, p); }} onFechar={() => setAberta(null)} /></div>}
+    </div>
+  );
+}

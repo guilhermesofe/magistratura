@@ -4,6 +4,7 @@
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
+import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { Maximize2, Minimize2, Plus } from "lucide-react";
 
@@ -11,8 +12,8 @@ export interface NumeroNaObra { n: number; p: [number, number, number] }
 interface Extras { numeros?: NumeroNaObra[]; cor?: string; chave?: string; onNovoNumero?: (p: [number, number, number]) => void }
 
 const cache = new Map<string, Promise<GLTF>>();
-const carregar = (galeria: string) => {
-  if (!cache.has(galeria)) cache.set(galeria, new GLTFLoader().loadAsync(`/${galeria}.glb`));
+export const carregar = (galeria: string) => {
+  if (!cache.has(galeria)) cache.set(galeria, new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(`/${galeria}.glb`));
   return cache.get(galeria)!;
 };
 
@@ -166,4 +167,28 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
 function isAncestral(a: THREE.Object3D, b: THREE.Object3D) {
   for (let p = b.parent; p; p = p.parent) if (p === a) return true;
   return false;
+}
+
+/** A obra aberta em tela cheia, de frente, com o texto dela ao lado. */
+export function ObraTelaCheia({ galeria, obra, texto, onFechar, ...ex }: { galeria: string; obra: string; texto?: string; onFechar: () => void } & Extras) {
+  return (
+    <div className="fixed inset-0 z-[80] flex gap-4 bg-black/85 p-6" onPointerDown={(e) => e.stopPropagation()}>
+      <div className="min-w-0 flex-1"><Cena galeria={galeria} obra={obra} style={{ height: "100%" }} onAmpliar={onFechar} grande {...ex} /></div>
+      {texto && <div className="w-[340px] overflow-auto whitespace-pre-wrap rounded-md bg-[#fff8dc] p-4 text-[13.5px] leading-relaxed text-ink">{texto}</div>}
+    </div>
+  );
+}
+
+/** Nós da obra no .glb da galeria e o giro que leva a frente dela (lado oposto à placa) para +Z. */
+export function pecasDaObra(g: GLTF, obra: string) {
+  const pecas: THREE.Object3D[] = [];
+  g.scene.updateMatrixWorld(true);
+  g.scene.traverse((o) => { if (new RegExp(`^sculpture\\.?${obra}(?!\\d)`).test(o.name) && !pecas.some((p) => isAncestral(p, o))) pecas.push(o); });
+  const grupo = new THREE.Group();
+  for (const p of pecas) { const c = p.clone(true); c.applyMatrix4(p.parent ? p.parent.matrixWorld : new THREE.Matrix4()); grupo.add(c); }
+  const centro = new THREE.Box3().setFromObject(grupo).getCenter(new THREE.Vector3());
+  const placa = g.scene.getObjectByName(`placa_obra_${obra}`);
+  const frente = placa ? centro.clone().sub(new THREE.Box3().setFromObject(placa).getCenter(new THREE.Vector3())).setY(0) : new THREE.Vector3(0, 0, 1);
+  if (frente.lengthSq() < 1e-6) frente.set(0, 0, 1);
+  return { grupo, vazio: !pecas.length, giro: Math.atan2(frente.x, frente.z) };
 }
