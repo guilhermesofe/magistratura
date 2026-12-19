@@ -4,878 +4,2258 @@
 "aulas": {
 "1": [
 {
-"e": "Sobre a citação no processo penal, assinale a correta.",
+"e": "Sobre a citação no processo penal, assinale a correta:",
 "a": {
-"A": "A citação por hora certa é vedada no processo penal.",
-"B": "A citação por hora certa é admitida quando o réu se oculta (art. 362), e o STF a julgou constitucional (Tema 613); citado assim e não comparecendo, nomeia-se defensor dativo e o processo segue.",
-"C": "Citado por hora certa, suspende-se o processo.",
-"D": "Só há citação pessoal.",
-"E": "A citação por edital é a regra."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Hora certa: ficta, processo prossegue."
+"c": "Falta de citação é nulidade absoluta (art. 564, III, e), sanável pelo comparecimento. Hoje cita-se para a resposta à acusação. A prescrição se interrompe com o recebimento da denúncia."
 },
 {
-"e": "Citado por edital, o réu não comparece nem constitui advogado. Então (art. 366):",
+"e": "O efeito da citação válida no processo penal é:",
 "a": {
-"A": "prossegue o processo à revelia.",
-"B": "suspendem-se o processo e o curso da prescrição, podendo o juiz antecipar provas urgentes e decretar preventiva, se presentes os requisitos.",
-"C": "decreta-se a prisão automaticamente.",
-"D": "nomeia-se defensor e julga-se.",
-"E": "extingue-se a punibilidade."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Súmula 415/STJ: a suspensão da prescrição limita-se ao máximo da pena cominada. Súmula 455/STJ: provas antecipadas devem ser concretamente fundamentadas, não bastando o tempo."
+"c": "No processo penal, a litispendência decorre do recebimento de nova denúncia; a prevenção, da prática de ato decisório; a interrupção da prescrição, do recebimento da denúncia."
 },
 {
-"e": "Sobre o réu preso e o réu no estrangeiro, assinale a correta.",
+"e": "Sobre citação eletrônica e por WhatsApp no processo penal:",
 "a": {
-"A": "Réu preso pode ser citado por edital.",
-"B": "O réu preso deve ser citado pessoalmente (art. 360); é nula a citação por edital de réu preso na mesma unidade da Federação (Súmula 351/STF); réu no estrangeiro em local sabido: carta rogatória, suspendendo-se a prescrição.",
-"C": "Réu no estrangeiro é sempre citado por edital.",
-"D": "A carta rogatória não suspende a prescrição.",
-"E": "Réu preso é citado pelo diretor do presídio."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 368."
+"c": "HC 641.877: número, confirmação escrita e foto individual permitem presumir validade, ressalvada prova em contrário."
 },
 {
-"e": "Sobre a citação eletrônica no processo penal:",
+"e": "Quanto às restrições à citação, é correto afirmar:",
 "a": {
-"A": "é amplamente admitida pelo CPP.",
-"B": "o STJ admite citação por aplicativo de mensagem (WhatsApp) se houver segurança quanto à identidade do citando, sem prejuízo.",
-"C": "é sempre nula.",
-"D": "a Lei 11.419 a permite expressamente no processo criminal.",
-"E": "dispensa qualquer cautela."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Lei 11.419, art. 6º, veda a citação eletrônica no processo criminal; jurisprudência flexibiliza por meio de aplicativo, com cautelas."
+"c": "O CPP não reproduz as restrições do CPC."
 },
 {
-"e": "O efeito principal da citação válida no processo penal é:",
+"e": "Sobre a citação do réu preso:",
 "a": {
-"A": "interromper a prescrição.",
-"B": "completar a formação do processo (art. 363); a interrupção da prescrição ocorre com o recebimento da denúncia.",
-"C": "induzir litispendência apenas.",
-"D": "constituir em mora.",
-"E": "tornar o juízo prevento."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 117, I, do CP."
+"c": "STJ, HC 162.339: a Súmula 351 só incide se o réu estiver preso no mesmo Estado."
 },
 {
-"e": "Em caso de réu que muda de residência sem comunicar ao juízo, após citado:",
+"e": "Acusado em lugar sabido no estrangeiro:",
 "a": {
-"A": "suspende-se o processo.",
-"B": "o processo segue sem a sua presença (art. 367).",
-"C": "nomeia-se curador.",
-"D": "decreta-se a extinção.",
-"E": "volta-se à citação por edital necessariamente."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Revelia no processo penal: dispensa intimações, sem confissão ficta."
+"c": "O art. 222-A trata da oitiva de testemunhas, não da citação. Nos Juizados, os autos vão à justiça comum."
+},
+{
+"e": "Sobre a citação do militar e do funcionário público:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 358 e 359 do CPP."
+},
+{
+"e": "Sobre a citação por edital:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Ocultação gera citação por hora certa. Nos Juizados, os autos vão ao juízo comum (art. 66, Lei 9.099)."
+},
+{
+"e": "Acusado citado por edital não comparece nem constitui advogado. Nos termos do art. 366 do CPP:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Suspensão e retomada exigem decisão judicial (STJ, AgRg no HC 957.112, 2025). Preventiva não é automática."
+},
+{
+"e": "Sobre o prazo de suspensão da prescrição no art. 366 do CPP:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "RE 600.851: após o prazo, a prescrição volta a correr, embora o processo siga suspenso."
+},
+{
+"e": "Sobre a produção antecipada de provas no art. 366 do CPP:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "RHC 51.232: oitiva antecipada de policiais não configura constrangimento ilegal."
+},
+{
+"e": "O art. 366 do CPP:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "HC 83.864: suspensão do processo e da prescrição são incindíveis. Na lavagem, o processo segue com defensor dativo."
+},
+{
+"e": "Sobre a citação por hora certa no processo penal:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "RE 635.145: a ocultação do réu viola o devido processo e a razoável duração do processo."
+},
+{
+"e": "Sobre prazos no processo penal:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 798 e 798-A do CPP; Súmula 310: intimação na sexta, prazo começa na segunda."
+},
+{
+"e": "Sobre a intimação do Ministério Público:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "REsp 1.349.935. Defensoria: mesmo entendimento e prazo em dobro. Defensor constituído: publicação com o nome do acusado (art. 370, §1º)."
+},
+{
+"e": "Havendo duplicidade de intimações eletrônicas (portal eletrônico e DJe), segundo a Corte Especial do STJ:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "EAREsp 1.663.952. No portal, há 10 dias para consulta; sem consulta, a intimação é automática ao fim do prazo."
 }
 ],
 "2": [
 {
-"e": "Sobre as questões prejudiciais obrigatórias (art. 92 CPP), assinale a correta.",
+"e": "São características das questões prejudiciais:",
 "a": {
-"A": "Envolvem qualquer matéria cível.",
-"B": "Versam sobre o estado civil das pessoas, sérias e fundadas; suspendem obrigatoriamente o processo penal até o trânsito em julgado no cível, suspendendo a prescrição.",
-"C": "Não suspendem a prescrição.",
-"D": "Ficam a critério do juiz.",
-"E": "Exigem ação cível já proposta sempre."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
-"g": "B",
-"c": "Ex.: bigamia, validade do primeiro casamento. Art. 116, I, do CP."
+"g": "A",
+"c": "A prejudicial é apreciada antes, condiciona a existência da infração e pode ser objeto de processo autônomo."
 },
 {
-"e": "Sobre as questões prejudiciais facultativas (art. 93), assinale a correta.",
+"e": "A discussão sobre se a coisa receptada é produto de furto, no processo por receptação, é questão prejudicial:",
 "a": {
-"A": "Versam sobre estado civil.",
-"B": "Versam sobre outras matérias, de competência do juízo cível e de difícil solução, já com ação proposta; o juiz pode suspender por prazo razoável, prorrogável, e depois julga ele mesmo.",
-"C": "Suspendem por tempo indeterminado.",
-"D": "Não admitem prorrogação.",
-"E": "A ação cível não precisa estar proposta."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Ex.: propriedade do bem no furto."
+"c": "Os arts. 92 e 93 tratam só das heterogêneas. A homogênea é resolvida por conexão (art. 76, III) ou incidentalmente, sem coisa julgada."
 },
 {
-"e": "Diferença entre questão prejudicial e preliminar:",
+"e": "O sistema de solução das questões prejudiciais adotado pelo CPP é:",
 "a": {
-"A": "nenhuma.",
-"B": "a prejudicial é autônoma, pode ser objeto de processo próprio e condiciona o mérito; a preliminar é processual, não autônoma, e impede o exame do mérito.",
-"C": "a preliminar é sempre de mérito.",
-"D": "a prejudicial é sempre processual.",
-"E": "ambas são homogêneas."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
-"g": "B",
-"c": "Prejudicial homogênea (mesmo ramo) × heterogênea (ramo diverso)."
+"g": "D",
+"c": "Combina os sistemas obrigatório e facultativo."
 },
 {
-"e": "Pode o MP atuar na ação cível sobre a questão prejudicial obrigatória?",
+"e": "Na prejudicial relativa ao estado civil das pessoas (art. 92 CPP):",
 "a": {
-"A": "Não.",
-"B": "Sim: sendo crime de ação pública, o MP promoverá a ação civil ou prosseguirá na que tiver sido iniciada (art. 92, p.ú.).",
-"C": "Só como fiscal.",
-"D": "Só se a vítima pedir.",
-"E": "Só com autorização judicial."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Interesse na solução."
+"c": "No art. 92 não há prazo: aguarda-se o trânsito em julgado. Na ação pública, o MP promove a ação civil se necessário."
 },
 {
-"e": "Da decisão que ordena a suspensão do processo por prejudicial cabe:",
+"e": "Segundo o STF (HC 77.278), a menoridade do acusado constante do registro civil:",
 "a": {
-"A": "apelação.",
-"B": "recurso em sentido estrito (art. 581, XVI); da que nega, não há recurso específico.",
-"C": "agravo.",
-"D": "embargos.",
-"E": "carta testemunhável."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Rol do art. 581."
+"c": "Incidem o art. 155 (restrições de prova da lei civil sobre estado das pessoas) e o art. 92."
+},
+{
+"e": "Para a suspensão do processo na prejudicial heterogênea não relativa ao estado civil (art. 93), exige-se:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "No art. 92 a ação cível não precisa estar em curso; no art. 93, sim."
+},
+{
+"e": "Suspenso o processo com base no art. 93 do CPP, expirado o prazo fixado sem decisão do juízo cível:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 93, §1º: prazo prorrogável se a demora não for imputável à parte."
+},
+{
+"e": "Quanto aos recursos sobre a suspensão por questão prejudicial:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 93, §2º, que a doutrina estende ao art. 92."
+},
+{
+"e": "Roubo contra suposto ascendente, com ação negatória de paternidade em curso no cível. A paternidade só influi na agravante. Trata-se de:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "A prejudicial que só atinge circunstância (agravante, causa de aumento) não leva à suspensão."
+},
+{
+"e": "Segundo o STF (HC 75.169), sentença cível transitada em julgado que decide questão prejudicial heterogênea:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Caso de exercício arbitrário das próprias razões em que a posse foi decidida no cível."
+},
+{
+"e": "O princípio da suficiência da ação penal significa que:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Desdobramento do sistema facultativo do art. 93."
+},
+{
+"e": "Sobre a intervenção do Ministério Público no cível em razão de prejudicial:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 92, parágrafo único, e 93, §3º, do CPP."
 }
 ],
 "3": [
 {
-"e": "São exceções no processo penal (art. 95):",
+"e": "Sobre as exceções do art. 95 do CPP:",
 "a": {
-"A": "impedimento e prescrição.",
-"B": "suspeição, incompetência, litispendência, ilegitimidade de parte e coisa julgada.",
-"C": "nulidade e prescrição.",
-"D": "só a incompetência.",
-"E": "decadência e perempção."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Peremptórias (litispendência, coisa julgada) e dilatórias (suspeição, incompetência, ilegitimidade)."
+"c": "Arts. 95 e 111: autos apartados, sem suspender em regra a ação penal."
 },
 {
-"e": "Sobre a exceção de suspeição, assinale a correta.",
+"e": "Quanto aos efeitos, a exceção de ilegitimidade:",
 "a": {
-"A": "É arguida depois das demais.",
-"B": "Precede as demais, salvo se fundada em motivo superveniente; não aceita pelo juiz, é remetida ao tribunal.",
-"C": "É julgada pelo próprio juiz.",
-"D": "Não se aplica ao MP.",
-"E": "Não cabe contra jurados."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Arts. 96 a 100. Também se aplica a MP, peritos, intérpretes, serventuários e jurados. Não há suspeição de autoridade policial (art. 107), que deve se declarar."
+"c": "Ex.: MP denuncia em crime de ação privada (ad causam); menor de 18 anos oferece queixa por advogado (ad processum)."
 },
 {
-"e": "Sobre a exceção de incompetência, assinale a correta.",
+"e": "Sobre a exceção de suspeição:",
 "a": {
-"A": "Deve ser arguida em 10 dias, sob pena de preclusão absoluta.",
-"B": "No prazo de defesa; a incompetência territorial é relativa e preclui, mas a absoluta pode ser declarada de ofício a qualquer tempo; acolhida, remetem-se os autos ao juízo competente, que pode ratificar os atos.",
-"C": "Juiz não pode declarar incompetência de ofício.",
-"D": "Os atos são todos nulos.",
-"E": "Cabe apelação do acolhimento."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 109. Do acolhimento cabe RESE (art. 581, III)."
+"c": "Arts. 96 e 100. Exige procuração com poderes especiais, salvo se assinada pela parte (art. 98). Suspeição gera nulidade absoluta."
 },
 {
-"e": "A coisa julgada penal impede novo processo:",
+"e": "Em qual hipótese a suspensão do processo criminal NÃO suspende o prazo prescricional?",
 "a": {
-"A": "por qualquer fato.",
-"B": "pelo mesmo fato contra o mesmo acusado, ainda que com outra qualificação jurídica; vale a sentença absolutória mesmo proferida por juízo absolutamente incompetente.",
-"C": "só se houver condenação.",
-"D": "só no mesmo juízo.",
-"E": "nunca em crimes graves."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Ne bis in idem. Decisão extintiva baseada em certidão de óbito falsa não faz coisa julgada (STF)."
+"c": "MP/PR 2025. Nas demais hipóteses a lei prevê suspensão da prescrição."
 },
 {
-"e": "Sobre a litispendência no processo penal, é correto:",
+"e": "Julgada a exceção de suspeição pelo tribunal, o recurso cabível:",
 "a": {
-"A": "exige identidade de juízo.",
-"B": "há quando se repete ação idêntica (mesmo réu e mesmo fato) em curso, extinguindo-se a segunda.",
-"C": "não existe.",
-"D": "exige sentença.",
-"E": "é causa de nulidade relativa."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Pode ser reconhecida de ofício."
+"c": "O RESE é contra decisão de juiz de primeiro grau."
 },
 {
-"e": "Contra a decisão que rejeita a exceção de incompetência:",
+"e": "Sobre a suspeição de outros sujeitos:",
 "a": {
-"A": "cabe RESE.",
-"B": "não cabe recurso específico, admitindo-se habeas corpus ou alegação em preliminar de apelação.",
-"C": "cabe apelação imediata.",
-"D": "cabe agravo de instrumento.",
-"E": "cabe correição sempre."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "RESE só da decisão que conclui pela incompetência."
+"c": "Art. 258 estende ao MP as causas de suspeição dos juízes."
+},
+{
+"e": "Segundo o STF (HC 164.493), a alegação de parcialidade do magistrado:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Exceção à regra de que a imparcialidade se examina na exceção."
+},
+{
+"e": "Quanto à exceção de incompetência:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 108 e 581, II e III. Remetido o feito, ratificam-se os atos."
+},
+{
+"e": "Litispendência no processo penal:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Importa o fato, não a classificação. RHC 108.491: não há litispendência entre crimes comum e castrense."
+},
+{
+"e": "Sobre coisa julgada e coisa soberanamente julgada:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Impronúncia: coisa julgada formal; absolvição sumária: material."
+},
+{
+"e": "Agente condenado por quatro estelionatos em continuidade delitiva. Descobre-se um quinto crime da mesma série, não denunciado:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Limite objetivo: o fato imputado e objeto de sentença."
+},
+{
+"e": "Absolvido do homicídio culposo de trânsito, o agente que no mesmo fato lesionou outra vítima (concurso formal):",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "A causa absolutória do primeiro processo pode repercutir no segundo."
+},
+{
+"e": "Diante de duas condenações transitadas em julgado pelo mesmo fato, a posição do STF e do STJ (Info 642) é:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "STF HC 101.131; STJ RHC 69.586. Há precedente antigo do STJ (HC 281.101) pela mais favorável."
+},
+{
+"e": "Sobre os recursos relativos à coisa julgada:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 593, II e 581, III. A exceção de coisa julgada só se opõe quanto ao fato principal (art. 110, §2º)."
+},
+{
+"e": "Absolvição de um corréu pelo Júri, em concurso de pessoas:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "STJ, HC 126.064."
 }
 ],
 "4": [
 {
-"e": "Sobre o sequestro de bens (art. 125), assinale a correta.",
+"e": "Sobre as modalidades de confisco no Código Penal:",
 "a": {
-"A": "Recai só sobre bens lícitos.",
-"B": "Recai sobre bens adquiridos com os proventos da infração, ainda que transferidos a terceiros; exige indícios veementes da proveniência ilícita; cabe em qualquer fase, inclusive no inquérito.",
-"C": "Exige trânsito em julgado.",
-"D": "Só a requerimento do MP.",
-"E": "É decretado pelo delegado."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Levantamento: ação não intentada em 60 dias, caução do terceiro ou extinção da punibilidade/absolvição (art. 131)."
+"c": "Art. 91-A, §§2º e 3º: o condenado pode demonstrar a licitude; o MP indica a diferença apurada na denúncia."
 },
 {
-"e": "Sobre a hipoteca legal e o arresto, assinale a correta.",
+"e": "Quanto à jurisdicionalidade das medidas assecuratórias:",
 "a": {
-"A": "Recaem sobre bens ilícitos.",
-"B": "Recaem sobre bens lícitos do acusado, para garantir reparação do dano, pena pecuniária e custas; exigem certeza da infração e indícios suficientes de autoria.",
-"C": "Cabem contra terceiros.",
-"D": "Exigem sentença condenatória.",
-"E": "Só para imóveis."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Hipoteca: imóveis; arresto: móveis ou prévio à hipoteca."
+"c": "A Lei 15.358/26 volta a prever atuação de ofício para o crime organizado, o que é criticado pela doutrina."
 },
 {
-"e": "Sobre a alienação antecipada de bens apreendidos, é correto:",
+"e": "Sobre o contraditório nas medidas assecuratórias, prevalece no STJ que:",
 "a": {
-"A": "é vedada.",
-"B": "é cabível para preservar o valor de bens sujeitos a deterioração ou depreciação ou de difícil manutenção (art. 144-A).",
-"C": "só após o trânsito.",
-"D": "só para imóveis.",
-"E": "depende de concordância do réu."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Valor depositado em conta judicial."
+"c": "RMS 30.172. A Lei 15.358/26 prevê expressamente o contraditório diferido (art. 9º, §1º)."
 },
 {
-"e": "Contra o sequestro decretado, o terceiro de boa-fé pode opor:",
+"e": "No bloqueio universal do patrimônio do cliente, o Estatuto da OAB (art. 24-A) garante ao advogado:",
 "a": {
-"A": "habeas corpus.",
-"B": "embargos de terceiro (art. 130, II), julgados só após o trânsito da sentença penal.",
-"C": "apelação imediata.",
-"D": "mandado de injunção.",
-"E": "ação rescisória."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "O acusado também pode embargar alegando origem lícita (art. 130, I)."
+"c": "Ressalva também do art. 243, parágrafo único, da CF."
 },
 {
-"e": "A finalidade das medidas assecuratórias é:",
+"e": "Sobre o sequestro no CPP:",
 "a": {
-"A": "punir antecipadamente.",
-"B": "garantir a reparação do dano, o perdimento do produto do crime e o pagamento de custas e multas.",
-"C": "garantir a prova apenas.",
-"D": "assegurar a prisão.",
-"E": "substituir a fiança."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Cautelares reais."
+"c": "Arts. 125, 126, 127 e 132 do CPP."
 },
 {
-"e": "O perdimento alargado (art. 91-A do CP) permite:",
+"e": "Quanto ao sequestro de bem de família e de bens de pessoa jurídica:",
 "a": {
-"A": "perda de qualquer bem sem prova.",
-"B": "na condenação por crime com pena máxima superior a 6 anos, perda dos bens correspondentes à diferença entre o patrimônio do condenado e o compatível com sua renda lícita, a pedido do MP na denúncia.",
-"C": "perda só do produto direto.",
-"D": "decretação de ofício.",
-"E": "aplicação a contravenções."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Pacote Anticrime. O condenado pode demonstrar a origem lícita."
+"c": "Lei 8.009/90, art. 3º, VI; STJ, AgRg no REsp 1.712.934."
+},
+{
+"e": "Na Lei 15.358/26 (Marco Legal do combate ao crime organizado), havendo indícios de que pessoa jurídica é beneficiada por organização criminosa ultraviolenta:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 10. Ao fim, restituição aos sócios de boa-fé, liquidação ou perdimento total."
+},
+{
+"e": "Sobre a defesa contra o sequestro:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 129 e 130 do CPP. Transferência gratuita não protege o terceiro."
+},
+{
+"e": "O sequestro será levantado:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 131. O STJ liberou bens bloqueados por mais de 7 anos sem denúncia (REsp 865.163)."
+},
+{
+"e": "O sequestro do Decreto-Lei 3.240/41:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Decretado pelo juiz, sem audiência da parte, a requerimento do MP."
+},
+{
+"e": "Sobre a especialização e registro da hipoteca legal:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 134 e 142 do CPP; quanto ao ofendido pobre, inconstitucionalidade progressiva conforme exista Defensoria."
+},
+{
+"e": "O arresto prévio do imóvel (art. 136 CPP):",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "O arresto subsidiário de móveis (art. 137) cabe se o réu não tiver imóveis ou tiver de valor insuficiente."
+},
+{
+"e": "Sobre a utilização e a alienação antecipada de bens constritos:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 144-A: produto fica em conta judicial até a decisão final. STJ admitiu alienar aeronave do tráfico (AgRg no RMS 68.895)."
+},
+{
+"e": "Sobre a ação civil de perdimento de bens da Lei 15.358/26:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 12 e 17. Nova prova permite nova ação. Terceiro colaborador recebe até 5%."
 }
 ],
 "5": [
 {
-"e": "São causas de impedimento do juiz (art. 252), entre outras:",
+"e": "Sobre o ingresso na magistratura, segundo o STF:",
 "a": {
-"A": "ser amigo íntimo da parte.",
-"B": "ter atuado no processo como defensor, MP, autoridade policial, auxiliar ou testemunha, ou cônjuge/parente até o 3º grau ter atuado; ter atuado em outra instância; ser ele, cônjuge ou parente parte ou interessado.",
-"C": "ser credor da parte.",
-"D": "ter aconselhado a parte.",
-"E": "ser inimigo capital."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Amizade, inimizade, aconselhamento, credor/devedor: suspeição (art. 254). Impedimento gera inexistência/nulidade absoluta."
+"c": "A matéria cabe à CF ou à LOMAN."
 },
 {
-"e": "Sobre o juiz das garantias (ADIs 6298 e outras), o STF decidiu:",
+"e": "Segundo a 1ª Turma do STF (AO 2.870, 2026), após a EC 103/2019:",
 "a": {
-"A": "é inconstitucional.",
-"B": "é constitucional e obrigatório, com implantação em prazo fixado; sua competência cessa com o oferecimento da denúncia; não se aplica a processos de competência originária dos tribunais, júri, violência doméstica e juizados.",
-"C": "sua competência vai até a sentença.",
-"D": "os autos do inquérito ficam acautelados e não vão ao juiz da instrução.",
-"E": "não se aplica a nenhum crime grave."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "O STF determinou a remessa dos autos ao juiz da instrução e deu interpretação conforme a vários dispositivos."
+"c": "Vitaliciedade exige sentença transitada em julgado; competência do STF pelo art. 102, I, r."
 },
 {
-"e": "O sistema acusatório (art. 3º-A) veda:",
+"e": "A imparcialidade objetiva do juiz relaciona-se a:",
 "a": {
-"A": "que o juiz fundamente.",
-"B": "a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação.",
-"C": "qualquer prova de ofício.",
-"D": "o contraditório.",
-"E": "a atuação do MP."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "O STF admitiu atuação probatória supletiva e pontual do juiz para dirimir dúvida (interpretação conforme)."
+"c": "A subjetiva é examinada no íntimo do juiz; a objetiva, na postura aparente."
 },
 {
-"e": "A suspeição por inimizade capital provocada de propósito pela parte:",
+"e": "Sobre impedimento e suspeição do juiz no CPP:",
 "a": {
-"A": "afasta o juiz.",
-"B": "não será reconhecida (art. 256).",
-"C": "gera impedimento.",
-"D": "anula o processo.",
-"E": "exige novo juiz natural."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Ninguém se beneficia da própria torpeza."
+"c": "Art. 256: não se reconhece suspeição provocada pela parte. Art. 255: afinidade cessa com a dissolução do casamento sem descendentes, salvo sogro, padrasto, cunhado, genro, enteado."
 },
 {
-"e": "Sobre a identidade física do juiz no processo penal:",
+"e": "As causas de impedimento criadas pelo Pacote Anticrime (juiz das garantias impedido de atuar no processo e juiz que conheceu prova ilícita impedido de sentenciar):",
 "a": {
-"A": "não existe.",
-"B": "o juiz que presidiu a instrução deverá proferir a sentença (art. 399, §2º), admitidas exceções por analogia ao antigo art. 132 do CPC (afastamento, promoção, aposentadoria).",
-"C": "é absoluta, sem exceções.",
-"D": "só vale no júri.",
-"E": "só vale para crimes hediondos."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Princípio relativo."
+"c": "Arts. 3º-D e 157, §5º, do CPP."
 },
 {
-"e": "Os poderes de polícia do juiz incluem:",
+"e": "Segundo o STF (HC 136.015), a participação de desembargador em julgamento de caso em que seu pai já atuara no mesmo tribunal:",
 "a": {
-"A": "investigar crimes.",
-"B": "prover a regularidade do processo e manter a ordem dos atos, podendo requisitar força pública (art. 251).",
-"C": "denunciar.",
-"D": "conduzir o inquérito.",
-"E": "arquivar o inquérito de ofício."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Poderes administrativos e jurisdicionais."
+"c": "Art. 252, I: cônjuge ou parente que funcionou como juiz, MP, advogado etc."
+},
+{
+"e": "Sobre a aplicação das causas de impedimento e suspeição do CPC ao processo penal:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "STJ, HC 146.796: rol do art. 254 não é exaustivo."
+},
+{
+"e": "Sobre a capacidade postulatória no processo penal:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Capacidade de ser parte: pressuposto de existência; capacidade processual: de validade."
+},
+{
+"e": "Em apelação exclusiva do Ministério Público, no tribunal:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Contraditório e ampla defesa."
+},
+{
+"e": "Sobre o Ministério Público, segundo o STF:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 129, §2º: funções do MP só por integrantes da carreira."
+},
+{
+"e": "O princípio do promotor natural:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Princípios expressos: unidade, indivisibilidade e independência funcional."
+},
+{
+"e": "Sobre o assistente da acusação:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 268 a 273 e 430 do CPP."
+},
+{
+"e": "Pode habilitar-se como assistente da acusação:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Em regra exige vítima determinada; exceções legais."
+},
+{
+"e": "Segundo a 5ª Turma do STJ (Info 883, 2026), o assistente da acusação:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Interpretação sistemática em favor dos direitos da vítima."
+},
+{
+"e": "A vítima de roubo, não habilitada como assistente, quer apelar da absolvição e o MP não apelou. Ela:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 598 do CPP (TJ/MS 2023)."
+},
+{
+"e": "Sobre os defensores, assinale a correta:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Súmula 352 STF: não é nulo o processo sem curador ao réu menor assistido por dativo. Réu não pobre paga o dativo (art. 263)."
+},
+{
+"e": "Sobre a Defensoria Pública, segundo o STF:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "ADI 4.163 veda convênio obrigatório exclusivo; ADI 3.022 veda defesa de servidores fora do art. 5º, LXXIV."
+},
+{
+"e": "Sobre o abandono do processo pelo defensor após a Lei 14.752/2023:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Tempus regit actum: a multa tinha natureza processual."
+},
+{
+"e": "Sobre a figura do assistente da defesa, o STJ entende que:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "RMS 63.393, RMS 69.515 e AgRg no RMS 73.012 (2026)."
+},
+{
+"e": "Na execução penal, a Defensoria Pública como custos vulnerabilis:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Atuação análoga à do MP como custos legis."
 }
 ],
 "6": [
 {
-"e": "O procedimento comum ordinário aplica-se a crimes com pena máxima:",
+"e": "A violação das regras procedimentais, segundo a posição dominante, gera:",
 "a": {
-"A": "inferior a 4 anos.",
-"B": "igual ou superior a 4 anos de privativa de liberdade; sumário, inferior a 4 e superior a 2; sumaríssimo, infrações de menor potencial ofensivo (até 2 anos).",
-"C": "superior a 8 anos.",
-"D": "de qualquer quantidade.",
-"E": "só de reclusão."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 394, §1º. Considera-se a pena máxima em abstrato, com qualificadoras e causas de aumento."
+"c": "A corrente da nulidade absoluta é minoritária."
 },
 {
-"e": "Diferença entre processo e procedimento:",
+"e": "Roubo (procedimento comum ordinário) conexo com tráfico de drogas (procedimento da Lei 11.343/06). Segundo o STJ, segue-se:",
 "a": {
-"A": "nenhuma.",
-"B": "processo é a relação jurídica com contraditório entre as partes; procedimento é a sequência ordenada de atos.",
-"C": "procedimento é a relação jurídica.",
-"D": "processo é o rito.",
-"E": "ambos são sinônimos de autos."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Fazzalari: processo é procedimento em contraditório."
+"c": "HC 170.379. A regra da 'infração mais grave' era do revogado art. 28 da Lei 6.368/76."
 },
 {
-"e": "Crimes conexos de procedimentos diferentes, julgados juntos:",
+"e": "Sobre a classificação do procedimento comum (art. 394 CPP):",
 "a": {
-"A": "seguem o rito do crime mais leve.",
-"B": "seguem, em regra, o procedimento mais amplo (ordinário), que garante mais defesa.",
-"C": "seguem o sumaríssimo.",
-"D": "devem ser separados sempre.",
-"E": "seguem o procedimento escolhido pelo réu."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Júri atrai os conexos (art. 78, I)."
+"c": "Consideram-se qualificadoras, privilégios, causas de aumento e diminuição e concurso de crimes; não agravantes e atenuantes."
 },
 {
-"e": "A reunião por conexão e continência não ocorre quando:",
+"e": "Segundo a posição majoritária e o STJ, após a Lei 11.719/08 o recebimento da denúncia ocorre:",
 "a": {
-"A": "há crimes no mesmo local.",
-"B": "houver concurso entre jurisdição comum e militar, ou comum e juízo de menores (art. 79), entre outras.",
-"C": "houver concurso de agentes.",
-"D": "houver crimes conexos estaduais.",
-"E": "houver crime continuado."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Separação facultativa: art. 80."
+"c": "STJ, HC 144.104."
 },
 {
-"e": "O procedimento sumário difere do ordinário porque:",
+"e": "A denúncia será rejeitada quando:",
 "a": {
-"A": "não há resposta à acusação.",
-"B": "audiência única em até 30 dias, com até 5 testemunhas por parte (ordinário: 60 dias e 8 testemunhas).",
-"C": "não há interrogatório.",
-"D": "admite 10 testemunhas.",
-"E": "não há alegações orais."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Arts. 401 e 532."
+"c": "A inépcia deve ser arguida até a resposta, sob pena de preclusão após a sentença (RHC 98.091), salvo HC já em curso."
 },
 {
-"e": "As disposições dos arts. 395 a 398 (rejeição, resposta, absolvição sumária):",
+"e": "Para o recebimento da denúncia, exige-se:",
 "a": {
-"A": "só se aplicam ao ordinário.",
-"B": "aplicam-se a todos os procedimentos penais de primeiro grau, ainda que não regulados no CPP (art. 394, §4º).",
-"C": "não se aplicam ao júri.",
-"D": "só ao sumário.",
-"E": "só à Lei de Drogas."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Inclusive leis especiais."
+"c": "STJ, AgRg no RHC 124.867: standard probatório diferente."
+},
+{
+"e": "Recebida a denúncia, após a resposta à acusação o juiz se convence da falta de justa causa. Segundo o STJ:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "REsp 1.318.180."
+},
+{
+"e": "Sobre o recurso contra a rejeição da denúncia:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Súmula 709: o acórdão que provê o recurso vale pelo recebimento, salvo se nula a decisão de 1º grau."
+},
+{
+"e": "Sobre a fundamentação do recebimento da denúncia:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "HC 93.056. Doutrina (Enunciado 11 CJF) defende fundamentação."
+},
+{
+"e": "O recebimento da denúncia por juízo absolutamente incompetente:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 117, I, CP."
+},
+{
+"e": "Contra o recebimento da denúncia:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Trancamento: atipicidade, extinção da punibilidade, falta de pressupostos, condições ou justa causa, inépcia."
+},
+{
+"e": "Segundo o STF (Tema 154), o trancamento de ação penal por crime doloso contra a vida em habeas corpus:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "RE 593.443."
+},
+{
+"e": "Sobre a prejudicialidade do HC de trancamento:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Súmulas 648 e 667 do STJ."
+},
+{
+"e": "A Lei 15.358/26, sobre homicídios praticados por membros de organizações criminosas ultraviolentas conexos aos crimes da lei, prevê:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 2º, §8º. Em regra, o Júri tem força atrativa sobre os crimes conexos."
 }
 ],
 "7": [
 {
-"e": "Sobre a resposta à acusação, assinale a correta.",
+"e": "Sobre a defesa preliminar do art. 514 do CPP (crimes funcionais):",
 "a": {
-"A": "É facultativa.",
-"B": "É obrigatória, em 10 dias; não apresentada, o juiz nomeia defensor para oferecê-la (art. 396-A, §2º).",
-"C": "Prazo de 15 dias.",
-"D": "Pode ser dispensada pelo réu.",
-"E": "Só cabe no júri."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Nela, arguir preliminares, alegar tudo o que interesse à defesa, juntar documentos, especificar provas e arrolar testemunhas."
+"c": "STJ, RHC 22.118, RHC 79.220 e RHC 7.944. Hoje todos os crimes funcionais são afiançáveis."
 },
 {
-"e": "A absolvição sumária (art. 397) ocorre quando há:",
+"e": "Denúncia por crime funcional instruída por inquérito policial. Quanto à defesa preliminar:",
 "a": {
-"A": "dúvida razoável.",
-"B": "existência manifesta de excludente de ilicitude ou de culpabilidade (salvo inimputabilidade), fato evidentemente atípico ou extinção da punibilidade.",
-"C": "inimputabilidade por doença mental.",
-"D": "falta de prova da autoria.",
-"E": "qualquer nulidade."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Inimputável recebe absolvição imprópria após instrução, com medida de segurança."
+"c": "STJ, HC 173.384: nulidade relativa."
 },
 {
-"e": "A defesa preliminar (antes do recebimento da denúncia) é prevista, por exemplo:",
+"e": "Nos procedimentos que preveem defesa preliminar:",
 "a": {
-"A": "no procedimento ordinário.",
-"B": "nos crimes funcionais afiançáveis (art. 514 CPP) e na Lei de Drogas (art. 55, Lei 11.343).",
-"C": "no júri.",
-"D": "em todos os crimes.",
-"E": "nunca."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Súmula 330/STJ: dispensável a do art. 514 se a ação vier instruída por inquérito."
+"c": "Inq 4.506 (STF): sem devolução de prazo para juntar documentos."
 },
 {
-"e": "Recebida a denúncia e não sendo caso de absolvição sumária:",
+"e": "Sobre a resposta à acusação (art. 396-A):",
 "a": {
-"A": "o réu é interrogado antes das testemunhas.",
-"B": "designa-se audiência de instrução, com ofendido, testemunhas de acusação e defesa, peritos, acareações, reconhecimentos e, por último, o interrogatório.",
-"C": "segue direto a sentença.",
-"D": "o interrogatório é o primeiro ato.",
-"E": "não há audiência."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 400. Interrogatório ao final, inclusive em leis especiais (HC 127.900/STF)."
+"c": "Objetivo precípuo: absolvição sumária."
 },
 {
-"e": "A defesa técnica deficiente, segundo a Súmula 523/STF:",
+"e": "Sobre a revelia no processo penal:",
 "a": {
-"A": "anula sempre o processo.",
-"B": "só anula se houver prova de prejuízo; a falta de defesa constitui nulidade absoluta.",
-"C": "nunca anula.",
-"D": "gera nulidade absoluta sempre.",
-"E": "é irrelevante."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Distinção entre falta e deficiência."
+"c": "Arts. 362 e 367 do CPP."
 },
 {
-"e": "Momento de recebimento da denúncia, segundo o STJ:",
+"e": "O juiz deve absolver sumariamente o acusado (art. 397) quando verificar:",
 "a": {
-"A": "após a resposta à acusação.",
-"B": "no primeiro momento (art. 396), quando o juiz não rejeita liminarmente; o art. 399 é mera ratificação.",
-"C": "só na audiência.",
-"D": "após o interrogatório.",
-"E": "não há recebimento."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Relevante para a interrupção da prescrição."
+"c": "Ex.: inexigibilidade de conduta diversa manifesta. Exige juízo de certeza (não vigora in dubio pro reo)."
+},
+{
+"e": "Recurso contra a absolvição sumária do art. 397 do CPP:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 593, I e 581, VIII."
+},
+{
+"e": "Diferença entre a absolvição sumária do procedimento comum e a do Júri:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 397 e 415 do CPP."
+},
+{
+"e": "Sobre a decisão que afasta a absolvição sumária:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Regras procedimentais servem ao processo."
+},
+{
+"e": "Prazo para a audiência de instrução e julgamento:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Excesso com réu preso pode levar ao relaxamento da prisão."
+},
+{
+"e": "Sobre o princípio da identidade física do juiz no processo penal:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Com o fim do art. 132 do CPC/73, discute-se sua ultratividade."
+},
+{
+"e": "Na audiência una, o juiz pode indeferir provas:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 184: perícia pode ser negada, salvo corpo de delito."
+},
+{
+"e": "Segundo o STF (ADPF 1.107 e Tema 1.451), em processos por crimes sexuais:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Lei Mariana Ferrer (art. 400-A). Absolvição com provas independentes do depoimento não é anulada."
+},
+{
+"e": "Sobre as alegações finais no procedimento ordinário:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 403; sentença em 10 dias após memoriais."
+},
+{
+"e": "Havendo réus colaboradores e réus delatados:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Contraditório: a defesa fala por último."
+},
+{
+"e": "Consequências da falta de alegações finais:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 60, III do CPP; Súmula 523 STF."
 }
 ],
 "8": [
 {
-"e": "São princípios constitucionais do júri (art. 5º, XXXVIII):",
+"e": "Sobre o Tribunal do Júri:",
 "a": {
-"A": "oralidade e duplo grau.",
-"B": "plenitude de defesa, sigilo das votações, soberania dos veredictos e competência para os crimes dolosos contra a vida.",
-"C": "ampla defesa e publicidade das votações.",
-"D": "imparcialidade e celeridade.",
-"E": "só soberania."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Plenitude permite argumentos extrajurídicos."
+"c": "Garantia do art. 5º, XXXVIII: cláusula pétrea."
 },
 {
-"e": "A tese da legítima defesa da honra, segundo o STF (ADPF 779):",
+"e": "Diferença entre ampla defesa e plenitude de defesa:",
 "a": {
-"A": "é admitida pela plenitude de defesa.",
-"B": "é inconstitucional; não pode ser usada direta ou indiretamente, sob pena de nulidade.",
-"C": "só no feminicídio.",
-"D": "só nos debates.",
-"E": "é tese de absolvição por clemência válida."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Viola dignidade, vida e igualdade de gênero."
+"c": "Não é absoluta: ex., legítima defesa da honra."
 },
 {
-"e": "A soberania dos veredictos:",
+"e": "Na ADPF 779, o STF decidiu que a tese da legítima defesa da honra:",
 "a": {
-"A": "impede qualquer recurso.",
-"B": "não impede apelação por decisão manifestamente contrária à prova, mas o tribunal só determina novo júri, uma única vez por esse motivo.",
-"C": "permite ao tribunal absolver diretamente.",
-"D": "impede a revisão criminal.",
-"E": "impede reformar a pena."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Revisão criminal pode absolver (STJ). O quesito genérico de absolvição (clemência): o STF admite recurso do MP por manifesta contrariedade à prova (Tema 1087, com limites)."
+"c": "A defesa não pode se beneficiar da própria torpeza."
 },
 {
-"e": "A competência mínima do júri abrange:",
+"e": "Sobre o sigilo das votações no Júri:",
 "a": {
-"A": "latrocínio.",
-"B": "homicídio, induzimento/instigação/auxílio a suicídio ou automutilação, infanticídio e aborto, dolosos, consumados ou tentados.",
-"C": "genocídio sempre.",
-"D": "lesão seguida de morte.",
-"E": "todos os crimes com morte."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Latrocínio: juiz singular (Súmula 603/STF). Pode ser ampliada por lei."
+"c": "A contagem se interrompe ao atingir a maioria (art. 483, §1º)."
 },
 {
-"e": "A competência do júri prevalece sobre foro previsto apenas em Constituição Estadual?",
+"e": "Apelação contra decisão dos jurados manifestamente contrária à prova dos autos (art. 593, III, d):",
 "a": {
-"A": "Não.",
-"B": "Sim (SV 45); mas não sobre foro previsto na Constituição Federal.",
-"C": "Só para vereadores.",
-"D": "Só se o crime for conexo.",
-"E": "Nunca."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "SV 45."
+"c": "Nas alíneas b e c o tribunal retifica (juízo rescisório). Súmula 713: devolução adstrita aos fundamentos."
 },
 {
-"e": "O sigilo das votações exige:",
+"e": "Sobre a revisão criminal contra decisão do Júri:",
 "a": {
-"A": "votação aberta.",
-"B": "sala especial e encerramento da votação ao atingir mais de 3 votos no mesmo sentido.",
-"C": "unanimidade.",
-"D": "votação em público.",
-"E": "conhecimento dos votos individuais."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 483, §§1º e 2º."
+"c": "A soberania dos veredictos cede diante da liberdade do condenado."
+},
+{
+"e": "Segundo o STF (Tema 1.068), a execução da condenação imposta pelo Júri:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "RE 1.235.340. O juiz pode excepcionalmente deixar de executar se houver questão substancial (art. 492, §3º)."
+},
+{
+"e": "Quais crimes são julgados pelo juiz singular, e não pelo Júri?",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Não são crimes dolosos contra a vida em sentido estrito. Automutilação (art. 122) também não."
+},
+{
+"e": "Sobre o Júri e o foro por prerrogativa de função:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Súmula 721 do STF e SV 45."
+},
+{
+"e": "Segundo a 3ª Seção do STJ (CC 218.865, 2026), feminicídio praticado por militar da ativa contra militar em dependência militar, sem nexo funcional, conexo a incêndio e furto de arma da unidade:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 79, I, CPP e art. 102, a, CPPM."
+},
+{
+"e": "A Lei 15.358/26 (Lei Antifacção), sobre homicídios por membros de organizações criminosas ultraviolentas conexos ao domínio social estruturado:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "ADIs 7.952, 7.956, 7.957 e 7.958."
+},
+{
+"e": "Sobre a primeira fase do procedimento do Júri:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 406 a 412; no plenário, até 5 testemunhas (art. 422)."
+},
+{
+"e": "A falta de alegações finais da defesa na primeira fase do Júri:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "STF HC 103.569; STJ AgRg no HC 710.306."
+},
+{
+"e": "Sobre a impronúncia:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 414 e 416. Crime conexo não é apreciado pelo juiz sumariante."
+},
+{
+"e": "A despronúncia ocorre quando:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Pronúncia preclusa inicia a segunda fase; prevalece não ser preciso aguardar RE e REsp."
 }
 ],
 "9": [
 {
-"e": "A pronúncia exige:",
+"e": "Sobre a desclassificação na primeira fase do Júri:",
 "a": {
-"A": "certeza da autoria.",
-"B": "prova da materialidade e indícios suficientes de autoria ou participação; fundamentação comedida, sem excesso de linguagem.",
-"C": "in dubio pro societate sobre a materialidade.",
-"D": "prova cabal de dolo.",
-"E": "confissão."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 413. O STF e o STJ rejeitam pronúncia baseada só em elementos do inquérito e mitigam o in dubio pro societate."
+"c": "Art. 419. Homicídio para infanticídio não é desclassificação (ambos dolosos contra a vida)."
 },
 {
-"e": "Contra a pronúncia e a impronúncia cabem, respectivamente:",
+"e": "Recurso contra a desclassificação na primeira fase do Júri:",
 "a": {
-"A": "apelação e RESE.",
-"B": "RESE (art. 581, IV) e apelação (art. 416).",
-"C": "apelação e apelação.",
-"D": "RESE e RESE.",
-"E": "agravo e apelação."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Absolvição sumária no júri: apelação (art. 416)."
+"c": "O juízo que recebe pode suscitar conflito negativo (competência absoluta), segundo a posição que prevalece."
 },
 {
-"e": "Sobre a impronúncia, assinale a correta.",
+"e": "Sobre a absolvição sumária no Júri (art. 415):",
 "a": {
-"A": "Faz coisa julgada material.",
-"B": "Ocorre sem convencimento de materialidade ou indícios de autoria; não faz coisa julgada material, podendo haver nova denúncia com prova nova, enquanto não extinta a punibilidade.",
-"C": "É absolvição.",
-"D": "Impede nova denúncia.",
-"E": "Cabe RESE."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 414."
+"c": "O recurso de ofício do art. 574, II, foi revogado tacitamente, para a maioria."
 },
 {
-"e": "A desclassificação na primeira fase (art. 419) ocorre quando:",
+"e": "Réu por feminicídio e descumprimento de medida protetiva (conexos). A defesa alega insuficiência de provas e, subsidiariamente, inimputabilidade comprovada. O juiz vê prova da materialidade e indícios de autoria. Deve:",
 "a": {
-"A": "o juiz absolve.",
-"B": "o juiz se convence de crime diverso dos dolosos contra a vida e remete ao juízo competente.",
-"C": "o juiz julga o crime de imediato.",
-"D": "o júri decide.",
-"E": "há dúvida sobre a autoria."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Cabe RESE (art. 581, II). Desclassificação pelos jurados em plenário: o juiz presidente julga (art. 492, §1º)."
+"c": "MP/GO 2024. Art. 415, parágrafo único."
 },
 {
-"e": "Absolvição sumária no júri (art. 415) ocorre se provado:",
+"e": "Segundo o STJ (Tema 1.260, 2026), sobre a pronúncia:",
 "a": {
-"A": "dúvida sobre a autoria.",
-"B": "inexistência do fato, não ser o réu autor ou partícipe, fato não constituir infração penal ou excludente de ilicitude ou culpabilidade.",
-"C": "inimputabilidade como tese secundária.",
-"D": "indícios de autoria.",
-"E": "falta de prova da materialidade."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Inimputabilidade só se for a única tese defensiva (art. 415, p.ú.)."
+"c": "REsp 2.048.687."
 },
 {
-"e": "A intimação da pronúncia:",
+"e": "Sobre a regra probatória na pronúncia, segundo a 2ª Turma do STF (ARE 1.067.392):",
 "a": {
-"A": "exige sempre a presença do réu.",
-"B": "é pessoal ao acusado, ao defensor nomeado e ao MP; o acusado solto não encontrado é intimado por edital (art. 420).",
-"C": "não existe.",
-"D": "é por edital sempre.",
-"E": "suspende o processo se o réu não for achado."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "O júri pode ocorrer sem o réu solto (art. 457)."
+"c": "O in dubio pro societate não tem amparo constitucional ou legal."
+},
+{
+"e": "A pronúncia deve conter:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 413, §1º."
+},
+{
+"e": "Sobre o excesso de linguagem (eloquência acusatória) na pronúncia, segundo o STJ e o STF:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "TJ/MS 2023 e TJ/AM 2016."
+},
+{
+"e": "São efeitos da pronúncia:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 421, §1º: ex., morte superveniente da vítima."
+},
+{
+"e": "Sobre prisão e intimação na pronúncia:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 413, §3º e 420. Não se aplica edital a fato anterior à Lei 9.271/96 com réu citado por edital (HC 172.382)."
+},
+{
+"e": "Se houver indícios de participação de pessoas não incluídas na denúncia, ao pronunciar o juiz deve:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 417."
+},
+{
+"e": "Sobre o desaforamento:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 427 e 428. Info 668 STJ: mera presunção de parcialidade pela mídia não basta."
+},
+{
+"e": "Quanto ao procedimento do desaforamento:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "IDC: deslocamento de justiça, pelo STJ, a pedido exclusivo do PGR."
+},
+{
+"e": "Pode haver desaforamento após o julgamento pelo Júri?",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 427, §4º. Atinge crimes conexos e coautores."
 }
 ],
 "10": [
 {
-"e": "Sobre as recusas no plenário do júri, assinale a correta.",
+"e": "Recurso especial ou extraordinário pendente contra a pronúncia impede o julgamento em plenário?",
 "a": {
-"A": "Cada parte pode recusar 5 jurados sem motivo.",
-"B": "Cada parte recusa imotivadamente até 3 jurados (art. 468); havendo mais réus, a recusa pode ser feita por um só defensor.",
-"C": "As recusas são ilimitadas.",
-"D": "Só a defesa recusa.",
-"E": "A recusa exige motivação."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Recusas motivadas: impedimento, suspeição, incompatibilidade, ilimitadas."
+"c": "Art. 421 exige preclusão, mas prevalece a 2ª corrente."
 },
 {
-"e": "O Conselho de Sentença é formado por:",
+"e": "Na fase do art. 422 do CPP, para que a ausência de testemunha adie o plenário, a parte deve:",
 "a": {
-"A": "12 jurados.",
-"B": "7 jurados sorteados dentre os 25 convocados, exigido o comparecimento de no mínimo 15 para instalar a sessão.",
-"C": "5 jurados.",
-"D": "9 jurados.",
-"E": "7 jurados dentre 21."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Arts. 447, 463 e 467."
+"c": "Arts. 422 e 461."
 },
 {
-"e": "Sobre os debates no plenário, assinale a correta.",
+"e": "O assistente de acusação, no Júri, só será admitido se requerer a habilitação:",
 "a": {
-"A": "Acusação e defesa têm 2 horas cada, e réplica de 1 hora.",
-"B": "Acusação 1h30, defesa 1h30; réplica e tréplica de 1 hora; havendo mais de um réu, acresce-se 1 hora.",
-"C": "Não há réplica.",
-"D": "A réplica é obrigatória para a acusação.",
-"E": "Cada parte tem 3 horas."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 477. O STF vê com reservas inovação de tese na tréplica (contraditório)."
+"c": "Art. 430 — exceção ao art. 268."
 },
 {
-"e": "É vedado às partes, durante os debates (art. 478):",
+"e": "Sobre os jurados:",
 "a": {
-"A": "ler documentos juntados com 3 dias úteis de antecedência.",
-"B": "fazer referência à pronúncia como argumento de autoridade, ao uso de algemas ou ao silêncio do acusado em seu prejuízo.",
-"C": "citar doutrina.",
-"D": "exibir objetos juntados no prazo legal.",
-"E": "mencionar a prova testemunhal."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Documento não juntado com 3 dias úteis de antecedência não pode ser lido (art. 479)."
+"c": "Arts. 426, §4º, 436, 437. O Júri: 1 juiz + 25 jurados; 7 no Conselho."
 },
 {
-"e": "O desaforamento é possível por:",
+"e": "A recusa ao serviço do júri por convicção religiosa, filosófica ou política:",
 "a": {
-"A": "pedido verbal ao juiz.",
-"B": "interesse da ordem pública, dúvida sobre a imparcialidade do júri, segurança do réu ou excesso de serviço (mais de 6 meses após a preclusão da pronúncia), decidido pelo tribunal.",
-"C": "conveniência da acusação apenas.",
-"D": "escolha do réu.",
-"E": "decisão do juiz presidente."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Arts. 427 e 428. Súmula 712/STF: é nula a decisão sem audiência da defesa."
+"c": "Art. 438 c/c CF, arts. 5º, VIII, e 15, IV. A recusa injustificada (sem convicção) gera multa (art. 436, §2º)."
 },
 {
-"e": "O uso de algemas no plenário:",
+"e": "Sobre ausências na sessão do Júri:",
 "a": {
-"A": "é livre.",
-"B": "só se excepcionalmente necessário, com justificativa escrita (SV 11), sob pena de nulidade.",
-"C": "é proibido sempre.",
-"D": "depende do MP.",
-"E": "é obrigatório em crimes hediondos."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 474, §3º."
+"c": "Arts. 455-457. STJ 2026: após a Lei 14.752/23, não cabe multa ao advogado; falta ética é com a OAB."
+},
+{
+"e": "No início da sessão, estão presentes menos de 15 jurados. O juiz deve:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 463-464 (TJ/SP 2023). Impedidos e suspeitos contam para os 15. O STJ admite empréstimo de jurados."
+},
+{
+"e": "Sobre as recusas de jurados:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 468-469. MP/RR 2017."
+},
+{
+"e": "Jurado que funcionou em julgamento anterior do mesmo processo participa do novo Júri. Consequência:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 449, I."
+},
+{
+"e": "Sobre a instrução em plenário e o interrogatório:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Arts. 473-474. RHC 167.478 vedou carta psicografada. Réu tem direito a roupas civis (HC 778.503)."
+},
+{
+"e": "Sobre os debates no Júri:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 477. Aparte: até 3 minutos, acrescidos ao tempo de quem falava (art. 497, XII)."
+},
+{
+"e": "No plenário, a acusação quer exibir vídeo sobre o fato juntado 2 dias úteis antes. Isso:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 479 (STF HC 102.442 — bilateralidade)."
+},
+{
+"e": "Durante os debates, sob pena de nulidade, as partes NÃO podem referir-se:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 478. STJ (AREsp 2.944.944, 2025): rol taxativo."
+},
+{
+"e": "Jurado afirma em voz alta que 'houve crime' durante a fala do MP. Consequência:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "STJ HC 436.241."
+},
+{
+"e": "Defensor faz sustentação de 3 minutos pedindo absolvição, que o MP também pediu. Segundo o STF (HC 164.535):",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 497, V: juiz pode declarar o réu indefeso e dissolver o Conselho."
+},
+{
+"e": "Sobre a ordem dos quesitos (art. 483):",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Desclassificação para juiz singular: após o 2º ou 3º quesito; tentativa ou divergência de tipificação dentro do Júri: após o 2º (MP/GO 2026)."
+},
+{
+"e": "Sobre o quesito genérico 'o jurado absolve o acusado?':",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "ARE 1.225.185 (2024). STJ: se a única tese era negativa de autoria e os jurados afirmaram autoria, a absolvição no 3º quesito é contraditória e permite repetir a série."
+},
+{
+"e": "Sobre causas de diminuição, agravantes e atenuantes no Júri:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Súmula 162 STF; REsp 1.973.397; STJ REsp 2.257.660 (2026): confissão extrajudicial pode ser reconhecida mesmo sem debate."
+},
+{
+"e": "Acolhida pelos jurados a tese de homicídio privilegiado:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "MP/RS 2023. Art. 490 parágrafo único."
+},
+{
+"e": "Os jurados desclassificam o homicídio para crime não doloso contra a vida. Quanto ao crime conexo:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 492, §§1º e 2º (MP/MG 2018)."
 }
 ],
 "11": [
 {
-"e": "São requisitos da sentença penal (art. 381):",
+"e": "A sentença que reconhece o crime e a culpabilidade, mas declara extinta a punibilidade (ex.: perdão judicial), chama-se:",
 "a": {
-"A": "só o dispositivo.",
-"B": "relatório (salvo JECrim), fundamentação e dispositivo.",
-"C": "só fundamentação.",
-"D": "relatório e dispositivo.",
-"E": "ementa e dispositivo."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Dispensa do relatório: Lei 9.099, art. 81, §3º."
+"c": "Suicida: dispositivo contraria a fundamentação. Vazia: sem fundamentação. Complexa: órgão heterogêneo (Júri). MP/GO 2016."
 },
 {
-"e": "A detração (art. 387, §2º):",
+"e": "Sobre a estrutura da sentença penal:",
 "a": {
-"A": "só é feita na execução.",
-"B": "deve ser considerada pelo juiz da sentença para fixar o regime inicial.",
-"C": "não se aplica à prisão provisória.",
-"D": "reduz a pena-base.",
-"E": "é vedada."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Tempo de prisão provisória computado para o regime."
+"c": "Arts. 259 e 381. STJ HC 462.253: dispensa degravação. AgRg RHC 177.305: assinatura digital basta."
 },
 {
-"e": "Emendatio libelli (art. 383) é:",
+"e": "Sobre a fundamentação per relationem:",
 "a": {
-"A": "mudança dos fatos.",
-"B": "atribuição de definição jurídica diversa aos mesmos fatos descritos, ainda que a pena seja mais grave, sem necessidade de aditamento.",
-"C": "aditamento obrigatório.",
-"D": "vedada em 2º grau.",
-"E": "nova denúncia."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Réu se defende dos fatos. Cabe em 2º grau, observada a vedação de reformatio in pejus."
+"c": "MP/SP 2025. Art. 315, §2º, vale para qualquer decisão; art. 564, V."
 },
 {
-"e": "Mutatio libelli (art. 384) ocorre quando:",
+"e": "Sobre a detração na sentença condenatória:",
 "a": {
-"A": "muda só a capitulação.",
-"B": "após a instrução, surge prova de elemento ou circunstância não contida na denúncia, devendo o MP aditar em 5 dias, com defesa e nova instrução.",
-"C": "o juiz condena por fato novo diretamente.",
-"D": "há qualquer erro material.",
-"E": "o réu confessa."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Não se aplica em 2º grau (Súmula 453/STF)."
+"c": "Art. 387, §2º."
 },
 {
-"e": "Nos crimes de ação pública, o juiz pode condenar ainda que o MP peça a absolvição?",
+"e": "O MP pede absolvição nas alegações finais em ação penal pública. O querelante, em ação privada exclusiva, não pede condenação. Consequências:",
 "a": {
-"A": "Não.",
-"B": "Sim, conforme o art. 385, embora haja forte debate quanto à compatibilidade com o sistema acusatório; o STJ tem precedentes nos dois sentidos.",
-"C": "Só no júri.",
-"D": "Só com aditamento.",
-"E": "Só se o réu confessar."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Ponto de atenção para prova discursiva."
+"c": "Procurador da República 2022; TRF6 2025."
 },
 {
-"e": "O valor mínimo de reparação do dano (art. 387, IV):",
+"e": "Sentença absolutória de réu preso preventivamente:",
 "a": {
-"A": "é fixado de ofício sempre.",
-"B": "exige pedido expresso e oportunidade de contraditório; pode incluir dano moral, inclusive na violência doméstica (Tema 983/STJ, que dispensa instrução específica).",
-"C": "só dano material.",
-"D": "é vedado.",
-"E": "depende de ação civil."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Não impede a liquidação no cível do restante."
+"c": "Art. 386, parágrafo único, II (TJ/RS 2016). A sentença condenatória pode fixar valor mínimo de reparação."
+},
+{
+"e": "Na emendatio libelli:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 383 e 617. O réu se defende dos fatos (narra mihi factum)."
+},
+{
+"e": "Denúncia por homicídio qualificado por meio cruel; na pronúncia, o juiz, com os mesmos fatos narrados, reconhece recurso que impossibilitou a defesa. Trata-se de:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "MP/PR 2016. Supressão: ex., furto qualificado por chave falsa não provada → furto simples."
+},
+{
+"e": "A emendatio libelli pode ocorrer antes da sentença?",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "STJ HC 241.206. TJ/DFT 2023."
+},
+{
+"e": "Se, pela nova definição jurídica na emendatio, couber suspensão condicional do processo:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 383, §§1º e 2º. TRF3 2022."
+},
+{
+"e": "O overcharging vertical consiste em:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Horizontal: excesso de crimes. Às avessas: tira o direito a acordo. HC 161.021."
+},
+{
+"e": "Na mutatio libelli:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 384. Se o MP não adita, aplica-se o art. 28 (§1º)."
+},
+{
+"e": "A denúncia descreve receptação culposa; a instrução prova dolo. Ou o inverso: denúncia dolosa, prova de culpa. Em ambos os casos:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "STJ REsp 1.388.440; MP/MG 2018."
+},
+{
+"e": "Sobre a mutatio libelli:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 384, §5º: rejeitado, o processo prossegue."
+},
+{
+"e": "Fato novo x fato diverso:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Imputação alternativa superveniente: crime complexo ou qualificadora aditada não provada permitem condenar pela forma básica."
 }
 ],
 "12": [
 {
-"e": "Sobre as nulidades no processo penal, assinale a correta.",
+"e": "Sobre as espécies de atos processuais viciados:",
 "a": {
-"A": "Nulidade absoluta exige prova de prejuízo.",
-"B": "Nenhum ato será declarado nulo se não houver prejuízo (pas de nullité sans grief, art. 563); nulidade relativa deve ser arguida oportunamente, sob pena de preclusão.",
-"C": "Nulidade relativa pode ser alegada a qualquer tempo.",
-"D": "Toda nulidade é absoluta.",
-"E": "A parte pode alegar nulidade a que deu causa."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Art. 565: ninguém arguirá nulidade a que deu causa. O STF exige prejuízo até para nulidades absolutas, em muitos casos."
+"c": "STJ HC 18.301; RHC 20.337: incompetência absoluta gera nulidade (e há reformatio in pejus indireta). TJ/PR 2017: recurso sem assinatura é inexistente."
 },
 {
-"e": "Diferencie as espécies de vícios:",
+"e": "Sentença de juiz absolutamente incompetente é anulada em recurso exclusivo da defesa. O juiz competente:",
 "a": {
-"A": "irregularidade anula sempre.",
-"B": "mera irregularidade não gera consequências; nulidade relativa depende de arguição e prejuízo; absoluta pode ser reconhecida de ofício; inexistência dispensa declaração.",
-"C": "inexistência exige ação própria.",
-"D": "nulidade absoluta preclui.",
-"E": "todas dependem de arguição."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Ex. de inexistência: sentença assinada por quem não é juiz."
+"c": "STJ RHC 20.337."
 },
 {
-"e": "O tribunal pode reconhecer nulidade não arguida em recurso exclusivo da acusação, em prejuízo do réu?",
+"e": "Sobre nulidade absoluta e relativa quanto ao prejuízo:",
 "a": {
-"A": "Sim, sempre.",
-"B": "Não (Súmula 160/STF), ainda que absoluta, salvo os casos de recurso de ofício.",
-"C": "Sim, se absoluta.",
-"D": "Só no júri.",
-"E": "Só em HC."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Vedação da reformatio in pejus indireta."
+"c": "Art. 563. RHC 110.623; MP/RS 2023. Não se exige prova diabólica."
 },
 {
-"e": "É nulidade absoluta, segundo a Súmula 523/STF:",
+"e": "Súmula 523 do STF:",
 "a": {
-"A": "deficiência de defesa sem prejuízo.",
-"B": "falta de defesa.",
-"C": "ausência de intimação da expedição de precatória.",
-"D": "inversão da ordem de inquirição sem prejuízo.",
-"E": "citação por hora certa."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Súmula 155/STF: falta de intimação da precatória é nulidade relativa."
+"c": "Literal."
 },
 {
-"e": "O princípio da causalidade (art. 573, §1º) significa que:",
+"e": "Sobre o momento de arguir nulidades:",
 "a": {
-"A": "a nulidade não se espalha.",
-"B": "a nulidade de um ato causará a dos atos que dele dependam ou sejam consequência.",
-"C": "todo o processo é anulado.",
-"D": "só o ato viciado cai.",
-"E": "a nulidade é sempre absoluta."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "O juiz declara quais atos são atingidos (§2º)."
+"c": "Arts. 571 e 572."
 },
 {
-"e": "Nulidades da instrução no procedimento comum devem ser arguidas:",
+"e": "A defesa conhecia vício desde a denúncia, calou-se e só o alegou na apelação. Trata-se de:",
 "a": {
-"A": "a qualquer tempo.",
-"B": "até as alegações finais (art. 571, II); as ocorridas após a pronúncia, logo depois de anunciado o julgamento; as do plenário, logo depois que ocorrerem.",
-"C": "só na apelação.",
-"D": "na revisão criminal.",
-"E": "no prazo de 48 horas."
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
 },
 "g": "B",
-"c": "Preclusão das relativas."
+"c": "STJ HC 676.669; TJ/DFT 2023. Também AgRg HC 732.642 (alegada só na revisão criminal)."
+},
+{
+"e": "Sobre carta precatória para oitiva de testemunha:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "MP/PR 2017; TJ/RS 2016."
+},
+{
+"e": "São exemplos de nulidade relativa, segundo a jurisprudência:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "STF HC 103.525; HC 75.345; HC 131.158 (638 vítimas)."
+},
+{
+"e": "Pode o juiz de 1º grau reconhecer nulidade de ofício?",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 251."
+},
+{
+"e": "Súmula 160 do STF:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Efeito devolutivo."
+},
+{
+"e": "Princípio da causalidade x conservação:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 573, §§1º e 2º; STJ HC 32.896."
+},
+{
+"e": "Os princípios do interesse e da lealdade (art. 565):",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "STJ AgRg HC 559.100 (non venire contra factum proprium)."
+},
+{
+"e": "Sobre a convalidação:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 282, §2º, CPC: se puder decidir o mérito a favor de quem aproveita a nulidade, não a pronuncia."
+},
+{
+"e": "A falta ou nulidade da citação:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "Art. 570; STJ REsp 930.283."
+},
+{
+"e": "Sobre nulidades no inquérito policial:",
+"a": {
+"A": "A",
+"B": "B",
+"C": "C",
+"D": "D",
+"E": "E"
+},
+"g": "B",
+"c": "STF HC 85.286; STJ HC 152.092; STF HC 169.348."
 }
 ]
 }
