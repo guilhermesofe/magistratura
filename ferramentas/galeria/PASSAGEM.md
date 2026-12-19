@@ -93,3 +93,11 @@ O friso já é foto da cornija real (com mísulas); os consoles 3D ficam onde es
 abóbada do modelo (y>=4,62) no lugar do teto recortado; escala x 2,69/8,25 (ajustada à base = 2,40 m e centralizada), z 18,41/43,46, y 0,42.
 Cornija sobe 0,75 m (topo 4,45); teto_tampa removida; mármore nas pontas (2,85–6,2) e no alto das laterais (4,4–6,2).
 O (5a) de alargar o teto antigo ficou sem efeito (o teto antigo é apagado).
+(5e) 19/12: corte do teto do Louvre RETO (triângulo que cruza a linha fica, pontos de baixo levados até ela) e base em 4,43:
+a cornija do teto original assenta no topo da nossa, sem dentes/vão branco. Teto esticado em z até as pontas (−6,21..12,12).
+Cornija (friso, óvulos, cimalha) copiada também nas pontas norte e sul (portal_cornija_n_*/s_*), UV ajustado.
+(9) vista da cidade DESLIGADA (travava): só com VISTA=1; o lado de fora volta a ser o do modelo.
+LEVE: depois do conserto rodar `LIMITE=45000 node leve.mjs <saida.glb> public/galerias/constitucional-1.glb`
+(malhas acima de 45 mil triângulos simplificadas, texturas no máx. 4096): 3,26 mi -> 1,74 mi triângulos, 99 -> 55 MB.
+Comando completo: APOLLON=../louvre/galerie-apollon.glb APOLLON_TEX=../louvre/teto-4096.jpg node pav2_conserta.mjs <original> <saida> ../piso-pav2.jpg
+(original = public/galerias/constitucional-1.glb do commit fed5310^).

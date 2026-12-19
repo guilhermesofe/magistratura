@@ -85,7 +85,7 @@ if (process.env.APOLLON) {
   const tx = doc.createTexture("louvre_teto").setMimeType("image/jpeg").setImage(img);
   const mt = doc.createMaterial("louvre_teto").setBaseColorTexture(tx).setDoubleSided(true);
   mt.setExtension("KHR_materials_unlit", doc.createExtension(KHRMaterialsUnlit).createUnlit());
-  const Y0 = 4.62, base = 4.45, sx = 2.69 / 8.25, sz = 18.41 / 43.46, sy = 0.42, mzc = -4.545, mxc = 0.73, cx = -3.655, zc = 2.955;
+  const Y0 = 4.62, base = 4.43, sx = 2.69 / 8.25, sz = 18.41 / 43.46, sy = 0.42, mzc = -4.545, mxc = 0.73, cx = -3.655, zc = 2.955;
   const pos = [], uv = [], idx = [];
   for (const n of ap.getRoot().listNodes()) { if (!n.getMesh()) continue; const w = n.getWorldMatrix();
     for (const pr of n.getMesh().listPrimitives()) {
@@ -93,8 +93,10 @@ if (process.env.APOLLON) {
       for (let i = 0; i < P.getCount(); i++) { const v = P.getElement(i, []); W.push([0, 1, 2].map((r) => w[r] * v[0] + w[4 + r] * v[1] + w[8 + r] * v[2] + w[12 + r])); }
       const mapa = new Map();
       for (let t = 0; t < I.getCount(); t += 3) {
-        const tri = [0, 1, 2].map((k) => I.getScalar(t + k)); if (tri.some((i) => W[i][1] < Y0)) continue;
-        for (const i of tri) { if (!mapa.has(i)) { const [mx, my, mz] = W[i]; mapa.set(i, pos.length / 3);
+        // corte reto: triângulo que cruza a linha fica, com os pontos de baixo levados até ela (sem dentes nem vão branco;
+        // a cornija do teto original assenta exatamente no topo da nossa cornija)
+        const tri = [0, 1, 2].map((k) => I.getScalar(t + k)); if (tri.every((i) => W[i][1] < Y0)) continue;
+        for (const i of tri) { if (!mapa.has(i)) { const [mx, my0, mz] = W[i], my = Math.max(Y0, my0); mapa.set(i, pos.length / 3);
           pos.push(cx - (mz - mzc) * sx, base + (my - Y0) * sy, zc + (mx - mxc) * sz); uv.push(...U.getElement(i, [])); }
           idx.push(mapa.get(i)); }
       }
@@ -103,12 +105,30 @@ if (process.env.APOLLON) {
   { let a = 1e9, b = -1e9; for (let i = 0; i < pos.length; i += 3) if (pos[i + 1] < base + 0.08) { a = Math.min(a, pos[i]); b = Math.max(b, pos[i]); }
     const m = (a + b) / 2, k = 2.40 / (b - a); console.log("base da abóbada:", a.toFixed(2), b.toFixed(2), "ajuste", k.toFixed(3));
     for (let i = 0; i < pos.length; i += 3) pos[i] = cx + (pos[i] - m) * k; }
+  // comprimento: as pontas do teto encostam na face de dentro da cornija das pontas (sem vão branco em cima dela)
+  { let a = 1e9, b = -1e9; for (let i = 2; i < pos.length; i += 3) { a = Math.min(a, pos[i]); b = Math.max(b, pos[i]); }
+    const z0 = -6.25 + 0.04, z1 = 12.16 - 0.04; console.log("teto em z:", a.toFixed(2), b.toFixed(2), "->", z0, z1);
+    for (let i = 2; i < pos.length; i += 3) pos[i] = z0 + (pos[i] - a) * (z1 - z0) / (b - a); }
   const prim = doc.createPrimitive().setMaterial(mt)
     .setAttribute("POSITION", doc.createAccessor().setType("VEC3").setArray(new Float32Array(pos)).setBuffer(buf))
     .setAttribute("TEXCOORD_0", doc.createAccessor().setType("VEC2").setArray(new Float32Array(uv)).setBuffer(buf))
     .setIndices(doc.createAccessor().setType("SCALAR").setArray(new Uint32Array(idx)).setBuffer(buf));
   raiz.listScenes()[0].addChild(doc.createNode("teto_louvre").setMesh(doc.createMesh("teto_louvre").addPrimitive(prim)));
   console.log("teto do Louvre: vértices", pos.length / 3, "triângulos", idx.length / 3);
+  // cornija também nas duas pontas (norte e sul), igual à das laterais: o teto assenta nela em volta toda
+  { const k = 2.69 / 18.41;
+    for (const [lado, pecas] of [["n", ["o", "ovulos_o", "cimalha_o"]], ["s", ["l", "ovulos_l", "cimalha_l"]]]) for (const pc of pecas) {
+      const orig = no("portal_cornija_" + pc); if (!orig) continue;
+      const T = orig.getTranslation(), sc = orig.getScale()[0];
+      const mesh = doc.createMesh("portal_cornija_" + lado + "_" + pc);
+      for (const pr0 of orig.getMesh().listPrimitives()) { const pr = pr0.clone(); mesh.addPrimitive(pr); const U = pr.getAttribute("TEXCOORD_0"); if (!U) continue;
+        const U2 = U.clone(); for (let i = 0; i < U2.getCount(); i++) { const u = U2.getElement(i, []); U2.setElement(i, [u[0] * k, u[1]]); } pr.setAttribute("TEXCOORD_0", U2); }
+      // parede da ponta: comprimento da lateral (z) vira a largura da sala (x); o recuo da parede (x) vira recuo da ponta (z)
+      const zParede = lado === "n" ? -6.25 : 12.16, xParede = lado === "n" ? -5.0 : -2.31, sinal = lado === "n" ? 1 : 1;
+      const tx = -2.31 - 6.25 * k - k * T[2], tz = zParede + sinal * (T[0] - xParede);
+      const m = [0, 0, sc * sinal, 0, 0, sc, 0, 0, -sc * k, 0, 0, 0, tx, T[1], tz, 1];
+      raiz.listScenes()[0].addChild(doc.createNode(`portal_cornija_${lado}_${pc}`).setMesh(mesh).setMatrix(m));
+    } }
   // pontas da sala fechadas com mármore de 2,85 m até 6,2 m
   for (const [nome, q] of [["pav2_mar_ponta_n", [[-5.0, 2.85, -6.24], [-2.31, 2.85, -6.24], [-2.31, 6.2, -6.24], [-5.0, 6.2, -6.24]]],
     ["pav2_mar_ponta_s", [[-5.0, 2.85, 12.15], [-2.31, 2.85, 12.15], [-2.31, 6.2, 12.15], [-5.0, 6.2, 12.15]]],
@@ -197,7 +217,8 @@ if (process.env.APOLLON) {
 }
 // (9) VISTA DO ANDAR: some o lado de fora (muros, pátio, refletores) e a galeria fica dentro de uma caixa com as
 // fotos da cidade tiradas da metade do prédio do Constitucional (ferramentas/galeria/vista-constitucional/*.jpg).
-{
+// DESLIGADO a pedido (travava): só roda com VISTA=1. O lado de fora volta a ser o do modelo.
+if (process.env.VISTA) {
   for (const no of [...raiz.listNodes()]) if (/^(walls\.outside(\.panels)?|tampa_corte|portal_refletor_\d+_malha(\.\d+)?)$/.test(no.getName())) no.dispose();
   // piso de fora: tira os triângulos de floor_tiles/floor.001 que ficam fora das salas
   const dentro = (x, z) => (x > -5.05 && x < -1.95 && z > -6.3 && z < 12.2) || (x > -2.35 && x < 11.85 && z > -3.65 && z < 10.1);
