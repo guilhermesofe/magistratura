@@ -1,0 +1,894 @@
+{
+"materia": "Direito Constitucional",
+"curso": "Intensivo II",
+"aulas": {
+"1": [
+{
+"e": "Quanto aos destinatários dos direitos fundamentais, segundo o STF:",
+"a": {
+"A": "só brasileiros os titularizam.",
+"B": "estrangeiros não residentes também os titularizam, e pessoas jurídicas, inclusive de direito público, podem ter os compatíveis com sua natureza.",
+"C": "pessoa jurídica não tem direito fundamental.",
+"D": "estrangeiro só tem direitos se residente.",
+"E": "pessoa jurídica de direito público não tem garantias processuais."
+},
+"g": "B",
+"c": "Interpretação ampliativa do caput do art. 5º."
+},
+{
+"e": "A eficácia horizontal dos direitos fundamentais significa:",
+"a": {
+"A": "aplicação só contra o Estado.",
+"B": "incidência nas relações entre particulares, admitida pelo STF (ex.: exclusão de sócio sem ampla defesa, RE 201.819).",
+"C": "aplicação entre entes federativos.",
+"D": "vedação de controle judicial.",
+"E": "só para direitos sociais."
+},
+"g": "B",
+"c": "Eficácia vertical: Estado × indivíduo; diagonal: relações desiguais (ex.: trabalho)."
+},
+{
+"e": "Sobre o direito à vida, segundo o STF, assinale a correta.",
+"a": {
+"A": "É absoluto.",
+"B": "Pesquisa com células-tronco embrionárias é constitucional (ADI 3510) e a antecipação terapêutica do parto de feto anencéfalo não é crime (ADPF 54).",
+"C": "Pena de morte é vedada mesmo em guerra declarada.",
+"D": "Interromper gravidez de anencéfalo é aborto punível.",
+"E": "Embrião in vitro tem os mesmos direitos do nascido."
+},
+"g": "B",
+"c": "Pena de morte admitida só em guerra declarada (art. 5º, XLVII, a)."
+},
+{
+"e": "Sobre a igualdade, assinale a correta.",
+"a": {
+"A": "Ações afirmativas violam a isonomia.",
+"B": "Cotas raciais em universidades e concursos são constitucionais (ADPF 186; ADC 41), concretizando a igualdade material.",
+"C": "Limite de idade em concurso é sempre válido.",
+"D": "A lei não pode tratar desigualmente ninguém.",
+"E": "Igualdade é só formal."
+},
+"g": "B",
+"c": "Limite de idade só se justificado pela natureza das atribuições (Súmula 683/STF)."
+},
+{
+"e": "A homofobia e a transfobia, segundo o STF (ADO 26):",
+"a": {
+"A": "não podem ser punidas sem lei específica, e nada se pode fazer.",
+"B": "enquadram-se, até lei específica, nos tipos da Lei 7.716/89 (racismo, em sua dimensão social).",
+"C": "são contravenções.",
+"D": "são atípicas.",
+"E": "configuram injúria comum apenas."
+},
+"g": "B",
+"c": "Racismo social. Também a injúria racial equipara-se ao racismo (HC 154.248)."
+},
+{
+"e": "Sobre a dignidade e a igualdade de gênero, é correto:",
+"a": {
+"A": "prazos diferenciados entre homens e mulheres são sempre inconstitucionais.",
+"B": "a CF admite discrímen razoável, como prazos diferentes para aposentadoria e a Lei Maria da Penha (ADC 19).",
+"C": "a Lei Maria da Penha viola a isonomia.",
+"D": "só a lei pode estabelecer igualdade.",
+"E": "a dignidade não é fundamento da República."
+},
+"g": "B",
+"c": "Dignidade: art. 1º, III."
+}
+],
+"2": [
+{
+"e": "Sobre a interceptação telefônica, assinale a correta.",
+"a": {
+"A": "Pode ser determinada por CPI.",
+"B": "Exige ordem judicial, para investigação criminal ou instrução penal, nas hipóteses da Lei 9.296/96 (crimes punidos com reclusão), e é subsidiária.",
+"C": "Pode ser usada para processo civil originário.",
+"D": "O MP pode determiná-la.",
+"E": "Dispensa fundamentação."
+},
+"g": "B",
+"c": "Reserva de jurisdição (art. 5º, XII). Prova emprestada para processo civil/administrativo é admitida."
+},
+{
+"e": "A gravação clandestina de conversa por um dos interlocutores:",
+"a": {
+"A": "é sempre ilícita.",
+"B": "é, em regra, lícita, sem causa legal de sigilo ou reserva (RE 583.937, repercussão geral).",
+"C": "exige ordem judicial.",
+"D": "é interceptação.",
+"E": "só vale com autorização do outro."
+},
+"g": "B",
+"c": "Gravação ambiental: Lei 9.296, art. 8º-A (Pacote Anticrime)."
+},
+{
+"e": "Sobre o sigilo bancário e fiscal, assinale a correta.",
+"a": {
+"A": "CPI não pode quebrá-lo.",
+"B": "CPI pode quebrar sigilos bancário, fiscal e de dados telefônicos, fundamentadamente; a Receita pode acessar dados bancários sem ordem judicial (LC 105, art. 6º; ADI 2390).",
+"C": "Só o juiz pode quebrar qualquer sigilo.",
+"D": "O MP pode quebrar sigilo bancário diretamente, sempre.",
+"E": "A Receita precisa de ordem judicial."
+},
+"g": "B",
+"c": "Compartilhamento de RIF/UIF e de dados da Receita com o MP sem ordem judicial é válido (Tema 990)."
+},
+{
+"e": "A CPI pode, por ato próprio:",
+"a": {
+"A": "decretar interceptação telefônica.",
+"B": "quebrar sigilo de dados telefônicos (registros), mas não interceptar comunicações nem decretar busca domiciliar ou prisão (salvo flagrante).",
+"C": "decretar indisponibilidade de bens.",
+"D": "determinar busca e apreensão domiciliar.",
+"E": "proibir a saída do país."
+},
+"g": "B",
+"c": "Cláusula de reserva de jurisdição."
+},
+{
+"e": "O acesso a dados do celular apreendido no flagrante, sem autorização judicial:",
+"a": {
+"A": "é sempre válido.",
+"B": "é ilícito em regra, segundo o STJ (conversas de WhatsApp exigem autorização judicial ou consentimento).",
+"C": "não protege conversas.",
+"D": "é permitido à guarda municipal.",
+"E": "dispensa justificação."
+},
+"g": "B",
+"c": "Distinção entre registros e conteúdo das comunicações."
+},
+{
+"e": "A privacidade (art. 5º, X) protege:",
+"a": {
+"A": "só a honra.",
+"B": "intimidade, vida privada, honra e imagem, assegurada indenização por dano material ou moral.",
+"C": "só pessoas físicas.",
+"D": "só a imagem comercial.",
+"E": "nada em relação a pessoas públicas."
+},
+"g": "B",
+"c": "Pessoa jurídica pode sofrer dano moral (Súmula 227/STJ). Proteção de dados é direito fundamental (art. 5º, LXXIX, EC 115)."
+}
+],
+"3": [
+{
+"e": "Sobre a inviolabilidade do domicílio (art. 5º, XI), assinale a correta.",
+"a": {
+"A": "Ordem judicial permite entrar a qualquer hora.",
+"B": "Sem consentimento, só em flagrante, desastre, prestar socorro (dia ou noite) ou por ordem judicial durante o dia.",
+"C": "Escritório profissional não é casa.",
+"D": "Quarto de hotel ocupado não é protegido.",
+"E": "A autoridade administrativa pode entrar com mandado próprio."
+},
+"g": "B",
+"c": "'Casa' abrange escritório, quarto de hotel ocupado, trailer."
+},
+{
+"e": "Entrada forçada em domicílio sem mandado, segundo o STF (Tema 280):",
+"a": {
+"A": "é sempre ilícita.",
+"B": "é lícita se amparada em fundadas razões, justificadas a posteriori, de que há flagrante dentro da casa, sob pena de responsabilidade e nulidade.",
+"C": "exige só denúncia anônima.",
+"D": "é lícita sempre que houver droga.",
+"E": "depende de autorização do delegado."
+},
+"g": "B",
+"c": "Denúncia anônima ou fuga isolada não bastam (STJ)."
+},
+{
+"e": "Sobre a liberdade de expressão, assinale a correta.",
+"a": {
+"A": "Admite censura prévia em casos de ofensa.",
+"B": "É vedada a censura prévia; a Lei de Imprensa não foi recepcionada (ADPF 130); biografias não autorizadas são lícitas (ADI 4815).",
+"C": "Exige diploma para jornalista.",
+"D": "O discurso de ódio é protegido.",
+"E": "O anonimato é permitido."
+},
+"g": "B",
+"c": "Vedado o anonimato (art. 5º, IV). Diploma de jornalista inexigível (RE 511.961). Discurso de ódio não é protegido."
+},
+{
+"e": "Sobre a liberdade de consciência e de crença, assinale a correta.",
+"a": {
+"A": "O Estado brasileiro é confessional.",
+"B": "O Estado é laico; o ensino religioso confessional em escola pública é constitucional, facultativo (ADI 4439); sacrifício de animais em cultos de matriz africana é constitucional (RE 494.601).",
+"C": "Escusa de consciência não existe.",
+"D": "O ensino religioso é obrigatório.",
+"E": "A recusa de obrigação legal a todos imposta nunca gera consequência."
+},
+"g": "B",
+"c": "Escusa: recusa sem prestação alternativa gera perda/suspensão de direitos políticos (arts. 5º, VIII, e 15, IV)."
+},
+{
+"e": "A 'marcha da maconha', segundo o STF (ADPF 187):",
+"a": {
+"A": "é apologia ao crime.",
+"B": "é exercício legítimo das liberdades de reunião e expressão.",
+"C": "depende de autorização prévia.",
+"D": "é vedada em local público.",
+"E": "configura tráfico."
+},
+"g": "B",
+"c": "Reunião: pacífica, sem armas, mediante prévio aviso, sem autorização (art. 5º, XVI)."
+},
+{
+"e": "O direito de resposta é:",
+"a": {
+"A": "dispensável diante da indenização.",
+"B": "assegurado proporcional ao agravo, além de indenização (art. 5º, V), regulado pela Lei 13.188/2015.",
+"C": "só para pessoas físicas.",
+"D": "sujeito a censura prévia.",
+"E": "só na imprensa escrita."
+},
+"g": "B",
+"c": "Cumula-se com indenização."
+}
+],
+"4": [
+{
+"e": "Sobre o direito de propriedade, assinale a correta.",
+"a": {
+"A": "É absoluto.",
+"B": "É garantido, mas deve atender à função social; a desapropriação exige justa e prévia indenização em dinheiro, ressalvadas as sancionatórias.",
+"C": "Nunca admite expropriação sem indenização.",
+"D": "Requisição exige indenização prévia.",
+"E": "A função social só vale para imóveis rurais."
+},
+"g": "B",
+"c": "Art. 5º, XXII a XXV. Expropriação sem indenização: cultivo de psicotrópicos e trabalho escravo (art. 243)."
+},
+{
+"e": "A requisição administrativa (art. 5º, XXV) caracteriza-se por:",
+"a": {
+"A": "indenização prévia.",
+"B": "uso da propriedade particular em iminente perigo público, com indenização ulterior se houver dano.",
+"C": "transferência definitiva.",
+"D": "depender de ordem judicial.",
+"E": "incidir só sobre imóveis."
+},
+"g": "B",
+"c": "Diferente da desapropriação."
+},
+{
+"e": "A pequena propriedade rural trabalhada pela família:",
+"a": {
+"A": "é penhorável por qualquer dívida.",
+"B": "não será penhorada por débitos de sua atividade produtiva (art. 5º, XXVI).",
+"C": "é sempre impenhorável sem exceção.",
+"D": "pode ser desapropriada para reforma agrária.",
+"E": "não tem proteção constitucional."
+},
+"g": "B",
+"c": "O STF estendeu a proteção mesmo para dívida com garantia hipotecária dada pelo proprietário (Tema 961)."
+},
+{
+"e": "Sobre o mandado de segurança, assinale a correta.",
+"a": {
+"A": "Protege direito amparado por habeas corpus.",
+"B": "Protege direito líquido e certo não amparado por HC ou HD, contra ilegalidade ou abuso de autoridade; prazo decadencial de 120 dias.",
+"C": "Admite dilação probatória.",
+"D": "Prazo de 2 anos.",
+"E": "Não cabe contra ato de particular em função pública."
+},
+"g": "B",
+"c": "Art. 5º, LXIX; Lei 12.016. MS coletivo: partido com representação, sindicato, entidade de classe, associação há 1 ano."
+},
+{
+"e": "O mandado de injunção (art. 5º, LXXI) cabe quando:",
+"a": {
+"A": "há lei inconstitucional.",
+"B": "a falta de norma regulamentadora torna inviável o exercício de direitos e liberdades constitucionais e prerrogativas de nacionalidade, soberania e cidadania.",
+"C": "há ato ilegal de autoridade.",
+"D": "há lesão a patrimônio público.",
+"E": "há ameaça à liberdade de locomoção."
+},
+"g": "B",
+"c": "Lei 13.300/16: posição concretista individual como regra, admitindo eficácia ultra partes ou erga omnes."
+},
+{
+"e": "O habeas data serve para:",
+"a": {
+"A": "obter certidões de interesse geral.",
+"B": "conhecer e retificar informações pessoais em bancos de dados governamentais ou de caráter público, exigida a recusa administrativa prévia.",
+"C": "proteger a locomoção.",
+"D": "anular ato lesivo.",
+"E": "obter qualquer documento público."
+},
+"g": "B",
+"c": "Súmula 2/STJ: exige recusa prévia. Certidão é direito de petição/MS."
+}
+],
+"5": [
+{
+"e": "Sobre direito adquirido, segundo o STF, assinale a correta.",
+"a": {
+"A": "Há direito adquirido a regime jurídico.",
+"B": "Não há direito adquirido a regime jurídico, nem contra norma constitucional originária; a irredutibilidade nominal de vencimentos deve ser preservada.",
+"C": "Emenda nunca pode atingir situações passadas.",
+"D": "Lei de ordem pública atinge ato jurídico perfeito.",
+"E": "Servidor tem direito à forma de cálculo antiga."
+},
+"g": "B",
+"c": "Art. 5º, XXXVI. Retroatividade mínima contra a CF originária. Leis de ordem pública não afastam o ato jurídico perfeito (STF)."
+},
+{
+"e": "Sobre a coisa julgada inconstitucional, segundo o STF (Temas 881 e 885):",
+"a": {
+"A": "decisão do STF nunca afeta relações de trato continuado.",
+"B": "decisão em controle concentrado ou repercussão geral interrompe automaticamente os efeitos futuros da coisa julgada em relações tributárias de trato sucessivo, respeitadas a anterioridade.",
+"C": "exige rescisória sempre.",
+"D": "a coisa julgada é absoluta.",
+"E": "só vale para o futuro em matéria penal."
+},
+"g": "B",
+"c": "Para o passado, a revisão segue os meios processuais (rescisória, art. 525, §§12-15)."
+},
+{
+"e": "Quanto às garantias penais constitucionais, assinale a correta.",
+"a": {
+"A": "A lei penal mais grave retroage.",
+"B": "A lei penal não retroagirá, salvo para beneficiar; não há crime sem lei anterior que o defina; a pena não passará da pessoa do condenado.",
+"C": "A obrigação de reparar o dano não passa aos sucessores.",
+"D": "A individualização da pena é só judicial.",
+"E": "A lei pode prever prisão perpétua."
+},
+"g": "B",
+"c": "Art. 5º, XXXIX, XL, XLV, XLVI, XLVII. Reparação e perdimento podem estender-se aos sucessores até o limite do patrimônio transferido."
+},
+{
+"e": "São inafiançáveis e imprescritíveis (art. 5º, XLII e XLIV):",
+"a": {
+"A": "tortura e tráfico.",
+"B": "racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático.",
+"C": "hediondos.",
+"D": "terrorismo.",
+"E": "todos os crimes contra a vida."
+},
+"g": "B",
+"c": "TTTH (tortura, tráfico, terrorismo e hediondos): inafiançáveis e insuscetíveis de graça ou anistia, mas prescritíveis."
+},
+{
+"e": "Sobre a presunção de inocência, segundo o STF (ADCs 43, 44 e 54):",
+"a": {
+"A": "permite execução da pena após condenação em 2º grau.",
+"B": "impede a execução provisória da pena antes do trânsito em julgado, ressalvada a prisão cautelar; no júri, a soberania autoriza execução imediata da condenação (Tema 1068).",
+"C": "impede qualquer prisão antes do trânsito.",
+"D": "não se aplica ao júri.",
+"E": "autoriza prisão automática após a sentença."
+},
+"g": "B",
+"c": "Art. 5º, LVII."
+},
+{
+"e": "Sobre a extradição de nacionais, assinale a correta.",
+"a": {
+"A": "Brasileiro nato pode ser extraditado por tráfico.",
+"B": "O nato nunca é extraditado; o naturalizado, por crime comum anterior à naturalização ou por tráfico comprovado, a qualquer tempo; o estrangeiro não, por crime político ou de opinião.",
+"C": "Naturalizado nunca é extraditado.",
+"D": "Estrangeiro é extraditado por crime de opinião.",
+"E": "A extradição depende só do Executivo."
+},
+"g": "B",
+"c": "Art. 5º, LI e LII. STF julga a extradição passiva (art. 102, I, g)."
+}
+],
+"6": [
+{
+"e": "Sobre a ação popular, assinale a correta.",
+"a": {
+"A": "Pessoa jurídica pode ajuizá-la.",
+"B": "Qualquer cidadão pode propô-la para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico-cultural, isento de custas e sucumbência, salvo má-fé.",
+"C": "O MP é legitimado ativo originário.",
+"D": "Exige prova de prejuízo material sempre.",
+"E": "Prescreve em 2 anos."
+},
+"g": "B",
+"c": "Súmula 365/STF: PJ não tem legitimidade. Lesividade à moralidade basta, sem prejuízo material (Tema 836). Prazo de 5 anos (Lei 4.717, art. 21)."
+},
+{
+"e": "Sobre os direitos sociais, assinale a correta.",
+"a": {
+"A": "São normas meramente programáticas sem eficácia.",
+"B": "Têm aplicabilidade imediata (art. 5º, §1º), e o Judiciário pode determinar políticas públicas em caso de omissão grave, preferindo apontar finalidades e exigir plano da Administração (Tema 698).",
+"C": "O Judiciário nunca intervém em políticas públicas.",
+"D": "Não incluem moradia.",
+"E": "São só os trabalhistas."
+},
+"g": "B",
+"c": "Art. 6º: educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, proteção à maternidade e infância, assistência aos desamparados."
+},
+{
+"e": "A reserva do possível:",
+"a": {
+"A": "afasta sempre o dever estatal.",
+"B": "só pode ser oposta com prova objetiva da impossibilidade financeira e não prevalece contra o mínimo existencial.",
+"C": "é presumida.",
+"D": "dispensa prova.",
+"E": "vale contra o núcleo essencial."
+},
+"g": "B",
+"c": "ADPF 45. Ônus do Estado."
+},
+{
+"e": "Sobre medicamentos, segundo o STF, assinale a correta.",
+"a": {
+"A": "O Estado deve fornecer medicamento experimental.",
+"B": "Em regra, não se obriga o fornecimento de medicamento sem registro na Anvisa; excepcionalmente, se houver mora irrazoável da Agência e requisitos do Tema 500; a responsabilidade dos entes é solidária (Tema 793).",
+"C": "Remédio sem registro deve sempre ser fornecido.",
+"D": "Só a União responde.",
+"E": "Não há solidariedade."
+},
+"g": "B",
+"c": "Temas 6 e 1234 trouxeram regras de competência e requisitos para não incorporados ao SUS."
+},
+{
+"e": "O mínimo existencial:",
+"a": {
+"A": "é sinônimo de salário mínimo.",
+"B": "é o núcleo de condições materiais para vida digna, oponível à reserva do possível.",
+"C": "depende de lei.",
+"D": "não é exigível judicialmente.",
+"E": "só se aplica à educação superior."
+},
+"g": "B",
+"c": "Ex.: vaga em creche (Tema 548), dever do município."
+},
+{
+"e": "A vaga em creche e pré-escola, segundo o STF (Tema 548):",
+"a": {
+"A": "depende de discricionariedade.",
+"B": "é direito exigível individualmente, e o Poder Público tem o dever de assegurá-la.",
+"C": "só cabe com ação coletiva.",
+"D": "não é dever do município.",
+"E": "depende de prova de pobreza."
+},
+"g": "B",
+"c": "Educação infantil, art. 208, IV."
+}
+],
+"7": [
+{
+"e": "A vedação do retrocesso social significa:",
+"a": {
+"A": "que nenhuma lei pode ser revogada.",
+"B": "que direitos sociais já concretizados não podem ser suprimidos sem medidas compensatórias, em seu núcleo essencial.",
+"C": "que a CF não pode ser emendada.",
+"D": "que é cláusula expressa na CF.",
+"E": "que só vale para o Judiciário."
+},
+"g": "B",
+"c": "Princípio implícito; efeito cliquet."
+},
+{
+"e": "São brasileiros natos (art. 12, I):",
+"a": {
+"A": "os filhos de estrangeiros a serviço de seu país nascidos aqui.",
+"B": "os nascidos no Brasil (salvo pais estrangeiros a serviço de seu país); os nascidos no exterior de pai ou mãe brasileiros a serviço do Brasil; e os nascidos no exterior registrados em repartição competente ou que venham residir aqui e optem pela nacionalidade.",
+"C": "só os nascidos no território.",
+"D": "os naturalizados há 15 anos.",
+"E": "os portugueses residentes."
+},
+"g": "B",
+"c": "A opção pode ser feita a qualquer tempo após a maioridade (EC 54)."
+},
+{
+"e": "Sobre a naturalização, assinale a correta.",
+"a": {
+"A": "Originários de países de língua portuguesa precisam de 15 anos de residência.",
+"B": "Originários de língua portuguesa: 1 ano ininterrupto e idoneidade moral; estrangeiros de qualquer nacionalidade: 15 anos ininterruptos e sem condenação penal, se requererem (extraordinária).",
+"C": "A naturalização extraordinária é discricionária.",
+"D": "Não há naturalização ordinária.",
+"E": "Todos precisam de 4 anos."
+},
+"g": "B",
+"c": "Art. 12, II. Na extraordinária há direito subjetivo."
+},
+{
+"e": "A 'quase nacionalidade' (art. 12, §1º) garante:",
+"a": {
+"A": "nacionalidade aos portugueses.",
+"B": "aos portugueses com residência permanente, havendo reciprocidade, os direitos inerentes ao brasileiro, salvo os casos previstos na CF.",
+"C": "direitos políticos plenos a qualquer estrangeiro.",
+"D": "dupla nacionalidade automática.",
+"E": "cargos privativos de natos."
+},
+"g": "B",
+"c": "Português equiparado = naturalizado, não nato."
+},
+{
+"e": "São privativos de brasileiro nato (art. 12, §3º), entre outros:",
+"a": {
+"A": "deputado federal e senador.",
+"B": "Presidente e Vice, Presidentes da Câmara e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa.",
+"C": "todos os ministros de Estado.",
+"D": "Ministro do STJ.",
+"E": "Governador."
+},
+"g": "B",
+"c": "Linha sucessória presidencial e segurança nacional. Conselho da República: 6 cidadãos natos."
+},
+{
+"e": "A lei pode estabelecer distinção entre natos e naturalizados?",
+"a": {
+"A": "Sim, livremente.",
+"B": "Não, salvo nos casos previstos na própria Constituição (art. 12, §2º).",
+"C": "Sim, por lei complementar.",
+"D": "Sim, em matéria tributária.",
+"E": "Só por emenda e decreto."
+},
+"g": "B",
+"c": "Hipóteses constitucionais: cargos, extradição, Conselho da República, propriedade de empresa jornalística."
+}
+],
+"8": [
+{
+"e": "Diferencie as medidas compulsórias (Lei 13.445/17):",
+"a": {
+"A": "deportação é por crime grave.",
+"B": "deportação: retirada por situação migratória irregular; expulsão: por crime (genocídio, contra a humanidade, guerra, agressão ou comum doloso grave); extradição: entrega a outro Estado, a pedido, para processo ou pena; entrega: ao Tribunal Penal Internacional.",
+"C": "expulsão depende de pedido estrangeiro.",
+"D": "entrega é sinônimo de extradição.",
+"E": "brasileiro pode ser deportado."
+},
+"g": "B",
+"c": "Nato não é extraditado, mas o STF admite sua entrega ao TPI (natureza diversa)."
+},
+{
+"e": "Não se expulsa o estrangeiro que:",
+"a": {
+"A": "cometeu crime.",
+"B": "tem filho brasileiro sob sua guarda ou dependência econômica, ou cônjuge/companheiro residente no Brasil, entre outras hipóteses legais.",
+"C": "tem bens no Brasil.",
+"D": "é casado com estrangeiro.",
+"E": "está irregular."
+},
+"g": "B",
+"c": "Lei 13.445, art. 55; Súmula 1/STF, ampliada pela lei."
+},
+{
+"e": "Sobre a perda da nacionalidade (art. 12, §4º, com a EC 131/2023):",
+"a": {
+"A": "perde-se ao adquirir outra nacionalidade, sempre.",
+"B": "perde-se por cancelamento da naturalização por sentença judicial em razão de fraude ou atentado contra a ordem constitucional, ou por pedido expresso de perda.",
+"C": "perde o nato condenado por crime.",
+"D": "adquirir outra nacionalidade sempre gera perda.",
+"E": "não se pode readquirir."
+},
+"g": "B",
+"c": "A EC 131 retirou a perda por aquisição de outra nacionalidade e permite readquirir."
+},
+{
+"e": "São condições de elegibilidade (art. 14, §3º), entre outras:",
+"a": {
+"A": "ser alfabetizado e ter 35 anos para vereador.",
+"B": "nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento, domicílio eleitoral, filiação partidária e idade mínima (35 Presidente/Senador; 30 Governador; 21 Deputado/Prefeito/juiz de paz; 18 Vereador).",
+"C": "ter 21 anos para Senador.",
+"D": "ser nato para Governador.",
+"E": "ter curso superior."
+},
+"g": "B",
+"c": "Idade aferida na posse; para vereador, na data-limite do registro (Lei 9.504, art. 11, §2º)."
+},
+{
+"e": "Sobre as inelegibilidades constitucionais, assinale a correta.",
+"a": {
+"A": "Analfabeto pode ser eleito.",
+"B": "Inalistáveis e analfabetos são inelegíveis; cônjuge e parentes até o 2º grau do chefe do Executivo são inelegíveis no território de jurisdição, salvo se já titulares de mandato e candidatos à reeleição.",
+"C": "A dissolução do casamento no mandato afasta a inelegibilidade.",
+"D": "Chefes do Executivo podem ter 3 mandatos seguidos.",
+"E": "Para outros cargos, o Presidente não precisa se desincompatibilizar."
+},
+"g": "B",
+"c": "Art. 14, §§4º a 7º. SV 18: dissolução no curso do mandato não afasta. Desincompatibilização: 6 meses antes."
+},
+{
+"e": "A suspensão dos direitos políticos ocorre, entre outras hipóteses (art. 15), por:",
+"a": {
+"A": "condenação civil.",
+"B": "condenação criminal transitada em julgado, enquanto durarem seus efeitos; incapacidade civil absoluta; improbidade (art. 37, §4º); recusa de obrigação a todos imposta.",
+"C": "cancelamento da naturalização (suspensão).",
+"D": "qualquer processo criminal.",
+"E": "multa eleitoral."
+},
+"g": "B",
+"c": "Cassação é vedada. Cancelamento da naturalização gera perda. A suspensão por condenação vale também para pena substituída (Tema 370)."
+}
+],
+"12": [
+{
+"e": "São espécies normativas do art. 59 da CF:",
+"a": {
+"A": "decretos regulamentares e portarias.",
+"B": "emendas, leis complementares, ordinárias, delegadas, medidas provisórias, decretos legislativos e resoluções.",
+"C": "só leis e emendas.",
+"D": "tratados e súmulas.",
+"E": "regimentos internos."
+},
+"g": "B",
+"c": "Lei complementar exige maioria absoluta e matéria reservada; não há hierarquia com a ordinária, mas campos distintos."
+},
+{
+"e": "Sobre a iniciativa legislativa, assinale a correta.",
+"a": {
+"A": "Emenda parlamentar pode aumentar despesa em projeto de iniciativa privativa do Presidente.",
+"B": "A sanção não convalida vício de iniciativa (Súmula 5/STF superada); emendas parlamentares em projetos de iniciativa reservada são admitidas se pertinentes e sem aumento de despesa.",
+"C": "A iniciativa popular exige 5% do eleitorado.",
+"D": "Lei de iniciativa parlamentar não pode criar despesa alguma.",
+"E": "Toda iniciativa sobre servidores é do Legislativo."
+},
+"g": "B",
+"c": "Iniciativa popular: 1% do eleitorado nacional, em 5 estados, com 0,3% em cada (art. 61, §2º). Lei parlamentar pode gerar despesa se não tratar de estrutura ou atribuições de órgãos (Tema 917)."
+},
+{
+"e": "Sobre o veto, assinale a correta.",
+"a": {
+"A": "Pode recair sobre palavras isoladas.",
+"B": "O veto parcial abrange texto integral de artigo, parágrafo, inciso ou alínea; o prazo é de 15 dias úteis; o silêncio importa sanção; a derrubada exige maioria absoluta em sessão conjunta.",
+"C": "A derrubada exige 3/5.",
+"D": "O silêncio importa veto.",
+"E": "O veto é absoluto."
+},
+"g": "B",
+"c": "Art. 66. Veto é relativo, expresso, motivado (jurídico ou político)."
+},
+{
+"e": "Sobre as fases do processo legislativo, assinale a correta.",
+"a": {
+"A": "Projeto emendado na Casa revisora vai direto à sanção.",
+"B": "Emendado na revisora, volta à iniciadora só quanto às emendas; rejeitado, é arquivado, e a matéria só pode ser reapresentada na mesma sessão legislativa por maioria absoluta de qualquer Casa.",
+"C": "Rejeitado, pode voltar na mesma sessão sem restrição.",
+"D": "O Senado é sempre a Casa iniciadora.",
+"E": "A promulgação é ato do Legislativo exclusivamente."
+},
+"g": "B",
+"c": "Arts. 65 e 67. Projetos do Presidente, STF e tribunais começam na Câmara."
+},
+{
+"e": "É vedada a medida provisória sobre:",
+"a": {
+"A": "matéria tributária.",
+"B": "nacionalidade, cidadania, direitos políticos, partidos e direito eleitoral, direito penal, processual penal e civil, organização do Judiciário e MP, planos plurianuais e orçamento (salvo crédito extraordinário), matéria reservada a LC e já aprovada pelo Congresso pendente de sanção.",
+"C": "direito civil.",
+"D": "criação de tributos.",
+"E": "direito administrativo."
+},
+"g": "B",
+"c": "Art. 62, §1º. MP pode instituir/majorar impostos, com eficácia no exercício seguinte se convertida até o fim do ano (salvo II, IE, IPI, IOF, extraordinário)."
+},
+{
+"e": "Sobre a tramitação da MP, assinale a correta.",
+"a": {
+"A": "Vale por 120 dias improrrogáveis.",
+"B": "Vigora 60 dias, prorrogáveis por mais 60; após 45 dias, tranca a pauta da Casa em que estiver (só quanto a matérias que possam ser objeto de MP, segundo o STF); rejeitada, não pode ser reeditada na mesma sessão legislativa.",
+"C": "Tranca toda a pauta, inclusive PEC.",
+"D": "O prazo corre no recesso.",
+"E": "Começa no Senado."
+},
+"g": "B",
+"c": "Prazo suspenso no recesso; comissão mista obrigatória (ADI 4029); votação começa na Câmara; emenda sem pertinência temática (contrabando legislativo) é vedada (ADI 5127)."
+}
+],
+"13": [
+{
+"e": "Sobre as relações jurídicas da MP rejeitada, assinale a correta.",
+"a": {
+"A": "São automaticamente nulas.",
+"B": "O Congresso deve editar decreto legislativo em 60 dias; se não editar, as relações constituídas durante a vigência continuam regidas pela MP.",
+"C": "Ficam regidas pela lei anterior sempre.",
+"D": "Exigem lei complementar.",
+"E": "Dependem do STF."
+},
+"g": "B",
+"c": "Art. 62, §§3º e 11."
+},
+{
+"e": "Sobre a lei delegada, assinale a correta.",
+"a": {
+"A": "Pode tratar de direito penal.",
+"B": "Delegação por resolução do Congresso, que fixa conteúdo e termos; não cabe sobre atos de competência exclusiva do Congresso, LC, organização do Judiciário e MP, nacionalidade, direitos individuais, políticos e eleitorais, e orçamento.",
+"C": "A resolução sempre exige apreciação posterior.",
+"D": "O Congresso não pode sustar excessos.",
+"E": "É iniciativa de qualquer parlamentar."
+},
+"g": "B",
+"c": "Art. 68. Excesso: sustação por decreto legislativo (art. 49, V)."
+},
+{
+"e": "Sobre as emendas constitucionais, assinale a correta.",
+"a": {
+"A": "Iniciativa popular é expressa no art. 60.",
+"B": "Proposta por 1/3 da Câmara ou do Senado, Presidente ou mais da metade das Assembleias (maioria relativa em cada); aprovada em 2 turnos em cada Casa por 3/5; promulgada pelas Mesas; não há sanção.",
+"C": "Admite veto presidencial.",
+"D": "Pode ser votada em estado de sítio.",
+"E": "Rejeitada, pode voltar na mesma sessão legislativa."
+},
+"g": "B",
+"c": "Limites circunstanciais: intervenção federal, estado de defesa e de sítio. Rejeitada: só na sessão seguinte (art. 60, §5º), sem exceção."
+},
+{
+"e": "São cláusulas pétreas (art. 60, §4º):",
+"a": {
+"A": "forma republicana e sistema presidencialista.",
+"B": "forma federativa, voto direto, secreto, universal e periódico, separação dos Poderes e direitos e garantias individuais.",
+"C": "voto obrigatório.",
+"D": "sistema de governo.",
+"E": "todos os direitos sociais expressamente."
+},
+"g": "B",
+"c": "Proíbe-se proposta 'tendente a abolir', não qualquer alteração. O voto obrigatório não é pétreo."
+},
+{
+"e": "Sobre o Poder Executivo, assinale a correta.",
+"a": {
+"A": "O Vice sucede e substitui o Presidente; vagando ambos os cargos nos 2 últimos anos, faz-se eleição direta em 90 dias.",
+"B": "Vagando ambos nos 2 primeiros anos, eleição direta em 90 dias; nos 2 últimos, eleição indireta pelo Congresso em 30 dias, para completar o mandato.",
+"C": "Presidente da Câmara sucede definitivamente.",
+"D": "Não há eleição indireta.",
+"E": "O STF escolhe o substituto."
+},
+"g": "B",
+"c": "Art. 81. Linha de substituição: Presidente da Câmara, do Senado e do STF."
+},
+{
+"e": "Sobre a responsabilidade do Presidente, assinale a correta.",
+"a": {
+"A": "Pode ser preso preventivamente.",
+"B": "Crimes de responsabilidade: admissão por 2/3 da Câmara e julgamento pelo Senado; comuns: STF, após admissão de 2/3 da Câmara; não responde por atos estranhos ao mandato durante sua vigência; não sofre prisão antes da sentença condenatória.",
+"C": "É julgado pelo STJ nos crimes comuns.",
+"D": "A Câmara julga o impeachment.",
+"E": "Governadores têm a mesma imunidade temporária."
+},
+"g": "B",
+"c": "Art. 86. Governadores não têm imunidade temporária nem prisional; dispensa-se autorização da Assembleia (ADIs 4798 e outras)."
+}
+],
+"14": [
+{
+"e": "São garantias da magistratura (art. 95):",
+"a": {
+"A": "estabilidade após 3 anos.",
+"B": "vitaliciedade (após 2 anos de exercício no 1º grau), inamovibilidade (salvo interesse público, por maioria absoluta do tribunal ou CNJ) e irredutibilidade de subsídio.",
+"C": "vitaliciedade imediata para todos.",
+"D": "inamovibilidade absoluta.",
+"E": "isenção de imposto de renda."
+},
+"g": "B",
+"c": "Quem ingressa pelo quinto é vitalício na posse."
+},
+{
+"e": "São vedações aos juízes (art. 95, p.ú.), entre outras:",
+"a": {
+"A": "lecionar.",
+"B": "exercer outro cargo salvo um de magistério; receber custas; dedicar-se a atividade político-partidária; receber auxílios de pessoas físicas ou entidades; advogar no juízo ou tribunal do qual se afastou antes de 3 anos (quarentena).",
+"C": "advogar após 1 ano em qualquer lugar.",
+"D": "ter filiação a associação.",
+"E": "exercer magistério."
+},
+"g": "B",
+"c": "Quarentena: 3 anos do afastamento (aposentadoria ou exoneração)."
+},
+{
+"e": "Sobre o quinto constitucional (art. 94), assinale a correta.",
+"a": {
+"A": "Aplica-se ao STF.",
+"B": "Um quinto dos TRFs, TJs e TRTs é de membros do MP e advogados com mais de 10 anos, indicados em lista sêxtupla pelos órgãos de classe; o tribunal forma lista tríplice e o Executivo escolhe em 20 dias.",
+"C": "Lista tríplice é formada pela OAB.",
+"D": "Exige 15 anos de carreira.",
+"E": "O tribunal escolhe o nomeado."
+},
+"g": "B",
+"c": "Advogado: notório saber e reputação ilibada."
+},
+{
+"e": "Sobre a composição do STF, assinale a correta.",
+"a": {
+"A": "15 ministros com mais de 30 anos.",
+"B": "11 ministros, brasileiros natos, entre 35 e 70 anos, notável saber jurídico e reputação ilibada, nomeados pelo Presidente após aprovação por maioria absoluta do Senado.",
+"C": "Aprovação por 3/5 do Senado.",
+"D": "Exige ser magistrado.",
+"E": "Idade máxima de 65 anos."
+},
+"g": "B",
+"c": "Art. 101 (EC 122 elevou a idade máxima para 70)."
+},
+{
+"e": "Compete originariamente ao STF processar e julgar:",
+"a": {
+"A": "governadores nos crimes comuns.",
+"B": "Presidente, Vice, membros do Congresso, seus Ministros e o PGR nas infrações penais comuns; e ministros de Estado, comandantes militares, membros de tribunais superiores, TCU e chefes de missão diplomática, nos comuns e de responsabilidade.",
+"C": "desembargadores.",
+"D": "prefeitos.",
+"E": "juízes federais."
+},
+"g": "B",
+"c": "Governadores: STJ. Foro só para crimes no cargo e em razão dele (AP 937), mantido após a saída do cargo (HC 232.627, 2025)."
+},
+{
+"e": "Sobre a súmula vinculante (art. 103-A), assinale a correta.",
+"a": {
+"A": "Aprovada por maioria simples.",
+"B": "Aprovada por 2/3 do STF após reiteradas decisões constitucionais; vincula Judiciário e Administração de todas as esferas, não o Legislativo na função típica; contrariedade gera reclamação.",
+"C": "Vincula o Legislativo.",
+"D": "Exige uma só decisão.",
+"E": "Não cabe reclamação."
+},
+"g": "B",
+"c": "Contra ato administrativo, a reclamação exige esgotar a via administrativa (Lei 11.417, art. 7º, §1º)."
+}
+],
+"15": [
+{
+"e": "Sobre o CNJ, assinale a correta.",
+"a": {
+"A": "Tem competência jurisdicional e controla o STF.",
+"B": "Compõe-se de 15 membros, presidido pelo Presidente do STF; controla a atuação administrativa e financeira do Judiciário e os deveres funcionais dos juízes; não tem função jurisdicional nem atua sobre o STF.",
+"C": "Pode declarar inconstitucionalidade de lei.",
+"D": "Sua competência disciplinar é só subsidiária.",
+"E": "Tem 11 membros."
+},
+"g": "B",
+"c": "ADI 3367. Competência disciplinar concorrente/originária (ADI 4638). Atos do CNJ: STF (ações típicas contra o órgão)."
+},
+{
+"e": "São princípios institucionais do MP (art. 127, §1º):",
+"a": {
+"A": "hierarquia funcional e inamovibilidade.",
+"B": "unidade, indivisibilidade e independência funcional.",
+"C": "oficialidade e obrigatoriedade.",
+"D": "vitaliciedade e unidade.",
+"E": "publicidade e eficiência."
+},
+"g": "B",
+"c": "Promotor natural: reconhecido pelo STF."
+},
+{
+"e": "Sobre o Procurador-Geral da República, assinale a correta.",
+"a": {
+"A": "É escolhido dentre qualquer cidadão.",
+"B": "É nomeado pelo Presidente dentre integrantes da carreira com mais de 35 anos, após aprovação por maioria absoluta do Senado, para mandato de 2 anos, permitida recondução; destituição exige autorização da maioria absoluta do Senado.",
+"C": "A recondução é vedada.",
+"D": "É escolhido em lista tríplice obrigatória.",
+"E": "Mandato de 4 anos."
+},
+"g": "B",
+"c": "Art. 128, §§1º e 2º. PGJ dos estados: lista tríplice, Governador, 2 anos, uma recondução."
+},
+{
+"e": "O MP pode investigar diretamente?",
+"a": {
+"A": "Não, é exclusividade da polícia.",
+"B": "Sim, por prazo razoável, com respeito às garantias e controle judicial, segundo o STF (RE 593.727; ADIs 2943 e outras).",
+"C": "Só em crimes de colarinho branco.",
+"D": "Só com autorização do delegado.",
+"E": "Só com ordem judicial prévia."
+},
+"g": "B",
+"c": "Deve comunicar o juízo e observar prazos e regras do inquérito."
+},
+{
+"e": "Sobre o estado de defesa e o estado de sítio, assinale a correta.",
+"a": {
+"A": "Ambos dependem de autorização prévia do Congresso.",
+"B": "Estado de defesa: decretado pelo Presidente, ouvidos os Conselhos, submetido ao Congresso em 24h (decisão em 10 dias), por até 30 dias prorrogáveis uma vez; sítio: depende de autorização prévia do Congresso por maioria absoluta.",
+"C": "O estado de sítio dispensa o Congresso.",
+"D": "O estado de defesa dura 1 ano.",
+"E": "A prisão no estado de defesa pode durar 30 dias sem juiz."
+},
+"g": "B",
+"c": "Arts. 136 a 139. Prisão no estado de defesa: comunicada ao juiz e não superior a 10 dias, salvo autorização judicial."
+},
+{
+"e": "Sobre a segurança pública (art. 144), segundo o STF, assinale a correta.",
+"a": {
+"A": "Guardas municipais não integram o sistema.",
+"B": "Guardas municipais integram o Sistema de Segurança Pública e podem fazer policiamento ostensivo e comunitário, sem funções de investigação (Tema 656, 2025).",
+"C": "Polícias penais não existem na CF.",
+"D": "Policiais podem fazer greve.",
+"E": "O rol do art. 144 pode ser ampliado pelos estados livremente."
+},
+"g": "B",
+"c": "Greve de policiais e servidores da segurança é vedada (ARE 654.432). Polícias penais: EC 104. Estados não podem criar novos órgãos fora do rol (ADI 2827)."
+}
+]
+}
+}
