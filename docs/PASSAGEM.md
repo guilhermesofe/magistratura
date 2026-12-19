@@ -371,3 +371,4 @@ Uso pessoal de estudo.
 - 19/12: cada apostila = uma galeria (sala = item_id % 7, provisório) duplicada até o fim, sem esticar; muro da apostila (muro-1/2 = brick walls de Iansnezhich e Asif Janjua, CC-BY) colado por fora e formando a passagem nas pontas; comentários só como ícone sobre o trecho; galeria colada à apostila. Regras em public/galerias/REGRAS.md. Pendente: usuário escolher galeria e muro de cada apostila.
 - 19/12: escolha de galeria e muro por apostila no alto da galeria (‹ Galeria N › ‹ Muro N ›), salva em preferencias galeria.visual.item.<id>.
 - 19/12: galeria aparece em TODAS as apostilas (antes só nas que tinham obras).
+- 19/12: galeria colada à direita da página (conteúdo centralizado com largura da página; antes ficava na borda da tela).

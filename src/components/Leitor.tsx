@@ -497,7 +497,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
-          <div ref={conteudo} className={`relative flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 lg:pr-[340px]`}>
+          <div ref={conteudo} className="relative mx-auto flex w-max flex-col items-center gap-4 py-6 pl-4 pr-4 lg:pr-[340px]">
             <Fios raiz={conteudo} fios={fios} arquivo={arquivo.arquivo} />
             {<CorredorObras muro={visual.muro} sala={visual.sala} onTrocar={trocarVisual} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
             {Array.from({ length: doc.numPages }, (_, i) => (
