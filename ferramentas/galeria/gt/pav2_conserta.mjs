@@ -81,10 +81,12 @@ for (const nm of ["portal_teto_apollon", "portal_teto_apollon_fundo"]) {
 const SOBE = Number(process.env.SOBE ?? 0);
 // SOBE_COR: só a cornija sobe mais (o teto fica onde está)
 const SOBE_COR = Number(process.env.SOBE_COR ?? 0);
+// APERTA: paredes do alto (cornija + mármore de cima) se aproximam, em metros de cada lado (evita buracos junto ao teto)
+const APERTA = Number(process.env.APERTA ?? 0);
 if (process.env.APOLLON) {
   const ap = await io.read(process.env.APOLLON);
   for (const nm of ["portal_teto_apollon", "portal_teto_apollon_fundo", "teto_tampa"]) no(nm)?.dispose();
-  for (const n of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_[ol]|cimalha_[ol])(_console_\d+)?$/.test(n.getName())) { const t = n.getTranslation(); n.setTranslation([t[0], t[1] + 0.75 + SOBE + SOBE_COR, t[2]]); }
+  for (const n of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_[ol]|cimalha_[ol])(_console_\d+)?$/.test(n.getName())) { const t = n.getTranslation(), oeste = /^portal_cornija_(o|ovulos_o|cimalha_o)(_|$)/.test(n.getName()); n.setTranslation([t[0] + (oeste ? APERTA : -APERTA), t[1] + 0.75 + SOBE + SOBE_COR, t[2]]); }
   const img = fs.readFileSync(process.env.APOLLON_TEX); // textura reduzida para 4096
   const tx = doc.createTexture("louvre_teto").setMimeType("image/jpeg").setImage(img);
   const mt = doc.createMaterial("louvre_teto").setBaseColorTexture(tx).setDoubleSided(true);
@@ -129,7 +131,7 @@ if (process.env.APOLLON) {
   raiz.listScenes()[0].addChild(doc.createNode("teto_louvre").setMesh(doc.createMesh("teto_louvre").addPrimitive(prim)));
   console.log("teto do Louvre: vértices", pos.length / 3, "triângulos", idx.length / 3);
   // cornija também nas duas pontas (norte e sul), igual à das laterais: o teto assenta nela em volta toda
-  { const k = 2.35 / 18.41; // cabe entre as cornijas laterais (faces da frente em x −4,83 e −2,48): junção de topo, sem cruzar
+  { const k = (2.35 - 2 * APERTA) / 18.41; // cabe entre as cornijas laterais (faces da frente em x −4,83 e −2,48): junção de topo, sem cruzar
     for (const [lado, pecas] of [["n", ["o", "ovulos_o", "cimalha_o"]], ["s", ["l", "ovulos_l", "cimalha_l"]]]) for (const pc of pecas) {
       const orig = no("portal_cornija_" + pc); if (!orig) continue;
       const T = orig.getTranslation(), sc = orig.getScale()[0];
@@ -138,15 +140,18 @@ if (process.env.APOLLON) {
         const U2 = U.clone(); for (let i = 0; i < U2.getCount(); i++) { const u = U2.getElement(i, []); U2.setElement(i, [u[0] * k, u[1]]); } pr.setAttribute("TEXCOORD_0", U2); }
       // parede da ponta: comprimento da lateral (z) vira a largura da sala (x); o recuo da parede (x) vira recuo da ponta (z)
       const zParede = lado === "n" ? -6.25 : 12.16, xParede = lado === "n" ? -5.0 : -2.31, sinal = lado === "n" ? 1 : 1;
-      const tx = -2.48 - 6.25 * k - k * T[2], tz = zParede + sinal * (T[0] - xParede);
+      const tx = -2.48 - APERTA - 6.25 * k - k * T[2], tz = zParede + sinal * (T[0] - xParede);
       const m = [0, 0, sc * sinal, 0, 0, sc, 0, 0, -sc * k, 0, 0, 0, tx, T[1], tz, 1];
       raiz.listScenes()[0].addChild(doc.createNode(`portal_cornija_${lado}_${pc}`).setMesh(mesh).setMatrix(m));
     } }
   // pontas da sala fechadas com mármore de 2,85 m até 6,2 m
   for (const [nome, q] of [["pav2_mar_ponta_n", [[-5.0, 2.85, -6.24], [-2.31, 2.85, -6.24], [-2.31, 6.2 + SOBE, -6.24], [-5.0, 6.2 + SOBE, -6.24]]],
     ["pav2_mar_ponta_s", [[-5.0, 2.85, 12.15], [-2.31, 2.85, 12.15], [-2.31, 6.2 + SOBE, 12.15], [-5.0, 6.2 + SOBE, 12.15]]],
-    ["pav2_mar_alto_o", [[-4.99, 4.4, -6.25], [-4.99, 4.4, 12.16], [-4.99, 6.2 + SOBE, 12.16], [-4.99, 6.2 + SOBE, -6.25]]],
-    ["pav2_mar_alto_l", [[-2.32, 4.4, -6.25], [-2.32, 4.4, 12.16], [-2.32, 6.2 + SOBE, 12.16], [-2.32, 6.2 + SOBE, -6.25]]]]) {
+    ["pav2_mar_alto_o", [[-4.99 + APERTA, APERTA ? 2.85 : 4.4, -6.25], [-4.99 + APERTA, APERTA ? 2.85 : 4.4, 12.16], [-4.99 + APERTA, 6.2 + SOBE, 12.16], [-4.99 + APERTA, 6.2 + SOBE, -6.25]]],
+    // degrau de baixo do mármore aproximado (fecha o vão entre a parede e o mármore de cima)
+    ...(APERTA ? [["pav2_mar_degrau_o", [[-5.0, 2.85, -6.25], [-4.99 + APERTA, 2.85, -6.25], [-4.99 + APERTA, 2.85, 12.16], [-5.0, 2.85, 12.16]]],
+      ["pav2_mar_degrau_l", [[-2.32 - APERTA, 2.85, -6.25], [-2.31, 2.85, -6.25], [-2.31, 2.85, 12.16], [-2.32 - APERTA, 2.85, 12.16]]]] : []),
+    ["pav2_mar_alto_l", [[-2.32 - APERTA, APERTA ? 2.85 : 4.4, -6.25], [-2.32 - APERTA, APERTA ? 2.85 : 4.4, 12.16], [-2.32 - APERTA, 6.2 + SOBE, 12.16], [-2.32 - APERTA, 6.2 + SOBE, -6.25]]]]) {
     const sinal = 1; const lateral = q[0][0] === q[1][0];
     const u2 = q.flatMap(([x, y, z]) => [(lateral ? z : x) / 2.686, (2.85 - y) / 2.84]);
     const pp = doc.createPrimitive().setMaterial(marmore)
