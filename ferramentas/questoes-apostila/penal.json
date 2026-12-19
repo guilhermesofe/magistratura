@@ -1,0 +1,838 @@
+{
+"materia": "Direito Penal",
+"curso": "Intensivo II",
+"aulas": {
+"1": [
+{
+"e": "Sobre as 'vias' do Direito Penal (Roxin), assinale a correta.",
+"a": {
+"A": "Via e velocidade do Direito Penal são sinônimos.",
+"B": "1ª via: pena; 2ª via: medida de segurança; 3ª via: reparação do dano em troca da não imposição de pena, como no ANPP e na composição civil dos danos (art. 74 da Lei 9.099/95).",
+"C": "A medida de segurança é a 3ª via.",
+"D": "O semi-imputável perigoso recebe sempre pena.",
+"E": "A composição civil homologada não afeta a ação penal privada."
+},
+"g": "B",
+"c": "Sanção penal = pena + medida de segurança. Na ação privada ou pública condicionada, a composição homologada gera renúncia ao direito de queixa ou representação."
+},
+{
+"e": "Para a teoria absoluta da pena:",
+"a": {
+"A": "a pena busca prevenir novos crimes.",
+"B": "a pena é retribuição: o mal justo imposto ao mal injusto, sem finalidade prática (Kant e Hegel).",
+"C": "a pena busca ressocializar.",
+"D": "a pena só neutraliza o condenado.",
+"E": "a pena deve ser abolida."
+},
+"g": "B",
+"c": "Exemplo de Kant: a ilha que será abandonada; a pena deve ser cumprida por inteiro (imperativo categórico). Maior exemplo: pena de morte."
+},
+{
+"e": "Associe corretamente as finalidades preventivas da pena:",
+"a": {
+"A": "Prevenção geral negativa: ressocialização.",
+"B": "Prevenção geral negativa: intimidação coletiva (coação psicológica de Feuerbach); prevenção especial positiva: ressocialização do condenado.",
+"C": "Prevenção especial negativa: reafirmação do Direito perante a sociedade.",
+"D": "Prevenção geral positiva: evitar a reincidência.",
+"E": "Prevenção especial positiva: intimidação coletiva."
+},
+"g": "B",
+"c": "Geral positiva: reafirmação do Direito. Especial negativa (mínima): evitar a reincidência. Anabela Miranda Rodrigues critica a instrumentalização do condenado na prevenção geral."
+},
+{
+"e": "O Código Penal brasileiro (art. 59) adota quanto à finalidade da pena:",
+"a": {
+"A": "teoria absoluta.",
+"B": "teoria relativa.",
+"C": "teoria mista: retribuição ('reprovação') e prevenção.",
+"D": "teoria agnóstica.",
+"E": "abolicionismo."
+},
+"g": "C",
+"c": "Dupla (retribuição e prevenção) ou tríplice finalidade (retribuição, prevenção geral e especial). A teoria agnóstica (Zaffaroni) vê só a neutralização."
+},
+{
+"e": "O crime de bigamia, no §1º do art. 235, prevê 'reclusão ou detenção'. Trata-se de cominação:",
+"a": {
+"A": "isolada.",
+"B": "cumulativa.",
+"C": "alternativa.",
+"D": "paralela.",
+"E": "fixa."
+},
+"g": "D",
+"c": "Paralela: modalidades da MESMA espécie de pena. Alternativa: espécies diferentes (detenção OU multa, art. 153). Cumulativa: reclusão E multa (furto). Isolada: só uma (homicídio simples)."
+},
+{
+"e": "Sobre as penas na Constituição, assinale a correta.",
+"a": {
+"A": "O rol de penas permitidas do art. 5º, XLVI, é taxativo.",
+"B": "O rol de penas permitidas é exemplificativo; são proibidas as penas de morte (salvo guerra declarada), perpétuas, de trabalhos forçados, de banimento e cruéis.",
+"C": "O trabalho obrigatório do preso é pena de trabalhos forçados.",
+"D": "Banimento é a expulsão do estrangeiro.",
+"E": "O CP prevê três espécies de pena: reclusão, detenção e multa."
+},
+"g": "B",
+"c": "Art. 32 do CP: privativas de liberdade, restritivas de direitos e multa. Limite de 40 anos. Banimento: expulsão do BRASILEIRO."
+},
+{
+"e": "A teoria das janelas quebradas conclui que:",
+"a": {
+"A": "a pobreza é a causa determinante do crime.",
+"B": "a sensação de impunidade e de abandono estatal estimula crimes; por isso, até infrações pequenas devem ser punidas.",
+"C": "a pena deve ser abolida.",
+"D": "a polícia deve seguir de perto os suspeitos.",
+"E": "o crime deve ser resolvido sem o Estado."
+},
+"g": "B",
+"c": "Zimbardo (1969: Palo Alto x Bronx); Wilson e Kelling (1982); tolerância zero em Nova York. Seguir suspeitos de perto é a 'breaking balls theory' (Chicago)."
+},
+{
+"e": "Sobre abolicionismo, cifras e justiça restaurativa, assinale a correta.",
+"a": {
+"A": "O abolicionismo nasceu nos EUA.",
+"B": "Cifras douradas são os crimes econômicos não punidos; cifras verdes, os ambientais; a justiça restaurativa busca restabelecer a relação entre agressor e vítima.",
+"C": "Ferrajoli é o principal defensor do abolicionismo.",
+"D": "Cifras vermelhas são crimes ambientais.",
+"E": "A justiça restaurativa tem como fim máximo a aplicação da pena."
+},
+"g": "B",
+"c": "Abolicionismo: Hulsman (Holanda), Christie e Mathiesen (Noruega); parte das cifras negras; propõe descriminalizar e despenalizar. Ferrajoli (garantismo) o vê como utopia. Vermelhas: crimes de sangue; rosas: homofobia e transfobia."
+}
+],
+"2": [
+{
+"e": "Quanto aos sistemas de aplicação da pena no Brasil, assinale a correta.",
+"a": {
+"A": "A pena privativa de liberdade segue o sistema bifásico de Roberto Lyra.",
+"B": "A pena privativa de liberdade segue o trifásico de Nelson Hungria (art. 68); a multa segue o bifásico (quantidade de dias-multa, depois o valor do dia-multa).",
+"C": "A multa segue o trifásico.",
+"D": "As restritivas de direitos têm sistema próprio de três fases.",
+"E": "O dia-multa varia de 1 a 10 salários mínimos."
+},
+"g": "B",
+"c": "Art. 49: 10 a 360 dias-multa; dia-multa de 1/30 a 5 vezes o maior salário mínimo. Restritivas substituem a privativa (art. 44). Inobservar o trifásico gera nulidade."
+},
+{
+"e": "Sobre a 1ª fase da dosimetria, assinale a correta.",
+"a": {
+"A": "A pena-base pode ficar abaixo do mínimo se todas as circunstâncias forem favoráveis.",
+"B": "A pena-base fica entre o mínimo e o máximo legais; o réu não tem direito subjetivo à pena mínima.",
+"C": "A culpabilidade do art. 59 é a mesma da teoria do crime.",
+"D": "A premeditação sempre aumenta a pena-base.",
+"E": "O comportamento da vítima pode ser desfavorável ao réu."
+},
+"g": "B",
+"c": "A culpabilidade do art. 59 é o GRAU de reprovação. Tema 1.318/STJ: a premeditação pode elevar a pena-base, mas não automaticamente. O comportamento da vítima é favorável ou neutro, nunca desfavorável (HC 284.951)."
+},
+{
+"e": "Sobre os antecedentes, assinale a correta.",
+"a": {
+"A": "Inquéritos e ações penais em curso podem agravar a pena-base.",
+"B": "Só condenação definitiva gera antecedentes; inquéritos e ações em curso não agravam a pena-base (Súmula 444); para o STF, os antecedentes não se apagam após 5 anos (RE 593.818).",
+"C": "Os antecedentes valem só por 5 anos, como a reincidência.",
+"D": "Prisão civil por pensão é antecedente criminal.",
+"E": "Conduta social é o mesmo que antecedentes."
+},
+"g": "B",
+"c": "Sistema da perpetuidade. O prazo de 5 anos do art. 64, I, é da reincidência. Conduta social = estilo de vida (família, trabalho, sociedade)."
+},
+{
+"e": "Sobre a 2ª fase da dosimetria, assinale a correta.",
+"a": {
+"A": "O rol de agravantes é exemplificativo.",
+"B": "O rol de agravantes (arts. 61 e 62) é taxativo; o de atenuantes é exemplificativo (art. 66); a atenuante não leva a pena abaixo do mínimo (Súmula 231).",
+"C": "A lei fixa 1/6 como fração das agravantes.",
+"D": "As agravantes podem superar o máximo legal.",
+"E": "Atenuantes são facultativas."
+},
+"g": "B",
+"c": "A fração de 1/6 vem do STF (AP 470), podendo o juiz fundamentar outra. O limite decorre da separação dos poderes."
+},
+{
+"e": "No concurso entre agravantes e atenuantes, assinale a correta.",
+"a": {
+"A": "A agravante sempre prevalece.",
+"B": "Em regra, compensam-se; prevalecem as preponderantes (motivos, personalidade e reincidência, art. 67); hoje a reincidência e a confissão espontânea se equivalem.",
+"C": "A reincidência prevalece sempre sobre a confissão.",
+"D": "A menoridade relativa é hoje a preponderante por excelência.",
+"E": "As preponderantes são de natureza objetiva."
+},
+"g": "B",
+"c": "As preponderantes são subjetivas. Não há mais 'preponderante por excelência'."
+},
+{
+"e": "Sobre a 3ª fase da dosimetria, assinale a correta.",
+"a": {
+"A": "As causas de aumento não podem superar o máximo legal.",
+"B": "As majorantes e minorantes podem romper os limites legais e incidem sobre a pena intermediária (2ª fase).",
+"C": "Qualificadora é sinônimo de causa de aumento.",
+"D": "Incidem sobre a pena-base.",
+"E": "As causas de diminuição são aplicadas depois das de aumento."
+},
+"g": "B",
+"c": "Qualificadora altera os próprios limites da pena (homicídio: 6–20 para 12–30). Primeiro diminuição, depois aumento. Tentativa: 1/3 a 2/3 (variável)."
+},
+{
+"e": "Duas causas de aumento previstas na PARTE ESPECIAL. O juiz:",
+"a": {
+"A": "deve aplicar obrigatoriamente ambas.",
+"B": "pode limitar-se a um só aumento, prevalecendo o maior (art. 68, parágrafo único).",
+"C": "deve aplicar a menor.",
+"D": "deve somar as frações e aplicar uma vez.",
+"E": "deve desprezar ambas."
+},
+"g": "B",
+"c": "Duas da parte geral, ou uma geral e uma especial: aplica ambas. 'Parte especial' inclui a legislação extravagante."
+},
+{
+"e": "Aplicando-se duas causas de aumento, a segunda incide, segundo STF e STJ:",
+"a": {
+"A": "sobre a pena-base.",
+"B": "sobre a pena já aumentada pela primeira (efeito cascata).",
+"C": "sobre a pena intermediária, isoladamente, somando-se os acréscimos.",
+"D": "não incide.",
+"E": "sobre o máximo legal."
+},
+"g": "B",
+"c": "Ex.: 6 anos + 2/3 = 10; + 1/2 = 15. Na diminuição, a segunda também incide sobre a pena já diminuída, para evitar pena zero ou negativa (ex.: 6 − 2/3 = 2; − 1/2 = 1 ano)."
+}
+],
+"3": [
+{
+"e": "Réu primário condenado a 6 anos de reclusão, com pena-base no mínimo legal. O regime inicial:",
+"a": {
+"A": "deve ser o fechado, pela gravidade abstrata do crime.",
+"B": "é o semiaberto; o regime mais gravoso não pode se fundar só na gravidade abstrata (Súmulas 440/STJ e 718/STF).",
+"C": "é o aberto.",
+"D": "é escolhido livremente pelo juiz, sem motivação.",
+"E": "é o fechado, por ser reclusão."
+},
+"g": "B",
+"c": "Art. 33, §2º: acima de 8 anos, fechado; mais de 4 até 8, semiaberto (primário); até 4, aberto (primário). Súmula 719: regime mais severo exige motivação idônea."
+},
+{
+"e": "Sobre o regime inicial, assinale a correta.",
+"a": {
+"A": "O reincidente condenado a até 4 anos de reclusão vai sempre ao fechado.",
+"B": "É admissível o semiaberto ao reincidente condenado a até 4 anos, se favoráveis as circunstâncias judiciais (Súmula 269/STJ).",
+"C": "A pena de detenção admite regime inicial fechado.",
+"D": "A prisão simples admite regime fechado.",
+"E": "No concurso de crimes, o regime considera cada pena isoladamente."
+},
+"g": "B",
+"c": "Detenção: inicial semiaberto ou aberto (fechado só por regressão); reincidente começa no semiaberto. Prisão simples: semiaberto ou aberto, sem rigor penitenciário (art. 6º da LCP). No concurso, considera-se a pena total."
+},
+{
+"e": "Quanto ao regime nos crimes hediondos, prevalece hoje:",
+"a": {
+"A": "regime integralmente fechado.",
+"B": "regime inicial obrigatoriamente fechado.",
+"C": "o regime inicial segue o art. 33 do CP, pois o STF declarou inconstitucional o regime inicial obrigatoriamente fechado.",
+"D": "regime sempre semiaberto.",
+"E": "regime fechado só para tortura."
+},
+"g": "C",
+"c": "Histórico: integralmente fechado (constitucional por anos; Súmula 698) → inconstitucional (2006) → Lei 11.464/07 (inicial fechado) → também inconstitucional (HC 111.840)."
+},
+{
+"e": "Sobrevém nova condenação a quem já cumpre pena. Quem redefine o regime?",
+"a": {
+"A": "O juiz da nova condenação.",
+"B": "O juízo da execução, somando as penas.",
+"C": "O tribunal.",
+"D": "Ninguém: mantém-se o regime anterior.",
+"E": "O MP."
+},
+"g": "B",
+"c": "O juízo da execução não fixa o regime inicial, mas o adapta quando somadas as penas (ex.: 5 + 5 anos → fechado)."
+},
+{
+"e": "Sobre a reincidência, assinale a correta.",
+"a": {
+"A": "É inconstitucional, por ser bis in idem (STF).",
+"B": "É constitucional (RE 453.000); para gerá-la, a sentença estrangeira não precisa ser homologada pelo STJ; a folha de antecedentes basta para prová-la (Súmula 636).",
+"C": "Comunica-se aos coautores.",
+"D": "Exige o cumprimento efetivo da pena anterior.",
+"E": "Exige crimes da mesma espécie."
+},
+"g": "B",
+"c": "Natureza pessoal: não se comunica. O CP adota a reincidência ficta (basta a condenação) e, em regra, a genérica; a específica aparece, por exemplo, no art. 44, §3º."
+},
+{
+"e": "Reincidência entre crime e contravenção. Assinale a correta.",
+"a": {
+"A": "Contravenção anterior + crime posterior = reincidente.",
+"B": "Contravenção anterior + crime posterior = primário (lacuna legal); crime anterior + contravenção posterior = reincidente.",
+"C": "Crime anterior + contravenção posterior = primário.",
+"D": "Contravenção praticada no exterior gera reincidência.",
+"E": "Contravenção + contravenção = primário."
+},
+"g": "B",
+"c": "Art. 63 do CP e art. 7º da LCP. Contravenção anterior só conta se praticada no Brasil."
+},
+{
+"e": "Sobre o período depurador (art. 64), assinale a correta.",
+"a": {
+"A": "Conta-se 5 anos do trânsito em julgado da condenação.",
+"B": "Conta-se 5 anos do cumprimento ou extinção da pena, computando o período de prova do sursis ou do livramento não revogados; não geram reincidência os crimes militares próprios e os políticos.",
+"C": "Crime militar impróprio não gera reincidência.",
+"D": "Não há reincidência entre dois crimes militares próprios.",
+"E": "Após 5 anos, a condenação não pode ser usada nem como antecedente."
+},
+"g": "B",
+"c": "Sistema da temporariedade. Entre militares próprios há reincidência (art. 71 do CPM). Súmula 241: a mesma condenação não pode ser agravante e circunstância judicial ao mesmo tempo."
+},
+{
+"e": "'A' comete os crimes 1, 2 e 3 e só depois é condenado definitivamente por todos. Ele é:",
+"a": {
+"A": "reincidente nos crimes 2 e 3.",
+"B": "multirreincidente.",
+"C": "primário em todos (tecnicamente primário).",
+"D": "reincidente só no crime 3.",
+"E": "reincidente específico."
+},
+"g": "C",
+"c": "Reincidência exige crime novo DEPOIS do trânsito em julgado. Multirreincidente: três ou mais condenações definitivas."
+}
+],
+"4": [
+{
+"e": "Sobre a pena de multa, assinale a correta.",
+"a": {
+"A": "O valor do dia-multa considera as circunstâncias judiciais.",
+"B": "No sistema bifásico, a quantidade de dias-multa (10 a 360) segue os critérios da dosimetria; o valor (1/30 a 5 salários mínimos) segue só a situação econômica do réu.",
+"C": "Pode ser aumentada até o décuplo no CP.",
+"D": "Não paga, converte-se em prisão.",
+"E": "Os Estados não podem criar fundos penitenciários."
+},
+"g": "B",
+"c": "Art. 60, §1º: até o triplo no CP. Até o décuplo: Lei de Drogas (art. 43), propriedade industrial (art. 197, que também permite reduzir) e sistema financeiro (art. 33). Competência concorrente em direito penitenciário (art. 24, I, CF)."
+},
+{
+"e": "Sobre a execução da multa, assinale a correta.",
+"a": {
+"A": "A Fazenda Pública tem legitimidade exclusiva (Súmula 521/STJ).",
+"B": "É dívida de valor executada pelo MP na Vara de Execução Penal, mas mantém natureza de pena (ADI 3.150).",
+"C": "Converte-se em prisão desde 1996.",
+"D": "Cabe habeas corpus contra condenação só à multa.",
+"E": "O desconto em folha pode chegar a metade do salário."
+},
+"g": "B",
+"c": "Lei 9.268/96 acabou com a conversão. Súmula 521 perdeu eficácia. Súmula 693/STF: não cabe HC. Art. 50: pagar em 10 dias do trânsito, podendo parcelar. LEP 168: desconto entre 1/10 e 1/4 da remuneração. Lei 9.099, art. 76, §1º: multa única pode ser reduzida até a metade."
+},
+{
+"e": "Quanto aos sistemas de aplicação da pena no concurso de crimes:",
+"a": {
+"A": "O concurso formal próprio segue o cúmulo material.",
+"B": "Concurso material e formal impróprio: cúmulo material; concurso formal próprio e crime continuado: exasperação.",
+"C": "O crime continuado segue a absorção.",
+"D": "O concurso material segue a exasperação.",
+"E": "A absorção é a regra no CP."
+},
+"g": "B",
+"c": "Absorção: crimes falimentares (STJ, REsp 1.617.129)."
+},
+{
+"e": "Sobre o concurso material, assinale a correta.",
+"a": {
+"A": "Exige crimes idênticos.",
+"B": "Somam-se as penas; executa-se primeiro a reclusão; restritivas compatíveis cumprem-se simultaneamente, e as demais sucessivamente.",
+"C": "Executa-se primeiro a detenção.",
+"D": "A soma é sempre feita na sentença.",
+"E": "Há uma só conduta."
+},
+"g": "B",
+"c": "Art. 69. Homogêneo ou heterogêneo. Crimes em ações diferentes: soma na execução."
+},
+{
+"e": "No concurso formal próprio, a fração de aumento conforme o número de crimes é:",
+"a": {
+"A": "2 crimes: 1/6; 3: 1/5; 4: 1/4; 5: 1/3; 6 ou mais: 1/2.",
+"B": "sempre 1/6.",
+"C": "2 crimes: 1/3; 3: 1/2.",
+"D": "até 2/3 com 7 crimes.",
+"E": "até o triplo."
+},
+"g": "A",
+"c": "Formal próprio: aumento de 1/6 até a metade. Impróprio (desígnios autônomos, crimes dolosos): soma. O CP adota a teoria objetiva (não exige unidade de desígnios)."
+},
+{
+"e": "Homicídio qualificado (12 anos) e lesão culposa (3 meses), numa só conduta. A pena final é:",
+"a": {
+"A": "14 anos, pela exasperação de 1/6.",
+"B": "12 anos e 3 meses, pelo concurso material benéfico (art. 70, parágrafo único).",
+"C": "12 anos, por absorção.",
+"D": "18 anos.",
+"E": "13 anos."
+},
+"g": "B",
+"c": "Se a exasperação der pena maior que a soma, aplica-se a soma. Vale também para o crime continuado."
+},
+{
+"e": "Sobre o crime continuado, assinale a correta.",
+"a": {
+"A": "Para STF e STJ, basta crimes com características comuns, como roubo e extorsão.",
+"B": "Exige crimes da mesma espécie (mesmo tipo, mesmo bem jurídico, para STF e STJ), intervalo em regra de até 30 dias, mesma cidade ou contíguas, modo semelhante e unidade de desígnio (teoria mista).",
+"C": "Dispensa unidade de desígnio para STF e STJ.",
+"D": "A habitualidade criminosa é crime continuado.",
+"E": "A fração máxima no continuado simples é 1/2."
+},
+"g": "B",
+"c": "Natureza: ficção jurídica para a pena. Súmula 659/STJ: 1/6 (2), 1/5 (3), 1/4 (4), 1/3 (5), 1/2 (6), 2/3 (7 ou mais)."
+},
+{
+"e": "Sobre o crime continuado específico (art. 71, parágrafo único) e a suspensão do processo, assinale a correta.",
+"a": {
+"A": "Aplica-se a crimes culposos.",
+"B": "Exige crimes dolosos, contra vítimas diferentes, com violência ou grave ameaça, e permite aumento até o triplo (STF: de 1/6 até o triplo); não cabe sursis processual se a pena mínima mais 1/6 superar 1 ano (Súmula 723).",
+"C": "Permite aumento até 2/3.",
+"D": "Afasta o concurso material benéfico.",
+"E": "Cabe sursis processual qualquer que seja o aumento."
+},
+"g": "B",
+"c": "Crime habitual: cada ato isolado é irrelevante; no continuado, cada ato é crime."
+}
+],
+"5": [
+{
+"e": "Sobre as penas restritivas de direitos, assinale a correta.",
+"a": {
+"A": "São cominadas diretamente nos tipos do CP.",
+"B": "São autônomas e substitutivas (art. 44); o recolhimento domiciliar foi vetado no CP, mas existe na Lei 9.605/98.",
+"C": "Podem ser cumuladas com a privativa após a substituição, em regra.",
+"D": "O art. 28 da Lei de Drogas é exemplo de cumulação com prisão.",
+"E": "Todas têm a duração da pena substituída, inclusive a prestação pecuniária."
+},
+"g": "B",
+"c": "Exceções na lei especial: art. 28 da Lei de Drogas (PRD como preceito secundário) e art. 302 do CTB (detenção + suspensão da CNH). Art. 55: mesma duração, salvo a PSC (art. 46, §4º); as patrimoniais não têm duração."
+},
+{
+"e": "Admite substituição por restritiva de direitos:",
+"a": {
+"A": "roubo com simulação de arma, pena de 4 anos.",
+"B": "crime culposo com pena de 6 anos, ainda que com violência à pessoa.",
+"C": "crime doloso com grave ameaça e pena de 3 anos, fora do JECrim.",
+"D": "lesão corporal em violência doméstica contra a mulher.",
+"E": "crime militar."
+},
+"g": "B",
+"c": "Art. 44, I: doloso, até 4 anos e sem violência ou grave ameaça; culposo, qualquer pena. Tema 1.171/STJ: simulação de arma impede. Maria da Penha: violência à pessoa, sem substituição (art. 17 veda cesta básica e multa isolada). STF: não há substituição em crime militar."
+},
+{
+"e": "Sobre os requisitos subjetivos da substituição, assinale a correta.",
+"a": {
+"A": "O reincidente em crime doloso nunca pode ter substituição.",
+"B": "O reincidente em crime doloso pode, se a medida for socialmente recomendável e a reincidência não for no mesmo crime (art. 44, §3º).",
+"C": "A reincidência específica permite a substituição.",
+"D": "Os antecedentes não interessam.",
+"E": "No concurso material, considera-se a soma das penas."
+},
+"g": "B",
+"c": "Princípio da suficiência (art. 44, III). Concurso formal e continuado: pena final; concurso material: cada crime separado. Tráfico privilegiado: a vedação foi suspensa pela Resolução 5/2012 do Senado (HC 97.256)."
+},
+{
+"e": "Condenação a 2 anos. A substituição pode ser feita por:",
+"a": {
+"A": "só multa.",
+"B": "uma restritiva de direitos e multa, ou duas restritivas de direitos.",
+"C": "uma só restritiva de direitos.",
+"D": "multa ou uma restritiva.",
+"E": "três restritivas."
+},
+"g": "B",
+"c": "Art. 44, §2º: até 1 ano, multa ou uma PRD; acima de 1 ano, PRD + multa ou duas PRDs."
+},
+{
+"e": "Pena de 1 ano e 11 meses de reclusão substituída. O condenado cumpre 1 ano, 10 meses e 27 dias e descumpre sem justificativa. Deve cumprir:",
+"a": {
+"A": "3 dias de reclusão.",
+"B": "30 dias de reclusão, pelo saldo mínimo do art. 44, §4º.",
+"C": "a pena inteira.",
+"D": "nada.",
+"E": "metade da pena."
+},
+"g": "B",
+"c": "A reconversão é incidente da execução, com contraditório. O saldo mínimo de 30 dias não vale para prisão simples. Na prestação pecuniária paga pela metade, aplica-se a proporção."
+},
+{
+"e": "Sobre a reconversão facultativa (art. 44, §5º), assinale a correta.",
+"a": {
+"A": "Qualquer nova condenação obriga a reconverter.",
+"B": "Sobrevindo condenação a pena privativa por outro crime, o juiz da execução pode manter a PRD se for possível cumpri-la; condenação só a multa ou por contravenção não gera reconversão.",
+"C": "Condenação por contravenção obriga a reconverter.",
+"D": "PSC e regime fechado podem ser cumpridos juntos.",
+"E": "Quem decide é o juiz da nova condenação."
+},
+"g": "B",
+"c": "PRD executa-se após o trânsito em julgado (LEP 147)."
+},
+{
+"e": "Sobre a prestação pecuniária, assinale a correta.",
+"a": {
+"A": "Vai ao Fundo Penitenciário, como a multa.",
+"B": "É paga à vítima, dependentes ou entidade com destinação social, de 1 a 360 salários mínimos, e é deduzida da reparação civil se coincidirem os beneficiários.",
+"C": "Depende da anuência da vítima.",
+"D": "Deve ser sempre em dinheiro, sem exceção.",
+"E": "É efeito da condenação, como a reparação do dano."
+},
+"g": "B",
+"c": "Art. 45, §§1º e 2º. Com aceitação do beneficiário, pode ser prestação de outra natureza. Multa: dias-multa e Fundo Penitenciário."
+},
+{
+"e": "Sobre a perda de bens e valores, assinale a correta.",
+"a": {
+"A": "Recai sobre o patrimônio ilícito do condenado.",
+"B": "Recai sobre o patrimônio lícito, vai ao Funpen, tem teto no maior valor entre prejuízo e proveito, não se aplica a contravenções e não passa aos herdeiros.",
+"C": "É inconstitucional por ser confisco.",
+"D": "Não pode ser cumulada com o confisco.",
+"E": "Pode ser cobrada dos herdeiros."
+},
+"g": "B",
+"c": "Art. 45, §3º. Prevista no art. 5º, XLVI, 'b', da CF. Confisco (art. 91) é efeito da condenação e recai sobre bens ilícitos; podem ser cumulados."
+},
+{
+"e": "Sobre a prestação de serviços à comunidade, assinale a correta.",
+"a": {
+"A": "Aplica-se a penas de até 6 meses.",
+"B": "Aplica-se a condenações acima de 6 meses; 1 hora de tarefa equivale a 1 dia de pena; acima de 1 ano, pode ser cumprida em menos tempo, nunca menos da metade.",
+"C": "Pode ser cumprida em igreja.",
+"D": "É trabalho forçado e inconstitucional.",
+"E": "O juiz da sentença escolhe a entidade."
+},
+"g": "B",
+"c": "Art. 46. Tarefas gratuitas, conforme aptidão, sem vínculo. O juiz da execução escolhe a entidade (LEP 149); começa no primeiro comparecimento. Limitação de fim de semana: 5 horas aos sábados e domingos em casa de albergado (art. 48). Interdições: art. 47 (inclui proibição de inscrever-se em concurso)."
+}
+],
+"6": [
+{
+"e": "Sobre a Parte Especial do CP, assinale a correta.",
+"a": {
+"A": "Não contém nenhuma regra geral.",
+"B": "Contém regras gerais, como o conceito de funcionário público (art. 327) e de casa (art. 150, §4º), e historicamente surgiu antes da Parte Geral.",
+"C": "A Parte Geral não se aplica às leis especiais.",
+"D": "O art. 33 da Lei de Drogas tem rubrica 'tráfico de drogas'.",
+"E": "A Parte Especial organiza-se por gravidade da pena."
+},
+"g": "B",
+"c": "Organiza-se pelo bem jurídico, em títulos, capítulos e seções, seguindo o Código Rocco (visão individualista: começa pela pessoa). Nomen iuris vem na rubrica marginal; a legislação especial costuma não ter."
+},
+{
+"e": "Sobre os crimes contra a vida, assinale a correta.",
+"a": {
+"A": "Todos são da competência do júri.",
+"B": "A ação é pública incondicionada; o júri julga os dolosos contra a vida, mas não a participação em automutilação nem o homicídio culposo.",
+"C": "O genocídio é crime contra a vida, julgado pelo júri.",
+"D": "Matar o Presidente da República é hoje crime contra a segurança nacional, julgado por juiz singular.",
+"E": "O homicídio simples admite ANPP."
+},
+"g": "B",
+"c": "Automutilação não é crime contra a vida. Genocídio: crime contra a humanidade, exige intenção de destruir grupo (Lei 2.889/56). O art. 29 da Lei 7.170/83 não existe mais: é homicídio, no júri. Homicídio simples é de elevado potencial ofensivo."
+},
+{
+"e": "Sobre o homicídio simples e a Lei dos Crimes Hediondos, assinale a correta.",
+"a": {
+"A": "O homicídio simples é sempre hediondo.",
+"B": "O homicídio simples só é hediondo se praticado em atividade típica de grupo de extermínio, ainda que por um só agente; o qualificado é hediondo qualquer que seja a qualificadora.",
+"C": "O homicídio privilegiado é hediondo.",
+"D": "Só o homicídio qualificado por motivo torpe é hediondo.",
+"E": "O homicídio entrou na lei em 1990."
+},
+"g": "B",
+"c": "Art. 1º, I, da Lei 8.072/90 (homicídio incluído em 1994). Privilegiado não é hediondo por falta de previsão."
+},
+{
+"e": "Para o STF, a transmissão dolosa do vírus HIV:",
+"a": {
+"A": "configura homicídio consumado ou tentado.",
+"B": "não configura homicídio; pode ser perigo de contágio venéreo (art. 130) ou lesão corporal gravíssima por enfermidade incurável.",
+"C": "é atípica.",
+"D": "é sempre tentativa de homicídio.",
+"E": "é crime contra a saúde pública."
+},
+"g": "B",
+"c": "Já a transmissão dolosa de Covid a pessoa vulnerável, causando morte, pode ser homicídio, segundo a apostila. O homicídio é de forma livre: admite até meios psicológicos e omissão (art. 13, §2º)."
+},
+{
+"e": "Sobre o homicídio, assinale a correta.",
+"a": {
+"A": "Matar pessoa já morta é homicídio tentado.",
+"B": "Consuma-se com a morte encefálica; é material, instantâneo e admite tentativa; matar pessoa já morta é crime impossível.",
+"C": "Exige finalidade específica.",
+"D": "Protege só a vida viável.",
+"E": "Se um xifópago não quiser matar e o outro matar, ambos respondem."
+},
+"g": "B",
+"c": "Lei 9.434/97, art. 3º. Prova: exame necroscópico. Bem jurídico: vida humana extrauterina, independentemente da viabilidade (docimasia). Xifópagos: se um não quer, ambos são absolvidos."
+},
+{
+"e": "Sobre o homicídio privilegiado (art. 121, §1º), assinale a correta.",
+"a": {
+"A": "É qualificadora.",
+"B": "É causa de diminuição de 1/6 a 1/3; reconhecido pelos jurados, o juiz deve aplicá-lo; não se comunica ao coautor.",
+"C": "Comunica-se ao pistoleiro contratado pelo pai que age por relevante valor moral.",
+"D": "É crime hediondo.",
+"E": "A redução é sempre de metade."
+},
+"g": "B",
+"c": "Art. 483, §3º, I, do CPP. Circunstância subjetiva: art. 30 do CP."
+},
+{
+"e": "Matar o estuprador da própria filha caracteriza, em tese, homicídio privilegiado por:",
+"a": {
+"A": "relevante valor social.",
+"B": "relevante valor moral.",
+"C": "domínio de violenta emoção, sempre.",
+"D": "legítima defesa.",
+"E": "motivo torpe."
+},
+"g": "B",
+"c": "Valor moral = interesse particular. Valor social = interesse coletivo (matar o traidor da pátria). A eutanásia também é homicídio privilegiado (relevante valor moral), pois o consentimento é irrelevante."
+},
+{
+"e": "Associe corretamente:",
+"a": {
+"A": "Ortotanásia: morte lenta adiada pela intervenção médica.",
+"B": "Distanásia (obstinação terapêutica): o médico tenta tudo e não há crime; mistanásia (eutanásia social): morte precoce e miserável por descaso ou maldade.",
+"C": "Eutanásia em sentido estrito: conduta omissiva.",
+"D": "Mistanásia é sempre homicídio culposo.",
+"E": "O Código de Ética Médica permite abreviar a vida a pedido do paciente."
+},
+"g": "B",
+"c": "Ortotanásia: por omissão, sem medidas inúteis (art. 41 do CEM); o médico não pode abreviar a vida. Eutanásia estrita: ação."
+},
+{
+"e": "Diferença entre o privilégio do domínio de violenta emoção (art. 121, §1º) e a atenuante do art. 65, III, 'c':",
+"a": {
+"A": "São idênticos e podem ser aplicados juntos.",
+"B": "O privilégio exige DOMÍNIO da emoção, injusta provocação da vítima e reação logo em seguida; a atenuante exige mera INFLUÊNCIA, ato injusto da vítima, a qualquer tempo, e não se aplica junto com o privilégio.",
+"C": "A atenuante só vale para homicídio.",
+"D": "O privilégio dispensa reação imediata.",
+"E": "Agressão injusta da vítima gera privilégio."
+},
+"g": "B",
+"c": "Se houver agressão injusta (não mera provocação), o caso é de legítima defesa."
+}
+],
+"7": [
+{
+"e": "Sobre o homicídio mercenário (paga ou promessa de recompensa), assinale a correta.",
+"a": {
+"A": "A qualificadora só incide se a promessa for cumprida.",
+"B": "É crime de concurso necessário; a qualificadora alcança o executor e, por ser subjetiva, não se comunica automaticamente ao mandante, que pode até ser privilegiado.",
+"C": "A vantagem deve ser sempre em dinheiro.",
+"D": "Paga é vantagem ajustada para depois do crime.",
+"E": "A qualificadora é objetiva e se comunica."
+},
+"g": "B",
+"c": "Paga: antes do crime; promessa: depois, mesmo se não cumprida. Interpretação analógica (intra legem): 'ou outro motivo torpe'. Motivação: cupidez."
+},
+{
+"e": "Sobre os motivos torpe e fútil, assinale a correta.",
+"a": {
+"A": "A vingança é sempre motivo torpe.",
+"B": "O motivo fútil é pequeno e desproporcional (gera perplexidade); o torpe é vil (gera repugnância); para o STJ, a ausência de motivo não equivale ao motivo fútil.",
+"C": "O ciúme é sempre motivo fútil.",
+"D": "A ausência de motivo é motivo fútil para o STJ.",
+"E": "Ambos são qualificadoras objetivas."
+},
+"g": "B",
+"c": "Vingança e ciúme dependem do caso (análise dos jurados). Exemplos de fútil: cerveja quente, briga de trânsito, futebol. Ambos são subjetivos."
+},
+{
+"e": "Sobre os meios do inciso III, assinale a correta.",
+"a": {
+"A": "O perigo comum precisa ser efetivamente causado.",
+"B": "Basta que do meio POSSA resultar perigo comum; se ele ocorrer de fato, há concurso com o crime de perigo comum; o dano qualificado por fogo ou explosivo é absorvido.",
+"C": "Veneno é sempre meio insidioso.",
+"D": "Venefício é o homicídio por fogo.",
+"E": "Esganadura usa o peso da própria vítima."
+},
+"g": "B",
+"c": "Veneno pode ser insidioso, cruel ou de perigo comum (exame toxicológico). Estrangulamento: instrumento puxado pela força; enforcamento: peso da vítima; esganadura: o corpo do agente. Sufocação, afogamento, soterramento, imprensamento, confinamento."
+},
+{
+"e": "Diferença entre homicídio qualificado pela tortura e tortura qualificada pela morte:",
+"a": {
+"A": "Ambos são julgados pelo júri.",
+"B": "No homicídio, o dolo é de matar e a tortura é o meio (hediondo, júri); na tortura com morte, há dolo de torturar e culpa na morte (preterdoloso, equiparado a hediondo, juiz singular).",
+"C": "A tortura qualificada pela morte é hediondo e vai ao júri.",
+"D": "Não há diferença de elemento subjetivo.",
+"E": "O homicídio qualificado pela tortura é preterdoloso."
+},
+"g": "B",
+"c": "Lei 9.455/97, art. 1º, §3º. Tortura é o meio cruel por excelência."
+},
+{
+"e": "Sobre o inciso IV (traição, emboscada, dissimulação), assinale a correta.",
+"a": {
+"A": "Na traição, a confiança da vítima é falsa.",
+"B": "Na traição, a confiança é verdadeira (crime próprio de quem a recebe); na dissimulação, a confiança é falsa e criada pelo agente; emboscada é a tocaia.",
+"C": "Estar armado contra vítima desarmada sempre qualifica.",
+"D": "A traição exige força física.",
+"E": "A emboscada só existe na zona rural."
+},
+"g": "B",
+"c": "Traição moral: dizer ao amigo cego que o sinal fechou. Dissimulação material (farda falsa) ou moral (conversa fraudulenta). Superioridade de armas ou numérica depende do caso."
+},
+{
+"e": "O agente mata a vítima para estuprar a esposa dela, mas desiste do estupro. Responde por:",
+"a": {
+"A": "homicídio simples.",
+"B": "homicídio qualificado pela conexão teleológica (inc. V), pois basta a finalidade.",
+"C": "latrocínio.",
+"D": "homicídio qualificado pela conexão ocasional.",
+"E": "estupro tentado apenas."
+},
+"g": "B",
+"c": "Se praticar os dois, concurso material. Consequencial: matar para ocultação, impunidade ou vantagem (matar a testemunha). Ocasional (aproveitar a facilidade) não qualifica. Contravenção não entra. Latrocínio é crime autônomo pela especialidade."
+},
+{
+"e": "Sobre o homicídio funcional (inc. VII), assinale a correta.",
+"a": {
+"A": "Protege policiais legislativos da Câmara e do Senado.",
+"B": "Protege guardas municipais (art. 144, §8º) e, na alínea 'b' (Lei 15.134/25), membros do Judiciário, MP, Defensoria, Advocacia Pública e oficiais de justiça, abrangendo parentes por afinidade.",
+"C": "Incide se a vítima é delegado aposentado morto por investigação antiga.",
+"D": "Na alínea 'a', abrange parentes por afinidade.",
+"E": "Incide em qualquer morte de policial, mesmo sem relação com a função."
+},
+"g": "B",
+"c": "Alínea 'a': só parente consanguíneo até o 3º grau (filho adotivo não, por vedação à analogia in malam partem). Exige exercício da função ou razão dela, e a vítima na ativa. Advogados públicos municipais não estão nos arts. 131 e 132."
+},
+{
+"e": "Sobre a qualificadora da arma de fogo de uso restrito ou proibido (inc. VIII), assinale a correta.",
+"a": {
+"A": "Arma de uso permitido também qualifica.",
+"B": "É objetiva (meio de execução), comunica-se aos coautores, admite homicídio híbrido e incide mesmo se a arma for legal e com porte.",
+"C": "Foi sancionada sem veto.",
+"D": "É subjetiva.",
+"E": "Não incide se o autor é policial com porte."
+},
+"g": "B",
+"c": "Pacote Anticrime; veto derrubado. Conceito no Decreto 10.030/19."
+},
+{
+"e": "Qual qualificadora do homicídio tem natureza OBJETIVA e permite homicídio privilegiado-qualificado?",
+"a": {
+"A": "Motivo torpe.",
+"B": "Motivo fútil.",
+"C": "Emprego de veneno.",
+"D": "Paga ou promessa de recompensa.",
+"E": "Conexão teleológica."
+},
+"g": "C",
+"c": "Meios e modos de execução (incisos III, IV e VIII) são objetivos e compatíveis com o privilégio, que é subjetivo. Motivos e conexão são subjetivos."
+}
+],
+"8": [
+{
+"e": "Sobre a qualificadora do homicídio contra menor de 14 anos (inc. IX, Lei Henry Borel), assinale a correta.",
+"a": {
+"A": "É subjetiva e exige violência doméstica.",
+"B": "É objetiva, exige que o agente conheça a idade e independe de parentesco; aumenta 2/3 se o autor tem autoridade sobre a vítima ou se o crime ocorre em escola de educação básica.",
+"C": "Cumula-se com o aumento de 1/3 do §4º pela idade.",
+"D": "Exige coabitação.",
+"E": "Aplica-se mesmo sem o agente saber a idade."
+},
+"g": "B",
+"c": "§2º-B: +1/3 a 1/2 (deficiência ou doença que aumente a vulnerabilidade); +2/3 (ascendente, padrasto, tio, tutor, empregador etc.); +2/3 (educação básica). Depois da lei, o aumento de 1/3 do §4º vale só para maior de 60 anos."
+},
+{
+"e": "Sobre a qualificadora do inciso X (dependências de instituição de ensino, Lei 15.159/25), assinale a correta.",
+"a": {
+"A": "Só vale para escolas públicas de ensino básico.",
+"B": "Vale para instituição pública ou privada de qualquer grau, qualquer vítima e qualquer local dentro das dependências; aumenta 2/3 se o autor é professor ou funcionário.",
+"C": "Exige que o autor seja aluno.",
+"D": "É subjetiva.",
+"E": "Exige crime dentro da sala de aula."
+},
+"g": "B",
+"c": "Menor de 14 em escola básica: inciso IX + majorante do §2º-B, III. Menor de 14 em universidade: incisos IX e X."
+},
+{
+"e": "Sobre o homicídio híbrido (privilegiado-qualificado), assinale a correta.",
+"a": {
+"A": "É hediondo para o STJ.",
+"B": "Só é possível com qualificadora objetiva; reconhecido o privilégio, nem se quesitam as qualificadoras subjetivas; para o STJ, não é hediondo.",
+"C": "Admite qualificadora de motivo torpe.",
+"D": "As qualificadoras são votadas antes do privilégio.",
+"E": "Não é julgado pelo júri."
+},
+"g": "B",
+"c": "Exemplo: relevante valor moral + meio cruel."
+},
+{
+"e": "Sobre parentesco e premeditação no homicídio, assinale a correta.",
+"a": {
+"A": "O parentesco sempre qualifica o homicídio.",
+"B": "O parentesco é agravante genérica (art. 61, II, 'e'); a premeditação não qualifica, mas pode elevar a pena-base, não automaticamente (Tema 1.318/STJ).",
+"C": "A premeditação é qualificadora.",
+"D": "Uxoricídio é matar o marido.",
+"E": "Fratricídio é matar o pai."
+},
+"g": "B",
+"c": "Parricídio (pai), matricídio (mãe), filicídio (filho), fratricídio (irmão), uxoricídio (esposa), conjugicídio (marido)."
+},
+{
+"e": "Sobre o §6º do art. 121 e o homicídio ultraviolento (§2º-D), assinale a correta.",
+"a": {
+"A": "Basta o crime ser cometido por miliciano para incidir o §6º.",
+"B": "O §6º aumenta de 1/3 até a metade se o crime é de milícia privada sob pretexto de serviço de segurança ou de grupo de extermínio; o §2º-D exige integrante de organização ultraviolenta, milícia ou grupo paramilitar atuando no contexto do domínio social estruturado.",
+"C": "O §2º-D exige concurso de pessoas.",
+"D": "O homicídio ultraviolento não vai ao júri.",
+"E": "O §2º-D vale para homicídio culposo."
+},
+"g": "B",
+"c": "Lei Antifacção (Lei 15.358/26). Exemplo: matar o líder comunitário para intimidar a comunidade. Juízo colegiado só até a pronúncia; o julgamento é do júri."
+},
+{
+"e": "Sobre o homicídio culposo, assinale a correta.",
+"a": {
+"A": "A pena maior do homicídio culposo no trânsito (CTB) é inconstitucional.",
+"B": "É de médio potencial ofensivo; a pena maior no CTB é constitucional (RE 428.864); aumenta 1/3 por inobservância de regra técnica, omissão de socorro, não procurar diminuir as consequências ou fuga ao flagrante.",
+"C": "A majorante da omissão de socorro incide mesmo se a morte foi instantânea e inquestionável.",
+"D": "Inobservância de regra técnica é o mesmo que imperícia.",
+"E": "É tipo penal fechado."
+},
+"g": "B",
+"c": "Regra técnica: o profissional sabe, mas não observa (médico que não higieniza as mãos). Imperícia: falta de conhecimento. Não incide a majorante se o agente não podia socorrer ou se a morte era evidente."
+},
+{
+"e": "Sobre o perdão judicial no homicídio culposo, assinale a correta.",
+"a": {
+"A": "Cabe também no homicídio doloso.",
+"B": "Cabe quando as consequências atingem o agente de forma tão grave que a pena se torna desnecessária; a sentença é declaratória da extinção da punibilidade, sem efeito condenatório (Súmula 18/STJ); aplica-se também ao homicídio culposo no trânsito.",
+"C": "A sentença é condenatória e gera reincidência.",
+"D": "Pode ser concedido sem previsão legal.",
+"E": "Não se aplica ao CTB."
+},
+"g": "B",
+"c": "Art. 121, §5º; art. 107, IX. Exemplo: pai que esquece o filho no carro."
+},
+{
+"e": "Sobre o feminicídio (art. 121-A), assinale a correta.",
+"a": {
+"A": "Basta a violência doméstica para configurá-lo.",
+"B": "É crime autônomo desde a Lei 14.994/24 (pena de 20 a 40 anos), exige razões da condição do sexo feminino e, negadas pelos jurados, desclassifica-se para homicídio.",
+"C": "Só um homem pode ser sujeito ativo.",
+"D": "Admite a forma privilegiada.",
+"E": "O homem pode ser vítima."
+},
+"g": "B",
+"c": "Irmão que mata a irmã pela herança: homicídio por motivo torpe, não feminicídio. Menosprezo ou discriminação não exige violência doméstica. Crime comum quanto ao autor. Sem forma privilegiada (falta previsão). Femicídio = qualquer morte de mulher (art. 121)."
+},
+{
+"e": "Sobre o feminicídio, assinale a correta.",
+"a": {
+"A": "As razões de gênero não se comunicam ao coautor.",
+"B": "As razões de gênero, por serem elementares, comunicam-se ao coautor que as conhece (§3º); se a vítima estava grávida e o agente sabia, responde por feminicídio majorado e aborto (art. 125) em concurso formal impróprio.",
+"C": "O descumprimento de medida protetiva gera concurso com o art. 24-A da Lei Maria da Penha.",
+"D": "A presença virtual do filho não majora a pena.",
+"E": "A majorante da gestação dispensa o conhecimento do agente."
+},
+"g": "B",
+"c": "§2º: +1/3 a 1/2 (gestação ou 3 meses pós-parto; vítima vulnerável; presença física ou virtual de descendente ou ascendente; descumprimento de MPU, que absorve o art. 24-A; incisos III, IV e VIII do art. 121, §2º). Feminicídio político: IDC 24 (Marielle Franco)."
+}
+]
+}
+}
