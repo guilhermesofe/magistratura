@@ -8,9 +8,9 @@ import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRigh
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
-import { itemFilaPorId, lerPreferencia } from "../db";
+import { itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
 import ObraEm3D from "./ObraEm3D";
-import { cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import { CHAVE_FIOS, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
 import { ancorar, type Ancora, type PaginaTexto } from "../ancoras";
@@ -170,6 +170,24 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   const [notas, setNotas] = useState<NotaPdf[]>([]);
   const [ancoras, setAncoras] = useState<Ancora[]>([]);
   const [obras3d, setObras3d] = useState<Record<string, { galeria: string; obra: string }>>({});
+  // Números das obras ligados por fio a trechos da apostila
+  const [fios, setFios] = useState<FiosPorObra>({});
+  const [ligando, setLigando] = useState<{ chave: string; n: number; p: [number, number, number] } | null>(null);
+  useEffect(() => { lerPreferencia(CHAVE_FIOS).then((v) => setFios(JSON.parse(v ?? "{}"))).catch(() => {}); }, []);
+  const guardarFios = (f: FiosPorObra) => { setFios(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); };
+  const ligar = (pagina: number, x: number, y: number) => {
+    if (!ligando) return;
+    const novo: FioObra = { n: ligando.n, p: ligando.p, arquivo: arquivo.arquivo, pagina, x, y };
+    guardarFios({ ...fios, [ligando.chave]: [...(fios[ligando.chave] ?? []), novo] });
+    setLigando(null);
+  };
+  const tirarFio = (chave: string, n: number) => guardarFios({ ...fios, [chave]: (fios[chave] ?? []).filter((f) => f.n !== n) });
+  useEffect(() => {
+    if (!ligando) return;
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setLigando(null); };
+    window.addEventListener("keydown", esc); return () => window.removeEventListener("keydown", esc);
+  }, [ligando]);
+  const conteudo = useRef<HTMLDivElement>(null);
   useEffect(() => {
     listarNotasPdf(arquivo.arquivo).then(setNotas).catch(() => setNotas([]));
   }, [arquivo.arquivo]);
@@ -456,16 +474,25 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
           })}
         </div>
       )}
+      {ligando && (
+        <div className="flex items-center gap-3 border-b border-line bg-[#fff8dc] px-4 py-2 text-[13px]">
+          <span className="grid h-5 w-5 place-items-center rounded-full text-[11px] font-bold text-white" style={{ background: corDaObra(ligando.chave) }}>{ligando.n}</span>
+          Clique no trecho da apostila que este número explica.
+          <button onClick={() => setLigando(null)} className="ml-auto text-ink-3 hover:text-ink">Cancelar (Esc)</button>
+        </div>
+      )}
       <div ref={rolagem} className="flex-1 overflow-auto">
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
-          <div className={`flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${notas.length && notasVisiveis ? "lg:pr-[300px]" : ""}`}>
+          <div ref={conteudo} className={`relative flex w-max min-w-full flex-col items-center gap-4 px-4 py-6 ${notas.length && notasVisiveis ? "lg:pr-[300px]" : ""}`}>
+            <Fios raiz={conteudo} fios={fios} arquivo={arquivo.arquivo} />
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
                 notas={notas.filter((n) => n.pagina === i + 1)} onNota={gravarNota} onApagarNota={apagarNota}
-                ancoras={ancoras.filter((a) => a.pagina === i + 1)} recolhidos={recolhidos} obras3d={obras3d}
+                ancoras={ancoras.filter((a) => a.pagina === i + 1)} recolhidos={recolhidos} obras3d={obras3d} fios={fios} arquivoNome={arquivo.arquivo} ligando={!!ligando} onLigar={ligar} onTirarFio={tirarFio}
+                onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })}
                 notasVisiveis={notasVisiveis} onCitar={(inserir) => setEscolhendo({ modo: "citar", inserir })} onAbrirCitacao={onAbrir} />
             ))}
           </div>
@@ -479,8 +506,11 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   );
 }
 
-function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, obras3d, notasVisiveis, onCitar, onAbrirCitacao }: {
+function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, obras3d, fios, arquivoNome, ligando, onLigar, onTirarFio, onNovoNumero, notasVisiveis, onCitar, onAbrirCitacao }: {
   obras3d: Record<string, { galeria: string; obra: string }>;
+  fios: FiosPorObra; arquivoNome: string; ligando: boolean;
+  onLigar: (pagina: number, x: number, y: number) => void; onTirarFio: (chave: string, n: number) => void;
+  onNovoNumero: (chave: string, p: [number, number, number]) => void;
   doc: PDFDocumentProxy;
   numero: number;
   escala: number;
@@ -566,8 +596,9 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
     <div
       ref={caixa}
       data-pagina={numero}
-      className={`relative shrink-0 bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] ${ferramenta.tipo === "marcar" || ferramenta.tipo === "seta" ? "cursor-crosshair select-none" : ferramenta.tipo === "nota" ? "cursor-copy" : ""}`}
+      className={`relative shrink-0 bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] ${ligando ? "cursor-crosshair " : ""}${ferramenta.tipo === "marcar" || ferramenta.tipo === "seta" ? "cursor-crosshair select-none" : ferramenta.tipo === "nota" ? "cursor-copy" : ""}`}
       onPointerDown={(ev) => {
+        if (ligando) { const p = relativo(ev); onLigar(numero, p.x, p.y); return; }
         if (ferramenta.tipo === "nota" && ev.target === ev.currentTarget || (ferramenta.tipo === "nota" && (ev.target as HTMLElement).tagName === "CANVAS")) {
           const p = relativo(ev); setRascunho({ x: p.x, y: p.y }); return;
         }
@@ -601,10 +632,19 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
           <button onClick={() => setEditandoNota(n.id)} className="float-right ml-2 flex items-center gap-1 rounded border border-brass/50 px-1.5 py-0.5 text-[11.5px] text-ink-2 hover:bg-brass/15 hover:text-ink">
             <Pencil size={11} /> Editar
           </button>
-          {obras3d[cabecalho(n.texto)] && <div className="clear-both mb-2 pt-1"><ObraEm3D {...obras3d[cabecalho(n.texto)]} /></div>}
+          {obras3d[cabecalho(n.texto)] && (() => {
+            const o = obras3d[cabecalho(n.texto)], ch = chaveObra(o.galeria, o.obra);
+            return <div className="clear-both mb-2 pt-1"><ObraEm3D {...o} chave={ch} cor={corDaObra(ch)} numeros={fios[ch] ?? []} onNovoNumero={(p) => onNovoNumero(ch, p)} /></div>;
+          })()}
           <TextoDaNota texto={n.texto} onAbrirCitacao={onAbrirCitacao} />
         </div>
       ))}
+      {Object.entries(fios).flatMap(([ch, l]) => l.filter((f) => f.arquivo === arquivoNome && f.pagina === numero).map((f) => (
+        <button key={`${ch}|${f.n}`} data-fio-alvo={`${ch}|${f.n}`} title="Número da obra (clique para tirar)"
+          onPointerDown={(e) => e.stopPropagation()} onClick={() => { if (confirm(`Tirar o número ${f.n} desta obra?`)) onTirarFio(ch, f.n); }}
+          className="absolute z-20 grid h-[16px] w-[16px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white text-[9.5px] font-bold text-white shadow"
+          style={{ left: `${f.x * 100}%`, top: `${f.y * 100}%`, background: corDaObra(ch) }}>{f.n}</button>
+      )))}
       {rascunho && (
         <NotaNaPagina nota={{ id: 0, arquivo: "", pagina: numero, x: rascunho.x, y: rascunho.y, texto: "", alterado_em: "" }} novo
           visivel={notasVisiveis} onCitar={onCitar} onAbrirCitacao={onAbrirCitacao}
@@ -795,5 +835,34 @@ function SeletorApostila({ atual, citar, onEscolher, onFechar }: {
         </form>
       </div>
     </div>
+  );
+}
+
+/** Fios finos e curvos: de cada número na obra (margem) ao trecho da apostila. Redesenha a cada quadro (rolagem, giro da obra). */
+function Fios({ raiz, fios, arquivo }: { raiz: React.RefObject<HTMLDivElement | null>; fios: FiosPorObra; arquivo: string }) {
+  const svg = useRef<SVGSVGElement>(null);
+  useEffect(() => {
+    let q = 0;
+    const lista = Object.entries(fios).flatMap(([ch, l]) => l.filter((f) => f.arquivo === arquivo).map((f) => ({ id: `${ch}|${f.n}`, cor: corDaObra(ch) })));
+    const passo = () => {
+      q = requestAnimationFrame(passo);
+      const r = raiz.current, s = svg.current; if (!r || !s) return;
+      const b = r.getBoundingClientRect();
+      for (const f of lista) {
+        const path = s.querySelector<SVGPathElement>(`path[data-id="${CSS.escape(f.id)}"]`); if (!path) continue;
+        const a = r.querySelector(`[data-fio-num="${CSS.escape(f.id)}"]`) as HTMLElement | null, z = r.querySelector(`[data-fio-alvo="${CSS.escape(f.id)}"]`) as HTMLElement | null;
+        if (!a || !z || a.style.display === "none") { path.setAttribute("d", ""); continue; }
+        const ra = a.getBoundingClientRect(), rz = z.getBoundingClientRect();
+        path.setAttribute("d", caminhoDoFio({ x: ra.left + ra.width / 2 - b.left, y: ra.top + ra.height / 2 - b.top }, { x: rz.left + rz.width / 2 - b.left, y: rz.top + rz.height / 2 - b.top }));
+      }
+    };
+    passo();
+    return () => cancelAnimationFrame(q);
+  }, [fios, arquivo, raiz]);
+  const lista = Object.entries(fios).flatMap(([ch, l]) => l.filter((f) => f.arquivo === arquivo).map((f) => ({ id: `${ch}|${f.n}`, cor: corDaObra(ch) })));
+  return (
+    <svg ref={svg} className="pointer-events-none absolute inset-0 z-30 h-full w-full overflow-visible">
+      {lista.map((f) => <path key={f.id} data-id={f.id} fill="none" stroke={f.cor} strokeWidth={1.3} strokeOpacity={0.85} strokeLinecap="round" />)}
+    </svg>
   );
 }

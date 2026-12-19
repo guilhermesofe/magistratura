@@ -37,3 +37,25 @@ export function cartoesDasObras(numeros: NumeroObra[], pav: PavilhaoNaApostila):
 
 /** 1ª linha do cartão: identifica a obra na nota gravada (para mostrar o 3D). */
 export const cabecalho = (texto: string) => texto.split("\n")[0];
+
+/** Número posto na obra (ponto 3D na peça) ligado por um fio a um trecho da apostila. */
+export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number }
+export type FiosPorObra = Record<string, FioObra[]>;
+export const CHAVE_FIOS = "obra.fios";
+export const chaveObra = (galeria: string, obra: string) => `${galeria}#${obra}`;
+
+const CORES_FIO = ["#c0392b", "#2e86c1", "#27ae60", "#8e44ad", "#d35400", "#16a085", "#b7950b", "#c2185b"];
+/** Cada obra tem a sua cor de fio (sempre a mesma), para os fios de obras diferentes não se confundirem. */
+export function corDaObra(chave: string) {
+  let h = 0;
+  for (const c of chave) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return CORES_FIO[h % CORES_FIO.length];
+}
+export const proximoNumero = (l: FioObra[] = []) => l.reduce((m, f) => Math.max(m, f.n), 0) + 1;
+
+/** Fio curvo e suave entre dois pontos da tela (sai na horizontal dos dois lados). */
+export function caminhoDoFio(a: { x: number; y: number }, b: { x: number; y: number }) {
+  const dx = Math.max(40, Math.abs(b.x - a.x) * 0.5);
+  const s = b.x < a.x ? -1 : 1;
+  return `M ${a.x} ${a.y} C ${a.x + s * dx} ${a.y}, ${b.x - s * dx} ${b.y}, ${b.x} ${b.y}`;
+}
