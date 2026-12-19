@@ -103,7 +103,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   const [modo, setModo] = useLembrado<"maquete" | "dentro">(`galeria.modo.${arquivo}`, "maquete");
   // atualizou caminhando: volta caminhando (a cena começa na maquete)
   useEffect(() => { if (pronto && modo === "dentro") api.current?.modo("dentro"); }, [pronto]);
-  const api = useRef<{ deslocar: (px: number) => void; modo: (m: "maquete" | "dentro") => void; marcar: (l: { numero: number; ponto: [number, number, number]; superficie?: boolean }[], atual: number) => void; focar: (p: [number, number, number] | null, dist?: number) => void } | null>(null);
+  const api = useRef<{ deslocar: (px: number) => void; modo: (m: "maquete" | "dentro") => void; marcar: (l: { numero: number; ponto: [number, number, number]; superficie?: boolean }[], atual: number) => void; focar: (p: [number, number, number] | null, dist?: number) => void; centro: () => [number, number, number] | undefined } | null>(null);
   // obra clicada (número da obra, ex.: "100"): os conceitos dela passam um a um
   const [obraAberta, setObraAberta] = useState<string | null>(null);
   const [apostila, setApostila] = useState<PdfDaBiblioteca | null>(null);
@@ -938,7 +938,7 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
       for (const [de, d] of raios) { rc.set(de, d); for (const h of rc.intersectObject(obraAtual, true)) { const dd = h.point.distanceTo(p); if (dd < dm) { dm = dd; melhor = h.point.clone(); } } }
       rc.far = Infinity; return melhor ?? p;
     };
-    api.current = { deslocar, modo: porModo, marcar: (lista, atual) => {
+    api.current = { deslocar, modo: porModo, centro: () => { if (!obraAtual) return undefined; const c = new THREE.Box3().setFromObject(obraAtual).getCenter(new THREE.Vector3()); return [c.x, c.y, c.z]; }, marcar: (lista, atual) => {
       limparMarcas();
       lista.forEach((m, k) => {
         const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texNumero(m.numero, k === atual), depthTest: false, transparent: true }));
@@ -1102,7 +1102,9 @@ export default function Loft({ arquivo, nome, onSair, m }: { arquivo: string; no
   // salva a lista inteira de conceitos desta obra (o que você escreveu, acrescentou ou retirou)
   const salvarConceitos = async (lista: Conceito[]) => {
     const n = obraAberta!, pav = daObra[0]?.pavilhao ?? pavilhoes[0] ?? "";
-    const nova = lista.map((c) => ({ ...c, id: `${n}-${c.numero}`, pavilhao: pav }));
+    // número novo sem lugar: nasce no meio da obra (colado na superfície); depois é só arrastar
+    const meio = api.current?.centro();
+    const nova = lista.map((c) => ({ ...c, ...(c.numero > 0 && !c.ponto && meio ? { ponto: meio, superficie: true } : {}), id: `${n}-${c.numero}`, pavilhao: pav }));
     const chave = `galeria.conceitos.v2.${arquivo}`;
     const meus = JSON.parse((await lerPreferencia(chave).catch(() => null)) ?? "{}");
     meus[n] = nova; await salvarPreferencia(chave, JSON.stringify(meus));

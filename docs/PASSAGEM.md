@@ -343,3 +343,4 @@ Uso pessoal de estudo.
 - Constitucional: novo passo `ferramentas/galeria/gt/alinha.mjs` (entre pav2_conserta e leve) reprojeta o UV do mármore das paredes pela posição no mundo (0,372/0,352 por m): frisos contínuos e placas do mesmo tamanho em todas as peças.
 - Constitucional: tracinhos pretos do teto (ceiling_lights_rail e luminárias spot_obra_*.luminaria) removidos em pav2_conserta.mjs; as luzes continuam.
 - Galerias: números zerados a pedido (obras.json só com o registro 0 de cada obra; chave de edição agora `galeria.conceitos.v2.*`, a antiga fica guardada no banco). Obra sem números abre e mostra "+ Acrescentar".
+- Conceitos: botão "Lugar do número" retirado; número novo nasce no centro da obra (api.centro) e é arrastado.

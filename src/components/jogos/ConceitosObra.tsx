@@ -24,7 +24,6 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, pedirPonto, onSalvarU
   const [novo, setNovo] = useState(false);
   // editar só o conceito deste número, ali mesmo
   const [rascunho, setRascunho] = useState<Conceito | null>(null);
-  const [escolhendo, setEscolhendo] = useState(false);
   const [i, setI] = useState(0);
   const [pausado, setPausado] = useState(false);
   const [ligacao, setLigacao] = useState(false);
@@ -82,14 +81,12 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, pedirPonto, onSalvarU
           <textarea value={rascunho.nota} onChange={(e) => setRascunho({ ...rascunho, nota: e.target.value })} rows={4} placeholder="O conceito" className="w-full rounded border border-white/20 bg-black/40 px-2 py-1 text-[12px]" />
           <textarea value={rascunho.ligacao ?? ""} onChange={(e) => setRascunho({ ...rascunho, ligacao: e.target.value })} rows={2} placeholder="Como a obra se liga a este conceito" className="w-full rounded border border-white/20 bg-black/40 px-2 py-1 text-[12px]" />
           <div className="flex flex-wrap items-center gap-1 text-[11.5px]">
-            <button onClick={() => { if (escolhendo) { setEscolhendo(false); pedirPonto(null); return; } setEscolhendo(true); pedirPonto((p) => { setRascunho((r) => r && { ...r, ponto: p, superficie: true }); setEscolhendo(false); }); }}
-              className={`rounded px-2 py-0.5 ${escolhendo ? "bg-[#e2b553] text-[#0f1f1a]" : "border border-white/20"}`}>{escolhendo ? "Clique na obra…" : "📍 Lugar do número"}</button>
             {[["Perto", 1], ["Médio", 1.8], ["Obra inteira", 3.4]].map(([r, d]) => (
               <button key={r} onClick={() => setRascunho({ ...rascunho, dist: d as number })} className={`rounded px-2 py-0.5 ${Math.abs((rascunho.dist ?? 1.8) - (d as number)) < 0.3 ? "bg-[#e2b553] text-[#0f1f1a]" : "border border-white/20"}`}>{r}</button>
             ))}
             <span className="flex-1" />
-            <button onClick={() => { setRascunho(null); setNovo(false); setEscolhendo(false); pedirPonto(null); }} className="rounded px-2 py-0.5 hover:bg-white/10">Cancelar</button>
-            <button onClick={async () => { await onSalvarUm(rascunho, novo ? c : undefined); if (novo) ir(i + 1); setRascunho(null); setNovo(false); setEscolhendo(false); pedirPonto(null); }} className="rounded bg-[#e2b553] px-2 py-0.5 font-semibold text-[#0f1f1a]">Salvar</button>
+            <button onClick={() => { setRascunho(null); setNovo(false); pedirPonto(null); }} className="rounded px-2 py-0.5 hover:bg-white/10">Cancelar</button>
+            <button onClick={async () => { await onSalvarUm(rascunho, novo ? c : undefined); if (novo) ir(i + 1); setRascunho(null); setNovo(false); pedirPonto(null); }} className="rounded bg-[#e2b553] px-2 py-0.5 font-semibold text-[#0f1f1a]">Salvar</button>
           </div>
         </div>
       ) : vazia ? null : <>

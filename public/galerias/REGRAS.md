@@ -129,7 +129,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - A cada conceito a câmera aproxima ou afasta até o ponto da obra ligado a ele; na obra, arrastar gira em volta e a rodinha aproxima.
 - Fora do texto do conceito, "Como a obra se liga a este conceito" abre com um clique. "A obra" (mito/história e o porquê) fica
   fora da sequência, no topo, também abrindo com um clique.
-- Os números ficam SEMPRE presos numa parte da obra e só se movem SOBRE ela (arrastar ou "📍 lugar do número"); fora da obra não vão.
+- Os números ficam SEMPRE presos numa parte da obra e só se movem SOBRE ela (arrastando); fora da obra não vão.
 - Cada número tem o seu lápis (edita só aquele conceito: texto, ligação, lugar, zoom); "Acrescentar ou retirar" edita a lista.
   O que o usuário escreve fica salvo no app e substitui o arquivo da galeria.
 - Clicar fora da obra fecha os números, sem andar. Ao fechar: caminhando, fica de frente para a obra; se veio da maquete, volta à maquete.
@@ -155,3 +155,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Efeito cinema em cada número (também ao clicar num número): câmera em arco lento com aproximação, faixas pretas em cima e embaixo, vinheta escura.
 - Galeria leve: malhas acima de 45 mil triângulos são simplificadas e texturas no máximo 4096 (ferramentas/galeria/gt/leve.mjs), para não travar. Nada de cenário de cidade em volta (travava).
 - Os números, títulos e legendas dos conceitos são colocados pelo próprio usuário (não preencher por ele). Obra sem números abre com "+ Acrescentar" para criar o nº 1.
+- Botão "📍 Lugar do número" retirado: o número novo nasce no meio da obra e você arrasta até o lugar.
