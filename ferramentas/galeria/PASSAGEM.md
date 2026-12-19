@@ -102,3 +102,4 @@ LEVE: depois do conserto rodar `LIMITE=45000 node leve.mjs <saida.glb> public/ga
 Comando completo: APOLLON=../louvre/galerie-apollon.glb APOLLON_TEX=../louvre/teto-4096.jpg node pav2_conserta.mjs <original> <saida> ../piso-pav2.jpg
 (original = public/galerias/constitucional-1.glb do commit fed5310^).
 (5f) SOBE=<m> sobe cornija e teto juntos (usuário diz onde parar). Agora SOBE=0.60 (mármore do alto sobe junto: 6,2+SOBE). Pontas da cornija com junção de topo (2,35 m entre as laterais).
+(5g) SOBE_COR=<m>: só a cornija sobe (teto fica). Agora SOBE=0.60 SOBE_COR=0.20.

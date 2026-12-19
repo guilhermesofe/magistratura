@@ -79,10 +79,12 @@ for (const nm of ["portal_teto_apollon", "portal_teto_apollon_fundo"]) {
 // modelo) substitui o teto recortado; a cornija sobe 0,75 m (topo em 4,45 m) e o mármore sobe junto.
 // SOBE: quanto a cornija (e o teto junto) sobe além do lugar de 18/12, em metros (o usuário diz onde parar)
 const SOBE = Number(process.env.SOBE ?? 0);
+// SOBE_COR: só a cornija sobe mais (o teto fica onde está)
+const SOBE_COR = Number(process.env.SOBE_COR ?? 0);
 if (process.env.APOLLON) {
   const ap = await io.read(process.env.APOLLON);
   for (const nm of ["portal_teto_apollon", "portal_teto_apollon_fundo", "teto_tampa"]) no(nm)?.dispose();
-  for (const n of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_[ol]|cimalha_[ol])(_console_\d+)?$/.test(n.getName())) { const t = n.getTranslation(); n.setTranslation([t[0], t[1] + 0.75 + SOBE, t[2]]); }
+  for (const n of raiz.listNodes()) if (/^portal_cornija_(o|l|ovulos_[ol]|cimalha_[ol])(_console_\d+)?$/.test(n.getName())) { const t = n.getTranslation(); n.setTranslation([t[0], t[1] + 0.75 + SOBE + SOBE_COR, t[2]]); }
   const img = fs.readFileSync(process.env.APOLLON_TEX); // textura reduzida para 4096
   const tx = doc.createTexture("louvre_teto").setMimeType("image/jpeg").setImage(img);
   const mt = doc.createMaterial("louvre_teto").setBaseColorTexture(tx).setDoubleSided(true);
