@@ -216,3 +216,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Ideia guardada: sala com parede divisória no meio e um vão grande no centro mostrando a sala seguinte.
 - Sala "divisoria" FEITA (5º formato): parede no meio da sala, de lado a lado, com vão grande no centro (só um buraco, do chão ao teto); teto liso com fitas de luz.
 - Ideia guardada: sala com pé-direito alto, janela alta e trilhos de spots, paredes baixas mais à frente formando um "U".
+- Ideia guardada: sala comprida com janelas grandes no fundo (fita de vidro), arandelas redondas na parede e piso de concreto polido.
