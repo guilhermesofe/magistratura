@@ -24,8 +24,8 @@ const TAMPAR = [true, false, false];
 const COR_PAREDE = [0xa0987d, 0xffffff, 0xffffff];
 // Câmera deitada: inclinação a partir da vertical (0 = olhando reto para baixo), olhando para a frente da galeria.
 // Quanto para dentro da ponta da sala fica o corte do vidro (a parede da frente de cada galeria; a 2 tem o hall de entrada na frente).
-// Galerias revestidas de mármore preto liso por fora (no lugar do muro): reto, na altura das paredes e em toda a volta (galeria 1, Louvre).
-const REVESTIR = [true, false, false];
+// Galerias revestidas de mármore preto liso por fora (no lugar do muro) e por dentro: reto, na altura das paredes e em toda a volta (todas, 20/12).
+const REVESTIR = [true, true, true];
 const CORTE_FRENTE = [0.6, 2.4, 0.6];
 const INCL = 1.12; // mais deitada (20/12, pedido do usuário)
 // Uma galeria para cada disciplina, nesta ordem (quando chegarem mais modelos, cada disciplina ganha a sua; até lá, repete).
@@ -172,6 +172,18 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const g = aoLongo ? new THREE.BoxGeometry(E, h, larg) : new THREE.BoxGeometry(larg, h, E);
         const pm = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 })); pm.position.set(x, h / 2, z); pm.receiveShadow = true; mundo.add(pm);
       };
+      // a porta das pontas é só abertura: o que o modelo tem ali (portas, batentes, parede) some; o piso fica
+      const furo = (mat: THREE.Material) => {
+        const cod = `if (vMundo.y > 0.05 && abs(vMundo.x) < ${(VAO / 2).toFixed(3)} && (vMundo.z < ${(zf + 0.05).toFixed(3)} || vMundo.z > ${(zn - 0.05).toFixed(3)})) discard;`;
+        mat.onBeforeCompile = (sh) => {
+          sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundo;")
+            .replace("#include <project_vertex>", "#include <project_vertex>\nvMundo = (modelMatrix * vec4(transformed, 1.0)).xyz;");
+          sh.fragmentShader = sh.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundo;")
+            .replace("void main() {", "void main() {\n" + cod);
+        };
+        mat.customProgramCacheKey = () => cod; mat.needsUpdate = true;
+      };
+      modeloSala.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) ([] as THREE.Material[]).concat(ms.material).forEach(furo); });
       const comp = zn - zf;
       placa(comp, xd, (zn + zf) / 2, true); placa(comp, xe, (zn + zf) / 2, true);
       const lado = (xd - xe - VAO) / 2; // das paredes das pontas, de cada lado da porta
@@ -216,7 +228,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const ms = o as THREE.Mesh; if (!ms.isMesh) return;
         const mats = ([] as THREE.Material[]).concat(ms.material);
         for (const m of mats) if (!(m.clippingPlanes ?? []).includes(frente)) { m.clippingPlanes = [...(m.clippingPlanes ?? []), frente]; m.needsUpdate = true; }
-        const vid = mats.map((m) => { const c = m.clone(); c.clippingPlanes = (m.clippingPlanes ?? []).filter((x) => x !== frente).concat(vidro);
+        const vid = mats.map((m) => { const c = m.clone(); c.onBeforeCompile = m.onBeforeCompile; c.customProgramCacheKey = m.customProgramCacheKey; c.clippingPlanes = (m.clippingPlanes ?? []).filter((x) => x !== frente).concat(vidro);
           Object.assign(c, { transparent: true, opacity: 0.14, depthWrite: false }); return c; });
         const c = new THREE.Mesh(ms.geometry, vid.length === 1 ? vid[0] : vid); c.matrixAutoUpdate = false; c.matrix.copy(ms.matrixWorld); c.renderOrder = 2;
         copias.push(c);

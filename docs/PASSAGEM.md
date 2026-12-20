@@ -418,3 +418,4 @@ Uso pessoal de estudo.
 - Maquete (20/12): INCL 0,95 → 1,12; parede da frente em vidro por plano de corte que segue a câmera (`frente`/`vidro`/`fantasma` em CorredorObras.tsx, `CORTE_FRENTE` = [0,6; 2,4; 0,6] m). Conferido em print nas galerias 1, 2 e 4 (página de teste).
 - Galeria 1 (20/12): muro trocado por revestimento liso de mármore preto (`REVESTIR`, função `revestir`, textura marmore-preto-4k.jpg), conferido em print.
 - Galeria 1 (20/12): `revestirDentro` mede as paredes com raios a 1,2 m (só peças com mais de 1,8 m de altura; 15% mais saliente) e põe placas de mármore preto por dentro, com a abertura da porta nas pontas. Conferido em print.
+- 20/12: `REVESTIR` = todas; porta das pontas aberta por shader (discard na faixa da porta, `furo` em revestirDentro). Conferido em print nas 3 galerias.
