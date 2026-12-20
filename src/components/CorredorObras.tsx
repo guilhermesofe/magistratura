@@ -168,8 +168,19 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, onNovoNu
     // clique numa obra: abre
     const ray = new THREE.Raycaster();
     let ini: { x: number; y: number } | null = null;
-    const baixo = (e: PointerEvent) => { ini = { x: e.clientX, y: e.clientY }; };
+    // arrastar gira a maquete em volta da sala (a roda continua rolando a apostila)
+    const vista = { az: 0, incl: INCL };
+    let arraste: { x: number; y: number } | null = null;
+    const baixo = (e: PointerEvent) => { ini = { x: e.clientX, y: e.clientY }; arraste = { x: e.clientX, y: e.clientY }; r.domElement.setPointerCapture(e.pointerId); };
+    const mover = (e: PointerEvent) => {
+      if (!arraste) return;
+      vista.az -= (e.clientX - arraste.x) * 0.008;
+      vista.incl = Math.min(1.35, Math.max(0.05, vista.incl - (e.clientY - arraste.y) * 0.006)); // nunca abaixo do piso nem de cabeça para baixo
+      arraste = { x: e.clientX, y: e.clientY };
+    };
+    const soltar = () => { arraste = null; };
     const cima = (e: PointerEvent) => {
+      soltar();
       if (!ini || Math.hypot(e.clientX - ini.x, e.clientY - ini.y) > 5) return;
       const b = r.domElement.getBoundingClientRect();
       ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam);
@@ -179,11 +190,14 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, onNovoNu
       if (o) setAberta(o);
     };
     r.domElement.addEventListener("pointerdown", baixo); r.domElement.addEventListener("pointerup", cima);
+    r.domElement.addEventListener("pointermove", mover); r.domElement.addEventListener("pointercancel", soltar);
 
     const v = new THREE.Vector3();
     const passo = () => {
       quadro = requestAnimationFrame(passo);
       const conteudo = raiz.current, rol = rolagem.current; if (!conteudo || !rol) return;
+      // o painel tem a altura da área de leitura (abaixo das barras do Leitor), para a maquete não ser cortada embaixo
+      if (rol.clientHeight && el.style.height !== `${rol.clientHeight}px`) el.style.height = `${rol.clientHeight}px`;
       const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return;
       if (r.domElement.width !== Math.round(w * r.getPixelRatio()) || r.domElement.height !== Math.round(h * r.getPixelRatio())) r.setSize(w, h, false);
       const total = conteudo.scrollHeight;
@@ -214,14 +228,22 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, onNovoNu
         cam.fov = 35; cam.updateProjectionMatrix();
         const meia = salas[0].largura / 2, alto = PAREDE, z0 = PASSAGEM, z1 = -L - PASSAGEM;
         const cantos = [-meia, meia].flatMap((x) => [0, alto].flatMap((y) => [z0, z1].map((z) => new THREE.Vector3(x, y, z))));
+        cam.clearViewOffset();
         const cabe = (d: number) => {
-          cam.position.set(0, d * Math.cos(INCL), alvo.z + d * Math.sin(INCL)); cam.up.set(0, 1, 0); cam.lookAt(alvo); cam.updateMatrixWorld();
-          return cantos.every((c) => { v.copy(c).project(cam); return Math.abs(v.x) <= 0.96 && Math.abs(v.y) <= 0.96 && v.z < 1; });
+          const s = Math.sin(vista.incl);
+          cam.position.set(d * s * Math.sin(vista.az), d * Math.cos(vista.incl), alvo.z + d * s * Math.cos(vista.az)); cam.up.set(0, 1, 0); cam.lookAt(alvo); cam.updateMatrixWorld();
+          let y0 = 1, y1 = -1, ok = true;
+          for (const c of cantos) { v.copy(c).project(cam); if (Math.abs(v.x) > 0.97 || v.z >= 1) ok = false; y0 = Math.min(y0, v.y); y1 = Math.max(y1, v.y); }
+          return ok && y1 - y0 <= 1.94; // cabe na altura depois de centralizada
         };
         let a = 1, b = 400; for (let i = 0; i < 24; i++) { const m = (a + b) / 2; if (cabe(m)) b = m; else a = m; }
         cabe(b);
+        // centraliza a sala no painel (a ponta de perto fica maior que a de longe): desloca o quadro, sem mexer na câmera
+        let y0 = 1, y1 = -1; for (const c of cantos) { v.copy(c).project(cam); y0 = Math.min(y0, v.y); y1 = Math.max(y1, v.y); }
+        cam.setViewOffset(w, h, 0, (-(y0 + y1) / 2) * h / 2, w, h);
       } else {
         // antes da sala carregar: corredor simples que segue o meio da tela (1 px = 1 px de apostila no meio)
+        cam.clearViewOffset();
         const zMeio = naSala(el.getBoundingClientRect().top + h / 2 - topoDoc);
         const DIST = 14;
         cam.fov = (2 * Math.atan((h * M_POR_PX * Math.cos(INCL) / 2) / DIST) * 180) / Math.PI; cam.updateProjectionMatrix();
@@ -245,12 +267,13 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, onNovoNu
       }
     };
     passo();
-    return () => { vivo = false; cancelAnimationFrame(quadro); r.domElement.removeEventListener("pointerdown", baixo); r.domElement.removeEventListener("pointerup", cima); r.dispose(); r.domElement.remove(); };
+    return () => { vivo = false; cancelAnimationFrame(quadro); r.domElement.removeEventListener("pointerdown", baixo); r.domElement.removeEventListener("pointerup", cima);
+      r.domElement.removeEventListener("pointermove", mover); r.domElement.removeEventListener("pointercancel", soltar); r.dispose(); r.domElement.remove(); };
   }, [chaves, raiz, rolagem, muro, sala]);
 
   return (
-    <div className="pointer-events-none absolute right-0 top-0 hidden h-full w-[340px] lg:block">
-      <div ref={caixa} className="pointer-events-auto sticky top-0 h-[calc(100vh-56px)] w-full cursor-pointer" title="Clique numa obra para abri-la">
+    <div className="pointer-events-none absolute right-0 top-0 hidden h-full w-[380px] lg:block xl:w-[540px]">
+      <div ref={caixa} className="pointer-events-auto sticky top-0 h-[calc(100vh-120px)] w-full cursor-grab active:cursor-grabbing" title="Clique numa obra para abri-la">
         {obras.flatMap((o) => o.numeros.map((nn) => (
           <div key={`${o.chave}|${nn.n}`} ref={(d) => { rotulos.current[`${o.chave}|${nn.n}`] = d; }} data-fio-num={`${o.chave}|${nn.n}`}
             className="pointer-events-none absolute left-0 top-0 z-10 h-[18px] w-[18px] place-items-center rounded-full border border-white/80 text-[10.5px] font-bold text-white shadow"

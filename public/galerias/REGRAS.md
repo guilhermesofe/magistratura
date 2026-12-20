@@ -176,3 +176,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Galeria 1 (Louvre) SEM os quadros que vêm no modelo (20/12, pedido do usuário); bancos, paredes e as obras das apostilas ficam. Peças tiradas por galeria: `TIRAR` em CorredorObras.tsx.
 - Galeria 2 sem a caixa azul de céu do modelo (faixa azul em volta da sala).
 - Maquete INTEIRA ao lado da apostila (20/12): como é uma sala só por apostila, a câmera fica parada e enquadra a sala toda (deitada, INCL). A obra cujo trecho está na tela fica com o holofote forte; as outras em meia luz. Números e fios continuam ligando obra e trecho.
+- Maquete maior e mais alta (20/12): painel largo ao lado (380 px; 540 px em tela grande), com espaço entre a apostila e a maquete; a sala fica centralizada na altura da área de leitura, sem cortar o muro embaixo.
+- Arrastar sobre a maquete gira a vista em volta da sala (sem passar abaixo do piso nem virar de cabeça para baixo). A roda do mouse continua rolando a apostila. Clique sem arrastar abre a obra.
