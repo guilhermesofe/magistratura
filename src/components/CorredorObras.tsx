@@ -148,6 +148,35 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       // passagens das pontas: também lisas, no mesmo revestimento
       for (const zc of [PASSAGEM / 2 + E, -C - PASSAGEM / 2 - E]) for (const lado of [-1, 1]) placa(PASSAGEM, lado * (VAO / 2 + E / 2), zc, true);
     };
+    // Por dentro: placas lisas de mármore preto na frente de cada parede, na parte mais saliente dela (cobre os nichos dos quadros tirados).
+    // A posição de cada parede é medida com raios do meio da sala até ela, a 1,2 m do piso (acima dos bancos).
+    const revestirDentro = (modeloSala: THREE.Object3D, s0: { comprimento: number; largura: number; altura: number }) => {
+      modeloSala.updateMatrixWorld(true);
+      const ray = new THREE.Raycaster(), Y = 1.2, C = s0.comprimento, h = s0.altura, E = 0.04;
+      const mede = (o: THREE.Vector3, d: THREE.Vector3) => { ray.set(o, d); ray.far = 60; const hit = ray.intersectObject(modeloSala, true).find((x) => x.distance > 0.3 && alta(x.object)); return hit?.distance; };
+      const alturas = new Map<THREE.Object3D, number>(); // só peças altas (paredes, pilastras), não os bancos
+      const alta = (o: THREE.Object3D) => { if (!alturas.has(o)) alturas.set(o, new THREE.Box3().setFromObject(o).getSize(new THREE.Vector3()).y); return alturas.get(o)! > 1.8; };
+      // a parte mais saliente da parede (15% das medidas), sem as divisórias soltas perto das pontas (medidas curtas demais)
+      const menor = (l: (number | undefined)[], minimo: number) => { const v = l.filter((x): x is number => x != null && x > minimo).sort((a, b) => a - b); return v.length ? v[Math.floor(v.length * 0.15)] : null; };
+      const amostras = (n: number) => Array.from({ length: n }, (_, i) => 0.06 + (0.88 * i) / (n - 1));
+      const xs = { dir: menor(amostras(40).map((f) => mede(new THREE.Vector3(0, Y, -C * f), new THREE.Vector3(1, 0, 0))), s0.largura * 0.3),
+        esq: menor(amostras(40).map((f) => mede(new THREE.Vector3(0, Y, -C * f), new THREE.Vector3(-1, 0, 0))), s0.largura * 0.3) };
+      if (xs.dir == null || xs.esq == null) return;
+      const xd = xs.dir - E / 2 - 0.01, xe = -(xs.esq - E / 2 - 0.01);
+      const zs = { fundo: menor(amostras(12).map((f) => mede(new THREE.Vector3(xe + (xd - xe) * f, Y, -C / 2), new THREE.Vector3(0, 0, -1))), C * 0.3),
+        frente: menor(amostras(12).map((f) => mede(new THREE.Vector3(xe + (xd - xe) * f, Y, -C / 2), new THREE.Vector3(0, 0, 1))), C * 0.3) };
+      const zf = zs.fundo != null ? -C / 2 - zs.fundo + E / 2 + 0.01 : -C + 0.3, zn = zs.frente != null ? -C / 2 + zs.frente - E / 2 - 0.01 : -0.3;
+      const placa = (larg: number, x: number, z: number, aoLongo: boolean) => {
+        if (larg <= 0.01) return;
+        const t = marmorePreto.clone(); t.repeat.set(larg / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
+        const g = aoLongo ? new THREE.BoxGeometry(E, h, larg) : new THREE.BoxGeometry(larg, h, E);
+        const pm = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 })); pm.position.set(x, h / 2, z); pm.receiveShadow = true; mundo.add(pm);
+      };
+      const comp = zn - zf;
+      placa(comp, xd, (zn + zf) / 2, true); placa(comp, xe, (zn + zf) / 2, true);
+      const lado = (xd - xe - VAO) / 2; // das paredes das pontas, de cada lado da porta
+      for (const z of [zf, zn]) { placa(lado, xe + lado / 2, z, false); placa(lado, xd - lado / 2, z, false); }
+    };
     const montarCorredor = (L: number) => {
       mundo.clear(); fantasma.clear(); comprimento = L;
       if (salasProntas) { // uma sala só, com as passagens de muro nas duas pontas
@@ -164,7 +193,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const m = s0.modelo.clone(true); m.position.z = 0; mundo.add(m);
         const z = s0.comprimento;
         passagem(z);
-        if (REVESTIR[sala % REVESTIR.length]) revestir(s0);
+        if (REVESTIR[sala % REVESTIR.length]) { revestir(s0); revestirDentro(m, s0); }
         else if (muroAtual) for (const lado of [-1, 1]) for (let zz = 0; zz < z; zz += muroAtual.comprimento) { // muro colado por fora das paredes externas
           const w = muroAtual.modelo.clone(true); w.position.set(lado * (s0.largura / 2 + muroAtual.espessura / 2), 0, -zz); mundo.add(w); }
         marcarParedes();
