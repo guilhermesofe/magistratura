@@ -33,7 +33,7 @@ const MARMORE = ["marmore-branco-4k", "marmore-branco-4k", "marmore-preto-4k"]; 
 // null = piso do próprio modelo. As tábuas ficam guardadas como opção para outras galerias.
 const PISO: ("tabuas" | null)[] = ["tabuas", null, null];
 // obras cuja frente o .glb da galeria marca errado (a placa está do lado da frente): gira para encarar a linha do meio
-const GIRO_EXTRA: Record<string, number> = { "100": Math.PI + Math.PI / 2 }; // 100 = Moisés (+90° anti-horário, pedido do usuário)
+const GIRO_EXTRA: Record<string, number> = { "100": Math.PI + Math.PI / 2}; // 100 = Moisés (+90° anti-horário, pedido do usuário)
 // obras pequenas que vão deitadas dentro de uma vitrine de vidro (modelos/vitrines)
 const NA_VITRINE = ["700", "900"];
 const VITRINE = "modelos/vitrines/alternative_display_case";
@@ -216,8 +216,10 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         }
       }
       const semPiso = PISO[sala % PISO.length] ? `if (vMundo.y < ${(topo + 0.01).toFixed(3)}) discard; ` : "";
+      // com painel: nada do modelo acima dos bancos aparece (pilares e portas laterais dele furavam o painel)
+      const semAlto = PAINEL[sala % PAINEL.length] ? "if (vMundo.y > 0.9) discard; " : "";
       const furo = (mat: THREE.Material) => {
-        const cod = semPiso + `if (abs(vMundo.x) > ${ox.toFixed(3)} || vMundo.z < ${oz0.toFixed(3)} || vMundo.z > ${oz1.toFixed(3)}) discard; if (vMundo.y > 0.05 && (vMundo.x < ${ix0.toFixed(3)} || vMundo.x > ${ix1.toFixed(3)} || vMundo.z < ${iz0.toFixed(3)} || vMundo.z > ${iz1.toFixed(3)})) discard;`;
+        const cod = semPiso + semAlto + `if (abs(vMundo.x) > ${ox.toFixed(3)} || vMundo.z < ${oz0.toFixed(3)} || vMundo.z > ${oz1.toFixed(3)}) discard; if (vMundo.y > 0.05 && (vMundo.x < ${ix0.toFixed(3)} || vMundo.x > ${ix1.toFixed(3)} || vMundo.z < ${iz0.toFixed(3)} || vMundo.z > ${iz1.toFixed(3)})) discard;`;
         mat.onBeforeCompile = (sh) => {
           sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundo;")
             .replace("#include <project_vertex>", "#include <project_vertex>\nvMundo = (modelMatrix * vec4(transformed, 1.0)).xyz;");

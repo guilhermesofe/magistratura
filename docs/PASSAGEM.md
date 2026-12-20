@@ -432,3 +432,4 @@ Uso pessoal de estudo.
 - Peças planas giradas 90° (Liberdade, obras 600/700) agora ficam deitadas na parede, frente para o centro. Vale para todas as galerias.
 - Louvre: obra na quina olha o epicentro, as demais a linha do meio; Moisés com GIRO_EXTRA (180°+90° anti-horário, pedido do usuário); obras 700 e 900 em vitrines no chão.
 - Teste: painel de madeira vitoriano nas faces internas das paredes do Louvre (PAINEL). Poste com cordão de veludo guardado em public/modelos/pedestais/poste-cordao-veludo.glb (opção).
+- Menu: Biblioteca voltou (saiu de NO_G7). Louvre com painel: modelo acima de 0,9 m escondido. A faixa branca na parede direita é a obra 400 (relevo Marbury), não falha.
