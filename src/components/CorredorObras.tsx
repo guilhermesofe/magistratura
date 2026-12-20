@@ -77,7 +77,7 @@ function prepararSala(g: THREE.Object3D, alturaCorte = 0.72, tirar: (nomeDoMater
   raizSala.traverse((m) => { const ms = m as THREE.Mesh; if (!ms.isMesh) return; ms.receiveShadow = true;
     for (const mt of ([] as THREE.Material[]).concat(ms.material)) { mt.clippingPlanes = [corte]; mt.side = THREE.DoubleSide;
       // meia luz: a sala escurece (inclusive a luz que vem gravada na textura)
-      const mm = mt as THREE.MeshStandardMaterial; if (mm.emissive) mm.emissiveIntensity = (mm.emissiveIntensity ?? 1) * 0.25; if (mm.color) mm.color.multiplyScalar(0.55); } });
+      const mm = mt as THREE.MeshStandardMaterial; if (mm.emissive) mm.emissiveIntensity = (mm.emissiveIntensity ?? 1) * 0.33; if (mm.color) mm.color.multiplyScalar(0.7); } });
   return { modelo: raizSala, comprimento: t.z, largura: t.x };
 }
 
@@ -103,8 +103,8 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, onNovoNu
     Object.assign(r.domElement.style, { position: "absolute", inset: "0", width: "100%", height: "100%" });
 
     const cena = new THREE.Scene();
-    cena.add(new THREE.HemisphereLight(0xffffff, 0x3a332a, 0.45));
-    const sol = new THREE.DirectionalLight(0xfff4e0, 0.35); sol.position.set(6, 14, 4); sol.castShadow = true;
+    cena.add(new THREE.HemisphereLight(0xffffff, 0x3a332a, 0.6));
+    const sol = new THREE.DirectionalLight(0xfff4e0, 0.45); sol.position.set(6, 14, 4); sol.castShadow = true;
     sol.shadow.mapSize.set(2048, 2048); Object.assign(sol.shadow.camera, { left: -12, right: 12, top: 12, bottom: -12, far: 60 });
     cena.add(sol, sol.target);
     const cam = new THREE.PerspectiveCamera(60, 1, 0.1, 400);
