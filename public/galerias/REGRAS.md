@@ -211,3 +211,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Cada sala = uma aula/apostila do curso, na ordem (Constitucional Intensivo I: sala 1 = aula 1, sala 2 = aula 2...). A galeria abre na sala da apostila aberta.
 - Entrada da sala seguinte: SEMPRE à esquerda, no fundo da sala. A sala seguinte fica ao lado, na mesma direção (entra-se pela lateral dela), para as salas nunca baterem umas nas outras.
 - Formatos de sala, em ordem: sanca, claraboia, lisa; depois (a fazer, das imagens do usuário): parede solta no meio com obra grande e banco de pedra; divisórias com pilares; claraboia grande com colunas e portas nas laterais; sala branca com trilhos de spots e piso espelhado; salão com duas fileiras de pilares finos e fitas de luz no teto (o usuário preferiu esta versão às colunas grossas).
+- Sala "pilares" FEITA (4º formato): salão largo, duas fileiras de pilares finos entre as obras, fitas de luz no teto branco.
+- Nas imagens de referência, a parte da sala que não aparece é só parede lisa, toda fechada (nada de aberturas a mais).
+- Ideia guardada: sala com parede divisória no meio e um vão grande no centro mostrando a sala seguinte.

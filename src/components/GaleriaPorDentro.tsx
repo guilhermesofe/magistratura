@@ -14,14 +14,15 @@ const SANCA = 0.45, SANCA_ALT = 0.35; // rasgo da sanca: largura e altura (m)
 const LARG_SANCA = 8, ALT = 4.2, OLHO = 1.6, VAO_SANCA = 4.5; // largura e pé-direito (m), altura dos olhos, espaço por obra em cada parede
 const GIRO_FRENTE: Record<string, number> = { "100": Math.PI }; // Moisés: o .glb marca a frente ao contrário
 // estilos de sala (uma galeria diferente para cada matéria): sanca (Constitucional) e claraboia (formato mais largo e curto)
-export type EstiloSala = "sanca" | "claraboia" | "lisa";
-export const ESTILOS: EstiloSala[] = ["sanca", "claraboia", "lisa"]; // lisa: caixa branca, teto liso com spots pequenos
+export type EstiloSala = "sanca" | "claraboia" | "lisa" | "pilares";
+export const ESTILOS: EstiloSala[] = ["sanca", "claraboia", "lisa", "pilares"]; // pilares: salão largo, duas fileiras de pilares finos, fitas de luz no teto // lisa: caixa branca, teto liso com spots pequenos
 const PORTA_FOLGA = 3; // trecho livre no fim da sala 1, onde fica a porta (só um vão na parede)
 const NA_VITRINE = ["700", "900"];
 
 export interface SalaDaGaleria { titulo: string; obras: ObraNoCorredor[]; atual?: boolean }
 /** Medidas de cada formato de sala: largura e espaço por obra em cada parede. */
-const MEDIDAS: Record<EstiloSala, { L: number; VAO: number }> = { sanca: { L: LARG_SANCA, VAO: VAO_SANCA }, claraboia: { L: 10, VAO: 3.6 }, lisa: { L: 9, VAO: 4 } };
+const MEDIDAS: Record<EstiloSala, { L: number; VAO: number }> = { sanca: { L: LARG_SANCA, VAO: VAO_SANCA }, claraboia: { L: 10, VAO: 3.6 }, lisa: { L: 9, VAO: 4 }, pilares: { L: 12, VAO: 4 } };
+const PILAR = 0.22, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
 /** A galeria da matéria por dentro: cada sala é uma apostila do curso, na ordem; uma porta (só um vão) no fim de cada sala leva à seguinte. */
 export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
@@ -61,7 +62,18 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       espelho.rotation.x = -Math.PI / 2; espelho.position.set(0, 0, -C / 2); g.add(espelho);
       const veu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshStandardMaterial({ color: 0xd4d5d6, roughness: 0.35, transparent: true, opacity: 0.9 }));
       veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, -C / 2); veu.receiveShadow = true; g.add(veu);
-      if (est === "lisa") {
+      if (est === "pilares") {
+        // teto liso branco com fitas de luz compridas; duas fileiras de pilares finos, entre as obras
+        const fitaM = new THREE.MeshBasicMaterial({ color: 0xfbfdff });
+        for (const fx of [-L / 2 + 1.2, -L / 6, L / 6, L / 2 - 1.2]) {
+          const f = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.03, C - 1.5), fitaM); f.position.set(fx, ALT + SANCA_ALT - 0.02, -C / 2); g.add(f);
+        }
+        const geral = new THREE.RectAreaLight(0xf4f7ff, 3, L - 1, C - 1); geral.position.set(0, ALT + SANCA_ALT - 0.03, -C / 2); geral.lookAt(0, 0, -C / 2); g.add(geral);
+        const pm = new THREE.MeshStandardMaterial({ color: 0xeceef0, roughness: 0.8 });
+        for (const px of [-L / 2 + PILAR_DA_PAREDE, L / 2 - PILAR_DA_PAREDE]) for (let pz = -2; pz > -C + 1; pz -= 4) {
+          const pi = bx(PILAR, ALT + SANCA_ALT, PILAR, px, (ALT + SANCA_ALT) / 2, pz, pm); pi.castShadow = true;
+        }
+      } else if (est === "lisa") {
         // teto liso, com fileiras de spots pequenos embutidos
         const dl = new THREE.MeshBasicMaterial({ color: 0xffffff });
         for (const sx of [-L / 4, L / 4]) for (let zz = -1.5; zz > -C + 0.5; zz -= 2.5) {
@@ -81,7 +93,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         ceu.rotation.x = Math.PI / 2; ceu.position.set(0, ALT + PO, -C / 2); g.add(ceu);
         const dia = new THREE.RectAreaLight(0xf2f7ff, 5, CL, C); dia.position.set(0, ALT + PO - 0.02, -C / 2); dia.lookAt(0, 0, -C / 2); g.add(dia);
       }
-      bx(L, 0.1, C, 0, ALT + SANCA_ALT + 0.05, -C / 2, est === "lisa" ? new THREE.MeshStandardMaterial({ color: 0xe4e6e8, emissive: 0x9a9c9e, roughness: 0.9 }) : tetoM); // fundo da sanca (na lisa: teto branco)
+      bx(L, 0.1, C, 0, ALT + SANCA_ALT + 0.05, -C / 2, est === "lisa" || est === "pilares" ? new THREE.MeshStandardMaterial({ color: 0xe4e6e8, emissive: 0x9a9c9e, roughness: 0.9 }) : tetoM); // fundo da sanca (na lisa: teto branco)
       const H = ALT + SANCA_ALT;
       // parede direita inteira; esquerda com vão (se houver)
       for (const [lado, pz] of [[-1, portaEsqZ], [1, portaDirZ]] as [number, number | null][]) {
@@ -97,7 +109,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         const w = (L - PORTA_L) / 2;
         for (const sx of [-1, 1]) bx(w, H, 0.1, sx * (PORTA_L / 2 + w / 2), H / 2, 0.05, parede);
       }
-      if (est !== "lisa") for (const lado of [-1, 1]) {
+      if (est === "sanca" || est === "claraboia") for (const lado of [-1, 1]) {
         // fita de luz escondida no rasgo + luz de área que lava a parede de cima para baixo
         const fita = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.03, C), new THREE.MeshBasicMaterial({ color: 0xf7f9ff }));
         fita.position.set(lado * (L / 2 - SANCA * 0.7), H - 0.02, -C / 2); g.add(fita);
@@ -125,9 +137,10 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     cena.updateMatrixWorld(true);
     /** Onde se pode andar: dentro de uma das salas ou no vão de uma porta (contas no sistema de cada sala). */
     const tmp = new THREE.Vector3();
-    const pode = (x: number, z: number) => salas.some(({ g, L, C, pe, pd }) => {
+    const pode = (x: number, z: number) => salas.some(({ g, L, C, pe, pd, est }) => {
       const m = 0.4;
       tmp.set(x, 0, z); g.worldToLocal(tmp);
+      if (est === "pilares" && Math.abs(Math.abs(tmp.x) - (L / 2 - PILAR_DA_PAREDE)) < 0.35 && tmp.z < -1.6 && ((-tmp.z - 2 + 0.35) % 4) < 0.7) return false; // não atravessa pilar
       if (Math.abs(tmp.x) < L / 2 - m && tmp.z < -m && tmp.z > -C + m) return true;
       const noVao = (pz: number | null, lado: number) => pz !== null && Math.abs(tmp.z - pz) < PORTA_L / 2 - m && tmp.x * lado >= L / 2 - 0.5 && tmp.x * lado <= L / 2 + 0.3;
       return noVao(pe, -1) || noVao(pd, 1);
