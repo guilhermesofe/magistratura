@@ -174,16 +174,11 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   const [fios, setFios] = useState<FiosPorObra>({});
   const [ligando, setLigando] = useState<{ chave: string; n: number; p: [number, number, number] } | null>(null);
   useEffect(() => { lerPreferencia(CHAVE_FIOS).then((v) => setFios(JSON.parse(v ?? "{}"))).catch(() => {}); }, []);
-  // galeria e muro desta apostila (escolhidos no alto da galeria; sem escolha: automático pelo número da aula)
-  const [visual, setVisual] = useState<{ sala: number; muro: number }>({ sala: arquivo.item_id, muro: arquivo.item_id });
+  // galeria desta apostila: uma por disciplina (fixa); o muro vem junto com a galeria (MURO_DA_SALA em CorredorObras)
+  const [sala, setSala] = useState(0);
   useEffect(() => {
-    // galeria: uma por disciplina (fixa); muro: um por apostila
-    Promise.all([itemFilaPorId(arquivo.item_id).catch(() => null), lerPreferencia(`galeria.visual.item.${arquivo.item_id}`).catch(() => null)]).then(([item, v]) => {
-      const muro = v ? (JSON.parse(v).muro ?? arquivo.item_id) : arquivo.item_id;
-      setVisual({ sala: salaDaMateria(item?.materia ?? ""), muro });
-    });
+    itemFilaPorId(arquivo.item_id).catch(() => null).then((item) => setSala(salaDaMateria(item?.materia ?? "")));
   }, [arquivo.item_id]);
-  const trocarVisual = (v: { sala: number; muro: number }) => { setVisual(v); salvarPreferencia(`galeria.visual.item.${arquivo.item_id}`, JSON.stringify(v)).catch(() => {}); };
   const guardarFios = (f: FiosPorObra) => { setFios(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); };
   const ligar = (pagina: number, x: number, y: number) => {
     if (!ligando) return;
@@ -503,7 +498,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         {doc && (
           <div ref={conteudo} className="relative mx-auto flex w-max flex-col items-center gap-4 py-6 pl-4 pr-4 lg:pr-[340px]">
             <Fios raiz={conteudo} fios={fios} arquivo={arquivo.arquivo} />
-            {<CorredorObras muro={visual.muro} sala={visual.sala} onTrocar={trocarVisual} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
+            {<CorredorObras sala={sala} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}

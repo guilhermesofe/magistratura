@@ -29,6 +29,8 @@ export const SALAS = NUM_SALAS.map((n) => `galerias/salas/sala-${n}`); // só as
 
 // Muros de tijolo: fazem a passagem que liga uma sala à próxima. Cada apostila tem o seu muro (nunca os dois juntos).
 export const MUROS = ["galerias/salas/muro-1", "galerias/salas/muro-2"];
+// Muro de cada galeria, escolhido pelo usuário (20/12): galeria 1 e 4 = muro normal (tijolo, muro-2); galeria 2 = muro branco (liso, muro-1).
+const MURO_DA_SALA = [1, 0, 1];
 const PASSAGEM = 1.8;    // comprimento da passagem entre salas (m)
 const VAO = 2.4;         // largura da passagem
 const ALT_MURO = 2.3;
@@ -64,10 +66,11 @@ function prepararSala(g: THREE.Object3D, alturaCorte = 0.72, tirar: (nomeDoMater
   return { modelo: raizSala, comprimento: t.z, largura: t.x };
 }
 
-export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0, onTrocar, onNovoNumero }: {
+export default function CorredorObras({ raiz, rolagem, obras, sala = 0, onNovoNumero }: {
   raiz: React.RefObject<HTMLDivElement | null>; rolagem: React.RefObject<HTMLDivElement | null>;
-  obras: ObraNoCorredor[]; muro?: number; sala?: number; onTrocar?: (v: { sala: number; muro: number }) => void; onNovoNumero: (chave: string, p: [number, number, number]) => void;
+  obras: ObraNoCorredor[]; sala?: number; onNovoNumero: (chave: string, p: [number, number, number]) => void;
 }) {
+  const muro = MURO_DA_SALA[sala % MURO_DA_SALA.length];
   const caixa = useRef<HTMLDivElement>(null);
   const rotulos = useRef<Record<string, HTMLDivElement | null>>({});
   const lista = useRef(obras); lista.current = obras;
@@ -130,7 +133,7 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
         const rd = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.18, L), rodape); rd.position.set(x + (x < 0 ? 0.145 : -0.145), 0.09, -L / 2); mundo.add(rd);
       }
     };
-    const pecas = new Map<string, { grupo: THREE.Group; altura: number; lado: number; tx: number; plana: boolean }>();
+    const pecas = new Map<string, { grupo: THREE.Group; altura: number; lado: number; tx: number; plana: boolean; spot: THREE.SpotLight }>();
     const alvos: THREE.Object3D[] = [];
     let vivo = true, quadro = 0;
 
@@ -157,7 +160,7 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
         spot.position.set(-lado * (tam.x + 1.5), tam.y + 2.2, 0); spot.target.position.set(0, tam.y * 0.5, 0);
         suporte.add(spot, spot.target);
         cena.add(suporte);
-        pecas.set(`${o.galeria}#${o.obra}`, { grupo: suporte, altura: tam.y, lado, tx: tam.x, plana });
+        pecas.set(`${o.galeria}#${o.obra}`, { grupo: suporte, altura: tam.y, lado, tx: tam.x, plana, spot });
         alvos.push(suporte);
       }).catch(() => {});
     });
@@ -192,22 +195,39 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
       const naSala = (yDoc: number) => -Math.min(Math.max(yDoc * k, margem), Math.max(margem, L - margem));
       // posição de cada obra: a altura do seu trecho na apostila, em metros de corredor
       const topoDoc = conteudo.getBoundingClientRect().top;
+      const visIni = el.getBoundingClientRect().top - topoDoc, visFim = visIni + h; // parte da apostila que está na tela
       for (const o of lista.current) {
         const pc = pecas.get(`${o.galeria}#${o.obra}`), pg = conteudo.querySelector<HTMLElement>(`[data-pagina="${o.pagina}"]`);
         if (!pc || !pg) continue;
         const yDoc = pg.getBoundingClientRect().top - topoDoc + o.y * pg.clientHeight;
         pc.grupo.position.z = naSala(yDoc);
+        // com a sala inteira à vista, a obra do trecho que está na tela fica com o holofote forte; as outras em meia luz
+        pc.spot.intensity = !salasProntas || (yDoc >= visIni && yDoc <= visFim) ? 90 : 25;
         pc.grupo.position.x = pc.lado * (larg / 2 - pc.tx / 2 - (pc.plana ? 0.02 : 0.35));
       }
-      // câmera: o meio da faixa visível mostra o trecho que está no meio da tela
-      const meioDoc = el.getBoundingClientRect().top + h / 2 - topoDoc;
-      const zMeio = naSala(meioDoc);
-      // câmera no meio da galeria, deitada (INCL a partir da vertical), olhando para a frente: vê as paredes dos dois lados.
-      // No meio da tela, 1 px = 1 px de apostila ao longo da galeria (o piso inclinado encurta por cos(INCL)).
-      const DIST = 14;
-      cam.aspect = w / h; cam.fov = (2 * Math.atan((h * M_POR_PX * Math.cos(INCL) / 2) / DIST) * 180) / Math.PI; cam.updateProjectionMatrix();
-      const alvo = new THREE.Vector3(0, 0, zMeio);
-      cam.position.set(0, DIST * Math.cos(INCL), zMeio + DIST * Math.sin(INCL)); cam.up.set(0, 1, 0); cam.lookAt(alvo);
+      // câmera deitada (INCL a partir da vertical), olhando para a frente: vê as paredes dos dois lados.
+      cam.aspect = w / h;
+      let alvo: THREE.Vector3;
+      if (salasProntas) {
+        // uma sala só: a maquete inteira à vista, parada (a distância é a menor em que a sala toda cabe no quadro)
+        alvo = new THREE.Vector3(0, 0, -L / 2);
+        cam.fov = 35; cam.updateProjectionMatrix();
+        const meia = salas[0].largura / 2, alto = PAREDE, z0 = PASSAGEM, z1 = -L - PASSAGEM;
+        const cantos = [-meia, meia].flatMap((x) => [0, alto].flatMap((y) => [z0, z1].map((z) => new THREE.Vector3(x, y, z))));
+        const cabe = (d: number) => {
+          cam.position.set(0, d * Math.cos(INCL), alvo.z + d * Math.sin(INCL)); cam.up.set(0, 1, 0); cam.lookAt(alvo); cam.updateMatrixWorld();
+          return cantos.every((c) => { v.copy(c).project(cam); return Math.abs(v.x) <= 0.96 && Math.abs(v.y) <= 0.96 && v.z < 1; });
+        };
+        let a = 1, b = 400; for (let i = 0; i < 24; i++) { const m = (a + b) / 2; if (cabe(m)) b = m; else a = m; }
+        cabe(b);
+      } else {
+        // antes da sala carregar: corredor simples que segue o meio da tela (1 px = 1 px de apostila no meio)
+        const zMeio = naSala(el.getBoundingClientRect().top + h / 2 - topoDoc);
+        const DIST = 14;
+        cam.fov = (2 * Math.atan((h * M_POR_PX * Math.cos(INCL) / 2) / DIST) * 180) / Math.PI; cam.updateProjectionMatrix();
+        alvo = new THREE.Vector3(0, 0, zMeio);
+        cam.position.set(0, DIST * Math.cos(INCL), zMeio + DIST * Math.sin(INCL)); cam.up.set(0, 1, 0); cam.lookAt(alvo);
+      }
       sol.position.set(alvo.x + 6, 14, alvo.z + 4); sol.target.position.copy(alvo);
       r.render(cena, cam);
       // números presos nas obras
@@ -230,21 +250,6 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
 
   return (
     <div className="pointer-events-none absolute right-0 top-0 hidden h-full w-[340px] lg:block">
-      {onTrocar && (
-        <div className="pointer-events-auto sticky top-0 z-20 flex h-0 justify-end gap-1 pr-1 pt-1 text-[11px]">
-          {([["muro", "Muro", MUROS.length]] as const).map(([k, rot, n]) => {
-            const atual = muro % n;
-            const ir = (d: number) => onTrocar({ sala, [k]: (atual + d + n) % n });
-            return (
-              <div key={k} className="mt-1 flex h-6 items-center rounded bg-black/55 text-white">
-                <button onClick={() => ir(-1)} className="px-1.5 hover:text-brass" aria-label={`${rot} anterior`}>‹</button>
-                <span>{rot} {atual + 1}</span>
-                <button onClick={() => ir(1)} className="px-1.5 hover:text-brass" aria-label={`Próximo ${rot.toLowerCase()}`}>›</button>
-              </div>
-            );
-          })}
-        </div>
-      )}
       <div ref={caixa} className="pointer-events-auto sticky top-0 h-[calc(100vh-56px)] w-full cursor-pointer" title="Clique numa obra para abri-la">
         {obras.flatMap((o) => o.numeros.map((nn) => (
           <div key={`${o.chave}|${nn.n}`} ref={(d) => { rotulos.current[`${o.chave}|${nn.n}`] = d; }} data-fio-num={`${o.chave}|${nn.n}`}

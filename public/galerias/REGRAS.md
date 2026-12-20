@@ -163,6 +163,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - UMA SALA SÓ POR APOSTILA (20/12, usuário): sem cópias e sem esticar. A apostila inteira cabe no comprimento da sala; cada obra fica na posição proporcional ao seu trecho, e a câmera anda pela sala conforme a leitura.
 - Cada galeria mantém a sua forma (pode ser mais estreita ou maior que as outras).
 - Cada apostila tem o seu muro (`muro-1` ou `muro-2`), NUNCA os dois.
+- Muro FIXO por galeria (20/12, escolha do usuário): galeria 1 (Louvre) e galeria 4 (tijolo e madeira) = muro normal (tijolo, `muro-2`); galeria 2 (branca moderna) = muro branco (liso, `muro-1`). Sem seletor de muro.
 - O muro fica SEMPRE colado por fora das paredes externas e forma a passagem de ligação nas pontas (modelo de ligação entre galerias).
 - Ao lado da apostila fica só a galeria. Comentários ficam fechados: só o ícone sobre o trecho; abrem no clique.
 - Só as galerias 1 (Louvre), 2 (branca moderna) e 4 (tijolo e madeira). As outras saíram.
@@ -174,3 +175,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Galeria em meia luz; cada obra com holofote virado para ela.
 - Galeria 1 (Louvre) SEM os quadros que vêm no modelo (20/12, pedido do usuário); bancos, paredes e as obras das apostilas ficam. Peças tiradas por galeria: `TIRAR` em CorredorObras.tsx.
 - Galeria 2 sem a caixa azul de céu do modelo (faixa azul em volta da sala).
+- Maquete INTEIRA ao lado da apostila (20/12): como é uma sala só por apostila, a câmera fica parada e enquadra a sala toda (deitada, INCL). A obra cujo trecho está na tela fica com o holofote forte; as outras em meia luz. Números e fios continuam ligando obra e trecho.
