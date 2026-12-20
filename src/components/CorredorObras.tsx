@@ -37,6 +37,8 @@ const GIRO_EXTRA: Record<string, number> = { "100": Math.PI + Math.PI / 2 }; // 
 // obras pequenas que vão deitadas dentro de uma vitrine de vidro (modelos/vitrines)
 const NA_VITRINE = ["700", "900"];
 const VITRINE = "modelos/vitrines/alternative_display_case";
+// painel de madeira vitoriano nas faces de DENTRO das paredes (teste no Louvre)
+const PAINEL = [true, false, false];
 const LADO_TABUAS = 5.0; // metros de piso por repetição da textura
 // Portal na entrada (frente da sala, onde a apostila começa), por galeria. Galeria 1 (Louvre): portal de Drapers' Hall (Londres),
 // escaneado por artfletch (Sketchfab, CC-BY 4.0), cópia leve em public/galerias/salas/portal-louvre.glb.
@@ -227,10 +229,24 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       modeloSala.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) ([] as THREE.Material[]).concat(ms.material).forEach(furo); });
       // paredes MACIÇAS: cada parede é um bloco só de mármore branco, da face de dentro até a de fora (12 cm além da sala), topo fechado
       void placa;
+      const painel = PAINEL[sala % PAINEL.length];
+      const tp = painel ? (["cor", "orm", "normal"] as const).map((n) => { const t = new THREE.TextureLoader().load(`${import.meta.env.BASE_URL}${encodeURI(`modelos/superfícies/madeiras/painel-${n}.jpg`)}`);
+        t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 16; if (n === "cor") t.colorSpace = THREE.SRGBColorSpace; return t; }) : [];
+      const matPainel = (larg: number) => {
+        const rep = (t: THREE.Texture) => { const c = t.clone(); c.repeat.set(Math.max(1, Math.round(larg / h)), 1); c.needsUpdate = true; return c; };
+        return new THREE.MeshStandardMaterial({ map: rep(tp[0]), roughnessMap: rep(tp[1]), metalnessMap: rep(tp[1]), normalMap: rep(tp[2]), roughness: 0.69, metalness: 0 });
+      };
       const bloco = (x0: number, x1: number, z0: number, z1: number) => {
         const lx = Math.abs(x1 - x0), lz = Math.abs(z1 - z0); if (lx < 0.01 || lz < 0.01) return;
         const t = marmore.clone(); t.repeat.set(Math.max(lx, lz) / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
-        const b = new THREE.Mesh(new THREE.BoxGeometry(lx, h, lz), matMarmore(t));
+        let mat: THREE.Material | THREE.Material[] = matMarmore(t);
+        if (painel) { // faces voltadas para dentro da sala: painel de madeira (um painel = altura da parede)
+          const xa = Math.min(x0, x1), xb = Math.max(x0, x1), za = Math.min(z0, z1), zb = Math.max(z0, z1), q = (a: number, b: number) => Math.abs(a - b) < 0.03;
+          const dentroZ = zb > zfi + 0.01 && za < zni - 0.01, dentroX = xb > xie + 0.01 && xa < xi - 0.01;
+          const m = matMarmore(t), pz = matPainel(lz), px = matPainel(lx);
+          mat = [q(xb, xie) && dentroZ ? pz : m, q(xa, xi) && dentroZ ? pz : m, m, m, q(zb, zfi) && dentroX ? px : m, q(za, zni) && dentroX ? px : m]; // +x, -x, +y, -y, +z, -z
+        }
+        const b = new THREE.Mesh(new THREE.BoxGeometry(lx, h, lz), mat);
         b.position.set((x0 + x1) / 2, h / 2, (z0 + z1) / 2); b.castShadow = b.receiveShadow = true; mundo.add(b);
       };
       const xi = xd + E / 2, xo = Math.max(meia + F, xi + 0.2), xie = xe - E / 2, zfi = zf - E / 2, zni = zn + E / 2;

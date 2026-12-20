@@ -431,3 +431,4 @@ Uso pessoal de estudo.
 - Louvre: mármore branco mais claro (emissive), tábuas a cada ~5 m em peças inteiras, parquet do modelo removido, esculturas viradas para o centro da galeria e apoiadas no piso novo.
 - Peças planas giradas 90° (Liberdade, obras 600/700) agora ficam deitadas na parede, frente para o centro. Vale para todas as galerias.
 - Louvre: obra na quina olha o epicentro, as demais a linha do meio; Moisés com GIRO_EXTRA (180°+90° anti-horário, pedido do usuário); obras 700 e 900 em vitrines no chão.
+- Teste: painel de madeira vitoriano nas faces internas das paredes do Louvre (PAINEL). Poste com cordão de veludo guardado em public/modelos/pedestais/poste-cordao-veludo.glb (opção).
